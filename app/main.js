@@ -252,6 +252,14 @@ const detail = panel('lod', lod, notice, () => ({
 const routeKey = (item) => item.id + (item.state && item.state !== item.defaultState ? '/' + item.state : '')
 const downloadName = (item) => item.id + (item.state ? '-' + item.state : '')
 const trailIndex = () => trail.findIndex((item) => item.id === selected?.id)
+
+function trailFor(model) {
+  // A related model or recipe can be outside the grid. Restore the filtered order on return.
+  return results.some((item) => item.id === model.id)
+    ? results
+    : records.filter((item) => shelf(item) === shelf(model))
+}
+
 function prepare(data, early = false) {
   if (!Array.isArray(data)) throw new Error('Invalid kit catalog')
   const previous = stateViews
@@ -760,7 +768,7 @@ function render(resetScroll = true, progressive = false) {
     })
   }
   if (selected) {
-    trail = results.some(item => item.id === selected.id) ? results.slice() : records.filter(item => shelf(item) === shelf(selected))
+    trail = trailFor(selected)
     position()
     ingredients(selected)
     return
@@ -985,11 +993,10 @@ function route() {
       sortPanel.close()
       drawer()
       scrollBefore = $('#results').scrollTop
-      trail = results.slice()
       stopPainting()
       previews.clear()
     }
-    if (!trail.some((item) => item.id === id)) trail = records.filter((m) => shelf(m) === shelf(model))
+    if (!selected || !trail.some((item) => item.id === id)) trail = trailFor(model)
     const switching = selected?.id === model.id
     selected = model
     $('#library').hidden = true
