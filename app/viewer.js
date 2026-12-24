@@ -727,12 +727,16 @@ export async function inspect(model, viewport, ruler, signal, previous) {
     fit(true)
   }
   function doubleClick(event) {
-    if (controls.getDistance() < fitDistance * 0.9) fit(false)
+    if (controls.getDistance() < fitDistance * 0.9) fit(Boolean(asset.projection))
     else zoom(2, event)
+  }
+  function sharesFrame() {
+    // Fitting the entire bounds of a sky would put the eye outside it.
+    return Boolean(asset.projection || model.levels?.length > 1)
   }
   resize()
   if (previous && width) {
-    if (previous.frame && model.levels?.length > 1) {
+    if (previous.frame && sharesFrame()) {
       // Each GLB is normalized to its own bounds. Carry the camera across
       // in the shared source coordinates so less trim won't shift a pan.
       const { target, span, fov } = previous.frame
@@ -799,7 +803,7 @@ export async function inspect(model, viewport, ruler, signal, previous) {
         mode: materialMode,
         grid: plane.visible,
         spin: controls.autoRotate,
-        frame: paired && {
+        frame: sharesFrame() && {
           target: controls.target.clone().sub(asset.group.position).multiplyScalar(asset.span),
           span: asset.span,
           fov: camera.fov,

@@ -15,15 +15,19 @@ import search
 from server import card
 
 
-def positions(row):
-    """These builders put the fixed mesh first, with local float32 vertices."""
+def geometry(row):
     data = catalog.glb_path(row).read_bytes()
     size = struct.unpack_from("<I", data, 12)[0]
-    doc = json.loads(data[20:20 + size])
+    return json.loads(data[20:20 + size]), memoryview(data)[28 + size:]
+
+
+def positions(row):
+    """These builders put the fixed mesh first, with local float32 vertices."""
+    doc, data = geometry(row)
     index = doc["meshes"][0]["primitives"][0]["attributes"]["POSITION"]
     attr = doc["accessors"][index]
     view = doc["bufferViews"][attr["bufferView"]]
-    start = 28 + size + view.get("byteOffset", 0) + attr.get("byteOffset", 0)
+    start = view.get("byteOffset", 0) + attr.get("byteOffset", 0)
     stride = view.get("byteStride", 12)
     return (struct.unpack_from("<3f", data, start + i * stride) for i in range(attr["count"]))
 
@@ -70,6 +74,42 @@ class Nature(unittest.TestCase):
         expected = Counter(r["section"] for r in self.rows.values()
                            if r["category"] == "Nature" and "section" in r)
         self.assertEqual(json.loads(result), expected)
+
+    def test_alpine_pass_centres_the_matching_sky_on_the_camera(self):
+        recipe = self.rows["lb-alpine-pass"]
+        self.assertEqual(recipe["preview"], self.rows["lb-alpine-ranges"]["preview"])
+        self.assertEqual([s["id"] for s in recipe["states"]], ["spring", "summer", "autumn", "winter"])
+        for view in catalog.views(recipe):
+            sky, hills = view["parts"]
+            self.assertEqual(sky, dict(id="lb-alpine-sky", state=view["state"],
+                                       translation=recipe["preview"]["position"]))
+            self.assertEqual(hills, dict(id="lb-alpine-ranges", state=view["state"]))
+
+    def test_backdrops_change_colour_without_moving_the_skyline(self):
+        for key in ("lb-alpine-sky", "lb-alpine-ranges"):
+            original = None
+            textures = set()
+            for view in catalog.views(self.rows[key]):
+                doc, data = geometry(view)
+
+                def buffer(index):
+                    buf = doc["bufferViews"][index]
+                    offset = buf.get("byteOffset", 0)
+                    return data[offset:offset + buf["byteLength"]]
+
+                textures.add(tuple(buffer(image["bufferView"]) for image in doc["images"]))
+                layers = {}
+                for mesh in doc["meshes"]:
+                    prim, = mesh["primitives"]
+                    material = doc["materials"][prim["material"]]
+                    self.assertIn("KHR_materials_unlit", material["extensions"])
+                    # Each layer has its own packed vertex and index buffers.
+                    indices = (prim["attributes"]["POSITION"], prim["indices"])
+                    layers[mesh["name"]] = tuple(buffer(doc["accessors"][i]["bufferView"]) for i in indices)
+                if original is None:
+                    original = layers
+                self.assertEqual(layers, original, (key, view["state"]))
+            self.assertEqual(len(textures), 4, key)
 
     def test_flower_heads_change_on_fixed_stems(self):
         stems = set(positions(catalog.lookup(self.rows, "lb-meadow-spray", "bare")))

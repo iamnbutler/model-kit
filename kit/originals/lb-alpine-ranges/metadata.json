@@ -1,0 +1,78 @@
+{
+  "id": "lb-alpine-ranges",
+  "name": "Alpine mountain ranges",
+  "category": "Nature",
+  "section": "Backdrops",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/alpine.py",
+  "provenance": "Original geometry and colours generated procedurally for Model Kit.",
+  "description": "Four mountain ridges with snow in the spring gullies. Place the pivot at the foot of the nearest hill and look along −Z from about 70 m back. The four ridges and sparse timberline are separate meshes.",
+  "tags": [
+    "alpine",
+    "landscape",
+    "environment",
+    "panorama",
+    "background",
+    "backdrop",
+    "seasonal",
+    "four-seasons",
+    "spring",
+    "summer",
+    "autumn",
+    "fall",
+    "winter",
+    "distant",
+    "mountains",
+    "peaks",
+    "valley",
+    "ridge",
+    "ridges",
+    "snow",
+    "terrain",
+    "horizon",
+    "timberline",
+    "forest",
+    "low-poly"
+  ],
+  "preview": {
+    "position": [
+      0.0,
+      5.68,
+      69.9
+    ],
+    "target": [
+      0,
+      19.8,
+      -10.1
+    ],
+    "fov": 26
+  },
+  "defaultState": "spring",
+  "states": [
+    {
+      "id": "spring",
+      "name": "Spring",
+      "description": "Four mountain ridges with snow in the spring gullies. Place the pivot at the foot of the nearest hill and look along −Z from about 70 m back. The four ridges and sparse timberline are separate meshes."
+    },
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Blue foothills, bare rock and pockets of snow on the highest faces."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "A low amber sun picks out the scree above a rose-coloured valley."
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "Snow reaches the lowest saddle. The cliffs catch the last pink light."
+    }
+  ]
+}

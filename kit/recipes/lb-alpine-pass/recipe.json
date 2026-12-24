@@ -1,0 +1,134 @@
+{
+  "id": "lb-alpine-pass",
+  "name": "Alpine pass",
+  "category": "Nature",
+  "section": "Backdrops",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/alpine.py",
+  "provenance": "Original arrangement of CC0 Model Kit backdrops.",
+  "description": "Four ridges below a spring sky. Place the camera at (0, 5.68, 69.9) m, looking towards −Z. Keep the far clip beyond 288 m and turn off shadow casting on the sky.",
+  "tags": [
+    "alpine",
+    "landscape",
+    "environment",
+    "panorama",
+    "background",
+    "backdrop",
+    "seasonal",
+    "four-seasons",
+    "spring",
+    "summer",
+    "autumn",
+    "fall",
+    "winter",
+    "skybox",
+    "sky",
+    "clouds",
+    "mountains",
+    "scenery",
+    "snow",
+    "horizon",
+    "low-poly"
+  ],
+  "preview": {
+    "position": [
+      0.0,
+      5.68,
+      69.9
+    ],
+    "target": [
+      0,
+      19.8,
+      -10.1
+    ],
+    "fov": 26
+  },
+  "parts": [
+    {
+      "id": "lb-alpine-sky",
+      "state": "spring",
+      "translation": [
+        0.0,
+        5.68,
+        69.9
+      ]
+    },
+    {
+      "id": "lb-alpine-ranges",
+      "state": "spring"
+    }
+  ],
+  "defaultState": "spring",
+  "states": [
+    {
+      "id": "spring",
+      "name": "Spring",
+      "description": "Four ridges below a spring sky. Place the camera at (0, 5.68, 69.9) m, looking towards −Z. Keep the far clip beyond 288 m and turn off shadow casting on the sky."
+    },
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Summer clouds rise over the exposed rock faces.",
+      "parts": [
+        {
+          "id": "lb-alpine-sky",
+          "state": "summer",
+          "translation": [
+            0.0,
+            5.68,
+            69.9
+          ]
+        },
+        {
+          "id": "lb-alpine-ranges",
+          "state": "summer"
+        }
+      ]
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "The setting sun catches the highest peak above the valley mist.",
+      "parts": [
+        {
+          "id": "lb-alpine-sky",
+          "state": "autumn",
+          "translation": [
+            0.0,
+            5.68,
+            69.9
+          ]
+        },
+        {
+          "id": "lb-alpine-ranges",
+          "state": "autumn"
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "The snow line drops into the foothills beneath a violet sky.",
+      "parts": [
+        {
+          "id": "lb-alpine-sky",
+          "state": "winter",
+          "translation": [
+            0.0,
+            5.68,
+            69.9
+          ]
+        },
+        {
+          "id": "lb-alpine-ranges",
+          "state": "winter"
+        }
+      ]
+    }
+  ]
+}

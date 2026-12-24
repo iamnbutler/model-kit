@@ -1,0 +1,75 @@
+{
+  "id": "lb-alpine-sky",
+  "name": "Alpine sky",
+  "category": "Nature",
+  "section": "Backdrops",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/alpine.py",
+  "provenance": "Original geometry and colours generated procedurally for Model Kit.",
+  "description": "Pale spring blue with a bank of white cloud. Centre the 288 m radius sphere on the camera and look along −Z. The sky wraps all the way around. Disable shadow casting and set the far clip beyond 288 m.",
+  "tags": [
+    "alpine",
+    "landscape",
+    "environment",
+    "panorama",
+    "background",
+    "backdrop",
+    "seasonal",
+    "four-seasons",
+    "spring",
+    "summer",
+    "autumn",
+    "fall",
+    "winter",
+    "sky",
+    "skies",
+    "skybox",
+    "skydome",
+    "clouds",
+    "sunset",
+    "equirectangular",
+    "360",
+    "low-poly"
+  ],
+  "preview": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      27,
+      -100
+    ],
+    "fov": 32
+  },
+  "defaultState": "spring",
+  "states": [
+    {
+      "id": "spring",
+      "name": "Spring",
+      "description": "Pale spring blue with a bank of white cloud. Centre the 288 m radius sphere on the camera and look along −Z. The sky wraps all the way around. Disable shadow casting and set the far clip beyond 288 m."
+    },
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "High summer blue with billowing cumulus and fine wisps overhead."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Long, sunlit clouds at the end of an autumn afternoon."
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "A pink winter horizon below thin clouds and a violet sky."
+    }
+  ]
+}
