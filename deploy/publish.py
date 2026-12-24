@@ -15,6 +15,7 @@ from urllib.request import Request, urlopen
 SITE = "https://model-kit.nate.rip"
 ENDPOINT = SITE + "/_publish"
 BLOCK = 32 * 1024 * 1024
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def pack(root, previous, upload, available=None):
@@ -77,6 +78,66 @@ def request(url, token=None, method="GET", data=None):
         return response.read()
 
 
+def changes_since(base):
+    """Compare with what is live, even after a skipped push or a failed job."""
+    if not base:
+        return set()
+    if subprocess.run(["git", "cat-file", "-e", base], stderr=subprocess.DEVNULL).returncode:
+        subprocess.run(["git", "fetch", "--no-tags", "--depth=1", "--filter=blob:none", "origin", base], check=True)
+    paths = subprocess.check_output(["git", "diff", "--no-renames", "--name-only", "-z", base, "HEAD",
+                                    "--", "app", "bin", "kit"])
+    return {ROOT / name.decode() for name in paths.split(b"\0") if name}
+
+
+def measurements(old, changed):
+    """Reuse public geometry measurements only for identical GLBs and measuring code."""
+    if "/catalog.json" not in old or any(ROOT / "bin" / name in changed
+                                         for name in ("catalog.py", "bounds.py", "glb.py")):
+        return {}
+    data = request(SITE + "/catalog.json")
+    if hashlib.sha256(data).hexdigest() != old["/catalog.json"][0]:
+        return {}
+    fields = ("triangles", "sizeBytes", "animated", "dimensionsMeters", "boundsMeters")
+    return {item["url"].removeprefix("/kit/"): {k: item[k] for k in fields}
+            for row in json.loads(data) if row["kind"] == "model"
+            for item in row.get("states", [row]) if ROOT / item["url"].lstrip("/") not in changed}
+
+
+def build(root, previous, upload):
+    changed = changes_since(previous["sha"])
+    blocks = set(previous["blocks"])
+    old = {url: entry for url, entry in previous["files"].items() if blocks.issuperset(entry[3:])}
+    if previous["sha"] and not changed and len(old) == len(previous["files"]):
+        print(f"No gallery inputs changed. Reusing all {len(old):,} files without exporting.")
+        return old
+
+    # Actions starts with deploy/ only. Builders are never checked out or run.
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        subprocess.run(["git", "sparse-checkout", "add", "app", "bin", "kit"], check=True)
+    sys.path.insert(0, str(ROOT / "bin"))
+    import export_gallery
+
+    kept = {}
+    if any(ROOT / "kit" in path.parents for path in changed):
+        changed.add(ROOT / "kit")
+
+    def reuse(url, inputs):
+        if url not in old or not changed.isdisjoint(inputs):
+            return False
+        if url.startswith(("/packs/", "/choices/", "/downloads/")) and ROOT / "bin/downloads.py" in changed:
+            return False
+        kept[url] = old[url]
+        return True
+
+    cached = measurements(old, changed)
+    export_gallery.export(root, reuse=reuse, measurements=cached)
+    updated = pack(root, old, upload, blocks)
+    print(f"Reused {len(cached):,} GLB measurements and {len(kept):,} files. "
+          f"Packed {sum(p.startswith('/packs/') for p in updated):,} selection ZIPs. "
+          f"Kit ZIP {'updated' if '/downloads/model-kit.zip' in updated else 'reused'}.")
+    return {**kept, **updated}
+
+
 class Publisher:
     token = None
     refresh = 0
@@ -117,7 +178,7 @@ def main(root):
         raise ValueError("Checkout differs from push")
     publisher = Publisher()
     previous = json.loads(publisher.call("GET"))
-    files = pack(root, previous["files"], publisher.upload, previous["blocks"])
+    files = build(root, previous, publisher.upload)
     payload = json.dumps({"base": previous["sha"], "sha": sha, "files": files}, separators=(",", ":")).encode()
     if publisher.call("POST", data=payload) is None:
         print(f"Skipping {sha} because main has advanced")

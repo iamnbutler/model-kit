@@ -44,6 +44,16 @@ class GalleryPacking(unittest.TestCase):
 
 
 class GalleryActivation(unittest.TestCase):
+    @patch("deploy.publish.changes_since", return_value=set())
+    def test_non_gallery_push_needs_no_export_or_upload(self, changes):
+        files = {"/index.html": ["hash", 5, 0, "block"]}
+        prior = {"sha": "old", "files": files, "blocks": ["block"]}
+        with tempfile.TemporaryDirectory() as root:
+            output = Path(root) / "unused"
+            self.assertEqual(publish.build(output, prior, lambda *_: self.fail("uploaded")), files)
+            self.assertFalse(output.exists())
+            changes.assert_called_once_with("old")
+
     @patch.dict("os.environ", {"GITHUB_SHA": "a" * 40})
     @patch("deploy.publish.time.sleep")
     @patch("deploy.publish.request", side_effect=OSError)
@@ -61,5 +71,5 @@ class GalleryActivation(unittest.TestCase):
     @patch("deploy.publish.Publisher.call", side_effect=[b'{"sha":"old","files":{},"blocks":[]}', b'Published'])
     @patch("deploy.publish.subprocess.check_output", return_value="a" * 40)
     def test_success_requires_a_matching_public_version(self, head, send, check, sleep):
-        with tempfile.TemporaryDirectory() as site, self.assertRaises(RuntimeError):
-            publish.main(Path(site))
+        with patch.object(publish, "build", return_value={}), self.assertRaises(RuntimeError):
+            publish.main(Path("unused"))

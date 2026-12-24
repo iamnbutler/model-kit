@@ -215,7 +215,7 @@ def describe(row, rows, stats):
     return row
 
 
-def load(validate=False):
+def load(validate=False, *, measurements=None):
     # Only the expensive geometry measurements are cached. Always read the editable JSON.
     cache = ROOT / ".cache" / "measurements.json"
     saved, current = {}, {}
@@ -230,7 +230,9 @@ def load(validate=False):
         stamp = [info.st_mtime_ns, info.st_ctime_ns, info.st_size]
         key = path.relative_to(KIT).as_posix()
         old = saved.get(key)
-        values = old[1] if old and old[0] == stamp else measure(path)
+        values = measurements.get(key) if measurements else None
+        if values is None:
+            values = old[1] if old and old[0] == stamp else measure(path)
         current[key] = [stamp, values]
         return values
 

@@ -9,6 +9,9 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest.mock import patch
+
+from deploy import publish
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -99,3 +102,36 @@ class GalleryExport(unittest.TestCase):
         subprocess.run([*self.command, other], cwd=self.root, env=dict(os.environ, TZ="UTC+11"),
                        check=True, capture_output=True)
         self.assertEqual(before, files(other))
+
+    def test_incremental_downloads_follow_changed_components(self):
+        self.addCleanup(setattr, sys, "path", sys.path.copy())
+        sys.path.insert(0, str(ROOT / "bin"))
+        import catalog
+        import downloads
+        import server
+
+        objects = {}
+        old = publish.pack(self.site, {}, objects.__setitem__)
+        prior = {"sha": "old", "files": old, "blocks": list(objects)}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp).resolve()
+            for name in ("kit", "app", "bin"):
+                shutil.copytree(self.root / name, root / name)
+            change = root / "kit/originals/lb-lined-envelope/metadata.json"
+            change.write_text(json.dumps(dict(json.loads(change.read_bytes()), name="Name change")))
+            with patch.dict(os.environ, GITHUB_ACTIONS="false"), patch.object(publish, "ROOT", root), \
+                    patch.object(catalog, "ROOT", root), patch.object(catalog, "KIT", root / "kit"), \
+                    patch.object(server, "ROOT", root), \
+                    patch.object(publish, "changes_since", return_value={change}), \
+                    patch.object(publish, "request", return_value=(self.site / "catalog.json").read_bytes()), \
+                    patch.object(catalog, "measure", side_effect=AssertionError("remeasured unchanged GLB")), \
+                    patch.object(downloads, "pack", wraps=downloads.pack) as made:
+                latest = publish.build(root / "delta", prior, objects.__setitem__)
+            self.assertEqual({call.args[1]["id"] for call in made.call_args_list}, {"lb-lined-envelope", "lb-by-post"})
+            self.assertEqual(set(latest), set(old))
+            self.assertNotEqual(latest["/downloads/model-kit.zip"], old["/downloads/model-kit.zip"])
+            subprocess.run([*self.command, root / "full"], cwd=root, check=True, capture_output=True)
+            for name, entry in latest.items():
+                digest, size, offset, *keys = entry
+                actual = b"".join(objects[k] for k in keys)[offset:offset + size]
+                self.assertEqual(actual, (root / "full" / name[1:]).read_bytes(), name)

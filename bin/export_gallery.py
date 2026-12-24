@@ -32,7 +32,22 @@ def links(row):
     return urls
 
 
-def export(output):
+def pack_inputs(rows, view):
+    """A recipe ZIP includes each selected component and its credits."""
+    yield catalog.KIT / "LICENSE-CC0.txt"
+    yield catalog.sidecar(view)
+    if view["kind"] == "model":
+        yield catalog.glb_path(view)
+    else:
+        yield catalog.ROOT / "bin" / "assembly.py"
+    for part in view.get("parts", []):
+        child = catalog.lookup(rows, part["id"], part.get("state"))
+        yield catalog.sidecar(child)
+        yield catalog.glb_path(child)
+
+
+def export(output, *, reuse=None, measurements=None):
+    """Write a complete local site unless the publisher can reuse unchanged outputs."""
     output.mkdir(parents=True)
 
     def target(url):
@@ -44,18 +59,24 @@ def export(output):
         text = json.dumps(data, ensure_ascii=False, allow_nan=False, separators=(",", ":"))
         (output / name).write_text(text, encoding="utf-8")
 
-    rows = catalog.load(validate=True)
+    def copy(path, url):
+        if not reuse or not reuse(url, [path]):
+            shutil.copyfile(catalog.regular(path), target(url))
+
+    rows = catalog.load(validate=True, measurements=measurements)
     for name in APP_FILES:
-        shutil.copyfile(catalog.regular(catalog.ROOT / "app" / name), target(name))
+        copy(catalog.ROOT / "app" / name, "/" + name)
     for path in downloads.kit_files(rows):
-        shutil.copyfile(catalog.regular(path), target(path.relative_to(catalog.ROOT).as_posix()))
+        copy(path, "/" + path.relative_to(catalog.ROOT).as_posix())
     for row in rows.values():
         for view in catalog.views(row):
             urls = links(view)
-            if "state" in view:
+            if "state" in view and (not reuse or not reuse(urls["metadataUrl"], [catalog.sidecar(view)])):
                 target(urls["metadataUrl"]).write_bytes(downloads.metadata(view))
-            target(urls["packUrl"]).write_bytes(downloads.pack(rows, view))
-    downloads.whole_kit(rows, target("downloads/model-kit.zip"))
+            if not reuse or not reuse(urls["packUrl"], pack_inputs(rows, view)):
+                target(urls["packUrl"]).write_bytes(downloads.pack(rows, view))
+    if not reuse or not reuse("/downloads/model-kit.zip", [catalog.KIT]):
+        downloads.whole_kit(rows, target("downloads/model-kit.zip"))
     write_json("featured.json", server.featured(rows, links))
     write_json("catalog.json", [server.card(row, links) for row in rows.values()])
 
