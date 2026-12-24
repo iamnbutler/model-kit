@@ -401,7 +401,7 @@ def make(add):
             ),
             (
                 'boulder-run',
-                'Boulder rapids',
+                'Zigzag rapids',
                 2,
                 'Fast, broken water zigzags around a line of boulders.',
                 'drop whitewater rapids rocks',
