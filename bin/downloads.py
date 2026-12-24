@@ -64,6 +64,13 @@ def credit(row):
     return "\n".join(filter(None, lines))
 
 
+def write_entry(archive, name, data):
+    # Keep identical downloads byte-stable across builds and fresh checkouts.
+    entry = zipfile.ZipInfo(name)  # Fixed ZIP epoch instead of build time or file mtime.
+    entry.external_attr = 0o100644 << 16
+    archive.writestr(entry, data, compress_type=archive.compression, compresslevel=archive.compresslevel)
+
+
 def pack(rows, row):
     parts = {}
     for part in row.get("parts", []):
@@ -75,29 +82,30 @@ def pack(rows, row):
     records = [row, *parts.values()]
     out = io.BytesIO()
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=5) as archive:
-        archive.writestr(sidecar(row).name, metadata(row))
-        archive.writestr("model.glb", payload(rows, row))
+        write_entry(archive, sidecar(row).name, metadata(row))
+        write_entry(archive, "model.glb", payload(rows, row))
         for prefix, child in parts.items():
-            archive.writestr(prefix + "model.glb", payload(rows, child))
-            archive.writestr(prefix + "metadata.json", metadata(child))
-        archive.writestr("CREDITS.txt", "\n\n".join(map(credit, records)) + "\n")
+            write_entry(archive, prefix + "model.glb", payload(rows, child))
+            write_entry(archive, prefix + "metadata.json", metadata(child))
+        write_entry(archive, "CREDITS.txt", "\n\n".join(map(credit, records)) + "\n")
         if any(r.get("license") == "CC0-1.0" for r in records):
-            archive.write(regular(catalog.KIT / "LICENSE-CC0.txt"), "LICENSE-CC0.txt")
+            write_entry(archive, "LICENSE-CC0.txt", regular(catalog.KIT / "LICENSE-CC0.txt").read_bytes())
     return out.getvalue()
 
 
-def whole_kit(rows, output):
+def kit_files(rows):
     """Include only catalog files. No generated assemblies or intermediate folders."""
-    def files():
-        yield catalog.KIT / "README.md"
-        yield catalog.KIT / "LICENSE-CC0.txt"
-        for row in rows.values():
-            yield sidecar(row)
-            for view in catalog.views(row):
-                if row["kind"] == "model":
-                    yield glb_path(view)
-                yield preview_path(view)
+    yield catalog.KIT / "README.md"
+    yield catalog.KIT / "LICENSE-CC0.txt"
+    for row in rows.values():
+        yield sidecar(row)
+        for view in catalog.views(row):
+            if row["kind"] == "model":
+                yield glb_path(view)
+            yield preview_path(view)
 
+
+def whole_kit(rows, output):
     with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED, compresslevel=1) as archive:
-        for path in files():
-            archive.write(regular(path), path.relative_to(catalog.ROOT).as_posix())
+        for path in kit_files(rows):
+            write_entry(archive, path.relative_to(catalog.ROOT).as_posix(), regular(path).read_bytes())

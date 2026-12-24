@@ -37,13 +37,19 @@ def links(row):
                 packUrl="/api/pack/" + row["id"] + ".zip" + suffix)
 
 
-def card(row):
-    result = dict(row, **links(row), aliases=search.aliases(row), featured=search.RANK.get(row["id"], 1000))
+def card(row, make_links=links):
+    result = dict(row, **make_links(row), aliases=search.aliases(row), featured=search.RANK.get(row["id"], 1000))
     if row["id"] in search.CATEGORY_RANK:
         result["categoryRank"] = search.CATEGORY_RANK[row["id"]]
     if "states" in row:
-        result["states"] = [dict(s, **links(v)) for s, v in zip(row["states"], catalog.views(row))]
+        result["states"] = [dict(s, **make_links(v)) for s, v in zip(row["states"], catalog.views(row))]
     return result
+
+
+def featured(rows, make_links=links):
+    picks = [rows[key] for key in search.FEATURED if key in rows and rows[key]["kind"] == "model"]
+    return {"rows": [card(row, make_links) for row in picks[:32]],
+            "total": sum(r["kind"] == "model" for r in rows.values())}
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -97,8 +103,7 @@ class Handler(BaseHTTPRequestHandler):
         state = states[0] if states else None
         rows = self.server.rows
         if path == "/featured.json":
-            featured = [card(rows[key]) for key in search.FEATURED if key in rows and rows[key]["kind"] == "model"]
-            return self.json({"rows": featured[:32], "total": sum(r["kind"] == "model" for r in rows.values())})
+            return self.json(featured(rows))
         if path in ("/catalog.json", "/api/search"):
             rows = self.server.rows = catalog.load()
             if path == "/catalog.json":
