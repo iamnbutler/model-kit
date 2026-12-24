@@ -1,0 +1,31 @@
+{
+  "id": "mb-mine-track",
+  "name": "Four-sleeper mine track",
+  "category": "Transport",
+  "tags": [
+    "mining",
+    "railway",
+    "track",
+    "narrow-gauge",
+    "oak",
+    "modular"
+  ],
+  "license": "CC0-1.0",
+  "provenance": "A straight section of the original procedural rails, sleepers, plates and bolts with vertex colours.",
+  "description": "Twin rails with bright steel edges on four oak sleepers. Fits the enamel minecart.",
+  "placement": {
+    "Origin": "Midpoint at the top of the running strips. Rail centres at X ±370 mm.",
+    "Gauge": "649 mm between the inner faces of the rail heads.",
+    "Repeat": "2.062 m along Z with 515.5 mm sleeper spacing."
+  },
+  "preview": {
+    "azimuth": 58,
+    "elevation": 39
+  },
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mb-minecart",
+  "name": "Enamel minecart",
+  "category": "Transport",
+  "tags": [
+    "mining",
+    "minecart",
+    "ore",
+    "narrow-gauge",
+    "railway",
+    "brass"
+  ],
+  "license": "CC0-1.0",
+  "provenance": "Original procedural tub, running gear and faceted ore with flat faces and vertex colours.",
+  "description": "A riveted teal tub with brass straps and four flanged wheels. Fits the four-sleeper mine track.",
+  "placement": {
+    "Origin": "Midpoint between the axles at rail height. Travel along +Z.",
+    "Axles": "Rotate about local X at Y 205 mm and Z ±460 mm. The inner flanges extend 29 mm below the treads."
+  },
+  "preview": {
+    "azimuth": 53,
+    "elevation": 24
+  },
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "Open tub with a recessed floor."
+    },
+    {
+      "id": "loaded",
+      "name": "Loaded",
+      "description": "Stone, iron and a blue crystal heaped above the rim."
+    }
+  ],
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

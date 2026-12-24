@@ -1,0 +1,31 @@
+{
+  "id": "mb-wired-mine-light",
+  "name": "Wired mine light",
+  "category": "Lighting",
+  "tags": [
+    "mining",
+    "electric",
+    "pendant",
+    "enamel",
+    "cage",
+    "cable",
+    "emissive"
+  ],
+  "license": "CC0-1.0",
+  "provenance": "Original procedural frame and cable with vertex colours. The reflector and globe use the original lamp colours as emission.",
+  "description": "A brass stem suspends a teal shade and a warm globe behind six iron guards. No point light.",
+  "placement": {
+    "Origin": "Top centre of the ceiling mount. Hangs 1.3015 m below the pivot.",
+    "Cable": "Repeat every 3.11 m along Z to join the drooping leads. The feed cable is a separate mesh."
+  },
+  "preview": {
+    "azimuth": 39,
+    "elevation": -8
+  },
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}
