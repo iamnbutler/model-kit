@@ -1,0 +1,35 @@
+name: Publish gallery
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: model-kit-gallery
+  queue: max
+
+jobs:
+  publish:
+    if: github.repository_id == '1510466233'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check whether the push is still current
+        id: branch
+        run: |
+          ref=$(git ls-remote --exit-code origin refs/heads/main)
+          echo "head=${ref%%[[:space:]]*}" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.branch.outputs.head == github.sha
+        with:
+          python-version: '3.12'
+      - name: Build and publish
+        if: steps.branch.outputs.head == github.sha
+        run: |
+          python3 bin/export_gallery.py "$RUNNER_TEMP/gallery"
+          python3 deploy/publish.py "$RUNNER_TEMP/gallery"
