@@ -1,0 +1,33 @@
+{
+  "id": "mb-iron-deposit",
+  "name": "Breakable iron deposit",
+  "category": "Terrain",
+  "tags": [
+    "mining",
+    "rock",
+    "ore",
+    "iron",
+    "hematite",
+    "breakable"
+  ],
+  "description": "A rust-red seam runs across the split stone. Both shapes share a foot pivot with the worked face toward +Z.",
+  "defaultState": "intact",
+  "states": [
+    {
+      "id": "intact",
+      "name": "Intact",
+      "description": "Seven standing sections across two courses."
+    },
+    {
+      "id": "chipped",
+      "name": "Chipped",
+      "description": "Two front sections mined away to expose the rear vein."
+    }
+  ],
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team",
+  "license": "CC0-1.0",
+  "kind": "model",
+  "scale": "Metres, Y up.",
+  "origin": "original"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "mb-pickaxe",
+  "name": "Valley pickaxe",
+  "category": "Tools",
+  "tags": [
+    "mining",
+    "pickaxe",
+    "iron",
+    "ash",
+    "leather",
+    "brass"
+  ],
+  "description": "An ash haft wrapped in hide, with a forged point and a flared adze. Pivot at the grip, point toward −X.",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team",
+  "license": "CC0-1.0",
+  "kind": "model",
+  "scale": "Metres, Y up.",
+  "origin": "original"
+}
