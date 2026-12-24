@@ -1,0 +1,66 @@
+{
+  "id": "lb-turning-sign",
+  "name": "Double-sided shop sign",
+  "category": "Objects",
+  "tags": [
+    "retail",
+    "store",
+    "opening",
+    "sign",
+    "enamel",
+    "plaque",
+    "green",
+    "closed",
+    "open",
+    "brass",
+    "board",
+    "shutter",
+    "spindle",
+    "flip",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/turnboard.py#sheet",
+  "description": "An enamel sign on two pivots. Rotate halfway around X to change the lettering. The anchor is the middle of the shaft. Front faces +Z.",
+  "preview": {
+    "azimuth": -14,
+    "elevation": 9
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Hand-drawn lettering on a single material. Rotates about the horizontal spindle through the centre.",
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "An enamel sign on two pivots. Rotate halfway around X to change the lettering. The anchor is the middle of the shaft. Front faces +Z.",
+      "lods": [
+        "small-open"
+      ]
+    },
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "The red face held to the street.",
+      "lods": [
+        "small-closed"
+      ]
+    },
+    {
+      "id": "small-open",
+      "name": "Distant open",
+      "description": "Reduced open version."
+    },
+    {
+      "id": "small-closed",
+      "name": "Distant closed",
+      "description": "Reduced closed version."
+    }
+  ]
+}

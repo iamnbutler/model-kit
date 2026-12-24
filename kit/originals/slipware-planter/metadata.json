@@ -1,0 +1,34 @@
+{
+  "id": "slipware-planter",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Ribbed slipware planter",
+  "category": "Garden",
+  "description": "An empty footed terracotta bowl with fine ribs and a navy leaf border. About 30 cm across, ready for planting.",
+  "credit": "Astral workshop",
+  "createdFor": "Astral",
+  "summary": "Original ceramic profile and seeded slip pattern.",
+  "tags": [
+    "ribbed",
+    "slipware",
+    "planter",
+    "terracotta",
+    "clay",
+    "pot",
+    "ceramic",
+    "pottery",
+    "flowerpot",
+    "bowl",
+    "frieze",
+    "leaves",
+    "empty"
+  ],
+  "source": "Astral",
+  "provenance": "Used the smaller fired-clay profile and the original canvas-drawn frieze. Kept the solid clay colours from the original workshop and discarded image-based finishes. Reduced radial tessellation, seated the rib ends and omitted soil, stones and plants. Centimetres converted to metres.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 29
+  },
+  "license": "CC0-1.0"
+}

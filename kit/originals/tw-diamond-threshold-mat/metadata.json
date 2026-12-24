@@ -1,0 +1,29 @@
+{
+  "id": "tw-diamond-threshold-mat",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Diamond threshold mat",
+  "category": "Textiles",
+  "tags": [
+    "diamond",
+    "threshold",
+    "mat",
+    "rug",
+    "entrance",
+    "door",
+    "geometric",
+    "stylized"
+  ],
+  "description": "A narrow mat inlaid with a row of diamonds.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 55
+  },
+  "license": "CC0-1.0"
+}

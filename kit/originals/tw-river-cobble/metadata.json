@@ -1,0 +1,29 @@
+{
+  "id": "tw-river-cobble",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "River cobble",
+  "category": "Nature",
+  "tags": [
+    "river",
+    "cobble",
+    "boulder",
+    "stone",
+    "rock",
+    "smooth",
+    "bank",
+    "stylized"
+  ],
+  "description": "A low faceted river stone.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 32
+  },
+  "license": "CC0-1.0"
+}

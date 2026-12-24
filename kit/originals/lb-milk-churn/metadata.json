@@ -1,0 +1,58 @@
+{
+  "id": "lb-milk-churn",
+  "name": "Two-handled milk churn",
+  "category": "Containers",
+  "tags": [
+    "metal",
+    "galvanised",
+    "dairy",
+    "can",
+    "lid",
+    "farm",
+    "milk",
+    "churn",
+    "tin",
+    "steel",
+    "delivery",
+    "loading",
+    "freight",
+    "transport",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dairy.py#can",
+  "description": "A tinned can with a rolled foot, shoulder handles and a fitted stopper. The base is 368 mm across. Place the loose lid at 0.557 m in the open state.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 19
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A brushed galvanised finish with wear around the foot and a brighter rolled rim.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A tinned can with a rolled foot, shoulder handles and a fitted stopper. The base is 368 mm across. Place the loose lid at 0.557 m in the open state.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Empty",
+      "description": "The full inner wall and recessed bottom are visible through a 226 mm mouth."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A closed can for van loads and station platforms."
+    }
+  ]
+}

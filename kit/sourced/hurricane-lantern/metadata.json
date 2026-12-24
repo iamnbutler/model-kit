@@ -1,0 +1,40 @@
+{
+  "id": "hurricane-lantern",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Brass hurricane lantern",
+  "category": "Lighting",
+  "description": "A weathered oil lantern with a raised wire handle, pierced vents and a flame behind the glass.",
+  "tags": [
+    "brass",
+    "hurricane",
+    "lantern",
+    "lamp",
+    "light",
+    "oil",
+    "glass",
+    "wick",
+    "flame",
+    "nautical",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Lantern 01 by Rajil Jose Macatangay, Vintage Oil Lamp by Monsta3D.",
+  "provenance": "Poly Haven inputs are CC0 1.0. Adapted lantern mesh and materials from Lantern 01 with flame maps from Vintage Oil Lamp.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "references": [
+    "https://polyhaven.com/a/Lantern_01",
+    "https://polyhaven.com/a/vintage_oil_lamp"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "model",
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Adapted model and textures."
+}

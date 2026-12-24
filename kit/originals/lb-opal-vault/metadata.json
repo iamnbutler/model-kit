@@ -1,0 +1,58 @@
+{
+  "id": "lb-opal-vault",
+  "name": "Opal vault",
+  "category": "Architecture",
+  "tags": [
+    "roof",
+    "glass",
+    "iron",
+    "arcade",
+    "greenhouse",
+    "glasshouse",
+    "vault",
+    "atrium",
+    "barrel",
+    "arch",
+    "distance",
+    "skyline",
+    "building",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/opalarcade.py#build",
+  "description": "A closed four-bay glass roof for exterior views. Span 8.784 m between 244 mm walls. The pivot is at the inner face of the first end wall. The ridge runs along positive Z.",
+  "preview": {
+    "azimuth": 23.0,
+    "elevation": 18.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One colour map and one material. Five raised ribs and the same bearing points as the winter arcade.",
+  "defaultState": "street",
+  "states": [
+    {
+      "id": "street",
+      "name": "Street",
+      "description": "A closed four-bay glass roof for exterior views. Span 8.784 m between 244 mm walls. The pivot is at the inner face of the first end wall. The ridge runs along positive Z.",
+      "lods": [
+        "distant",
+        "horizon"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Five dark bars across the two banks of glass. Smooth outer surface."
+    },
+    {
+      "id": "horizon",
+      "name": "Horizon",
+      "description": "An eight-sided arch and a small colour chart."
+    }
+  ]
+}

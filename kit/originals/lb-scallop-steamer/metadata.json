@@ -1,0 +1,58 @@
+{
+  "id": "lb-scallop-steamer",
+  "name": "Low cane steamer chair",
+  "category": "Furniture",
+  "tags": [
+    "steamer",
+    "chair",
+    "wicker",
+    "recliner",
+    "rattan",
+    "low",
+    "cane",
+    "chaise",
+    "compact",
+    "veranda",
+    "lounge",
+    "seat",
+    "scroll",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/steamer.py#recliner",
+  "description": "A low woven recliner with four turned feet, a bowed deck and a pair of large rolled arms. The short end curves down under the calves. Floor pivot below the two arms with the foot end along +X.",
+  "preview": {
+    "azimuth": 33.0,
+    "elevation": 18.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Single primitive. Woven split cane, bound joints and polished rods occupy three lanes of one finish. The two nearer meshes retain the open weave.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Hand turned",
+      "description": "A low woven recliner with four turned feet, a bowed deck and a pair of large rolled arms. The short end curves down under the calves. Floor pivot below the two arms with the foot end along +X.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Reduced collars and weave with the rounded profile."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Opaque weave and simple supports."
+    }
+  ]
+}

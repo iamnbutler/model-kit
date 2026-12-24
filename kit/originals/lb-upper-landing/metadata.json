@@ -1,0 +1,56 @@
+{
+  "id": "lb-upper-landing",
+  "name": "Two steps above a terrace",
+  "category": "Architecture",
+  "tags": [
+    "limestone",
+    "street",
+    "town",
+    "stone",
+    "ashlar",
+    "modular",
+    "entrance",
+    "steps",
+    "landing",
+    "stoop",
+    "stair",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/highcourse.py#upper",
+  "description": "Add behind a three-step stoop or meet a high pavement. The front meets a terrace 474 mm up, the rear meets a floor at 790 mm. Ground pivot at the rear. The next three steps start 964 mm towards +Z.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 23
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One opaque material. Fine sediment, bedding, flints and shell traces share the limestone finish of the lower steps.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Add behind a three-step stoop or meet a high pavement. The front meets a terrace 474 mm up, the rear meets a floor at 790 mm. Ground pivot at the rear. The next three steps start 964 mm towards +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Smaller stone maps and simplified joints."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Plain stone. Retains the height, width and landing surfaces."
+    }
+  ]
+}

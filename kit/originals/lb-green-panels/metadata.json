@@ -1,0 +1,88 @@
+{
+  "id": "lb-green-panels",
+  "name": "Green four-panel door",
+  "category": "Architecture",
+  "tags": [
+    "door",
+    "kitchen",
+    "interior",
+    "cottage",
+    "four",
+    "panel",
+    "opening",
+    "brass",
+    "lever",
+    "moving",
+    "hinge",
+    "animated",
+    "passage",
+    "casing",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/landingdoor.py#joinery",
+  "description": "A 244 mm lining, cream cornice and rebated green door. The hinge is on the left. Both brass levers turn and the door opens towards +Z. Origin in the middle of the opening.",
+  "preview": {
+    "azimuth": 35,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Fits a 1,088 × 2,226 mm opening. In local metres the hinge is (−0.494, 0, 0.157). The closed leaf has 11 mm floor clearance.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A 244 mm lining, cream cornice and rebated green door. The hinge is on the left. Both brass levers turn and the door opens towards +Z. Origin in the middle of the opening.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Leaf opened through 96 degrees.",
+      "lods": [
+        "room-open",
+        "distant-open"
+      ]
+    },
+    {
+      "id": "swing",
+      "name": "Turn and open",
+      "description": "A 5.2 second loop. Press the latch, push and let the latch return."
+    },
+    {
+      "id": "clear",
+      "name": "Cased opening",
+      "description": "Just the sleeve, jambs and caps. No leaf or stops."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Painted panels without beads."
+    },
+    {
+      "id": "room-open",
+      "name": "Room open",
+      "description": "Plain panels open."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simple leaf."
+    },
+    {
+      "id": "distant-open",
+      "name": "Distant open",
+      "description": "Simple leaf open."
+    }
+  ]
+}

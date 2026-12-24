@@ -1,0 +1,27 @@
+{
+  "id": "torn-kraft",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Torn kraft wrapper",
+  "category": "Stationery",
+  "description": "Opened parcel paper with a torn lip, two crushed folds and a return surface that follows the bends.",
+  "tags": [
+    "torn",
+    "kraft",
+    "wrapper",
+    "paper",
+    "packaging",
+    "parcel",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 24
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

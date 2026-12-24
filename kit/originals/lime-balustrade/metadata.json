@@ -1,0 +1,31 @@
+{
+  "id": "lime-balustrade",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Lime-washed balustrade",
+  "category": "Architecture",
+  "description": "Lime-washed rail and detachable piers. Repeat at 1.4 m intervals on X, omitting one pier at each joint.",
+  "tags": [
+    "lime",
+    "washed",
+    "balustrade",
+    "garden",
+    "architecture",
+    "balcony",
+    "railing",
+    "pier",
+    "stone",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "provenance": "Original geometry with new solid finishes. Generated maps were removed.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

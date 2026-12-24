@@ -1,0 +1,79 @@
+{
+  "id": "lb-enamel-alarm",
+  "name": "Seven thirteen",
+  "category": "Objects",
+  "tags": [
+    "alarm",
+    "clock",
+    "wind",
+    "up",
+    "mechanical",
+    "brass",
+    "bell",
+    "key",
+    "bedside",
+    "bedroom",
+    "enamel",
+    "time",
+    "seconds",
+    "hand",
+    "dial",
+    "clockwork",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/wakebell.py#enamel",
+  "description": "A sea-green alarm clock with two brass bells, a small seconds dial and two open winding keys. The case leans back on three feet. Place the origin on a shelf facing +Z.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One opaque draw at rest. The seconds hand ticks for one minute. The ringing versions use a one-second loop at either distance. Each moving part turns on its spindle.",
+  "defaultState": "still",
+  "states": [
+    {
+      "id": "still",
+      "name": "On the nightstand",
+      "description": "A sea-green alarm clock with two brass bells, a small seconds dial and two open winding keys. The case leans back on three feet. Place the origin on a shelf facing +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "running",
+      "name": "Small seconds",
+      "description": "Sixty ticks. Hour, Minute and Seconds have individual pivots. The two long hands stay at 7.13. Post-rotate either about local Z to change the time."
+    },
+    {
+      "id": "ringing",
+      "name": "Time to get up",
+      "description": "The hammer strikes the two bells in turn. One second, twenty strikes, one moving child.",
+      "lods": [
+        "room-ringing"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Across the room",
+      "description": "Smaller dial print with the red seconds hand included and folded keys. Use on a shelf in a larger room."
+    },
+    {
+      "id": "room-ringing",
+      "name": "From the landing",
+      "description": "Same bell motion, fewer cuts in the metalwork and a smaller face."
+    },
+    {
+      "id": "distant",
+      "name": "Through the door",
+      "description": "Printed hands and a simple painted outline on the stepped case. Keep the same placement."
+    }
+  ]
+}

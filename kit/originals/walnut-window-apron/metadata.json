@@ -1,0 +1,38 @@
+{
+  "id": "walnut-window-apron",
+  "kind": "model",
+  "category": "Architecture",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Adapted from the CC0 1.0 Model Kit originals by Thimblewick (coast-walnut-bay). All new work is original CC0 1.0. No external art or animation inputs.",
+  "notes": "Parent coast-walnut-bay. Kept the six lower fields and their inner mouldings. Removed the full wall, reveal and upper trim and compressed the fields vertically for the low sill. A surface trim with a separate backing wall. Use it on the low opposite side of a compartment. The original walnut bay already includes its own panelling.",
+  "name": "Low walnut window apron",
+  "description": "A shallow walnut apron with a line of six framed fields and fine gold mouldings for a low sill or an open partition.",
+  "preview": {
+    "azimuth": -17,
+    "elevation": 16
+  },
+  "tags": [
+    "walnut",
+    "railway",
+    "train",
+    "apron",
+    "moulding",
+    "panels",
+    "cutaway",
+    "sill",
+    "dado",
+    "panelling"
+  ],
+  "placement": {
+    "Origin": "At floor level on the mounting wall",
+    "Facing": "Positive Z faces into the room",
+    "Width": "2642 mm",
+    "Height": "Top edge near 684 mm above the floor"
+  }
+}

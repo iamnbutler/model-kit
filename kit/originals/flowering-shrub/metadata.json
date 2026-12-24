@@ -1,0 +1,31 @@
+{
+  "id": "flowering-shrub",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Flowering shrub",
+  "category": "Garden",
+  "tags": [
+    "flowering",
+    "shrub",
+    "plant",
+    "bush",
+    "hedge",
+    "flowers",
+    "coral",
+    "low-poly",
+    "stylized"
+  ],
+  "description": "Flowering shrub with a bottom-centre pivot. 87.1 × 56.4 × 70.1 cm (width, height, depth).",
+  "source": "Isometric world studies",
+  "credit": "Original miniature studies, gemini-4-neon",
+  "provenance": "Procedural geometry and colours. Static pose, with scene animation and light effects removed.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Isometric world studies",
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "Gemini 4 Neon"
+}

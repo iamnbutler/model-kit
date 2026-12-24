@@ -1,0 +1,60 @@
+{
+  "id": "lb-cobalt-pot",
+  "name": "Cobalt pigment jar",
+  "category": "Materials",
+  "tags": [
+    "pigment",
+    "cobalt",
+    "oxide",
+    "label",
+    "paint",
+    "royal",
+    "blue",
+    "oil",
+    "ink",
+    "powder",
+    "medium",
+    "jar",
+    "ceramic",
+    "wash",
+    "pottery",
+    "glazing",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pigment.py#pot",
+  "description": "Cobalt blue in a small stoneware pot. A hand-lettered paper ticket and fitted cork. The label faces +Z. Origin under the circular foot.",
+  "preview": {
+    "azimuth": 8,
+    "elevation": 29
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One page for the stoneware, paper, cork and pigment. A roughness map leaves the label matte.",
+  "defaultState": "sealed",
+  "states": [
+    {
+      "id": "sealed",
+      "name": "Stoppered",
+      "description": "Cobalt blue in a small stoneware pot. A hand-lettered paper ticket and fitted cork. The label faces +Z. Origin under the circular foot.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "A small hollow in the paste. Use the separate cork beside the jar."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "No textures. Closed for distant shelves."
+    }
+  ]
+}

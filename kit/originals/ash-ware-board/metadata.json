@@ -1,0 +1,40 @@
+{
+  "id": "ash-ware-board",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 24
+  },
+  "name": "Footed ash ware board",
+  "category": "Furniture",
+  "tags": [
+    "board",
+    "ware",
+    "stand",
+    "drying",
+    "pots",
+    "pottery",
+    "ceramic",
+    "ash",
+    "feet",
+    "wood",
+    "shop",
+    "plinth",
+    "display"
+  ],
+  "description": "A footed drying stand with a flat surface, eased edge, four side pins and fine ash grain.",
+  "placement": {
+    "Origin": "Back lower edge, centred across X",
+    "Top": "840 × 396 mm at 96 mm high",
+    "Projection": "Extends into positive Z"
+  },
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "provenance": "Based on the CC0 1.0 Model Kit original lb-ware-step:near by Thimblewick workshop. New geometry, surface and any motion changes are original CC0 1.0 work. No external art inputs.",
+  "notes": "Parent lb-ware-step:near. Remapped the grain at lower contrast, eased the forward arris and preserved the feet and flat loading planes of lb-ware-step. The separate lb-ware-board is 25 mm high."
+}

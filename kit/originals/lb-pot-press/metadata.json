@@ -1,0 +1,65 @@
+{
+  "id": "lb-pot-press",
+  "name": "Potter’s cupboard",
+  "category": "Furniture",
+  "tags": [
+    "dresser",
+    "cabinet",
+    "shelves",
+    "shelf",
+    "display",
+    "cupboard",
+    "pottery",
+    "shop",
+    "kitchen",
+    "dark",
+    "wood",
+    "fitted",
+    "doors",
+    "hinge",
+    "press",
+    "sideboard",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/press.py#dresser",
+  "description": "A working cupboard under five levels of open storage. Ground centre against the back wall. Counter at 765 mm. Shelf tops every 246 mm above it. Inner width 1.08 m.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 17
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One draw when still. Two moving doors share the same grain sheet. Stiles, peg ends, raised fields and brass pulls.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A working cupboard under five levels of open storage. Ground centre against the back wall. Counter at 765 mm. Shelf tops every 246 mm above it. Inner width 1.08 m.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Both doors open 102 degrees. Inner shelves at 146 and 435 mm."
+    },
+    {
+      "id": "hinged",
+      "name": "Swinging doors",
+      "description": "Doors open and return in sequence, 3.42 s."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Open bays, solid plinth and flat wood colours."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "lb-far-parlour",
+  "name": "Distant ground storey",
+  "category": "Architecture",
+  "tags": [
+    "terrace",
+    "house",
+    "distant",
+    "wall",
+    "shop",
+    "opening",
+    "street",
+    "right",
+    "passage",
+    "bay",
+    "mid",
+    "middle",
+    "outside",
+    "facade",
+    "store",
+    "ground",
+    "floor",
+    "shell",
+    "lod",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/rowwalls.py#shell",
+  "description": "A distant shell for mid-terrace houses or an end unit with a right-hand lane. Keep the same doors, shopfronts and placement as the full ground floor.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 16
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "middle",
+  "states": [
+    {
+      "id": "middle",
+      "name": "Mid terrace",
+      "description": "A distant shell for mid-terrace houses or an end unit with a right-hand lane. Keep the same doors, shopfronts and placement as the full ground floor."
+    },
+    {
+      "id": "right",
+      "name": "Right return",
+      "description": "Two 2 m openings face +X."
+    },
+    {
+      "id": "brick",
+      "name": "Brick",
+      "description": "Red brick party and yard walls."
+    }
+  ]
+}

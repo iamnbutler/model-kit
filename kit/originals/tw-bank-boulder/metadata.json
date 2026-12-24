@@ -1,0 +1,29 @@
+{
+  "id": "tw-bank-boulder",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Bank boulder",
+  "category": "Nature",
+  "tags": [
+    "bank",
+    "boulder",
+    "rock",
+    "river",
+    "stone",
+    "stylized",
+    "river-rocks"
+  ],
+  "family": "river-rocks",
+  "description": "A faceted rock with a painted surface fitted to its individual faces.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 27
+  },
+  "license": "CC0-1.0"
+}

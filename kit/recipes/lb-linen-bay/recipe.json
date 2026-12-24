@@ -1,0 +1,260 @@
+{
+  "id": "lb-linen-bay",
+  "name": "Spare hangers",
+  "category": "Furniture",
+  "tags": [
+    "wardrobe",
+    "armoire",
+    "hangers",
+    "clothes",
+    "rail",
+    "linen",
+    "low-poly",
+    "hanger",
+    "dress",
+    "cupboard",
+    "opening"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/coathook.py#linen-bay",
+  "description": "Three hangers in the tall bay with room for a dress. The pivot is on the floor against the wall.",
+  "preview": {
+    "azimuth": 13,
+    "elevation": 13
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-tulip-press",
+      "state": "open"
+    },
+    {
+      "id": "lb-beech-hanger",
+      "translation": [
+        -0.607,
+        1.777,
+        0.283
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-beech-hanger",
+      "translation": [
+        -0.555,
+        1.777,
+        0.283
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-beech-hanger",
+      "translation": [
+        -0.083,
+        1.777,
+        0.283
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    }
+  ],
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Three hangers in the tall bay with room for a dress. The pivot is on the floor against the wall.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Open, room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-tulip-press",
+          "state": "room-open"
+        },
+        {
+          "id": "lb-beech-hanger",
+          "state": "room",
+          "translation": [
+            -0.607,
+            1.777,
+            0.283
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-beech-hanger",
+          "state": "room",
+          "translation": [
+            -0.555,
+            1.777,
+            0.283
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-beech-hanger",
+          "state": "room",
+          "translation": [
+            -0.083,
+            1.777,
+            0.283
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        }
+      ]
+    },
+    {
+      "id": "swing",
+      "name": "Swinging",
+      "description": "Spare hangers in motion.",
+      "parts": [
+        {
+          "id": "lb-tulip-press",
+          "state": "turn"
+        },
+        {
+          "id": "lb-beech-hanger",
+          "translation": [
+            -0.607,
+            1.777,
+            0.283
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-beech-hanger",
+          "translation": [
+            -0.555,
+            1.777,
+            0.283
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-beech-hanger",
+          "translation": [
+            -0.083,
+            1.777,
+            0.283
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        }
+      ],
+      "lods": [
+        "swing-room"
+      ]
+    },
+    {
+      "id": "swing-room",
+      "name": "Swinging, room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-tulip-press",
+          "state": "room-turn"
+        },
+        {
+          "id": "lb-beech-hanger",
+          "state": "room",
+          "translation": [
+            -0.607,
+            1.777,
+            0.283
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-beech-hanger",
+          "state": "room",
+          "translation": [
+            -0.555,
+            1.777,
+            0.283
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-beech-hanger",
+          "state": "room",
+          "translation": [
+            -0.083,
+            1.777,
+            0.283
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        }
+      ]
+    }
+  ]
+}

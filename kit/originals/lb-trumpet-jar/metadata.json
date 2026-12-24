@@ -1,0 +1,61 @@
+{
+  "id": "lb-trumpet-jar",
+  "name": "Flared flower jar",
+  "category": "Containers",
+  "tags": [
+    "trumpet",
+    "vase",
+    "urn",
+    "flower",
+    "splay",
+    "olive",
+    "broad",
+    "stoneware",
+    "ceramic",
+    "clay",
+    "pottery",
+    "thrown",
+    "salt",
+    "glaze",
+    "craft",
+    "shop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/saltglaze.py#L136",
+  "description": "Wide shouldered, with a splayed, bell-like throat and a thick lip. Salt falls in pale freckles over olive slip. 232 mm tall. Origin centred on the foot.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 23
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One continuous shell. Original shared salt-glaze tile with relief, crackle and roughness. No baked highlights.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "Wide shouldered, with a splayed, bell-like throat and a thick lip. Salt falls in pale freckles over olive slip. 232 mm tall. Origin centred on the foot.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "Open profile and reduced fleck pattern."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Small silhouette and simple colour for a room. Use the full profile to fill the jar."
+    }
+  ]
+}

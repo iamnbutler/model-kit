@@ -1,0 +1,79 @@
+{
+  "id": "lb-trailing-grapevine",
+  "name": "Grapevine, trailing shoot",
+  "category": "Nature",
+  "tags": [
+    "leaf",
+    "foliage",
+    "plant",
+    "climbing",
+    "hanging",
+    "vine",
+    "trailing",
+    "grape",
+    "garden",
+    "arbour",
+    "shade",
+    "window",
+    "tendril",
+    "creeper",
+    "summer",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/lacevine.py#trailing",
+  "description": "Long fruitless shoot with a bowed stem, two forks, late copper tips and coiled tendrils. The pivot is the top node, with the leaves facing +Z and the tips hanging towards −Y.",
+  "preview": {
+    "azimuth": 9.0,
+    "elevation": 2.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A single cutout material. Pin the first node to a rail or cane and mix with larger grape leaves. Use the distant state within 20 degrees of the front.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "Long fruitless shoot with a bowed stem, two forks, late copper tips and coiled tendrils. The pivot is the top node, with the leaves facing +Z and the tips hanging towards −Y.",
+      "lods": [
+        "room",
+        "light",
+        "distant"
+      ]
+    },
+    {
+      "id": "breeze",
+      "name": "Summer air",
+      "description": "A little wind catches individual leaves. The branch remains fixed at its support.",
+      "lods": [
+        "rustle"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Folded blades and fewer facets on the twigs."
+    },
+    {
+      "id": "rustle",
+      "name": "Moving shade",
+      "description": "The room model in a breeze, with the same timing and anchor."
+    },
+    {
+      "id": "light",
+      "name": "Garden",
+      "description": "Two triangles per leaf, slender stems and the same leaf colours."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Fitted cutout with normal relief along the centre cane. For a distant view from the front."
+    }
+  ]
+}

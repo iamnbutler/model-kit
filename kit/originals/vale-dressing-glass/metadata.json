@@ -1,0 +1,31 @@
+{
+  "id": "vale-dressing-glass",
+  "name": "Oval dressing glass",
+  "category": "Furniture",
+  "tags": [
+    "vanity",
+    "dressing",
+    "mirror",
+    "marble",
+    "wood",
+    "drawers",
+    "stool"
+  ],
+  "description": "A pink marble top and brass-mounted oval mirror. The rear face has a wooden back.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 17
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "placement": {
+    "Top": "823 mm",
+    "Mirror centre": "1,317 mm"
+  }
+}

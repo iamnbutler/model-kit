@@ -1,0 +1,30 @@
+{
+  "id": "coast-kerchief",
+  "kind": "model",
+  "name": "Hemstitched linen",
+  "category": "Textiles",
+  "tags": [
+    "handkerchief",
+    "linen",
+    "folded",
+    "napkin",
+    "cloth",
+    "cream",
+    "table",
+    "dining",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A lighter table-size version of folded cream linen with rolled edges. Three passes of one continuous piece of cloth.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 32
+  }
+}

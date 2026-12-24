@@ -1,0 +1,55 @@
+{
+  "id": "lb-oak-threshold",
+  "name": "Oak passage strip",
+  "category": "Architecture",
+  "tags": [
+    "door",
+    "lining",
+    "threshold",
+    "draught",
+    "interior",
+    "frame",
+    "casing",
+    "floor",
+    "plank",
+    "board",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/joistbed.py#threshold",
+  "description": "A low cill with 6 brass screws. Fits a 1.008 m clear opening. Origin on the floor at the middle of the jambs. Under 8 mm overall.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 29
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A low cill with 6 brass screws. Fits a 1.008 m clear opening. Origin on the floor at the middle of the jambs. Under 8 mm overall.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Wood only."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "One simple plank."
+    }
+  ]
+}

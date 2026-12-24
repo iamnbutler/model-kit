@@ -1,0 +1,141 @@
+{
+  "id": "lb-three-doorways",
+  "name": "Three doorways",
+  "category": "Buildings",
+  "tags": [
+    "row",
+    "street",
+    "town",
+    "house",
+    "village",
+    "lane",
+    "cottage",
+    "exterior",
+    "terrace",
+    "shutters",
+    "tile",
+    "pitch",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/hillrooms.py#three-doorways",
+  "description": "Three independently placeable houses in one narrow street. Set the row on level ground facing +Z. Pitch along X at 15.616 m to extend the line. Clear depth 5.368 m.",
+  "preview": {
+    "azimuth": -24,
+    "elevation": 16
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "The low cottage, iron rail and attic house share one painted sheet at each distance.",
+  "parts": [
+    {
+      "id": "lb-lime-cottage",
+      "translation": [
+        -4.88,
+        0.0,
+        0.244
+      ]
+    },
+    {
+      "id": "lb-upper-rooms",
+      "translation": [
+        0.976,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-narrow-gable",
+      "translation": [
+        5.856,
+        0.0,
+        -0.366
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Three independently placeable houses in one narrow street. Set the row on level ground facing +Z. Pitch along X at 15.616 m to extend the line. Clear depth 5.368 m.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-lime-cottage",
+          "state": "room",
+          "translation": [
+            -4.88,
+            0.0,
+            0.244
+          ]
+        },
+        {
+          "id": "lb-upper-rooms",
+          "state": "room",
+          "translation": [
+            0.976,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-narrow-gable",
+          "state": "room",
+          "translation": [
+            5.856,
+            0.0,
+            -0.366
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-lime-cottage",
+          "state": "distant",
+          "translation": [
+            -4.88,
+            0.0,
+            0.244
+          ]
+        },
+        {
+          "id": "lb-upper-rooms",
+          "state": "distant",
+          "translation": [
+            0.976,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-narrow-gable",
+          "state": "distant",
+          "translation": [
+            5.856,
+            0.0,
+            -0.366
+          ]
+        }
+      ]
+    }
+  ]
+}

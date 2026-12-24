@@ -1,0 +1,28 @@
+{
+  "id": "tw-small-sill-plant",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Small sill plant",
+  "category": "Garden",
+  "tags": [
+    "small",
+    "sill",
+    "plant",
+    "cottage",
+    "stylized",
+    "pot",
+    "herb"
+  ],
+  "description": "Small sill plant with a bottom-centre pivot. 31.3 × 27.6 × 30.5 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

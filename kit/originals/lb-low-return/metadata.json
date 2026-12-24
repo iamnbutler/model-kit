@@ -1,0 +1,57 @@
+{
+  "id": "lb-low-return",
+  "name": "Three-course limestone return",
+  "category": "Architecture",
+  "tags": [
+    "stone",
+    "return",
+    "building",
+    "corner",
+    "shop",
+    "ashlar",
+    "plinth",
+    "steps",
+    "pier",
+    "wall",
+    "limestone",
+    "masonry",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/hipcot.py#low",
+  "description": "A square end to the dressed limestone base. One face looks towards +Z. Align the middle of this face with either side of a wall on the pavement. Supports a 244 mm pier at 474 mm.",
+  "preview": {
+    "azimuth": 37,
+    "elevation": 17
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The three stone courses continue around the corners of a room. One opaque draw.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A square end to the dressed limestone base. One face looks towards +Z. Align the middle of this face with either side of a wall on the pavement. Supports a 244 mm pier at 474 mm.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Simple courses and a small sediment map."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The full footprint with flat mustard stone."
+    }
+  ]
+}

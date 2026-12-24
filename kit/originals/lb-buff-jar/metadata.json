@@ -1,0 +1,61 @@
+{
+  "id": "lb-buff-jar",
+  "name": "Cream slip storage jar",
+  "category": "Containers",
+  "tags": [
+    "stoneware",
+    "storage",
+    "vessel",
+    "white",
+    "clay",
+    "ceramic",
+    "container",
+    "rounded",
+    "slip",
+    "china",
+    "studio",
+    "pottery",
+    "fired",
+    "pot",
+    "throwing",
+    "wheel",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/unglazed.py#L128",
+  "description": "An egg-shaped profile with a turned collar, streaked with pale slip. 203 mm tall. Centre of the foot at zero.",
+  "preview": {
+    "azimuth": 38,
+    "elevation": 19
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One indexed surface. Four shapes share an iron-speckled clay with ridges from a turning wheel. Use the table state at arm’s length and the distant state for shelves.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "An egg-shaped profile with a turned collar, streaked with pale slip. 203 mm tall. Centre of the foot at zero.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "Open interior. Reduced profile with a shared slip texture."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Eight sides and a shallow throat for high shelves."
+    }
+  ]
+}

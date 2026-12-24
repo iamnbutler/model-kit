@@ -1,0 +1,33 @@
+{
+  "id": "beamed-ceiling",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Beamed ceiling",
+  "category": "Architecture",
+  "description": "A timber room section with its installation pivot.",
+  "tags": [
+    "beamed",
+    "ceiling",
+    "interior",
+    "wood",
+    "modular",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": -138,
+    "elevation": -26
+  },
+  "references": [
+    "https://polyhaven.com/a/oak_veneer_01"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

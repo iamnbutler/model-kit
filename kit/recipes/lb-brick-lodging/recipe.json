@@ -1,0 +1,399 @@
+{
+  "id": "lb-brick-lodging",
+  "name": "Lodgings in red brick",
+  "category": "Buildings",
+  "tags": [
+    "terrace",
+    "home",
+    "house",
+    "brick",
+    "red",
+    "door",
+    "tiled",
+    "roof",
+    "residence",
+    "building",
+    "sash",
+    "blue",
+    "shutter",
+    "street",
+    "arch",
+    "low-poly",
+    "residential",
+    "terraced",
+    "exterior",
+    "distant",
+    "lod"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/lodgings.py#brick-lodging",
+  "description": "A narrow terrace in red brick and a blue folding shade. Its two neighbours can each meet it on the party wall.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 14
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-street-shell",
+      "state": "brick"
+    },
+    {
+      "id": "lb-entry-bay",
+      "translation": [
+        2.0,
+        0.24,
+        -8.48
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-paired-walls",
+      "state": "brick",
+      "translation": [
+        0.0,
+        0.24,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-arched-door",
+      "state": "red",
+      "translation": [
+        0.0,
+        0.24,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-high-step"
+    },
+    {
+      "id": "lb-door-ring",
+      "translation": [
+        0.0,
+        1.646,
+        -0.038
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "state": "day",
+      "translation": [
+        -1.931,
+        0.72,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "translation": [
+        1.931,
+        0.72,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-upper-storey",
+      "state": "brick",
+      "translation": [
+        0.0,
+        3.24,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "state": "quiet",
+      "translation": [
+        -1.931,
+        3.837,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "translation": [
+        -1.931,
+        3.837,
+        -8.48
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "state": "day",
+      "translation": [
+        0.0,
+        3.837,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "state": "day",
+      "translation": [
+        0.0,
+        3.837,
+        -8.48
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "translation": [
+        1.931,
+        3.837,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "state": "quiet",
+      "translation": [
+        1.931,
+        3.837,
+        -8.48
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-folding-shutters",
+      "state": "blue",
+      "translation": [
+        0.0,
+        3.837,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-ridge-roof",
+      "state": "red",
+      "translation": [
+        0.0,
+        6.24,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-paired-flue",
+      "translation": [
+        -2.419,
+        9.074,
+        -4.24
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A narrow terrace in red brick and a blue folding shade. Its two neighbours can each meet it on the party wall.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The brick lodging at street distance. Keep the running bond on the long upper storey and the arch in the doorway.",
+      "parts": [
+        {
+          "id": "lb-far-parlour",
+          "state": "brick"
+        },
+        {
+          "id": "lb-entry-bay",
+          "state": "distant",
+          "translation": [
+            2.0,
+            0.24,
+            -8.48
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-paired-walls",
+          "state": "distant-brick",
+          "translation": [
+            0.0,
+            0.24,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-arched-door",
+          "state": "red-far",
+          "translation": [
+            0.0,
+            0.24,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-high-step",
+          "state": "distant"
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant-day",
+          "translation": [
+            -1.931,
+            0.72,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant",
+          "translation": [
+            1.931,
+            0.72,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-upper-storey",
+          "state": "brick",
+          "translation": [
+            0.0,
+            3.24,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant-day",
+          "translation": [
+            -1.931,
+            3.837,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant",
+          "translation": [
+            -1.931,
+            3.837,
+            -8.48
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant-day",
+          "translation": [
+            0.0,
+            3.837,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant-day",
+          "translation": [
+            0.0,
+            3.837,
+            -8.48
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant",
+          "translation": [
+            1.931,
+            3.837,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant-day",
+          "translation": [
+            1.931,
+            3.837,
+            -8.48
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-folding-shutters",
+          "state": "distant-blue",
+          "translation": [
+            0.0,
+            3.837,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-ridge-roof",
+          "state": "clay-far",
+          "translation": [
+            0.0,
+            6.24,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-paired-flue",
+          "state": "distant",
+          "translation": [
+            -2.419,
+            9.074,
+            -4.24
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "vale-roast-hen",
+  "name": "Trussed roast chicken",
+  "category": "Food",
+  "tags": [
+    "roast",
+    "chicken",
+    "picnic",
+    "poultry",
+    "dinner",
+    "trussed"
+  ],
+  "description": "A pair of folded wings and tied drumsticks. Centre on a platter with the legs facing forward.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 32
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "tw-turret-clock-face",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Turret clock face",
+  "category": "Signs & decor",
+  "tags": [
+    "turret",
+    "clock",
+    "face",
+    "time",
+    "town",
+    "brass",
+    "hands",
+    "stylized"
+  ],
+  "description": "A clock with twelve studs and two hands.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 10
+  },
+  "license": "CC0-1.0"
+}

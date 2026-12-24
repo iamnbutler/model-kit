@@ -1,0 +1,28 @@
+{
+  "id": "vale-pocket-watch",
+  "name": "Pocket watch with seconds dial",
+  "category": "Objects",
+  "tags": [
+    "time",
+    "watch",
+    "dial",
+    "clock",
+    "gold",
+    "pocket",
+    "brass",
+    "wind"
+  ],
+  "description": "Gilt case and bow, applied hands, inset dial and curved crystal. Set flat on the back.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 57
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

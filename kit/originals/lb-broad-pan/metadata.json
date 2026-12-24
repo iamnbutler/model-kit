@@ -1,0 +1,59 @@
+{
+  "id": "lb-broad-pan",
+  "name": "Rolled enamel dustpan",
+  "category": "Tools",
+  "tags": [
+    "dustpan",
+    "pan",
+    "cleaning",
+    "sweep",
+    "green",
+    "iron",
+    "enamel",
+    "copper",
+    "workshop",
+    "kitchen",
+    "tool",
+    "ash",
+    "brush",
+    "household",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/broadpan.py#pan",
+  "description": "A broad low toe, a rolled ivory edge and a turned wooden handle. Seat at the toe, with +Z pointing out of the pan. Flat inside floor 2.18 mm above ground.",
+  "preview": {
+    "azimuth": -37,
+    "elevation": 47
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Green enamel with a tiled grain on the wooden handle. All the scuffs and chips follow a shared roughness field.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A broad low toe, a rolled ivory edge and a turned wooden handle. Seat at the toe, with +Z pointing out of the pan. Flat inside floor 2.18 mm above ground.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Wire lip and turned grip kept."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Fewer corners and a plain rim."
+    }
+  ]
+}

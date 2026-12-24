@@ -1,0 +1,39 @@
+{
+  "id": "pond-yacht",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Wooden pond yacht",
+  "category": "Games",
+  "description": "A flat-bottomed cutter with a painted hull, bowed flax sails, cabin and a single stay.",
+  "tags": [
+    "wooden",
+    "pond",
+    "yacht",
+    "boat",
+    "sailboat",
+    "toy",
+    "cutter",
+    "oak",
+    "linen",
+    "miniature",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Rough Linen by colormass and Rico Cilliers.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 15
+  },
+  "references": [
+    "https://polyhaven.com/a/oak_veneer_01",
+    "https://polyhaven.com/a/rough_linen"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

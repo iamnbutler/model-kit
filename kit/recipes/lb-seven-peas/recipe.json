@@ -1,0 +1,162 @@
+{
+  "id": "lb-seven-peas",
+  "name": "Seven peas in a pod",
+  "category": "Food",
+  "tags": [
+    "vegetables",
+    "fresh",
+    "green",
+    "pod",
+    "spring",
+    "harvest",
+    "kitchen",
+    "summer",
+    "shell",
+    "pea",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/shelling.py#seven-peas",
+  "description": "Seven removable peas in one split pod. Each seed rests on the curved inner surface. All seven use one mesh.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 48
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-pea-pod",
+      "state": "split"
+    },
+    {
+      "id": "lb-garden-pea",
+      "translation": [
+        -0.03349823176791422,
+        0.0056733,
+        -0.00036418233759381077
+      ],
+      "rotation": [
+        -0.21681724,
+        0.35990846,
+        0.17966892,
+        0.88948033
+      ],
+      "scale": [
+        0.771,
+        0.771,
+        0.771
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "translation": [
+        -0.02378827473142142,
+        0.0021229,
+        -0.0015215633432781885
+      ],
+      "rotation": [
+        0.07320696,
+        0.11043985,
+        0.02669884,
+        0.99082337
+      ],
+      "scale": [
+        0.938,
+        0.938,
+        0.938
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "translation": [
+        -0.013547196644937061,
+        0.0011236,
+        -0.0007833599198973002
+      ],
+      "rotation": [
+        -0.01342,
+        -0.63069329,
+        0.16739056,
+        0.75764522
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "translation": [
+        -0.0031742533892709967,
+        0.0005722,
+        0.00025473285987667873
+      ],
+      "rotation": [
+        0.03239476,
+        0.4705722,
+        0.18878493,
+        0.86132028
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "translation": [
+        0.007155561410599911,
+        9.04e-05,
+        0.0013842106006463541
+      ],
+      "rotation": [
+        0.0322195,
+        -0.0966639,
+        0.02938438,
+        0.99436138
+      ],
+      "scale": [
+        0.988,
+        0.988,
+        0.988
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "translation": [
+        0.017375184299121976,
+        0.0013235,
+        0.001526443623066355
+      ],
+      "rotation": [
+        0.28270779,
+        0.02722166,
+        -0.0918988,
+        0.95440552
+      ],
+      "scale": [
+        0.947,
+        0.947,
+        0.947
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "translation": [
+        0.02726334857158623,
+        0.0014842,
+        0.0022325328908249804
+      ],
+      "rotation": [
+        -0.06996147,
+        -0.3689811,
+        -0.08354956,
+        0.92302644
+      ],
+      "scale": [
+        0.824,
+        0.824,
+        0.824
+      ]
+    }
+  ]
+}

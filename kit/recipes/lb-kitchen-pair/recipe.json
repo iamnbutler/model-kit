@@ -1,0 +1,73 @@
+{
+  "id": "lb-kitchen-pair",
+  "name": "Kitchen table for two",
+  "category": "Furniture",
+  "tags": [
+    "kitchen",
+    "chair",
+    "table",
+    "breakfast",
+    "cloth",
+    "room",
+    "dining",
+    "cafe",
+    "pair",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/joiners.py#kitchen-pair",
+  "description": "Two bow-back chairs and a draped table with a clear top at 75.8 cm. One chair is pulled out.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 26
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-butterfly-table"
+    },
+    {
+      "id": "lb-tea-cloth",
+      "translation": [
+        0.0,
+        0.756,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-bow-chair",
+      "translation": [
+        -0.112,
+        0.0,
+        -0.555
+      ],
+      "rotation": [
+        0.0,
+        0.0784591,
+        0.0,
+        0.99691733
+      ]
+    },
+    {
+      "id": "lb-bow-chair",
+      "translation": [
+        0.1,
+        0.0,
+        0.702
+      ],
+      "rotation": [
+        0.0,
+        0.98901586,
+        0.0,
+        -0.14780941
+      ]
+    }
+  ]
+}

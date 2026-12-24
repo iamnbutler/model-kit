@@ -1,0 +1,58 @@
+{
+  "id": "lb-cut-ink",
+  "name": "Cut ink bottle",
+  "category": "Stationery",
+  "tags": [
+    "ink",
+    "black",
+    "blue",
+    "glass",
+    "pen",
+    "stationery",
+    "desk",
+    "writing",
+    "inkstand",
+    "open",
+    "well",
+    "square",
+    "brass",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/waveink.py#build",
+  "description": "A full, open bottle with a brass collar. Pivot at bottom centre. The mouth is 64.3 mm above the base. Seat the matching ground stopper by its lower face at 53.897 mm.",
+  "preview": {
+    "azimuth": 29.0,
+    "elevation": 28.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A square-cut body and a round neck, with the surface of blue-black ink inside.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A full, open bottle with a brass collar. Pivot at bottom centre. The mouth is 64.3 mm above the base. Seat the matching ground stopper by its lower face at 53.897 mm.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A smaller chart and simpler setting."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Vertex colour for the other side of the room."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "lb-long-shed",
+  "name": "Three-bay tiled roof",
+  "category": "Architecture",
+  "tags": [
+    "roof",
+    "shed",
+    "pantiles",
+    "ridge",
+    "modular",
+    "stable",
+    "market",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/yardcap.py#long-shed",
+  "description": "Use above a long shed or workshop. The three spans share a single mesh and repeat at 2.928 m intervals.",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 26
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-red-bay",
+      "state": "room",
+      "translation": [
+        -2.928,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-red-bay",
+      "state": "room"
+    },
+    {
+      "id": "lb-red-bay",
+      "state": "room",
+      "translation": [
+        2.928,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-red-verge",
+      "state": "room",
+      "translation": [
+        4.392,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-red-verge",
+      "state": "room",
+      "translation": [
+        -4.392,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

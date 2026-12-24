@@ -1,0 +1,56 @@
+{
+  "id": "lb-swept-kerb",
+  "name": "Quarter-round footway",
+  "category": "Architecture",
+  "tags": [
+    "wet",
+    "modular",
+    "street",
+    "stone",
+    "paving",
+    "rain",
+    "sidewalk",
+    "curved",
+    "corner",
+    "curb",
+    "gutter",
+    "alley",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pavers.py#L193",
+  "description": "Put the pivot at an outside building corner. The street rotates from +X to +Z around a 1.62 m sweep.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 38
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Put the pivot at an outside building corner. The street rotates from +X to +Z around a 1.62 m sweep.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "wet",
+      "name": "Wet",
+      "description": "Rain catches in the seams between the stones."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The same street placement with a simplified surface."
+    }
+  ]
+}

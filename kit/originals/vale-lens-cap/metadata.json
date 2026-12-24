@@ -1,0 +1,31 @@
+{
+  "id": "vale-lens-cap",
+  "name": "Gilt leather lens cap",
+  "category": "Equipment",
+  "tags": [
+    "telescope",
+    "cap",
+    "lens",
+    "brass",
+    "morocco",
+    "optical",
+    "astronomy"
+  ],
+  "description": "Fitted for a 145 mm lens ring. Embossed star on a leather top with two narrow bands of brass.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 46
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "placement": {
+    "Open end": "Y 0, axis +Y",
+    "Bore": "146.6 mm"
+  }
+}

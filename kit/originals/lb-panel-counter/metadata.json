@@ -1,0 +1,50 @@
+{
+  "id": "lb-panel-counter",
+  "name": "Panelled shop counter",
+  "category": "Furniture",
+  "tags": [
+    "shop",
+    "wood",
+    "register",
+    "counter",
+    "trim",
+    "panel",
+    "drawer",
+    "pottery",
+    "retail",
+    "brass",
+    "merchant",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/studio.py#counter",
+  "description": "Three recessed panels face customers. Shelves and pulls face the clerk. A loose wood block props up the short foot. The top is 96.45 cm high.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 16
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Three recessed panels face customers. Shelves and pulls face the clerk. A loose wood block props up the short foot. The top is 96.45 cm high.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "With simpler feet, open rear shelves and fewer mouldings."
+    }
+  ]
+}

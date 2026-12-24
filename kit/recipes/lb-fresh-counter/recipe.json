@@ -1,0 +1,183 @@
+{
+  "id": "lb-fresh-counter",
+  "name": "Serving hatch with fresh buns",
+  "category": "Architecture",
+  "tags": [
+    "bakery",
+    "buns",
+    "shelf",
+    "street",
+    "corner",
+    "oven",
+    "pass",
+    "counter",
+    "shutter",
+    "snacks",
+    "takeout",
+    "window",
+    "shop",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tins.py#fresh-counter",
+  "description": "Fit this hatch into a 2 m opening. A fresh batch waits on a removable tray.",
+  "preview": {
+    "azimuth": -29,
+    "elevation": 22
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-bread-hatch"
+    },
+    {
+      "id": "lb-oven-tray",
+      "translation": [
+        -0.384,
+        0.893,
+        0.183
+      ],
+      "rotation": [
+        0.0,
+        -0.04361939,
+        0.0,
+        0.99904822
+      ]
+    },
+    {
+      "id": "lb-butter-paper",
+      "translation": [
+        -0.384,
+        0.8978,
+        0.183
+      ],
+      "rotation": [
+        0.0,
+        -0.04361939,
+        0.0,
+        0.99904822
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        -0.5377635,
+        0.89822,
+        0.0932571
+      ],
+      "rotation": [
+        0.0,
+        -0.98515517,
+        0.0,
+        0.17166622
+      ],
+      "scale": [
+        0.927016,
+        0.927016,
+        0.927016
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        -0.3773762,
+        0.89822,
+        0.1072892
+      ],
+      "rotation": [
+        0.0,
+        -0.36973808,
+        0.0,
+        0.92913602
+      ],
+      "scale": [
+        0.9637041,
+        0.9637041,
+        0.9637041
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        -0.2169888,
+        0.89822,
+        0.1213213
+      ],
+      "rotation": [
+        0.0,
+        -0.87216271,
+        0.0,
+        0.4892159
+      ],
+      "scale": [
+        0.9270189,
+        0.9270189,
+        0.9270189
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        -0.5510112,
+        0.89822,
+        0.2446787
+      ],
+      "rotation": [
+        0.0,
+        -0.72439255,
+        0.0,
+        0.68938773
+      ],
+      "scale": [
+        0.9684374,
+        0.9684374,
+        0.9684374
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        -0.3906238,
+        0.89822,
+        0.2587108
+      ],
+      "rotation": [
+        0.0,
+        -0.86051016,
+        0.0,
+        0.50943327
+      ],
+      "scale": [
+        0.9673501,
+        0.9673501,
+        0.9673501
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        -0.2302365,
+        0.89822,
+        0.2727429
+      ],
+      "rotation": [
+        0.0,
+        0.33615161,
+        0.0,
+        0.94180789
+      ],
+      "scale": [
+        0.9285683,
+        0.9285683,
+        0.9285683
+      ]
+    }
+  ]
+}

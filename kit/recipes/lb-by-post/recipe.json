@@ -1,0 +1,92 @@
+{
+  "id": "lb-by-post",
+  "name": "By post",
+  "category": "Stationery",
+  "tags": [
+    "envelope",
+    "letter",
+    "mail",
+    "stationery",
+    "paper",
+    "post",
+    "arrival",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/airmail.py#by-post",
+  "description": "A three-panel letter in its envelope. Both are separate pieces.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 51
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-lined-envelope"
+    },
+    {
+      "id": "lb-three-panel-letter",
+      "state": "folded",
+      "translation": [
+        0.0,
+        0.000177,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "sealed",
+  "states": [
+    {
+      "id": "sealed",
+      "name": "Sealed",
+      "description": "A three-panel letter in its envelope. Both are separate pieces."
+    },
+    {
+      "id": "unseal",
+      "name": "Opening",
+      "description": "Incoming letter.",
+      "parts": [
+        {
+          "id": "lb-lined-envelope",
+          "state": "unseal"
+        },
+        {
+          "id": "lb-three-panel-letter",
+          "state": "folded",
+          "translation": [
+            0.0,
+            0.000177,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "An open envelope.",
+      "parts": [
+        {
+          "id": "lb-lined-envelope",
+          "state": "open"
+        },
+        {
+          "id": "lb-three-panel-letter",
+          "state": "folded",
+          "translation": [
+            0.0,
+            0.000177,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

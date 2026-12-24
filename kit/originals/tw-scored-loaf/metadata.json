@@ -1,0 +1,28 @@
+{
+  "id": "tw-scored-loaf",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Scored loaf",
+  "category": "Food",
+  "tags": [
+    "scored",
+    "loaf",
+    "cottage",
+    "stylized",
+    "bread",
+    "baking",
+    "crust"
+  ],
+  "description": "Scored loaf with a bottom-centre pivot. 27 × 18.7 × 20.7 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

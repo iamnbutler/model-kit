@@ -1,0 +1,71 @@
+{
+  "id": "lb-enamel-drop",
+  "name": "Green enamel pendant",
+  "category": "Lighting",
+  "tags": [
+    "pendant",
+    "workshop",
+    "industrial",
+    "hanging",
+    "light",
+    "shade",
+    "lamp",
+    "ceiling",
+    "enamel",
+    "flex",
+    "bulb",
+    "brass",
+    "ceramic",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/greenlight.py#bell",
+  "description": "A spun green shade with a pale liner, hung from a porcelain rose. Pivot at the ceiling, 655 mm to the tip. Centre of the opal globe 624 mm down.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": -12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One draw. A packed metallic and roughness sheet separates cord, glazed metal, opal glass, porcelain and the rubbed brass fittings.",
+  "defaultState": "off",
+  "states": [
+    {
+      "id": "off",
+      "name": "Unlit",
+      "description": "A spun green shade with a pale liner, hung from a porcelain rose. Pivot at the ceiling, 655 mm to the tip. Centre of the opal globe 624 mm down.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "Warm emissive globe. No scene light in the file.",
+      "lods": [
+        "room-lit"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Fewer rings, unlit."
+    },
+    {
+      "id": "room-lit",
+      "name": "Room, lit",
+      "description": "Fewer rings with a glowing bulb."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simple silhouette, unlit."
+    }
+  ]
+}

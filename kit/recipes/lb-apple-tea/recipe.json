@@ -1,0 +1,126 @@
+{
+  "id": "lb-apple-tea",
+  "name": "Apple and two teas",
+  "category": "Kitchen",
+  "tags": [
+    "tea",
+    "green",
+    "apples",
+    "snack",
+    "kitchen",
+    "table",
+    "cups",
+    "place",
+    "setting",
+    "afternoon",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pippin.py#apple-tea",
+  "description": "Two cups of tea around an apple, with the paring just started. All three saucers share the same decoration.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 33
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-flower-saucer",
+      "translation": [
+        -0.168,
+        0.0,
+        0.022
+      ],
+      "rotation": [
+        0.0,
+        0.9961947,
+        0.0,
+        0.08715574
+      ]
+    },
+    {
+      "id": "lb-swallow-cup",
+      "state": "tea",
+      "translation": [
+        -0.168,
+        0.007,
+        0.022
+      ],
+      "rotation": [
+        0.0,
+        0.9998477,
+        0.0,
+        -0.0174524
+      ]
+    },
+    {
+      "id": "lb-flower-saucer",
+      "translation": [
+        0.167,
+        0.0,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.13052619,
+        0.0,
+        0.99144486
+      ]
+    },
+    {
+      "id": "lb-swallow-cup",
+      "state": "tea",
+      "translation": [
+        0.167,
+        0.007,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.23344536,
+        0.0,
+        0.97236992
+      ]
+    },
+    {
+      "id": "lb-flower-saucer",
+      "rotation": [
+        0.0,
+        0.02617695,
+        0.0,
+        0.99965732
+      ]
+    },
+    {
+      "id": "lb-green-pippin",
+      "state": "started",
+      "translation": [
+        0.0,
+        0.007,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.02617695,
+        0.0,
+        0.99965732
+      ]
+    },
+    {
+      "id": "lb-apple-curl",
+      "rotation": [
+        0.0,
+        0.02617695,
+        0.0,
+        0.99965732
+      ]
+    }
+  ]
+}

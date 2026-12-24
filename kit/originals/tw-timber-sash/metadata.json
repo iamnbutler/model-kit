@@ -1,0 +1,28 @@
+{
+  "id": "tw-timber-sash",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Timber sash",
+  "category": "Architecture",
+  "tags": [
+    "timber",
+    "sash",
+    "window",
+    "wood",
+    "glass",
+    "stylized",
+    "market"
+  ],
+  "description": "Timber sash with a bottom-centre pivot. 142 × 180.6 × 36 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

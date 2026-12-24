@@ -1,0 +1,367 @@
+{
+  "id": "lb-five-rises",
+  "name": "Five rises to the shop",
+  "category": "Architecture",
+  "tags": [
+    "stoop",
+    "terrace",
+    "clear",
+    "shop",
+    "window",
+    "shopfront",
+    "open",
+    "door",
+    "entrance",
+    "steps",
+    "stair",
+    "high",
+    "street",
+    "stone",
+    "limestone",
+    "modular",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/fivebelow.py#five-rises",
+  "description": "One entrance with a clear sidelight and two stone returns. Ten parts. Extend a wall behind each pier. The pivot is on the ground at the joint between the two stair modules. Floor at 790 mm.",
+  "preview": {
+    "azimuth": -31,
+    "elevation": 19
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-limestone-steps"
+    },
+    {
+      "id": "lb-upper-landing",
+      "translation": [
+        0.0,
+        0.0,
+        -0.964
+      ]
+    },
+    {
+      "id": "lb-high-plinth",
+      "translation": [
+        -0.685,
+        0.0,
+        -0.964
+      ]
+    },
+    {
+      "id": "lb-lime-entrance",
+      "translation": [
+        -0.685,
+        0.79,
+        -1.208
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-shop-fanlight",
+      "state": "open",
+      "translation": [
+        0.0,
+        0.79,
+        -1.089
+      ]
+    },
+    {
+      "id": "lb-clear-light",
+      "translation": [
+        -1.519,
+        1.464,
+        -1.089
+      ]
+    },
+    {
+      "id": "lb-high-return",
+      "translation": [
+        -2.271,
+        0.0,
+        -0.964
+      ]
+    },
+    {
+      "id": "lb-lime-pier",
+      "translation": [
+        -2.271,
+        0.79,
+        -1.208
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-high-return",
+      "translation": [
+        0.901,
+        0.0,
+        -0.964
+      ]
+    },
+    {
+      "id": "lb-lime-pier",
+      "translation": [
+        0.901,
+        0.79,
+        -1.208
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "One entrance with a clear sidelight and two stone returns. Ten parts. Extend a wall behind each pier. The pivot is on the ground at the joint between the two stair modules. Floor at 790 mm.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-limestone-steps",
+          "state": "room"
+        },
+        {
+          "id": "lb-upper-landing",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.0,
+            -0.964
+          ]
+        },
+        {
+          "id": "lb-high-plinth",
+          "state": "room",
+          "translation": [
+            -0.685,
+            0.0,
+            -0.964
+          ]
+        },
+        {
+          "id": "lb-lime-entrance",
+          "state": "room",
+          "translation": [
+            -0.685,
+            0.79,
+            -1.208
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-shop-fanlight",
+          "state": "room-open",
+          "translation": [
+            0.0,
+            0.79,
+            -1.089
+          ]
+        },
+        {
+          "id": "lb-clear-light",
+          "state": "room",
+          "translation": [
+            -1.519,
+            1.464,
+            -1.089
+          ]
+        },
+        {
+          "id": "lb-high-return",
+          "state": "room",
+          "translation": [
+            -2.271,
+            0.0,
+            -0.964
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "room",
+          "translation": [
+            -2.271,
+            0.79,
+            -1.208
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-high-return",
+          "state": "room",
+          "translation": [
+            0.901,
+            0.0,
+            -0.964
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "room",
+          "translation": [
+            0.901,
+            0.79,
+            -1.208
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-limestone-steps",
+          "state": "distant"
+        },
+        {
+          "id": "lb-upper-landing",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.0,
+            -0.964
+          ]
+        },
+        {
+          "id": "lb-high-plinth",
+          "state": "distant",
+          "translation": [
+            -0.685,
+            0.0,
+            -0.964
+          ]
+        },
+        {
+          "id": "lb-lime-entrance",
+          "state": "distant",
+          "translation": [
+            -0.685,
+            0.79,
+            -1.208
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-shop-fanlight",
+          "state": "distant-open",
+          "translation": [
+            0.0,
+            0.79,
+            -1.089
+          ]
+        },
+        {
+          "id": "lb-clear-light",
+          "state": "distant",
+          "translation": [
+            -1.519,
+            1.464,
+            -1.089
+          ]
+        },
+        {
+          "id": "lb-high-return",
+          "state": "distant",
+          "translation": [
+            -2.271,
+            0.0,
+            -0.964
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "distant",
+          "translation": [
+            -2.271,
+            0.79,
+            -1.208
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-high-return",
+          "state": "distant",
+          "translation": [
+            0.901,
+            0.0,
+            -0.964
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "distant",
+          "translation": [
+            0.901,
+            0.79,
+            -1.208
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

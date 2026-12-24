@@ -1,0 +1,27 @@
+{
+  "id": "coiled-string",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Coiled parcel string",
+  "category": "Materials",
+  "description": "A loose, curved length of wrapping string from beside the case.",
+  "tags": [
+    "coiled",
+    "parcel",
+    "string",
+    "cord",
+    "wrapping",
+    "rope",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": -9,
+    "elevation": 62
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "model-landing",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Landing stage",
+  "category": "Games",
+  "description": "A painted miniature for a harbour diorama.",
+  "tags": [
+    "landing",
+    "stage",
+    "toy",
+    "shoreline",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 24
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

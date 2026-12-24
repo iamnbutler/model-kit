@@ -1,0 +1,28 @@
+{
+  "id": "tw-round-hat-box",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Round hat box",
+  "category": "Containers",
+  "tags": [
+    "round",
+    "hat",
+    "box",
+    "storage",
+    "shop",
+    "lid",
+    "stylized"
+  ],
+  "description": "A round coral hat box with a pale lid and a label plate.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

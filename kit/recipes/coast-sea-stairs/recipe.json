@@ -1,0 +1,204 @@
+{
+  "id": "coast-sea-stairs",
+  "kind": "recipe",
+  "name": "Steps into the sea",
+  "category": "Waterfront",
+  "tags": [
+    "rail",
+    "bathing",
+    "stairs",
+    "stone",
+    "steps",
+    "waterfront",
+    "bath",
+    "flight",
+    "brass",
+    "sea",
+    "water",
+    "swimming",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Twelve rises and a pair of brass rails. Take the top landing level with the quay, with the last steps under water.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 52,
+    "elevation": 18
+  },
+  "parts": [
+    {
+      "id": "lb-limestone-base",
+      "state": "room",
+      "translation": [
+        -0.997,
+        -0.948,
+        0.676
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        0.461748634,
+        1.0,
+        8.172
+      ]
+    },
+    {
+      "id": "lb-limestone-base",
+      "state": "room",
+      "translation": [
+        -0.997,
+        -1.422,
+        0.676
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        0.461748634,
+        1.0,
+        8.172
+      ]
+    },
+    {
+      "id": "lb-limestone-base",
+      "state": "room",
+      "translation": [
+        -0.997,
+        -1.896,
+        0.676
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        0.461748634,
+        1.0,
+        8.172
+      ]
+    },
+    {
+      "id": "lb-limestone-base",
+      "state": "room",
+      "translation": [
+        -0.997,
+        -1.422,
+        2.028
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        0.461748634,
+        1.0,
+        8.172
+      ]
+    },
+    {
+      "id": "lb-limestone-base",
+      "state": "room",
+      "translation": [
+        -0.997,
+        -1.896,
+        2.028
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        0.461748634,
+        1.0,
+        8.172
+      ]
+    },
+    {
+      "id": "lb-limestone-base",
+      "state": "room",
+      "translation": [
+        -0.997,
+        -1.896,
+        3.38
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        0.461748634,
+        1.0,
+        8.172
+      ]
+    },
+    {
+      "id": "lb-limestone-steps",
+      "translation": [
+        0.0,
+        -0.474,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-limestone-steps",
+      "translation": [
+        0.0,
+        -0.948,
+        1.352
+      ]
+    },
+    {
+      "id": "lb-limestone-steps",
+      "translation": [
+        0.0,
+        -1.422,
+        2.704
+      ]
+    },
+    {
+      "id": "lb-limestone-steps",
+      "translation": [
+        0.0,
+        -1.896,
+        4.056
+      ]
+    },
+    {
+      "id": "coast-bathing-rail",
+      "translation": [
+        -0.844,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "coast-bathing-rail",
+      "translation": [
+        0.844,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

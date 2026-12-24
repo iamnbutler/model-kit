@@ -1,0 +1,31 @@
+{
+  "id": "tw-five-peg-rail",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Five peg rail",
+  "category": "Hardware",
+  "tags": [
+    "five",
+    "peg",
+    "rail",
+    "cottage",
+    "stylized",
+    "coat",
+    "hooks",
+    "oak",
+    "hanger",
+    "entry"
+  ],
+  "description": "Five peg rail with a bottom-centre pivot. 124 × 14 × 20.1 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "provenance": "Isolated before the hall was batched.",
+  "credit": "Thimblewick workshop",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

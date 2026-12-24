@@ -1,0 +1,26 @@
+{
+  "id": "walnut-worktop",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Walnut worktop",
+  "category": "Furniture",
+  "description": "Five boards with a raised wooden edge.",
+  "tags": [
+    "walnut",
+    "worktop",
+    "table",
+    "wood",
+    "plank",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 47
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

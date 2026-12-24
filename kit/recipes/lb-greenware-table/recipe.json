@@ -1,0 +1,225 @@
+{
+  "id": "lb-greenware-table",
+  "name": "A dozen jugs",
+  "category": "Equipment",
+  "tags": [
+    "jug",
+    "ceramics",
+    "pottery",
+    "drying",
+    "shelf",
+    "workshop",
+    "clay",
+    "milk",
+    "kiln",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/slip.py#greenware-table",
+  "description": "Twelve unfired milk jugs left to firm up on a removable ware board.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 22
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-trestle-pair"
+    },
+    {
+      "id": "lb-ware-board",
+      "translation": [
+        0.0,
+        0.77,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        -0.625,
+        0.795,
+        -0.089
+      ],
+      "rotation": [
+        0.0,
+        -0.08715574,
+        0.0,
+        0.9961947
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        -0.625,
+        0.795,
+        0.089
+      ],
+      "rotation": [
+        0.0,
+        -0.08715574,
+        0.0,
+        0.9961947
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        -0.375,
+        0.795,
+        -0.089
+      ],
+      "rotation": [
+        0.0,
+        -0.05233596,
+        0.0,
+        0.99862953
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        -0.375,
+        0.795,
+        0.089
+      ],
+      "rotation": [
+        0.0,
+        -0.05233596,
+        0.0,
+        0.99862953
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        -0.125,
+        0.795,
+        -0.089
+      ],
+      "rotation": [
+        0.0,
+        -0.01745241,
+        0.0,
+        0.9998477
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        -0.125,
+        0.795,
+        0.089
+      ],
+      "rotation": [
+        0.0,
+        -0.01745241,
+        0.0,
+        0.9998477
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        0.125,
+        0.795,
+        -0.089
+      ],
+      "rotation": [
+        0.0,
+        0.01745241,
+        0.0,
+        0.9998477
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        0.125,
+        0.795,
+        0.089
+      ],
+      "rotation": [
+        0.0,
+        0.01745241,
+        0.0,
+        0.9998477
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        0.375,
+        0.795,
+        -0.089
+      ],
+      "rotation": [
+        0.0,
+        0.05233596,
+        0.0,
+        0.99862953
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        0.375,
+        0.795,
+        0.089
+      ],
+      "rotation": [
+        0.0,
+        0.05233596,
+        0.0,
+        0.99862953
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        0.625,
+        0.795,
+        -0.089
+      ],
+      "rotation": [
+        0.0,
+        0.08715574,
+        0.0,
+        0.9961947
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        0.625,
+        0.795,
+        0.089
+      ],
+      "rotation": [
+        0.0,
+        0.08715574,
+        0.0,
+        0.9961947
+      ]
+    }
+  ]
+}

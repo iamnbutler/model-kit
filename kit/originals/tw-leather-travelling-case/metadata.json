@@ -1,0 +1,29 @@
+{
+  "id": "tw-leather-travelling-case",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Leather travelling case",
+  "category": "Containers",
+  "tags": [
+    "leather",
+    "travelling",
+    "case",
+    "cottage",
+    "stylized",
+    "suitcase",
+    "luggage",
+    "trunk"
+  ],
+  "description": "Leather travelling case with a bottom-centre pivot. 91.2 × 27.4 × 56.6 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

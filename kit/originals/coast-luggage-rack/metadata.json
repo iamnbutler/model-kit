@@ -1,0 +1,36 @@
+{
+  "id": "coast-luggage-rack",
+  "kind": "model",
+  "name": "Brass luggage rack",
+  "category": "Furniture",
+  "tags": [
+    "railway",
+    "rack",
+    "luggage",
+    "carriage",
+    "train",
+    "shelf",
+    "brass",
+    "luggage-rack",
+    "hotel",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Open slats on curved wall brackets with a guard rail. Put bags on the 42 mm high ties.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 25
+  },
+  "placement": {
+    "Mount": "Wall at Z zero",
+    "Usable span": "1.54 m by 0.41 m",
+    "Load surface": "Y + 0.042 m"
+  }
+}

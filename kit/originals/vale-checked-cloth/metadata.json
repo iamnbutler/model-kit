@@ -1,0 +1,27 @@
+{
+  "id": "vale-checked-cloth",
+  "name": "Picnic tablecloth",
+  "category": "Textiles",
+  "tags": [
+    "cloth",
+    "picnic",
+    "check",
+    "linen",
+    "embroidered",
+    "lawn",
+    "blanket"
+  ],
+  "description": "Embroidered checks with loose corners and a flat centre. Place a setting 5 mm above the ground.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 42
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

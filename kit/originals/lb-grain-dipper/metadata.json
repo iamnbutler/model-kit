@@ -1,0 +1,39 @@
+{
+  "id": "lb-grain-dipper",
+  "name": "Zinc grain scoop",
+  "category": "Tools",
+  "tags": [
+    "kitchen",
+    "metal",
+    "grain",
+    "measure",
+    "scoop",
+    "flour",
+    "sugar",
+    "coffee",
+    "food",
+    "store",
+    "bakery",
+    "mill",
+    "provisions",
+    "dipper",
+    "wooden",
+    "handle",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/measure.py#scoop",
+  "description": "Drawn zinc, a boxwood grip and a brass ferrule. The handle runs towards −Z. Place the underside of the mouth on a board.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 23
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

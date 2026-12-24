@@ -1,0 +1,373 @@
+{
+  "id": "kitchen-sink",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Kitchen sink",
+  "category": "Kitchen",
+  "description": "A Belfast sink and a tap fitted to a row of green cabinets.",
+  "tags": [
+    "kitchen",
+    "sink",
+    "cupboard",
+    "cabinet"
+  ],
+  "parts": [
+    {
+      "id": "tw-kitchen-worktop",
+      "translation": [
+        0,
+        1.7881393032936899e-09,
+        0.07577966213226306
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-belfast-sink",
+      "translation": [
+        -0.5499999783933163,
+        0.5699999928474426,
+        0.10599993228912341
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-bridge-faucet",
+      "translation": [
+        -0.550000011920929,
+        0.8799982070922852,
+        -0.08500005245208753
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-drying-rack",
+      "translation": [
+        -1.5550000071525574,
+        0.8740000128746033,
+        0.03999994754791247
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-potted-kitchen-herbs",
+      "translation": [
+        -2.574902296066284,
+        0.8640000224113464,
+        -0.02728094100952161
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-milk-cup",
+      "translation": [
+        -2.127155303955078,
+        0.8640000224113464,
+        0.10723279476165759
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-pottery-jug",
+      "translation": [
+        2.1836589574813843,
+        0.8640000224113464,
+        0.009999976158141965
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-utensil-crock",
+      "translation": [
+        1.5004026293754578,
+        0.8640000224113464,
+        -0.019999995231628542
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-cream-crock",
+      "translation": [
+        1.7699999809265137,
+        0.8640000224113464,
+        0.07999990940093982
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-clay-pot-plant",
+      "translation": [
+        2.613028645515442,
+        0.8640000224113464,
+        -0.0761681938171388
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-herb-sprig",
+      "translation": [
+        0.5018770545721054,
+        0.8640000224113464,
+        -0.05983008384704602
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-blue-cup",
+      "translation": [
+        0.19317975640296936,
+        0.8640000224113464,
+        0.1362174606323241
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-pear-cutting",
+      "translation": [
+        -1.1831713616847992,
+        0.8640000224113464,
+        -0.1560927772521974
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-gathered-floral-curtains",
+      "translation": [
+        -0.5517790913581848,
+        0.9589999914169312,
+        -0.06507135868072522
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-cream-plate",
+      "translation": [
+        -1.755,
+        1.037,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0,
+        0.6779718104557148,
+        0.7350879023813413
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "tw-cream-plate",
+      "translation": [
+        -1.675,
+        1.037,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0,
+        0.6779718104557148,
+        0.7350879023813413
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "tw-cream-plate",
+      "translation": [
+        -1.595,
+        1.037,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0,
+        0.6779718104557148,
+        0.7350879023813413
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "tw-cream-plate",
+      "translation": [
+        -1.515,
+        1.009973,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0,
+        0.6779718104557148,
+        0.7350879023813413
+      ],
+      "scale": [
+        0.811,
+        0.811,
+        0.811
+      ]
+    },
+    {
+      "id": "tw-cream-plate",
+      "translation": [
+        -1.435,
+        1.009973,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0,
+        0.6779718104557148,
+        0.7350879023813413
+      ],
+      "scale": [
+        0.811,
+        0.811,
+        0.811
+      ]
+    },
+    {
+      "id": "tw-cream-plate",
+      "translation": [
+        -1.355,
+        1.009973,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0,
+        0.6779718104557148,
+        0.7350879023813413
+      ],
+      "scale": [
+        0.811,
+        0.811,
+        0.811
+      ]
+    },
+    {
+      "id": "tw-wooden-spoon",
+      "translation": [
+        1.448403,
+        1.059,
+        -0.02
+      ],
+      "rotation": [
+        0,
+        0,
+        0.14943813247359922,
+        0.9887710779360422
+      ]
+    },
+    {
+      "id": "tw-wooden-spoon",
+      "translation": [
+        1.500403,
+        1.059,
+        -0.02
+      ]
+    },
+    {
+      "id": "tw-wooden-spoon",
+      "translation": [
+        1.552403,
+        1.059,
+        -0.02
+      ],
+      "rotation": [
+        0,
+        0,
+        -0.14943813247359922,
+        0.9887710779360422
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

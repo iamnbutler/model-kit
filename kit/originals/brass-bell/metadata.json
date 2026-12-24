@@ -1,0 +1,29 @@
+{
+  "id": "brass-bell",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Swinging brass bell",
+  "category": "Signs & decor",
+  "description": "A turned brass bell with two bands and a clapper under a timber crosspiece.",
+  "tags": [
+    "swinging",
+    "brass",
+    "bell",
+    "ship",
+    "nautical",
+    "tower",
+    "clapper",
+    "miniature",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 12
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

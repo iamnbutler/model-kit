@@ -1,0 +1,29 @@
+{
+  "id": "tw-trailing-desk-plant",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Trailing desk plant",
+  "category": "Garden",
+  "tags": [
+    "trailing",
+    "desk",
+    "plant",
+    "cottage",
+    "stylized",
+    "pot",
+    "leaves",
+    "hanging"
+  ],
+  "description": "Trailing desk plant with a bottom-centre pivot. 54.8 × 102.9 × 49.2 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

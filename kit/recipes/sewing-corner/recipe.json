@@ -1,0 +1,277 @@
+{
+  "id": "sewing-corner",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Sewing corner",
+  "category": "Furniture",
+  "description": "A two-drawer desk and stool, with supplies for knitting and embroidery.",
+  "tags": [
+    "sewing",
+    "corner",
+    "fabric",
+    "shelf",
+    "desk",
+    "craft"
+  ],
+  "parts": [
+    {
+      "id": "tw-oak-sewing-desk",
+      "translation": [
+        -2.0861625973676633e-08,
+        0.0019999879878014326,
+        -0.07000003337860106
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-sewing-stool",
+      "translation": [
+        0.46999999754052085,
+        -0.004968613386154175,
+        0.39999999014911986
+      ],
+      "rotation": [
+        0,
+        -0.11971220728891946,
+        0,
+        0.9928086358538663
+      ]
+    },
+    {
+      "id": "tw-sewing-box",
+      "translation": [
+        0.05510163216410602,
+        0.8100000023841858,
+        -0.025045236787950113
+      ],
+      "rotation": [
+        0,
+        -0.044984814037660165,
+        0,
+        0.9989876708478425
+      ]
+    },
+    {
+      "id": "tw-blue-yarn-ball",
+      "translation": [
+        -0.47599998712539704,
+        0.8086619973182678,
+        -0.03999994277954105
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-cream-yarn-ball",
+      "translation": [
+        -0.6090000331401827,
+        0.8072757124900818,
+        0.03900005340576166
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-knitting-needle",
+      "translation": [
+        -0.4503396511077884,
+        0.8420449495315552,
+        -0.0700824069976807
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-folded-green-linen",
+      "translation": [
+        0.5399999996364091,
+        0.8140000104904175,
+        -0.09799998296529149
+      ],
+      "rotation": [
+        0,
+        0.05497227502706767,
+        0,
+        0.9984878812375985
+      ]
+    },
+    {
+      "id": "tw-folded-cream-linen",
+      "translation": [
+        0.5399999959424421,
+        0.8579999804496765,
+        -0.09799994696181306
+      ],
+      "rotation": [
+        0,
+        0.08639217124382512,
+        0,
+        0.9962612070876682
+      ]
+    },
+    {
+      "id": "tw-folded-floral-linen",
+      "translation": [
+        0.5399999862160177,
+        0.9020000100135803,
+        -0.09800003924606264
+      ],
+      "rotation": [
+        0,
+        0.11772635191662133,
+        0,
+        0.993046074492218
+      ]
+    },
+    {
+      "id": "tw-oak-wall-shelf",
+      "translation": [
+        8.940696441495583e-09,
+        1.46377694606781,
+        -0.29436598300933836
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-glazed-flower-vase",
+      "translation": [
+        -0.6398239791393284,
+        1.8269699811935425,
+        -0.3058553743362427
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-framed-sampler",
+      "translation": [
+        -0.07699999809265164,
+        1.8250000476837158,
+        -0.323500018119812
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-brass-bound-book",
+      "translation": [
+        0.3350000005215404,
+        1.8259999752044678,
+        -0.2309999275207519
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-daisy-embroidery-hoop",
+      "translation": [
+        -0.09600000679492976,
+        1.184000015258789,
+        -0.4230577754974365
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-brass-bound-book",
+      "translation": [
+        0.404,
+        1.826,
+        -0.231
+      ],
+      "scale": [
+        1,
+        1.11,
+        1
+      ]
+    },
+    {
+      "id": "tw-brass-bound-book",
+      "translation": [
+        0.473,
+        1.826,
+        -0.231
+      ],
+      "scale": [
+        1,
+        1.22,
+        1
+      ]
+    },
+    {
+      "id": "tw-brass-bound-book",
+      "translation": [
+        0.542,
+        1.826,
+        -0.231
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "tw-brass-bound-book",
+      "translation": [
+        0.611,
+        1.826,
+        -0.231
+      ],
+      "scale": [
+        1,
+        1.11,
+        1
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

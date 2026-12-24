@@ -1,0 +1,35 @@
+{
+  "id": "drawer-pull",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Swinging drawer pull",
+  "category": "Hardware",
+  "description": "A continuous cast bow hangs from a cross pin between brackets on a four-screw plate.",
+  "tags": [
+    "swinging",
+    "drawer",
+    "pull",
+    "handle",
+    "brass",
+    "bail",
+    "hardware",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Lantern 01 by Rajil Jose Macatangay.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 13
+  },
+  "references": [
+    "https://polyhaven.com/a/Lantern_01"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

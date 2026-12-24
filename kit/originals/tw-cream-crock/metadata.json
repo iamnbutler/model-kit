@@ -1,0 +1,27 @@
+{
+  "id": "tw-cream-crock",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cream crock",
+  "category": "Containers",
+  "tags": [
+    "cream",
+    "crock",
+    "cottage",
+    "stylized",
+    "ceramic",
+    "jar"
+  ],
+  "description": "Cream crock with a bottom-centre pivot. 18.6 × 22.5 × 18.6 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

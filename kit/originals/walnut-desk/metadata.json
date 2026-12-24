@@ -1,0 +1,29 @@
+{
+  "id": "walnut-desk",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Walnut writing desk",
+  "category": "Furniture",
+  "description": "A rounded walnut slab on four legs with an apron and a steam-bent stop that tapers at both ends.",
+  "tags": [
+    "walnut",
+    "writing",
+    "desk",
+    "table",
+    "parcel",
+    "furniture",
+    "gallery",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 26
+  },
+  "notes": "The pivot is at the floor below the centre of the slab. Colour sampled without the contact shadows of other props. Wear and relief retained.",
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tw-gathered-floral-curtains",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Gathered floral curtains",
+  "category": "Textiles",
+  "tags": [
+    "gathered",
+    "floral",
+    "curtains",
+    "cottage",
+    "stylized",
+    "drapes",
+    "window"
+  ],
+  "description": "Gathered floral curtains with a bottom-centre pivot. 351.4 × 188 × 20 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

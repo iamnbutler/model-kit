@@ -1,0 +1,77 @@
+{
+  "id": "duck-and-dishes",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Duck and dishes",
+  "category": "Furniture",
+  "description": "A carved rocking duck next to a stack of blue-rimmed plates.",
+  "tags": [
+    "duck",
+    "dishes",
+    "plate",
+    "toy",
+    "table",
+    "wooden"
+  ],
+  "parts": [
+    {
+      "id": "tw-pine-side-table",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-blue-rim-dinner-plate",
+      "translation": [
+        0,
+        0.795,
+        -0.24
+      ]
+    },
+    {
+      "id": "tw-blue-rim-dinner-plate",
+      "translation": [
+        0,
+        0.826,
+        -0.24
+      ]
+    },
+    {
+      "id": "tw-blue-rim-dinner-plate",
+      "translation": [
+        0,
+        0.857,
+        -0.24
+      ]
+    },
+    {
+      "id": "tw-blue-rim-dinner-plate",
+      "translation": [
+        0,
+        0.888,
+        -0.24
+      ]
+    },
+    {
+      "id": "tw-carved-toy-duck",
+      "translation": [
+        0.02,
+        0.795,
+        0.194
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

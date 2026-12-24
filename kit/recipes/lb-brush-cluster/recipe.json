@@ -1,0 +1,421 @@
+{
+  "id": "lb-brush-cluster",
+  "name": "Jar of sables",
+  "category": "Tools",
+  "tags": [
+    "round",
+    "point",
+    "studio",
+    "artist",
+    "paintings",
+    "brushes",
+    "paintbrush",
+    "watercolour",
+    "storage",
+    "pottery",
+    "jar",
+    "ceramic",
+    "bunch",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/jarful.py#brush-cluster",
+  "description": "Nine brushes leaning out over a pale ash-glaze pot. Each brush is removable. The origin is the centre of the foot.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 23
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-ash-brush-pot"
+    },
+    {
+      "id": "lb-sable-mop",
+      "state": "table",
+      "translation": [
+        0.0376723,
+        0.1593595,
+        0.0020562
+      ],
+      "rotation": [
+        -0.05249394,
+        -0.05831137,
+        0.66699876,
+        0.7409162
+      ],
+      "scale": [
+        1.008,
+        1.008,
+        1.008
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "translation": [
+        0.0264697,
+        0.1512333,
+        -0.0325261
+      ],
+      "rotation": [
+        0.29407773,
+        0.35599167,
+        0.56491806,
+        0.68385364
+      ],
+      "scale": [
+        1.082,
+        1.082,
+        1.082
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        0.0075638,
+        0.1737241,
+        -0.0409033
+      ],
+      "rotation": [
+        0.42514213,
+        0.48566429,
+        0.50308777,
+        0.57470607
+      ],
+      "scale": [
+        1.239,
+        1.239,
+        1.239
+      ]
+    },
+    {
+      "id": "lb-sable-mop",
+      "state": "table",
+      "translation": [
+        -0.0174364,
+        0.1464192,
+        -0.0349913
+      ],
+      "rotation": [
+        0.54461713,
+        0.63589785,
+        0.35570906,
+        0.41532779
+      ],
+      "scale": [
+        0.929,
+        0.929,
+        0.929
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        -0.0385086,
+        0.1621119,
+        -0.0060135
+      ],
+      "rotation": [
+        0.66249352,
+        0.74859473,
+        0.01763727,
+        0.01992951
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "translation": [
+        -0.0396431,
+        0.1456778,
+        0.0125141
+      ],
+      "rotation": [
+        0.62930438,
+        0.76886997,
+        -0.07170018,
+        -0.08760167
+      ],
+      "scale": [
+        1.042,
+        1.042,
+        1.042
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        -0.0150241,
+        0.1410914,
+        0.0322329
+      ],
+      "rotation": [
+        0.56843236,
+        0.63490315,
+        -0.34901849,
+        -0.38983168
+      ],
+      "scale": [
+        0.991,
+        0.991,
+        0.991
+      ]
+    },
+    {
+      "id": "lb-sable-mop",
+      "state": "table",
+      "translation": [
+        0.0186077,
+        0.1653321,
+        0.0352625
+      ],
+      "rotation": [
+        0.32076453,
+        0.36352508,
+        -0.57867453,
+        -0.65581661
+      ],
+      "scale": [
+        1.051,
+        1.051,
+        1.051
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        0.029214,
+        0.1423456,
+        0.0267941
+      ],
+      "rotation": [
+        0.25684916,
+        0.30709584,
+        -0.5879045,
+        -0.70291461
+      ],
+      "scale": [
+        1.012,
+        1.012,
+        1.012
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Nine brushes leaning out over a pale ash-glaze pot. Each brush is removable. The origin is the centre of the foot.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-ash-brush-pot",
+          "state": "table"
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            0.037521,
+            0.1593806,
+            0.0020322
+          ],
+          "rotation": [
+            -0.05252354,
+            -0.05828471,
+            0.66737482,
+            0.74057749
+          ],
+          "scale": [
+            1.008,
+            1.008,
+            1.008
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            0.0261587,
+            0.151351,
+            -0.0320819
+          ],
+          "rotation": [
+            0.29475316,
+            0.35543263,
+            0.56621555,
+            0.68277974
+          ],
+          "scale": [
+            1.082,
+            1.082,
+            1.082
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            0.0073536,
+            0.1739206,
+            -0.0396606
+          ],
+          "rotation": [
+            0.42699029,
+            0.4840402,
+            0.50527478,
+            0.57278423
+          ],
+          "scale": [
+            1.239,
+            1.239,
+            1.239
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            -0.0175263,
+            0.1463768,
+            -0.0351961
+          ],
+          "rotation": [
+            0.54410121,
+            0.63633935,
+            0.3553721,
+            0.41561615
+          ],
+          "scale": [
+            0.929,
+            0.929,
+            0.929
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.0373062,
+            0.1622862,
+            -0.0059494
+          ],
+          "rotation": [
+            0.66542074,
+            0.74599395,
+            0.0177152,
+            0.01986027
+          ],
+          "scale": [
+            1.15,
+            1.15,
+            1.15
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.0387722,
+            0.1458791,
+            0.012313
+          ],
+          "rotation": [
+            0.63180407,
+            0.76681722,
+            -0.07198498,
+            -0.08736779
+          ],
+          "scale": [
+            1.042,
+            1.042,
+            1.042
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.0148102,
+            0.1411554,
+            0.0318112
+          ],
+          "rotation": [
+            0.56956332,
+            0.63388877,
+            -0.34971291,
+            -0.38920885
+          ],
+          "scale": [
+            0.991,
+            0.991,
+            0.991
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            0.0185014,
+            0.1653637,
+            0.0350924
+          ],
+          "rotation": [
+            0.32099691,
+            0.3633199,
+            -0.57909376,
+            -0.65544645
+          ],
+          "scale": [
+            1.051,
+            1.051,
+            1.051
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            0.0286714,
+            0.1425079,
+            0.0262082
+          ],
+          "rotation": [
+            0.2577636,
+            0.3063287,
+            -0.58999757,
+            -0.7011587
+          ],
+          "scale": [
+            1.012,
+            1.012,
+            1.012
+          ]
+        }
+      ]
+    }
+  ]
+}

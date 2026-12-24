@@ -1,0 +1,30 @@
+{
+  "id": "tw-pointed-garden-fence",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pointed garden fence",
+  "category": "Architecture",
+  "tags": [
+    "pointed",
+    "garden",
+    "fence",
+    "picket",
+    "timber",
+    "rail",
+    "wood",
+    "boundary",
+    "stylized"
+  ],
+  "description": "A five-bay fence with pale pointed caps.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

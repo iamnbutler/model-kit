@@ -1,0 +1,63 @@
+{
+  "id": "lb-supper-basin",
+  "name": "Stacking supper bowl",
+  "category": "Kitchen",
+  "tags": [
+    "bowl",
+    "rice",
+    "soup",
+    "dip",
+    "dish",
+    "shallow",
+    "round",
+    "grey",
+    "stack",
+    "kitchen",
+    "iron",
+    "glaze",
+    "stoneware",
+    "hearth",
+    "thrown",
+    "pottery",
+    "shop",
+    "ceramic",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/shino.py#L158",
+  "description": "A noticeably flat heel under a shallow bowl. The black line is tucked just under the rim. Turn by quarters and raise 21.3 mm to nest another matching bowl. Height 56 mm. Centre the base on the work surface.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One surface. Shared iron-speckled slip with aligned relief and glaze response. Three levels share the origin and top height.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "A noticeably flat heel under a shallow bowl. The black line is tucked just under the rim. Turn by quarters and raise 21.3 mm to nest another matching bowl. Height 56 mm. Centre the base on the work surface.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "Reduced profile with a real hollow and the same seating planes."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Reduced silhouette and a short return inside the mouth."
+    }
+  ]
+}

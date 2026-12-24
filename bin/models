@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""View, search, and export Model Kit from a checkout."""
+
+import argparse
+import struct
+import sys
+from collections import Counter
+from pathlib import Path
+
+sys.dont_write_bytecode = True
+
+import budgets
+import catalog
+import downloads
+from downloads import path
+from glb import require
+from search import find
+
+
+def arguments():
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="action", required=True)
+    serve = commands.add_parser("serve", help="run the local viewer")
+    serve.add_argument("--port", type=int, help="default 8765 if free, 0 selects a free port")
+    serve.add_argument("--no-browser", action="store_true", help=argparse.SUPPRESS)
+    for name, help_text in [
+        ("search", "search by words, prefixes or ID"),
+        ("list", "list matching entries"),
+        ("categories", "count matches per category"),
+    ]:
+        q = commands.add_parser(name, help=help_text)
+        q.add_argument("words", nargs="*")
+        q.add_argument("--scope", choices=("models", *catalog.SCOPES, "all"), default="models")
+        q.add_argument("-c", "--category")
+        q.add_argument("-t", "--tag", action="append", default=[], help="repeat to match all tags")
+        q.add_argument("--animated", action="store_true", help="select an animated version")
+        q.add_argument("--stateful", action="store_true")
+        q.add_argument("--state", help="select this exact state")
+        q.add_argument("--max-triangles", type=int)
+        q.add_argument("--max-bytes", type=int)
+        q.add_argument("--cost", choices=budgets.FILTERS)
+        q.add_argument("-n", "--limit", type=int, default=24 if name == "search" else 0,
+                       help="0 for all results, default 24 for search")
+        q.add_argument("--offset", type=int, default=0)
+        q.add_argument("--json", action="store_true")
+        q.add_argument("--paths", action="store_true")
+    commands.add_parser("states", help="show state names, files and measurements").add_argument("id")
+    check = commands.add_parser("validate", help="check GLBs, previews, states and recipe references")
+    check.add_argument("ids", nargs="*")
+    for name, help_text in [
+        ("show", "show full metadata and measurements"),
+        ("get", "print a path or save a GLB, WebP or JSON file"),
+        ("pack", "save a ZIP with the GLB, credits and recipe parts"),
+    ]:
+        q = commands.add_parser(name, help=help_text)
+        q.add_argument("id")
+        q.add_argument("--state")
+        if name == "get":
+            q.add_argument("--preview", action="store_true", help="select the WebP preview")
+        if name != "show":
+            q.add_argument("-o", "--output", type=Path)
+    for name in ("add", "recipe"):
+        q = commands.add_parser(name, help="add a model and preview" if name == "add" else "add a recipe and preview")
+        if name == "add":
+            q.add_argument("glb", type=Path)
+        q.add_argument("metadata", type=Path, help="metadata.json or recipe.json")
+        q.add_argument("--preview", type=Path, help="default preview.webp beside the JSON file")
+    return parser.parse_args()
+
+
+def output(data):
+    sys.stdout.buffer.write(catalog.encode(data))
+
+
+def info(row):
+    result = dict(row, path=str(path(row)), previewPath=str(catalog.preview_path(row)),
+                  metadata=str(catalog.sidecar(row)))
+    if "states" in row:
+        result["states"] = [
+            dict(s, path=str(path(view)), previewPath=str(catalog.preview_path(view)))
+            for s, view in zip(row["states"], catalog.views(row))
+        ]
+    return result
+
+
+def save(rows, row, args):
+    dest = args.output
+    if args.action == "pack":
+        dest = dest or Path(args.id + ("-" + args.state if args.state else "") + ".zip")
+        require(dest.suffix.lower() == ".zip", "expected a .zip file")
+        data = downloads.pack(rows, row)
+    elif not dest:
+        return print(catalog.regular(catalog.preview_path(row) if args.preview else path(row)))
+    elif args.preview:
+        require(dest.suffix.lower() == ".webp", "expected a .webp file")
+        data = catalog.regular(catalog.preview_path(row)).read_bytes()
+    elif dest.suffix.lower() == ".json":
+        data = downloads.metadata(row)
+    else:
+        require(dest.suffix.lower() == ".glb", "expected a .glb or .json file")
+        data = downloads.payload(rows, row)
+    with dest.open("xb") as file:
+        file.write(data)
+    print(dest.resolve())
+
+
+def main():
+    args = arguments()
+    if args.action == "serve":
+        from server import serve
+        return serve(args.port)
+    if args.action in ("add", "recipe"):
+        return print(catalog.add(args.metadata, args.preview, getattr(args, "glb", None)))
+
+    rows = catalog.load(validate=args.action == "validate")
+    if args.action == "validate":
+        for key in args.ids:
+            catalog.lookup(rows, key)
+        models = [r for r in rows.values() if r["kind"] == "model"]
+        files = sum(1 for m in models for _ in catalog.views(m))
+        previews = sum(1 for r in rows.values() for _ in catalog.views(r))
+        return print(f"{len(models)} models, {files} GLBs, {len(rows) - len(models)} recipes, {previews} previews")
+    if args.action == "states":
+        row = info(catalog.lookup(rows, args.id))
+        return output(dict(id=row["id"], defaultState=row.get("defaultState"), states=row.get("states", [])))
+    if args.action in ("show", "get", "pack"):
+        row = catalog.lookup(rows, args.id, args.state)
+        return output(info(row)) if args.action == "show" else save(rows, row, args)
+
+    matches = find(rows, " ".join(args.words), scope=args.scope, category=args.category, tags=args.tag,
+                   animated=args.animated, state=args.state, stateful=args.stateful, cost=args.cost,
+                   max_bytes=args.max_bytes, max_triangles=args.max_triangles,
+                   limit=args.limit, offset=args.offset)
+    if args.action == "categories":
+        counts = dict(sorted(Counter(row["category"] for row in matches).items()))
+        if args.json:
+            return output(counts)
+        for name, count in counts.items():
+            print(name, count, sep="\t")
+    elif args.paths:
+        paths = [str(path(row)) for row in matches]
+        return output(paths) if args.json else sys.stdout.writelines(p + "\n" for p in paths)
+    elif args.json:
+        output([info(row) for row in matches])
+    else:
+        for row in matches:
+            key = row["id"] + ("/" + row["state"] if catalog.alternate(row) else "")
+            print(key, row["name"], row["category"], path(row), sep="\t")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except BrokenPipeError:
+        pass
+    except (ValueError, OSError, KeyError, TypeError, IndexError, AttributeError, struct.error) as error:
+        sys.exit(f"models: {error}")
+    except KeyboardInterrupt:
+        sys.exit(130)

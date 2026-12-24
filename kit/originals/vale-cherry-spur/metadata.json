@@ -1,0 +1,27 @@
+{
+  "id": "vale-cherry-spur",
+  "name": "Hanging cherry branch",
+  "category": "Nature",
+  "tags": [
+    "fruit",
+    "cherry",
+    "tree",
+    "bough",
+    "leaves",
+    "branch",
+    "orchard"
+  ],
+  "description": "Four hanging pairs on a thin fruiting spur. Mount on a limb at the thick end. Grows along +X.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 21
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

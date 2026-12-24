@@ -1,0 +1,30 @@
+{
+  "id": "tw-daisy-flowerpot",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Daisy flowerpot",
+  "category": "Garden",
+  "tags": [
+    "daisy",
+    "flowerpot",
+    "terracotta",
+    "pot",
+    "flowers",
+    "foliage",
+    "plant",
+    "pink",
+    "stylized"
+  ],
+  "description": "A spray of pale and pink daisies above folded green leaves.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

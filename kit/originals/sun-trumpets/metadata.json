@@ -1,0 +1,33 @@
+{
+  "id": "sun-trumpets",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pot of sun trumpets",
+  "category": "Garden",
+  "description": "Nine six-petalled flowers with a separate opening morph on each head. The Open at noon clip includes stamen and stem-tip movement. Origin under the glazed bowl.",
+  "tags": [
+    "pot",
+    "sun",
+    "trumpets",
+    "blooming",
+    "animated",
+    "foliage",
+    "flower",
+    "bloom",
+    "ceramic",
+    "garden",
+    "morph",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "provenance": "Original geometry with new solid finishes. Generated maps were removed.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

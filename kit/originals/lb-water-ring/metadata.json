@@ -1,0 +1,83 @@
+{
+  "id": "lb-water-ring",
+  "name": "Ripple in a round pan",
+  "category": "Kitchen",
+  "tags": [
+    "pot",
+    "rain",
+    "meniscus",
+    "ring",
+    "circular",
+    "puddle",
+    "ripple",
+    "wave",
+    "drink",
+    "water",
+    "animation",
+    "reflection",
+    "liquid",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/echowater.py#L100",
+  "description": "Place the centre of this water surface 27 mm above the base of the retinned saucepan. The lip turns up against the 216 mm bore. Two rings in 4.8 seconds.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 33
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The ripple advances out from the centre and returns from the curved edge. One transmissive draw, driven by a single weights track on the two animated levels.",
+  "defaultState": "slow",
+  "states": [
+    {
+      "id": "slow",
+      "name": "Slow",
+      "description": "Place the centre of this water surface 27 mm above the base of the retinned saucepan. The lip turns up against the 216 mm bore. Two rings in 4.8 seconds.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "steady",
+      "name": "Steady",
+      "description": "Three impacts, fill to 43 mm.",
+      "lods": [
+        "room-steady"
+      ]
+    },
+    {
+      "id": "fast",
+      "name": "Quick",
+      "description": "Four impacts, fill to 92 mm.",
+      "lods": [
+        "room-fast"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Slow · room",
+      "description": "Two ripples, 27 mm fill."
+    },
+    {
+      "id": "room-steady",
+      "name": "Steady · room",
+      "description": "Three ripples, 43 mm fill."
+    },
+    {
+      "id": "room-fast",
+      "name": "Quick · room",
+      "description": "Four ripples, 92 mm fill."
+    },
+    {
+      "id": "distant",
+      "name": "Still",
+      "description": "Simplified rim for the distant saucepan."
+    }
+  ]
+}

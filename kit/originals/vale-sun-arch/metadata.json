@@ -1,0 +1,41 @@
+{
+  "id": "vale-sun-arch",
+  "name": "Round-headed window bay",
+  "category": "Architecture",
+  "tags": [
+    "window",
+    "arch",
+    "wall",
+    "plaster",
+    "fanlight",
+    "leaded",
+    "diamond",
+    "casement"
+  ],
+  "description": "One plaster bay, 2.928 m square, with an open fanlight and a projecting sill at 766 mm. Face +Z into the room.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 14
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "sun",
+  "states": [
+    {
+      "id": "sun",
+      "name": "Three lights",
+      "description": "One plaster bay, 2.928 m square, with an open fanlight and a projecting sill at 766 mm. Face +Z into the room."
+    },
+    {
+      "id": "leaded",
+      "name": "Leaded",
+      "description": "Diamond leadwork for a hall or reading room."
+    }
+  ]
+}

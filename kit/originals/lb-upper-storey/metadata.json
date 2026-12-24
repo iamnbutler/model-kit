@@ -1,0 +1,58 @@
+{
+  "id": "lb-upper-storey",
+  "name": "Limewash with dressed quoins",
+  "category": "Architecture",
+  "tags": [
+    "terrace",
+    "upper",
+    "house",
+    "stackable",
+    "facade",
+    "ashlar",
+    "plaster",
+    "brick",
+    "street",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/terraces.py#upper",
+  "description": "Three-metre upper floor on a 6.48 by 8.48 m lot. Hang windows at Z zero and −8.48. The flat sides allow another house on the same pitch.",
+  "preview": {
+    "azimuth": -32,
+    "elevation": 21
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "lime",
+  "states": [
+    {
+      "id": "lime",
+      "name": "Limewash",
+      "description": "Three-metre upper floor on a 6.48 by 8.48 m lot. Hang windows at Z zero and −8.48. The flat sides allow another house on the same pitch.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "brick",
+      "name": "Fired brick",
+      "description": "A running bond with a stone string course."
+    },
+    {
+      "id": "stone",
+      "name": "Coursed stone",
+      "description": "Staggered sandstone with long and short corner stones."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Limewash only. Use with the simple sash card."
+    }
+  ]
+}

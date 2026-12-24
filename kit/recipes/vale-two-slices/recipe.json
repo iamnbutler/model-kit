@@ -1,0 +1,125 @@
+{
+  "id": "vale-two-slices",
+  "name": "Two slices of buttered toast",
+  "category": "Food",
+  "tags": [
+    "toast",
+    "butter",
+    "plate",
+    "bread",
+    "breakfast"
+  ],
+  "description": "Two pieces of buttered toast on an oval dish.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 42
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "vale-oval-platter",
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ],
+      "scale": [
+        0.858,
+        0.858,
+        0.858
+      ]
+    },
+    {
+      "id": "lb-tin-slice",
+      "matrix": [
+        0.992546152,
+        0.0,
+        -0.121869344,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.121869344,
+        0.0,
+        0.992546152,
+        0.0,
+        -0.065,
+        0.014,
+        0.005,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-butter-pat",
+      "matrix": [
+        0.913545458,
+        0.0,
+        -0.406736643,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.406736643,
+        0.0,
+        0.913545458,
+        0.0,
+        -0.068238969,
+        0.03,
+        0.011442754,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-tin-slice",
+      "matrix": [
+        0.99026807,
+        0.0,
+        0.139173094,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.139173094,
+        0.0,
+        0.99026807,
+        0.0,
+        0.066,
+        0.014,
+        0.008,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-butter-pat",
+      "matrix": [
+        0.98768834,
+        0.0,
+        -0.156434471,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.156434471,
+        0.0,
+        0.98768834,
+        0.0,
+        0.061203889,
+        0.03,
+        0.013384916,
+        1.0
+      ]
+    }
+  ]
+}

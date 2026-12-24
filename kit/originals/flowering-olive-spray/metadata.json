@@ -1,0 +1,39 @@
+{
+  "id": "flowering-olive-spray",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 24
+  },
+  "name": "Flowering olive spray",
+  "category": "Nature",
+  "tags": [
+    "olive",
+    "foliage",
+    "spray",
+    "flowers",
+    "cutting",
+    "white",
+    "branch",
+    "blossoms",
+    "stem",
+    "vase",
+    "florist",
+    "leaves"
+  ],
+  "description": "One slender cutting with folded silvery leaves and small clusters of cream flowers on a tapered stem.",
+  "placement": {
+    "Origin": "Base of the cut stem",
+    "Stem": "5.48 mm maximum diameter at the foot",
+    "Seat in lb-stem-vase": "139.01 mm above its base, on its centreline"
+  },
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Based on the CC0 1.0 Model Kit original coast-florist-spray:near by Thimblewick. New geometry, surface and any motion changes are original CC0 1.0 work. No external art inputs.",
+  "notes": "Parent coast-florist-spray:near. Rebuilt the cut spray with curved paired leaves, connected branches, clustered four-petal blooms and a single tapered stem fitting the same narrow bottle. Pivot now at the cut."
+}

@@ -1,0 +1,968 @@
+{
+  "id": "lb-hip-cottage",
+  "name": "The shop on the turn",
+  "category": "Buildings",
+  "tags": [
+    "shop",
+    "cottage",
+    "small",
+    "market",
+    "stall",
+    "one",
+    "room",
+    "house",
+    "terracotta",
+    "hipped",
+    "roof",
+    "modular",
+    "street",
+    "limestone",
+    "glazing",
+    "pantile",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/hipcot.py#hip-cottage",
+  "description": "One square room and three street steps. Set the centre at grade. The door opens to a floor at 474 mm. Keep the right wall clear of trim for its handle. Leave 3.06 m clear from the centre towards +Z for the steps. The eaves reach 1.9 m to each side.",
+  "preview": {
+    "azimuth": -33,
+    "elevation": 28
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "A raised sash, an open oak door and a freestanding tiled roof. Remove the roof for a top view. The close floor has sixteen individually replaceable panels.",
+  "parts": [
+    {
+      "id": "lb-limestone-base",
+      "translation": [
+        0.0,
+        0.0,
+        1.708
+      ]
+    },
+    {
+      "id": "lb-lime-entrance",
+      "translation": [
+        0.0,
+        0.474,
+        1.464
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-shop-fanlight",
+      "state": "open",
+      "translation": [
+        0.685,
+        0.474,
+        1.583
+      ]
+    },
+    {
+      "id": "lb-clear-light",
+      "translation": [
+        -0.834,
+        1.148,
+        1.583
+      ]
+    },
+    {
+      "id": "lb-limestone-steps",
+      "translation": [
+        0.685,
+        0.0,
+        1.708
+      ]
+    },
+    {
+      "id": "lb-limestone-base",
+      "translation": [
+        1.708,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        1.464,
+        0.474,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        -0.70710678
+      ]
+    },
+    {
+      "id": "lb-limestone-base",
+      "translation": [
+        0.0,
+        0.0,
+        -1.708
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        0.0,
+        0.474,
+        -1.464
+      ]
+    },
+    {
+      "id": "lb-limestone-base",
+      "translation": [
+        -1.708,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-lime-sash",
+      "translation": [
+        -1.464,
+        0.474,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-box-sash",
+      "state": "raised",
+      "translation": [
+        -1.586,
+        1.236,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-low-return",
+      "translation": [
+        -1.586,
+        0.0,
+        -1.708
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-lime-pier",
+      "translation": [
+        -1.586,
+        0.474,
+        -1.464
+      ]
+    },
+    {
+      "id": "lb-low-return",
+      "translation": [
+        -1.586,
+        0.0,
+        1.708
+      ]
+    },
+    {
+      "id": "lb-lime-pier",
+      "translation": [
+        -1.586,
+        0.474,
+        1.464
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-low-return",
+      "translation": [
+        1.586,
+        0.0,
+        -1.708
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-lime-pier",
+      "translation": [
+        1.586,
+        0.474,
+        -1.464
+      ]
+    },
+    {
+      "id": "lb-low-return",
+      "translation": [
+        1.586,
+        0.0,
+        1.708
+      ]
+    },
+    {
+      "id": "lb-lime-pier",
+      "translation": [
+        1.586,
+        0.474,
+        1.464
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        -1.0979999899864197,
+        0.474,
+        -1.0979999899864197
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        -1.0979999899864197,
+        0.474,
+        -0.3659999966621399
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        -1.0979999899864197,
+        0.474,
+        0.3659999966621399
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        -1.0979999899864197,
+        0.474,
+        1.0979999899864197
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        -0.3659999966621399,
+        0.474,
+        -1.0979999899864197
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        -0.3659999966621399,
+        0.474,
+        -0.3659999966621399
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        -0.3659999966621399,
+        0.474,
+        0.3659999966621399
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        -0.3659999966621399,
+        0.474,
+        1.0979999899864197
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        0.3659999966621399,
+        0.474,
+        -1.0979999899864197
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        0.3659999966621399,
+        0.474,
+        -0.3659999966621399
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        0.3659999966621399,
+        0.474,
+        0.3659999966621399
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        0.3659999966621399,
+        0.474,
+        1.0979999899864197
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        1.0979999899864197,
+        0.474,
+        -1.0979999899864197
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        1.0979999899864197,
+        0.474,
+        -0.3659999966621399
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        1.0979999899864197,
+        0.474,
+        0.3659999966621399
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        1.0979999899864197,
+        0.474,
+        1.0979999899864197
+      ]
+    },
+    {
+      "id": "lb-four-hips",
+      "translation": [
+        0.0,
+        3.402,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "One square room and three street steps. Set the centre at grade. The door opens to a floor at 474 mm. Keep the right wall clear of trim for its handle. Leave 3.06 m clear from the centre towards +Z for the steps. The eaves reach 1.9 m to each side.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-limestone-base",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.0,
+            1.708
+          ]
+        },
+        {
+          "id": "lb-lime-entrance",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.474,
+            1.464
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-shop-fanlight",
+          "state": "room-open",
+          "translation": [
+            0.685,
+            0.474,
+            1.583
+          ]
+        },
+        {
+          "id": "lb-clear-light",
+          "state": "room",
+          "translation": [
+            -0.834,
+            1.148,
+            1.583
+          ]
+        },
+        {
+          "id": "lb-limestone-steps",
+          "state": "room",
+          "translation": [
+            0.685,
+            0.0,
+            1.708
+          ]
+        },
+        {
+          "id": "lb-limestone-base",
+          "state": "room",
+          "translation": [
+            1.708,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-lime-wall",
+          "state": "room",
+          "translation": [
+            1.464,
+            0.474,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            -0.70710678
+          ]
+        },
+        {
+          "id": "lb-limestone-base",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.0,
+            -1.708
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-lime-wall",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.474,
+            -1.464
+          ]
+        },
+        {
+          "id": "lb-limestone-base",
+          "state": "room",
+          "translation": [
+            -1.708,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-lime-sash",
+          "state": "room",
+          "translation": [
+            -1.464,
+            0.474,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-box-sash",
+          "state": "room-up",
+          "translation": [
+            -1.586,
+            1.236,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-low-return",
+          "state": "room",
+          "translation": [
+            -1.586,
+            0.0,
+            -1.708
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "room",
+          "translation": [
+            -1.586,
+            0.474,
+            -1.464
+          ]
+        },
+        {
+          "id": "lb-low-return",
+          "state": "room",
+          "translation": [
+            -1.586,
+            0.0,
+            1.708
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "room",
+          "translation": [
+            -1.586,
+            0.474,
+            1.464
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-low-return",
+          "state": "room",
+          "translation": [
+            1.586,
+            0.0,
+            -1.708
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "room",
+          "translation": [
+            1.586,
+            0.474,
+            -1.464
+          ]
+        },
+        {
+          "id": "lb-low-return",
+          "state": "room",
+          "translation": [
+            1.586,
+            0.0,
+            1.708
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "room",
+          "translation": [
+            1.586,
+            0.474,
+            1.464
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-oak-course",
+          "translation": [
+            0.0,
+            0.474,
+            0.0
+          ],
+          "scale": [
+            1.464,
+            1.464,
+            1.464
+          ]
+        },
+        {
+          "id": "lb-four-hips",
+          "state": "room",
+          "translation": [
+            0.0,
+            3.402,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-limestone-base",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.0,
+            1.708
+          ]
+        },
+        {
+          "id": "lb-lime-entrance",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.474,
+            1.464
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-shop-fanlight",
+          "state": "distant-open",
+          "translation": [
+            0.685,
+            0.474,
+            1.583
+          ]
+        },
+        {
+          "id": "lb-clear-light",
+          "state": "distant",
+          "translation": [
+            -0.834,
+            1.148,
+            1.583
+          ]
+        },
+        {
+          "id": "lb-limestone-steps",
+          "state": "distant",
+          "translation": [
+            0.685,
+            0.0,
+            1.708
+          ]
+        },
+        {
+          "id": "lb-limestone-base",
+          "state": "distant",
+          "translation": [
+            1.708,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-lime-wall",
+          "state": "distant",
+          "translation": [
+            1.464,
+            0.474,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            -0.70710678
+          ]
+        },
+        {
+          "id": "lb-limestone-base",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.0,
+            -1.708
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-lime-wall",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.474,
+            -1.464
+          ]
+        },
+        {
+          "id": "lb-limestone-base",
+          "state": "distant",
+          "translation": [
+            -1.708,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-lime-sash",
+          "state": "distant",
+          "translation": [
+            -1.464,
+            0.474,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-box-sash",
+          "state": "distant-up",
+          "translation": [
+            -1.586,
+            1.236,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-low-return",
+          "state": "distant",
+          "translation": [
+            -1.586,
+            0.0,
+            -1.708
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "distant",
+          "translation": [
+            -1.586,
+            0.474,
+            -1.464
+          ]
+        },
+        {
+          "id": "lb-low-return",
+          "state": "distant",
+          "translation": [
+            -1.586,
+            0.0,
+            1.708
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "distant",
+          "translation": [
+            -1.586,
+            0.474,
+            1.464
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-low-return",
+          "state": "distant",
+          "translation": [
+            1.586,
+            0.0,
+            -1.708
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "distant",
+          "translation": [
+            1.586,
+            0.474,
+            -1.464
+          ]
+        },
+        {
+          "id": "lb-low-return",
+          "state": "distant",
+          "translation": [
+            1.586,
+            0.0,
+            1.708
+          ]
+        },
+        {
+          "id": "lb-lime-pier",
+          "state": "distant",
+          "translation": [
+            1.586,
+            0.474,
+            1.464
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-oak-course",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.474,
+            0.0
+          ],
+          "scale": [
+            1.464,
+            1.464,
+            1.464
+          ]
+        },
+        {
+          "id": "lb-four-hips",
+          "state": "distant",
+          "translation": [
+            0.0,
+            3.402,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

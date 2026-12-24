@@ -1,0 +1,197 @@
+{
+  "id": "writing-nook",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Rainy writing nook",
+  "category": "Furniture",
+  "description": "A walnut desk beside a rain-streaked window with a desk lamp, blotter and unwrapped paper.",
+  "tags": [
+    "rainy",
+    "writing",
+    "nook",
+    "office",
+    "desk",
+    "curtains"
+  ],
+  "parts": [
+    {
+      "id": "walnut-desk",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0.008,
+        1
+      ]
+    },
+    {
+      "id": "enamel-desk-lamp",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -0.365,
+        0.7364,
+        -0.165,
+        1
+      ]
+    },
+    {
+      "id": "leather-blotter",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.7364,
+        0.03,
+        1
+      ]
+    },
+    {
+      "id": "torn-kraft",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0.22705,
+        0.7364,
+        -0.2551659393,
+        1
+      ]
+    },
+    {
+      "id": "cut-twine",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0.309614999236,
+        0.736453289611,
+        -0.070329653361,
+        1
+      ]
+    },
+    {
+      "id": "rain-window",
+      "matrix": [
+        0.970295726276,
+        0,
+        0.2419218956,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.2419218956,
+        0,
+        0.970295726276,
+        0,
+        0,
+        0.293,
+        -1.03,
+        1
+      ]
+    },
+    {
+      "id": "velvet-curtains",
+      "matrix": [
+        0.970295726276,
+        0,
+        0.2419218956,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.2419218956,
+        0,
+        0.970295726276,
+        0,
+        -0.073786178158,
+        2.22,
+        -0.734059803486,
+        1
+      ]
+    },
+    {
+      "id": "sill-plant",
+      "matrix": [
+        0.970295726276,
+        0,
+        0.2419218956,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.2419218956,
+        0,
+        0.970295726276,
+        0,
+        -0.256574103787,
+        0.375,
+        -0.984726064167,
+        1
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 27,
+    "elevation": 19
+  },
+  "source": "Model Kit",
+  "credit": "Astral workshop",
+  "provenance": "Fitted from individual CC0 parts.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

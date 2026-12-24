@@ -1,0 +1,40 @@
+{
+  "id": "gilt-coach-sides",
+  "kind": "model",
+  "category": "Transport",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Adapted from the CC0 1.0 Model Kit originals by Thimblewick (coast-saloon-car:near). All new work is original CC0 1.0. No external art or animation inputs.",
+  "notes": "Parent coast-saloon-car:near. Retained the two lower fascia meshes and repainted their keylines. Built the open posts, jambs, sills and the low aisle side around a true opening without the exterior window image. Seated the window cheeks below the header, shortened the inside sill return and staggered the exposed end grains beneath the eaves. The window header seats on the bay fitting in the assembly. The two fixed sides share an origin. Fit a separate floor, bay, aisle apron and roof. Both carriage ends stay open. Keylines carry no lettering.",
+  "name": "Gilt coach sides",
+  "description": "A pair of green enamel coach sides with ruled gilt trim, walnut posts and exposed returns. An open window bay faces the opposite low sill.",
+  "preview": {
+    "azimuth": -149,
+    "elevation": 21
+  },
+  "tags": [
+    "railway",
+    "train",
+    "carriage",
+    "shell",
+    "side",
+    "livery",
+    "enamel",
+    "window",
+    "bay",
+    "cutaway",
+    "panel",
+    "gilt"
+  ],
+  "placement": {
+    "Origin": "Floor centre",
+    "Station": "Window centre at X −212 mm",
+    "Bay": "2.70 m wide, for coast-walnut-bay at Z −1320 mm",
+    "Aisle": "Positive Z, cut to a low sill"
+  }
+}

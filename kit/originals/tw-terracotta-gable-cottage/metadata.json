@@ -1,0 +1,39 @@
+{
+  "id": "tw-terracotta-gable-cottage",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Terracotta gable cottage",
+  "category": "Buildings",
+  "tags": [
+    "terracotta",
+    "gable",
+    "cottage",
+    "home",
+    "house",
+    "village",
+    "chimney",
+    "tiled",
+    "roof",
+    "orange",
+    "clay",
+    "attic",
+    "building",
+    "architecture",
+    "exterior",
+    "stylized",
+    "gable-cottages"
+  ],
+  "family": "gable-cottages",
+  "description": "Clay roof tiles and a paired set of window boxes below the gable.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}

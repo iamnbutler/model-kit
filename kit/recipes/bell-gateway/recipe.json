@@ -1,0 +1,77 @@
+{
+  "id": "bell-gateway",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Garden bell gateway",
+  "category": "Architecture",
+  "description": "Two weathered piers supporting a swept roof and a hanging bell.",
+  "tags": [
+    "garden",
+    "bell",
+    "gateway",
+    "arch",
+    "temple",
+    "gate"
+  ],
+  "parts": [
+    {
+      "id": "tw-mossy-stone-pier",
+      "translation": [
+        -1.91,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-mossy-stone-pier",
+      "translation": [
+        1.91,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-swept-tile-lintel",
+      "translation": [
+        0,
+        2.910473,
+        0
+      ]
+    },
+    {
+      "id": "tw-jade-bell",
+      "translation": [
+        0,
+        1.020473,
+        0
+      ]
+    },
+    {
+      "id": "tw-lotus-brazier",
+      "translation": [
+        -3.1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-lotus-brazier",
+      "translation": [
+        3.1,
+        0,
+        0
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 14,
+    "elevation": 13
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "tw-red-gable-cottage",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Red gable cottage",
+  "category": "Buildings",
+  "tags": [
+    "red",
+    "gable",
+    "cottage",
+    "home",
+    "house",
+    "village",
+    "chimney",
+    "tiled",
+    "roof",
+    "yellow",
+    "attic",
+    "building",
+    "architecture",
+    "exterior",
+    "stylized",
+    "gable-cottages"
+  ],
+  "family": "gable-cottages",
+  "description": "A cherry-red gable above pale yellow plaster and timber braces.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "tw-striped-muffler",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Striped muffler",
+  "category": "Textiles",
+  "tags": [
+    "striped",
+    "muffler",
+    "cottage",
+    "stylized",
+    "scarf",
+    "winter"
+  ],
+  "description": "Striped muffler with a bottom-centre pivot. 42 × 110.1 × 20.8 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

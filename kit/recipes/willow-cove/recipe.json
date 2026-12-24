@@ -1,0 +1,639 @@
+{
+  "id": "willow-cove",
+  "kind": "recipe",
+  "name": "Willow cove",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "parts": [
+    {
+      "id": "curved-pond-section",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "mossy-pond-bank",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "young-weeping-willow",
+      "translation": [
+        -1.195,
+        0.28806227,
+        -0.916
+      ],
+      "rotation": [
+        0,
+        -0.147809411,
+        0,
+        0.989015863
+      ]
+    },
+    {
+      "id": "waterlogged-snag",
+      "translation": [
+        -1.675,
+        0.018,
+        0.803
+      ],
+      "rotation": [
+        0,
+        0.529919264,
+        0,
+        0.848048096
+      ]
+    },
+    {
+      "id": "bankside-stones",
+      "translation": [
+        -1.64,
+        0.087,
+        0.13
+      ],
+      "rotation": [
+        0,
+        0.662620048,
+        0,
+        0.748955721
+      ]
+    },
+    {
+      "id": "bankside-stones",
+      "translation": [
+        -0.316,
+        0.067,
+        -0.978
+      ],
+      "rotation": [
+        0,
+        0.956304756,
+        0,
+        0.292371705
+      ]
+    },
+    {
+      "id": "bankside-stones",
+      "translation": [
+        -1.624,
+        0.251,
+        -1.282
+      ],
+      "rotation": [
+        0,
+        0.147809411,
+        0,
+        0.989015863
+      ]
+    },
+    {
+      "id": "shallow-ford-stones",
+      "translation": [
+        -1.315,
+        0.077,
+        -0.277
+      ],
+      "rotation": [
+        0,
+        0.207911691,
+        0,
+        0.978147601
+      ]
+    },
+    {
+      "id": "shallow-ford-stones",
+      "translation": [
+        -1.565,
+        0.003,
+        1.32
+      ],
+      "rotation": [
+        0,
+        0.981627183,
+        0,
+        0.190808995
+      ]
+    },
+    {
+      "id": "shallow-ford-stones",
+      "translation": [
+        0.06,
+        0.024,
+        -1.423
+      ],
+      "rotation": [
+        0,
+        0.669130606,
+        0,
+        0.743144825
+      ]
+    },
+    {
+      "id": "shallow-ford-stones",
+      "translation": [
+        0.236,
+        0.075,
+        -1.676
+      ],
+      "rotation": [
+        0,
+        0.992546152,
+        0,
+        0.121869343
+      ]
+    },
+    {
+      "id": "shallow-ford-stones",
+      "translation": [
+        1.756,
+        -0.0178,
+        -1.202
+      ],
+      "rotation": [
+        0,
+        0.936672189,
+        0,
+        0.350207381
+      ]
+    },
+    {
+      "id": "shallow-ford-stones",
+      "translation": [
+        -0.45,
+        0.283,
+        -2.074
+      ],
+      "rotation": [
+        0,
+        0.233445364,
+        0,
+        0.97236992
+      ]
+    },
+    {
+      "id": "wood-sorrel",
+      "translation": [
+        -1.88,
+        0.30817578,
+        -0.393
+      ],
+      "rotation": [
+        0,
+        0.224951054,
+        0,
+        0.974370065
+      ]
+    },
+    {
+      "id": "wood-sorrel",
+      "translation": [
+        -0.715,
+        0.31567867,
+        -1.763
+      ],
+      "rotation": [
+        0,
+        0.833885822,
+        0,
+        0.551936985
+      ]
+    },
+    {
+      "id": "wood-sorrel",
+      "translation": [
+        -1.063,
+        0.33954152,
+        -1.465
+      ],
+      "rotation": [
+        0,
+        0.945518576,
+        0,
+        0.325568154
+      ]
+    },
+    {
+      "id": "wood-sorrel",
+      "translation": [
+        -1.517,
+        0.2971007,
+        -0.448
+      ],
+      "rotation": [
+        0,
+        0.233445364,
+        0,
+        0.97236992
+      ]
+    },
+    {
+      "id": "tufted-bank-grass",
+      "translation": [
+        0.635,
+        0.20172559,
+        -2.045
+      ],
+      "rotation": [
+        0,
+        0.190808995,
+        0,
+        0.981627183
+      ]
+    },
+    {
+      "id": "tufted-bank-grass",
+      "translation": [
+        -1.245,
+        0.28185802,
+        -1.813
+      ],
+      "rotation": [
+        0,
+        0.398749069,
+        0,
+        0.917060074
+      ]
+    },
+    {
+      "id": "tufted-bank-grass",
+      "translation": [
+        -2.038,
+        0.31309613,
+        -0.705
+      ],
+      "rotation": [
+        0,
+        0.824126189,
+        0,
+        0.566406237
+      ]
+    },
+    {
+      "id": "pond-rock-ledge",
+      "translation": [
+        -1.568,
+        0.0,
+        1.292
+      ],
+      "rotation": [
+        0,
+        -0.438371147,
+        0,
+        0.898794046
+      ]
+    },
+    {
+      "id": "lb-bulrushes",
+      "translation": [
+        1.502,
+        0.0,
+        -1.501
+      ],
+      "rotation": [
+        0,
+        -0.406736643,
+        0,
+        0.913545458
+      ],
+      "state": "near"
+    },
+    {
+      "id": "pond-rock-ledge",
+      "translation": [
+        1.52,
+        0.0,
+        -1.489
+      ],
+      "rotation": [
+        0,
+        -0.446197813,
+        0,
+        0.894934362
+      ]
+    },
+    {
+      "id": "lb-flag-iris",
+      "translation": [
+        -0.211,
+        0.22704878,
+        -1.529
+      ],
+      "rotation": [
+        0,
+        0.75470958,
+        0,
+        0.656059029
+      ]
+    },
+    {
+      "id": "lb-lily-raft",
+      "translation": [
+        -0.552,
+        0.0,
+        1.96
+      ],
+      "rotation": [
+        0,
+        0.156434465,
+        0,
+        0.987688341
+      ]
+    },
+    {
+      "id": "lily-raft-roots",
+      "translation": [
+        -0.552,
+        0.0,
+        1.96
+      ],
+      "rotation": [
+        0,
+        0.156434465,
+        0,
+        0.987688341
+      ]
+    },
+    {
+      "id": "lb-yellow-water-lily",
+      "translation": [
+        0.031,
+        0.0,
+        2.165
+      ],
+      "rotation": [
+        0,
+        0.087155743,
+        0,
+        0.996194698
+      ]
+    },
+    {
+      "id": "water-lily-roots",
+      "translation": [
+        0.031,
+        0.0,
+        2.165
+      ],
+      "rotation": [
+        0,
+        0.087155743,
+        0,
+        0.996194698
+      ]
+    },
+    {
+      "id": "lb-yellow-water-lily",
+      "translation": [
+        -1.021,
+        0.0,
+        1.785
+      ],
+      "rotation": [
+        0,
+        0.882947593,
+        0,
+        0.469471563
+      ]
+    },
+    {
+      "id": "water-lily-roots",
+      "translation": [
+        -1.021,
+        0.0,
+        1.785
+      ],
+      "rotation": [
+        0,
+        0.882947593,
+        0,
+        0.469471563
+      ]
+    },
+    {
+      "id": "lb-lily-raft",
+      "translation": [
+        1.878,
+        0.0,
+        0.913
+      ],
+      "rotation": [
+        0,
+        0.566406237,
+        0,
+        0.824126189
+      ]
+    },
+    {
+      "id": "lily-raft-roots",
+      "translation": [
+        1.878,
+        0.0,
+        0.913
+      ],
+      "rotation": [
+        0,
+        0.566406237,
+        0,
+        0.824126189
+      ]
+    },
+    {
+      "id": "lb-yellow-water-lily",
+      "translation": [
+        1.529,
+        0.0,
+        1.474
+      ],
+      "rotation": [
+        0,
+        0.267238376,
+        0,
+        0.963630453
+      ]
+    },
+    {
+      "id": "water-lily-roots",
+      "translation": [
+        1.529,
+        0.0,
+        1.474
+      ],
+      "rotation": [
+        0,
+        0.267238376,
+        0,
+        0.963630453
+      ]
+    },
+    {
+      "id": "lb-yellow-water-lily",
+      "translation": [
+        2.018,
+        0.0,
+        -0.656
+      ],
+      "rotation": [
+        0,
+        -0.207911691,
+        0,
+        0.978147601
+      ]
+    },
+    {
+      "id": "water-lily-roots",
+      "translation": [
+        2.018,
+        0.0,
+        -0.656
+      ],
+      "rotation": [
+        0,
+        -0.207911691,
+        0,
+        0.978147601
+      ]
+    },
+    {
+      "id": "lb-yellow-water-lily",
+      "translation": [
+        -0.791,
+        0.0,
+        -0.109
+      ],
+      "rotation": [
+        0,
+        0.156434465,
+        0,
+        0.987688341
+      ]
+    },
+    {
+      "id": "water-lily-roots",
+      "translation": [
+        -0.791,
+        0.0,
+        -0.109
+      ],
+      "rotation": [
+        0,
+        0.156434465,
+        0,
+        0.987688341
+      ]
+    },
+    {
+      "id": "lb-mallard-hen",
+      "translation": [
+        -0.3,
+        0.0,
+        1.34
+      ],
+      "rotation": [
+        0,
+        0.979649473,
+        0,
+        0.200715994
+      ],
+      "state": "still"
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        0.18346218,
+        0.0,
+        1.3640192
+      ],
+      "rotation": [
+        0,
+        0.9998304,
+        0,
+        0.018416576
+      ],
+      "state": "near"
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        0.44743582,
+        0.0,
+        1.44777281
+      ],
+      "rotation": [
+        0,
+        -0.99815026,
+        0,
+        0.060795211
+      ],
+      "state": "near"
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        0.71908665,
+        0.0,
+        1.39779852
+      ],
+      "rotation": [
+        0,
+        -0.97261859,
+        0,
+        0.232407138
+      ],
+      "state": "near"
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        0.89975673,
+        0.0,
+        1.10610262
+      ],
+      "rotation": [
+        0,
+        -0.947299675,
+        0,
+        0.320348758
+      ],
+      "state": "near"
+    }
+  ],
+  "category": "Nature",
+  "tags": [
+    "pond",
+    "water",
+    "cutaway",
+    "bank",
+    "wetland",
+    "willow",
+    "mallard",
+    "duckling",
+    "lily",
+    "iris",
+    "rushes",
+    "summer"
+  ],
+  "description": "A willow leans over a mallard and four ducklings. A curved cut through the bank and water shows roots growing down to the bed.",
+  "preview": {
+    "azimuth": -11,
+    "elevation": 23.5
+  },
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "credit": "Twitter workshop and Thimblewick workshop",
+  "provenance": "Original CC0 1.0 arrangement of CC0 1.0 components. Each model retains its own source and credit.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "notes": "Static rest placement for close views. The brood, willow sprays and lilies are still. The waterline carries no wake.",
+  "placement": {
+    "Origin": "Waterline centre, Y = 0",
+    "Water": "5.00 m diameter with 225 degrees of open cut",
+    "Bank": "135 degree crescent, seated from the pond origin with no offset",
+    "Base": "872 mm below water level",
+    "Facing": "The open side faces +Z and +X. All sides are finished."
+  }
+}

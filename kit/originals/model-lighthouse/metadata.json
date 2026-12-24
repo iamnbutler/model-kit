@@ -1,0 +1,29 @@
+{
+  "id": "model-lighthouse",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Striped model lighthouse",
+  "category": "Games",
+  "description": "A tapering red and ivory harbour beacon with a glazed light, dark uprights and a brass finial.",
+  "tags": [
+    "striped",
+    "model",
+    "lighthouse",
+    "toy",
+    "beacon",
+    "tower",
+    "coastal",
+    "miniature",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 12
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "lb-bread-crumbs",
+  "name": "Scattered crumbs",
+  "category": "Food",
+  "tags": [
+    "toast",
+    "crumbs",
+    "bread",
+    "pastry",
+    "breakfast",
+    "debris",
+    "scatter",
+    "surface",
+    "dressing",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/loaf.py#crumbs",
+  "description": "A palm-width scatter for the bottom of a plate. Keep each group close to the bread.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 45
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

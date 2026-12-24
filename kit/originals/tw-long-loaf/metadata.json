@@ -1,0 +1,28 @@
+{
+  "id": "tw-long-loaf",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Long loaf",
+  "category": "Food",
+  "tags": [
+    "long",
+    "loaf",
+    "bread",
+    "baguette",
+    "bakery",
+    "stylized",
+    "market"
+  ],
+  "description": "Long loaf with a bottom-centre pivot. 60.1 × 20.6 × 15.4 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 47
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

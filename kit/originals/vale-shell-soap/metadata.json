@@ -1,0 +1,26 @@
+{
+  "id": "vale-shell-soap",
+  "name": "Scallop shell soap",
+  "category": "Kitchen",
+  "tags": [
+    "pink",
+    "soap",
+    "shell",
+    "bath",
+    "scent",
+    "toiletry"
+  ],
+  "description": "A moulded fan of pink soap with eleven ribs.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 42
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

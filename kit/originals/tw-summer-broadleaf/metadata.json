@@ -1,0 +1,31 @@
+{
+  "id": "tw-summer-broadleaf",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Summer broadleaf",
+  "category": "Nature",
+  "tags": [
+    "summer",
+    "broadleaf",
+    "tree",
+    "canopy",
+    "leaves",
+    "foliage",
+    "trunk",
+    "green",
+    "forest",
+    "stylized"
+  ],
+  "description": "A branching tree with painted leaf clusters and a faceted trunk.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 13
+  },
+  "license": "CC0-1.0"
+}

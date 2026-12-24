@@ -1,0 +1,28 @@
+{
+  "id": "model-cottage-2",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Model cottage 2",
+  "category": "Games",
+  "description": "A painted paper house with a pitched roof, chimneys and inset windows.",
+  "tags": [
+    "model",
+    "cottage",
+    "house",
+    "miniature",
+    "toy",
+    "detailed",
+    "miniature-cottage"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 25
+  },
+  "family": "miniature-cottage",
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

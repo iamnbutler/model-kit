@@ -1,0 +1,54 @@
+{
+  "id": "lb-scooped-flour",
+  "name": "Scoop in a flour sack",
+  "category": "Food",
+  "tags": [
+    "measure",
+    "sack",
+    "flour",
+    "mill",
+    "bakery",
+    "kitchen",
+    "food",
+    "linen",
+    "cereals",
+    "grain",
+    "dipper",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/measure.py#scooped-flour",
+  "description": "A little flour dug from a mill sack. The scoop is set into the surface, handle lifted clear of the cuff.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 37
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-mill-sack",
+      "state": "flour"
+    },
+    {
+      "id": "lb-grain-dipper",
+      "translation": [
+        0.017,
+        0.5725098,
+        0.017
+      ],
+      "rotation": [
+        0.26819815,
+        -0.31847212,
+        0.1188236,
+        0.90140236
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lb-tied-parcel",
+  "name": "Brown paper parcel",
+  "category": "Containers",
+  "tags": [
+    "post",
+    "cargo",
+    "delivery",
+    "parcel",
+    "twine",
+    "string",
+    "shopping",
+    "package",
+    "station",
+    "wrapped",
+    "knot",
+    "kraft",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cord.py#brown",
+  "description": "A 33 by 23 cm parcel with pressed end folds and a loose string bow. Centre of the base at the origin. Long edge along X.",
+  "preview": {
+    "azimuth": -33,
+    "elevation": 29
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A 33 by 23 cm parcel with pressed end folds and a loose string bow. Centre of the base at the origin. Long edge along X.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "String and folded ends baked onto a plain twelve-triangle box."
+    }
+  ]
+}

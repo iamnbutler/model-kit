@@ -1,0 +1,71 @@
+{
+  "id": "lb-workshop-clock",
+  "name": "Ten past ten",
+  "category": "Objects",
+  "tags": [
+    "time",
+    "wall",
+    "clock",
+    "regulator",
+    "pendant",
+    "pendulum",
+    "walnut",
+    "case",
+    "hands",
+    "roman",
+    "numerals",
+    "face",
+    "tick",
+    "mechanism",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/timepiece.py#workshop-clock",
+  "description": "A walnut drop dial with a swinging bob. The hour hand turns 30 degrees an hour and the minute hand six degrees a minute. Rotate both clockwise about −Z.",
+  "preview": {
+    "azimuth": 15,
+    "elevation": 11
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-drop-clock",
+      "state": "running"
+    },
+    {
+      "id": "lb-spade-hand",
+      "translation": [
+        0.0,
+        0.0,
+        0.108
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.46174861,
+        -0.88701083
+      ]
+    },
+    {
+      "id": "lb-spear-hand",
+      "translation": [
+        0.0,
+        0.0,
+        0.1126
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.5,
+        0.8660254
+      ]
+    }
+  ]
+}

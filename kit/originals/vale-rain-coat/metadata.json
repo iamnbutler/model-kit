@@ -1,0 +1,27 @@
+{
+  "id": "vale-rain-coat",
+  "name": "Coat over a chair",
+  "category": "Textiles",
+  "tags": [
+    "wet",
+    "rain",
+    "coat",
+    "wool",
+    "woollen",
+    "drape",
+    "clothing"
+  ],
+  "description": "Tucked cuffs, stitched edges and brass buttons. Floor pivot shared with the five-rod chair.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 21
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

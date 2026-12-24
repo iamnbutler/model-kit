@@ -1,0 +1,28 @@
+{
+  "id": "tw-cobalt-teapot",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cobalt teapot",
+  "category": "Kitchen",
+  "tags": [
+    "cobalt",
+    "teapot",
+    "tea",
+    "ceramic",
+    "porcelain",
+    "stylized",
+    "market"
+  ],
+  "description": "Cobalt teapot with a bottom-centre pivot. 40.3 × 22 × 24 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

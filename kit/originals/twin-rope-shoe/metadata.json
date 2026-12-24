@@ -1,0 +1,37 @@
+{
+  "id": "twin-rope-shoe",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Twin hoist rope shoe",
+  "category": "Hardware",
+  "description": "Two flared cable sockets on a bolted casting with long mounting straps. Origin between the top collars. Cable centres are 62 mm either side along X.",
+  "credit": "Astral workshop",
+  "createdFor": "Astral",
+  "summary": "Original cable fitting and metal finishes.",
+  "tags": [
+    "twin",
+    "hoist",
+    "rope",
+    "shoe",
+    "cable",
+    "socket",
+    "elevator",
+    "lift",
+    "bracket",
+    "termination",
+    "ferrule",
+    "plate",
+    "industrial",
+    "brass",
+    "enamel",
+    "machinery"
+  ],
+  "source": "Astral",
+  "provenance": "Used the separate shoe drawing and default untextured workshop. Reduced small screw and collar segments. Omitted the car, cables and instrument.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}

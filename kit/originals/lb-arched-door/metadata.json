@@ -1,0 +1,72 @@
+{
+  "id": "lb-arched-door",
+  "name": "Arch over six panels",
+  "category": "Architecture",
+  "tags": [
+    "front",
+    "door",
+    "fanlight",
+    "late",
+    "house",
+    "stoop",
+    "residential",
+    "home",
+    "blue",
+    "red",
+    "street",
+    "key",
+    "keystone",
+    "glazed",
+    "glass",
+    "letter",
+    "box",
+    "apartment",
+    "terrace",
+    "panelled",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/arches.py#front",
+  "description": "A recessed 1.48 m entrance with a tapering keystone and a bright glass fan. Set on the sill between two front room walls. Mount a knocker at Y 1.406, Z −0.038.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "blue",
+  "states": [
+    {
+      "id": "blue",
+      "name": "Deep blue",
+      "description": "A recessed 1.48 m entrance with a tapering keystone and a bright glass fan. Set on the sill between two front room walls. Mount a knocker at Y 1.406, Z −0.038.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red paint",
+      "description": "The same stone arch with a red door.",
+      "lods": [
+        "red-far"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant blue",
+      "description": "Two shallow stone jambs and a painted arch."
+    },
+    {
+      "id": "red-far",
+      "name": "Distant red",
+      "description": "Red entrance with painted panels."
+    }
+  ]
+}

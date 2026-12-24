@@ -1,0 +1,84 @@
+{
+  "id": "lb-gold-rim-tea",
+  "name": "Tea on gilt china",
+  "category": "Kitchen",
+  "tags": [
+    "tea",
+    "coffee",
+    "porcelain",
+    "tea-time",
+    "pair",
+    "breakfast",
+    "service",
+    "saucer",
+    "table",
+    "setting",
+    "gilding",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/scrollware.py#gold-rim-tea",
+  "description": "Two cups of tea set for opposite hands. Each handle points out across its saucer.",
+  "preview": {
+    "azimuth": 11,
+    "elevation": 32
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-footed-saucer",
+      "state": "table",
+      "translation": [
+        -0.082,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-scroll-cup",
+      "state": "table-tea",
+      "translation": [
+        -0.082,
+        0.006,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.9953962,
+        0.0,
+        0.09584575
+      ]
+    },
+    {
+      "id": "lb-footed-saucer",
+      "state": "table",
+      "translation": [
+        0.082,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-scroll-cup",
+      "state": "table-tea",
+      "translation": [
+        0.082,
+        0.006,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.09584575,
+        0.0,
+        0.9953962
+      ]
+    }
+  ]
+}

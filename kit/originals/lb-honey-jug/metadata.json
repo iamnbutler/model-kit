@@ -1,0 +1,49 @@
+{
+  "id": "lb-honey-jug",
+  "name": "Honey glaze pitcher",
+  "category": "Kitchen",
+  "tags": [
+    "large",
+    "jug",
+    "pitcher",
+    "stoneware",
+    "yellow",
+    "ceramics",
+    "handle",
+    "pottery",
+    "honey",
+    "breakfast",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/slip.py#<lambda>",
+  "description": "A full belly, deep thumb crook and a pinched yellow pouring lip. The handle points along +X.",
+  "preview": {
+    "azimuth": -28,
+    "elevation": 21
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A full belly, deep thumb crook and a pinched yellow pouring lip. The handle points along +X.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A reduced version for a window or high shelf."
+    }
+  ]
+}

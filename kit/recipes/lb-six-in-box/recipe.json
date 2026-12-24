@@ -1,0 +1,214 @@
+{
+  "id": "lb-six-in-box",
+  "name": "Brushes and pencils",
+  "category": "Tools",
+  "tags": [
+    "brush",
+    "pencil",
+    "paintbox",
+    "drawing",
+    "paint",
+    "storage",
+    "supplies",
+    "wood",
+    "cedar",
+    "sable",
+    "round",
+    "miniature",
+    "pigment",
+    "low-poly",
+    "sliding",
+    "movement",
+    "lid"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/packbrush.py#six-in-box",
+  "description": "Two washes and two points, plus a pair of pencils. The cover can be added over the full set for carrying.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 51
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-brush-box",
+      "state": "uncovered"
+    },
+    {
+      "id": "lb-sable-mop",
+      "state": "table",
+      "translation": [
+        0.052,
+        0.0062,
+        -0.031
+      ]
+    },
+    {
+      "id": "lb-sable-mop",
+      "state": "table",
+      "translation": [
+        -0.041,
+        0.0062,
+        -0.0206
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        0.033,
+        0.0062,
+        -0.0092
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        0.053,
+        0.0062,
+        0.0091
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "lb-blacklead",
+      "state": "slate",
+      "translation": [
+        -0.055,
+        0.0062,
+        0.0316
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-blacklead",
+      "translation": [
+        0.049,
+        0.0062,
+        0.021
+      ]
+    }
+  ],
+  "defaultState": "uncovered",
+  "states": [
+    {
+      "id": "uncovered",
+      "name": "Uncovered",
+      "description": "Two washes and two points, plus a pair of pencils. The cover can be added over the full set for carrying."
+    },
+    {
+      "id": "slide",
+      "name": "Sliding lid",
+      "description": "A lid sliding in its rebates over four brushes and two pencils. Fitted inside the rails.",
+      "parts": [
+        {
+          "id": "lb-brush-box",
+          "state": "slide"
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "table",
+          "translation": [
+            0.052,
+            0.0062,
+            -0.031
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "table",
+          "translation": [
+            -0.041,
+            0.0062,
+            -0.0206
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.89,
+            0.89,
+            0.89
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "table",
+          "translation": [
+            0.033,
+            0.0062,
+            -0.0092
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "table",
+          "translation": [
+            0.053,
+            0.0062,
+            0.0091
+          ],
+          "scale": [
+            0.89,
+            0.89,
+            0.89
+          ]
+        },
+        {
+          "id": "lb-blacklead",
+          "state": "slate",
+          "translation": [
+            -0.055,
+            0.0062,
+            0.0316
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-blacklead",
+          "translation": [
+            0.049,
+            0.0062,
+            0.021
+          ]
+        }
+      ]
+    }
+  ]
+}

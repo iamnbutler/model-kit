@@ -1,0 +1,30 @@
+{
+  "id": "tw-round-scent-bottle",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Round scent bottle",
+  "category": "Objects",
+  "tags": [
+    "round",
+    "scent",
+    "bottle",
+    "cottage",
+    "stylized",
+    "perfume",
+    "glass",
+    "blue",
+    "gold"
+  ],
+  "description": "Round scent bottle with a bottom-centre pivot. 12 × 20.9 × 12 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "travel-hatbox",
+  "kind": "model",
+  "category": "Containers",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New 24-sided hatbox with twin stitch rows, piping, handle studs and a low latch inside the rack envelope. Aligned each binding to the 24 flats of the lid and basket. Seated 46 stitches in each row, leaving the buckle clear. Straw and thread now use a matte nonmetallic finish. Closed and upright with a fixed leather handle. Keep 258 mm of headroom above the bearing face.",
+  "name": "Round travel hatbox",
+  "description": "A compact round travel case with a red leather lid, stitched welt, curved handle with brass studs and a small brass closure.",
+  "preview": {
+    "azimuth": -22,
+    "elevation": 29
+  },
+  "tags": [
+    "luggage",
+    "leather",
+    "hatbox",
+    "bandbox",
+    "case",
+    "travel",
+    "carriage",
+    "rack",
+    "handle",
+    "stitching"
+  ],
+  "placement": {
+    "Origin": "Base centre",
+    "Facing": "Closure along positive Z",
+    "Seat": "On coast-luggage-rack at (0, 42, 230) mm",
+    "Size": "388.84 × 257.136 × 388.92 mm including the trim"
+  }
+}

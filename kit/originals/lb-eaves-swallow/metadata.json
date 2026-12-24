@@ -1,0 +1,77 @@
+{
+  "id": "lb-eaves-swallow",
+  "name": "Swallow under the eaves",
+  "category": "Nature",
+  "tags": [
+    "swallow",
+    "russet",
+    "bird",
+    "insectivore",
+    "summer",
+    "wing",
+    "flight",
+    "fork",
+    "streamer",
+    "tail",
+    "feather",
+    "wildlife",
+    "animation",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/eavesflight.py#eaves",
+  "description": "A blue swallow with a russet bib, pearl bars on the tail and two long streamers. The pivot sits between the wing roots. The beak points along +X.",
+  "preview": {
+    "azimuth": 37.0,
+    "elevation": 32.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A single mesh and material at each distance. Seven glides break up the wing beats in a 7.2-second loop. Carry the origin along the flight path.",
+  "defaultState": "glide",
+  "states": [
+    {
+      "id": "glide",
+      "name": "Glide",
+      "description": "A blue swallow with a russet bib, pearl bars on the tail and two long streamers. The pivot sits between the wing roots. The beak points along +X.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "flight",
+      "name": "In flight",
+      "description": "Twenty wing beats in short bursts. The wrist draws back on the rise. The tail opens at the change of stroke.",
+      "lods": [
+        "room-flight",
+        "distant-flight"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street glide",
+      "description": "Fewer span sections, a smaller atlas and a simpler eye. Forward is +X."
+    },
+    {
+      "id": "room-flight",
+      "name": "Street flight",
+      "description": "Fewer wing sections. The same timing lets you switch on the same frame."
+    },
+    {
+      "id": "distant",
+      "name": "Distant glide",
+      "description": "Forked outline for the roofline. Colour comes from the vertices."
+    },
+    {
+      "id": "distant-flight",
+      "name": "Distant flight",
+      "description": "The same timing with five moving shapes, thin vanes and no texture."
+    }
+  ]
+}

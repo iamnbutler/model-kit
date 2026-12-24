@@ -1,0 +1,287 @@
+{
+  "id": "window-table-carriage",
+  "kind": "recipe",
+  "name": "Window table carriage",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "parts": [
+    {
+      "id": "cinder-embankment",
+      "translation": [
+        0,
+        -0.429,
+        0
+      ]
+    },
+    {
+      "id": "eight-sleeper-track",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "coach-bogie",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "open-coach-underframe",
+      "translation": [
+        0,
+        1.115,
+        0
+      ]
+    },
+    {
+      "id": "gilt-coach-sides",
+      "translation": [
+        0,
+        1.115,
+        0
+      ]
+    },
+    {
+      "id": "coast-carpet",
+      "translation": [
+        -0.212,
+        1.115,
+        -1.1
+      ]
+    },
+    {
+      "id": "coast-walnut-bay",
+      "translation": [
+        -0.212,
+        1.115,
+        -1.32
+      ]
+    },
+    {
+      "id": "walnut-window-apron",
+      "translation": [
+        -0.212,
+        1.115,
+        1.32
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "barrel-coach-roof",
+      "translation": [
+        1.98,
+        3.49,
+        0
+      ]
+    },
+    {
+      "id": "brass-pull-blind",
+      "translation": [
+        -0.212,
+        3.341,
+        -1.251
+      ]
+    },
+    {
+      "id": "coast-sunshade",
+      "translation": [
+        -0.212,
+        3.341,
+        -1.468
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "narrow-velvet-banquette",
+      "translation": [
+        -1.127,
+        1.115,
+        -0.625
+      ],
+      "rotation": [
+        0.0,
+        0.7071067812,
+        0.0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "narrow-velvet-banquette",
+      "translation": [
+        0.703,
+        1.115,
+        -0.625
+      ],
+      "rotation": [
+        0.0,
+        -0.7071067812,
+        0.0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "coast-slide-table",
+      "translation": [
+        -0.212,
+        1.819,
+        -1.267
+      ],
+      "state": "center"
+    },
+    {
+      "id": "tea-mug",
+      "translation": [
+        -0.321,
+        1.859,
+        -1.007
+      ],
+      "rotation": [
+        0.0,
+        0.0784590957,
+        0.0,
+        0.9969173337
+      ]
+    },
+    {
+      "id": "day-return-ticket",
+      "translation": [
+        -0.121,
+        1.859,
+        -0.944
+      ],
+      "rotation": [
+        0.0,
+        0.1822355255,
+        0.0,
+        0.9832549076
+      ]
+    },
+    {
+      "id": "seaside-pocket-guide",
+      "translation": [
+        0.554,
+        1.586,
+        -0.701
+      ],
+      "rotation": [
+        0.0,
+        -0.4848096202,
+        0.0,
+        0.8746197071
+      ]
+    },
+    {
+      "id": "coast-oval-mirror",
+      "translation": [
+        1.548,
+        2.442,
+        1.259
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "luggage-rack-hangers",
+      "translation": [
+        1.752,
+        3.033,
+        0.09
+      ],
+      "rotation": [
+        0.0,
+        -0.7071067812,
+        0.0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "coast-luggage-rack",
+      "translation": [
+        1.752,
+        3.033,
+        0.09
+      ],
+      "rotation": [
+        0.0,
+        -0.7071067812,
+        0.0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "travel-hatbox",
+      "translation": [
+        1.522,
+        3.075,
+        0.09
+      ],
+      "rotation": [
+        0.0,
+        -0.7071067812,
+        0.0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "hanging-opal-sconce",
+      "translation": [
+        1.489,
+        2.651,
+        -1.263
+      ]
+    }
+  ],
+  "category": "Transport",
+  "tags": [
+    "train",
+    "carriage",
+    "compartment",
+    "cutaway",
+    "railway",
+    "coach",
+    "track",
+    "bogie",
+    "window",
+    "table",
+    "velvet",
+    "luggage",
+    "interior"
+  ],
+  "description": "One open bay of a passenger carriage on a ballasted track. Two facing velvet seats share a sliding table by the window. The short barrel roof carries a brass luggage rack and a round case.",
+  "preview": {
+    "azimuth": -17,
+    "elevation": 25
+  },
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "credit": "Twitter workshop, Thimblewick and Astral workshop",
+  "provenance": "Original CC0 1.0 arrangement and standalone CC0 1.0 components. Each component keeps its original source and credit.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "notes": "Static cutaway at rest. The rail heads meet one two-axle bogie. Both ends are open, and the aisle side is cut to the sill. The independent table uses its center state.",
+  "placement": {
+    "Origin": "Midpoint between rail heads at Y = 0",
+    "Track": "4.80 m along X, 1.435 m gauge",
+    "Floor": "1.115 m above rail",
+    "Window": "2.70 m bay facing positive Z",
+    "Base": "Extends 950 mm below rail height"
+  }
+}

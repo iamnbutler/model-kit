@@ -1,0 +1,50 @@
+{
+  "id": "lb-tea-cloth",
+  "name": "Red stripe tablecloth",
+  "category": "Textiles",
+  "tags": [
+    "linen",
+    "kitchen",
+    "cloth",
+    "table",
+    "tea",
+    "embroidered",
+    "fabric",
+    "drape",
+    "stripe",
+    "dinner",
+    "rustic",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/joiners.py#cloth",
+  "description": "A light cloth cut for a 135 by 82.6 cm table. Place at the tabletop with a 2 mm allowance for the linen.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 25
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Gravity and bend constraints shape the corner folds. The mesh is rigid and the field is flat for tableware.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A light cloth cut for a 135 by 82.6 cm table. Place at the tabletop with a 2 mm allowance for the linen.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The same cotton cloth with simpler edges."
+    }
+  ]
+}

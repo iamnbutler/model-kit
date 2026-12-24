@@ -1,0 +1,63 @@
+{
+  "id": "lb-hill-guard",
+  "name": "Coped parapet for a steep street",
+  "category": "Architecture",
+  "tags": [
+    "stone",
+    "summer",
+    "street",
+    "ashlar",
+    "masonry",
+    "ochre",
+    "limestone",
+    "guard",
+    "parapet",
+    "railing",
+    "edge",
+    "walkway",
+    "hill",
+    "alley",
+    "drop",
+    "wall",
+    "coping",
+    "balcony",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/rubble.py#guard",
+  "description": "Centre the front toe over the retaining face, on the high pavement. The wall extends 244 mm behind the pivot and the coping sheds water on both sides. Length 2.928 m, height 948 mm.",
+  "preview": {
+    "azimuth": -23.0,
+    "elevation": 22.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One opaque draw. Irregular stretchers, pale mortar and moss in the joints share a repeating bed of stone.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Centre the front toe over the retaining face, on the high pavement. The wall extends 244 mm behind the pivot and the coping sheds water on both sides. Length 2.928 m, height 948 mm.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Smaller colour sheet, with the same span."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A compact silhouette and a small, filtered colour map."
+    }
+  ]
+}

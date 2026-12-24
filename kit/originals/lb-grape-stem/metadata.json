@@ -1,0 +1,78 @@
+{
+  "id": "lb-grape-stem",
+  "name": "Climbing grapevine",
+  "category": "Nature",
+  "tags": [
+    "vine",
+    "grape",
+    "leaves",
+    "plant",
+    "greenery",
+    "arch",
+    "stone",
+    "wall",
+    "climbing",
+    "hanging",
+    "trellis",
+    "shade",
+    "balcony",
+    "foliage",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/viticulture.py#trellis",
+  "description": "A twisting stem with eight shoots, fastened to a wall. The wood rises from the base at the origin and leans to the right. Place on a support facing +Z.",
+  "preview": {
+    "azimuth": 9,
+    "elevation": 5
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Single cutout material. Serrated leaves overlap in depth to cast broken shadows. Two original vein patterns and fine embossed relief at close range.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "A twisting stem with eight shoots, fastened to a wall. The wood rises from the base at the origin and leans to the right. Place on a support facing +Z.",
+      "lods": [
+        "room",
+        "light",
+        "distant"
+      ]
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze",
+      "description": "A short gust turns the leaves at their stalks. Wood and attachment points stay still.",
+      "lods": [
+        "rustle"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simplified leaf folds with the same outline, at the same attachment point."
+    },
+    {
+      "id": "rustle",
+      "name": "Light breeze",
+      "description": "Same movement on the lighter room mesh."
+    },
+    {
+      "id": "light",
+      "name": "Light",
+      "description": "A single bent cane and cutout leaves. Best from in front."
+    },
+    {
+      "id": "distant",
+      "name": "Across a street",
+      "description": "Thin woody carrier and cutout leaves with a normal map. Best seen within 25 degrees of the front."
+    }
+  ]
+}

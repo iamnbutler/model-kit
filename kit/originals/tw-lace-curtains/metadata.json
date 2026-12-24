@@ -1,0 +1,29 @@
+{
+  "id": "tw-lace-curtains",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Lace curtains",
+  "category": "Textiles",
+  "tags": [
+    "lace",
+    "curtains",
+    "cottage",
+    "stylized",
+    "drapes",
+    "wood",
+    "finials",
+    "window"
+  ],
+  "description": "Lace curtains with a bottom-centre pivot. 341.6 × 273.9 × 20.7 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "lb-oak-rain-butt",
+  "name": "Oak rain butt",
+  "category": "Containers",
+  "tags": [
+    "rain",
+    "barrel",
+    "tub",
+    "garden",
+    "tap",
+    "spigot",
+    "vessel",
+    "staves",
+    "oak",
+    "water",
+    "cooper",
+    "brass",
+    "iron",
+    "hoop",
+    "yard",
+    "catchment",
+    "gutter",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/brasscock.py#barrel",
+  "description": "An open oak water butt with four worn hoops, an uneven rim and a curved brass tap. Place the base on the ground with the tap towards +Z. The head of the staves is about 800 mm high.",
+  "preview": {
+    "azimuth": 32.0,
+    "elevation": 22.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One opaque draw. Open tap on the three larger sizes. Fill at 752 mm with a regular polygon of apothem 241 mm. The front flat runs along X.",
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "At the pump",
+      "description": "An open oak water butt with four worn hoops, an uneven rim and a curved brass tap. Place the base on the ground with the tap towards +Z. The head of the staves is about 800 mm high.",
+      "lods": [
+        "room",
+        "distant",
+        "horizon"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "By the door",
+      "description": "Twelve staves around the water line, with worn hoops in the wood atlas and an open tap."
+    },
+    {
+      "id": "distant",
+      "name": "Across the garden",
+      "description": "Eight flats on the water line. The inlet and tap are still open. Use a smaller sheet of colour beyond the gate."
+    },
+    {
+      "id": "horizon",
+      "name": "From a hill",
+      "description": "A seven-sided water line. The bowl stays open and the projecting tap is solid. Use for a yard no more than a few pixels high."
+    }
+  ]
+}

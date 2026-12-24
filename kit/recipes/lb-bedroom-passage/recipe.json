@@ -1,0 +1,74 @@
+{
+  "id": "lb-bedroom-passage",
+  "name": "Panelled doorway",
+  "category": "Architecture",
+  "tags": [
+    "door",
+    "wall",
+    "doorway",
+    "passage",
+    "bedroom",
+    "interior",
+    "opening",
+    "frame",
+    "partition",
+    "plaster",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/landingdoor.py#bedroom-passage",
+  "description": "A clear 972 mm passage at the stops.",
+  "preview": {
+    "azimuth": -24,
+    "elevation": 16
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-lime-passage"
+    },
+    {
+      "id": "lb-green-panels",
+      "state": "swing",
+      "translation": [
+        0.0,
+        0.0,
+        -0.122
+      ]
+    }
+  ],
+  "defaultState": "door",
+  "states": [
+    {
+      "id": "door",
+      "name": "With door",
+      "description": "A clear 972 mm passage at the stops."
+    },
+    {
+      "id": "clear",
+      "name": "Open passage",
+      "description": "Cream architraves frame an open passage between rooms.",
+      "parts": [
+        {
+          "id": "lb-lime-passage"
+        },
+        {
+          "id": "lb-green-panels",
+          "state": "clear",
+          "translation": [
+            0.0,
+            0.0,
+            -0.122
+          ]
+        }
+      ]
+    }
+  ]
+}

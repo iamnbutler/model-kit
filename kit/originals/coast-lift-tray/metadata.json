@@ -1,0 +1,32 @@
+{
+  "id": "coast-lift-tray",
+  "kind": "model",
+  "name": "Removable dressing tray",
+  "category": "Containers",
+  "tags": [
+    "case",
+    "tray",
+    "leather",
+    "dressing",
+    "divider",
+    "lift",
+    "luggage",
+    "suitcase",
+    "jewellery",
+    "box",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A divided leather tray with two small pull loops. Drop onto the ledges in the overnight case.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 37
+  }
+}

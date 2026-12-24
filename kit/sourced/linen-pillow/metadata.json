@@ -1,0 +1,35 @@
+{
+  "id": "linen-pillow",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Piped linen pillow",
+  "category": "Textiles",
+  "description": "A compressed pillow with a loose flange, puckered corners, stitching and a dent in the crown.",
+  "tags": [
+    "piped",
+    "linen",
+    "pillow",
+    "cushion",
+    "bed",
+    "textile",
+    "bedding",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 36
+  },
+  "references": [
+    "https://polyhaven.com/a/rough_linen"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

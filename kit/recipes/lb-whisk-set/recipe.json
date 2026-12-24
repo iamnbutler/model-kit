@@ -1,0 +1,532 @@
+{
+  "id": "lb-whisk-set",
+  "name": "Broom and pan",
+  "category": "Tools",
+  "tags": [
+    "broom",
+    "whisk",
+    "dustpan",
+    "cleaning",
+    "set",
+    "rush",
+    "clay",
+    "trimming",
+    "enamel",
+    "brush",
+    "workshop",
+    "floor",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/floorbrush.py#whisk-set",
+  "description": "A rush hand broom resting on its side beside a pan of clay shavings. Six loose pieces left on the floor.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 42
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-broad-pan",
+      "translation": [
+        -0.107,
+        0.0,
+        0.15
+      ],
+      "rotation": [
+        0.0,
+        0.0784591,
+        0.0,
+        0.99691733
+      ]
+    },
+    {
+      "id": "lb-rush-whisk",
+      "translation": [
+        0.142,
+        0.0365191,
+        0.109
+      ],
+      "rotation": [
+        0.728035166,
+        0.118090548,
+        -0.062754744,
+        -0.672369885
+      ]
+    },
+    {
+      "id": "lb-foot-ribbon",
+      "translation": [
+        -0.0910067,
+        0.00218,
+        0.0016719
+      ],
+      "rotation": [
+        0.0,
+        0.3007058,
+        0.0,
+        0.95371695
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "id": "lb-short-trims",
+      "translation": [
+        -0.1159443,
+        0.00218,
+        0.0359956
+      ],
+      "rotation": [
+        0.0,
+        -0.58778525,
+        0.0,
+        0.809017
+      ],
+      "scale": [
+        0.82,
+        0.82,
+        0.82
+      ]
+    },
+    {
+      "id": "lb-buff-curl",
+      "translation": [
+        -0.1772393,
+        0.00218,
+        0.0325417
+      ],
+      "rotation": [
+        0.0,
+        0.95630476,
+        0.0,
+        0.29237171
+      ]
+    },
+    {
+      "id": "lb-buff-curl",
+      "translation": [
+        -0.0663943,
+        0.00218,
+        0.048397
+      ],
+      "rotation": [
+        0.0,
+        0.35020738,
+        0.0,
+        0.93667219
+      ],
+      "scale": [
+        0.84,
+        0.84,
+        0.84
+      ]
+    },
+    {
+      "id": "lb-foot-ribbon",
+      "translation": [
+        -0.1499368,
+        0.00218,
+        0.0515041
+      ],
+      "rotation": [
+        0.0,
+        -0.53729961,
+        0.0,
+        0.84339145
+      ],
+      "scale": [
+        0.628,
+        0.628,
+        0.628
+      ]
+    },
+    {
+      "id": "lb-buff-curl",
+      "translation": [
+        -0.0432987,
+        0.0,
+        0.2593054
+      ],
+      "rotation": [
+        0.0,
+        0.62251463,
+        0.0,
+        0.78260816
+      ],
+      "scale": [
+        0.77,
+        0.77,
+        0.77
+      ]
+    },
+    {
+      "id": "lb-foot-ribbon",
+      "translation": [
+        -0.0193265,
+        0.0,
+        0.2135416
+      ],
+      "rotation": [
+        0.0,
+        0.92718386,
+        0.0,
+        0.37460659
+      ],
+      "scale": [
+        0.913,
+        0.913,
+        0.913
+      ]
+    },
+    {
+      "id": "lb-short-trims",
+      "translation": [
+        0.0172264,
+        0.0,
+        0.2379114
+      ],
+      "rotation": [
+        0.0,
+        -0.05233596,
+        0.0,
+        0.99862953
+      ],
+      "scale": [
+        0.747,
+        0.747,
+        0.747
+      ]
+    },
+    {
+      "id": "lb-buff-curl",
+      "translation": [
+        0.0326948,
+        0.0,
+        0.1913203
+      ],
+      "rotation": [
+        0.0,
+        0.99691733,
+        0.0,
+        -0.07845909
+      ],
+      "scale": [
+        0.681,
+        0.681,
+        0.681
+      ]
+    },
+    {
+      "id": "lb-foot-ribbon",
+      "translation": [
+        -0.0967528,
+        0.0,
+        0.268452
+      ],
+      "rotation": [
+        0.0,
+        0.92050485,
+        0.0,
+        -0.39073113
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "lb-short-trims",
+      "translation": [
+        -0.0713663,
+        0.0,
+        0.2202387
+      ],
+      "rotation": [
+        0.0,
+        0.47715876,
+        0.0,
+        0.87881711
+      ],
+      "scale": [
+        0.877,
+        0.877,
+        0.877
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A rush hand broom resting on its side beside a pan of clay shavings. Six loose pieces left on the floor.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-broad-pan",
+          "state": "room",
+          "translation": [
+            -0.107,
+            0.0,
+            0.15
+          ],
+          "rotation": [
+            0.0,
+            0.0784591,
+            0.0,
+            0.99691733
+          ]
+        },
+        {
+          "id": "lb-rush-whisk",
+          "state": "room",
+          "translation": [
+            0.142,
+            0.03796044,
+            0.109
+          ],
+          "rotation": [
+            0.730422781,
+            0.136498666,
+            -0.078702166,
+            -0.664572527
+          ]
+        },
+        {
+          "id": "lb-foot-ribbon",
+          "state": "room",
+          "translation": [
+            -0.0910067,
+            0.00218,
+            0.0016719
+          ],
+          "rotation": [
+            0.0,
+            0.3007058,
+            0.0,
+            0.95371695
+          ],
+          "scale": [
+            0.68,
+            0.68,
+            0.68
+          ]
+        },
+        {
+          "id": "lb-short-trims",
+          "state": "room",
+          "translation": [
+            -0.1159443,
+            0.00218,
+            0.0359956
+          ],
+          "rotation": [
+            0.0,
+            -0.58778525,
+            0.0,
+            0.809017
+          ],
+          "scale": [
+            0.82,
+            0.82,
+            0.82
+          ]
+        },
+        {
+          "id": "lb-buff-curl",
+          "state": "room",
+          "translation": [
+            -0.1772393,
+            0.00218,
+            0.0325417
+          ],
+          "rotation": [
+            0.0,
+            0.95630476,
+            0.0,
+            0.29237171
+          ]
+        },
+        {
+          "id": "lb-buff-curl",
+          "state": "room",
+          "translation": [
+            -0.0663943,
+            0.00218,
+            0.048397
+          ],
+          "rotation": [
+            0.0,
+            0.35020738,
+            0.0,
+            0.93667219
+          ],
+          "scale": [
+            0.84,
+            0.84,
+            0.84
+          ]
+        },
+        {
+          "id": "lb-foot-ribbon",
+          "state": "room",
+          "translation": [
+            -0.1499368,
+            0.00218,
+            0.0515041
+          ],
+          "rotation": [
+            0.0,
+            -0.53729961,
+            0.0,
+            0.84339145
+          ],
+          "scale": [
+            0.628,
+            0.628,
+            0.628
+          ]
+        },
+        {
+          "id": "lb-buff-curl",
+          "state": "room",
+          "translation": [
+            -0.0432987,
+            0.0,
+            0.2593054
+          ],
+          "rotation": [
+            0.0,
+            0.62251463,
+            0.0,
+            0.78260816
+          ],
+          "scale": [
+            0.77,
+            0.77,
+            0.77
+          ]
+        },
+        {
+          "id": "lb-foot-ribbon",
+          "state": "room",
+          "translation": [
+            -0.0193265,
+            0.0,
+            0.2135416
+          ],
+          "rotation": [
+            0.0,
+            0.92718386,
+            0.0,
+            0.37460659
+          ],
+          "scale": [
+            0.913,
+            0.913,
+            0.913
+          ]
+        },
+        {
+          "id": "lb-short-trims",
+          "state": "room",
+          "translation": [
+            0.0172264,
+            0.0,
+            0.2379114
+          ],
+          "rotation": [
+            0.0,
+            -0.05233596,
+            0.0,
+            0.99862953
+          ],
+          "scale": [
+            0.747,
+            0.747,
+            0.747
+          ]
+        },
+        {
+          "id": "lb-buff-curl",
+          "state": "room",
+          "translation": [
+            0.0326948,
+            0.0,
+            0.1913203
+          ],
+          "rotation": [
+            0.0,
+            0.99691733,
+            0.0,
+            -0.07845909
+          ],
+          "scale": [
+            0.681,
+            0.681,
+            0.681
+          ]
+        },
+        {
+          "id": "lb-foot-ribbon",
+          "state": "room",
+          "translation": [
+            -0.0967528,
+            0.0,
+            0.268452
+          ],
+          "rotation": [
+            0.0,
+            0.92050485,
+            0.0,
+            -0.39073113
+          ],
+          "scale": [
+            0.94,
+            0.94,
+            0.94
+          ]
+        },
+        {
+          "id": "lb-short-trims",
+          "state": "room",
+          "translation": [
+            -0.0713663,
+            0.0,
+            0.2202387
+          ],
+          "rotation": [
+            0.0,
+            0.47715876,
+            0.0,
+            0.87881711
+          ],
+          "scale": [
+            0.877,
+            0.877,
+            0.877
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "tw-cream-plate",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cream plate",
+  "category": "Kitchen",
+  "tags": [
+    "cream",
+    "plate",
+    "cottage",
+    "stylized",
+    "crockery",
+    "ceramic",
+    "dinner",
+    "china"
+  ],
+  "description": "Cream plate with a bottom-centre pivot. 28.6 × 3.9 × 28.6 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 49
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

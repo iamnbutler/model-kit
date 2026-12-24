@@ -1,0 +1,49 @@
+{
+  "id": "lb-bulrushes",
+  "name": "Brown bulrushes",
+  "category": "Nature",
+  "tags": [
+    "reed",
+    "bullrush",
+    "cattail",
+    "wetland",
+    "marsh",
+    "pond",
+    "stalk",
+    "water",
+    "river",
+    "grass",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/water.py#sedge",
+  "description": "Three bottlebrush heads on angled stalks. Origins sit on the surface of the water.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 16
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Three bottlebrush heads on angled stalks. Origins sit on the surface of the water.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Three simplified seed heads with a smaller basal clump."
+    }
+  ]
+}

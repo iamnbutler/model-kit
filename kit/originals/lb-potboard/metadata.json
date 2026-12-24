@@ -1,0 +1,70 @@
+{
+  "id": "lb-potboard",
+  "name": "Painted pot-board dresser",
+  "category": "Furniture",
+  "tags": [
+    "dresser",
+    "kitchen",
+    "furniture",
+    "open",
+    "welsh",
+    "pot",
+    "board",
+    "plate",
+    "rack",
+    "oak",
+    "shelves",
+    "drawer",
+    "dining",
+    "cupboard",
+    "green",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/welsh.py#cabinet",
+  "description": "A green kitchen dresser with a scrolled cornice, turned legs and brass pulls. Rack boards at 1.216, 1.575 and 1.894 m. Counter at 854 mm. The pot board leaves 148 mm clear underneath.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Place against the wall at Z=0. Clear shelf depth 146 mm in front of the plate strips. Pot board at 182 mm.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A green kitchen dresser with a scrolled cornice, turned legs and brass pulls. Rack boards at 1.216, 1.575 and 1.894 m. Counter at 854 mm. The pot board leaves 148 mm clear underneath.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "slide",
+      "name": "Open and close",
+      "description": "Middle drawer moves 304 mm on its runners. A 3.84 second loop."
+    },
+    {
+      "id": "open",
+      "name": "Drawer out",
+      "description": "A clear tray at 655 mm with its front pulled 304 mm out."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter fittings and a simplified cornice."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Flat colours, square legs and simple rails."
+    }
+  ]
+}

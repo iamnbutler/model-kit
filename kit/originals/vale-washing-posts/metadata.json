@@ -1,0 +1,31 @@
+{
+  "id": "vale-washing-posts",
+  "name": "Twin-bay washing line",
+  "category": "Garden",
+  "tags": [
+    "washing",
+    "line",
+    "clothesline",
+    "laundry",
+    "pole",
+    "wood",
+    "garden"
+  ],
+  "description": "Two oak posts and a cotton line. Two hanging bays with a 56 mm sag.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 13,
+    "elevation": 12
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "placement": {
+    "Outer hooks": "X ±2.58 m, Y 2.106 m",
+    "Bay centres": "X ±1.29 m"
+  }
+}

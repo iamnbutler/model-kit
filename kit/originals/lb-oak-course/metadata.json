@@ -1,0 +1,56 @@
+{
+  "id": "lb-oak-course",
+  "name": "Nailed oak floor",
+  "category": "Materials",
+  "tags": [
+    "floorboard",
+    "plank",
+    "oak",
+    "wood",
+    "knot",
+    "reclaimed",
+    "woodwork",
+    "rustic",
+    "workroom",
+    "wooden",
+    "repeat",
+    "tile",
+    "2m",
+    "floor",
+    "material",
+    "normal",
+    "roughness",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/floors.py#L141",
+  "description": "Staggered plank ends, dark nail heads and rubbed high grain. A 2 m square with its top at the pivot. Repeat on X and Z.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 49
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One plane. Embedded colour, tangent-space normal, occlusion and roughness maps with repeating UVs.",
+  "defaultState": "relief",
+  "states": [
+    {
+      "id": "relief",
+      "name": "Full material",
+      "description": "Staggered plank ends, dark nail heads and rubbed high grain. A 2 m square with its top at the pivot. Repeat on X and Z.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Half-size colour sheet only, with the same repeat and alignment."
+    }
+  ]
+}

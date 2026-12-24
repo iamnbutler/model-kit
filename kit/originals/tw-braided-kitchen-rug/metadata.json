@@ -1,0 +1,30 @@
+{
+  "id": "tw-braided-kitchen-rug",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Braided kitchen rug",
+  "category": "Textiles",
+  "tags": [
+    "braided",
+    "kitchen",
+    "rug",
+    "cottage",
+    "stylized",
+    "circular",
+    "mat",
+    "woven",
+    "wheat"
+  ],
+  "description": "Braided kitchen rug with a bottom-centre pivot. 316 × 0 × 316 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 49
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

@@ -1,0 +1,153 @@
+{
+  "id": "stargazers-roof",
+  "kind": "recipe",
+  "name": "Stargazer’s roof",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "parts": [
+    {
+      "id": "roof-gable-walk",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "roof-round-light",
+      "translation": [
+        0.0,
+        -0.655,
+        1.1335
+      ]
+    },
+    {
+      "id": "roof-twin-stack",
+      "translation": [
+        -1.281,
+        -0.620625835,
+        -0.698
+      ]
+    },
+    {
+      "id": "roof-refractor",
+      "translation": [
+        0.253,
+        0.0,
+        0.035
+      ],
+      "rotation": [
+        0.0,
+        -0.47715876,
+        0.0,
+        0.878817113
+      ]
+    },
+    {
+      "id": "vale-finder",
+      "translation": [
+        0.094575127,
+        1.328237692,
+        -0.208952912
+      ],
+      "rotation": [
+        0.137693371,
+        0.838602636,
+        0.464845032,
+        -0.248405418
+      ]
+    },
+    {
+      "id": "lb-storm-light",
+      "translation": [
+        -0.592,
+        0.0,
+        0.085
+      ],
+      "rotation": [
+        0.0,
+        0.104528463,
+        0.0,
+        0.994521895
+      ],
+      "state": "lit"
+    },
+    {
+      "id": "roof-lunar-book",
+      "translation": [
+        -0.408,
+        0.0,
+        0.47
+      ],
+      "rotation": [
+        0.0,
+        0.147809411,
+        0.0,
+        0.989015863
+      ]
+    },
+    {
+      "id": "roof-wool-fold",
+      "translation": [
+        0.366,
+        0.0,
+        0.855
+      ],
+      "rotation": [
+        0.0,
+        -0.095845753,
+        0.0,
+        0.995396198
+      ]
+    },
+    {
+      "id": "tw-blue-cup",
+      "translation": [
+        -0.107,
+        0.0,
+        0.696
+      ],
+      "rotation": [
+        0.0,
+        -0.629320391,
+        0.0,
+        0.777145961
+      ]
+    }
+  ],
+  "category": "Architecture",
+  "tags": [
+    "sky",
+    "telescope",
+    "observing",
+    "astronomy",
+    "roof",
+    "attic",
+    "gable",
+    "slate",
+    "lantern",
+    "skylight",
+    "chimney",
+    "ladder",
+    "diorama",
+    "cutaway"
+  ],
+  "description": "A walk on a slate roof with a brass refractor between twin chimney pots and a glowing attic light. A ladder leads to the hatch from the cut side.",
+  "preview": {
+    "azimuth": -46,
+    "elevation": 28
+  },
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "credit": "Twitter workshop, Thimblewick and Thimblewick workshop",
+  "provenance": "Original CC0 1.0 arrangement of nine CC0 originals. Each part retains its own source and credit.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "notes": "Static recipe. The hatch is shut. The finder sits on the drawtube at the parked bearing angle. Local animation, sky, smoke, rig and cameras are separate.",
+  "placement": {
+    "Origin": "Centre of lead walk, Y = 0 m",
+    "Front": "Round attic light looks along +Z",
+    "Access": "Ladder at −Z beneath the hatch",
+    "Axis": "Azimuth of the telescope at X 253 mm and Z 35 mm"
+  }
+}

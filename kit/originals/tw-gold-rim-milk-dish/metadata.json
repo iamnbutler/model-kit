@@ -1,0 +1,30 @@
+{
+  "id": "tw-gold-rim-milk-dish",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Gold rim milk dish",
+  "category": "Kitchen",
+  "tags": [
+    "gold",
+    "rim",
+    "milk",
+    "dish",
+    "bowl",
+    "pet",
+    "teal",
+    "ceramic",
+    "stylized"
+  ],
+  "description": "A teal bowl with a fine gold rim and a pool of milk.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 38
+  },
+  "license": "CC0-1.0"
+}

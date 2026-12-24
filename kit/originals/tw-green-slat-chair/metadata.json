@@ -1,0 +1,29 @@
+{
+  "id": "tw-green-slat-chair",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Green slat chair",
+  "category": "Furniture",
+  "tags": [
+    "green",
+    "slat",
+    "chair",
+    "dining",
+    "wood",
+    "seat",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Green slat chair with a bottom-centre pivot. 65.4 × 127.3 × 68.9 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

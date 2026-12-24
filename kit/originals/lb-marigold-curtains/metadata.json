@@ -1,0 +1,71 @@
+{
+  "id": "lb-marigold-curtains",
+  "name": "Marigold curtains",
+  "category": "Textiles",
+  "tags": [
+    "cloth",
+    "curtain",
+    "window",
+    "linen",
+    "pleats",
+    "cotton",
+    "woven",
+    "stripe",
+    "flower",
+    "breeze",
+    "wind",
+    "opening",
+    "morph",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/drawnlinen.py#L145",
+  "description": "Two gathered panels of linen with embroidered borders and marigold sprigs. Match the wall and axis of the beech pole.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The rod is at Y 2.527 m for the high sash. The root is against the wall at the level of the pole. A single two-sided material.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Gathered",
+      "description": "Two gathered panels of linen with embroidered borders and marigold sprigs. Match the wall and axis of the beech pole.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simplified folds. Keep the same suspension points."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Light colour along a few pleats."
+    },
+    {
+      "id": "air",
+      "name": "Light breeze",
+      "description": "A passing current lifts the hems.",
+      "lods": [
+        "room-air"
+      ]
+    },
+    {
+      "id": "room-air",
+      "name": "Breeze across the room",
+      "description": "Four shape keys follow the motion."
+    }
+  ]
+}

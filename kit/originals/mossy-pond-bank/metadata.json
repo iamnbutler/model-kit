@@ -1,0 +1,39 @@
+{
+  "id": "mossy-pond-bank",
+  "kind": "model",
+  "category": "Nature",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "The grass turns from a cooler green beneath the tree to yellow-green at the two tips. Fine blades and fallen leaves break the soft lip. Both ends and the underside are closed. The overlap at the earth face covers the water section. Soil shading is part of the turf colour.",
+  "name": "Mossy pond bank",
+  "description": "A raised crescent of turf with a shaded hollow, a lighter grassy point, cut roots, embedded gravel and capped ends.",
+  "preview": {
+    "azimuth": 35,
+    "elevation": 29
+  },
+  "tags": [
+    "pond",
+    "bank",
+    "shore",
+    "cutaway",
+    "moss",
+    "grass",
+    "roots",
+    "embankment",
+    "terrain",
+    "wetland"
+  ],
+  "placement": {
+    "Origin": "Centre of a 5 m pool at Y = 0",
+    "Sector": "161.25° through 296.25°, measured from +X toward +Z",
+    "Cut": "2.529 m outer radius before rootlets and gravel",
+    "Bottom": "669 mm below water",
+    "Pairing": "Align its origin and axes with curved-pond-section"
+  }
+}

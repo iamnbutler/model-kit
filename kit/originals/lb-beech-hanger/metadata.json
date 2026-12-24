@@ -1,0 +1,57 @@
+{
+  "id": "lb-beech-hanger",
+  "name": "Notched coat hanger",
+  "category": "Objects",
+  "tags": [
+    "hanger",
+    "clothing",
+    "clothes",
+    "rail",
+    "wardrobe",
+    "hook",
+    "beech",
+    "wood",
+    "dress",
+    "straps",
+    "trousers",
+    "coat",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/coathook.py#hanger",
+  "description": "A bowed wooden coat hanger with a brass hook, sloping shoulders, strap notches and a trouser bar. The local Z axis runs along the centre of a 32 mm rail.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 18
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A bowed wooden coat hanger with a brass hook, sloping shoulders, strap notches and a trouser bar. The local Z axis runs along the centre of a 32 mm rail.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Six-sided crossbar and simpler hook."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Shoulders and hook for dense rows of clothes."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "lb-summer-frock",
+  "name": "Linen sundress",
+  "category": "Objects",
+  "tags": [
+    "dress",
+    "frock",
+    "russet",
+    "brown",
+    "linen",
+    "clothing",
+    "fashion",
+    "hanging",
+    "garment",
+    "straps",
+    "sundress",
+    "wardrobe",
+    "sewing",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sundaybest.py#L187",
+  "description": "A brown linen frock with a deep curved neckline, narrow bias binding and a softly gathered hem. Centre the origin on the brass hook of the corresponding notched hanger.",
+  "preview": {
+    "azimuth": 17.0,
+    "elevation": 6.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Pivot is the 32 mm rail centre. The garment includes both straps. Use the matching distance on the notched coat hanger.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A brown linen frock with a deep curved neckline, narrow bias binding and a softly gathered hem. Centre the origin on the brass hook of the corresponding notched hanger.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A plain weave with the same silhouette and contacts."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A short loop and a single break at the waist."
+    }
+  ]
+}

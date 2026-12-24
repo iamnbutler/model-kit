@@ -1,0 +1,46 @@
+{
+  "id": "coast-striped-valance",
+  "kind": "model",
+  "name": "Striped scalloped valance",
+  "category": "Textiles",
+  "tags": [
+    "valance",
+    "railway",
+    "canopy",
+    "awning",
+    "sunshade",
+    "scallop",
+    "scalloped",
+    "stripe",
+    "shop",
+    "market",
+    "stall",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Alternating cream and madder stripes on the same scallop as the train blinds. The header spans 6.48 m.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 17
+  },
+  "defaultState": "long",
+  "states": [
+    {
+      "id": "long",
+      "name": "Long",
+      "description": "Alternating cream and madder stripes on the same scallop as the train blinds. The header spans 6.48 m."
+    },
+    {
+      "id": "short",
+      "name": "Short",
+      "description": "A shallower drop on the same header."
+    }
+  ]
+}

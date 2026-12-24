@@ -1,0 +1,57 @@
+{
+  "id": "lb-marbled-pen",
+  "name": "Marbled dip pen",
+  "category": "Stationery",
+  "tags": [
+    "letter",
+    "nib",
+    "steel",
+    "writing",
+    "pen",
+    "ink",
+    "desk",
+    "gold",
+    "brass",
+    "handle",
+    "tool",
+    "dip",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/steelpoint.py#build",
+  "description": "Rests on two ferrules on a flat surface. The steel point is at positive X. The origin is halfway along the pen on the support plane, at the axis of the groove in the inkstand.",
+  "preview": {
+    "azimuth": 23.0,
+    "elevation": 37.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A tapered marbled grip and a split point with a little rounded eye for the ink.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Rests on two ferrules on a flat surface. The steel point is at positive X. The origin is halfway along the pen on the support plane, at the axis of the groove in the inkstand.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A smaller chart and simpler setting."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Vertex colour for the other side of the room."
+    }
+  ]
+}

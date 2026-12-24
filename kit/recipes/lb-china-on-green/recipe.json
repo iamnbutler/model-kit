@@ -1,0 +1,759 @@
+{
+  "id": "lb-china-on-green",
+  "name": "China on green boards",
+  "category": "Furniture",
+  "tags": [
+    "china",
+    "plates",
+    "kitchen",
+    "display",
+    "shelf",
+    "rack",
+    "storage",
+    "mugs",
+    "dresser",
+    "pantry",
+    "furniture",
+    "room",
+    "low-poly",
+    "distant"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/welshware.py#china-on-green",
+  "description": "The two rose dishes lean alongside three blue-rimmed plates. Stone jars below. A spare length of counter in the middle.",
+  "preview": {
+    "azimuth": 11,
+    "elevation": 12
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Each plate placed from its actual rim, rear support and strip contacts. Repeated pottery shares meshes.",
+  "parts": [
+    {
+      "id": "lb-potboard"
+    },
+    {
+      "id": "lb-eglantine-dish",
+      "state": "table",
+      "translation": [
+        -0.481,
+        1.6214292,
+        0.0479704
+      ],
+      "rotation": [
+        0.46097496,
+        0.0,
+        0.0,
+        0.88741315
+      ]
+    },
+    {
+      "id": "lb-eglantine-dish",
+      "state": "table",
+      "translation": [
+        0.479,
+        1.6214292,
+        0.0479704
+      ],
+      "rotation": [
+        0.46097496,
+        0.0,
+        0.0,
+        0.88741315
+      ]
+    },
+    {
+      "id": "lb-rim-plate",
+      "translation": [
+        -0.234,
+        1.6720973,
+        0.0467273
+      ],
+      "rotation": [
+        0.57146926,
+        0.0,
+        0.0,
+        0.82062347
+      ]
+    },
+    {
+      "id": "lb-rim-plate",
+      "translation": [
+        0.015,
+        1.6720973,
+        0.0467273
+      ],
+      "rotation": [
+        0.57146926,
+        0.0,
+        0.0,
+        0.82062347
+      ]
+    },
+    {
+      "id": "lb-rim-plate",
+      "translation": [
+        0.245,
+        1.6720973,
+        0.0467273
+      ],
+      "rotation": [
+        0.57146926,
+        0.0,
+        0.0,
+        0.82062347
+      ]
+    },
+    {
+      "id": "lb-flower-saucer",
+      "translation": [
+        -0.578,
+        1.2697811,
+        0.0504192
+      ],
+      "rotation": [
+        0.47822582,
+        0.0,
+        0.0,
+        0.87823691
+      ]
+    },
+    {
+      "id": "lb-flower-saucer",
+      "translation": [
+        -0.403,
+        1.2697811,
+        0.0504192
+      ],
+      "rotation": [
+        0.47822582,
+        0.0,
+        0.0,
+        0.87823691
+      ]
+    },
+    {
+      "id": "lb-flower-saucer",
+      "translation": [
+        0.421,
+        1.2697811,
+        0.0504192
+      ],
+      "rotation": [
+        0.47822582,
+        0.0,
+        0.0,
+        0.87823691
+      ]
+    },
+    {
+      "id": "lb-flower-saucer",
+      "translation": [
+        0.597,
+        1.2697811,
+        0.0504192
+      ],
+      "rotation": [
+        0.47822582,
+        0.0,
+        0.0,
+        0.87823691
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "translation": [
+        -0.033,
+        1.216,
+        0.182
+      ],
+      "rotation": [
+        0.0,
+        0.16504761,
+        0.0,
+        0.9862856
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "translation": [
+        -0.601,
+        1.216,
+        0.191
+      ],
+      "rotation": [
+        0.0,
+        -0.190809,
+        0.0,
+        0.98162718
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "translation": [
+        -0.429,
+        1.216,
+        0.191
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "translation": [
+        0.289,
+        1.216,
+        0.191
+      ],
+      "rotation": [
+        0.0,
+        0.13052619,
+        0.0,
+        0.99144486
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "translation": [
+        0.452,
+        1.216,
+        0.191
+      ],
+      "rotation": [
+        0.0,
+        -0.14780941,
+        0.0,
+        0.98901586
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "translation": [
+        0.604,
+        1.216,
+        0.191
+      ],
+      "rotation": [
+        0.0,
+        0.26723838,
+        0.0,
+        0.96363045
+      ]
+    },
+    {
+      "id": "lb-sprig-cream",
+      "translation": [
+        -0.349,
+        1.575,
+        0.194
+      ],
+      "rotation": [
+        0.0,
+        -0.14780941,
+        0.0,
+        0.98901586
+      ]
+    },
+    {
+      "id": "lb-sprig-cream",
+      "translation": [
+        0.321,
+        1.575,
+        0.194
+      ],
+      "rotation": [
+        0.0,
+        0.190809,
+        0.0,
+        0.98162718
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        -0.515,
+        0.182,
+        0.193
+      ],
+      "rotation": [
+        0.0,
+        0.08715574,
+        0.0,
+        0.9961947
+      ]
+    },
+    {
+      "id": "lb-turned-crock",
+      "state": "table",
+      "translation": [
+        -0.306,
+        0.182,
+        0.334
+      ],
+      "rotation": [
+        0.0,
+        -0.17364818,
+        0.0,
+        0.98480775
+      ]
+    },
+    {
+      "id": "lb-honey-jug",
+      "translation": [
+        -0.118,
+        0.182,
+        0.186
+      ],
+      "rotation": [
+        0.0,
+        -0.2923717,
+        0.0,
+        0.95630476
+      ]
+    },
+    {
+      "id": "lb-barley-bowl",
+      "state": "table",
+      "translation": [
+        0.462,
+        0.182,
+        0.293
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "lb-inn-plate",
+      "state": "table",
+      "translation": [
+        -0.434,
+        0.854,
+        0.324
+      ]
+    },
+    {
+      "id": "lb-inn-plate",
+      "state": "table",
+      "translation": [
+        -0.43307,
+        0.86135,
+        0.32441
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "lb-inn-plate",
+      "state": "table",
+      "translation": [
+        -0.43366,
+        0.8687,
+        0.323328
+      ],
+      "rotation": [
+        0.0,
+        0.35836795,
+        0.0,
+        0.93358043
+      ]
+    },
+    {
+      "id": "lb-inn-plate",
+      "state": "table",
+      "translation": [
+        -0.43469,
+        0.87605,
+        0.32424
+      ],
+      "rotation": [
+        0.0,
+        0.0784591,
+        0.0,
+        0.99691733
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "translation": [
+        0.309,
+        0.854,
+        0.302
+      ],
+      "rotation": [
+        0.0,
+        0.04361939,
+        0.0,
+        0.99904822
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "translation": [
+        0.48,
+        0.854,
+        0.32
+      ],
+      "rotation": [
+        0.0,
+        -0.06104854,
+        0.0,
+        0.9981348
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "The two rose dishes lean alongside three blue-rimmed plates. Stone jars below. A spare length of counter in the middle.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter group for a kitchen seen from outside. The lower and upper shelves share the dimensions of the full dresser.",
+      "parts": [
+        {
+          "id": "lb-potboard",
+          "state": "distant"
+        },
+        {
+          "id": "lb-eglantine-dish",
+          "state": "distant",
+          "translation": [
+            -0.481,
+            1.6200719,
+            0.0489953
+          ],
+          "rotation": [
+            0.45435238,
+            0.0,
+            0.0,
+            0.89082204
+          ]
+        },
+        {
+          "id": "lb-eglantine-dish",
+          "state": "distant",
+          "translation": [
+            0.479,
+            1.6200719,
+            0.0489953
+          ],
+          "rotation": [
+            0.45435238,
+            0.0,
+            0.0,
+            0.89082204
+          ]
+        },
+        {
+          "id": "lb-rim-plate",
+          "state": "distant",
+          "translation": [
+            -0.234,
+            1.6720838,
+            0.0467
+          ],
+          "rotation": [
+            0.5738502,
+            0.0,
+            0.0,
+            0.81896029
+          ]
+        },
+        {
+          "id": "lb-rim-plate",
+          "state": "distant",
+          "translation": [
+            0.015,
+            1.6720838,
+            0.0467
+          ],
+          "rotation": [
+            0.5738502,
+            0.0,
+            0.0,
+            0.81896029
+          ]
+        },
+        {
+          "id": "lb-rim-plate",
+          "state": "distant",
+          "translation": [
+            0.245,
+            1.6720838,
+            0.0467
+          ],
+          "rotation": [
+            0.5738502,
+            0.0,
+            0.0,
+            0.81896029
+          ]
+        },
+        {
+          "id": "lb-flower-saucer",
+          "state": "distant",
+          "translation": [
+            -0.578,
+            1.2697811,
+            0.0504192
+          ],
+          "rotation": [
+            0.47822582,
+            0.0,
+            0.0,
+            0.87823691
+          ]
+        },
+        {
+          "id": "lb-flower-saucer",
+          "state": "distant",
+          "translation": [
+            -0.403,
+            1.2697811,
+            0.0504192
+          ],
+          "rotation": [
+            0.47822582,
+            0.0,
+            0.0,
+            0.87823691
+          ]
+        },
+        {
+          "id": "lb-flower-saucer",
+          "state": "distant",
+          "translation": [
+            0.421,
+            1.2697811,
+            0.0504192
+          ],
+          "rotation": [
+            0.47822582,
+            0.0,
+            0.0,
+            0.87823691
+          ]
+        },
+        {
+          "id": "lb-flower-saucer",
+          "state": "distant",
+          "translation": [
+            0.597,
+            1.2697811,
+            0.0504192
+          ],
+          "rotation": [
+            0.47822582,
+            0.0,
+            0.0,
+            0.87823691
+          ]
+        },
+        {
+          "id": "lb-moss-milk-jug",
+          "state": "distant",
+          "translation": [
+            -0.033,
+            1.216,
+            0.182
+          ],
+          "rotation": [
+            0.0,
+            0.16504761,
+            0.0,
+            0.9862856
+          ]
+        },
+        {
+          "id": "lb-plain-mug",
+          "state": "distant",
+          "translation": [
+            -0.601,
+            1.216,
+            0.191
+          ],
+          "rotation": [
+            0.0,
+            -0.190809,
+            0.0,
+            0.98162718
+          ]
+        },
+        {
+          "id": "lb-plain-mug",
+          "state": "distant",
+          "translation": [
+            -0.429,
+            1.216,
+            0.191
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ]
+        },
+        {
+          "id": "lb-plain-mug",
+          "state": "distant",
+          "translation": [
+            0.289,
+            1.216,
+            0.191
+          ],
+          "rotation": [
+            0.0,
+            0.13052619,
+            0.0,
+            0.99144486
+          ]
+        },
+        {
+          "id": "lb-plain-mug",
+          "state": "distant",
+          "translation": [
+            0.452,
+            1.216,
+            0.191
+          ],
+          "rotation": [
+            0.0,
+            -0.14780941,
+            0.0,
+            0.98901586
+          ]
+        },
+        {
+          "id": "lb-plain-mug",
+          "state": "distant",
+          "translation": [
+            0.604,
+            1.216,
+            0.191
+          ],
+          "rotation": [
+            0.0,
+            0.26723838,
+            0.0,
+            0.96363045
+          ]
+        },
+        {
+          "id": "lb-sprig-cream",
+          "state": "distant",
+          "translation": [
+            -0.349,
+            1.575,
+            0.194
+          ],
+          "rotation": [
+            0.0,
+            -0.14780941,
+            0.0,
+            0.98901586
+          ]
+        },
+        {
+          "id": "lb-sprig-cream",
+          "state": "distant",
+          "translation": [
+            0.321,
+            1.575,
+            0.194
+          ],
+          "rotation": [
+            0.0,
+            0.190809,
+            0.0,
+            0.98162718
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.515,
+            0.182,
+            0.193
+          ],
+          "rotation": [
+            0.0,
+            0.08715574,
+            0.0,
+            0.9961947
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            -0.306,
+            0.182,
+            0.334
+          ],
+          "rotation": [
+            0.0,
+            -0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "lb-honey-jug",
+          "state": "distant",
+          "translation": [
+            -0.118,
+            0.182,
+            0.186
+          ],
+          "rotation": [
+            0.0,
+            -0.2923717,
+            0.0,
+            0.95630476
+          ]
+        },
+        {
+          "id": "lb-barley-bowl",
+          "state": "distant",
+          "translation": [
+            0.462,
+            0.182,
+            0.293
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ]
+        }
+      ]
+    }
+  ]
+}

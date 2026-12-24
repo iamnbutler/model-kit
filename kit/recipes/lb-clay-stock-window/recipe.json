@@ -1,0 +1,47 @@
+{
+  "id": "lb-clay-stock-window",
+  "name": "Dry pots through a shop window",
+  "category": "Furniture",
+  "tags": [
+    "pottery",
+    "shop",
+    "press",
+    "shelves",
+    "cabinet",
+    "earthenware",
+    "clay",
+    "window",
+    "distant",
+    "display",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/frontpots.py#clay-stock-window",
+  "description": "A distant cupboard for views along the aisle or across a street. Use at 192 pixels tall or smaller, within 25 degrees of the front. Same footprint as the full display.",
+  "preview": {
+    "azimuth": 11,
+    "elevation": 9
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-pot-press",
+      "state": "distant"
+    },
+    {
+      "id": "lb-clay-cutouts",
+      "translation": [
+        0.0,
+        0.765,
+        0.183
+      ]
+    }
+  ]
+}

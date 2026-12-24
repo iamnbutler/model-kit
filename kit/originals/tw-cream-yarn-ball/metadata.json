@@ -1,0 +1,29 @@
+{
+  "id": "tw-cream-yarn-ball",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cream yarn ball",
+  "category": "Materials",
+  "tags": [
+    "cream",
+    "yarn",
+    "ball",
+    "cottage",
+    "stylized",
+    "wool",
+    "knitting",
+    "sewing"
+  ],
+  "description": "Cream yarn ball with a bottom-centre pivot. 14.3 × 13.5 × 14.3 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

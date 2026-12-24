@@ -1,0 +1,239 @@
+{
+  "id": "lb-scullery",
+  "name": "Scullery sink",
+  "category": "Kitchen",
+  "tags": [
+    "sink",
+    "wash",
+    "kitchen",
+    "soap",
+    "dish",
+    "bridge",
+    "tap",
+    "cupboard",
+    "utility",
+    "belfast",
+    "scullery",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/swanneck.py#scullery",
+  "description": "A fireclay sink on its own green cupboard, with brass taps, a draining board and lemon soap. Origin against the wall below the tap.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 30
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-sink-unit"
+    },
+    {
+      "id": "lb-fireclay-sink",
+      "translation": [
+        0.0,
+        0.544,
+        0.464
+      ]
+    },
+    {
+      "id": "lb-bridge-tap",
+      "translation": [
+        0.0,
+        0.854,
+        0.174
+      ]
+    },
+    {
+      "id": "lb-ash-drainer",
+      "translation": [
+        0.482,
+        0.854,
+        0.179
+      ]
+    },
+    {
+      "id": "lb-soap-rack",
+      "translation": [
+        -0.532,
+        0.854,
+        0.306
+      ],
+      "rotation": [
+        0.0,
+        0.7193398,
+        0.0,
+        0.69465837
+      ]
+    },
+    {
+      "id": "lb-lemon-soap",
+      "translation": [
+        -0.532,
+        0.865,
+        0.306
+      ],
+      "rotation": [
+        0.0,
+        0.7193398,
+        0.0,
+        0.69465837
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A fireclay sink on its own green cupboard, with brass taps, a draining board and lemon soap. Origin against the wall below the tap.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-sink-unit",
+          "state": "room"
+        },
+        {
+          "id": "lb-fireclay-sink",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.544,
+            0.464
+          ]
+        },
+        {
+          "id": "lb-bridge-tap",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.854,
+            0.174
+          ]
+        },
+        {
+          "id": "lb-ash-drainer",
+          "state": "room",
+          "translation": [
+            0.482,
+            0.854,
+            0.179
+          ]
+        },
+        {
+          "id": "lb-soap-rack",
+          "state": "room",
+          "translation": [
+            -0.532,
+            0.854,
+            0.306
+          ],
+          "rotation": [
+            0.0,
+            0.7193398,
+            0.0,
+            0.69465837
+          ]
+        },
+        {
+          "id": "lb-lemon-soap",
+          "state": "room",
+          "translation": [
+            -0.532,
+            0.865,
+            0.306
+          ],
+          "rotation": [
+            0.0,
+            0.7193398,
+            0.0,
+            0.69465837
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-sink-unit",
+          "state": "distant"
+        },
+        {
+          "id": "lb-fireclay-sink",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.544,
+            0.464
+          ]
+        },
+        {
+          "id": "lb-bridge-tap",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.854,
+            0.174
+          ]
+        },
+        {
+          "id": "lb-ash-drainer",
+          "state": "distant",
+          "translation": [
+            0.482,
+            0.854,
+            0.179
+          ]
+        },
+        {
+          "id": "lb-soap-rack",
+          "state": "distant",
+          "translation": [
+            -0.532,
+            0.854,
+            0.306
+          ],
+          "rotation": [
+            0.0,
+            0.7193398,
+            0.0,
+            0.69465837
+          ]
+        },
+        {
+          "id": "lb-lemon-soap",
+          "state": "distant",
+          "translation": [
+            -0.532,
+            0.865,
+            0.306
+          ],
+          "rotation": [
+            0.0,
+            0.7193398,
+            0.0,
+            0.69465837
+          ]
+        }
+      ]
+    }
+  ]
+}

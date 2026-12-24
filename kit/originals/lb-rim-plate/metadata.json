@@ -1,0 +1,50 @@
+{
+  "id": "lb-rim-plate",
+  "name": "Blue line side plate",
+  "category": "Kitchen",
+  "tags": [
+    "plate",
+    "morning",
+    "breakfast",
+    "dinner",
+    "side",
+    "blue",
+    "rim",
+    "hotel",
+    "dish",
+    "china",
+    "porcelain",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tableware.py#striped",
+  "description": "A pair of cobalt lines on warm hotel china, with a flat well 9 mm above the table.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 42
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A pair of cobalt lines on warm hotel china, with a flat well 9 mm above the table.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A reduced profile for stacks and tables across the room."
+    }
+  ]
+}

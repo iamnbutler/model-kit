@@ -1,0 +1,34 @@
+{
+  "id": "coast-seaside-jacket",
+  "kind": "model",
+  "name": "Illustrated summer book jacket",
+  "category": "Stationery",
+  "tags": [
+    "cover",
+    "book",
+    "jacket",
+    "illustration",
+    "sea",
+    "beach",
+    "paper",
+    "travel",
+    "novel",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Printed paper with a gilt stamp on the spine and an original seaside illustration. Wraps around the existing sage book.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": -24,
+    "elevation": 61
+  },
+  "placement": {
+    "Book": "tw-sage-book at Y 0.18 mm, yaw −90°"
+  }
+}

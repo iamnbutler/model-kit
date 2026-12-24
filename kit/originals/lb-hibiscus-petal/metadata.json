@@ -1,0 +1,60 @@
+{
+  "id": "lb-hibiscus-petal",
+  "name": "Fallen hibiscus petal",
+  "category": "Nature",
+  "tags": [
+    "hibiscus",
+    "petal",
+    "red",
+    "scarlet",
+    "flower",
+    "loose",
+    "fallen",
+    "wind",
+    "table",
+    "wedding",
+    "confetti",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/hibiscus.py#single",
+  "description": "A single soft petal, with its wine-coloured heel towards +Z. Pivot at the ground. The ridges and fine veins continue onto the reverse.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 37
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One opaque two-sided draw. Shares the full flower’s pigment and crimp sheets.",
+  "defaultState": "soft",
+  "states": [
+    {
+      "id": "soft",
+      "name": "Soft",
+      "description": "A single soft petal, with its wine-coloured heel towards +Z. Pivot at the ground. The ridges and fine veins continue onto the reverse.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "curled",
+      "name": "Cupped",
+      "description": "One side just beginning to curl inward."
+    },
+    {
+      "id": "folded",
+      "name": "Folded",
+      "description": "A higher crease along the petal."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Colour and silhouette only."
+    }
+  ]
+}

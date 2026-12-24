@@ -1,0 +1,658 @@
+{
+  "id": "lb-pottery-porch",
+  "name": "The pottery porch",
+  "category": "Architecture",
+  "tags": [
+    "shop",
+    "step",
+    "arbour",
+    "trellis",
+    "summer",
+    "porch",
+    "opening",
+    "door",
+    "grape",
+    "vine",
+    "iron",
+    "terracotta",
+    "geranium",
+    "oak",
+    "timber",
+    "street",
+    "animated",
+    "low-poly",
+    "shade",
+    "distant"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/porticos.py#pottery-porch",
+  "description": "A shaded shop entrance with a scarlet geranium on either side of the steps. Centre on the pavement against the street wall, +Z towards the street. The latch turns, the door swings in and the grape leaves move.",
+  "preview": {
+    "azimuth": -27.0,
+    "elevation": 10.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Fits the 2.928 m square shop fronts. The oak arch bolts to the middle step. Both pots sit on the first tread. Leave 237 mm free past the corner for the steps.",
+  "parts": [
+    {
+      "id": "lb-limestone-steps",
+      "translation": [
+        -0.685,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-limestone-base"
+    },
+    {
+      "id": "lb-lime-entrance",
+      "translation": [
+        0.0,
+        0.474,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-clear-light",
+      "translation": [
+        0.834,
+        1.148,
+        -0.125
+      ]
+    },
+    {
+      "id": "lb-shop-fanlight",
+      "state": "turn",
+      "translation": [
+        -0.685,
+        0.474,
+        -0.125
+      ]
+    },
+    {
+      "id": "lb-step-arbour",
+      "translation": [
+        -0.685,
+        0.316,
+        0.73
+      ]
+    },
+    {
+      "id": "lb-vine-eye",
+      "translation": [
+        0.041,
+        2.5011326,
+        0.623
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-vine-eye",
+      "state": "long",
+      "translation": [
+        -0.975,
+        2.5146509,
+        0.623
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-grape-arbour",
+      "state": "breeze",
+      "translation": [
+        0.104,
+        2.489,
+        0.6115015
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-grape-runner",
+      "state": "breeze",
+      "translation": [
+        -1.203,
+        2.502,
+        0.5305
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-grape-runner",
+      "state": "breeze",
+      "translation": [
+        -0.039,
+        2.511,
+        0.5775
+      ],
+      "rotation": [
+        0.03056668,
+        0.9931155,
+        0.04063194,
+        -0.10552876
+      ],
+      "scale": [
+        0.574,
+        0.574,
+        0.574
+      ]
+    },
+    {
+      "id": "lb-doorstep-urn",
+      "translation": [
+        -1.357,
+        0.158,
+        1.167
+      ],
+      "rotation": [
+        0.0,
+        0.99357186,
+        0.0,
+        0.11320321
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    {
+      "id": "lb-scarlet-geranium",
+      "state": "breeze",
+      "translation": [
+        -1.357,
+        0.38159,
+        1.167
+      ],
+      "rotation": [
+        0.0,
+        0.99922904,
+        0.0,
+        -0.03925982
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    {
+      "id": "lb-doorstep-urn",
+      "translation": [
+        0.037,
+        0.158,
+        1.152
+      ],
+      "rotation": [
+        0.0,
+        -0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "lb-scarlet-geranium",
+      "state": "breeze",
+      "translation": [
+        0.037,
+        0.415,
+        1.152
+      ],
+      "rotation": [
+        0.0,
+        0.26723838,
+        0.0,
+        0.96363045
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A shaded shop entrance with a scarlet geranium on either side of the steps. Centre on the pavement against the street wall, +Z towards the street. The latch turns, the door swings in and the grape leaves move.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A shaded shop entrance with a scarlet geranium on either side of the steps. Centre on the pavement against the street wall, +Z towards the street. The open door stays clear of the stirring leaves.",
+      "parts": [
+        {
+          "id": "lb-limestone-steps",
+          "state": "room",
+          "translation": [
+            -0.685,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-limestone-base",
+          "state": "room"
+        },
+        {
+          "id": "lb-lime-entrance",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.474,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-clear-light",
+          "state": "room",
+          "translation": [
+            0.834,
+            1.148,
+            -0.125
+          ]
+        },
+        {
+          "id": "lb-shop-fanlight",
+          "state": "room-open",
+          "translation": [
+            -0.685,
+            0.474,
+            -0.125
+          ]
+        },
+        {
+          "id": "lb-step-arbour",
+          "state": "room",
+          "translation": [
+            -0.685,
+            0.316,
+            0.73
+          ]
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small",
+          "translation": [
+            0.041,
+            2.5014843,
+            0.623
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small-long",
+          "translation": [
+            -0.975,
+            2.5145387,
+            0.623
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-arbour",
+          "state": "rustle",
+          "translation": [
+            0.104,
+            2.489,
+            0.6115015
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-runner",
+          "state": "rustle",
+          "translation": [
+            -1.203,
+            2.502,
+            0.5305
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-runner",
+          "state": "rustle",
+          "translation": [
+            -0.039,
+            2.511,
+            0.5775
+          ],
+          "rotation": [
+            0.03056668,
+            0.9931155,
+            0.04063194,
+            -0.10552876
+          ],
+          "scale": [
+            0.574,
+            0.574,
+            0.574
+          ]
+        },
+        {
+          "id": "lb-doorstep-urn",
+          "state": "room",
+          "translation": [
+            -1.357,
+            0.158,
+            1.167
+          ],
+          "rotation": [
+            0.0,
+            0.99357186,
+            0.0,
+            0.11320321
+          ],
+          "scale": [
+            0.87,
+            0.87,
+            0.87
+          ]
+        },
+        {
+          "id": "lb-scarlet-geranium",
+          "state": "room",
+          "translation": [
+            -1.357,
+            0.38159,
+            1.167
+          ],
+          "rotation": [
+            0.0,
+            0.99922904,
+            0.0,
+            -0.03925982
+          ],
+          "scale": [
+            0.87,
+            0.87,
+            0.87
+          ]
+        },
+        {
+          "id": "lb-doorstep-urn",
+          "state": "room",
+          "translation": [
+            0.037,
+            0.158,
+            1.152
+          ],
+          "rotation": [
+            0.0,
+            -0.10452846,
+            0.0,
+            0.9945219
+          ]
+        },
+        {
+          "id": "lb-scarlet-geranium",
+          "state": "room",
+          "translation": [
+            0.037,
+            0.415,
+            1.152
+          ],
+          "rotation": [
+            0.0,
+            0.26723838,
+            0.0,
+            0.96363045
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A shaded shop entrance with a scarlet geranium on either side of the steps. Centre on the pavement against the street wall, +Z towards the street. A light version for a long row, with the door open.",
+      "parts": [
+        {
+          "id": "lb-limestone-steps",
+          "state": "distant",
+          "translation": [
+            -0.685,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-limestone-base",
+          "state": "distant"
+        },
+        {
+          "id": "lb-lime-entrance",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.474,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-clear-light",
+          "state": "distant",
+          "translation": [
+            0.834,
+            1.148,
+            -0.125
+          ]
+        },
+        {
+          "id": "lb-shop-fanlight",
+          "state": "distant-open",
+          "translation": [
+            -0.685,
+            0.474,
+            -0.125
+          ]
+        },
+        {
+          "id": "lb-step-arbour",
+          "state": "distant",
+          "translation": [
+            -0.685,
+            0.316,
+            0.73
+          ]
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small",
+          "translation": [
+            0.041,
+            2.4978216,
+            0.623
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small-long",
+          "translation": [
+            -0.975,
+            2.512818,
+            0.623
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-arbour",
+          "state": "light",
+          "translation": [
+            0.104,
+            2.489,
+            0.6115015
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-runner",
+          "state": "light",
+          "translation": [
+            -1.203,
+            2.502,
+            0.5305
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-runner",
+          "state": "light",
+          "translation": [
+            -0.039,
+            2.511,
+            0.5775
+          ],
+          "rotation": [
+            0.03056668,
+            0.9931155,
+            0.04063194,
+            -0.10552876
+          ],
+          "scale": [
+            0.574,
+            0.574,
+            0.574
+          ]
+        },
+        {
+          "id": "lb-doorstep-urn",
+          "state": "room",
+          "translation": [
+            -1.357,
+            0.158,
+            1.167
+          ],
+          "rotation": [
+            0.0,
+            0.99357186,
+            0.0,
+            0.11320321
+          ],
+          "scale": [
+            0.87,
+            0.87,
+            0.87
+          ]
+        },
+        {
+          "id": "lb-scarlet-geranium",
+          "state": "light",
+          "translation": [
+            -1.357,
+            0.38159,
+            1.167
+          ],
+          "rotation": [
+            0.0,
+            0.99922904,
+            0.0,
+            -0.03925982
+          ],
+          "scale": [
+            0.87,
+            0.87,
+            0.87
+          ]
+        },
+        {
+          "id": "lb-doorstep-urn",
+          "state": "room",
+          "translation": [
+            0.037,
+            0.158,
+            1.152
+          ],
+          "rotation": [
+            0.0,
+            -0.10452846,
+            0.0,
+            0.9945219
+          ]
+        },
+        {
+          "id": "lb-scarlet-geranium",
+          "state": "light",
+          "translation": [
+            0.037,
+            0.415,
+            1.152
+          ],
+          "rotation": [
+            0.0,
+            0.26723838,
+            0.0,
+            0.96363045
+          ]
+        }
+      ]
+    }
+  ]
+}

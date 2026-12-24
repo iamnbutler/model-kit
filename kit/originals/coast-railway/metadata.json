@@ -1,0 +1,65 @@
+{
+  "id": "coast-railway",
+  "kind": "model",
+  "name": "Ballasted railway track",
+  "category": "Transport",
+  "tags": [
+    "train",
+    "rail",
+    "track",
+    "railway",
+    "ties",
+    "sleeper",
+    "ballast",
+    "modular",
+    "bridge",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Twelve metres with twenty sleepers. The 65 mm rail heads have a 1.435 m inside gap.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": -35,
+    "elevation": 29
+  },
+  "placement": {
+    "Length": "12 m along track centre",
+    "Railhead": "Y = 0",
+    "Ballast base": "Y = −0.502 m"
+  },
+  "defaultState": "straight",
+  "states": [
+    {
+      "id": "straight",
+      "name": "Straight",
+      "description": "Twelve metres with twenty sleepers. The 65 mm rail heads have a 1.435 m inside gap.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "curve",
+      "name": "Curve",
+      "description": "A twelve metre arc on a radius of 168 m, bending toward negative Z.",
+      "lods": [
+        "curve-far"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    },
+    {
+      "id": "curve-far",
+      "name": "Distant curve",
+      "description": "Same arc without plates and fasteners."
+    }
+  ]
+}

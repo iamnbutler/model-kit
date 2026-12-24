@@ -1,0 +1,58 @@
+{
+  "id": "lb-ash-hand-axe",
+  "name": "Ash hand axe",
+  "category": "Tools",
+  "tags": [
+    "wood",
+    "axe",
+    "hatchet",
+    "hand",
+    "kindling",
+    "cutting",
+    "blade",
+    "forged",
+    "iron",
+    "splitting",
+    "adze",
+    "tool",
+    "haft",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/billhead.py#build",
+  "description": "A short curved ash handle passes through the eye. Pivot in the middle of the cutting edge. The poll is up. The grip lies along positive X.",
+  "preview": {
+    "azimuth": -34.0,
+    "elevation": 34.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A punched iron head with a bright curved bit and a trace of red ochre at the heel of the worn handle.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A short curved ash handle passes through the eye. Pivot in the middle of the cutting edge. The poll is up. The grip lies along positive X.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "The same eye and bevel with smaller maps."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "One connected volume in vertex colour."
+    }
+  ]
+}

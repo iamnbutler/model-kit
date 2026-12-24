@@ -1,0 +1,29 @@
+{
+  "id": "tw-gingham-pencil-cup",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Gingham pencil cup",
+  "category": "Stationery",
+  "tags": [
+    "gingham",
+    "pencil",
+    "cup",
+    "cottage",
+    "stylized",
+    "pot",
+    "desk",
+    "patterned"
+  ],
+  "description": "Gingham pencil cup with a bottom-centre pivot. 10.2 × 12.2 × 10.2 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

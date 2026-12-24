@@ -1,0 +1,31 @@
+{
+  "id": "tw-mossy-stone-pier",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Mossy stone pier",
+  "category": "Architecture",
+  "tags": [
+    "mossy",
+    "stone",
+    "pier",
+    "temple",
+    "column",
+    "shrine",
+    "pillar",
+    "support",
+    "masonry",
+    "stylized"
+  ],
+  "description": "A short ribbed column with a flat stone capital and moss.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

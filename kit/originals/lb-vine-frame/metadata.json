@@ -1,0 +1,30 @@
+{
+  "id": "lb-vine-frame",
+  "name": "Garden arbour frame",
+  "category": "Garden",
+  "tags": [
+    "garden",
+    "pergola",
+    "arbor",
+    "wooden",
+    "trellis",
+    "climber",
+    "oak",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/botany.py#trellis",
+  "description": "Two braced uprights with painted shoes, twin lintels and five crosspieces. Seat the vine at 3.07 m.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 16
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

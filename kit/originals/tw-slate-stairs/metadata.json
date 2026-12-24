@@ -1,0 +1,30 @@
+{
+  "id": "tw-slate-stairs",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Slate stairs",
+  "category": "Architecture",
+  "tags": [
+    "slate",
+    "stairs",
+    "staircase",
+    "steps",
+    "stone",
+    "stair",
+    "outdoor",
+    "terraced",
+    "stylized"
+  ],
+  "description": "Eleven shallow stone steps in a double run.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 31
+  },
+  "license": "CC0-1.0"
+}

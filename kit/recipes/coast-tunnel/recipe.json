@@ -1,0 +1,60 @@
+{
+  "id": "coast-tunnel",
+  "kind": "recipe",
+  "name": "Railway into the hill",
+  "category": "Architecture",
+  "tags": [
+    "rail",
+    "train",
+    "track",
+    "tunnel",
+    "entrance",
+    "stone",
+    "cliff",
+    "portal",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "The track passes through a stone portal into a darkened bore.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": -65,
+    "elevation": 13
+  },
+  "parts": [
+    {
+      "id": "coast-tunnel-mouth"
+    },
+    {
+      "id": "coast-tunnel-vault",
+      "state": "end",
+      "translation": [
+        1.32,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "coast-railway",
+      "translation": [
+        -4.68,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "coast-railway",
+      "translation": [
+        7.32,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

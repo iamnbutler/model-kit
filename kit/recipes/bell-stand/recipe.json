@@ -1,0 +1,45 @@
+{
+  "id": "bell-stand",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Bell on a timber stand",
+  "category": "Objects",
+  "description": "A bronze bell hanging between two braced posts.",
+  "tags": [
+    "bell",
+    "timber",
+    "stand",
+    "chime",
+    "wood",
+    "support"
+  ],
+  "parts": [
+    {
+      "id": "tw-timber-bell-frame",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-hanging-bronze-bell",
+      "translation": [
+        0,
+        1.3585,
+        0
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 22,
+    "elevation": 16
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

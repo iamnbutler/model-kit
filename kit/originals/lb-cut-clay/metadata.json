@@ -1,0 +1,32 @@
+{
+  "id": "lb-cut-clay",
+  "name": "Cut earthenware clay",
+  "category": "Materials",
+  "tags": [
+    "clay",
+    "red",
+    "terracotta",
+    "wet",
+    "ceramic",
+    "pottery",
+    "sliced",
+    "brick",
+    "wedging",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/throwing.py#claywedge",
+  "description": "A block of red body with a wire cut partway through and a damp, irregular edge.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 27
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

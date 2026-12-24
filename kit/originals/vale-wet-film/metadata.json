@@ -1,0 +1,42 @@
+{
+  "id": "vale-wet-film",
+  "name": "Condensation on a pane",
+  "category": "Architecture",
+  "tags": [
+    "architectural",
+    "rain",
+    "droplets",
+    "window",
+    "glass",
+    "wet",
+    "mist",
+    "fog",
+    "clear"
+  ],
+  "description": "A transparent overlay for the wide frame, with a soft bloom of moisture and fine beads. Offset slightly towards the room.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 11,
+    "elevation": 7
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "mist",
+  "states": [
+    {
+      "id": "mist",
+      "name": "Misted",
+      "description": "A transparent overlay for the wide frame, with a soft bloom of moisture and fine beads. Offset slightly towards the room."
+    },
+    {
+      "id": "cleared",
+      "name": "Wiped",
+      "description": "Two overlapping wipes disturb the film on the lower middle pane."
+    }
+  ]
+}

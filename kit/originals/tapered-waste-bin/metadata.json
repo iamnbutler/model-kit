@@ -1,0 +1,34 @@
+{
+  "id": "tapered-waste-bin",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Tapered waste bin",
+  "category": "Containers",
+  "description": "A 95 cm floor bin with a tapered grey body and a light lip. The dark top is a solid insert for distant views.",
+  "credit": "Cooking demo workshop",
+  "createdFor": "Cooking demo",
+  "summary": "Original procedural kitchen bin.",
+  "tags": [
+    "tapered",
+    "waste",
+    "bin",
+    "garbage",
+    "trash",
+    "can",
+    "kitchen",
+    "dustbin",
+    "rubbish",
+    "grey",
+    "wastebasket",
+    "distant",
+    "low-poly"
+  ],
+  "source": "Cooking demo",
+  "provenance": "The demo authors built the bin from three coloured cylinders. Recreated the literal dimensions and colours with 24 sides. No imported restaurant models, textures or scene elements.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 30
+  },
+  "license": "CC0-1.0"
+}

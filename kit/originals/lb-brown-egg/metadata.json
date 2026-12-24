@@ -1,0 +1,54 @@
+{
+  "id": "lb-brown-egg",
+  "name": "Brown egg",
+  "category": "Food",
+  "tags": [
+    "egg",
+    "soft",
+    "boiled",
+    "yolk",
+    "breakfast",
+    "shell",
+    "baking",
+    "spoon",
+    "opened",
+    "food",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/loaf.py#shell",
+  "description": "A warm brown shell, broad end down. For the matching sprigged eggcup, lift it 42 mm off the table.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 33
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A warm brown shell, broad end down. For the matching sprigged eggcup, lift it 42 mm off the table.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "opened",
+      "name": "Soft boiled",
+      "description": "The cap is off, with white and yellow visible inside a jagged ring of shell."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simplified whole egg for baskets, flats or a larder."
+    }
+  ]
+}

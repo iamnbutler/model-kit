@@ -1,0 +1,48 @@
+{
+  "id": "lb-river-willow",
+  "name": "Weeping willow",
+  "category": "Nature",
+  "tags": [
+    "tree",
+    "deciduous",
+    "willow",
+    "pollard",
+    "broadleaf",
+    "riverside",
+    "bank",
+    "pond",
+    "summer",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/botany.py#willow",
+  "description": "A leaning trunk with an open fork and long whips. Aim +X over the water. Root flare extends slightly below ground.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A leaning trunk with an open fork and long whips. Aim +X over the water. Root flare extends slightly below ground.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler crown and flatter sprays for a distant riverbank."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rolled-chart-2",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Ribbon-bound chart 2",
+  "category": "Stationery",
+  "description": "A hollow roll of working paper with two red ties.",
+  "tags": [
+    "ribbon",
+    "bound",
+    "chart",
+    "paper",
+    "scroll",
+    "map",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 41,
+    "elevation": 15
+  },
+  "references": [
+    "https://polyhaven.com/a/rough_linen"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "coast-lemon",
+  "kind": "model",
+  "name": "Dimpled lemon",
+  "category": "Food",
+  "tags": [
+    "lemon",
+    "citrus",
+    "fruit",
+    "yellow",
+    "sliced",
+    "garnish",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A pointed lemon with a green calyx and stippled peel. Rests on the blossom end.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 21
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A pointed lemon with a green calyx and stippled peel. Rests on the blossom end."
+    },
+    {
+      "id": "half",
+      "name": "Cut side up",
+      "description": "The lower half, showing ten pulp segments, pith and seeds."
+    }
+  ]
+}

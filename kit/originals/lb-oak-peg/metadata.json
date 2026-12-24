@@ -1,0 +1,62 @@
+{
+  "id": "lb-oak-peg",
+  "name": "Turned coat peg",
+  "category": "Hardware",
+  "tags": [
+    "single",
+    "peg",
+    "spindle",
+    "oak",
+    "wood",
+    "hook",
+    "knob",
+    "apron",
+    "wall",
+    "hanger",
+    "hanging",
+    "wardrobe",
+    "coat",
+    "hat",
+    "clothes",
+    "towel",
+    "workshop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/oaken.py#oak_peg",
+  "description": "One turned oak peg with a rounded stop and a bell-shaped socket. Put the flat back against the wall. It rises nine degrees towards +Z.",
+  "preview": {
+    "azimuth": 49,
+    "elevation": 18
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Nominal shaft diameter 22.36 mm. Rest a strap 21.06 mm above the origin and 75.46 mm out from the wall.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "One turned oak peg with a rounded stop and a bell-shaped socket. Put the flat back against the wall. It rises nine degrees towards +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A ten-sided shoulder and head."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A single stepped silhouette."
+    }
+  ]
+}

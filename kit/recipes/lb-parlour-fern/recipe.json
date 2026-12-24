@@ -1,0 +1,148 @@
+{
+  "id": "lb-parlour-fern",
+  "name": "Parlour fern",
+  "category": "Garden",
+  "tags": [
+    "tropical",
+    "fern",
+    "plant",
+    "jardiniere",
+    "indoor",
+    "pot",
+    "glazed",
+    "green",
+    "leaf",
+    "garden",
+    "shade",
+    "foliage",
+    "living",
+    "room",
+    "hall",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/fernstand.py#parlour-fern",
+  "description": "An arching sword fern above a high green bowl. Pivot at the base of the pedestal. Turn each copy slightly to vary the fall of the leaves.",
+  "preview": {
+    "azimuth": 34.0,
+    "elevation": 19.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "A single glazed pot and a plant on the same vertical axis. The rosette starts at the surface of the soil.",
+  "parts": [
+    {
+      "id": "lb-reed-jardiniere"
+    },
+    {
+      "id": "lb-sword-fern",
+      "translation": [
+        0.0,
+        0.515004,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.15188188,
+        0.0,
+        0.98839865
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "An arching sword fern above a high green bowl. Pivot at the base of the pedestal. Turn each copy slightly to vary the fall of the leaves.",
+      "lods": [
+        "room",
+        "lane",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-reed-jardiniere",
+          "state": "room"
+        },
+        {
+          "id": "lb-sword-fern",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.515004,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.15188188,
+            0.0,
+            0.98839865
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lane",
+      "name": "Lane",
+      "description": "Parlour fern, lane.",
+      "parts": [
+        {
+          "id": "lb-reed-jardiniere",
+          "state": "lane"
+        },
+        {
+          "id": "lb-sword-fern",
+          "state": "lane",
+          "translation": [
+            0.0,
+            0.515004,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.15188188,
+            0.0,
+            0.98839865
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-reed-jardiniere",
+          "state": "distant"
+        },
+        {
+          "id": "lb-sword-fern",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.515004,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.15188188,
+            0.0,
+            0.98839865
+          ]
+        }
+      ]
+    }
+  ]
+}

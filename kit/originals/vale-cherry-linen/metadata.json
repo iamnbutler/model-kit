@@ -1,0 +1,46 @@
+{
+  "id": "vale-cherry-linen",
+  "name": "White cherry embroidery",
+  "category": "Textiles",
+  "tags": [
+    "sheet",
+    "cotton",
+    "embroidered",
+    "linen",
+    "bedding",
+    "cherry",
+    "white",
+    "summer"
+  ],
+  "description": "Turned and gathered double sheet. The three lines of fruit follow the top edge. Pivot at mattress top.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 42
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "bed",
+  "states": [
+    {
+      "id": "bed",
+      "name": "On the bed",
+      "description": "Turned and gathered double sheet. The three lines of fruit follow the top edge. Pivot at mattress top."
+    },
+    {
+      "id": "tent",
+      "name": "Lifted",
+      "description": "The centre of the head end lifted clear of the mattress."
+    },
+    {
+      "id": "line",
+      "name": "In a breeze",
+      "description": "Top corners pegged 2.4 m apart. The centre sags 56 mm."
+    }
+  ]
+}

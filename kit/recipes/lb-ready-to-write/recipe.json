@@ -1,0 +1,276 @@
+{
+  "id": "lb-ready-to-write",
+  "name": "Ready to write",
+  "category": "Stationery",
+  "tags": [
+    "desk",
+    "pen",
+    "inkstand",
+    "ink",
+    "nib",
+    "glass",
+    "bottle",
+    "well",
+    "letter",
+    "stationery",
+    "tool",
+    "writing",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/inkdesk.py#ready-to-write",
+  "description": "Two bottles in the walnut stand. The left stopper is resting between the wells. A green pen lies in front, pointing towards positive X. Origin on the desk at the centre of the block.",
+  "preview": {
+    "azimuth": 19.0,
+    "elevation": 27.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Four designs in six placements. Reuse the same two bottles and two glass stoppers.",
+  "parts": [
+    {
+      "id": "lb-inkstand"
+    },
+    {
+      "id": "lb-marbled-pen",
+      "translation": [
+        0.0,
+        0.017607,
+        0.0483
+      ]
+    },
+    {
+      "id": "lb-cut-ink",
+      "translation": [
+        -0.082,
+        0.011007,
+        -0.019
+      ],
+      "rotation": [
+        0.0,
+        -0.02642121,
+        0.0,
+        0.9996509
+      ]
+    },
+    {
+      "id": "lb-ground-stopper",
+      "translation": [
+        0.0,
+        0.028007,
+        -0.017
+      ],
+      "rotation": [
+        0.0,
+        -0.22762014,
+        0.0,
+        0.97375
+      ]
+    },
+    {
+      "id": "lb-cut-ink",
+      "translation": [
+        0.082,
+        0.011007,
+        -0.019
+      ],
+      "rotation": [
+        0.0,
+        0.0147475,
+        0.0,
+        0.99989125
+      ]
+    },
+    {
+      "id": "lb-ground-stopper",
+      "translation": [
+        0.082,
+        0.064904,
+        -0.019
+      ],
+      "rotation": [
+        0.0,
+        0.11970366,
+        0.0,
+        0.99280967
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Two bottles in the walnut stand. The left stopper is resting between the wells. A green pen lies in front, pointing towards positive X. Origin on the desk at the centre of the block.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-inkstand",
+          "state": "room"
+        },
+        {
+          "id": "lb-marbled-pen",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.017607,
+            0.0483
+          ]
+        },
+        {
+          "id": "lb-cut-ink",
+          "state": "room",
+          "translation": [
+            -0.082,
+            0.011007,
+            -0.019
+          ],
+          "rotation": [
+            0.0,
+            -0.02642121,
+            0.0,
+            0.9996509
+          ]
+        },
+        {
+          "id": "lb-ground-stopper",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.028007,
+            -0.017
+          ],
+          "rotation": [
+            0.0,
+            -0.22762014,
+            0.0,
+            0.97375
+          ]
+        },
+        {
+          "id": "lb-cut-ink",
+          "state": "room",
+          "translation": [
+            0.082,
+            0.011007,
+            -0.019
+          ],
+          "rotation": [
+            0.0,
+            0.0147475,
+            0.0,
+            0.99989125
+          ]
+        },
+        {
+          "id": "lb-ground-stopper",
+          "state": "room",
+          "translation": [
+            0.082,
+            0.064904,
+            -0.019
+          ],
+          "rotation": [
+            0.0,
+            0.11970366,
+            0.0,
+            0.99280967
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-inkstand",
+          "state": "distant"
+        },
+        {
+          "id": "lb-marbled-pen",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.017607,
+            0.0483
+          ]
+        },
+        {
+          "id": "lb-cut-ink",
+          "state": "distant",
+          "translation": [
+            -0.082,
+            0.011007,
+            -0.019
+          ],
+          "rotation": [
+            0.0,
+            -0.02642121,
+            0.0,
+            0.9996509
+          ]
+        },
+        {
+          "id": "lb-ground-stopper",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.028007,
+            -0.017
+          ],
+          "rotation": [
+            0.0,
+            -0.22762014,
+            0.0,
+            0.97375
+          ]
+        },
+        {
+          "id": "lb-cut-ink",
+          "state": "distant",
+          "translation": [
+            0.082,
+            0.011007,
+            -0.019
+          ],
+          "rotation": [
+            0.0,
+            0.0147475,
+            0.0,
+            0.99989125
+          ]
+        },
+        {
+          "id": "lb-ground-stopper",
+          "state": "distant",
+          "translation": [
+            0.082,
+            0.064904,
+            -0.019
+          ],
+          "rotation": [
+            0.0,
+            0.11970366,
+            0.0,
+            0.99280967
+          ]
+        }
+      ]
+    }
+  ]
+}

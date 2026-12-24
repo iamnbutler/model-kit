@@ -1,0 +1,28 @@
+{
+  "id": "tw-bridge-faucet",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Bridge faucet",
+  "category": "Hardware",
+  "tags": [
+    "bridge",
+    "faucet",
+    "cottage",
+    "stylized",
+    "tap",
+    "water",
+    "sink"
+  ],
+  "description": "Bridge faucet with a bottom-centre pivot. 44.2 × 42.5 × 28.6 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

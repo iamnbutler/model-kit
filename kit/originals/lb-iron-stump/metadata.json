@@ -1,0 +1,49 @@
+{
+  "id": "lb-iron-stump",
+  "name": "Banded pavement bollard",
+  "category": "Hardware",
+  "tags": [
+    "street",
+    "furniture",
+    "iron",
+    "kerb",
+    "post",
+    "bollard",
+    "pedestrian",
+    "brass",
+    "town",
+    "curb",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/drains.py#guard",
+  "description": "Turned iron neck, rubbed brass band. The wide foot sits on top of the paving.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 16
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Turned iron neck, rubbed brass band. The wide foot sits on top of the paving.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simplified neck with a six-sided profile."
+    }
+  ]
+}

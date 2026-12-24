@@ -1,0 +1,36 @@
+{
+  "id": "left-wall",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Panelled left wall",
+  "category": "Architecture",
+  "description": "A timber room section with its installation pivot.",
+  "tags": [
+    "panelled",
+    "left",
+    "wall",
+    "interior",
+    "wood",
+    "modular",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Plastered Wall 03 by Rob Tuytel, Distressed Painted Planks by Rob Tuytel.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 114,
+    "elevation": 21
+  },
+  "references": [
+    "https://polyhaven.com/a/oak_veneer_01",
+    "https://polyhaven.com/a/plastered_wall_03",
+    "https://polyhaven.com/a/distressed_painted_planks"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

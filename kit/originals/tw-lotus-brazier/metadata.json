@@ -1,0 +1,44 @@
+{
+  "id": "tw-lotus-brazier",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Lotus brazier",
+  "category": "Lighting",
+  "tags": [
+    "lotus",
+    "brazier",
+    "fire",
+    "light",
+    "lantern",
+    "bowl",
+    "bronze",
+    "pedestal",
+    "torch",
+    "stylized"
+  ],
+  "description": "A low, octagonal pedestal with curved copper petals.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0",
+  "defaultState": "unlit",
+  "states": [
+    {
+      "id": "unlit",
+      "name": "Unlit",
+      "description": "An empty bronze fire bowl."
+    },
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "A stylized flame above the bowl. Add a light in your scene if needed."
+    }
+  ]
+}

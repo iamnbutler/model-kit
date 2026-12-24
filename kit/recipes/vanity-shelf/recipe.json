@@ -1,0 +1,113 @@
+{
+  "id": "vanity-shelf",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Dressing shelf",
+  "category": "Signs & decor",
+  "description": "A tall arched frame, three perfume bottles and a bracelet in a dish.",
+  "tags": [
+    "dressing",
+    "shelf",
+    "scent",
+    "jewellery",
+    "vanity",
+    "mirror"
+  ],
+  "parts": [
+    {
+      "id": "tw-arched-mirror-frame",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0.9999999999999999
+      ]
+    },
+    {
+      "id": "tw-green-perfume-bottle",
+      "translation": [
+        -0.4309999942779537,
+        0.0625,
+        0.03899991512298569
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0.9999999999999999
+      ]
+    },
+    {
+      "id": "tw-rose-perfume-bottle",
+      "translation": [
+        -0.315999984741211,
+        0.0625,
+        0.03900003433227561
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0.9999999999999999
+      ]
+    },
+    {
+      "id": "tw-ivory-perfume-bottle",
+      "translation": [
+        0.4240000247955323,
+        0.0625,
+        0.038999915122985784
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0.9999999999999999
+      ]
+    },
+    {
+      "id": "tw-ring-dish",
+      "translation": [
+        0.13899999856948822,
+        0.06149999797344208,
+        0.02600002288818319
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0.9999999999999999
+      ]
+    },
+    {
+      "id": "tw-pearl-bracelet",
+      "translation": [
+        0.13899987936019864,
+        0.07450000941753387,
+        0.026415944099427123
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        0.9999999999999999
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

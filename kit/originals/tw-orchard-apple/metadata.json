@@ -1,0 +1,28 @@
+{
+  "id": "tw-orchard-apple",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Orchard apple",
+  "category": "Food",
+  "tags": [
+    "orchard",
+    "apple",
+    "fruit",
+    "leaf",
+    "green",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Orchard apple with a bottom-centre pivot. 16.3 × 18.4 × 14.8 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "wing-clock",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Winged station clock",
+  "category": "Signs & decor",
+  "description": "A large round clock with gilded wings.",
+  "tags": [
+    "winged",
+    "station",
+    "clock",
+    "wall",
+    "time",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

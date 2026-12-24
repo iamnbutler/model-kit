@@ -1,0 +1,42 @@
+{
+  "id": "oak-gear-10",
+  "kind": "model",
+  "category": "Equipment",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "provenance": "Related CC0 1.0 original by Thimblewick workshop (tw-mill-pinion). All new work is original CC0 1.0. No external art inputs.",
+  "notes": "Parent tw-mill-pinion. The parent has 10 teeth and six spokes. The new wheel has 10 teeth and 4 spokes. Replaced the stock rim and blocks with a continuous involute profile, new spokes, bands, hub, fasteners, grain and relief. No geometry or motion clip was copied. A solid hub for an inserted shaft. Couple by a rig. The matched pair has clearance for visual rotation and is unsuitable for fabrication. Walnut-brown oil stain on the wood and a satin sheen on the working flanks. Colour and wood roughness changed. The tooth profiles, geometry, UVs, fasteners and metal surfaces are identical.",
+  "name": "Mill pinion with 10 teeth",
+  "description": "A dark oiled 4-spoke wheel with 10 eased wooden cogs, iron bindings, brass pins, a bronze hub and polished shoulders.",
+  "preview": {
+    "azimuth": -22,
+    "elevation": 16
+  },
+  "tags": [
+    "watermill",
+    "mill",
+    "gear",
+    "spur",
+    "oak",
+    "iron",
+    "brass",
+    "pinion",
+    "cog",
+    "wheel",
+    "mechanism",
+    "10-tooth"
+  ],
+  "placement": {
+    "Origin": "Centre of shaft",
+    "Axis": "Positive Z",
+    "Pitch diameter": "1220 mm",
+    "Pressure angle": "24.5 degrees",
+    "Mate": "oak-gear-20 at 1.830 m centre distance",
+    "Phase": "Tooth centre points along positive X"
+  }
+}

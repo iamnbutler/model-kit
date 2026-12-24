@@ -1,0 +1,27 @@
+{
+  "id": "opal-pendant",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Twin opaline pendant",
+  "category": "Lighting",
+  "description": "Twin opaline pendant for a vaulted hall.",
+  "tags": [
+    "twin",
+    "opaline",
+    "pendant",
+    "lamp",
+    "glass",
+    "hanging",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

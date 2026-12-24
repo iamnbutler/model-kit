@@ -1,0 +1,54 @@
+{
+  "id": "coast-park-bench",
+  "kind": "model",
+  "name": "Iron and oak bench",
+  "category": "Furniture",
+  "tags": [
+    "seat",
+    "garden",
+    "bench",
+    "slatted",
+    "oak",
+    "railway",
+    "station",
+    "wrought",
+    "scroll",
+    "outdoor",
+    "platform",
+    "park",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A 1.78 m oak seat between two openwork ends, with rolled arms, brass fixings and a shaped back. Faces +Z.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 18
+  },
+  "placement": {
+    "Seat": "0.46 m above the foot",
+    "Facing": "+Z"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A 1.78 m oak seat between two openwork ends, with rolled arms, brass fixings and a shaped back. Faces +Z.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

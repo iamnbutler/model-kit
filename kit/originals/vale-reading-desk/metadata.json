@@ -1,0 +1,32 @@
+{
+  "id": "vale-reading-desk",
+  "name": "Oak lectern",
+  "category": "Furniture",
+  "tags": [
+    "reading",
+    "lectern",
+    "stand",
+    "hall",
+    "podium",
+    "lecture",
+    "oak",
+    "brass"
+  ],
+  "description": "An oak rostrum with a rail, two turned corner posts on each side and a small gilt flourish. Reader faces +Z.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 16
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "placement": {
+    "Rake": "9° down to the speaker",
+    "Centre height": "1.129 m"
+  }
+}

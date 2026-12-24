@@ -1,0 +1,29 @@
+{
+  "id": "coast-tree-well",
+  "kind": "model",
+  "name": "Square limestone tree well",
+  "category": "Garden",
+  "tags": [
+    "tree",
+    "pit",
+    "well",
+    "surround",
+    "stone",
+    "planter",
+    "pavement",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A square soil pocket framed with four pale stones. Flush outer rim at Y zero. Cut a 1.12 m square from the pavement.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 40
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "walnut-case",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Walnut instrument case",
+  "category": "Containers",
+  "description": "The empty case with stepped base, lined recess, inlaid rails, brass corner straps and catches.",
+  "tags": [
+    "walnut",
+    "instrument",
+    "case",
+    "box",
+    "tray",
+    "brass",
+    "hardware",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 48
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

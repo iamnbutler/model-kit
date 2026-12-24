@@ -1,0 +1,39 @@
+{
+  "id": "berry-sprig-bottle",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 24
+  },
+  "name": "Berry sprig bottle",
+  "category": "Containers",
+  "tags": [
+    "bottle",
+    "flask",
+    "ceramic",
+    "blackberry",
+    "cobalt",
+    "flower",
+    "berry",
+    "sprig",
+    "glazed",
+    "vase",
+    "pottery",
+    "blue-and-white"
+  ],
+  "description": "A small round-shouldered bottle with four brushed sprigs, a fine collar and a flared pouring lip.",
+  "placement": {
+    "Origin": "Centre of foot",
+    "Mouth": "About 45 mm across the lip opening",
+    "Height": "212 mm"
+  },
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "provenance": "Based on the CC0 1.0 Model Kit original lb-bramble-bottle:near by Thimblewick workshop. New geometry, surface and any motion changes are original CC0 1.0 work. No external art inputs.",
+  "notes": "Parent lb-bramble-bottle:near. Kept the parent profile, open neck and collar. Replaced the busy bramble sheet with spaced cobalt sprigs, small berry dots and a thin blue border."
+}

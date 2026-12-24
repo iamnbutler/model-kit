@@ -1,0 +1,53 @@
+{
+  "id": "notebook-and-pencil",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Notebook and pencil",
+  "category": "Stationery",
+  "description": "An open ruled notebook with a yellow pencil beside the page.",
+  "tags": [
+    "notebook",
+    "pencil",
+    "journal",
+    "desk",
+    "writing",
+    "sketchbook",
+    "paper",
+    "graphite"
+  ],
+  "parts": [
+    {
+      "id": "tw-ruled-notebook",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-yellow-pencil",
+      "translation": [
+        0.1495,
+        0,
+        -0.013
+      ],
+      "rotation": [
+        0,
+        0.6518337710215366,
+        0,
+        0.7583618759905082
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": -15,
+    "elevation": 59
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "brass-corner",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Brass corner strap",
+  "category": "Hardware",
+  "description": "A stepped right-angle reinforcement with three slotted fasteners.",
+  "tags": [
+    "brass",
+    "corner",
+    "strap",
+    "case",
+    "protector",
+    "hardware",
+    "trim",
+    "fastener",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 46
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

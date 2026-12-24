@@ -1,0 +1,35 @@
+{
+  "id": "clay-tile-gable-roof",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Clay tile gable roof",
+  "category": "Architecture",
+  "description": "A 38° gable roof for a 7 × 5 m wall footprint. Centre the origin at wall-top height. The ridge runs 7.8 m along X and the eaves span 6 m across Z.",
+  "credit": "Live 3D workshop",
+  "createdFor": "Live 3D town study",
+  "summary": "Original generated roof geometry and solid tile colours.",
+  "tags": [
+    "clay",
+    "tile",
+    "gable",
+    "roof",
+    "shingle",
+    "roofing",
+    "terracotta",
+    "sloped",
+    "cottage",
+    "ridge",
+    "eaves",
+    "timber",
+    "modular",
+    "building"
+  ],
+  "source": "Live 3D town study",
+  "provenance": "Matched all 461 slabs to the original cottage roof. Preserved the 458 tiles, 38° pitch and soffit. The eaves span 6 m along Z and the 7.8 m ridge runs along X. Pivot at the centre of the 7 × 5 m wall tops, where the underside meets walls at Z = ±2.5 m. Raised only the upper deck faces 25 mm to seat the tiles. Shaded the script’s two viewport colours by step. Assumed one metre per unit. No town assets or external materials.",
+  "preview": {
+    "azimuth": 41,
+    "elevation": 23
+  },
+  "license": "CC0-1.0"
+}

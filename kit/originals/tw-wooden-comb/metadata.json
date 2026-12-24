@@ -1,0 +1,28 @@
+{
+  "id": "tw-wooden-comb",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Wooden comb",
+  "category": "Objects",
+  "tags": [
+    "wooden",
+    "comb",
+    "cottage",
+    "stylized",
+    "hair",
+    "brush",
+    "dressing"
+  ],
+  "description": "Wooden comb with a bottom-centre pivot. 16.9 × 1.2 × 5.9 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 49
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

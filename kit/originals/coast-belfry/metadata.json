@@ -1,0 +1,48 @@
+{
+  "id": "coast-belfry",
+  "kind": "model",
+  "name": "Harbour clock tower",
+  "category": "Buildings",
+  "tags": [
+    "town",
+    "coast",
+    "clock",
+    "tower",
+    "bell",
+    "belfry",
+    "harbour",
+    "campanile",
+    "mediterranean",
+    "landmark",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Four clock faces showing 6.52, an open arched bell chamber and a hipped tile cap.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 35,
+    "elevation": 10
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Four clock faces showing 6.52, an open arched bell chamber and a hipped tile cap.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

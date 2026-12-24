@@ -1,0 +1,223 @@
+{
+  "id": "lb-kiln-roof",
+  "name": "Pantile workshop roof",
+  "category": "Architecture",
+  "tags": [
+    "roof",
+    "clay",
+    "pottery",
+    "tile",
+    "kiln",
+    "stack",
+    "bell",
+    "chimney",
+    "long",
+    "workshop",
+    "gutter",
+    "shed",
+    "terracotta",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/yardcap.py#kiln-roof",
+  "description": "Three bays over an 8.784 m by 2.928 m interior. Set the pivot on the wall head. Separate two-way verge with open gutters.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 23
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-chimney-bay",
+      "translation": [
+        -2.928,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-red-bay"
+    },
+    {
+      "id": "lb-red-bay",
+      "translation": [
+        2.928,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-red-verge",
+      "translation": [
+        4.392,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-red-verge",
+      "translation": [
+        -4.392,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-spark-cowl",
+      "translation": [
+        -2.928,
+        0.7795,
+        -0.95
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Three bays over an 8.784 m by 2.928 m interior. Set the pivot on the wall head. Separate two-way verge with open gutters.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-chimney-bay",
+          "state": "room",
+          "translation": [
+            -2.928,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-red-bay",
+          "state": "room"
+        },
+        {
+          "id": "lb-red-bay",
+          "state": "room",
+          "translation": [
+            2.928,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-red-verge",
+          "state": "room",
+          "translation": [
+            4.392,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-red-verge",
+          "state": "room",
+          "translation": [
+            -4.392,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-spark-cowl",
+          "state": "room",
+          "translation": [
+            -2.928,
+            0.7795,
+            -0.95
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-chimney-bay",
+          "state": "distant",
+          "translation": [
+            -2.928,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-red-bay",
+          "state": "distant"
+        },
+        {
+          "id": "lb-red-bay",
+          "state": "distant",
+          "translation": [
+            2.928,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-red-verge",
+          "state": "distant",
+          "translation": [
+            4.392,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-red-verge",
+          "state": "distant",
+          "translation": [
+            -4.392,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-spark-cowl",
+          "state": "distant",
+          "translation": [
+            -2.928,
+            0.7795,
+            -0.95
+          ]
+        }
+      ]
+    }
+  ]
+}

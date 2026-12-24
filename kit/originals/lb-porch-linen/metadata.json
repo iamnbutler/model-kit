@@ -1,0 +1,56 @@
+{
+  "id": "lb-porch-linen",
+  "name": "Linen over a steamer chair",
+  "category": "Textiles",
+  "tags": [
+    "throw",
+    "cover",
+    "linen",
+    "woven",
+    "ecru",
+    "cream",
+    "washed",
+    "chair",
+    "veranda",
+    "steamer",
+    "folds",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/baylinen.py#cover",
+  "description": "A washed cream cover cut around the arms, drawn over the head and gathered at the knee. Two thin lines inside a turned hem. Fits the corded steamer cushion and cane frame at their shared floor pivot.",
+  "preview": {
+    "azimuth": 37,
+    "elevation": 19
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Simulated over the real frame and upholstery before reduction. Each cut is one continuous piece. No run-time cloth.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Washed linen",
+      "description": "A washed cream cover cut around the arms, drawn over the head and gathered at the knee. Two thin lines inside a turned hem. Fits the corded steamer cushion and cane frame at their shared floor pivot.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A reduced cut with the same return and skirt."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Broad falls and hem."
+    }
+  ]
+}

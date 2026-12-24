@@ -1,0 +1,58 @@
+{
+  "id": "lb-caned-chaise",
+  "name": "Rolled-arm chaise",
+  "category": "Furniture",
+  "tags": [
+    "chaise",
+    "longue",
+    "daybed",
+    "wicker",
+    "rattan",
+    "bent",
+    "wood",
+    "cane",
+    "lounge",
+    "reed",
+    "seat",
+    "veranda",
+    "armchair",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/lounging.py#chaise",
+  "description": "Reclining cane bed with arched elbow rests, a turned foot under each return and a pair of raised scrolls. Head to the left, foot along +X. Place the centre of the floor span at the origin.",
+  "preview": {
+    "azimuth": 42,
+    "elevation": 17
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One material across the complete frame. Paired vertical strands, a passing weft and spiral lashings are baked into the cane finish.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Reclining cane bed with arched elbow rests, a turned foot under each return and a pair of raised scrolls. Head to the left, foot along +X. Place the centre of the floor span at the origin.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter turning and smaller finish sheet. The woven panels still admit light."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Solid woven panels, simplified arms and feet for a small silhouette."
+    }
+  ]
+}

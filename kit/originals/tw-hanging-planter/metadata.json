@@ -1,0 +1,28 @@
+{
+  "id": "tw-hanging-planter",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Hanging planter",
+  "category": "Garden",
+  "tags": [
+    "hanging",
+    "planter",
+    "cottage",
+    "stylized",
+    "basket",
+    "plant",
+    "trailing"
+  ],
+  "description": "Hanging planter with a bottom-centre pivot. 67.4 × 137.3 × 61.8 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

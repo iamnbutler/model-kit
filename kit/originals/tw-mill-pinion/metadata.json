@@ -1,0 +1,32 @@
+{
+  "id": "tw-mill-pinion",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Mill pinion",
+  "category": "Equipment",
+  "tags": [
+    "mill",
+    "pinion",
+    "cog",
+    "gear",
+    "wheel",
+    "timber",
+    "mechanism",
+    "clockwork",
+    "brass",
+    "stylized",
+    "animated"
+  ],
+  "description": "A ten-tooth pinion with six spokes.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Looped mechanical movement.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 15
+  },
+  "license": "CC0-1.0"
+}

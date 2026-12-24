@@ -1,0 +1,61 @@
+{
+  "id": "lb-willow-workbasket",
+  "name": "Oval sewing basket",
+  "category": "Textiles",
+  "tags": [
+    "tailoring",
+    "sewing",
+    "basket",
+    "open",
+    "wicker",
+    "willow",
+    "loop",
+    "handle",
+    "straw",
+    "workbasket",
+    "woven",
+    "oval",
+    "mending",
+    "needlework",
+    "yarn",
+    "market",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/withies.py#willow",
+  "description": "An open basket with two loop handles, a dark band below the rim and a flat woven bed 9 mm above the base. The long axis runs along X.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 34
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The weave follows the distance round the oval. The wrapped rim and the loops share the same texture as the outer wall. The inside clears a 250 × 145 mm ellipse at the bottom.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "An open basket with two loop handles, a dark band below the rim and a flat woven bed 9 mm above the base. The long axis runs along X.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Baked basket weave and a shallow rolled edge."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The same hollow bowl and handles in flat colours."
+    }
+  ]
+}

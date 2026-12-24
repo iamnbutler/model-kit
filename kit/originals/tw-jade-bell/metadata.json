@@ -1,0 +1,30 @@
+{
+  "id": "tw-jade-bell",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Jade bell",
+  "category": "Objects",
+  "tags": [
+    "jade",
+    "bell",
+    "bronze",
+    "hanging",
+    "brass",
+    "temple",
+    "chime",
+    "church",
+    "stylized"
+  ],
+  "description": "A flared green bell with a bronze clapper and golden bands.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 13
+  },
+  "license": "CC0-1.0"
+}

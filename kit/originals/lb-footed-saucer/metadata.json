@@ -1,0 +1,63 @@
+{
+  "id": "lb-footed-saucer",
+  "name": "Gilt footed saucer",
+  "category": "Kitchen",
+  "tags": [
+    "tea",
+    "coffee",
+    "bone",
+    "china",
+    "porcelain",
+    "gilding",
+    "gold",
+    "teacup",
+    "saucer",
+    "pottery",
+    "plate",
+    "well",
+    "blank",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/scrollware.py#saucer",
+  "description": "A high foot ring, shallow well and rolled gold edge. Place a cup at 6 mm above the table. Invert at 25.8 mm for a display stand and put the cup at 24.56 mm.",
+  "preview": {
+    "azimuth": 7,
+    "elevation": 42
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One draw. Usable on either face. Fits the gilt scroll cup.",
+  "defaultState": "glazed",
+  "states": [
+    {
+      "id": "glazed",
+      "name": "Glazed",
+      "description": "A high foot ring, shallow well and rolled gold edge. Place a cup at 6 mm above the table. Invert at 25.8 mm for a display stand and put the cup at 24.56 mm.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "bisque",
+      "name": "Biscuit fired",
+      "description": "An unpainted saucer ready for decoration."
+    },
+    {
+      "id": "table",
+      "name": "At table",
+      "description": "Fewer sections with the same rolled edge."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Broad planes for table settings across a room."
+    }
+  ]
+}

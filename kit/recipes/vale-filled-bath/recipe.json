@@ -1,0 +1,61 @@
+{
+  "id": "vale-filled-bath",
+  "name": "Bath with a towel on the rim",
+  "category": "Furniture",
+  "tags": [
+    "clawfoot",
+    "bath",
+    "taps",
+    "bathroom",
+    "towel",
+    "water",
+    "enamel"
+  ],
+  "description": "Water, a red towel and the swan-neck tap. Use the same centre for an empty version.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 22
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "vale-clawfoot",
+      "state": "full"
+    },
+    {
+      "id": "lb-bridge-tap",
+      "translation": [
+        0.8728,
+        0.691,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "id": "vale-bath-towel",
+      "state": "over-rim",
+      "translation": [
+        -0.18,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "tw-open-river-skiff",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Open river skiff",
+  "category": "Transport",
+  "tags": [
+    "open",
+    "river",
+    "skiff",
+    "rowboat",
+    "boat",
+    "wooden",
+    "dinghy",
+    "oars",
+    "fishing",
+    "stylized"
+  ],
+  "description": "A two-seat rowing boat with clear oarlocks for separately animated oars.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 33
+  },
+  "license": "CC0-1.0"
+}

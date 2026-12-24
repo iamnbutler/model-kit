@@ -1,0 +1,30 @@
+{
+  "id": "tw-copper-kettle",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Copper kettle",
+  "category": "Kitchen",
+  "tags": [
+    "copper",
+    "kettle",
+    "cottage",
+    "stylized",
+    "tea",
+    "pot",
+    "metal",
+    "handle",
+    "stove"
+  ],
+  "description": "Copper kettle with a bottom-centre pivot. 40.7 × 35.6 × 30.8 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

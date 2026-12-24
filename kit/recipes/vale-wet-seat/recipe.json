@@ -1,0 +1,48 @@
+{
+  "id": "vale-wet-seat",
+  "name": "Window seat in the rain",
+  "category": "Furniture",
+  "tags": [
+    "velvet",
+    "window",
+    "seat",
+    "glass",
+    "rain",
+    "cushion",
+    "sill"
+  ],
+  "description": "Worn claret cushion in a wet six-light bay. Mount the origin 132 mm inside the window reveal.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 20
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "vale-wide-light"
+    },
+    {
+      "id": "vale-rain-pane",
+      "translation": [
+        0.0,
+        0.74,
+        -0.051
+      ]
+    },
+    {
+      "id": "vale-claret-seat",
+      "translation": [
+        0.0,
+        0.0,
+        0.497
+      ]
+    }
+  ]
+}

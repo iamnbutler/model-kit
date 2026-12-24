@@ -1,0 +1,55 @@
+{
+  "id": "coast-enamel-sign",
+  "kind": "model",
+  "name": "Hanging enamel nameboard",
+  "category": "Signs & decor",
+  "tags": [
+    "platform",
+    "sign",
+    "signage",
+    "blank",
+    "railway",
+    "station",
+    "enamel",
+    "chain",
+    "hanging",
+    "board",
+    "shop",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A double-faced board hung from two short chains. The centre of the face takes lettering or a small symbol.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 11
+  },
+  "placement": {
+    "Origin": "Top of the mounts",
+    "Lettering": "Centre at Y −0.534 m on Z ±0.024 m"
+  },
+  "defaultState": "plain",
+  "states": [
+    {
+      "id": "plain",
+      "name": "Blank",
+      "description": "A double-faced board hung from two short chains. The centre of the face takes lettering or a small symbol."
+    },
+    {
+      "id": "platform",
+      "name": "Platform",
+      "description": "Lettered on both sides for the railway."
+    },
+    {
+      "id": "baths",
+      "name": "Baths",
+      "description": "Sea baths in pale gold on both sides."
+    }
+  ]
+}

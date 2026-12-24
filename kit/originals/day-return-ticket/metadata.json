@@ -1,0 +1,38 @@
+{
+  "id": "day-return-ticket",
+  "kind": "model",
+  "category": "Stationery",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Adapted from the CC0 1.0 Model Kit originals by Thimblewick (coast-ticket:full). All new work is original CC0 1.0. No external art or animation inputs.",
+  "notes": "Parent coast-ticket:full. Kept the perforated edge and thickness of the blank. Replaced all printed lettering with original linework, a lighthouse vignette and circular stamp marks. One intact card. The stub does not separate. Unlettered art only.",
+  "name": "Day return ticket",
+  "description": "A cream railway ticket with a gold return stub, paired impressions and a tiny lighthouse beside a bay.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 70
+  },
+  "tags": [
+    "ticket",
+    "railway",
+    "fare",
+    "travel",
+    "stub",
+    "paper",
+    "perforated",
+    "card",
+    "train",
+    "day",
+    "return"
+  ],
+  "placement": {
+    "Origin": "On the table beneath the ticket",
+    "Facing": "Read from positive Z",
+    "Printing": "768 × 320 px"
+  }
+}

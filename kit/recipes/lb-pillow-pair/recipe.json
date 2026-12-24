@@ -1,0 +1,59 @@
+{
+  "id": "lb-pillow-pair",
+  "name": "Pillows turned out",
+  "category": "Textiles",
+  "tags": [
+    "bedding",
+    "pillows",
+    "pair",
+    "double",
+    "bed",
+    "linen",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/downpillow.py#pillow-pair",
+  "description": "Two pillows centred on the mattress, each embroidered end facing out.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 27
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-feather-pillow",
+      "translation": [
+        -0.366,
+        0.0,
+        0.012
+      ],
+      "rotation": [
+        0.0,
+        0.01466024,
+        0.0,
+        0.99989253
+      ]
+    },
+    {
+      "id": "lb-feather-pillow",
+      "translation": [
+        0.366,
+        0.0,
+        -0.007
+      ],
+      "rotation": [
+        0.0,
+        0.99979151,
+        0.0,
+        0.02041893
+      ]
+    }
+  ]
+}

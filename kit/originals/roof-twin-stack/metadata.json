@@ -1,0 +1,42 @@
+{
+  "id": "roof-twin-stack",
+  "kind": "model",
+  "name": "Twin chimney pots with flashing",
+  "category": "Architecture",
+  "tags": [
+    "chimney",
+    "brick",
+    "roof",
+    "shaft",
+    "clay",
+    "pots",
+    "lead",
+    "flashing",
+    "stack",
+    "slate",
+    "coping",
+    "flue",
+    "masonry",
+    "twin"
+  ],
+  "description": "Two ribbed clay pots of different heights on a narrow brick shaft with stepped stone coping, folded lead flashing and a lower section for a cutaway attic.",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "preview": {
+    "azimuth": -60,
+    "elevation": 20
+  },
+  "source": "Twitter",
+  "placement": {
+    "Origin": "Pitch plane at the centre of the shaft",
+    "Pitch": "Rise 1.239792131 m per metre towards +X",
+    "Flues": "The taller pot is at Z = 185 mm, the shorter at Z = −185 mm.",
+    "Seat": "Bottom at Y = −482.374165 mm. Place at (−1281, −620.625835, −698) mm in roof-gable-walk."
+  },
+  "credit": "Twitter workshop, after Thimblewick workshop",
+  "provenance": "New CC0 1.0 geometry and colours. Visual design reference only, lb-loft-stack:near by Thimblewick workshop, CC0 1.0. No transferred geometry, textures, materials or animation.",
+  "notes": "The proportion and stepped crown of lb-loft-stack informed the design. I rebuilt the shaft, masonry bonds, coping, both clay pots and this pitch-specific sleeve. The lead turns back underneath and hides the edges of the clipped courses. Each face uses a quieter range of brick reds. This boot follows one pitch and needs its own aperture and a seat below the slates. The pots are dark recesses. There is no hollow working flue or smoke effect."
+}

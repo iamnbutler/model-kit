@@ -1,0 +1,54 @@
+{
+  "id": "coast-florist-spray",
+  "kind": "model",
+  "name": "Citrus blossom and cut stems",
+  "category": "Garden",
+  "tags": [
+    "foliage",
+    "floristry",
+    "bouquet",
+    "spray",
+    "white",
+    "flower",
+    "cut",
+    "citrus",
+    "stem",
+    "leaves",
+    "blossom",
+    "vase",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Fresh citrus leaves, white stars and four cut stems to take individual flower heads. Fits the neck of the stem vase.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "placement": {
+    "Origin": "Place on the centre of lb-stem-vase, scaled equally",
+    "Blooms": "Use the hibiscus arrangement to position four large flower heads."
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Fresh citrus leaves, white stars and four cut stems to take individual flower heads. Fits the neck of the stem vase.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "lb-notched-oak",
+  "name": "Notched oak threshold",
+  "category": "Architecture",
+  "tags": [
+    "passage",
+    "oak",
+    "plank",
+    "sill",
+    "threshold",
+    "door",
+    "lining",
+    "four",
+    "panel",
+    "brass",
+    "stop",
+    "timber",
+    "interior",
+    "wood",
+    "floor",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/notchedoak.py#build",
+  "description": "Notched for the stops on the green four-panel door. The brass is inlaid flush with the worn oak. Floor pivot at the centre of the jambs, notches on the +Z side. Fits the 1.008 m casing.",
+  "preview": {
+    "azimuth": 24.0,
+    "elevation": 43.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One draw. The 7.1 mm crown leaves space for the door through its full turn.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Polished",
+      "description": "Notched for the stops on the green four-panel door. The brass is inlaid flush with the worn oak. Floor pivot at the centre of the jambs, notches on the +Z side. Fits the 1.008 m casing.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Shorter bevels and a small colour sheet."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "One simple section with the stop clearances."
+    }
+  ]
+}

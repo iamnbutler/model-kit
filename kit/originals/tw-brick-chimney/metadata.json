@@ -1,0 +1,28 @@
+{
+  "id": "tw-brick-chimney",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Brick chimney",
+  "category": "Architecture",
+  "tags": [
+    "brick",
+    "chimney",
+    "stack",
+    "roof",
+    "terracotta",
+    "flue",
+    "stylized"
+  ],
+  "description": "A straight brick chimney with a darker cap.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

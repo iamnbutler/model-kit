@@ -1,0 +1,44 @@
+{
+  "id": "tw-bridge-lantern-post",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Bridge lantern post",
+  "category": "Lighting",
+  "tags": [
+    "bridge",
+    "lantern",
+    "post",
+    "bollard",
+    "lamp",
+    "railing",
+    "path",
+    "wood",
+    "brass",
+    "stylized"
+  ],
+  "description": "A simple wooden post with a brass cap and amber lamp.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0",
+  "defaultState": "lamp",
+  "states": [
+    {
+      "id": "lamp",
+      "name": "With lamp",
+      "description": "Amber lamp with a small peaked brass shade."
+    },
+    {
+      "id": "plain",
+      "name": "Plain post",
+      "description": "A capped wooden post for an unlit railing."
+    }
+  ]
+}

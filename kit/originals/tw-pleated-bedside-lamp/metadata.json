@@ -1,0 +1,30 @@
+{
+  "id": "tw-pleated-bedside-lamp",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pleated bedside lamp",
+  "category": "Lighting",
+  "tags": [
+    "pleated",
+    "bedside",
+    "lamp",
+    "cottage",
+    "stylized",
+    "shade",
+    "silk",
+    "brass",
+    "ceramic"
+  ],
+  "description": "Pleated bedside lamp with a bottom-centre pivot. 52.4 × 67.1 × 52.4 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

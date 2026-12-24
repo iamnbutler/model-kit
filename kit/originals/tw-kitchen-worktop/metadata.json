@@ -1,0 +1,30 @@
+{
+  "id": "tw-kitchen-worktop",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Kitchen worktop",
+  "category": "Furniture",
+  "tags": [
+    "kitchen",
+    "worktop",
+    "cottage",
+    "stylized",
+    "counter",
+    "sink",
+    "sage",
+    "cabinet",
+    "wood"
+  ],
+  "description": "Kitchen worktop with a bottom-centre pivot. 582 × 86.3 × 73.8 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 49
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

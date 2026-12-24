@@ -1,0 +1,53 @@
+{
+  "id": "lb-jettied-floor",
+  "name": "Jettied timber floor",
+  "category": "Architecture",
+  "tags": [
+    "half-timber",
+    "framed",
+    "timber",
+    "plaster",
+    "house",
+    "shop",
+    "jetty",
+    "overhang",
+    "oak",
+    "structural",
+    "brace",
+    "terrace",
+    "storey",
+    "gable",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/halfwood.py#storey",
+  "description": "A three-metre floor with a 28 cm jetty and seven corbels. Set it at Y 3.24 on the stone shop. Fit two upper windows at X ±0.706, Y 0.76, Z 0.282.",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A three-metre floor with a 28 cm jetty and seven corbels. Set it at Y 3.24 on the stone shop. Fit two upper windows at X ±0.706, Y 0.76, Z 0.282.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The infill and oak framing painted down to six faces."
+    }
+  ]
+}

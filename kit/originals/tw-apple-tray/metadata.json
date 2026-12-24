@@ -1,0 +1,28 @@
+{
+  "id": "tw-apple-tray",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Apple tray",
+  "category": "Food",
+  "tags": [
+    "apple",
+    "tray",
+    "apples",
+    "box",
+    "fruit",
+    "market",
+    "stylized"
+  ],
+  "description": "A shallow market tray with two rows of red apples.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 33
+  },
+  "license": "CC0-1.0"
+}

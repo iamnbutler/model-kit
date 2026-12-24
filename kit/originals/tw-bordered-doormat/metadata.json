@@ -1,0 +1,29 @@
+{
+  "id": "tw-bordered-doormat",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Bordered doormat",
+  "category": "Textiles",
+  "tags": [
+    "bordered",
+    "doormat",
+    "cottage",
+    "stylized",
+    "rug",
+    "mat",
+    "entry",
+    "woven"
+  ],
+  "description": "Bordered doormat with a bottom-centre pivot. 128 × 2.1 × 69.6 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "provenance": "Isolated before the hall was batched.",
+  "credit": "Thimblewick workshop",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 47
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

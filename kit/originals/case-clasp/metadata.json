@@ -1,0 +1,30 @@
+{
+  "id": "case-clasp",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Case clasp and strike",
+  "category": "Hardware",
+  "description": "Hinged brass hasp, curved hook, loose ring and the separate keeper on the drawer.",
+  "tags": [
+    "case",
+    "clasp",
+    "strike",
+    "latch",
+    "hardware",
+    "bail",
+    "ring",
+    "brass",
+    "hinge",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 12
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

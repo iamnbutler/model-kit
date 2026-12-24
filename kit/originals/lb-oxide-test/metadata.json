@@ -1,0 +1,80 @@
+{
+  "id": "lb-oxide-test",
+  "name": "Dip test on stoneware",
+  "category": "Tools",
+  "tags": [
+    "sample",
+    "ceramic",
+    "colour",
+    "glaze",
+    "firing",
+    "kiln",
+    "test",
+    "pottery",
+    "tile",
+    "slip",
+    "cobalt",
+    "green",
+    "red",
+    "iron",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/oxides.py#L147",
+  "description": "Each dip deepens toward the foot. Three scoring lines and a punched code in the raw clay. Pivot inside the suspension hole, with the marked surface toward +Z.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 11
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The thickness of the double dip, mottling and fine crazing affect both the pigment and the specular response.",
+  "defaultState": "cobalt",
+  "states": [
+    {
+      "id": "cobalt",
+      "name": "Cobalt",
+      "description": "Each dip deepens toward the foot. Three scoring lines and a punched code in the raw clay. Pivot inside the suspension hole, with the marked surface toward +Z."
+    },
+    {
+      "id": "oyster",
+      "name": "Oyster",
+      "description": "Same cut tile with a different oxide wash."
+    },
+    {
+      "id": "straw",
+      "name": "Straw",
+      "description": "Same cut tile with a different oxide wash."
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "description": "Same cut tile with a different oxide wash."
+    },
+    {
+      "id": "oxblood",
+      "name": "Oxblood",
+      "description": "Same cut tile with a different oxide wash."
+    },
+    {
+      "id": "ash",
+      "name": "Ash",
+      "description": "Same cut tile with a different oxide wash."
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "description": "Same cut tile with a different oxide wash."
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "description": "Same cut tile with a different oxide wash."
+    }
+  ]
+}

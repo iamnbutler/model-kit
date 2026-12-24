@@ -1,0 +1,31 @@
+{
+  "id": "coast-telegram",
+  "kind": "model",
+  "name": "Express wire form",
+  "category": "Stationery",
+  "tags": [
+    "message",
+    "telegram",
+    "mail",
+    "rail",
+    "post",
+    "paper",
+    "stationery",
+    "telegraph",
+    "express",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Cream wire form with a ruled border, four gummed message strips and a round dispatch stamp. The address and message fields are blank.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 64
+  }
+}

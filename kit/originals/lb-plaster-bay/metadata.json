@@ -1,0 +1,33 @@
+{
+  "id": "lb-plaster-bay",
+  "name": "Limewashed panel bay",
+  "category": "Architecture",
+  "tags": [
+    "warm",
+    "plaster",
+    "inside",
+    "wainscot",
+    "panelling",
+    "dado",
+    "room",
+    "wall",
+    "2m",
+    "module",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/rooms.py#wall",
+  "description": "A two-metre wall with beaded panelling and a wooden cornice. The inside face sits on Z zero. The outside lies 18 cm behind it.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

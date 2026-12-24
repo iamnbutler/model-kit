@@ -1,0 +1,52 @@
+{
+  "id": "coast-limestone-bluff",
+  "kind": "model",
+  "name": "Sea cliff limestone",
+  "category": "Nature",
+  "tags": [
+    "cliff",
+    "coast",
+    "rock",
+    "stone",
+    "limestone",
+    "bluff",
+    "headland",
+    "crag",
+    "outcrop",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A broken crag with oblique joints and a sharp shoulder. Sink the base into neighbouring rocks.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 15
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A broken crag with oblique joints and a sharp shoulder. Sink the base into neighbouring rocks.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "ledge",
+      "name": "Wave-cut shelf",
+      "description": "A low drowned variant of the same formation."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

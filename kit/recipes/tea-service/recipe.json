@@ -1,0 +1,76 @@
+{
+  "id": "tea-service",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cobalt tea service",
+  "category": "Kitchen",
+  "tags": [
+    "tea",
+    "service",
+    "porcelain",
+    "ceramic",
+    "cup",
+    "teapot"
+  ],
+  "description": "Two cups on painted saucers with a matching teapot and milk pitcher.",
+  "credit": "Thimblewick workshop",
+  "source": "Model Kit",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 30
+  },
+  "parts": [
+    {
+      "id": "tw-cobalt-teapot",
+      "translation": [
+        0,
+        0,
+        -0.14
+      ]
+    },
+    {
+      "id": "tw-cobalt-pitcher",
+      "translation": [
+        0.34,
+        0,
+        -0.13
+      ]
+    },
+    {
+      "id": "tw-painted-saucer",
+      "translation": [
+        -0.225,
+        0,
+        0.19
+      ]
+    },
+    {
+      "id": "tw-cobalt-cup",
+      "translation": [
+        -0.225,
+        0.044,
+        0.19
+      ]
+    },
+    {
+      "id": "tw-painted-saucer",
+      "translation": [
+        0.225,
+        0,
+        0.19
+      ]
+    },
+    {
+      "id": "tw-cobalt-cup",
+      "translation": [
+        0.225,
+        0.044,
+        0.19
+      ]
+    }
+  ],
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

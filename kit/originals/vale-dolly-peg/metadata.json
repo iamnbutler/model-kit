@@ -1,0 +1,25 @@
+{
+  "id": "vale-dolly-peg",
+  "name": "Split wooden peg",
+  "category": "Hardware",
+  "tags": [
+    "peg",
+    "washing",
+    "clothesline",
+    "wood",
+    "laundry"
+  ],
+  "description": "An old-fashioned cleft peg with a turned head. Centre the split on the line.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 24
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

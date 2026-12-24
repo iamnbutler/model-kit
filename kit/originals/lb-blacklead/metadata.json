@@ -1,0 +1,60 @@
+{
+  "id": "lb-blacklead",
+  "name": "Knife-sharpened drawing pencil",
+  "category": "Stationery",
+  "tags": [
+    "lead",
+    "graphite",
+    "pencil",
+    "drawing",
+    "sketch",
+    "point",
+    "artist",
+    "art",
+    "cedar",
+    "wood",
+    "sharpened",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/blacklead.py#lead",
+  "description": "A warm cedar pencil with a dark dipped end and two fine bands. Hexagonal, 160.8 mm long. The graphite point is 36.8 mm from the grip along +X. Grip centre 3.395 mm above the origin.",
+  "preview": {
+    "azimuth": -21,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "cedar",
+  "states": [
+    {
+      "id": "cedar",
+      "name": "Cedar",
+      "description": "A warm cedar pencil with a dark dipped end and two fine bands. Hexagonal, 160.8 mm long. The graphite point is 36.8 mm from the grip along +X. Grip centre 3.395 mm above the origin.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "slate",
+      "name": "Slate grey",
+      "description": "Graphite-grey lacquer and a deep red end."
+    },
+    {
+      "id": "stub",
+      "name": "Well used",
+      "description": "The short grey pencil retains the same point and grip."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A clean silhouette for desks in the background."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "hand-mirror",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Enamel hand mirror",
+  "category": "Objects",
+  "description": "Silvered pocket mirror on a short enamel handle. The origin lies on the butt of the handle, with the glass facing forward.",
+  "tags": [
+    "enamel",
+    "hand",
+    "mirror",
+    "glass",
+    "brass",
+    "prop",
+    "optics",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "provenance": "Original geometry with new solid finishes. Generated maps were removed.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

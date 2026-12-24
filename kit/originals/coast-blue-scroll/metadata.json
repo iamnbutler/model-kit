@@ -1,0 +1,32 @@
+{
+  "id": "coast-blue-scroll",
+  "kind": "model",
+  "name": "Blue paper with silk bow",
+  "category": "Stationery",
+  "tags": [
+    "blue",
+    "ribbon",
+    "black",
+    "silk",
+    "letter",
+    "roll",
+    "paper",
+    "stationery",
+    "note",
+    "scroll",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A loose roll of pale blue paper with two silk loops and hanging ends.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 31
+  }
+}

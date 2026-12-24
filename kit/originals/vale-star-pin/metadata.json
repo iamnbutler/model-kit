@@ -1,0 +1,27 @@
+{
+  "id": "vale-star-pin",
+  "name": "Gold star hairpin",
+  "category": "Objects",
+  "tags": [
+    "hairpin",
+    "gold",
+    "star",
+    "jewellery",
+    "hair",
+    "accessory",
+    "pin"
+  ],
+  "description": "A hammered eight-pointed star sits over a curved pin. The head points along −Z.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 54
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

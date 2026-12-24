@@ -1,0 +1,52 @@
+{
+  "id": "coast-steam",
+  "kind": "model",
+  "name": "Drifting steam",
+  "category": "Nature",
+  "tags": [
+    "steam",
+    "plume",
+    "vapour",
+    "railway",
+    "train",
+    "exhaust",
+    "chimney",
+    "condensation",
+    "mist",
+    "animated",
+    "smoke",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Translucent curls rise and trail towards −X in a 2.4 second loop. Each billow is a small volume of graduated shells, visible from all sides.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 13
+  },
+  "placement": {
+    "Pivot": "Centre of the chimney lip",
+    "On the six-coupled engine": "X 4.107, Y 4.165, Z 0 m",
+    "Travel": "+X",
+    "Loop": "2.4 seconds"
+  },
+  "defaultState": "trail",
+  "states": [
+    {
+      "id": "trail",
+      "name": "Trailing",
+      "description": "Translucent curls rise and trail towards −X in a 2.4 second loop. Each billow is a small volume of graduated shells, visible from all sides."
+    },
+    {
+      "id": "rise",
+      "name": "Rising",
+      "description": "A gentler column above a stationary chimney, with a light crosswind."
+    }
+  ]
+}

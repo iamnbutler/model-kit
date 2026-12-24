@@ -1,0 +1,25 @@
+{
+  "id": "vale-mint",
+  "name": "Chalk mint",
+  "category": "Food",
+  "tags": [
+    "sweet",
+    "mint",
+    "candy",
+    "sugar",
+    "lozenge"
+  ],
+  "description": "A small pressed peppermint with a thumbprint in the face.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 39
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

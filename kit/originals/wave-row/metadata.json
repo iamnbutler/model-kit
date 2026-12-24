@@ -1,0 +1,26 @@
+{
+  "id": "wave-row",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Paper wave row",
+  "category": "Games",
+  "description": "A painted miniature for a harbour diorama.",
+  "tags": [
+    "paper",
+    "wave",
+    "row",
+    "toy",
+    "shoreline",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 24
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

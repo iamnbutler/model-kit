@@ -1,0 +1,28 @@
+{
+  "id": "tw-carved-toy-duck",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Carved toy duck",
+  "category": "Games",
+  "tags": [
+    "carved",
+    "toy",
+    "duck",
+    "bird",
+    "wood",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Carved toy duck with a bottom-centre pivot. 58.7 × 41.5 × 26 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

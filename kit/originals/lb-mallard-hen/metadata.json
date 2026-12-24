@@ -1,0 +1,56 @@
+{
+  "id": "lb-mallard-hen",
+  "name": "Mallard hen",
+  "category": "Nature",
+  "tags": [
+    "duck",
+    "hen",
+    "brown",
+    "mallard",
+    "bird",
+    "waterfowl",
+    "feather",
+    "animal",
+    "wildlife",
+    "river",
+    "swimming",
+    "pond",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/flock.py#mallard",
+  "description": "Mottled breast, dark eye stripe and indigo wing feathers. The waterline goes through the origin. Faces +X.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 15
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "still",
+  "states": [
+    {
+      "id": "still",
+      "name": "Still",
+      "description": "Mottled breast, dark eye stripe and indigo wing feathers. The waterline goes through the origin. Faces +X.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "watching",
+      "name": "Looking round",
+      "description": "A six second loop with the head on a separate pivot. Translate the body along +X for a swim."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Reduced contours for a loose flock across a canal."
+    }
+  ]
+}

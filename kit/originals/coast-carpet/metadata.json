@@ -1,0 +1,30 @@
+{
+  "id": "coast-carpet",
+  "kind": "model",
+  "name": "Fan pattern moquette",
+  "category": "Textiles",
+  "tags": [
+    "railway",
+    "train",
+    "carpet",
+    "textile",
+    "rug",
+    "patterned",
+    "fan",
+    "floor",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Wine-coloured carpet over a rigid deck. The 2.70 m edge starts at Z zero.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 47
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "open-coach-underframe",
+  "kind": "model",
+  "category": "Transport",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New open underframe and threshold with an inset for a moquette panel. Matching brass rub strips pick up the rail and window trim. Stepped the longitudinal floor, substrate, beams and channel trim back from their end faces to expose one cut surface per layer. A cut floor with a centre carpet recess. Bogie, fittings and carpet are separate. The ends are open.",
+  "name": "Open coach underframe",
+  "description": "A short carriage floor over a centre plate with exposed timber ends, running boards, a steel channel, footboard brackets and a brass threshold.",
+  "preview": {
+    "azimuth": -38,
+    "elevation": 26
+  },
+  "tags": [
+    "train",
+    "railway",
+    "underframe",
+    "running",
+    "boards",
+    "timber",
+    "floor",
+    "cutaway",
+    "chassis",
+    "carriage",
+    "bolster"
+  ],
+  "placement": {
+    "Origin": "Floor centre",
+    "Height": "Set 1115 mm above rail",
+    "Body": "3.99 m long, aligned along X",
+    "Carpet": "Insert coast-carpet at (−212, 0, −1100) mm"
+  }
+}

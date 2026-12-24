@@ -1,0 +1,36 @@
+{
+  "id": "shallow-ford-stones",
+  "kind": "model",
+  "category": "Nature",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "The four low, uncoated stones have broad shoulders and a dark wet foot. Their shapes and mounting depth differ from the mossy group. Set partway into the ground or a rock shelf. The four stones share a mount.",
+  "name": "Shallow ford stones",
+  "description": "A low group of four smooth stones in warm grey, tan and ochre, for shallow water or a path.",
+  "preview": {
+    "azimuth": -31,
+    "elevation": 22
+  },
+  "tags": [
+    "stones",
+    "ford",
+    "river",
+    "pebbles",
+    "rocks",
+    "shore",
+    "shallow",
+    "crossing"
+  ],
+  "placement": {
+    "Origin": "Water level at the centre of the group",
+    "Facing": "Higher side toward −Z",
+    "Foot": "139 mm below the origin",
+    "Crown": "101 mm above the origin"
+  }
+}

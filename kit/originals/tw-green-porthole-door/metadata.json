@@ -1,0 +1,31 @@
+{
+  "id": "tw-green-porthole-door",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Green porthole door",
+  "category": "Architecture",
+  "tags": [
+    "green",
+    "porthole",
+    "door",
+    "cottage",
+    "arch",
+    "round",
+    "glass",
+    "wood",
+    "entry",
+    "stylized"
+  ],
+  "description": "An arched green door with a cross-braced round light.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

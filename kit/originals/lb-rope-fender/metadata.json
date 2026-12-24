@@ -1,0 +1,32 @@
+{
+  "id": "lb-rope-fender",
+  "name": "Knotted boat fender",
+  "category": "Waterfront",
+  "tags": [
+    "rope",
+    "mooring",
+    "boat",
+    "yacht",
+    "harbour",
+    "fender",
+    "buoy",
+    "hemp",
+    "coir",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/mooring.py#fender",
+  "description": "Pear shaped side buffer wrapped in laid rope. Hang on the +Z side of the hull with the line turned inboard.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

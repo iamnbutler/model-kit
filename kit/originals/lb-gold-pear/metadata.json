@@ -1,0 +1,69 @@
+{
+  "id": "lb-gold-pear",
+  "name": "Russet-cheek pear",
+  "category": "Food",
+  "tags": [
+    "fruit",
+    "pear",
+    "gold",
+    "freckle",
+    "russet",
+    "pantry",
+    "summer",
+    "orchard",
+    "market",
+    "bough",
+    "basket",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/orchardgold.py#pear",
+  "description": "A small pear with a hooked stem, a blush on one side and a ring of russet at the base. The origin sits on the serving surface.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 22
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Seed end, turned skin and stem in one watertight mesh. The sideways versions balance around the volume centroid.",
+  "defaultState": "ripe",
+  "states": [
+    {
+      "id": "ripe",
+      "name": "Ripe",
+      "description": "A small pear with a hooked stem, a blush on one side and a ring of russet at the base. The origin sits on the serving surface.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "side",
+      "name": "On its side",
+      "description": "On the shoulder with the stalk bending to the right.",
+      "lods": [
+        "fallen"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "Simpler skin and shape at table distance."
+    },
+    {
+      "id": "fallen",
+      "name": "On its side at table distance",
+      "description": "Shoulder-supported with the simpler skin."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Eight sectors around the waist. Just the russet blush and the hook."
+    }
+  ]
+}

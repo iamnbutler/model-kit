@@ -1,0 +1,27 @@
+{
+  "id": "vale-folded-page",
+  "name": "Creased reading copy",
+  "category": "Stationery",
+  "tags": [
+    "paper",
+    "letter",
+    "page",
+    "folded",
+    "notes",
+    "copy",
+    "score"
+  ],
+  "description": "A folded leaf propped open. Both faces are unlettered.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 31
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

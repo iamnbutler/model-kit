@@ -1,0 +1,49 @@
+{
+  "id": "lb-wall-light",
+  "name": "Wall-mounted gas lamp",
+  "category": "Lighting",
+  "tags": [
+    "lamplight",
+    "wall",
+    "lamp",
+    "lantern",
+    "sconce",
+    "iron",
+    "sign",
+    "alley",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/mantle.py#wall-light",
+  "description": "A small gas lantern on a scroll bracket. Set the pivot at the height of the lantern seat.",
+  "preview": {
+    "azimuth": 54,
+    "elevation": 11
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-lantern-shoe"
+    },
+    {
+      "id": "lb-mantle",
+      "translation": [
+        0.0,
+        0.0,
+        0.452
+      ],
+      "scale": [
+        0.795,
+        0.795,
+        0.795
+      ]
+    }
+  ]
+}

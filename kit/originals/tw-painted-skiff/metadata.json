@@ -1,0 +1,30 @@
+{
+  "id": "tw-painted-skiff",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Painted skiff",
+  "category": "Transport",
+  "tags": [
+    "painted",
+    "skiff",
+    "rowboat",
+    "wooden",
+    "boat",
+    "oars",
+    "water",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Painted skiff with a bottom-centre pivot. 359.2 × 64 × 150.3 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 46
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

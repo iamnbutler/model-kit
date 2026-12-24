@@ -1,0 +1,142 @@
+{
+  "id": "desk-writing",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Desk with an open journal",
+  "category": "Furniture",
+  "description": "A writing desk with a cushion chair, ink, a cup of pencils, a notebook and flowers.",
+  "tags": [
+    "desk",
+    "open",
+    "journal",
+    "office",
+    "notebook",
+    "diary",
+    "writing"
+  ],
+  "parts": [
+    {
+      "id": "tw-scalloped-writing-desk",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-cushioned-spindle-chair",
+      "translation": [
+        -0.03000000119209345,
+        -0.004195279907435179,
+        0.707101583480835
+      ],
+      "rotation": [
+        0,
+        -1,
+        0,
+        2.220446049250313e-16
+      ]
+    },
+    {
+      "id": "tw-gingham-pencil-cup",
+      "translation": [
+        0.0009999936446546953,
+        0.8299999833106995,
+        -0.25690555572509766
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-coloured-pencils",
+      "translation": [
+        0.0017598480917512815,
+        0.8921068906784058,
+        -0.25649499893188477
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-ink-bottle",
+      "translation": [
+        -0.09700000286102296,
+        0.8299999833106995,
+        -0.09590566158294676
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-open-journal",
+      "translation": [
+        0.03499999642372134,
+        0.8309999704360962,
+        0.15609443187713623
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-wildflower-bouquet",
+      "translation": [
+        0.4051527678966521,
+        0.8299999833106995,
+        -0.22261738777160656
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-floral-tea-cup",
+      "translation": [
+        -0.3092840164899826,
+        0.8299999833106995,
+        0.03809440135955816
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

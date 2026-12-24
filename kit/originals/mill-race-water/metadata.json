@@ -1,0 +1,44 @@
+{
+  "id": "mill-race-water",
+  "kind": "model",
+  "category": "Waterfront",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New static fill with depth colours, varied surface normals, tapered strokes and a single outward face on each section. Open-bottomed fill for a fitted race. The upper surface is opaque, the end windows use alpha blending. The flow marks are static.",
+  "name": "Stepped mill race",
+  "description": "A blue-green run with soft reflections, one folded fall and two exposed ends. Pale rolled crests sit above transparent bands at each cut.",
+  "preview": {
+    "azimuth": -47,
+    "elevation": 29
+  },
+  "tags": [
+    "watermill",
+    "mill",
+    "race",
+    "water",
+    "river",
+    "stream",
+    "weir",
+    "fall",
+    "spillway",
+    "edge",
+    "section",
+    "blue",
+    "enamel",
+    "wave",
+    "foam"
+  ],
+  "placement": {
+    "Datum": "Share the origin and axes of mill-race-bank",
+    "Flow": "Positive X",
+    "Levels": "Y = 0.1525 m then -0.358 m",
+    "Bed": "Y = -0.812 m",
+    "Inset": "29 mm from the bank ends"
+  }
+}

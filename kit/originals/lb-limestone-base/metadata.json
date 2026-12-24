@@ -1,0 +1,60 @@
+{
+  "id": "lb-limestone-base",
+  "name": "Dressed limestone base",
+  "category": "Architecture",
+  "tags": [
+    "stone",
+    "building",
+    "entrance",
+    "limestone",
+    "rough",
+    "shop",
+    "street",
+    "rustic",
+    "ashlar",
+    "foot",
+    "wall",
+    "base",
+    "plinth",
+    "course",
+    "terrace",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/stepsquare.py#base",
+  "description": "Three courses under a 2.928 m wall. Full bed 244 mm deep. Origin at ground level in the middle of the street face, which looks towards +Z.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 25
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One stone material. Fine sand, seams in the bedding and tiny shells come from the same repeating relief field.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Three courses under a 2.928 m wall. Full bed 244 mm deep. Origin at ground level in the middle of the street face, which looks towards +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simplified outer profile and a small colour map."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Solid colours, same rise, run and bearing surfaces."
+    }
+  ]
+}

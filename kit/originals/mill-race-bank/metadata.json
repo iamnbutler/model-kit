@@ -1,0 +1,42 @@
+{
+  "id": "mill-race-bank",
+  "kind": "model",
+  "category": "Waterfront",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New bank with an undercut turf edge, a timber return, planted grass and an exposed river section with 54 ironstone chips projecting 9 mm from the cut. A finished section with irregular banks. The channel is dry until a separate fill is placed.",
+  "name": "Cut bank for a mill race",
+  "description": "A wedge of turf and layered earth cut through the mill run. Rounded stones line a slate bed. The banks step down at the tail of the race.",
+  "preview": {
+    "azimuth": -31,
+    "elevation": 27
+  },
+  "tags": [
+    "watermill",
+    "mill",
+    "race",
+    "bank",
+    "stream",
+    "riverbed",
+    "fall",
+    "grass",
+    "stone",
+    "earth",
+    "cutaway",
+    "section",
+    "channel"
+  ],
+  "placement": {
+    "Datum": "Shared with mill-race-water and stone-loft-frame",
+    "Flow": "Positive X",
+    "Cut planes": "X = -4.342 and 3.971 m",
+    "Stream bed": "Y = -0.812 m",
+    "Underside": "Y = -1.394 m"
+  }
+}

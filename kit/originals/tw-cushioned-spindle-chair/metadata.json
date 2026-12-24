@@ -1,0 +1,30 @@
+{
+  "id": "tw-cushioned-spindle-chair",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cushioned spindle chair",
+  "category": "Furniture",
+  "tags": [
+    "cushioned",
+    "spindle",
+    "chair",
+    "cottage",
+    "stylized",
+    "wood",
+    "floral",
+    "dining",
+    "seat"
+  ],
+  "description": "Cushioned spindle chair with a bottom-centre pivot. 50.9 × 111.4 × 57.2 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

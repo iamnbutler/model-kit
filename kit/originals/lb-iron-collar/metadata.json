@@ -1,0 +1,47 @@
+{
+  "id": "lb-iron-collar",
+  "name": "Stove foot ring",
+  "category": "Kitchen",
+  "tags": [
+    "stove",
+    "fireplace",
+    "collar",
+    "iron",
+    "hearth",
+    "pipe",
+    "flange",
+    "kitchen",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/castings.py#foot",
+  "description": "A low cast-iron seating ring for a 226 mm diameter stove pipe. Height 12 mm. The origin is on the hotplate.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 41
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "A low cast-iron seating ring for a 226 mm diameter stove pipe. Height 12 mm. The origin is on the hotplate.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A tapered annulus."
+    }
+  ]
+}

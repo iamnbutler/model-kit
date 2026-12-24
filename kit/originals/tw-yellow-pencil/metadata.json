@@ -1,0 +1,31 @@
+{
+  "id": "tw-yellow-pencil",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Yellow pencil",
+  "category": "Stationery",
+  "description": "A sharpened hexagonal pencil with a banded ferrule and pink eraser. The graphite tip points along −X.",
+  "tags": [
+    "yellow",
+    "pencil",
+    "wood",
+    "sharpened",
+    "graphite",
+    "stationery",
+    "drawing",
+    "rubber",
+    "eraser",
+    "stylized"
+  ],
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Original procedural geometry and finishes. Bottom-centre pivot.",
+  "preview": {
+    "azimuth": -32,
+    "elevation": 37
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

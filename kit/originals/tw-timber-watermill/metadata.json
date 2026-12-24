@@ -1,0 +1,55 @@
+{
+  "id": "tw-timber-watermill",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Timber watermill",
+  "category": "Buildings",
+  "tags": [
+    "timber",
+    "watermill",
+    "mill",
+    "water",
+    "wheel",
+    "waterwheel",
+    "river",
+    "flour",
+    "grain",
+    "riverside",
+    "cottage",
+    "workshop",
+    "building",
+    "architecture",
+    "exterior",
+    "village",
+    "stylized",
+    "animated"
+  ],
+  "description": "A plaster mill with a shingled roof, projecting loft and working waterwheel. Place the wheel below bank level.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Looped mechanical movement.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": -22,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A plaster mill with a shingled roof, projecting loft and working waterwheel. Place the wheel below bank level.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Working mill with a lighter roof, chimney and wheel rim. Set the wheel below bank level."
+    }
+  ]
+}

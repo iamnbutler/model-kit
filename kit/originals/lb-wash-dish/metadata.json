@@ -1,0 +1,64 @@
+{
+  "id": "lb-wash-dish",
+  "name": "Blue in a mixing dish",
+  "category": "Tools",
+  "tags": [
+    "pigment",
+    "cobalt",
+    "brush",
+    "paint",
+    "glaze",
+    "wash",
+    "mixing",
+    "dish",
+    "ceramic",
+    "pottery",
+    "workshop",
+    "watercolour",
+    "artist",
+    "bowl",
+    "porcelain",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/washes.py#wash",
+  "description": "A blue wash spreading across a shallow porcelain dish. Inside edge of the pool at Y 9.82 mm. Vertical axis through the foot.",
+  "preview": {
+    "azimuth": 13,
+    "elevation": 52
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One closed outer surface. Low roughness over the wet pigment. A planar transfer keeps the edge of the wash continuous.",
+  "defaultState": "mixing",
+  "states": [
+    {
+      "id": "mixing",
+      "name": "Wet wash",
+      "description": "A blue wash spreading across a shallow porcelain dish. Inside edge of the pool at Y 9.82 mm. Vertical axis through the foot.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "dry",
+      "name": "Dry tide marks",
+      "description": "Drained, with a trace of blue under the rim."
+    },
+    {
+      "id": "clean",
+      "name": "Clean",
+      "description": "Washed porcelain with an ink-blue and ochre double stripe."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Twelve sides and a level pool in vertex colour."
+    }
+  ]
+}

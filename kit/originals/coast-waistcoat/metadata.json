@@ -1,0 +1,52 @@
+{
+  "id": "coast-waistcoat",
+  "kind": "model",
+  "name": "Ivory linen waistcoat",
+  "category": "Objects",
+  "tags": [
+    "suit",
+    "waistcoat",
+    "tailored",
+    "button",
+    "vest",
+    "ivory",
+    "linen",
+    "wardrobe",
+    "clothes",
+    "hanger",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "An ivory V-neck waistcoat with two welt pockets, a pair of pointed fronts and five shell buttons. Rests on the notched beech hanger.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 7
+  },
+  "placement": {
+    "Fits": "lb-beech-hanger",
+    "Pivot": "Centre of a 32 mm rail"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "An ivory V-neck waistcoat with two welt pockets, a pair of pointed fronts and five shell buttons. Rests on the notched beech hanger.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simplified welts, binding and buttons."
+    }
+  ]
+}

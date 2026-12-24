@@ -1,0 +1,60 @@
+{
+  "id": "lb-rick-stand",
+  "name": "Zinc-roofed wood rack",
+  "category": "Furniture",
+  "tags": [
+    "rack",
+    "shelter",
+    "lean-to",
+    "timber",
+    "wood",
+    "log",
+    "stack",
+    "woodpile",
+    "firewood",
+    "garden",
+    "covered",
+    "outdoor",
+    "roof",
+    "dry",
+    "storage",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/loghouse.py#rack",
+  "description": "A small freestanding wood store. Front towards +Z. The ends of the logs face the visitor. Clear span 1.088 m. The slats are 101 mm above the ground pivot.",
+  "preview": {
+    "azimuth": 35.0,
+    "elevation": 17.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Folded zinc drips clear of the back boards. Braces, a slatted floor and a pair of open sides let the wood season.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A small freestanding wood store. Front towards +Z. The ends of the logs face the visitor. Clear span 1.088 m. The slats are 101 mm above the ground pivot.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Courtyard",
+      "description": "A single deck and square corners."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Open rack with a unified floor and folded cover."
+    }
+  ]
+}

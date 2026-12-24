@@ -1,0 +1,510 @@
+{
+  "id": "potters-workroom",
+  "kind": "recipe",
+  "name": "Potter’s workroom",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "parts": [
+    {
+      "id": "potters-joist-floor",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "oak-treadle-wheel",
+      "translation": [
+        -0.119,
+        0.0,
+        0.203
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "state": "parked"
+    },
+    {
+      "id": "cobalt-band-bowl",
+      "translation": [
+        -0.119,
+        0.72,
+        0.203
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "lb-wash-dish",
+      "state": "mixing",
+      "translation": [
+        0.056,
+        0.655,
+        -0.132
+      ],
+      "rotation": [
+        0.0,
+        0.522498565,
+        0.0,
+        0.852640164
+      ]
+    },
+    {
+      "id": "lb-liner-brush",
+      "translation": [
+        -0.16,
+        0.655,
+        -0.133
+      ],
+      "rotation": [
+        0.0,
+        0.993571856,
+        0.0,
+        0.113203214
+      ]
+    },
+    {
+      "id": "lb-flax-cup",
+      "state": "near",
+      "translation": [
+        -0.299,
+        0.655,
+        0.541
+      ],
+      "rotation": [
+        0.0,
+        0.951056516,
+        0.0,
+        0.309016994
+      ]
+    },
+    {
+      "id": "lb-honeycomb-sponge",
+      "translation": [
+        -0.066,
+        0.655,
+        0.548
+      ],
+      "rotation": [
+        0.0,
+        0.551936985,
+        0.0,
+        0.833885822
+      ]
+    },
+    {
+      "id": "lb-boxwood-rib",
+      "translation": [
+        0.081,
+        0.655,
+        0.535
+      ],
+      "rotation": [
+        0.0,
+        0.317304656,
+        0.0,
+        0.948323655
+      ]
+    },
+    {
+      "id": "lb-saddle-seat",
+      "translation": [
+        0.662,
+        0.0,
+        0.203
+      ],
+      "rotation": [
+        0.0,
+        0.7071067812,
+        0.0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "stepped-plate-horse",
+      "translation": [
+        -0.254,
+        0.206,
+        -0.842
+      ]
+    },
+    {
+      "id": "lb-cut-clay",
+      "translation": [
+        -0.434,
+        0.362,
+        -0.842
+      ],
+      "rotation": [
+        0.0,
+        -0.1045284633,
+        0.0,
+        0.9945218954
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        -0.049,
+        0.362,
+        -0.842
+      ],
+      "rotation": [
+        0.0,
+        0.9366721892,
+        0.0,
+        0.3502073813
+      ]
+    },
+    {
+      "id": "berry-sprig-jar",
+      "translation": [
+        0.03,
+        0.729,
+        -0.842
+      ],
+      "rotation": [
+        0.0,
+        0.5591929035,
+        0.0,
+        0.8290375726
+      ]
+    },
+    {
+      "id": "berry-sprig-bottle",
+      "translation": [
+        -0.15,
+        0.729,
+        -0.868
+      ],
+      "rotation": [
+        0.0,
+        -0.1045284633,
+        0.0,
+        0.9945218954
+      ]
+    },
+    {
+      "id": "lb-flax-bowl",
+      "state": "near",
+      "translation": [
+        -0.494,
+        0.729,
+        -0.829
+      ],
+      "rotation": [
+        0.0,
+        -0.2588190451,
+        0.0,
+        0.9659258263
+      ]
+    },
+    {
+      "id": "lb-stem-vase",
+      "translation": [
+        -0.563,
+        1.089,
+        -0.842
+      ],
+      "rotation": [
+        0.0,
+        -0.3007057995,
+        0.0,
+        0.9537169507
+      ]
+    },
+    {
+      "id": "lb-flax-jug",
+      "state": "near",
+      "translation": [
+        -0.319,
+        1.089,
+        -0.842
+      ],
+      "rotation": [
+        0.0,
+        0.9271838546,
+        0.0,
+        0.3746065934
+      ]
+    },
+    {
+      "id": "lb-flax-dish",
+      "state": "near",
+      "translation": [
+        0.011,
+        1.089,
+        -0.842
+      ]
+    },
+    {
+      "id": "lb-flax-dish",
+      "state": "near",
+      "translation": [
+        0.011,
+        1.09923,
+        -0.842
+      ],
+      "rotation": [
+        0.0,
+        0.1478094111,
+        0.0,
+        0.9890158634
+      ]
+    },
+    {
+      "id": "lb-flax-dish",
+      "state": "near",
+      "translation": [
+        0.011,
+        1.10946,
+        -0.842
+      ],
+      "rotation": [
+        0.0,
+        0.2923717047,
+        0.0,
+        0.956304756
+      ]
+    },
+    {
+      "id": "cobalt-dip-line",
+      "translation": [
+        -0.254,
+        1.389,
+        -1.01201
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-flax-dish",
+      "state": "near",
+      "translation": [
+        -0.565,
+        1.508022,
+        -0.851
+      ],
+      "rotation": [
+        0.0,
+        0.8038568606,
+        -0.5948227868,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-flax-dish",
+      "state": "near",
+      "translation": [
+        -0.352,
+        1.508022,
+        -0.833
+      ],
+      "rotation": [
+        0.5948227868,
+        0.0,
+        0.0,
+        0.8038568606
+      ]
+    },
+    {
+      "id": "lb-flax-jug",
+      "state": "near",
+      "translation": [
+        0.032,
+        1.43,
+        -0.82
+      ],
+      "rotation": [
+        0.0,
+        0.2672383761,
+        0.0,
+        0.9636304532
+      ]
+    },
+    {
+      "id": "trailing-heart-vine",
+      "translation": [
+        -0.714,
+        1.759,
+        -0.834
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-blue-handbell",
+      "translation": [
+        -0.349,
+        1.759,
+        -0.822
+      ],
+      "rotation": [
+        0.0,
+        0.0871557427,
+        0.0,
+        0.9961946981
+      ]
+    },
+    {
+      "id": "ash-fired-saggar",
+      "translation": [
+        0.781,
+        0.0,
+        -0.718
+      ]
+    },
+    {
+      "id": "ash-fired-saggar",
+      "translation": [
+        0.781,
+        0.152,
+        -0.718
+      ],
+      "rotation": [
+        0.0,
+        0.3007057995,
+        0.0,
+        0.9537169507
+      ]
+    },
+    {
+      "id": "ash-fired-saggar-lid",
+      "translation": [
+        0.781,
+        0.304,
+        -0.718
+      ],
+      "rotation": [
+        0.0,
+        0.0697564737,
+        0.0,
+        0.9975640503
+      ]
+    },
+    {
+      "id": "lb-stem-vase",
+      "translation": [
+        0.781,
+        0.322,
+        -0.718
+      ]
+    },
+    {
+      "id": "flowering-olive-spray",
+      "translation": [
+        0.781,
+        0.46101,
+        -0.718
+      ],
+      "rotation": [
+        0.0,
+        0.0348994967,
+        0.0,
+        0.999390827
+      ]
+    },
+    {
+      "id": "ash-ware-board",
+      "translation": [
+        0.415,
+        0.0,
+        0.674
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "greenware",
+      "translation": [
+        0.175,
+        0.096,
+        0.864
+      ],
+      "rotation": [
+        0.0,
+        -0.3746065934,
+        0.0,
+        0.9271838546
+      ]
+    },
+    {
+      "id": "lb-thrown-cylinder",
+      "translation": [
+        0.397,
+        0.096,
+        0.889
+      ],
+      "rotation": [
+        0.0,
+        0.9935718557,
+        0.0,
+        0.1132032138
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "near",
+      "translation": [
+        0.627,
+        0.096,
+        0.843
+      ],
+      "rotation": [
+        0.0,
+        0.3987490689,
+        0.0,
+        0.9170600744
+      ]
+    }
+  ],
+  "category": "Equipment",
+  "tags": [
+    "pottery",
+    "studio",
+    "workroom",
+    "potter",
+    "wheel",
+    "cobalt",
+    "porcelain",
+    "glazing",
+    "workshop",
+    "shelving",
+    "tools",
+    "interior"
+  ],
+  "description": "An open-sided pottery workroom on a cut joist floor. A foot-powered wheel faces a saddle stool. Glaze tests hang on the reverse of the plate rack and three raw pots dry on a low stand.",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 30
+  },
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "credit": "Twitter workshop, Thimblewick workshop and Thimblewick",
+  "provenance": "Original CC0 1.0 arrangement and original CC0 1.0 standalone components. Geometry, pigment and materials are procedural. Each component keeps its own source and credit.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "notes": "The bowl and the wheel are separate placements. The parked wheel leaves the 720 mm mounting plane clear. The slab origin is on the working floor.",
+  "placement": {
+    "Assembly origin": "Floor, near the centre of the floorboards",
+    "Footprint": "2.18 × 2.24 m, stepped at the front left",
+    "Wheel head": "720 mm above the boards",
+    "Rack step": "206 mm above the boards"
+  }
+}

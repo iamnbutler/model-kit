@@ -1,0 +1,124 @@
+{
+  "id": "coast-grilled-fish",
+  "kind": "recipe",
+  "name": "Bream with lemon and thyme",
+  "category": "Food",
+  "tags": [
+    "supper",
+    "dinner",
+    "plate",
+    "platter",
+    "food",
+    "lemon",
+    "grilled",
+    "fish",
+    "herbs",
+    "meal",
+    "seafood",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A whole fish on the oval platter with two cut lemons and fresh sprigs. Long axis along Z.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 63,
+    "elevation": 55
+  },
+  "parts": [
+    {
+      "id": "vale-oval-platter"
+    },
+    {
+      "id": "coast-bream",
+      "translation": [
+        0.0,
+        0.014,
+        0.0
+      ]
+    },
+    {
+      "id": "coast-lemon",
+      "state": "half",
+      "translation": [
+        -0.081,
+        0.014,
+        -0.044
+      ],
+      "rotation": [
+        0.0,
+        0.233445364,
+        0.0,
+        0.97236992
+      ],
+      "scale": [
+        0.851,
+        0.851,
+        0.851
+      ]
+    },
+    {
+      "id": "coast-lemon",
+      "state": "half",
+      "translation": [
+        0.0905,
+        0.014,
+        0.052
+      ],
+      "rotation": [
+        0.0,
+        -0.199367934,
+        0.0,
+        0.979924705
+      ],
+      "scale": [
+        0.771,
+        0.771,
+        0.771
+      ]
+    },
+    {
+      "id": "coast-thyme",
+      "translation": [
+        -0.087,
+        0.014,
+        0.036
+      ],
+      "rotation": [
+        0.0,
+        0.104528463,
+        0.0,
+        0.994521895
+      ],
+      "scale": [
+        0.892,
+        0.892,
+        0.892
+      ]
+    },
+    {
+      "id": "coast-thyme",
+      "translation": [
+        0.079,
+        0.014,
+        -0.078
+      ],
+      "rotation": [
+        0.0,
+        -0.104528463,
+        0.0,
+        0.994521895
+      ],
+      "scale": [
+        0.801,
+        0.801,
+        0.801
+      ]
+    }
+  ]
+}

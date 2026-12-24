@@ -1,0 +1,55 @@
+{
+  "id": "tw-milliners-hat-shop",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Milliner’s hat shop",
+  "category": "Buildings",
+  "tags": [
+    "milliner",
+    "hat",
+    "shop",
+    "millinery",
+    "store",
+    "hats",
+    "boutique",
+    "awning",
+    "retail",
+    "red",
+    "roof",
+    "timber",
+    "building",
+    "architecture",
+    "exterior",
+    "village",
+    "stylized",
+    "animated"
+  ],
+  "description": "Timber-framed shop with curved shingles, two hat displays and a swinging sign.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Looped mechanical movement.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Timber-framed shop with curved shingles, two hat displays and a swinging sign.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Curved tile courses and a swinging hat sign. Finer edging omitted."
+    }
+  ]
+}

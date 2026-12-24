@@ -1,0 +1,38 @@
+{
+  "id": "oak-drawer",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Oak storage drawer",
+  "category": "Furniture",
+  "description": "A deep oak tray with dovetail ends, a false bottom and a pierced brass key plate.",
+  "tags": [
+    "oak",
+    "storage",
+    "drawer",
+    "bed",
+    "joinery",
+    "tray",
+    "brass",
+    "lock",
+    "escutcheon",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Lantern 01 by Rajil Jose Macatangay.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 27
+  },
+  "references": [
+    "https://polyhaven.com/a/oak_veneer_01",
+    "https://polyhaven.com/a/Lantern_01"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

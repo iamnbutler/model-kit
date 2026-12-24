@@ -1,0 +1,30 @@
+{
+  "id": "tw-old-washstand",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Old washstand",
+  "category": "Furniture",
+  "tags": [
+    "old",
+    "washstand",
+    "sink",
+    "basin",
+    "wood",
+    "cupboard",
+    "cabinet",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Old washstand with a bottom-centre pivot. 140 × 75.6 × 80.4 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

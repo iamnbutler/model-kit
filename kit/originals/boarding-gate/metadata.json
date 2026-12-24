@@ -1,0 +1,28 @@
+{
+  "id": "boarding-gate",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Brass boarding gate",
+  "category": "Architecture",
+  "description": "A freestanding brass portal with backlit stiles, a sill and winged crest. Height 2.64 m. The origin is on the floor in the middle of the open threshold.",
+  "tags": [
+    "brass",
+    "boarding",
+    "gate",
+    "terminal",
+    "portal",
+    "ferry",
+    "art-deco",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

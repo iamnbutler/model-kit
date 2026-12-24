@@ -1,0 +1,36 @@
+{
+  "id": "coast-tunnel-mouth",
+  "kind": "model",
+  "name": "Tunnel portal",
+  "category": "Architecture",
+  "tags": [
+    "tunnel",
+    "portal",
+    "rail",
+    "railway",
+    "cliff",
+    "cutting",
+    "masonry",
+    "stone",
+    "arch",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Place at rail zero. The train runs into the arch along +X. The crest rises 6.29 m.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": -59,
+    "elevation": 9
+  },
+  "placement": {
+    "Clear width": "5.532 m",
+    "Crown": "5.48 m above rail top",
+    "Facing": "−X"
+  }
+}

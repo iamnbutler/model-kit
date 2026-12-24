@@ -1,0 +1,49 @@
+{
+  "id": "lb-tin-slice",
+  "name": "Tin loaf slice",
+  "category": "Food",
+  "tags": [
+    "baker",
+    "bakery",
+    "loaf",
+    "tin",
+    "bread",
+    "toast",
+    "breakfast",
+    "crumb",
+    "crust",
+    "sandwich",
+    "wheat",
+    "flour",
+    "slice",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/loaf.py#slice_mesh",
+  "description": "A slice with two high shoulders, a toasty edge and butter room in the middle. The crumb is level at 16 mm.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 42
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "toast",
+  "states": [
+    {
+      "id": "toast",
+      "name": "Toasted",
+      "description": "A slice with two high shoulders, a toasty edge and butter room in the middle. The crumb is level at 16 mm."
+    },
+    {
+      "id": "fresh",
+      "name": "Fresh bread",
+      "description": "A soft pale slice with the same cut and crust."
+    }
+  ]
+}

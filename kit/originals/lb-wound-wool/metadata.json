@@ -1,0 +1,78 @@
+{
+  "id": "lb-wound-wool",
+  "name": "Wound worsted",
+  "category": "Textiles",
+  "tags": [
+    "cream",
+    "indigo",
+    "blue",
+    "yarn",
+    "ball",
+    "thread",
+    "wool",
+    "knitting",
+    "sewing",
+    "basket",
+    "hank",
+    "skein",
+    "worsted",
+    "needlework",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/worsted.py#ball",
+  "description": "A hand-wound ball, about 11 cm across, with room for a flat bearing underneath. Centre of the seat at zero. Keep the same pivot for either colour.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 32
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Crossing bundles of two-ply wool in one texture. Each layer changes the direction of the strand highlights. Single material, no geometry for individual threads.",
+  "defaultState": "cream",
+  "states": [
+    {
+      "id": "cream",
+      "name": "Cream",
+      "description": "A hand-wound ball, about 11 cm across, with room for a flat bearing underneath. Centre of the seat at zero. Keep the same pivot for either colour.",
+      "lods": [
+        "cream-room",
+        "cream-far"
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "description": "Indigo wool.",
+      "lods": [
+        "blue-room",
+        "blue-far"
+      ]
+    },
+    {
+      "id": "cream-room",
+      "name": "Cream in a room",
+      "description": "Baked pale bundles."
+    },
+    {
+      "id": "blue-room",
+      "name": "Blue in a room",
+      "description": "Baked indigo bundles."
+    },
+    {
+      "id": "cream-far",
+      "name": "Cream at a distance",
+      "description": "Simplified pale silhouette."
+    },
+    {
+      "id": "blue-far",
+      "name": "Blue at a distance",
+      "description": "Simplified blue silhouette."
+    }
+  ]
+}

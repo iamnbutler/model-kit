@@ -1,0 +1,48 @@
+{
+  "id": "tw-daisy-wardrobe",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Daisy wardrobe",
+  "category": "Furniture",
+  "tags": [
+    "daisy",
+    "wardrobe",
+    "cottage",
+    "stylized",
+    "closet",
+    "cupboard",
+    "cabinet",
+    "wood",
+    "sliding"
+  ],
+  "description": "Daisy wardrobe with a bottom-centre pivot. 280 × 253.4 × 67.2 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 12
+  },
+  "license": "CC0-1.0",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Three sliding panels closed. Shelves, hanging rail and clothing are omitted."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Sliding panels stacked to the left, with hanging clothes, folded linen and storage boxes."
+    },
+    {
+      "id": "open-empty",
+      "name": "Open empty",
+      "description": "Sliding panels stacked to the left. The rail and shelves are ready for your own props."
+    }
+  ],
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

@@ -1,0 +1,67 @@
+{
+  "id": "lb-flax-dish",
+  "name": "Blue flax dish",
+  "category": "Kitchen",
+  "tags": [
+    "tableware",
+    "pottery",
+    "ceramic",
+    "china",
+    "earthenware",
+    "glaze",
+    "stoneware",
+    "ivory",
+    "blue",
+    "cobalt",
+    "flax",
+    "floral",
+    "painted",
+    "brushwork",
+    "plate",
+    "dish",
+    "fruit",
+    "breakfast",
+    "garland",
+    "side",
+    "cake",
+    "serving",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/flaxforms.py#dish",
+  "description": "A seven-flower wreath runs round the rim. The flat well has a radius of 51 mm. Stack at 10.23 mm intervals. Origin at the centre of the foot.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 46
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One continuous shell and a single draw. All four blue flax pieces use the same transfer at each distance.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A seven-flower wreath runs round the rim. The flat well has a radius of 51 mm. Stack at 10.23 mm intervals. Origin at the centre of the foot.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "The same ware with a smaller transfer and a lighter shell."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A blue line at the lip and a cool wash stand in for the fine strokes. No texture."
+    }
+  ]
+}

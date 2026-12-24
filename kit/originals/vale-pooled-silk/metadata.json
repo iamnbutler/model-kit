@@ -1,0 +1,43 @@
+{
+  "id": "vale-pooled-silk",
+  "name": "Embroidered silk on the floor",
+  "category": "Textiles",
+  "tags": [
+    "textile",
+    "blue",
+    "silk",
+    "dress",
+    "gold",
+    "embroidered",
+    "hem",
+    "stars",
+    "cloth",
+    "puddle"
+  ],
+  "description": "Loops of embroidered silk with a long gauze end, a patterned hem and applied metal stars. Place a loose clasp independently.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 49
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "ink",
+  "states": [
+    {
+      "id": "ink",
+      "name": "Midnight",
+      "description": "Loops of embroidered silk with a long gauze end, a patterned hem and applied metal stars. Place a loose clasp independently."
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "description": "The same silk and pleated train in honey gold."
+    }
+  ]
+}

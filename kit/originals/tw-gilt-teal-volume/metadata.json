@@ -1,0 +1,32 @@
+{
+  "id": "tw-gilt-teal-volume",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Gilt teal volume",
+  "category": "Stationery",
+  "tags": [
+    "gilt",
+    "teal",
+    "volume",
+    "leather",
+    "book",
+    "library",
+    "journal",
+    "blank",
+    "green",
+    "cover",
+    "stylized"
+  ],
+  "description": "A small closed volume with five gilt spine bands.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Sized to a 26 cm cover.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 37
+  },
+  "license": "CC0-1.0"
+}

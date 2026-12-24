@@ -1,0 +1,99 @@
+{
+  "id": "floral-bed",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Floral cottage bed",
+  "category": "Furniture",
+  "description": "A cottage bed with two patterned cushions and a fitted daisy bedspread.",
+  "tags": [
+    "floral",
+    "cottage",
+    "bed",
+    "bedroom",
+    "quilt",
+    "bedding"
+  ],
+  "parts": [
+    {
+      "id": "tw-cottage-bedstead",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-cottage-mattress",
+      "translation": [
+        5.960464500437412e-08,
+        0.3799999952316284,
+        0.04725003242492676
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-floral-cushion",
+      "translation": [
+        -0.2300744056701659,
+        0.5459491014480591,
+        -0.5932247638702393
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-gingham-cushion",
+      "translation": [
+        0.11005026102066051,
+        0.5622003078460693,
+        -0.4684095382690434
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-daisy-bedspread",
+      "translation": [
+        0.004821628332138339,
+        0.08722800761461258,
+        0.31405989825725555
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

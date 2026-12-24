@@ -1,0 +1,60 @@
+{
+  "id": "vale-pin-saucer",
+  "name": "Hall key and star pin",
+  "category": "Objects",
+  "tags": [
+    "key",
+    "door",
+    "saucer",
+    "hairpin",
+    "trinkets",
+    "hall",
+    "china"
+  ],
+  "description": "A brass key and gold pin on a swallow saucer.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 54
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "lb-flower-saucer"
+    },
+    {
+      "id": "lb-trefoil-key",
+      "translation": [
+        0.013,
+        0.014,
+        -0.017
+      ],
+      "rotation": [
+        0.13492233,
+        0.13492233,
+        0.69411524,
+        0.69411524
+      ]
+    },
+    {
+      "id": "vale-star-pin",
+      "translation": [
+        -0.017,
+        0.0073,
+        0.001
+      ],
+      "rotation": [
+        0.0,
+        0.12186934,
+        0.0,
+        0.99254615
+      ]
+    }
+  ]
+}

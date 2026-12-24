@@ -1,0 +1,53 @@
+{
+  "id": "wk-roadside-toll-gate",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Roadside toll gate",
+  "category": "Buildings",
+  "tags": [
+    "toll",
+    "tollgate",
+    "gate",
+    "barrier",
+    "booth",
+    "road",
+    "checkpoint",
+    "lantern",
+    "keeper",
+    "animated",
+    "timber",
+    "village",
+    "stylized",
+    "door",
+    "hinged",
+    "counterweight"
+  ],
+  "description": "The barrier lifts and lowers across the road. The keeper’s door swings out on the far side of the booth.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. The service hatch faces the road. The door and barrier have independent pivots.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/crossroads",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. tollgate_booth_a, tollgate_bar_a. Retains the booth sill and roof sheathing. Rebuilt the timber walls, hatch, lantern, trussed gable, fork, counterweight and arm. New mesh details, vertex colours and finishes for Model Kit. Animation authored for this model. Model Kit access correction. Mirrored the booth across its local X axis, cut an opening, rebuilt the threshold, jambs and hinged door, and added independent and combined motion.",
+  "notes": "The barrier pivots at (0, 1.04, 0) m and rises 70° toward +Y. Leave 5.2 m overhead. The east door opens outward 100°. Keep a metre clear beyond the step on the +X side. The hatch is fixed.",
+  "preview": {
+    "azimuth": 52,
+    "elevation": 15
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Overhead clearance": "5.2 m",
+    "Beyond the step": "1 m toward +X",
+    "Barrier": "70° lift · 1.04 m pivot",
+    "Door": "100° outward · 88 cm opening",
+    "Service hatch": "Fixed"
+  }
+}

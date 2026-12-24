@@ -1,0 +1,29 @@
+{
+  "id": "tw-blue-yarn-ball",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Blue yarn ball",
+  "category": "Materials",
+  "tags": [
+    "blue",
+    "yarn",
+    "ball",
+    "cottage",
+    "stylized",
+    "wool",
+    "knitting",
+    "sewing"
+  ],
+  "description": "Blue yarn ball with a bottom-centre pivot. 19.3 × 18.3 × 19.3 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

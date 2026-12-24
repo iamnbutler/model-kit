@@ -1,0 +1,79 @@
+{
+  "id": "lb-drop-clock",
+  "name": "Octagonal drop dial",
+  "category": "Objects",
+  "tags": [
+    "wall",
+    "clock",
+    "octagon",
+    "face",
+    "brass",
+    "dial",
+    "roman",
+    "numeral",
+    "walnut",
+    "watch",
+    "regulator",
+    "workshop",
+    "pendulum",
+    "tick",
+    "time",
+    "movement",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/regulator.py#walnut_clock",
+  "description": "A walnut wall clock with a brass pendulum. Add an hour hand 108 mm forward of the wall and a minute hand at 112.6 mm. Both turn about the dial centre.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The origin is on the wall behind the dial centre. The unlettered winding holes and all the numerals are on one painted face. The pendulum runs in the lower case.",
+  "defaultState": "rest",
+  "states": [
+    {
+      "id": "rest",
+      "name": "At rest",
+      "description": "A walnut wall clock with a brass pendulum. Add an hour hand 108 mm forward of the wall and a minute hand at 112.6 mm. Both turn about the dial centre.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "running",
+      "name": "Running",
+      "description": "A 1.2 second swing with a beat every 0.6 seconds. Hands are separate.",
+      "lods": [
+        "ticking"
+      ]
+    },
+    {
+      "id": "glazed",
+      "name": "Under glass",
+      "description": "Running, behind a slightly domed crystal and a small glazed door. For viewers with transmission."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter case, enamel face and bob."
+    },
+    {
+      "id": "ticking",
+      "name": "Ticking across the room",
+      "description": "Lighter clock with an active pendulum."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simplified case and static bob."
+    }
+  ]
+}

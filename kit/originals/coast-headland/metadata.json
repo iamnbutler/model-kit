@@ -1,0 +1,47 @@
+{
+  "id": "coast-headland",
+  "kind": "model",
+  "name": "Headland ridge",
+  "category": "Nature",
+  "tags": [
+    "cliff",
+    "coastal",
+    "scenery",
+    "landscape",
+    "headland",
+    "hill",
+    "terrain",
+    "rock",
+    "ridge",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A 38 m run of broken cliff with two grass shelves. Point +Z towards the water.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 16
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A 38 m run of broken cliff with two grass shelves. Point +Z towards the water.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "tw-timber-bell-frame",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Timber bell frame",
+  "category": "Architecture",
+  "tags": [
+    "timber",
+    "bell",
+    "frame",
+    "wood",
+    "post",
+    "support",
+    "stand",
+    "stylized"
+  ],
+  "description": "A heavy crossbar between braced timber posts.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "lb-drying-shelves",
+  "name": "Deep drying shelves",
+  "category": "Furniture",
+  "tags": [
+    "open",
+    "rack",
+    "shelf",
+    "shop",
+    "pottery",
+    "unglazed",
+    "kitchen",
+    "wooden",
+    "oak",
+    "wall",
+    "cupboard",
+    "cottage",
+    "jars",
+    "fittings",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/stockroom.py#shelves",
+  "description": "Six bearing levels with a deep work shelf, wedged side rails and a planked back. Stand the back edge at a wall. Surfaces are 161, 511, 927, 1343, 1709 and 2087 mm above the ground.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 15
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One material. The worn edge runs below the setting plane. Place heavy vessels on the broad centre shelf.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Six bearing levels with a deep work shelf, wedged side rails and a planked back. Stand the back edge at a wall. Surfaces are 161, 511, 927, 1343, 1709 and 2087 mm above the ground.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "The same shelves and side rails. Simplified profiles and shared grain."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Square posts and a flat back. Use for a high wall or across the street."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "lined-tray",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Lined key tray",
+  "category": "Containers",
+  "description": "A green-lined wooden tray with a fitted leather rest.",
+  "tags": [
+    "lined",
+    "key",
+    "tray",
+    "storage",
+    "drawer",
+    "box",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 6,
+    "elevation": 62
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

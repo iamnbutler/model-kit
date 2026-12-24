@@ -1,0 +1,62 @@
+{
+  "id": "lb-saucepan",
+  "name": "Retinned copper saucepan",
+  "category": "Kitchen",
+  "tags": [
+    "cooking",
+    "pot",
+    "pan",
+    "saucepan",
+    "copper",
+    "tin",
+    "milk",
+    "sauce",
+    "stockpot",
+    "vessel",
+    "kitchen",
+    "cookware",
+    "rivet",
+    "wood",
+    "brass",
+    "hanging",
+    "ring",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/retinned.py#pan",
+  "description": "An open, straight-sided pan with a rolled lip, turned grip and hanging loop. The handle extends along +X. Origin on the hob beneath the centre of the well.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 35
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The straight part of the well has 108 mm radius from 11 to 109 mm above the hob. The rim is 112 mm high. The handle slopes up at 11 degrees.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "An open, straight-sided pan with a rolled lip, turned grip and hanging loop. The handle extends along +X. Origin on the hob beneath the centre of the well.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "The same tin lining with a simple shoulder and loop."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Open bowl and tapered wood handle."
+    }
+  ]
+}

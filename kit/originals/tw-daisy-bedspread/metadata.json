@@ -1,0 +1,30 @@
+{
+  "id": "tw-daisy-bedspread",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Daisy bedspread",
+  "category": "Textiles",
+  "tags": [
+    "daisy",
+    "bedspread",
+    "cottage",
+    "stylized",
+    "duvet",
+    "quilt",
+    "bedding",
+    "knitted",
+    "floral"
+  ],
+  "description": "Daisy bedspread with a bottom-centre pivot. 219.8 × 78.8 × 234 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

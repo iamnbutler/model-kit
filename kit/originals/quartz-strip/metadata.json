@@ -1,0 +1,30 @@
+{
+  "id": "quartz-strip",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Guarded quartz lamp",
+  "category": "Lighting",
+  "description": "A vertical quartz lamp with plated vanes, protective wire cage and porcelain bed. Origin at the centre of the back plate. Faces positive Z.",
+  "tags": [
+    "guarded",
+    "quartz",
+    "lamp",
+    "light",
+    "wall",
+    "cage",
+    "ceramic",
+    "fixture",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "provenance": "Original geometry with new solid finishes. Generated maps were removed.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

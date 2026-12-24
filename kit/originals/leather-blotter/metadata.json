@@ -1,0 +1,28 @@
+{
+  "id": "leather-blotter",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Tooled leather blotter",
+  "category": "Stationery",
+  "description": "A blue leather writing pad with a rounded bound edge, blind tooling, stitch marks and a small ink spill.",
+  "tags": [
+    "tooled",
+    "leather",
+    "blotter",
+    "pad",
+    "parcel",
+    "writing",
+    "desk",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 15,
+    "elevation": 56
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

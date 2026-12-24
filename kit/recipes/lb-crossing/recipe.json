@@ -1,0 +1,129 @@
+{
+  "id": "lb-crossing",
+  "name": "Bollards at a crossing",
+  "category": "Architecture",
+  "tags": [
+    "pedestrian",
+    "street",
+    "post",
+    "path",
+    "crossing",
+    "storm",
+    "grate",
+    "drain",
+    "cobble",
+    "rain",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/drains.py#crossing",
+  "description": "A clear path between two pairs of posts, with a drain near the kerb. The pivot sits on the back edge of the footway.",
+  "preview": {
+    "azimuth": -31,
+    "elevation": 32
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-flag-walk",
+      "state": "wet",
+      "translation": [
+        -1.62,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-run-kerb",
+      "state": "wet",
+      "translation": [
+        -1.62,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-granite-setts",
+      "state": "wet",
+      "translation": [
+        -1.62,
+        -0.14,
+        3.24
+      ]
+    },
+    {
+      "id": "lb-flag-walk",
+      "state": "wet",
+      "translation": [
+        1.62,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-run-kerb",
+      "state": "wet",
+      "translation": [
+        1.62,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-granite-setts",
+      "state": "wet",
+      "translation": [
+        1.62,
+        -0.14,
+        3.24
+      ]
+    },
+    {
+      "id": "lb-iron-stump",
+      "translation": [
+        -2.46,
+        0.0,
+        1.209
+      ]
+    },
+    {
+      "id": "lb-iron-stump",
+      "translation": [
+        -1.08,
+        0.0,
+        1.209
+      ]
+    },
+    {
+      "id": "lb-iron-stump",
+      "translation": [
+        1.08,
+        0.0,
+        1.209
+      ]
+    },
+    {
+      "id": "lb-iron-stump",
+      "translation": [
+        2.46,
+        0.0,
+        1.209
+      ]
+    },
+    {
+      "id": "lb-storm-grate",
+      "translation": [
+        2.446,
+        -0.14,
+        1.946
+      ]
+    }
+  ]
+}

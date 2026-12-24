@@ -1,0 +1,30 @@
+{
+  "id": "tw-rose-ribbon-reel",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Rose ribbon reel",
+  "category": "Textiles",
+  "tags": [
+    "rose",
+    "ribbon",
+    "reel",
+    "spool",
+    "fabric",
+    "cloth",
+    "thread",
+    "sewing",
+    "stylized"
+  ],
+  "description": "A wide rose reel between two cream discs.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

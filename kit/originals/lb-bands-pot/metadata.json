@@ -1,0 +1,35 @@
+{
+  "id": "lb-bands-pot",
+  "name": "Blue band brush pot",
+  "category": "Containers",
+  "tags": [
+    "studio",
+    "painting",
+    "paint",
+    "pot",
+    "mug",
+    "wash",
+    "water",
+    "cup",
+    "holder",
+    "stripes",
+    "crock",
+    "workshop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cupboard.py#L137",
+  "description": "Two uneven cobalt bands over pale, freckled slip. The well is 10.5 cm deep.",
+  "preview": {
+    "azimuth": -28,
+    "elevation": 24
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

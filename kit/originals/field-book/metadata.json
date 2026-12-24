@@ -1,0 +1,31 @@
+{
+  "id": "field-book",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Botanical notebook",
+  "category": "Stationery",
+  "description": "An unmarked writing surface in a painted binding with a lacquer pencil.",
+  "tags": [
+    "botanical",
+    "notebook",
+    "book",
+    "blank",
+    "paper",
+    "stationery",
+    "illustration",
+    "garden",
+    "botany",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "provenance": "Original geometry with new solid finishes. Generated maps were removed.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

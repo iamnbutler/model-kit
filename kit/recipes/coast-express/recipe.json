@@ -1,0 +1,73 @@
+{
+  "id": "coast-express",
+  "kind": "recipe",
+  "name": "Summer express",
+  "category": "Transport",
+  "tags": [
+    "train",
+    "railway",
+    "steam",
+    "locomotive",
+    "coast",
+    "passenger",
+    "carriage",
+    "green",
+    "awning",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A locomotive, its tender and three shaded passenger coaches for long views. Rail tops at Y zero.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 57,
+    "elevation": 15
+  },
+  "parts": [
+    {
+      "id": "coast-steam-engine",
+      "state": "distant"
+    },
+    {
+      "id": "coast-coal-tender",
+      "state": "distant",
+      "translation": [
+        -9.35,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "coast-saloon-car",
+      "state": "distant",
+      "translation": [
+        -19.94,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "coast-saloon-car",
+      "state": "distant",
+      "translation": [
+        -33.94,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "coast-saloon-car",
+      "state": "distant",
+      "translation": [
+        -47.94,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

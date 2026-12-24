@@ -1,0 +1,28 @@
+{
+  "id": "pencil-pot",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Glazed pencil pot",
+  "category": "Stationery",
+  "description": "Green stoneware with a rolled lip.",
+  "tags": [
+    "glazed",
+    "pencil",
+    "pot",
+    "ceramic",
+    "cup",
+    "pen",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "provenance": "Isolated glazed cup. No texture from the pencils remains.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

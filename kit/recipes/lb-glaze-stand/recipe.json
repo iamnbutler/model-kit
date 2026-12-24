@@ -1,0 +1,1624 @@
+{
+  "id": "lb-glaze-stand",
+  "name": "Eight shelves of glaze",
+  "category": "Furniture",
+  "tags": [
+    "pottery",
+    "stoneware",
+    "oak",
+    "display",
+    "kitchen",
+    "shop",
+    "market",
+    "jar",
+    "bottle",
+    "cobalt",
+    "flowers",
+    "blackberry",
+    "crock",
+    "blue",
+    "china",
+    "herb",
+    "collection",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/eightboards.py#glaze-stand",
+  "description": "Open shop stand with unfinished pots among the blue ware. Every vessel lifts off. Align the rear centre with the wall at floor height.",
+  "preview": {
+    "azimuth": -17.0,
+    "elevation": 9.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Eight boards on a pair of carved uprights. The three arrangements agree on the shelf and jar placements.",
+  "parts": [
+    {
+      "id": "lb-jug-stand"
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "table",
+      "translation": [
+        -0.095,
+        0.191,
+        0.144
+      ],
+      "rotation": [
+        0.0,
+        0.22495105,
+        0.0,
+        0.97437006
+      ],
+      "scale": [
+        1.124,
+        1.124,
+        1.124
+      ]
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "table",
+      "translation": [
+        0.089,
+        0.191,
+        0.163
+      ],
+      "rotation": [
+        0.0,
+        -0.58070296,
+        0.0,
+        0.81411552
+      ],
+      "scale": [
+        0.951,
+        0.951,
+        0.951
+      ]
+    },
+    {
+      "id": "lb-barley-bowl",
+      "state": "table",
+      "translation": [
+        -0.121,
+        0.497,
+        0.172
+      ],
+      "rotation": [
+        0.0,
+        -0.09584575,
+        0.0,
+        0.9953962
+      ],
+      "scale": [
+        0.929,
+        0.929,
+        0.929
+      ]
+    },
+    {
+      "id": "lb-bramble-bottle",
+      "translation": [
+        0.024,
+        0.497,
+        0.106
+      ],
+      "rotation": [
+        0.0,
+        0.40673664,
+        0.0,
+        0.91354546
+      ],
+      "scale": [
+        0.91,
+        0.91,
+        0.91
+      ]
+    },
+    {
+      "id": "lb-bramble-pot",
+      "translation": [
+        0.112,
+        0.497,
+        0.203
+      ],
+      "rotation": [
+        0.0,
+        0.52991926,
+        0.0,
+        0.8480481
+      ],
+      "scale": [
+        0.911,
+        0.911,
+        0.911
+      ]
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "table",
+      "translation": [
+        -0.122,
+        0.786,
+        0.115
+      ],
+      "rotation": [
+        0.0,
+        -0.35836795,
+        0.0,
+        0.93358043
+      ],
+      "scale": [
+        0.778,
+        0.778,
+        0.778
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        -0.003,
+        0.786,
+        0.102
+      ],
+      "rotation": [
+        0.0,
+        0.72537437,
+        0.0,
+        0.68835458
+      ],
+      "scale": [
+        0.827,
+        0.827,
+        0.827
+      ]
+    },
+    {
+      "id": "lb-bramble-jar",
+      "translation": [
+        0.12,
+        0.786,
+        0.189
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ],
+      "scale": [
+        0.921,
+        0.921,
+        0.921
+      ]
+    },
+    {
+      "id": "lb-flax-cup",
+      "translation": [
+        -0.054,
+        0.786,
+        0.224
+      ],
+      "rotation": [
+        0.0,
+        -0.31730466,
+        0.0,
+        0.94832366
+      ],
+      "scale": [
+        0.895,
+        0.895,
+        0.895
+      ]
+    },
+    {
+      "id": "lb-bramble-jar",
+      "translation": [
+        -0.108,
+        1.044,
+        0.151
+      ],
+      "rotation": [
+        0.0,
+        0.12186934,
+        0.0,
+        0.99254615
+      ],
+      "scale": [
+        1.004,
+        1.004,
+        1.004
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        0.031,
+        1.044,
+        0.123
+      ],
+      "rotation": [
+        0.0,
+        0.93041757,
+        0.0,
+        0.36650123
+      ],
+      "scale": [
+        0.819,
+        0.819,
+        0.819
+      ]
+    },
+    {
+      "id": "lb-bramble-pot",
+      "translation": [
+        0.119,
+        1.044,
+        0.206
+      ],
+      "rotation": [
+        0.0,
+        -0.74314483,
+        0.0,
+        0.66913061
+      ],
+      "scale": [
+        0.868,
+        0.868,
+        0.868
+      ]
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "table",
+      "translation": [
+        -0.136,
+        1.301,
+        0.147
+      ],
+      "rotation": [
+        0.0,
+        -0.30901699,
+        0.0,
+        0.95105652
+      ],
+      "scale": [
+        0.746,
+        0.746,
+        0.746
+      ]
+    },
+    {
+      "id": "lb-bramble-bottle",
+      "translation": [
+        -0.016,
+        1.301,
+        0.096
+      ],
+      "rotation": [
+        0.0,
+        -0.89879405,
+        0.0,
+        0.43837115
+      ],
+      "scale": [
+        0.954,
+        0.954,
+        0.954
+      ]
+    },
+    {
+      "id": "lb-bramble-jar",
+      "translation": [
+        0.107,
+        1.301,
+        0.193
+      ],
+      "rotation": [
+        0.0,
+        -0.09584575,
+        0.0,
+        0.9953962
+      ],
+      "scale": [
+        1.048,
+        1.048,
+        1.048
+      ]
+    },
+    {
+      "id": "lb-flax-cup",
+      "translation": [
+        -0.04,
+        1.301,
+        0.224
+      ],
+      "rotation": [
+        0.0,
+        -0.18223553,
+        0.0,
+        0.98325491
+      ],
+      "scale": [
+        0.77,
+        0.77,
+        0.77
+      ]
+    },
+    {
+      "id": "lb-bramble-pot",
+      "translation": [
+        -0.129,
+        1.581,
+        0.193
+      ],
+      "rotation": [
+        0.0,
+        0.46947156,
+        0.0,
+        0.88294759
+      ],
+      "scale": [
+        0.984,
+        0.984,
+        0.984
+      ]
+    },
+    {
+      "id": "lb-flax-jug",
+      "translation": [
+        -0.031,
+        1.581,
+        0.108
+      ],
+      "rotation": [
+        0.0,
+        0.9799247,
+        0.0,
+        0.19936793
+      ],
+      "scale": [
+        0.982,
+        0.982,
+        0.982
+      ]
+    },
+    {
+      "id": "lb-bramble-jar",
+      "translation": [
+        0.107,
+        1.581,
+        0.145
+      ],
+      "rotation": [
+        0.0,
+        0.90258528,
+        0.0,
+        0.4305111
+      ],
+      "scale": [
+        1.018,
+        1.018,
+        1.018
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        -0.007,
+        1.581,
+        0.232
+      ],
+      "rotation": [
+        0.0,
+        0.39874907,
+        0.0,
+        0.91706007
+      ],
+      "scale": [
+        0.721,
+        0.721,
+        0.721
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "table",
+      "translation": [
+        -0.119,
+        1.876,
+        0.124
+      ],
+      "rotation": [
+        0.0,
+        0.25038,
+        0.0,
+        0.96814764
+      ],
+      "scale": [
+        0.784,
+        0.784,
+        0.784
+      ]
+    },
+    {
+      "id": "lb-bramble-bottle",
+      "translation": [
+        -0.017,
+        1.876,
+        0.212
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ],
+      "scale": [
+        0.981,
+        0.981,
+        0.981
+      ]
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "table",
+      "translation": [
+        0.112,
+        1.876,
+        0.14
+      ],
+      "rotation": [
+        0.0,
+        -0.35836795,
+        0.0,
+        0.93358043
+      ],
+      "scale": [
+        0.878,
+        0.878,
+        0.878
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        -0.12,
+        2.166,
+        0.136
+      ],
+      "rotation": [
+        0.0,
+        -0.71325045,
+        0.0,
+        0.70090926
+      ],
+      "scale": [
+        0.972,
+        0.972,
+        0.972
+      ]
+    },
+    {
+      "id": "lb-bramble-jar",
+      "translation": [
+        0.032,
+        2.166,
+        0.163
+      ],
+      "rotation": [
+        0.0,
+        -0.06975647,
+        0.0,
+        0.99756405
+      ],
+      "scale": [
+        0.996,
+        0.996,
+        0.996
+      ]
+    },
+    {
+      "id": "lb-flax-cup",
+      "translation": [
+        0.156,
+        2.166,
+        0.221
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Open shop stand with unfinished pots among the blue ware. Every vessel lifts off. Align the rear centre with the wall at floor height.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-jug-stand",
+          "state": "room"
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.095,
+            0.191,
+            0.144
+          ],
+          "rotation": [
+            0.0,
+            0.22495105,
+            0.0,
+            0.97437006
+          ],
+          "scale": [
+            1.124,
+            1.124,
+            1.124
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            0.089,
+            0.191,
+            0.163
+          ],
+          "rotation": [
+            0.0,
+            -0.58070296,
+            0.0,
+            0.81411552
+          ],
+          "scale": [
+            0.951,
+            0.951,
+            0.951
+          ]
+        },
+        {
+          "id": "lb-barley-bowl",
+          "state": "distant",
+          "translation": [
+            -0.121,
+            0.497,
+            0.172
+          ],
+          "rotation": [
+            0.0,
+            -0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            0.929,
+            0.929,
+            0.929
+          ]
+        },
+        {
+          "id": "lb-bramble-bottle",
+          "state": "room",
+          "translation": [
+            0.024,
+            0.497,
+            0.106
+          ],
+          "rotation": [
+            0.0,
+            0.40673664,
+            0.0,
+            0.91354546
+          ],
+          "scale": [
+            0.91,
+            0.91,
+            0.91
+          ]
+        },
+        {
+          "id": "lb-bramble-pot",
+          "state": "room",
+          "translation": [
+            0.112,
+            0.497,
+            0.203
+          ],
+          "rotation": [
+            0.0,
+            0.52991926,
+            0.0,
+            0.8480481
+          ],
+          "scale": [
+            0.911,
+            0.911,
+            0.911
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            -0.122,
+            0.786,
+            0.115
+          ],
+          "rotation": [
+            0.0,
+            -0.35836795,
+            0.0,
+            0.93358043
+          ],
+          "scale": [
+            0.778,
+            0.778,
+            0.778
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.003,
+            0.786,
+            0.102
+          ],
+          "rotation": [
+            0.0,
+            0.72537437,
+            0.0,
+            0.68835458
+          ],
+          "scale": [
+            0.827,
+            0.827,
+            0.827
+          ]
+        },
+        {
+          "id": "lb-bramble-jar",
+          "state": "room",
+          "translation": [
+            0.12,
+            0.786,
+            0.189
+          ],
+          "rotation": [
+            0.0,
+            0.1391731,
+            0.0,
+            0.99026807
+          ],
+          "scale": [
+            0.921,
+            0.921,
+            0.921
+          ]
+        },
+        {
+          "id": "lb-flax-cup",
+          "state": "room",
+          "translation": [
+            -0.054,
+            0.786,
+            0.224
+          ],
+          "rotation": [
+            0.0,
+            -0.31730466,
+            0.0,
+            0.94832366
+          ],
+          "scale": [
+            0.895,
+            0.895,
+            0.895
+          ]
+        },
+        {
+          "id": "lb-bramble-jar",
+          "state": "room",
+          "translation": [
+            -0.108,
+            1.044,
+            0.151
+          ],
+          "rotation": [
+            0.0,
+            0.12186934,
+            0.0,
+            0.99254615
+          ],
+          "scale": [
+            1.004,
+            1.004,
+            1.004
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.031,
+            1.044,
+            0.123
+          ],
+          "rotation": [
+            0.0,
+            0.93041757,
+            0.0,
+            0.36650123
+          ],
+          "scale": [
+            0.819,
+            0.819,
+            0.819
+          ]
+        },
+        {
+          "id": "lb-bramble-pot",
+          "state": "room",
+          "translation": [
+            0.119,
+            1.044,
+            0.206
+          ],
+          "rotation": [
+            0.0,
+            -0.74314483,
+            0.0,
+            0.66913061
+          ],
+          "scale": [
+            0.868,
+            0.868,
+            0.868
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            -0.136,
+            1.301,
+            0.147
+          ],
+          "rotation": [
+            0.0,
+            -0.30901699,
+            0.0,
+            0.95105652
+          ],
+          "scale": [
+            0.746,
+            0.746,
+            0.746
+          ]
+        },
+        {
+          "id": "lb-bramble-bottle",
+          "state": "room",
+          "translation": [
+            -0.016,
+            1.301,
+            0.096
+          ],
+          "rotation": [
+            0.0,
+            -0.89879405,
+            0.0,
+            0.43837115
+          ],
+          "scale": [
+            0.954,
+            0.954,
+            0.954
+          ]
+        },
+        {
+          "id": "lb-bramble-jar",
+          "state": "room",
+          "translation": [
+            0.107,
+            1.301,
+            0.193
+          ],
+          "rotation": [
+            0.0,
+            -0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            1.048,
+            1.048,
+            1.048
+          ]
+        },
+        {
+          "id": "lb-flax-cup",
+          "state": "room",
+          "translation": [
+            -0.04,
+            1.301,
+            0.224
+          ],
+          "rotation": [
+            0.0,
+            -0.18223553,
+            0.0,
+            0.98325491
+          ],
+          "scale": [
+            0.77,
+            0.77,
+            0.77
+          ]
+        },
+        {
+          "id": "lb-bramble-pot",
+          "state": "room",
+          "translation": [
+            -0.129,
+            1.581,
+            0.193
+          ],
+          "rotation": [
+            0.0,
+            0.46947156,
+            0.0,
+            0.88294759
+          ],
+          "scale": [
+            0.984,
+            0.984,
+            0.984
+          ]
+        },
+        {
+          "id": "lb-flax-jug",
+          "state": "room",
+          "translation": [
+            -0.031,
+            1.581,
+            0.108
+          ],
+          "rotation": [
+            0.0,
+            0.9799247,
+            0.0,
+            0.19936793
+          ],
+          "scale": [
+            0.982,
+            0.982,
+            0.982
+          ]
+        },
+        {
+          "id": "lb-bramble-jar",
+          "state": "room",
+          "translation": [
+            0.107,
+            1.581,
+            0.145
+          ],
+          "rotation": [
+            0.0,
+            0.90258528,
+            0.0,
+            0.4305111
+          ],
+          "scale": [
+            1.018,
+            1.018,
+            1.018
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.007,
+            1.581,
+            0.232
+          ],
+          "rotation": [
+            0.0,
+            0.39874907,
+            0.0,
+            0.91706007
+          ],
+          "scale": [
+            0.721,
+            0.721,
+            0.721
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.119,
+            1.876,
+            0.124
+          ],
+          "rotation": [
+            0.0,
+            0.25038,
+            0.0,
+            0.96814764
+          ],
+          "scale": [
+            0.784,
+            0.784,
+            0.784
+          ]
+        },
+        {
+          "id": "lb-bramble-bottle",
+          "state": "room",
+          "translation": [
+            -0.017,
+            1.876,
+            0.212
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.981,
+            0.981,
+            0.981
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            0.112,
+            1.876,
+            0.14
+          ],
+          "rotation": [
+            0.0,
+            -0.35836795,
+            0.0,
+            0.93358043
+          ],
+          "scale": [
+            0.878,
+            0.878,
+            0.878
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.12,
+            2.166,
+            0.136
+          ],
+          "rotation": [
+            0.0,
+            -0.71325045,
+            0.0,
+            0.70090926
+          ],
+          "scale": [
+            0.972,
+            0.972,
+            0.972
+          ]
+        },
+        {
+          "id": "lb-bramble-jar",
+          "state": "room",
+          "translation": [
+            0.032,
+            2.166,
+            0.163
+          ],
+          "rotation": [
+            0.0,
+            -0.06975647,
+            0.0,
+            0.99756405
+          ],
+          "scale": [
+            0.996,
+            0.996,
+            0.996
+          ]
+        },
+        {
+          "id": "lb-flax-cup",
+          "state": "room",
+          "translation": [
+            0.156,
+            2.166,
+            0.221
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ],
+          "scale": [
+            0.94,
+            0.94,
+            0.94
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-jug-stand",
+          "state": "distant"
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.095,
+            0.191,
+            0.144
+          ],
+          "rotation": [
+            0.0,
+            0.22495105,
+            0.0,
+            0.97437006
+          ],
+          "scale": [
+            1.124,
+            1.124,
+            1.124
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            0.089,
+            0.191,
+            0.163
+          ],
+          "rotation": [
+            0.0,
+            -0.58070296,
+            0.0,
+            0.81411552
+          ],
+          "scale": [
+            0.951,
+            0.951,
+            0.951
+          ]
+        },
+        {
+          "id": "lb-barley-bowl",
+          "state": "distant",
+          "translation": [
+            -0.121,
+            0.497,
+            0.172
+          ],
+          "rotation": [
+            0.0,
+            -0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            0.929,
+            0.929,
+            0.929
+          ]
+        },
+        {
+          "id": "lb-bramble-bottle",
+          "state": "distant",
+          "translation": [
+            0.024,
+            0.497,
+            0.106
+          ],
+          "rotation": [
+            0.0,
+            0.40673664,
+            0.0,
+            0.91354546
+          ],
+          "scale": [
+            0.91,
+            0.91,
+            0.91
+          ]
+        },
+        {
+          "id": "lb-bramble-pot",
+          "state": "distant",
+          "translation": [
+            0.112,
+            0.497,
+            0.203
+          ],
+          "rotation": [
+            0.0,
+            0.52991926,
+            0.0,
+            0.8480481
+          ],
+          "scale": [
+            0.911,
+            0.911,
+            0.911
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            -0.122,
+            0.786,
+            0.115
+          ],
+          "rotation": [
+            0.0,
+            -0.35836795,
+            0.0,
+            0.93358043
+          ],
+          "scale": [
+            0.778,
+            0.778,
+            0.778
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.003,
+            0.786,
+            0.102
+          ],
+          "rotation": [
+            0.0,
+            0.72537437,
+            0.0,
+            0.68835458
+          ],
+          "scale": [
+            0.827,
+            0.827,
+            0.827
+          ]
+        },
+        {
+          "id": "lb-bramble-jar",
+          "state": "distant",
+          "translation": [
+            0.12,
+            0.786,
+            0.189
+          ],
+          "rotation": [
+            0.0,
+            0.1391731,
+            0.0,
+            0.99026807
+          ],
+          "scale": [
+            0.921,
+            0.921,
+            0.921
+          ]
+        },
+        {
+          "id": "lb-flax-cup",
+          "state": "distant",
+          "translation": [
+            -0.054,
+            0.786,
+            0.224
+          ],
+          "rotation": [
+            0.0,
+            -0.31730466,
+            0.0,
+            0.94832366
+          ],
+          "scale": [
+            0.895,
+            0.895,
+            0.895
+          ]
+        },
+        {
+          "id": "lb-bramble-jar",
+          "state": "distant",
+          "translation": [
+            -0.108,
+            1.044,
+            0.151
+          ],
+          "rotation": [
+            0.0,
+            0.12186934,
+            0.0,
+            0.99254615
+          ],
+          "scale": [
+            1.004,
+            1.004,
+            1.004
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.031,
+            1.044,
+            0.123
+          ],
+          "rotation": [
+            0.0,
+            0.93041757,
+            0.0,
+            0.36650123
+          ],
+          "scale": [
+            0.819,
+            0.819,
+            0.819
+          ]
+        },
+        {
+          "id": "lb-bramble-pot",
+          "state": "distant",
+          "translation": [
+            0.119,
+            1.044,
+            0.206
+          ],
+          "rotation": [
+            0.0,
+            -0.74314483,
+            0.0,
+            0.66913061
+          ],
+          "scale": [
+            0.868,
+            0.868,
+            0.868
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            -0.136,
+            1.301,
+            0.147
+          ],
+          "rotation": [
+            0.0,
+            -0.30901699,
+            0.0,
+            0.95105652
+          ],
+          "scale": [
+            0.746,
+            0.746,
+            0.746
+          ]
+        },
+        {
+          "id": "lb-bramble-bottle",
+          "state": "distant",
+          "translation": [
+            -0.016,
+            1.301,
+            0.096
+          ],
+          "rotation": [
+            0.0,
+            -0.89879405,
+            0.0,
+            0.43837115
+          ],
+          "scale": [
+            0.954,
+            0.954,
+            0.954
+          ]
+        },
+        {
+          "id": "lb-bramble-jar",
+          "state": "distant",
+          "translation": [
+            0.107,
+            1.301,
+            0.193
+          ],
+          "rotation": [
+            0.0,
+            -0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            1.048,
+            1.048,
+            1.048
+          ]
+        },
+        {
+          "id": "lb-flax-cup",
+          "state": "distant",
+          "translation": [
+            -0.04,
+            1.301,
+            0.224
+          ],
+          "rotation": [
+            0.0,
+            -0.18223553,
+            0.0,
+            0.98325491
+          ],
+          "scale": [
+            0.77,
+            0.77,
+            0.77
+          ]
+        },
+        {
+          "id": "lb-bramble-pot",
+          "state": "distant",
+          "translation": [
+            -0.129,
+            1.581,
+            0.193
+          ],
+          "rotation": [
+            0.0,
+            0.46947156,
+            0.0,
+            0.88294759
+          ],
+          "scale": [
+            0.984,
+            0.984,
+            0.984
+          ]
+        },
+        {
+          "id": "lb-flax-jug",
+          "state": "distant",
+          "translation": [
+            -0.031,
+            1.581,
+            0.108
+          ],
+          "rotation": [
+            0.0,
+            0.9799247,
+            0.0,
+            0.19936793
+          ],
+          "scale": [
+            0.982,
+            0.982,
+            0.982
+          ]
+        },
+        {
+          "id": "lb-bramble-jar",
+          "state": "distant",
+          "translation": [
+            0.107,
+            1.581,
+            0.145
+          ],
+          "rotation": [
+            0.0,
+            0.90258528,
+            0.0,
+            0.4305111
+          ],
+          "scale": [
+            1.018,
+            1.018,
+            1.018
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.007,
+            1.581,
+            0.232
+          ],
+          "rotation": [
+            0.0,
+            0.39874907,
+            0.0,
+            0.91706007
+          ],
+          "scale": [
+            0.721,
+            0.721,
+            0.721
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.119,
+            1.876,
+            0.124
+          ],
+          "rotation": [
+            0.0,
+            0.25038,
+            0.0,
+            0.96814764
+          ],
+          "scale": [
+            0.784,
+            0.784,
+            0.784
+          ]
+        },
+        {
+          "id": "lb-bramble-bottle",
+          "state": "distant",
+          "translation": [
+            -0.017,
+            1.876,
+            0.212
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.981,
+            0.981,
+            0.981
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            0.112,
+            1.876,
+            0.14
+          ],
+          "rotation": [
+            0.0,
+            -0.35836795,
+            0.0,
+            0.93358043
+          ],
+          "scale": [
+            0.878,
+            0.878,
+            0.878
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.12,
+            2.166,
+            0.136
+          ],
+          "rotation": [
+            0.0,
+            -0.71325045,
+            0.0,
+            0.70090926
+          ],
+          "scale": [
+            0.972,
+            0.972,
+            0.972
+          ]
+        },
+        {
+          "id": "lb-bramble-jar",
+          "state": "distant",
+          "translation": [
+            0.032,
+            2.166,
+            0.163
+          ],
+          "rotation": [
+            0.0,
+            -0.06975647,
+            0.0,
+            0.99756405
+          ],
+          "scale": [
+            0.996,
+            0.996,
+            0.996
+          ]
+        },
+        {
+          "id": "lb-flax-cup",
+          "state": "distant",
+          "translation": [
+            0.156,
+            2.166,
+            0.221
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ],
+          "scale": [
+            0.94,
+            0.94,
+            0.94
+          ]
+        }
+      ]
+    }
+  ]
+}

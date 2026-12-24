@@ -1,0 +1,42 @@
+{
+  "id": "loft-spindle",
+  "kind": "model",
+  "category": "Hardware",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New cut shaft with a twelve-sided oak core. Longitudinal strips mark the rotation. In the paired mill its local Z points toward positive world Y. Insert both ends into the matching hubs for a rigged display. Length is fixed and end faces are closed.",
+  "name": "Millstone spindle",
+  "description": "A collared oak spindle connecting the upright mitre to the running stone above. Three long keys catch the light as the spindle turns.",
+  "preview": {
+    "azimuth": 68,
+    "elevation": 17
+  },
+  "tags": [
+    "watermill",
+    "flour",
+    "grain",
+    "mill",
+    "gear",
+    "shaft",
+    "wood",
+    "oak",
+    "arbor",
+    "spindle",
+    "key",
+    "axle",
+    "machinery",
+    "drive"
+  ],
+  "placement": {
+    "Origin": "Centre of the first end",
+    "Axis": "Along positive Z",
+    "Body radius": "102 mm excluding trim",
+    "Length": "1858.34 mm"
+  }
+}

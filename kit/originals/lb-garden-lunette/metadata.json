@@ -1,0 +1,58 @@
+{
+  "id": "lb-garden-lunette",
+  "name": "Garden lunette",
+  "category": "Architecture",
+  "tags": [
+    "window",
+    "glass",
+    "fanlight",
+    "garden",
+    "barrel",
+    "arcade",
+    "arch",
+    "iron",
+    "coloured",
+    "stained",
+    "tympanum",
+    "skylight",
+    "sunburst",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/lunette.py#build",
+  "description": "The upper end wall of a glass arcade. The pivot marks the centre of the moulded inner face at the head of the wall. Face positive Z into the room.",
+  "preview": {
+    "azimuth": 18.0,
+    "elevation": 11.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A low sunburst of amber tongues, sea-green shoulders and clear lights. Sixteen iron divisions follow the outer glazing bars.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "The upper end wall of a glass arcade. The pivot marks the centre of the moulded inner face at the head of the wall. Face positive Z into the room.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A simpler division of the two coloured bands."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Keep the fan and border in opaque colour."
+    }
+  ]
+}

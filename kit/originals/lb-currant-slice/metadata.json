@@ -1,0 +1,57 @@
+{
+  "id": "lb-currant-slice",
+  "name": "Currant slice",
+  "category": "Food",
+  "tags": [
+    "shortcrust",
+    "fruit",
+    "currants",
+    "pastry",
+    "slice",
+    "sugar",
+    "bakery",
+    "food",
+    "dried",
+    "biscuit",
+    "pudding",
+    "travel",
+    "station",
+    "picnic",
+    "crumb",
+    "afternoon",
+    "tea",
+    "sweet",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/currant.py#fruit",
+  "description": "A thick layer of currants between two uneven sheets of shortcrust. A palm-sized slice with a pricked and sugared top.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 27
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A thick layer of currants between two uneven sheets of shortcrust. A palm-sized slice with a pricked and sugared top.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The cut layer and crust on a thin low-cost square."
+    }
+  ]
+}

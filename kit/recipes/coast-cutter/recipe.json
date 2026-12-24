@@ -1,0 +1,39 @@
+{
+  "id": "coast-cutter",
+  "kind": "recipe",
+  "name": "Skiff under sail",
+  "category": "Waterfront",
+  "tags": [
+    "sailboat",
+    "mast",
+    "boat",
+    "skiff",
+    "sea",
+    "harbour",
+    "sailing",
+    "dinghy",
+    "white",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "The painted skiff with a cream mainsail and red pennant. Float the hull 21 cm below water.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 18
+  },
+  "parts": [
+    {
+      "id": "tw-painted-skiff"
+    },
+    {
+      "id": "coast-sprit-rig"
+    }
+  ]
+}

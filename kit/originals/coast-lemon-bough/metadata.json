@@ -1,0 +1,44 @@
+{
+  "id": "coast-lemon-bough",
+  "kind": "model",
+  "name": "Fruit and blossom bough",
+  "category": "Nature",
+  "tags": [
+    "lemon",
+    "citrus",
+    "branch",
+    "bough",
+    "foliage",
+    "summer",
+    "tree",
+    "blossom",
+    "framing",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Five hanging lemons, ivory flowers and folded leaves. The cut end is the origin. Grows towards +X.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": -12
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Five hanging lemons, ivory flowers and folded leaves. The cut end is the origin. Grows towards +X."
+    },
+    {
+      "id": "breeze",
+      "name": "Stirring",
+      "description": "Individual leaves twist about their petioles while the fruit hangs still."
+    }
+  ]
+}

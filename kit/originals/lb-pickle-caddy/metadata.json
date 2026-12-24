@@ -1,0 +1,63 @@
+{
+  "id": "lb-pickle-caddy",
+  "name": "Stepped pickle caddy",
+  "category": "Containers",
+  "tags": [
+    "caddy",
+    "socket",
+    "lid",
+    "pantry",
+    "roomy",
+    "grey",
+    "glazed",
+    "jar",
+    "storage",
+    "ginger",
+    "iron",
+    "glaze",
+    "stoneware",
+    "hearth",
+    "thrown",
+    "pottery",
+    "shop",
+    "ceramic",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/shino.py#L158",
+  "description": "Orchard ash slip on a planed taper. The dark bead below the neck lines up with the narrow return of the matching cover. Clear opening 98 mm. Height 170 mm. Centre the base on the work surface.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One surface. Shared iron-speckled slip with aligned relief and glaze response. Three levels share the origin and top height.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "Orchard ash slip on a planed taper. The dark bead below the neck lines up with the narrow return of the matching cover. Clear opening 98 mm. Height 170 mm. Centre the base on the work surface.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "Reduced profile with a real hollow and the same seating planes."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Reduced silhouette and a short return inside the mouth."
+    }
+  ]
+}

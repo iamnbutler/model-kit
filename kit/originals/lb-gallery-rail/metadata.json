@@ -1,0 +1,57 @@
+{
+  "id": "lb-gallery-rail",
+  "name": "Landing balustrade",
+  "category": "Architecture",
+  "tags": [
+    "interior",
+    "stair",
+    "staircase",
+    "house",
+    "oak",
+    "handrail",
+    "baluster",
+    "guardrail",
+    "landing",
+    "gallery",
+    "railing",
+    "balcony",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/landings.py#L147",
+  "description": "A 2.196 m length of green balustrade with turned newels. Origin at the foot of the near edge, extending along +Z.",
+  "preview": {
+    "azimuth": 113.0,
+    "elevation": 16.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A 2.196 m length of green balustrade with turned newels. Origin at the foot of the near edge, extending along +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simpler woodwork and paint."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The same run with no woodgrain."
+    }
+  ]
+}

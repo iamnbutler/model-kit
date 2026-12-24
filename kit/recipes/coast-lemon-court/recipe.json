@@ -1,0 +1,83 @@
+{
+  "id": "coast-lemon-court",
+  "kind": "recipe",
+  "name": "Lemon tree in paving",
+  "category": "Garden",
+  "tags": [
+    "tree",
+    "lemon",
+    "paving",
+    "flower",
+    "terrace",
+    "geranium",
+    "citrus",
+    "garden",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Citrus rooted in a square pavement opening with two scarlet geraniums.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 8
+  },
+  "parts": [
+    {
+      "id": "coast-tree-well"
+    },
+    {
+      "id": "coast-lemon-tree",
+      "translation": [
+        0.0,
+        -0.033,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-scarlet-geranium",
+      "state": "light",
+      "translation": [
+        -0.22,
+        -0.033,
+        0.26
+      ],
+      "rotation": [
+        0.0,
+        0.224951054,
+        0.0,
+        0.974370065
+      ],
+      "scale": [
+        0.88,
+        0.88,
+        0.88
+      ]
+    },
+    {
+      "id": "lb-scarlet-geranium",
+      "state": "light",
+      "translation": [
+        0.25,
+        -0.033,
+        0.22
+      ],
+      "rotation": [
+        0.0,
+        0.956304756,
+        0.0,
+        0.292371705
+      ],
+      "scale": [
+        0.96,
+        0.96,
+        0.96
+      ]
+    }
+  ]
+}

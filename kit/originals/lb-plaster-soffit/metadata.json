@@ -1,0 +1,54 @@
+{
+  "id": "lb-plaster-soffit",
+  "name": "Timber floor with lime soffit",
+  "category": "Architecture",
+  "tags": [
+    "timber",
+    "floor",
+    "building",
+    "storey",
+    "wood",
+    "ceiling",
+    "underside",
+    "partition",
+    "interior",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/joistbed.py#deck",
+  "description": "A 1.464 × 0.732 m floor bed with lime plaster beneath. Centre under a pair of 732 mm boards. Top 3.4 mm below the origin to allow for their grooves. Underside 244 mm below.",
+  "preview": {
+    "azimuth": 36.0,
+    "elevation": -18.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A 1.464 × 0.732 m floor bed with lime plaster beneath. Centre under a pair of 732 mm boards. Top 3.4 mm below the origin to allow for their grooves. Underside 244 mm below.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Small paint map."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Flat colours."
+    }
+  ]
+}

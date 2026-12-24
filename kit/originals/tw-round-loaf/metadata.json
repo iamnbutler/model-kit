@@ -1,0 +1,27 @@
+{
+  "id": "tw-round-loaf",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Round loaf",
+  "category": "Food",
+  "tags": [
+    "round",
+    "loaf",
+    "bread",
+    "bakery",
+    "stylized",
+    "market"
+  ],
+  "description": "Round loaf with a bottom-centre pivot. 37 × 20.6 × 25.4 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

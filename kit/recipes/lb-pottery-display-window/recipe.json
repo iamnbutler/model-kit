@@ -1,0 +1,43 @@
+{
+  "id": "lb-pottery-display-window",
+  "name": "A potter’s shelves through glass",
+  "category": "Furniture",
+  "tags": [
+    "pottery",
+    "shop",
+    "window",
+    "display",
+    "shelves",
+    "rack",
+    "workshop",
+    "crafts",
+    "distant",
+    "bowls",
+    "vase",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/saltdistance.py#pottery-display-window",
+  "description": "A distant rack of salt-glazed pots, bowls and brushes seen through a window. Use within 25 degrees of the front. Each row retains its dressing and all six bearing heights.",
+  "preview": {
+    "azimuth": 8,
+    "elevation": 7
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "The same setup as the full drying rack in two draws. Use the room version when looking along the shelves.",
+  "parts": [
+    {
+      "id": "lb-drying-shelves",
+      "state": "distant"
+    },
+    {
+      "id": "lb-shelf-turnings"
+    }
+  ]
+}

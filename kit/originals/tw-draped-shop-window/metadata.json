@@ -1,0 +1,29 @@
+{
+  "id": "tw-draped-shop-window",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Draped shop window",
+  "category": "Architecture",
+  "tags": [
+    "draped",
+    "shop",
+    "window",
+    "drapes",
+    "fabric",
+    "curtains",
+    "timber",
+    "stylized"
+  ],
+  "description": "Ruby curtains held with gold tiebacks around a tall window.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

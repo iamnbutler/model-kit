@@ -1,0 +1,29 @@
+{
+  "id": "tw-black-iron-range",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Black iron range",
+  "category": "Kitchen",
+  "tags": [
+    "black",
+    "iron",
+    "range",
+    "stove",
+    "oven",
+    "chimney",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Black iron range with a bottom-centre pivot. 108 × 266.3 × 122 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "oak-rack",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Oak pigeonhole",
+  "category": "Furniture",
+  "description": "An empty timber rack with divided shelves.",
+  "tags": [
+    "oak",
+    "pigeonhole",
+    "chart",
+    "shelf",
+    "wall",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Lantern 01 by Rajil Jose Macatangay.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 67,
+    "elevation": 20
+  },
+  "references": [
+    "https://polyhaven.com/a/oak_veneer_01",
+    "https://polyhaven.com/a/Lantern_01"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

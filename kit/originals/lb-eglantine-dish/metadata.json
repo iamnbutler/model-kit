@@ -1,0 +1,59 @@
+{
+  "id": "lb-eglantine-dish",
+  "name": "Briar rose dish",
+  "category": "Kitchen",
+  "tags": [
+    "dish",
+    "roses",
+    "briar",
+    "wild",
+    "flowers",
+    "oval",
+    "moulded",
+    "dessert",
+    "sweets",
+    "gold",
+    "rim",
+    "cream",
+    "china",
+    "kitchen",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/eglantine.py#dish",
+  "description": "A shallow oval dessert dish with a trailing stem, eight roses, a rolled gold edge and a flat centre 7.21 mm above the table.",
+  "preview": {
+    "azimuth": -11,
+    "elevation": 52
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The mould flutes the wall under the painted border. All levels retain the foot, a flat floor and eight scallops.",
+  "defaultState": "glazed",
+  "states": [
+    {
+      "id": "glazed",
+      "name": "Glazed",
+      "description": "A shallow oval dessert dish with a trailing stem, eight roses, a rolled gold edge and a flat centre 7.21 mm above the table.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "A lighter mould with the roses and glints on the rim."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A small colour transfer on a sixteen-sided outline."
+    }
+  ]
+}

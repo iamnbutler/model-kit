@@ -1,0 +1,30 @@
+{
+  "id": "tw-stone-entrance-steps",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Stone entrance steps",
+  "category": "Architecture",
+  "tags": [
+    "stone",
+    "entrance",
+    "steps",
+    "stair",
+    "stairs",
+    "public",
+    "limestone",
+    "porch",
+    "stylized"
+  ],
+  "description": "Three shallow stone steps with a broad lower tread.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

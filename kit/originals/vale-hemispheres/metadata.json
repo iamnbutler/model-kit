@@ -1,0 +1,41 @@
+{
+  "id": "vale-hemispheres",
+  "name": "Twin hemisphere sky chart",
+  "category": "Stationery",
+  "tags": [
+    "star",
+    "atlas",
+    "astronomy",
+    "map",
+    "celestial",
+    "chart",
+    "night",
+    "paper"
+  ],
+  "description": "Two illustrative polar grids printed on a cream leaf. No geographic or navigational use.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 55
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "flat",
+  "states": [
+    {
+      "id": "flat",
+      "name": "Flat",
+      "description": "Two illustrative polar grids printed on a cream leaf. No geographic or navigational use."
+    },
+    {
+      "id": "folds",
+      "name": "Concertina folds",
+      "description": "Four panels with standing creases."
+    }
+  ]
+}

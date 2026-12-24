@@ -1,0 +1,30 @@
+{
+  "id": "tw-cream-teacup",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cream teacup",
+  "category": "Kitchen",
+  "tags": [
+    "cream",
+    "teacup",
+    "tea",
+    "mug",
+    "cup",
+    "filled",
+    "drink",
+    "pottery",
+    "stylized"
+  ],
+  "description": "A tapered cream cup filled with tea.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": -31,
+    "elevation": 31
+  },
+  "license": "CC0-1.0"
+}

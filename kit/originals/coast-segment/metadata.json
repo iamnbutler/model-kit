@@ -1,0 +1,28 @@
+{
+  "id": "coast-segment",
+  "kind": "model",
+  "name": "Tangerine segment",
+  "category": "Food",
+  "tags": [
+    "citrus",
+    "fruit",
+    "orange",
+    "tangerine",
+    "segment",
+    "slice",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A single segment with ragged pith and fine translucent-coloured membranes. Pair with a whole tangerine at 0.58 scale.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 18
+  }
+}

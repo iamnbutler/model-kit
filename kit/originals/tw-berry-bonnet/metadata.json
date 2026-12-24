@@ -1,0 +1,29 @@
+{
+  "id": "tw-berry-bonnet",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Berry bonnet",
+  "category": "Textiles",
+  "tags": [
+    "berry",
+    "bonnet",
+    "hat",
+    "bow",
+    "ribbon",
+    "fashion",
+    "felt",
+    "stylized"
+  ],
+  "description": "A rounded berry-red bonnet with a gold bow.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

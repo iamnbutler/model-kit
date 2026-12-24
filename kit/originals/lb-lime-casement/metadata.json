@@ -1,0 +1,59 @@
+{
+  "id": "lb-lime-casement",
+  "name": "Lime wall for a casement",
+  "category": "Architecture",
+  "tags": [
+    "lime",
+    "yellow",
+    "ochre",
+    "stucco",
+    "plaster",
+    "honey",
+    "wall",
+    "masonry",
+    "building",
+    "modular",
+    "window",
+    "casement",
+    "aperture",
+    "inset",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/reveals.py#pane",
+  "description": "A 1.824 by 1.896 m opening with its sill at 328 mm. Set the oak casement 110 mm back from the inside face. Each bay is 2.928 m square and 244 mm thick. Pivot centred at floor level on the inside face. Room on +Z.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 16
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Solid masonry with a continuous mineral wash across interior and street sides. One opaque draw.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A 1.824 by 1.896 m opening with its sill at 328 mm. Set the oak casement 110 mm back from the inside face. Each bay is 2.928 m square and 244 mm thick. Pivot centred at floor level on the inside face. Room on +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "With the same opening and corner profile. Lighter finish."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Side returns and level seats retained. Unbevelled edges."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vale-heart-cherry",
+  "name": "Heart cherry on the stem",
+  "category": "Food",
+  "tags": [
+    "cherry",
+    "fruit",
+    "orchard",
+    "red",
+    "summer",
+    "stalk"
+  ],
+  "description": "Dark heart cherry with a curved stem and a dimple at the shoulder.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 18
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "stem",
+  "states": [
+    {
+      "id": "stem",
+      "name": "On stem",
+      "description": "Dark heart cherry with a curved stem and a dimple at the shoulder."
+    },
+    {
+      "id": "picked",
+      "name": "Stem removed",
+      "description": "For pies and fruit bowls."
+    }
+  ]
+}

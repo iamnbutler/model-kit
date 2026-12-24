@@ -1,0 +1,149 @@
+{
+  "id": "lb-trained-window",
+  "name": "Trained over a window",
+  "category": "Architecture",
+  "tags": [
+    "window",
+    "vine",
+    "house",
+    "oak",
+    "leaves",
+    "garden",
+    "arbor",
+    "training",
+    "casement",
+    "shade",
+    "brass",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/espalier.py#trained-window",
+  "description": "A cane on two hooks above an oak window. The left side stands open.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 9
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-oak-casement"
+    },
+    {
+      "id": "lb-vine-eye",
+      "translation": [
+        -0.726,
+        1.8691326,
+        0.0595015
+      ]
+    },
+    {
+      "id": "lb-vine-eye",
+      "state": "long",
+      "translation": [
+        0.29,
+        1.8826509,
+        0.0595015
+      ]
+    },
+    {
+      "id": "lb-grape-arbour",
+      "translation": [
+        -0.789,
+        1.857,
+        0.071
+      ]
+    }
+  ],
+  "defaultState": "still",
+  "states": [
+    {
+      "id": "still",
+      "name": "Still",
+      "description": "A cane on two hooks above an oak window. The left side stands open."
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze",
+      "description": "A cane on two hooks above an oak window. The left side stands open. A short breeze stirs the leaves on the room side.",
+      "parts": [
+        {
+          "id": "lb-oak-casement"
+        },
+        {
+          "id": "lb-vine-eye",
+          "translation": [
+            -0.726,
+            1.8691326,
+            0.0595015
+          ]
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "long",
+          "translation": [
+            0.29,
+            1.8826509,
+            0.0595015
+          ]
+        },
+        {
+          "id": "lb-grape-arbour",
+          "state": "breeze",
+          "translation": [
+            -0.789,
+            1.857,
+            0.071
+          ]
+        }
+      ],
+      "lods": [
+        "breeze-room"
+      ]
+    },
+    {
+      "id": "breeze-room",
+      "name": "Breeze, room",
+      "description": "A cane on two hooks above an oak window. The left side stands open. A short breeze stirs the leaves on the room side.",
+      "parts": [
+        {
+          "id": "lb-oak-casement",
+          "state": "room"
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small",
+          "translation": [
+            -0.726,
+            1.8694843,
+            0.0595015
+          ]
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small-long",
+          "translation": [
+            0.29,
+            1.8825387,
+            0.0595015
+          ]
+        },
+        {
+          "id": "lb-grape-arbour",
+          "state": "rustle",
+          "translation": [
+            -0.789,
+            1.857,
+            0.071
+          ]
+        }
+      ]
+    }
+  ]
+}

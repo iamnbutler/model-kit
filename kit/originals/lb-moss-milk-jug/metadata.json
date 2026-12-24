@@ -1,0 +1,55 @@
+{
+  "id": "lb-moss-milk-jug",
+  "name": "Moss glaze milk jug",
+  "category": "Kitchen",
+  "tags": [
+    "pitcher",
+    "milk",
+    "jug",
+    "clay",
+    "glaze",
+    "green",
+    "pottery",
+    "stoneware",
+    "pour",
+    "spout",
+    "slip",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/slip.py#pitch",
+  "description": "Spotted green glaze, a narrow pouring lip and an exposed foot. Holds its position from the drying board to the shelf.",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 23
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "fired",
+  "states": [
+    {
+      "id": "fired",
+      "name": "Glazed",
+      "description": "Spotted green glaze, a narrow pouring lip and an exposed foot. Holds its position from the drying board to the shelf.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "greenware",
+      "name": "Unfired",
+      "description": "Leather-hard clay before firing."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Eight-sided shelf version with a pulled handle."
+    }
+  ]
+}

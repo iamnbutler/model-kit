@@ -1,0 +1,51 @@
+{
+  "id": "lb-scale-shopfront",
+  "name": "Shop window with scale tiles",
+  "category": "Architecture",
+  "tags": [
+    "street",
+    "shop",
+    "window",
+    "storefront",
+    "tile",
+    "glazed",
+    "green",
+    "ceramic",
+    "terrace",
+    "facade",
+    "mullion",
+    "muntin",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/fronts.py#display",
+  "description": "Eight clear lights over scalloped green tiles. Set the rear of the frame on the shop opening at floor height. The timber shelf is 85.7 cm high.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 14
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Eight clear lights over scalloped green tiles. Set the rear of the frame on the shop opening at floor height. The timber shelf is 85.7 cm high.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Keep the cadence and tiled bulkhead without the fine beading."
+    }
+  ]
+}

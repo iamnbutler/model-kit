@@ -1,0 +1,95 @@
+{
+  "id": "lb-oak-casement",
+  "name": "Pair of oak casements",
+  "category": "Architecture",
+  "tags": [
+    "window",
+    "casement",
+    "oak",
+    "glass",
+    "wood",
+    "opening",
+    "room",
+    "pane",
+    "clear",
+    "brass",
+    "house",
+    "workshop",
+    "lattice",
+    "mullion",
+    "light",
+    "sash",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/casement.py#model",
+  "description": "Twelve lights per leaf. The left side opens outward as seen from inside. Use a 1.824 m by 1.896 m opening. Pivot below the sill, centre of the glass line. Handles face +Z.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 8
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Real apertures. Clear glazing in the original frames with a small ripple down the glass. Inside ledge 68 mm above the origin. No reflection image or lights included.",
+  "defaultState": "left",
+  "states": [
+    {
+      "id": "left",
+      "name": "Left open",
+      "description": "Twelve lights per leaf. The left side opens outward as seen from inside. Use a 1.824 m by 1.896 m opening. Pivot below the sill, centre of the glass line. Handles face +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "closed",
+      "name": "Shut",
+      "description": "Both handles point down with the catches over the strike.",
+      "lods": [
+        "room-shut",
+        "distant-shut"
+      ]
+    },
+    {
+      "id": "right",
+      "name": "Right open",
+      "description": "Same frame and glass. Right leaf swept out through 78 degrees."
+    },
+    {
+      "id": "open",
+      "name": "Both open",
+      "description": "Both catches released and lights open for a through draught."
+    },
+    {
+      "id": "swing",
+      "name": "Turn the handles",
+      "description": "Turn each handle, open the leaves and close them again in reverse order."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Left side open. Plain glass on each side with the bars still in relief."
+    },
+    {
+      "id": "room-shut",
+      "name": "Room, shut",
+      "description": "Both lights closed. Plain glass, all rails and bars retained."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Left side open. The bars are reduced to strips."
+    },
+    {
+      "id": "distant-shut",
+      "name": "Distant, shut",
+      "description": "The closed silhouette and the pattern of the panes."
+    }
+  ]
+}

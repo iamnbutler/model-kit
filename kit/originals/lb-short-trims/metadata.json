@@ -1,0 +1,57 @@
+{
+  "id": "lb-short-trims",
+  "name": "Short trimmings",
+  "category": "Tools",
+  "tags": [
+    "pottery",
+    "workshop",
+    "sweep",
+    "debris",
+    "floor",
+    "clay",
+    "trimmings",
+    "wheel",
+    "offcuts",
+    "shavings",
+    "crumbs",
+    "dust",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/parings.py#strips",
+  "description": "Three curled ribbons, with a few brittle chips between them. Set the foot of the piece directly on the work surface.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 42
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Solid closed forms without transparency. A narrow triangular cut catches the light along one edge.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Three curled ribbons, with a few brittle chips between them. Set the foot of the piece directly on the work surface.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Fewer segments."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Just the broad shapes for groupings."
+    }
+  ]
+}

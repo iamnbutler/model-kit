@@ -1,0 +1,54 @@
+{
+  "id": "lb-rosette-bun",
+  "name": "Sugar-dusted flower bun",
+  "category": "Food",
+  "tags": [
+    "glazed",
+    "pastry",
+    "bread",
+    "bun",
+    "brioche",
+    "petals",
+    "bakery",
+    "breakfast",
+    "roll",
+    "tear",
+    "sugar",
+    "oven",
+    "rosette",
+    "picnic",
+    "confectionery",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/rosette.py#bun",
+  "description": "Six twisting folds with a sugar hollow at the centre. Set the flat baked heel on a plate. A 15 cm bun for a counter or breakfast tray.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 35
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Painted honey crust, tangent-space bubbles and a separate glaze roughness map.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Six twisting folds with a sugar hollow at the centre. Set the flat baked heel on a plate. A 15 cm bun for a counter or breakfast tray.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter six-part roll for a shelf or tray."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "lb-yard-door",
+  "name": "Panelled door wall",
+  "category": "Architecture",
+  "tags": [
+    "door",
+    "wood",
+    "green",
+    "brass",
+    "handle",
+    "hinge",
+    "wall",
+    "interior",
+    "room",
+    "2m",
+    "doorframe",
+    "open",
+    "animation",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/rooms.py#door",
+  "description": "Four recessed panels and a pair of brass levers. The left hinge swings towards the room on +Z.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "shut",
+  "states": [
+    {
+      "id": "shut",
+      "name": "Closed",
+      "description": "Four recessed panels and a pair of brass levers. The left hinge swings towards the room on +Z."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "A full 91 degrees of inward swing."
+    },
+    {
+      "id": "swing",
+      "name": "Swing",
+      "description": "A short loop with a pause at each end of the swing."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "lb-trained-pear",
+  "name": "Bare espalier pear",
+  "category": "Nature",
+  "tags": [
+    "dormant",
+    "twig",
+    "espalier",
+    "tree",
+    "winter",
+    "orchard",
+    "garden",
+    "wall",
+    "fruit",
+    "pear",
+    "cordon",
+    "branch",
+    "trained",
+    "leafless",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/pearcord.py#trunk",
+  "description": "A bare pear in four tiers for a garden wall. Place at the foot of the stem. The crown spans X and faces +Z. All eight principal arms meet the same trunk.",
+  "preview": {
+    "azimuth": 17.0,
+    "elevation": 13.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Long trained limbs and clipped fruit spurs spread to each side of the upright. Each fork runs from the wood into a continuous collar.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A bare pear in four tiers for a garden wall. Place at the foot of the stem. The crown spans X and faces +Z. All eight principal arms meet the same trunk.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Along the wall",
+      "description": "Four tiers with eight short fruit spurs."
+    },
+    {
+      "id": "distant",
+      "name": "At the gate",
+      "description": "Keep the central leader and the eight arms."
+    }
+  ]
+}

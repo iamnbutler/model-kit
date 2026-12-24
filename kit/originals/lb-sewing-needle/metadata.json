@@ -1,0 +1,58 @@
+{
+  "id": "lb-sewing-needle",
+  "name": "Tailor’s sharp",
+  "category": "Tools",
+  "tags": [
+    "needle",
+    "eye",
+    "steel",
+    "thread",
+    "black",
+    "dark",
+    "sewing",
+    "mending",
+    "kit",
+    "sharp",
+    "pin",
+    "embroidery",
+    "point",
+    "haberdashery",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sewsteel.py#rest",
+  "description": "A hand sewing needle, 41 mm from end to end, lying flat. The origin is under its eye. The point runs towards +X.",
+  "preview": {
+    "azimuth": -7,
+    "elevation": 57
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The pierced head blends into an eight-sided steel shank and a long tapered point. Thread and steel share one material.",
+  "defaultState": "bare",
+  "states": [
+    {
+      "id": "bare",
+      "name": "Bare",
+      "description": "A hand sewing needle, 41 mm from end to end, lying flat. The origin is under its eye. The point runs towards +X.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "threaded",
+      "name": "Threaded",
+      "description": "Turned on its side with two lengths of dark thread through the eye."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A simple glint. No opening at this scale."
+    }
+  ]
+}

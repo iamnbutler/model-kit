@@ -1,0 +1,46 @@
+{
+  "id": "lb-wash-rail",
+  "name": "Towel by the sink",
+  "category": "Textiles",
+  "tags": [
+    "roller",
+    "hand",
+    "towel",
+    "bathroom",
+    "brass",
+    "washroom",
+    "kitchen",
+    "cotton",
+    "wall",
+    "bar",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/fabric.py#wash-rail",
+  "description": "A striped cloth on a beech rail. Mount the back plates at the origin.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 13
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-brass-rail"
+    },
+    {
+      "id": "lb-roller-towel",
+      "translation": [
+        0.0,
+        0.0,
+        0.087
+      ]
+    }
+  ]
+}

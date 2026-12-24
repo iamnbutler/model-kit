@@ -1,0 +1,488 @@
+{
+  "id": "lb-bakery",
+  "name": "Bakery with a side hatch",
+  "category": "Buildings",
+  "tags": [
+    "shop",
+    "bakery",
+    "bread",
+    "street",
+    "square",
+    "service",
+    "alley",
+    "hatch",
+    "building",
+    "shopfront",
+    "buns",
+    "baker",
+    "timber",
+    "framing",
+    "roof",
+    "terrace",
+    "town",
+    "food",
+    "animated",
+    "door",
+    "low-poly",
+    "gable",
+    "windows",
+    "corner",
+    "facade",
+    "distance",
+    "lod"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/bakery.py#bakery",
+  "description": "A narrow corner plot. Loaves in the front windows, a shutter serving the lane, and two rooms under the roof. Pivot at the foot of the street wall, clear party wall on the right.",
+  "preview": {
+    "azimuth": -29,
+    "elevation": 12
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-street-shell"
+    },
+    {
+      "id": "lb-entry-bay",
+      "translation": [
+        2.0,
+        0.24,
+        -8.48
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-bread-hatch",
+      "translation": [
+        -3.238,
+        0.24,
+        -1.24
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-entry-bay",
+      "translation": [
+        -3.238,
+        0.24,
+        -5.24
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-high-step"
+    },
+    {
+      "id": "lb-bun-window",
+      "translation": [
+        -1.82,
+        0.24,
+        0
+      ]
+    },
+    {
+      "id": "lb-bun-window",
+      "translation": [
+        1.82,
+        0.24,
+        0
+      ]
+    },
+    {
+      "id": "lb-sunburst-door",
+      "state": "swing",
+      "translation": [
+        0,
+        0.24,
+        0
+      ]
+    },
+    {
+      "id": "lb-jettied-floor",
+      "translation": [
+        0.0,
+        3.24,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-oak-verge",
+      "translation": [
+        0.0,
+        6.24,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-loft-stack",
+      "translation": [
+        0.958,
+        9.0742791,
+        -6.723
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "translation": [
+        -0.706,
+        4.0,
+        0.282
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "translation": [
+        0.706,
+        4.0,
+        0.282
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "state": "drawn",
+      "translation": [
+        0.0,
+        7.184,
+        0.282
+      ],
+      "scale": [
+        0.846,
+        0.846,
+        0.846
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "state": "day",
+      "translation": [
+        -0.706,
+        4.0,
+        -8.476
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "translation": [
+        0.706,
+        4.0,
+        -8.476
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "translation": [
+        0.0,
+        7.184,
+        -8.476
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.846,
+        0.846,
+        0.846
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "translation": [
+        -3.151,
+        4.0,
+        -7.361
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "translation": [
+        -3.151,
+        4.0,
+        -0.833
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A narrow corner plot. Loaves in the front windows, a shutter serving the lane, and two rooms under the roof. Pivot at the foot of the street wall, clear party wall on the right."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Keep the canted windows, open counter and warm rooms in a lighter street exterior. Match to the full bakery at the street centre of the plot.",
+      "parts": [
+        {
+          "id": "lb-street-shell",
+          "state": "distant"
+        },
+        {
+          "id": "lb-entry-bay",
+          "state": "distant",
+          "translation": [
+            2.0,
+            0.24,
+            -8.48
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-bread-hatch",
+          "state": "distant",
+          "translation": [
+            -3.238,
+            0.24,
+            -1.24
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-entry-bay",
+          "state": "distant",
+          "translation": [
+            -3.238,
+            0.24,
+            -5.24
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-high-step",
+          "state": "distant"
+        },
+        {
+          "id": "lb-bun-window",
+          "state": "distant",
+          "translation": [
+            -1.82,
+            0.24,
+            0
+          ]
+        },
+        {
+          "id": "lb-bun-window",
+          "state": "distant",
+          "translation": [
+            1.82,
+            0.24,
+            0
+          ]
+        },
+        {
+          "id": "lb-sunburst-door",
+          "state": "distant",
+          "translation": [
+            0,
+            0.24,
+            0
+          ]
+        },
+        {
+          "id": "lb-jettied-floor",
+          "state": "distant",
+          "translation": [
+            0.0,
+            3.24,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-oak-verge",
+          "state": "distant",
+          "translation": [
+            0.0,
+            6.24,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-loft-stack",
+          "state": "distant",
+          "translation": [
+            0.958,
+            9.0742791,
+            -6.723
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant",
+          "translation": [
+            -0.706,
+            4.0,
+            0.282
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant",
+          "translation": [
+            0.706,
+            4.0,
+            0.282
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant-day",
+          "translation": [
+            0.0,
+            7.184,
+            0.282
+          ],
+          "scale": [
+            0.846,
+            0.846,
+            0.846
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant-day",
+          "translation": [
+            -0.706,
+            4.0,
+            -8.476
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant",
+          "translation": [
+            0.706,
+            4.0,
+            -8.476
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant",
+          "translation": [
+            0.0,
+            7.184,
+            -8.476
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.846,
+            0.846,
+            0.846
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant",
+          "translation": [
+            -3.216,
+            4.0,
+            -7.361
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant",
+          "translation": [
+            -3.216,
+            4.0,
+            -0.833
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        }
+      ]
+    }
+  ]
+}

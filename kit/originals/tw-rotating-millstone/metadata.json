@@ -1,0 +1,32 @@
+{
+  "id": "tw-rotating-millstone",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Rotating millstone",
+  "category": "Equipment",
+  "tags": [
+    "rotating",
+    "millstone",
+    "grinding",
+    "mill",
+    "water",
+    "grain",
+    "flour",
+    "mechanism",
+    "wheel",
+    "stylized",
+    "animated"
+  ],
+  "description": "A moving grooved runner on a stationary stone bed.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Looped mechanical movement.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 36
+  },
+  "license": "CC0-1.0"
+}

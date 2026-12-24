@@ -1,0 +1,39 @@
+{
+  "id": "cobalt-band-bowl",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 24
+  },
+  "name": "Cobalt band bowl",
+  "category": "Kitchen",
+  "tags": [
+    "cobalt",
+    "band",
+    "blue",
+    "bowl",
+    "china",
+    "earthenware",
+    "pottery",
+    "hand-painted",
+    "slip",
+    "ceramic",
+    "blue-and-white",
+    "wheel"
+  ],
+  "description": "A round footed bowl with a thin blue lip and small sprigs under an interrupted brush line. Both the inner and outer strokes taper to a point.",
+  "placement": {
+    "Origin": "Centre of foot",
+    "Mouth": "180 mm outside diameter",
+    "Height": "75 mm",
+    "Foot": "Bearing from radius 36 to 41 mm"
+  },
+  "credit": "Twitter workshop",
+  "provenance": "Original mesh and procedural finishes made for Twitter. No external art inputs."
+}

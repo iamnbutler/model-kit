@@ -1,0 +1,30 @@
+{
+  "id": "tw-copper-medallion-rug",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Copper medallion rug",
+  "category": "Textiles",
+  "tags": [
+    "copper",
+    "medallion",
+    "rug",
+    "carpet",
+    "woven",
+    "fringe",
+    "runner",
+    "pattern",
+    "stylized"
+  ],
+  "description": "A burnt-orange patterned carpet with pale fringe.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 55
+  },
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "lb-run-kerb",
+  "name": "Four granite kerbs",
+  "category": "Architecture",
+  "tags": [
+    "wet",
+    "modular",
+    "street",
+    "stone",
+    "paving",
+    "rain",
+    "curb",
+    "kerbstone",
+    "granite",
+    "gutter",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pavers.py#curb",
+  "description": "Place with a straight flagstone walk at the same pivot. A weathered lip drops 14 cm to the road, at Z 1.62.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 38
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Place with a straight flagstone walk at the same pivot. A weathered lip drops 14 cm to the road, at Z 1.62.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "wet",
+      "name": "Wet",
+      "description": "Rain catches in the seams between the stones."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The same street placement with a simplified surface."
+    }
+  ]
+}

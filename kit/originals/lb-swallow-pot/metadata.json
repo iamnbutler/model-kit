@@ -1,0 +1,50 @@
+{
+  "id": "lb-swallow-pot",
+  "name": "Swallow teapot",
+  "category": "Kitchen",
+  "tags": [
+    "teapot",
+    "tea",
+    "brew",
+    "porcelain",
+    "bird",
+    "blue",
+    "cobalt",
+    "gilt",
+    "pot",
+    "handle",
+    "spout",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/kiln.py#pot",
+  "description": "A high swan neck with an open tip, a pulled loop and a domed lid. The spout faces −X. Closed silhouette only.",
+  "preview": {
+    "azimuth": -18,
+    "elevation": 18
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A high swan neck with an open tip, a pulled loop and a domed lid. The spout faces −X. Closed silhouette only.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lower resolution outline for café tables and shop displays."
+    }
+  ]
+}

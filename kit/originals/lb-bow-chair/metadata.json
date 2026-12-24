@@ -1,0 +1,49 @@
+{
+  "id": "lb-bow-chair",
+  "name": "Bow-back kitchen chair",
+  "category": "Furniture",
+  "tags": [
+    "chair",
+    "bow",
+    "seat",
+    "dining",
+    "spindle",
+    "wooden",
+    "round",
+    "kitchen",
+    "table",
+    "pub",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/joiners.py#chair",
+  "description": "Five back rods in a shallow fan. A slightly splayed base and a shaped seat at 45.6 cm. Face towards +Z.",
+  "preview": {
+    "azimuth": 35,
+    "elevation": 16
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Five back rods in a shallow fan. A slightly splayed base and a shaped seat at 45.6 cm. Face towards +Z.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Three rods and an unprinted seat for rows of chairs."
+    }
+  ]
+}

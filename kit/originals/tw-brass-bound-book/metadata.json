@@ -1,0 +1,31 @@
+{
+  "id": "tw-brass-bound-book",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Brass-bound book",
+  "category": "Stationery",
+  "tags": [
+    "brass",
+    "bound",
+    "book",
+    "cottage",
+    "stylized",
+    "library",
+    "volume",
+    "gilt",
+    "blue",
+    "spine"
+  ],
+  "description": "Brass-bound book with a bottom-centre pivot. 6.6 × 25 × 16.5 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

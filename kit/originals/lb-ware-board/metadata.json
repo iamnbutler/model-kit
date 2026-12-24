@@ -1,0 +1,33 @@
+{
+  "id": "lb-ware-board",
+  "name": "Pottery drying board",
+  "category": "Equipment",
+  "tags": [
+    "wood",
+    "board",
+    "pottery",
+    "kiln",
+    "drying",
+    "slip",
+    "clay",
+    "ware",
+    "tray",
+    "shelves",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/slip.py#batt",
+  "description": "Slip marks show the positions for two rows of six. The upper surface is 25 mm above the support.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 42
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

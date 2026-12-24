@@ -1,0 +1,89 @@
+{
+  "id": "lb-street-edge",
+  "name": "Street after rain",
+  "category": "Architecture",
+  "tags": [
+    "rain",
+    "wet",
+    "road",
+    "pavement",
+    "flagstones",
+    "curb",
+    "street",
+    "terrace",
+    "tile",
+    "setts",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pavers.py#street-edge",
+  "description": "One house width of flagged pavement, cut kerbs and wet setts. Align with the building front. Continue the pavement on a 6.48 m pitch.",
+  "preview": {
+    "azimuth": -28,
+    "elevation": 41
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-flag-walk",
+      "state": "wet",
+      "translation": [
+        -1.62,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-run-kerb",
+      "state": "wet",
+      "translation": [
+        -1.62,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-granite-setts",
+      "state": "wet",
+      "translation": [
+        -1.62,
+        -0.14,
+        3.24
+      ]
+    },
+    {
+      "id": "lb-flag-walk",
+      "state": "wet",
+      "translation": [
+        1.62,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-run-kerb",
+      "state": "wet",
+      "translation": [
+        1.62,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-granite-setts",
+      "state": "wet",
+      "translation": [
+        1.62,
+        -0.14,
+        3.24
+      ]
+    }
+  ]
+}

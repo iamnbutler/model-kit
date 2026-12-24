@@ -1,0 +1,80 @@
+{
+  "id": "coast-lemon-fork",
+  "kind": "recipe",
+  "name": "Double lemon branch",
+  "category": "Nature",
+  "tags": [
+    "tree",
+    "lemon",
+    "branch",
+    "fork",
+    "citrus",
+    "fruit",
+    "bough",
+    "blossom",
+    "foliage",
+    "framing",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Two offsets of the same fruiting spray, mounted at the tips of a fork. For framing a view from under a tree.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 7
+  },
+  "placement": {
+    "Origin": "Base of the fork",
+    "Extension": "Along +X"
+  },
+  "parts": [
+    {
+      "id": "coast-orchard-limb",
+      "state": "fork"
+    },
+    {
+      "id": "coast-lemon-bough",
+      "translation": [
+        1,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.045795982,
+        -0.202684368,
+        -0.080370067,
+        0.974865338
+      ],
+      "scale": [
+        0.984,
+        0.984,
+        0.984
+      ]
+    },
+    {
+      "id": "coast-lemon-bough",
+      "translation": [
+        0.841,
+        0.378,
+        -0.14
+      ],
+      "rotation": [
+        0.119287057,
+        0.184554875,
+        0.020963103,
+        0.975331044
+      ],
+      "scale": [
+        0.931,
+        0.931,
+        0.931
+      ]
+    }
+  ]
+}

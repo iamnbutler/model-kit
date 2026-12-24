@@ -1,0 +1,51 @@
+{
+  "id": "lb-call-at-door",
+  "name": "Calling at the blue door",
+  "category": "Architecture",
+  "tags": [
+    "fan",
+    "knocker",
+    "entry",
+    "door",
+    "hardware",
+    "late",
+    "brass",
+    "bell",
+    "animated",
+    "lamp",
+    "residence",
+    "panels",
+    "letter",
+    "plate",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/lodgings.py#call-at-door",
+  "description": "The brass drop taps the centre of its plate twice. Fit the foot between a pair of front room walls.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 11
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-arched-door"
+    },
+    {
+      "id": "lb-door-ring",
+      "state": "rap",
+      "translation": [
+        0.0,
+        1.406,
+        -0.038
+      ]
+    }
+  ]
+}

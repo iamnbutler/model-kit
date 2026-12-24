@@ -1,0 +1,44 @@
+{
+  "id": "coast-sunglasses",
+  "kind": "model",
+  "name": "Cat-eye sunglasses",
+  "category": "Objects",
+  "tags": [
+    "cat-eye",
+    "sunglasses",
+    "spectacles",
+    "eyewear",
+    "black",
+    "folded",
+    "acetate",
+    "lenses",
+    "glasses",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Swept black frames, gold hinge pins and smoked blue lenses. Folded with the temples underneath.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 48
+  },
+  "defaultState": "folded",
+  "states": [
+    {
+      "id": "folded",
+      "name": "Folded",
+      "description": "Swept black frames, gold hinge pins and smoked blue lenses. Folded with the temples underneath."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Temples out, bridge at the origin, facing +Z. Fits a 136 mm head."
+    }
+  ]
+}

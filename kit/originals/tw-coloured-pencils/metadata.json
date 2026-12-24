@@ -1,0 +1,29 @@
+{
+  "id": "tw-coloured-pencils",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Coloured pencils",
+  "category": "Stationery",
+  "tags": [
+    "coloured",
+    "pencils",
+    "cottage",
+    "stylized",
+    "drawing",
+    "pencil",
+    "bundle",
+    "desk"
+  ],
+  "description": "Coloured pencils with a bottom-centre pivot. 11.1 × 17.6 × 11.3 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

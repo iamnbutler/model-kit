@@ -1,0 +1,29 @@
+{
+  "id": "tw-brass-refractor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Brass refractor",
+  "category": "Equipment",
+  "tags": [
+    "brass",
+    "refractor",
+    "telescope",
+    "optical",
+    "astronomy",
+    "observatory",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Brass refractor with a bottom-centre pivot. 348 × 353.8 × 348 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

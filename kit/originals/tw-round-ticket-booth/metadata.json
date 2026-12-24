@@ -1,0 +1,32 @@
+{
+  "id": "tw-round-ticket-booth",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Round ticket booth",
+  "category": "Architecture",
+  "tags": [
+    "round",
+    "ticket",
+    "booth",
+    "kiosk",
+    "tickets",
+    "box",
+    "office",
+    "theatre",
+    "theater",
+    "cylinder",
+    "stylized"
+  ],
+  "description": "A round wooden ticket kiosk with a teal base and brass rails.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

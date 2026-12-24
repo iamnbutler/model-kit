@@ -1,0 +1,33 @@
+{
+  "id": "tw-domed-gallery-shell",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Domed gallery shell",
+  "category": "Architecture",
+  "tags": [
+    "domed",
+    "gallery",
+    "shell",
+    "cutaway",
+    "observatory",
+    "tower",
+    "stairs",
+    "round",
+    "floor",
+    "room",
+    "interior",
+    "stylized"
+  ],
+  "description": "An empty stepped gallery with an inlaid floor, railings and a ribbed half-dome.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 8,
+    "elevation": 31
+  },
+  "license": "CC0-1.0"
+}

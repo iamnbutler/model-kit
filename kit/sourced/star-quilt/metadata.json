@@ -1,0 +1,38 @@
+{
+  "id": "star-quilt",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Indigo star quilt",
+  "category": "Textiles",
+  "description": "A quilt draped over the edge of a single bunk. The madder binding and both padded stars follow the folds.",
+  "tags": [
+    "indigo",
+    "star",
+    "quilt",
+    "blanket",
+    "textile",
+    "wool",
+    "bedding",
+    "embroidery",
+    "stars",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers, Poly Wool Herringbone by colormass and Rico Cilliers.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": -24,
+    "elevation": 22
+  },
+  "references": [
+    "https://polyhaven.com/a/rough_linen",
+    "https://polyhaven.com/a/poly_wool_herringbone"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

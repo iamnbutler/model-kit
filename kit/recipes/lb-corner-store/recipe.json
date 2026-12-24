@@ -1,0 +1,749 @@
+{
+  "id": "lb-corner-store",
+  "name": "Corner shop on a passage",
+  "category": "Buildings",
+  "tags": [
+    "corner",
+    "shop",
+    "street",
+    "pottery",
+    "pitcher",
+    "red",
+    "awning",
+    "door",
+    "terrace",
+    "potter",
+    "shopfront",
+    "store",
+    "town",
+    "animated",
+    "low-poly",
+    "distant",
+    "lod"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/square.py#corner-store",
+  "description": "A six by eight metre shop inside the walls. Two service doors, a folding street entrance and a side display looking up the passage. Use the front centre at street level.",
+  "preview": {
+    "azimuth": -27,
+    "elevation": 11
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-street-shell"
+    },
+    {
+      "id": "lb-entry-bay",
+      "translation": [
+        2.0,
+        0.24,
+        -8.48
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-scale-shopfront",
+      "translation": [
+        -0.74,
+        0.24,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-foldback",
+      "state": "swing",
+      "translation": [
+        2.18,
+        0.24,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-high-step",
+      "translation": [
+        2.117,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-high-panes",
+      "translation": [
+        -3.238,
+        0.24,
+        -1.24
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-entry-bay",
+      "translation": [
+        -3.238,
+        0.24,
+        -5.24
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-upper-storey",
+      "translation": [
+        0.0,
+        3.24,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "state": "quiet",
+      "translation": [
+        -1.931,
+        3.836,
+        -8.48
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "state": "day",
+      "translation": [
+        0.0,
+        3.836,
+        -8.48
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "translation": [
+        1.931,
+        3.836,
+        -8.48
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "translation": [
+        -1.931,
+        3.836,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "state": "day",
+      "translation": [
+        0.0,
+        3.836,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "state": "quiet",
+      "translation": [
+        1.931,
+        3.836,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "state": "day",
+      "translation": [
+        -3.238,
+        3.836,
+        -1.44
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "translation": [
+        -3.238,
+        3.836,
+        -4.12
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-street-sash",
+      "state": "quiet",
+      "translation": [
+        -3.238,
+        3.836,
+        -6.1
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-ridge-roof",
+      "translation": [
+        0.0,
+        6.24,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-paired-flue",
+      "translation": [
+        2.575,
+        9.074,
+        -4.24
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-piped-blind",
+      "translation": [
+        -0.74,
+        2.97,
+        0.091
+      ]
+    },
+    {
+      "id": "lb-curling-iron",
+      "translation": [
+        -3.238,
+        3.819,
+        -0.129
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-jug-emblem",
+      "state": "breeze",
+      "translation": [
+        -4.371,
+        3.793,
+        -0.129
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-lit-stock",
+      "translation": [
+        -0.74,
+        1.097,
+        -0.759
+      ]
+    },
+    {
+      "id": "lb-elder-ewer",
+      "state": "distant",
+      "translation": [
+        -2.525,
+        1.097,
+        -0.252
+      ],
+      "rotation": [
+        0.0,
+        0.09584575,
+        0.0,
+        0.9953962
+      ],
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    {
+      "id": "lb-elder-ewer",
+      "state": "distant",
+      "translation": [
+        -2.015,
+        1.097,
+        -0.252
+      ],
+      "rotation": [
+        0.0,
+        -0.15643447,
+        0.0,
+        0.98768834
+      ],
+      "scale": [
+        0.98,
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "id": "lb-elder-ewer",
+      "state": "distant",
+      "translation": [
+        -1.505,
+        1.097,
+        -0.252
+      ],
+      "rotation": [
+        0.0,
+        0.11320321,
+        0.0,
+        0.99357186
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    {
+      "id": "lb-elder-ewer",
+      "state": "distant",
+      "translation": [
+        -0.995,
+        1.097,
+        -0.252
+      ],
+      "rotation": [
+        0.0,
+        0.0348995,
+        0.0,
+        0.99939083
+      ],
+      "scale": [
+        1.09,
+        1.09,
+        1.09
+      ]
+    },
+    {
+      "id": "lb-elder-ewer",
+      "state": "distant",
+      "translation": [
+        -0.485,
+        1.097,
+        -0.252
+      ],
+      "rotation": [
+        0.0,
+        -0.16504761,
+        0.0,
+        0.9862856
+      ],
+      "scale": [
+        1.01,
+        1.01,
+        1.01
+      ]
+    },
+    {
+      "id": "lb-elder-ewer",
+      "state": "distant",
+      "translation": [
+        0.025,
+        1.097,
+        -0.252
+      ],
+      "rotation": [
+        0.0,
+        0.16504761,
+        0.0,
+        0.9862856
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    {
+      "id": "lb-elder-ewer",
+      "state": "distant",
+      "translation": [
+        0.535,
+        1.097,
+        -0.252
+      ],
+      "rotation": [
+        0.0,
+        0.04361939,
+        0.0,
+        0.99904822
+      ],
+      "scale": [
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    {
+      "id": "lb-elder-ewer",
+      "state": "distant",
+      "translation": [
+        1.045,
+        1.097,
+        -0.252
+      ],
+      "rotation": [
+        0.0,
+        -0.12186934,
+        0.0,
+        0.99254615
+      ],
+      "scale": [
+        0.97,
+        0.97,
+        0.97
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A six by eight metre shop inside the walls. Two service doors, a folding street entrance and a side display looking up the passage. Use the front centre at street level."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Lightweight exterior at the same street pivot as the corner shop. The painted display and simple paper-thin trims use separate kit parts. Match either recipe by moving the front centre.",
+      "parts": [
+        {
+          "id": "lb-street-shell",
+          "state": "distant"
+        },
+        {
+          "id": "lb-entry-bay",
+          "state": "distant",
+          "translation": [
+            2.0,
+            0.24,
+            -8.48
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-scale-shopfront",
+          "state": "distant",
+          "translation": [
+            -0.74,
+            0.24,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-foldback",
+          "state": "distant",
+          "translation": [
+            2.18,
+            0.24,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-high-step",
+          "state": "distant",
+          "translation": [
+            2.117,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-high-panes",
+          "state": "distant",
+          "translation": [
+            -3.238,
+            0.24,
+            -1.24
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-entry-bay",
+          "state": "distant",
+          "translation": [
+            -3.238,
+            0.24,
+            -5.24
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-upper-storey",
+          "state": "distant",
+          "translation": [
+            0.0,
+            3.24,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant-day",
+          "translation": [
+            -1.931,
+            3.836,
+            -8.48
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant-day",
+          "translation": [
+            0.0,
+            3.836,
+            -8.48
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant",
+          "translation": [
+            1.931,
+            3.836,
+            -8.48
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant",
+          "translation": [
+            -1.931,
+            3.836,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant-day",
+          "translation": [
+            0.0,
+            3.836,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant-day",
+          "translation": [
+            1.931,
+            3.836,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant-day",
+          "translation": [
+            -3.238,
+            3.836,
+            -1.44
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant",
+          "translation": [
+            -3.238,
+            3.836,
+            -4.12
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-street-sash",
+          "state": "distant-day",
+          "translation": [
+            -3.238,
+            3.836,
+            -6.1
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-ridge-roof",
+          "state": "distant",
+          "translation": [
+            0.0,
+            6.24,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-paired-flue",
+          "state": "distant",
+          "translation": [
+            2.575,
+            9.074,
+            -4.24
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-piped-blind",
+          "state": "distant",
+          "translation": [
+            -0.74,
+            2.97,
+            0.091
+          ]
+        },
+        {
+          "id": "lb-curling-iron",
+          "state": "distant",
+          "translation": [
+            -3.238,
+            3.819,
+            -0.129
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-jug-emblem",
+          "state": "distant",
+          "translation": [
+            -4.371,
+            3.793,
+            -0.129
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-lit-stock",
+          "state": "distant",
+          "translation": [
+            -0.74,
+            1.097,
+            -0.009
+          ]
+        }
+      ]
+    }
+  ]
+}

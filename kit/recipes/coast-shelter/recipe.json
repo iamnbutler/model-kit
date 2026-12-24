@@ -1,0 +1,217 @@
+{
+  "id": "coast-shelter",
+  "kind": "recipe",
+  "name": "Iron platform canopy",
+  "category": "Architecture",
+  "tags": [
+    "station",
+    "railway",
+    "gabled",
+    "iron",
+    "platform",
+    "arcade",
+    "shelter",
+    "pavilion",
+    "canopy",
+    "market",
+    "awning",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "An open bay with four posts, two cross trusses and a deep striped valance. Share end supports between bays.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": -37,
+    "elevation": 6
+  },
+  "placement": {
+    "Repeat": "6.48 m on X",
+    "Post centres": "Z ±2.78 m",
+    "Valance": "−Z side"
+  },
+  "parts": [
+    {
+      "id": "coast-tie-beam",
+      "translation": [
+        -3.24,
+        3.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-shelter-post",
+      "translation": [
+        -3.24,
+        0.0,
+        -2.78
+      ]
+    },
+    {
+      "id": "coast-spandrel",
+      "translation": [
+        -3.24,
+        3.6,
+        -2.78
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-shelter-post",
+      "translation": [
+        -3.24,
+        0.0,
+        2.78
+      ]
+    },
+    {
+      "id": "coast-spandrel",
+      "translation": [
+        -3.24,
+        3.6,
+        2.78
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-tie-beam",
+      "translation": [
+        3.24,
+        3.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-shelter-post",
+      "translation": [
+        3.24,
+        0.0,
+        -2.78
+      ]
+    },
+    {
+      "id": "coast-spandrel",
+      "translation": [
+        3.24,
+        3.6,
+        -2.78
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-shelter-post",
+      "translation": [
+        3.24,
+        0.0,
+        2.78
+      ]
+    },
+    {
+      "id": "coast-spandrel",
+      "translation": [
+        3.24,
+        3.6,
+        2.78
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-platform-roof"
+    },
+    {
+      "id": "coast-striped-valance",
+      "translation": [
+        0.0,
+        3.622,
+        -3.37
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "coast-spandrel",
+      "translation": [
+        -3.24,
+        3.6,
+        -2.78
+      ]
+    },
+    {
+      "id": "coast-spandrel",
+      "translation": [
+        3.24,
+        3.6,
+        -2.78
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "coast-spandrel",
+      "translation": [
+        -3.24,
+        3.6,
+        2.78
+      ]
+    },
+    {
+      "id": "coast-spandrel",
+      "translation": [
+        3.24,
+        3.6,
+        2.78
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

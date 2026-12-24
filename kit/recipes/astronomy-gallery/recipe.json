@@ -1,0 +1,107 @@
+{
+  "id": "astronomy-gallery",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Astronomy gallery",
+  "category": "Equipment",
+  "description": "An observatory interior with a telescope, orrery and writing table.",
+  "tags": [
+    "astronomy",
+    "gallery",
+    "observatory",
+    "cutaway",
+    "telescope",
+    "room",
+    "planetary"
+  ],
+  "parts": [
+    {
+      "id": "tw-domed-gallery-shell",
+      "translation": [
+        0,
+        -0.63,
+        0
+      ]
+    },
+    {
+      "id": "tw-blue-curtain-window",
+      "translation": [
+        0,
+        2.155,
+        -5.0845
+      ]
+    },
+    {
+      "id": "tw-tripod-telescope",
+      "translation": [
+        0.55387,
+        1.599862,
+        -3.985333
+      ]
+    },
+    {
+      "id": "tw-planetary-table",
+      "translation": [
+        3.911,
+        0,
+        0.24
+      ]
+    },
+    {
+      "id": "tw-brass-band-worktable",
+      "translation": [
+        -3.46,
+        0,
+        0.17
+      ],
+      "scale": [
+        0.952,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "tw-open-blank-ledger",
+      "translation": [
+        -3.24,
+        1.054,
+        0.17
+      ]
+    },
+    {
+      "id": "tw-quill-and-inkwell",
+      "translation": [
+        -2.13,
+        1.054,
+        -0.13
+      ]
+    },
+    {
+      "id": "tw-octagonal-carry-lantern",
+      "translation": [
+        -4.64,
+        1.054,
+        0.25
+      ]
+    },
+    {
+      "id": "tw-broadleaf-houseplant",
+      "translation": [
+        -3.65,
+        1.6,
+        -3.11
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 14,
+    "elevation": 30
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

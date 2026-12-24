@@ -1,0 +1,28 @@
+{
+  "id": "tw-floral-linen-curtains",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Floral linen curtains",
+  "category": "Textiles",
+  "tags": [
+    "floral",
+    "linen",
+    "curtains",
+    "cottage",
+    "stylized",
+    "drapes",
+    "window"
+  ],
+  "description": "Floral linen curtains with a bottom-centre pivot. 374.3 × 262.5 × 21.8 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "tw-green-perfume-bottle",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Green perfume bottle",
+  "category": "Objects",
+  "tags": [
+    "green",
+    "perfume",
+    "bottle",
+    "cottage",
+    "stylized",
+    "scent",
+    "fragrance",
+    "vanity"
+  ],
+  "description": "Green perfume bottle with a bottom-centre pivot. 10.8 × 19.9 × 10.8 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

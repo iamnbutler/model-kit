@@ -1,0 +1,36 @@
+{
+  "id": "tufted-bank-grass",
+  "kind": "model",
+  "category": "Nature",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "The tuft has 38 tapered blades in a rising spiral. The outer leaves bend out away from the centre. Plant on a low slope. The independent blades share a planting area and have no below-ground clod.",
+  "name": "Tufted bank grass",
+  "description": "A low tuft of arching blades with shaded bases, folded midribs and fine sunlit tips.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 18
+  },
+  "tags": [
+    "grass",
+    "tuft",
+    "bank",
+    "meadow",
+    "blades",
+    "reeds",
+    "pasture",
+    "groundcover",
+    "summer"
+  ],
+  "placement": {
+    "Origin": "Centre of tuft at ground level",
+    "Foot": "Sink the bottom 19 mm into soil",
+    "Height": "336 mm above the origin"
+  }
+}

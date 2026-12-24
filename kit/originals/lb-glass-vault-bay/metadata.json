@@ -1,0 +1,61 @@
+{
+  "id": "lb-glass-vault-bay",
+  "name": "Glass vault bay",
+  "category": "Architecture",
+  "tags": [
+    "purlin",
+    "glass",
+    "vault",
+    "glazed",
+    "iron",
+    "roof",
+    "sky",
+    "daylight",
+    "hall",
+    "garden",
+    "light",
+    "greenhouse",
+    "atrium",
+    "winter",
+    "bay",
+    "barrel",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/rooflight.py#build",
+  "description": "Place halfway between two gallery ribs, at the same height. The 1.352 m span along Z fits the 1.464 m repeat. Mix with transverse ribs and end lights.",
+  "preview": {
+    "azimuth": -19.0,
+    "elevation": 23.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Two rows of lights, a glazed ridge and a moulded curb. All thirty-two panes share one glass material.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Place halfway between two gallery ribs, at the same height. The 1.352 m span along Z fits the 1.464 m repeat. Mix with transverse ribs and end lights.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Keep all the lights and the centre glazing bar."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Pale opaque facets for views above a roofline."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "lb-buttered-toast",
+  "name": "Buttered toast",
+  "category": "Food",
+  "tags": [
+    "toast",
+    "butter",
+    "breakfast",
+    "bread",
+    "hotel",
+    "bakery",
+    "pat",
+    "hot",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/loaf.py#buttered-toast",
+  "description": "A pat resting slightly off centre on one slice of toast.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 43
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-tin-slice"
+    },
+    {
+      "id": "lb-butter-pat",
+      "translation": [
+        -0.004,
+        0.016,
+        0.006
+      ],
+      "rotation": [
+        0.0,
+        0.14780941,
+        0.0,
+        0.98901586
+      ]
+    }
+  ]
+}

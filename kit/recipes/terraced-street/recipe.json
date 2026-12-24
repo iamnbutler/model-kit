@@ -1,0 +1,63 @@
+{
+  "id": "terraced-street",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Terraced street",
+  "category": "Buildings",
+  "description": "Four shuttered homes with their front doors aligned.",
+  "tags": [
+    "terraced",
+    "street",
+    "row",
+    "house",
+    "town",
+    "lane",
+    "residential",
+    "terrace"
+  ],
+  "parts": [
+    {
+      "id": "tw-corner-terrace-house",
+      "translation": [
+        -9.289999802703857,
+        0,
+        -3.16075
+      ]
+    },
+    {
+      "id": "tw-honey-terrace-house",
+      "translation": [
+        -2.7141198027038573,
+        0,
+        -3.343638
+      ]
+    },
+    {
+      "id": "tw-apricot-terrace-house",
+      "translation": [
+        3.470880197296143,
+        0,
+        -3.343638
+      ]
+    },
+    {
+      "id": "tw-teal-shutter-terrace",
+      "translation": [
+        9.655880197296142,
+        0,
+        -3.343638
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 15,
+    "elevation": 20
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

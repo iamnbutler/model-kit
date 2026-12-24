@@ -1,0 +1,28 @@
+{
+  "id": "vale-linked-collar",
+  "name": "Linked gold collar",
+  "category": "Objects",
+  "tags": [
+    "necklace",
+    "collar",
+    "gold",
+    "gilt",
+    "brass",
+    "clasp",
+    "jewellery",
+    "chain"
+  ],
+  "description": "Sixteen beaten discs, a curved hook and an eight-pointed pendant.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 48
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

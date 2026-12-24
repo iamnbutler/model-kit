@@ -1,0 +1,29 @@
+{
+  "id": "tw-small-scent-bottle",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Small scent bottle",
+  "category": "Objects",
+  "tags": [
+    "small",
+    "scent",
+    "bottle",
+    "cottage",
+    "stylized",
+    "perfume",
+    "glass",
+    "teal"
+  ],
+  "description": "Small scent bottle with a bottom-centre pivot. 7.8 × 16.7 × 8 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

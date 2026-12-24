@@ -1,0 +1,35 @@
+{
+  "id": "micro-encoder",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Knurled micro encoder",
+  "category": "Hardware",
+  "description": "A 9.5 mm black mounting collar with a fluted aluminium control, bevel and white index. Rear centre pivot, face toward +Z.",
+  "credit": "FM-1 emulator workshop",
+  "createdFor": "FM-1 emulator",
+  "summary": "Original mesh and solid finishes from the panel generator.",
+  "tags": [
+    "knurled",
+    "micro",
+    "encoder",
+    "rotary",
+    "knob",
+    "dial",
+    "audio",
+    "potentiometer",
+    "synthesizer",
+    "metal",
+    "instrument",
+    "control",
+    "panel",
+    "indicator"
+  ],
+  "source": "FM-1 emulator",
+  "provenance": "Isolated one unmarked control from the FM-1 model. Original profile with the saved material factors and approximate metric dimensions. Removed the panel transform and seated the index. No atlas, labels, product marks or other controls.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 25
+  },
+  "license": "CC0-1.0"
+}

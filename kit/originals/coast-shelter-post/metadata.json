@@ -1,0 +1,48 @@
+{
+  "id": "coast-shelter-post",
+  "kind": "model",
+  "name": "Fluted iron canopy post",
+  "category": "Architecture",
+  "tags": [
+    "column",
+    "post",
+    "colonnade",
+    "arcade",
+    "railway",
+    "canopy",
+    "station",
+    "cast",
+    "iron",
+    "platform",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Bell capital, flutes and a bolted foot. Seat the tie on the square abacus at 3.6 m.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 9
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Bell capital, flutes and a bolted foot. Seat the tie on the square abacus at 3.6 m.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

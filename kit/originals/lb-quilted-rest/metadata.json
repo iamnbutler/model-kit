@@ -1,0 +1,56 @@
+{
+  "id": "lb-quilted-rest",
+  "name": "Diamond-stitched headrest",
+  "category": "Textiles",
+  "tags": [
+    "pillow",
+    "cushion",
+    "headrest",
+    "quilting",
+    "daybed",
+    "ecru",
+    "linen",
+    "welt",
+    "sofa",
+    "bed",
+    "bolster",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/diamondrest.py#rest",
+  "description": "A small headrest with a compressed underside and a shallow hollow in the quilted face. Height from the back surface, long edge along X.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 43
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A small headrest with a compressed underside and a shallow hollow in the quilted face. Height from the back surface, long edge along X.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "One welt and a lighter face pattern."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Unprinted with the same dent and tucked corners."
+    }
+  ]
+}

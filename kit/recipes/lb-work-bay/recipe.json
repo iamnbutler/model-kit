@@ -1,0 +1,286 @@
+{
+  "id": "lb-work-bay",
+  "name": "Window work bay",
+  "category": "Architecture",
+  "tags": [
+    "craft",
+    "atelier",
+    "pottery",
+    "daylight",
+    "interior",
+    "bay",
+    "module",
+    "bench",
+    "room",
+    "sash",
+    "clay",
+    "table",
+    "ledge",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cupboard.py#work-bay",
+  "description": "An open drawer under a raised sash, on a two-metre patch of worn boards. Line up more bays at two-metre intervals.",
+  "preview": {
+    "azimuth": -32,
+    "elevation": 22
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-oak-course",
+      "translation": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-workroom-sash",
+      "state": "up"
+    },
+    {
+      "id": "lb-window-bench",
+      "state": "open",
+      "translation": [
+        0.0,
+        0.0,
+        0.508
+      ]
+    },
+    {
+      "id": "lb-cut-clay",
+      "translation": [
+        -0.276,
+        0.828,
+        0.516
+      ],
+      "rotation": [
+        0.0,
+        -0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "lb-cutting-wire",
+      "translation": [
+        0.088,
+        0.828,
+        0.624
+      ],
+      "rotation": [
+        0.0,
+        0.13052619,
+        0.0,
+        0.99144486
+      ]
+    },
+    {
+      "id": "lb-turning-loop",
+      "translation": [
+        0.445,
+        0.6565,
+        0.962
+      ],
+      "rotation": [
+        0.0,
+        -0.0784591,
+        0.0,
+        0.99691733
+      ]
+    },
+    {
+      "id": "lb-wash-brush",
+      "translation": [
+        0.461,
+        0.828,
+        0.463
+      ],
+      "rotation": [
+        0.0,
+        -0.52991926,
+        0.0,
+        0.8480481
+      ]
+    },
+    {
+      "id": "lb-boxwood-rib",
+      "translation": [
+        0.347,
+        0.828,
+        0.601
+      ],
+      "rotation": [
+        0.0,
+        0.19936793,
+        0.0,
+        0.97992471
+      ]
+    },
+    {
+      "id": "lb-thrown-cylinder",
+      "translation": [
+        -0.653,
+        0.828,
+        0.336
+      ]
+    },
+    {
+      "id": "lb-honeycomb-sponge",
+      "translation": [
+        -0.607,
+        0.828,
+        0.618
+      ],
+      "rotation": [
+        0.0,
+        0.18223553,
+        0.0,
+        0.98325491
+      ]
+    },
+    {
+      "id": "lb-slip-bowl",
+      "translation": [
+        0.656,
+        0.828,
+        0.375
+      ]
+    },
+    {
+      "id": "lb-cut-clay",
+      "translation": [
+        -0.378,
+        0.237,
+        0.518
+      ],
+      "rotation": [
+        0.0,
+        -0.02617695,
+        0.0,
+        0.99965732
+      ]
+    },
+    {
+      "id": "lb-cut-clay",
+      "translation": [
+        -0.059,
+        0.237,
+        0.511
+      ],
+      "rotation": [
+        0.0,
+        0.06975647,
+        0.0,
+        0.99756405
+      ]
+    },
+    {
+      "id": "lb-bands-pot",
+      "rotation": [
+        0.0,
+        -0.15643446,
+        0.0,
+        0.98768834
+      ],
+      "translation": [
+        -0.473,
+        0.951,
+        0.146
+      ]
+    },
+    {
+      "id": "lb-liner-brush",
+      "translation": [
+        -0.433035,
+        1.0792456,
+        0.1559644
+      ],
+      "rotation": [
+        -0.07669486,
+        -0.09471027,
+        0.62462953,
+        0.77135323
+      ],
+      "scale": [
+        1.12,
+        1.12,
+        1.12
+      ]
+    },
+    {
+      "id": "lb-liner-brush",
+      "translation": [
+        -0.4630422,
+        1.0683088,
+        0.1170805
+      ],
+      "rotation": [
+        0.38097542,
+        0.43826209,
+        0.53410783,
+        0.61442078
+      ]
+    },
+    {
+      "id": "lb-liner-brush",
+      "translation": [
+        -0.5074013,
+        1.0865734,
+        0.1200767
+      ],
+      "rotation": [
+        0.59679942,
+        0.7369859,
+        0.19968629,
+        0.24659203
+      ],
+      "scale": [
+        1.19,
+        1.19,
+        1.19
+      ]
+    },
+    {
+      "id": "lb-wash-brush",
+      "translation": [
+        -0.4891423,
+        1.06045,
+        0.168218
+      ],
+      "rotation": [
+        0.60766499,
+        0.65164092,
+        -0.30962078,
+        -0.33202763
+      ],
+      "scale": [
+        1.02,
+        1.02,
+        1.02
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "translation": [
+        0.433,
+        0.951,
+        0.136
+      ],
+      "rotation": [
+        0.0,
+        0.190809,
+        0.0,
+        0.98162718
+      ]
+    }
+  ]
+}

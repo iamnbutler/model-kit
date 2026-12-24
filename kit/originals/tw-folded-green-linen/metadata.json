@@ -1,0 +1,29 @@
+{
+  "id": "tw-folded-green-linen",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Folded green linen",
+  "category": "Textiles",
+  "tags": [
+    "folded",
+    "green",
+    "linen",
+    "cottage",
+    "stylized",
+    "cloth",
+    "fabric",
+    "sewing"
+  ],
+  "description": "Folded green linen with a bottom-centre pivot. 33.3 × 5 × 29.8 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 49
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

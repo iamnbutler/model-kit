@@ -1,0 +1,31 @@
+{
+  "id": "vale-rose-basin",
+  "name": "Pink marble washstand",
+  "category": "Furniture",
+  "tags": [
+    "basin",
+    "bathroom",
+    "washstand",
+    "marble",
+    "rose",
+    "sink",
+    "walnut"
+  ],
+  "description": "Inset oval ceramic bowl in a veined slab over turned walnut legs. Back edge faces −Z.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 28
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "placement": {
+    "Counter height": "860 mm",
+    "Tap line": "Z −225 mm"
+  }
+}

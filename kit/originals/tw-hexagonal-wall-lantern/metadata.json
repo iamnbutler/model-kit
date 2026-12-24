@@ -1,0 +1,30 @@
+{
+  "id": "tw-hexagonal-wall-lantern",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Hexagonal wall lantern",
+  "category": "Lighting",
+  "tags": [
+    "hexagonal",
+    "wall",
+    "lantern",
+    "lamp",
+    "sconce",
+    "light",
+    "hanging",
+    "brass",
+    "stylized"
+  ],
+  "description": "A six-sided amber lantern with a projecting bracket.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 40,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

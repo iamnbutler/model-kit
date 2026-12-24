@@ -1,0 +1,146 @@
+{
+  "id": "vale-breakfast-tray",
+  "name": "Roll and toast on a tray",
+  "category": "Food",
+  "tags": [
+    "breakfast",
+    "roll",
+    "butter",
+    "toast",
+    "tray",
+    "mug",
+    "tea"
+  ],
+  "description": "A small tray with a seeded roll, buttered toast, a butter knife and a mug.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 39
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "lb-lacquer-tray"
+    },
+    {
+      "id": "lb-rim-plate",
+      "translation": [
+        -0.121,
+        0.016,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-tin-slice",
+      "matrix": [
+        0.898794049,
+        0.0,
+        0.438371141,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.438371141,
+        0.0,
+        0.898794049,
+        0.0,
+        -0.139,
+        0.025,
+        0.006,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-butter-pat",
+      "matrix": [
+        0.987688341,
+        0.0,
+        0.15643446,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.15643446,
+        0.0,
+        0.987688341,
+        0.0,
+        -0.145225403,
+        0.041,
+        0.00963928,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-butter-pat",
+      "translation": [
+        -0.049,
+        0.026,
+        0.021
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "lb-butter-knife",
+      "translation": [
+        -0.259,
+        0.016,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "translation": [
+        0.19,
+        0.016,
+        -0.078
+      ],
+      "rotation": [
+        0.0,
+        0.13052619,
+        0.0,
+        0.99144486
+      ]
+    },
+    {
+      "id": "lb-inn-plate",
+      "translation": [
+        0.105,
+        0.016,
+        0.072
+      ]
+    },
+    {
+      "id": "vale-poppy-roll",
+      "translation": [
+        0.116,
+        0.023,
+        0.075
+      ],
+      "rotation": [
+        0.0,
+        -0.27563736,
+        0.0,
+        0.9612617
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "tw-oak-waterwheel",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Oak waterwheel",
+  "category": "Equipment",
+  "tags": [
+    "oak",
+    "waterwheel",
+    "mill",
+    "bucket",
+    "race",
+    "spindle",
+    "spoke",
+    "paddles",
+    "water",
+    "river",
+    "turbine",
+    "wheel",
+    "stylized",
+    "animated",
+    "parked",
+    "hub",
+    "paddle",
+    "float",
+    "timber"
+  ],
+  "description": "A sixteen-paddle wheel on an iron-capped hub.",
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Thimblewick workshop made the wheel and its turning animation. Twitter workshop prepared the still version without the animation.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 20
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "At the foot below the wheel",
+    "Pivot": "Waterwheel child at approximately (0, 1.470, −0.0535) m",
+    "Axle": "Parallel to Z",
+    "Diameter": "2.940 m across opposite resting floats"
+  },
+  "notes": "Both versions share the same pivot, rest pose, geometry and finishes. Turn the Waterwheel child when coupling the still version to other gears.",
+  "defaultState": "turning",
+  "states": [
+    {
+      "id": "turning",
+      "name": "Turning",
+      "description": "A sixteen-paddle wheel on an iron-capped hub. Looped turn on its axle."
+    },
+    {
+      "id": "still",
+      "name": "Still",
+      "description": "A weathered oak wheel with sixteen broad floats and an indexed hub. Place it on its axle at rest or supply a common external drive."
+    }
+  ]
+}

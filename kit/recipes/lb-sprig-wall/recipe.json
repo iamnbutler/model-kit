@@ -1,0 +1,127 @@
+{
+  "id": "lb-sprig-wall",
+  "name": "Panelled wall",
+  "category": "Architecture",
+  "tags": [
+    "architecture",
+    "bay",
+    "wall",
+    "dado",
+    "wallpaper",
+    "room",
+    "interior",
+    "gallery",
+    "panels",
+    "wainscot",
+    "plaster",
+    "cornice",
+    "painted",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/displayroom.py#sprig-wall",
+  "description": "Two sections of paper and panelling on the inside of a solid plaster bay, facing +Z. Extend by 2.928 m along X.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 14
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-lime-wall"
+    },
+    {
+      "id": "lb-sprig-lining",
+      "translation": [
+        -0.732,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-sprig-lining",
+      "translation": [
+        0.732,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Two sections of paper and panelling on the inside of a solid plaster bay, facing +Z. Extend by 2.928 m along X.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-lime-wall",
+          "state": "room"
+        },
+        {
+          "id": "lb-sprig-lining",
+          "state": "room",
+          "translation": [
+            -0.732,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-sprig-lining",
+          "state": "room",
+          "translation": [
+            0.732,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-lime-wall",
+          "state": "distant"
+        },
+        {
+          "id": "lb-sprig-lining",
+          "state": "distant",
+          "translation": [
+            -0.732,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-sprig-lining",
+          "state": "distant",
+          "translation": [
+            0.732,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

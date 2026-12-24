@@ -1,0 +1,44 @@
+{
+  "id": "vale-wick-lamp",
+  "name": "Adjustable wick lamp",
+  "category": "Lighting",
+  "tags": [
+    "oil",
+    "lamp",
+    "flame",
+    "wick",
+    "glass",
+    "brass",
+    "light",
+    "bedside"
+  ],
+  "description": "Brass reservoir, control wheel and open glass chimney. Place a point light at the wick.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 17
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "placement": {
+    "Flame centre": "Y 214 mm"
+  },
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "Brass reservoir, control wheel and open glass chimney. Place a point light at the wick."
+    },
+    {
+      "id": "unlit",
+      "name": "Extinguished",
+      "description": "The flame removed, leaving a cold wick."
+    }
+  ]
+}

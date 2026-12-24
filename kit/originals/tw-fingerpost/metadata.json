@@ -1,0 +1,28 @@
+{
+  "id": "tw-fingerpost",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Fingerpost",
+  "category": "Signs & decor",
+  "tags": [
+    "fingerpost",
+    "sign",
+    "post",
+    "directions",
+    "road",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Fingerpost with a bottom-centre pivot. 152.1 × 236.9 × 30.1 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

@@ -1,0 +1,125 @@
+{
+  "id": "lb-lily-drift",
+  "name": "Drift of yellow lilies",
+  "category": "Nature",
+  "tags": [
+    "pond",
+    "yellow",
+    "lily",
+    "flower",
+    "pads",
+    "summer",
+    "water",
+    "floating",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/water.py#lily-drift",
+  "description": "A narrow patch for the slack water at a bend. The three blooms have room to turn independently.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 44
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-lily-raft"
+    },
+    {
+      "id": "lb-yellow-water-lily",
+      "translation": [
+        0.401,
+        0.0,
+        -0.342
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "id": "lb-yellow-water-lily",
+      "translation": [
+        -0.29,
+        0.0,
+        0.385
+      ],
+      "rotation": [
+        0.0,
+        0.64944805,
+        0.0,
+        0.76040597
+      ],
+      "scale": [
+        0.77,
+        0.77,
+        0.77
+      ]
+    },
+    {
+      "id": "lb-yellow-water-lily",
+      "translation": [
+        -0.442,
+        0.0,
+        -0.266
+      ],
+      "rotation": [
+        0.0,
+        0.98768834,
+        0.0,
+        0.15643447
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    {
+      "id": "lb-lily-raft",
+      "translation": [
+        0.946,
+        0.0,
+        0.041
+      ],
+      "rotation": [
+        0.0,
+        -0.57357644,
+        0.0,
+        0.81915204
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    {
+      "id": "lb-lily-raft",
+      "translation": [
+        -1.021,
+        0.0,
+        -0.146
+      ],
+      "rotation": [
+        0.0,
+        0.37460659,
+        0.0,
+        0.92718385
+      ],
+      "scale": [
+        0.84,
+        0.84,
+        0.84
+      ]
+    }
+  ]
+}

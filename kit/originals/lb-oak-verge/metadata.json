@@ -1,0 +1,66 @@
+{
+  "id": "lb-oak-verge",
+  "name": "Steep roof with oak verges",
+  "category": "Architecture",
+  "tags": [
+    "half",
+    "timber",
+    "jetty",
+    "gable",
+    "attic",
+    "loft",
+    "slate",
+    "roof",
+    "pantile",
+    "roofline",
+    "timbered",
+    "street",
+    "house",
+    "terracotta",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dormer.py#gabled",
+  "description": "Set the foot of the gable at Y 6.24 above the jettied floor. Room for a loft light at Y 0.944 on either end. The slate pitch kicks out to shed rain at both eaves.",
+  "preview": {
+    "azimuth": -28,
+    "elevation": 14
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "slate",
+  "states": [
+    {
+      "id": "slate",
+      "name": "Slate",
+      "description": "Set the foot of the gable at Y 6.24 above the jettied floor. Room for a loft light at Y 0.944 on either end. The slate pitch kicks out to shed rain at both eaves.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "clay",
+      "name": "Clay",
+      "description": "Mixed red fired tiles with moss.",
+      "lods": [
+        "clay-far"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant slate",
+      "description": "Painted gable ends and slate."
+    },
+    {
+      "id": "clay-far",
+      "name": "Distant clay",
+      "description": "Painted gable ends and red tiles."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "lb-cut-stem",
+  "name": "Stem for a cut flower",
+  "category": "Nature",
+  "tags": [
+    "pedicel",
+    "leaves",
+    "stalk",
+    "blade",
+    "buttonhole",
+    "bouquet",
+    "sprig",
+    "flower",
+    "cut",
+    "stems",
+    "vase",
+    "plant",
+    "hibiscus",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cutflower.py#branch",
+  "description": "A slender jointed stem with fluted green leaves and a pale cut end. Place a bloom at the origin facing +Y. The lower stem reaches 194 mm below the joint.",
+  "preview": {
+    "azimuth": -37,
+    "elevation": 32
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One draw per stem with vertex pigments. The short stalk bends down and towards −Z.",
+  "defaultState": "long",
+  "states": [
+    {
+      "id": "long",
+      "name": "Two leaves",
+      "description": "A slender jointed stem with fluted green leaves and a pale cut end. Place a bloom at the origin facing +Y. The lower stem reaches 194 mm below the joint.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Two leaves from a distance",
+      "description": "The same bend and leaf tips, with fewer folds."
+    },
+    {
+      "id": "distant",
+      "name": "Simple sprig",
+      "description": "Flat green values and a two-leaf silhouette for a distant vase."
+    },
+    {
+      "id": "crook",
+      "name": "Buttonhole",
+      "description": "A short, gently curved stem with a bevelled cut and a single node.",
+      "lods": [
+        "light",
+        "sweep"
+      ]
+    },
+    {
+      "id": "light",
+      "name": "Light buttonhole",
+      "description": "The short bend in five sections."
+    },
+    {
+      "id": "sweep",
+      "name": "Distant buttonhole",
+      "description": "Two lengths of stem sharing the same end points."
+    }
+  ]
+}

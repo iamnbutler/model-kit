@@ -1,0 +1,48 @@
+{
+  "id": "coast-wine",
+  "kind": "model",
+  "name": "Wine for a gilt glass",
+  "category": "Food",
+  "tags": [
+    "wine",
+    "drink",
+    "white",
+    "gold",
+    "glass",
+    "dinner",
+    "pour",
+    "liquid",
+    "still-life",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "The pale straw surface and meniscus of a small pour. Drop into the matching gilt glass at the same origin.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 24
+  },
+  "placement": {
+    "Bowl": "vale-gilt-wineglass",
+    "Pivot": "At the base of the stem"
+  },
+  "defaultState": "white",
+  "states": [
+    {
+      "id": "white",
+      "name": "White",
+      "description": "The pale straw surface and meniscus of a small pour. Drop into the matching gilt glass at the same origin."
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "description": "A ruby pour in the same glass."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ash-fired-saggar",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 24
+  },
+  "name": "Ash-fired saggar",
+  "category": "Equipment",
+  "tags": [
+    "saggar",
+    "kiln",
+    "furniture",
+    "pottery",
+    "firing",
+    "box",
+    "refractory",
+    "clay",
+    "stoneware",
+    "ash",
+    "ceramic",
+    "open"
+  ],
+  "description": "A thick open box for kiln loads. Dark oxide flashes and speckled fireclay break across the worn lip.",
+  "placement": {
+    "Origin": "Centre of the foot",
+    "Stacking pitch": "152 mm",
+    "Inside floor": "14 mm above the foot, level to radius 113 mm",
+    "Companion": "ash-fired-saggar-lid"
+  },
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "provenance": "Based on the CC0 1.0 Model Kit original lb-saggar:near by Thimblewick workshop. New geometry, surface and any motion changes are original CC0 1.0 work. No external art inputs.",
+  "notes": "Parent lb-saggar:near. Kept the seating annulus, cavity and stacking pitch. Added new warm grey grog, darker flashes, scattered refractory grains, chipped shoulders and varied rim wear."
+}

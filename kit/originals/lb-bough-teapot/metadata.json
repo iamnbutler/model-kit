@@ -1,0 +1,73 @@
+{
+  "id": "lb-bough-teapot",
+  "name": "Flowering bough teapot",
+  "category": "Kitchen",
+  "tags": [
+    "teapot",
+    "tea",
+    "pot",
+    "china",
+    "pearlware",
+    "cobalt",
+    "gold",
+    "branch",
+    "flower",
+    "ceramic",
+    "porcelain",
+    "handle",
+    "open",
+    "spout",
+    "hollow",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/branchpot.py#teapot",
+  "description": "A bird among flowering boughs. Open from the well to the end of the spout. Origin under the foot. Spout towards −X. Set the matching lid 99.2 mm up the axis.",
+  "preview": {
+    "azimuth": -19.0,
+    "elevation": 22.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "An oval outlet drawn from a round belly. The grip joins at the shoulder and base. Dresser and Street include the lid.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A bird among flowering boughs. Open from the well to the end of the spout. Origin under the foot. Spout towards −X. Set the matching lid 99.2 mm up the axis.",
+      "lods": [
+        "room",
+        "small"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A slimmer mesh and a smaller glaze map. The full bore remains open."
+    },
+    {
+      "id": "small",
+      "name": "Small",
+      "description": "Twelve sides, with an open register and a working spout."
+    },
+    {
+      "id": "dresser",
+      "name": "Dresser",
+      "description": "Includes the lid. Closed silhouette with a blue shadow in the tip.",
+      "lods": [
+        "street"
+      ]
+    },
+    {
+      "id": "street",
+      "name": "Street",
+      "description": "Includes the lid. One small colour sheet for a far table."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "lb-bramble-bottle",
+  "name": "Bramble bottle",
+  "category": "Kitchen",
+  "tags": [
+    "ceramics",
+    "porcelain",
+    "blue",
+    "cobalt",
+    "blackberry",
+    "flower",
+    "bramble",
+    "china",
+    "salt",
+    "glaze",
+    "firing",
+    "vessel",
+    "pot",
+    "long",
+    "neck",
+    "pour",
+    "bud",
+    "vase",
+    "slender",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/brambles.py#L148",
+  "description": "A tall narrow bottle for one or two stems. Cobalt garland over a chalk-blue body and a raised collar just beneath the flared lip.",
+  "preview": {
+    "azimuth": 25.0,
+    "elevation": 14.2
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A single shell. Shared salt-glaze transfer with a separate leaf band, a rounded rim and a hollow interior.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A tall narrow bottle for one or two stems. Cobalt garland over a chalk-blue body and a raised collar just beneath the flared lip.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Smaller transfer, reduced profile and full mouth."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Shaped silhouette and a small shared transfer."
+    }
+  ]
+}

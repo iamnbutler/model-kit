@@ -1,0 +1,37 @@
+{
+  "id": "oak-bed-frame",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Oak canopy bed frame",
+  "category": "Furniture",
+  "description": "The bare canopy, pegged knees, inset painted panels and runners for the sliding drawer.",
+  "tags": [
+    "oak",
+    "canopy",
+    "bed",
+    "frame",
+    "berth",
+    "joinery",
+    "alcove",
+    "bunk",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Distressed Painted Planks by Rob Tuytel.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "references": [
+    "https://polyhaven.com/a/oak_veneer_01",
+    "https://polyhaven.com/a/distressed_painted_planks"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

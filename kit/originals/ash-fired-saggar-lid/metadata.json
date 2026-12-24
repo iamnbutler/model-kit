@@ -1,0 +1,40 @@
+{
+  "id": "ash-fired-saggar-lid",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 24
+  },
+  "name": "Ash-fired saggar lid",
+  "category": "Equipment",
+  "tags": [
+    "saggar",
+    "kiln",
+    "furniture",
+    "pottery",
+    "firing",
+    "box",
+    "refractory",
+    "clay",
+    "lid",
+    "cover",
+    "stoneware",
+    "ash"
+  ],
+  "description": "A shallow projecting fireclay lid with a scorched edge and a recessed top centre.",
+  "placement": {
+    "Origin": "Centre of the underside",
+    "Height": "20 mm including the lip",
+    "Recess": "18 mm above the underside",
+    "Seat": "152 mm above the foot of ash-fired-saggar"
+  },
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "provenance": "Based on the CC0 1.0 Model Kit original lb-saggar-cover:near by Thimblewick workshop. New geometry, surface and any motion changes are original CC0 1.0 work. No external art inputs.",
+  "notes": "Parent lb-saggar-cover:near. Kept the original pitch and lower seating face. Cooled the iron-rich clay colour, softened the worn edge and added a separate grog field and oxide flashes."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "wax-seal",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Broken wax seal",
+  "category": "Stationery",
+  "description": "A stamped red seal sitting across two lengths of severed wrapping thread.",
+  "tags": [
+    "broken",
+    "wax",
+    "seal",
+    "letter",
+    "stationery",
+    "parcel",
+    "string",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 53
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

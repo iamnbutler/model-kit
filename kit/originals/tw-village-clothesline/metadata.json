@@ -1,0 +1,30 @@
+{
+  "id": "tw-village-clothesline",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Village clothesline",
+  "category": "Textiles",
+  "tags": [
+    "village",
+    "clothesline",
+    "laundry",
+    "washing",
+    "line",
+    "pegs",
+    "clothing",
+    "drying",
+    "stylized"
+  ],
+  "description": "Six pegged cloths hanging between wooden poles.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 15,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tw-pine-side-table",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pine side table",
+  "category": "Furniture",
+  "tags": [
+    "pine",
+    "side",
+    "table",
+    "kitchen",
+    "wood",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Pine side table with a bottom-centre pivot. 79.7 × 79.5 × 102 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

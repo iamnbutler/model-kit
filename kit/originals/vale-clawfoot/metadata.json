@@ -1,0 +1,45 @@
+{
+  "id": "vale-clawfoot",
+  "name": "Roll-top slipper bath",
+  "category": "Furniture",
+  "tags": [
+    "clawfoot",
+    "bath",
+    "tub",
+    "bathtub",
+    "enamel",
+    "bathroom",
+    "plumbing",
+    "brass"
+  ],
+  "description": "A raised slipper end, four cast claw feet, a ring plug and a pair of brass risers. Fit taps on the right.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "placement": {
+    "Riser centres": "X 948 mm, Y 691 mm, Z ±122 mm",
+    "Rim height": "629–699 mm"
+  },
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "A raised slipper end, four cast claw feet, a ring plug and a pair of brass risers. Fit taps on the right."
+    },
+    {
+      "id": "full",
+      "name": "Drawn bath",
+      "description": "Lightly rippled water inside the same enamel shell."
+    }
+  ]
+}

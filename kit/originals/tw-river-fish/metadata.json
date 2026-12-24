@@ -1,0 +1,28 @@
+{
+  "id": "tw-river-fish",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "River fish",
+  "category": "Waterfront",
+  "tags": [
+    "river",
+    "fish",
+    "fresh",
+    "trout",
+    "catch",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "River fish with a bottom-centre pivot. 45 × 15.6 × 12.2 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 46
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

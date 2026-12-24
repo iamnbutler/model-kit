@@ -1,0 +1,57 @@
+{
+  "id": "lb-feather-pillow",
+  "name": "Embroidered feather pillow",
+  "category": "Textiles",
+  "tags": [
+    "bed",
+    "pillow",
+    "down",
+    "cushion",
+    "ticking",
+    "pillowcase",
+    "linen",
+    "embroidery",
+    "guest",
+    "cottage",
+    "flowers",
+    "bolster",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/downpillow.py#pillow",
+  "description": "A softly filled case with a stitched sprig border at the left seam, pinched corners and a piped edge. Place on a mattress. Turn one of a pair 180 degrees.",
+  "preview": {
+    "azimuth": 26.0,
+    "elevation": 35.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One closed mesh. The top, seam and flat bottom are modelled. A repeating yarn normal uses its own texture coordinates.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A softly filled case with a stitched sprig border at the left seam, pinched corners and a piped edge. Place on a mattress. Turn one of a pair 180 degrees.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Fewer folds and a simpler seam."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Pale fabric with a rolled edge."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "vale-back-row",
+  "name": "Last chair in the row",
+  "category": "Furniture",
+  "tags": [
+    "chair",
+    "wet",
+    "coat",
+    "rain",
+    "cloakroom",
+    "umbrella"
+  ],
+  "description": "A hanging wool coat and folded umbrella on a five-rod chair.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": -31,
+    "elevation": 23
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "lb-bow-chair"
+    },
+    {
+      "id": "vale-rain-coat"
+    },
+    {
+      "id": "vale-crook-umbrella",
+      "translation": [
+        -0.321,
+        0.0,
+        0.016
+      ],
+      "rotation": [
+        0.01271211,
+        -0.18179161,
+        -0.0685884,
+        0.98085975
+      ]
+    }
+  ]
+}

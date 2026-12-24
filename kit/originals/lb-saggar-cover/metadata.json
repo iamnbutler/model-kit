@@ -1,0 +1,56 @@
+{
+  "id": "lb-saggar-cover",
+  "name": "Saggar cover",
+  "category": "Containers",
+  "tags": [
+    "ceramic",
+    "fireclay",
+    "kiln",
+    "workshop",
+    "grog",
+    "pottery",
+    "saggar",
+    "lid",
+    "round",
+    "firing",
+    "cover",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/saggar.py#cover",
+  "description": "A slightly projecting lid, with an oxide-darkened edge. Seat on a saggar at 152 mm.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 31
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Four workshop forms share one coarse fireclay surface. Raised grains, iron flecks and a pale kiln wash.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A slightly projecting lid, with an oxide-darkened edge. Seat on a saggar at 152 mm.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Fewer rings, same bearing surfaces."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Vertex colours for stacks and high shelves."
+    }
+  ]
+}

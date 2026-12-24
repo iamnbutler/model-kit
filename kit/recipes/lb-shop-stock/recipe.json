@@ -1,0 +1,595 @@
+{
+  "id": "lb-shop-stock",
+  "name": "China for sale",
+  "category": "Furniture",
+  "tags": [
+    "stock",
+    "cupboard",
+    "shop",
+    "display",
+    "shelving",
+    "inventory",
+    "mugs",
+    "white",
+    "jugs",
+    "mass",
+    "plates",
+    "dresser",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cupboard.py#shop-stock",
+  "description": "Plain mugs, pitchers and four transfer plates, with two spaces left after a sale. Five unique parts stock the dresser.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 12
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-china-rack"
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "distant",
+      "translation": [
+        -0.545,
+        0.196,
+        0.211
+      ],
+      "rotation": [
+        0.0,
+        -0.05872324,
+        0.0,
+        0.9982743
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "distant",
+      "translation": [
+        -0.367,
+        0.196,
+        0.211
+      ],
+      "rotation": [
+        0.0,
+        -0.04858715,
+        0.0,
+        0.99881895
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "distant",
+      "translation": [
+        -0.189,
+        0.196,
+        0.211
+      ],
+      "rotation": [
+        0.0,
+        0.00048026,
+        0.0,
+        0.99999988
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "distant",
+      "translation": [
+        -0.011,
+        0.196,
+        0.211
+      ],
+      "rotation": [
+        0.0,
+        -0.14503949,
+        0.0,
+        0.98942587
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "distant",
+      "translation": [
+        0.167,
+        0.196,
+        0.211
+      ],
+      "rotation": [
+        0.0,
+        -0.16988166,
+        0.0,
+        0.98546447
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "distant",
+      "translation": [
+        0.345,
+        0.196,
+        0.211
+      ],
+      "rotation": [
+        0.0,
+        -0.0250109,
+        0.0,
+        0.99968718
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "state": "distant",
+      "translation": [
+        0.523,
+        0.196,
+        0.211
+      ],
+      "rotation": [
+        0.0,
+        -0.11903247,
+        0.0,
+        0.99289036
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.545,
+        0.503,
+        0.2321922
+      ],
+      "rotation": [
+        0.0,
+        0.06235535,
+        0.0,
+        0.99805401
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.367,
+        0.503,
+        0.2280334
+      ],
+      "rotation": [
+        0.0,
+        0.09287641,
+        0.0,
+        0.99567764
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.189,
+        0.503,
+        0.2348057
+      ],
+      "rotation": [
+        0.0,
+        -0.17674567,
+        0.0,
+        0.98425656
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.011,
+        0.503,
+        0.2441919
+      ],
+      "rotation": [
+        0.0,
+        -0.01569907,
+        0.0,
+        0.99987676
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        0.167,
+        0.503,
+        0.2257321
+      ],
+      "rotation": [
+        0.0,
+        0.06999534,
+        0.0,
+        0.99754732
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        0.345,
+        0.503,
+        0.2410459
+      ],
+      "rotation": [
+        0.0,
+        0.03826802,
+        0.0,
+        0.99926751
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        0.523,
+        0.503,
+        0.2384656
+      ],
+      "rotation": [
+        0.0,
+        0.11953119,
+        0.0,
+        0.99283045
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.545,
+        0.81,
+        0.2242663
+      ],
+      "rotation": [
+        0.0,
+        0.11367096,
+        0.0,
+        0.99351845
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.367,
+        0.81,
+        0.2381405
+      ],
+      "rotation": [
+        0.0,
+        -0.11876148,
+        0.0,
+        0.99292281
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.189,
+        0.81,
+        0.2374738
+      ],
+      "rotation": [
+        0.0,
+        -0.0915034,
+        0.0,
+        0.99580476
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.011,
+        0.81,
+        0.2383069
+      ],
+      "rotation": [
+        0.0,
+        0.02667543,
+        0.0,
+        0.99964415
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        0.167,
+        0.81,
+        0.2355331
+      ],
+      "rotation": [
+        0.0,
+        -0.16803072,
+        0.0,
+        0.98578176
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        0.345,
+        0.81,
+        0.2326227
+      ],
+      "rotation": [
+        0.0,
+        -0.10300668,
+        0.0,
+        0.99468066
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        0.523,
+        0.81,
+        0.240487
+      ],
+      "rotation": [
+        0.0,
+        0.09980074,
+        0.0,
+        0.99500744
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.545,
+        1.117,
+        0.2410644
+      ],
+      "rotation": [
+        0.0,
+        -0.02942279,
+        0.0,
+        0.99956706
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.367,
+        1.117,
+        0.227744
+      ],
+      "rotation": [
+        0.0,
+        0.02773805,
+        0.0,
+        0.99961523
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        0.167,
+        1.117,
+        0.2298313
+      ],
+      "rotation": [
+        0.0,
+        0.12100279,
+        0.0,
+        0.99265217
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        0.345,
+        1.117,
+        0.227804
+      ],
+      "rotation": [
+        0.0,
+        0.11168413,
+        0.0,
+        0.99374376
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        0.523,
+        1.117,
+        0.2243311
+      ],
+      "rotation": [
+        0.0,
+        0.05102264,
+        0.0,
+        0.9986975
+      ]
+    },
+    {
+      "id": "lb-bridge-plate",
+      "state": "distant",
+      "translation": [
+        -0.456,
+        1.5371851,
+        0.049127
+      ],
+      "rotation": [
+        0.59482279,
+        0.0,
+        0.0,
+        0.80385686
+      ]
+    },
+    {
+      "id": "lb-bridge-plate",
+      "state": "distant",
+      "translation": [
+        -0.152,
+        1.5371851,
+        0.049127
+      ],
+      "rotation": [
+        0.59482279,
+        0.0,
+        0.0,
+        0.80385686
+      ]
+    },
+    {
+      "id": "lb-bridge-plate",
+      "state": "distant",
+      "translation": [
+        0.152,
+        1.5371851,
+        0.049127
+      ],
+      "rotation": [
+        0.59482279,
+        0.0,
+        0.0,
+        0.80385686
+      ]
+    },
+    {
+      "id": "lb-bridge-plate",
+      "state": "distant",
+      "translation": [
+        0.456,
+        1.5371851,
+        0.049127
+      ],
+      "rotation": [
+        0.59482279,
+        0.0,
+        0.0,
+        0.80385686
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.545,
+        1.731,
+        0.2316199
+      ],
+      "rotation": [
+        0.0,
+        -0.01535115,
+        0.0,
+        0.99988216
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.367,
+        1.731,
+        0.2331479
+      ],
+      "rotation": [
+        0.0,
+        -0.10111797,
+        0.0,
+        0.99487444
+      ]
+    },
+    {
+      "id": "lb-honey-jug",
+      "state": "distant",
+      "translation": [
+        -0.189,
+        1.731,
+        0.201
+      ],
+      "rotation": [
+        0.0,
+        -0.38268343,
+        0.0,
+        0.92387953
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        -0.011,
+        1.731,
+        0.2336291
+      ],
+      "rotation": [
+        0.0,
+        0.06265667,
+        0.0,
+        0.99803514
+      ]
+    },
+    {
+      "id": "lb-honey-jug",
+      "state": "distant",
+      "translation": [
+        0.167,
+        1.731,
+        0.201
+      ],
+      "rotation": [
+        0.0,
+        -0.38268343,
+        0.0,
+        0.92387953
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        0.345,
+        1.731,
+        0.2317595
+      ],
+      "rotation": [
+        0.0,
+        -0.08407326,
+        0.0,
+        0.99645958
+      ]
+    },
+    {
+      "id": "lb-plain-mug",
+      "state": "distant",
+      "translation": [
+        0.523,
+        1.731,
+        0.2411916
+      ],
+      "rotation": [
+        0.0,
+        -0.14284302,
+        0.0,
+        0.98974536
+      ]
+    }
+  ]
+}

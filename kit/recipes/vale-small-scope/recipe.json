@@ -1,0 +1,60 @@
+{
+  "id": "vale-small-scope",
+  "name": "Table telescope with finder",
+  "category": "Equipment",
+  "tags": [
+    "telescope",
+    "brass",
+    "sight",
+    "lens",
+    "astronomy",
+    "tripod",
+    "table",
+    "scope"
+  ],
+  "description": "A table-scale version of the tripod telescope with a clamped finder. Set on a level table.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 19
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "placement": {
+    "Optical axis": "−.532, .442, .723"
+  },
+  "parts": [
+    {
+      "id": "tw-tripod-telescope",
+      "scale": [
+        0.27,
+        0.27,
+        0.27
+      ]
+    },
+    {
+      "id": "vale-finder",
+      "translation": [
+        0.012058646138374776,
+        0.5298611650233008,
+        0.02472104642716752
+      ],
+      "rotation": [
+        -0.1648477704219439,
+        0.8066214793922638,
+        0.5020298058313953,
+        0.2648642588701636
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "waterlogged-snag",
+  "kind": "model",
+  "category": "Nature",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "The wet end narrows as it dips under. Rolled bark, growth rings and three short splits give the broad end a finish. The moss follows the wood. Place the two ends on stones or in silt at the waterline.",
+  "name": "Waterlogged snag",
+  "description": "A half-submerged log with a mossy crown, two broken forks and growth rings at the exposed end.",
+  "preview": {
+    "azimuth": -58,
+    "elevation": 23
+  },
+  "tags": [
+    "log",
+    "driftwood",
+    "snag",
+    "pond",
+    "river",
+    "branch",
+    "moss",
+    "wood",
+    "bark"
+  ],
+  "placement": {
+    "Origin": "Midpoint at water level",
+    "Axis": "Long axis follows +X, broad end toward −X",
+    "Foot": "Allow 144 mm below the origin for the wet tip",
+    "Length": "1.173 m along X"
+  }
+}

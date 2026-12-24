@@ -1,0 +1,48 @@
+{
+  "id": "tw-sewing-box",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Sewing box",
+  "category": "Containers",
+  "tags": [
+    "sewing",
+    "box",
+    "cottage",
+    "stylized",
+    "thread",
+    "craft",
+    "hinged",
+    "wood",
+    "brass"
+  ],
+  "description": "Sewing box with a bottom-centre pivot. 53.3 × 24.3 × 37.1 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 32
+  },
+  "license": "CC0-1.0",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Brass clasp fastened. The divider, four spools and three yarn balls are omitted."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Lid raised on its hinge, with three yarn balls and four thread spools in a divided tray."
+    },
+    {
+      "id": "open-empty",
+      "name": "Open empty",
+      "description": "Lid raised with the divider in place. Both compartments are empty."
+    }
+  ],
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

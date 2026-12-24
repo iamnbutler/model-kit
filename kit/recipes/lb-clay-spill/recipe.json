@@ -1,0 +1,148 @@
+{
+  "id": "lb-clay-spill",
+  "name": "Parings under the wheel",
+  "category": "Tools",
+  "tags": [
+    "potter",
+    "clay",
+    "sweep",
+    "trimmings",
+    "curl",
+    "shavings",
+    "workshop",
+    "scatter",
+    "floor",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/floorbrush.py#clay-spill",
+  "description": "Loose ribbons of two clay bodies. Scatter around a wheel or a modelling bench.",
+  "preview": {
+    "azimuth": -18,
+    "elevation": 42
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-buff-curl",
+      "translation": [
+        -0.023,
+        0.0,
+        0.019
+      ],
+      "rotation": [
+        0.0,
+        0.51503807,
+        0.0,
+        0.8571673
+      ],
+      "scale": [
+        0.77,
+        0.77,
+        0.77
+      ]
+    },
+    {
+      "id": "lb-foot-ribbon",
+      "translation": [
+        0.012,
+        0.0,
+        -0.019
+      ],
+      "rotation": [
+        0.0,
+        0.8703557,
+        0.0,
+        0.49242356
+      ],
+      "scale": [
+        0.913,
+        0.913,
+        0.913
+      ]
+    },
+    {
+      "id": "lb-short-trims",
+      "translation": [
+        0.041,
+        0.0,
+        0.014
+      ],
+      "rotation": [
+        0.0,
+        -0.18223553,
+        0.0,
+        0.98325491
+      ],
+      "scale": [
+        0.747,
+        0.747,
+        0.747
+      ]
+    },
+    {
+      "id": "lb-buff-curl",
+      "translation": [
+        0.068,
+        0.0,
+        -0.027
+      ],
+      "rotation": [
+        0.0,
+        0.99862953,
+        0.0,
+        0.05233596
+      ],
+      "scale": [
+        0.681,
+        0.681,
+        0.681
+      ]
+    },
+    {
+      "id": "lb-foot-ribbon",
+      "translation": [
+        -0.077,
+        0.0,
+        0.014
+      ],
+      "rotation": [
+        0.0,
+        0.96363045,
+        0.0,
+        -0.26723838
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "lb-short-trims",
+      "translation": [
+        -0.04,
+        0.0,
+        -0.026
+      ],
+      "rotation": [
+        0.0,
+        0.35836795,
+        0.0,
+        0.93358043
+      ],
+      "scale": [
+        0.877,
+        0.877,
+        0.877
+      ]
+    }
+  ]
+}

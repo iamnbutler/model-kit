@@ -1,0 +1,32 @@
+{
+  "id": "lb-butter-knife",
+  "name": "Bone-handled butter knife",
+  "category": "Kitchen",
+  "tags": [
+    "breakfast",
+    "knife",
+    "table",
+    "butter",
+    "cutlery",
+    "silver",
+    "handle",
+    "spread",
+    "kitchen",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tableware.py#knife",
+  "description": "A broad, blunt silver blade in a riveted handle. The handle points towards +Z.",
+  "preview": {
+    "azimuth": 59,
+    "elevation": 49
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

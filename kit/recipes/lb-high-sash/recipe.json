@@ -1,0 +1,47 @@
+{
+  "id": "lb-high-sash",
+  "name": "Open sash in plaster",
+  "category": "Architecture",
+  "tags": [
+    "window",
+    "wall",
+    "plaster",
+    "green",
+    "cream",
+    "house",
+    "room",
+    "sill",
+    "daylight",
+    "open",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sixlight.py#high-sash",
+  "description": "An upper floor bay open for air. From the room side, the 92 mm sill is 823 mm above the floor.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 13
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-lime-sash"
+    },
+    {
+      "id": "lb-box-sash",
+      "state": "raised",
+      "translation": [
+        0.0,
+        0.762,
+        -0.122
+      ]
+    }
+  ]
+}

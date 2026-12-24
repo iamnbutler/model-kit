@@ -1,0 +1,67 @@
+{
+  "id": "lb-sprig-towel",
+  "name": "Indigo bath sheet",
+  "category": "Textiles",
+  "tags": [
+    "towel",
+    "bath",
+    "blue",
+    "cotton",
+    "flower",
+    "sprig",
+    "fabric",
+    "beach",
+    "pool",
+    "terry",
+    "laundry",
+    "floor",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/bathboard.py#low",
+  "description": "A full-size bath sheet dropped on the floor. Fine stripes run under the double hem. Centre of the flat cut above the floor origin, long edge along Z.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 44
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "dropped",
+  "states": [
+    {
+      "id": "dropped",
+      "name": "On the boards",
+      "description": "A full-size bath sheet dropped on the floor. Fine stripes run under the double hem. Centre of the flat cut above the floor origin, long edge along Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "fresh",
+      "name": "Spread flat",
+      "description": "With the flowered face upward. A 646 by 1430 mm cut."
+    },
+    {
+      "id": "reverse",
+      "name": "On its reverse",
+      "description": "Spread with a deep blue back and a lighter end stripe."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "The fallen towel with a smaller repeat and broader folds."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The pale flower pattern can still be read from the other side of a room."
+    }
+  ]
+}

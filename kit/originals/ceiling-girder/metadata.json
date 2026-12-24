@@ -1,0 +1,28 @@
+{
+  "id": "ceiling-girder",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Banded ceiling girder",
+  "category": "Architecture",
+  "description": "An iron crossbeam with a bronze lower flange.",
+  "tags": [
+    "banded",
+    "ceiling",
+    "girder",
+    "beam",
+    "metal",
+    "steel",
+    "structural",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

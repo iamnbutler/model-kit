@@ -1,0 +1,58 @@
+{
+  "id": "lb-velvet-pincushion",
+  "name": "Tomato pincushion",
+  "category": "Textiles",
+  "tags": [
+    "pins",
+    "mending",
+    "sewing",
+    "velvet",
+    "calyx",
+    "felt",
+    "red",
+    "tomato",
+    "pincushion",
+    "embroidered",
+    "knot",
+    "needlework",
+    "tools",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pompon.py#cushion",
+  "description": "Six gathered puffs in red velvet under a green felt rosette. A flat base for setting it down. Insert pins on the red lobes.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 38
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A gold thread in the trough of each gather and a knot at the centre. One repeating texture and one draw.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "Six gathered puffs in red velvet under a green felt rosette. A flat base for setting it down. Insert pins on the red lobes.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "The felt star and velvet folds without embroidery."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The six lobes and a dimple in the top."
+    }
+  ]
+}

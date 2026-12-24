@@ -1,0 +1,86 @@
+{
+  "id": "lb-planted-lime",
+  "name": "The tree by the kerb",
+  "category": "Nature",
+  "tags": [
+    "tree",
+    "summer",
+    "lime",
+    "linden",
+    "street",
+    "planting",
+    "avenue",
+    "footway",
+    "grate",
+    "nature",
+    "narrow",
+    "road",
+    "sidewalk",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/ironleaves.py#planted-lime",
+  "description": "A pleached lime and an iron grate on the same pavement mark. Face the road along +X. Allow at least three metres between trees along Z.",
+  "preview": {
+    "azimuth": 61.0,
+    "elevation": 8.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "A slim summer canopy above a cast-iron grate. Both components remain independently placeable.",
+  "parts": [
+    {
+      "id": "lb-pleached-lime"
+    },
+    {
+      "id": "lb-lime-grille"
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A pleached lime and an iron grate on the same pavement mark. Face the road along +X. Allow at least three metres between trees along Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-pleached-lime",
+          "state": "room"
+        },
+        {
+          "id": "lb-lime-grille",
+          "state": "room"
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-pleached-lime",
+          "state": "distant"
+        },
+        {
+          "id": "lb-lime-grille",
+          "state": "distant"
+        }
+      ]
+    }
+  ]
+}

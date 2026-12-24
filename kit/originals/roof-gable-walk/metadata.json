@@ -1,0 +1,44 @@
+{
+  "id": "roof-gable-walk",
+  "kind": "model",
+  "name": "Slate roof with a gable walk",
+  "category": "Architecture",
+  "tags": [
+    "slate",
+    "roof",
+    "ridge",
+    "walk",
+    "gable",
+    "lead",
+    "timber",
+    "rafters",
+    "ladder",
+    "loft",
+    "attic",
+    "hatch",
+    "cutaway",
+    "gutter",
+    "joists"
+  ],
+  "description": "A cut section of slate roof with a flat lead walk, hinged access hatch, ladder, pegged oak rafters and half-round gutters. The openings take a round window and a chimney.",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "preview": {
+    "azimuth": -35,
+    "elevation": 30
+  },
+  "source": "Twitter",
+  "placement": {
+    "Origin": "Centre of lead walk at Y = 0 m",
+    "Front": "Gable faces +Z, open attic faces −Z",
+    "Hatch": "Turn Hatch about local −X from 0° to 102°. The hinge passes through (−380, 52, −1118) mm.",
+    "Window": "Set roof-round-light at (0, −655, 1133.5) mm, facing +Z.",
+    "Chimney": "Set roof-twin-stack at (−1281, −620.625835, −698) mm. The high side of the pitch is +X."
+  },
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external artwork or animation.",
+  "notes": "Staggered slates stop at a 466 × 700 mm chimney cut. The seat under the stack rests on an attic joist. A 48 mm oak lining finishes the circular opening. The access leaf, frame and hinge replace the early solid deck at the ladder. The ladder and leaf belong to the cutaway. Its two installation openings are intentional. The light and masonry are separate models. The hatch is closed in the saved file and has no clip."
+}

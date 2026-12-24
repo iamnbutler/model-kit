@@ -1,0 +1,61 @@
+{
+  "id": "coast-pensione",
+  "kind": "model",
+  "name": "Shuttered seaside lodging",
+  "category": "Buildings",
+  "tags": [
+    "hotel",
+    "coastal",
+    "stucco",
+    "summer",
+    "terrace",
+    "pensione",
+    "shutter",
+    "balcony",
+    "lodging",
+    "town",
+    "terracotta",
+    "mediterranean",
+    "house",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Three storeys of lime plaster, timber shutters and a first-floor balcony. Four finished faces for a hillside.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 19
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Cream",
+      "description": "Three storeys of lime plaster, timber shutters and a first-floor balcony. Four finished faces for a hillside.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "description": "Warm coral plaster under the same tiled roof."
+    },
+    {
+      "id": "ochre",
+      "name": "Ochre",
+      "description": "Ochre with green shutters."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

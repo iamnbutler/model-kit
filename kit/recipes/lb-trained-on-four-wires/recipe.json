@@ -1,0 +1,210 @@
+{
+  "id": "lb-trained-on-four-wires",
+  "name": "Trained on four wires",
+  "category": "Garden",
+  "tags": [
+    "pear",
+    "espalier",
+    "garden",
+    "training",
+    "ties",
+    "four",
+    "wires",
+    "fruit",
+    "orchard",
+    "tree",
+    "leafless",
+    "winter",
+    "trained",
+    "wall",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/cordfit.py#trained-on-four-wires",
+  "description": "A winter pear with each arm supported by one russet loop. The back of the planting bed is 208 mm behind the origin at ground level. Face the arms towards +Z.",
+  "preview": {
+    "azimuth": 21.0,
+    "elevation": 13.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "All eight ties use the same small mesh. They pass around the timber of the tree and a wire on each tier.",
+  "parts": [
+    {
+      "id": "lb-brick-raised-bed"
+    },
+    {
+      "id": "lb-orchard-wires",
+      "translation": [
+        0.0,
+        0.216,
+        -0.085
+      ]
+    },
+    {
+      "id": "lb-trained-pear",
+      "translation": [
+        0.0,
+        0.216,
+        0.017
+      ]
+    },
+    {
+      "id": "lb-orchard-tie",
+      "translation": [
+        -0.7850625,
+        0.8259168,
+        -0.0307388
+      ],
+      "rotation": [
+        -0.01292441,
+        0.0,
+        0.0,
+        0.99991648
+      ],
+      "scale": [
+        1.0,
+        0.96482772,
+        1.0912288
+      ]
+    },
+    {
+      "id": "lb-orchard-tie",
+      "translation": [
+        0.7850625,
+        0.8265936,
+        -0.0310421
+      ],
+      "rotation": [
+        -0.03094275,
+        0.0,
+        0.0,
+        0.99952116
+      ],
+      "scale": [
+        1.0,
+        0.98516722,
+        1.09353411
+      ]
+    },
+    {
+      "id": "lb-orchard-tie",
+      "translation": [
+        -0.731875,
+        1.3446828,
+        -0.0381456
+      ],
+      "rotation": [
+        -0.00296998,
+        0.0,
+        0.0,
+        0.99999559
+      ],
+      "scale": [
+        1.0,
+        0.93584752,
+        0.9430965
+      ]
+    },
+    {
+      "id": "lb-orchard-tie",
+      "translation": [
+        0.731875,
+        1.3451957,
+        -0.0337964
+      ],
+      "rotation": [
+        -0.01554551,
+        0.0,
+        0.0,
+        0.99987916
+      ],
+      "scale": [
+        1.0,
+        0.88946978,
+        1.03576338
+      ]
+    },
+    {
+      "id": "lb-orchard-tie",
+      "translation": [
+        -0.66575,
+        1.8670199,
+        -0.0477953
+      ],
+      "rotation": [
+        -0.03552343,
+        0.0,
+        0.0,
+        0.99936884
+      ],
+      "scale": [
+        1.0,
+        0.9031346,
+        0.76084579
+      ]
+    },
+    {
+      "id": "lb-orchard-tie",
+      "translation": [
+        0.703125,
+        1.8632989,
+        -0.043102
+      ],
+      "rotation": [
+        0.01431125,
+        0.0,
+        0.0,
+        0.99989759
+      ],
+      "scale": [
+        1.0,
+        0.96657794,
+        0.84864406
+      ]
+    },
+    {
+      "id": "lb-orchard-tie",
+      "translation": [
+        -0.67725,
+        2.3820556,
+        -0.0447878
+      ],
+      "rotation": [
+        0.02801886,
+        0.0,
+        0.0,
+        0.99960739
+      ],
+      "scale": [
+        1.0,
+        0.91161545,
+        0.8166837
+      ]
+    },
+    {
+      "id": "lb-orchard-tie",
+      "translation": [
+        0.7635,
+        2.3867103,
+        -0.0482446
+      ],
+      "rotation": [
+        -0.04062334,
+        0.0,
+        0.0,
+        0.99917453
+      ],
+      "scale": [
+        1.0,
+        0.81973461,
+        0.75714021
+      ]
+    }
+  ]
+}

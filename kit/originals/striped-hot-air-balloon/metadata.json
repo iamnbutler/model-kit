@@ -1,0 +1,36 @@
+{
+  "id": "striped-hot-air-balloon",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Original miniature studies, Opus 5.5",
+  "createdFor": "Isometric world studies",
+  "creatorModel": "5.5 Opus",
+  "summary": "Original procedural shapes and colours.",
+  "name": "Striped hot air balloon",
+  "category": "Transport",
+  "description": "A miniature balloon with red and cream panels, a deep blue skirt and a suspended wooden basket. Origin under the basket.",
+  "tags": [
+    "striped",
+    "hot",
+    "air",
+    "balloon",
+    "aerostat",
+    "basket",
+    "flight",
+    "flying",
+    "sky",
+    "toy",
+    "miniature",
+    "red",
+    "ivory",
+    "low-poly"
+  ],
+  "source": "Isometric world studies",
+  "provenance": "Isolated the original numeric drawing and solid finishes. One miniature drawing unit is treated as one metre. Kept the painted vertex colours. Closed the small apex gap, extended the four suspension lines into the envelope and left out the tether, flag and billboard glow.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 9
+  },
+  "license": "CC0-1.0"
+}

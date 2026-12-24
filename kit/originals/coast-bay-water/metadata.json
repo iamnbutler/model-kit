@@ -1,0 +1,52 @@
+{
+  "id": "coast-bay-water",
+  "kind": "model",
+  "name": "Sunlit bay water",
+  "category": "Waterfront",
+  "tags": [
+    "water",
+    "ripple",
+    "sea",
+    "wave",
+    "bay",
+    "harbour",
+    "ocean",
+    "tile",
+    "lake",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A twelve metre square of rippling blue water. The four sides meet adjoining tiles at the same height and slope.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 36
+  },
+  "defaultState": "still",
+  "states": [
+    {
+      "id": "still",
+      "name": "Still",
+      "description": "A twelve metre square of rippling blue water. The four sides meet adjoining tiles at the same height and slope.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "swell",
+      "name": "Moving",
+      "description": "A four-second travelling swell. Start adjacent copies together."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

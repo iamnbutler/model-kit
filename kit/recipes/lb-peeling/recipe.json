@@ -1,0 +1,50 @@
+{
+  "id": "lb-peeling",
+  "name": "Apple on a saucer",
+  "category": "Kitchen",
+  "tags": [
+    "apple",
+    "hand",
+    "peel",
+    "spiral",
+    "fruit",
+    "kitchen",
+    "snack",
+    "green",
+    "tea",
+    "porcelain",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pippin.py#peeling",
+  "description": "The long strip slips over the rim of a small saucer and comes to rest on the tabletop.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 29
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-flower-saucer"
+    },
+    {
+      "id": "lb-green-pippin",
+      "state": "started",
+      "translation": [
+        0.0,
+        0.007,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-apple-curl"
+    }
+  ]
+}

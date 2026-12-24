@@ -1,0 +1,28 @@
+{
+  "id": "tw-tin-camping-mug",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Tin camping mug",
+  "category": "Kitchen",
+  "tags": [
+    "tin",
+    "camping",
+    "mug",
+    "cup",
+    "coffee",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Tin camping mug with a bottom-centre pivot. 23.8 × 18.8 × 17.8 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

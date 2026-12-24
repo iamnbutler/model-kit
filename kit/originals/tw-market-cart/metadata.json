@@ -1,0 +1,28 @@
+{
+  "id": "tw-market-cart",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Market cart",
+  "category": "Transport",
+  "tags": [
+    "market",
+    "cart",
+    "handcart",
+    "stall",
+    "wagon",
+    "wood",
+    "stylized"
+  ],
+  "description": "Market cart with a bottom-centre pivot. 374.7 × 91 × 153.6 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 47
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

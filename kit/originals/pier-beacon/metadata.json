@@ -1,0 +1,34 @@
+{
+  "id": "pier-beacon",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Astral workshop",
+  "createdFor": "Astral",
+  "summary": "Original geometry and solid finishes.",
+  "name": "Pier beacon",
+  "category": "Lighting",
+  "description": "A red capped marker light on a thin brass pole. The foot of the pole seats 17.5 mm below the flush red collar.",
+  "tags": [
+    "pier",
+    "beacon",
+    "light",
+    "navigation",
+    "harbour",
+    "lamp",
+    "dock",
+    "waterfront",
+    "pole",
+    "brass",
+    "red",
+    "marker",
+    "bollard"
+  ],
+  "source": "Astral",
+  "provenance": "Selected a single fitting before the scene batches are joined. Shapes and finishes come from the original drawing. Removed all scene placement, lighting and effects.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 15
+  },
+  "license": "CC0-1.0"
+}

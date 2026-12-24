@@ -1,0 +1,64 @@
+{
+  "id": "lb-sunburst-door",
+  "name": "Sunburst bakery door",
+  "category": "Architecture",
+  "tags": [
+    "doorway",
+    "door",
+    "transom",
+    "hinges",
+    "brass",
+    "swinging",
+    "bay",
+    "bakery",
+    "shopfront",
+    "fanlight",
+    "textured",
+    "glass",
+    "street",
+    "animated",
+    "lamp",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/fanlight.py#entrance",
+  "description": "A recessed 1.44 m entrance with etched glass, ribbed fan and an offset hinge on the room side. Two canted windows fit either side. Bottom of the threshold at the wall line.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 9
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "shut",
+  "states": [
+    {
+      "id": "shut",
+      "name": "Closed",
+      "description": "A recessed 1.44 m entrance with etched glass, ribbed fan and an offset hinge on the room side. Two canted windows fit either side. Bottom of the threshold at the wall line.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Door pushed inward, just beyond a right angle."
+    },
+    {
+      "id": "swing",
+      "name": "Someone calling",
+      "description": "A six-second visit through the door."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A warm entrance in a shallow recess."
+    }
+  ]
+}

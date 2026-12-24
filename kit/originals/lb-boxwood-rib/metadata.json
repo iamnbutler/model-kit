@@ -1,0 +1,34 @@
+{
+  "id": "lb-boxwood-rib",
+  "name": "Boxwood rib",
+  "category": "Tools",
+  "tags": [
+    "clay",
+    "wood",
+    "rib",
+    "kidney",
+    "throwing",
+    "pottery",
+    "scraper",
+    "forming",
+    "thumb",
+    "grip",
+    "tool",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/throwing.py#rib",
+  "description": "A bevelled wooden blade with an oval thumb hole and a flat edge. Set flat on its back.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 58
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

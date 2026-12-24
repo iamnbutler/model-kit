@@ -1,0 +1,51 @@
+{
+  "id": "lb-damp-linen",
+  "name": "Clay under damp linen",
+  "category": "Textiles",
+  "tags": [
+    "linen",
+    "cloth",
+    "cover",
+    "kitchen",
+    "baking",
+    "dough",
+    "damp",
+    "clay",
+    "fabric",
+    "towel",
+    "hem",
+    "drape",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/fabric.py#covered",
+  "description": "A loose oatmeal cloth settled over a small mound, with two blue threads along each hem. The underside is open.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 23
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "An offline cloth simulation with gravity, bending and contact. One rigid mesh in a scene.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A loose oatmeal cloth settled over a small mound, with two blue threads along each hem. The underside is open.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter version of the same drape for benches in the background."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "tw-crimson-awning-cottage",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Crimson awning cottage",
+  "category": "Buildings",
+  "tags": [
+    "crimson",
+    "awning",
+    "cottage",
+    "home",
+    "house",
+    "village",
+    "chimney",
+    "tiled",
+    "roof",
+    "red",
+    "orange",
+    "striped",
+    "canopy",
+    "building",
+    "architecture",
+    "exterior",
+    "stylized",
+    "awning-cottages"
+  ],
+  "family": "awning-cottages",
+  "description": "Apricot plaster, a striped red canopy and shuttered windows.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}

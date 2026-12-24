@@ -1,0 +1,58 @@
+{
+  "id": "lb-fireclay-sink",
+  "name": "Rolled fireclay sink",
+  "category": "Kitchen",
+  "tags": [
+    "scullery",
+    "sink",
+    "kitchen",
+    "basin",
+    "ceramic",
+    "belfast",
+    "butler",
+    "drain",
+    "plug",
+    "strainer",
+    "fireclay",
+    "glaze",
+    "wash",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/fireclay.py#sink",
+  "description": "A 934 × 660 mm earthenware basin. Height 310 mm. Centre it on its flat foot with the apron towards +Z and waste towards the wall.",
+  "preview": {
+    "azimuth": 29.0,
+    "elevation": 35.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The rolling lip, sloping well and seven deep strainer holes form one closed volume. The narrowing at the foot clears a cabinet face.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A 934 × 660 mm earthenware basin. Height 310 mm. Centre it on its flat foot with the apron towards +Z and waste towards the wall.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A plain waste and rounded rim."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A faceted but open well."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "loft-wheel-arbor",
+  "kind": "model",
+  "category": "Hardware",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New cut shaft with a twelve-sided oak core. Longitudinal strips mark the rotation. The wheel end extends along positive Z. Plain working length through the fixed bearings. Insert both ends into the matching hubs for a rigged display. Length is fixed and end faces are closed.",
+  "name": "Waterwheel arbor",
+  "description": "A long oak drive shaft with three narrow longitudinal keys. It joins an undershot wheel and a great spur gear through two bearings.",
+  "preview": {
+    "azimuth": 68,
+    "elevation": 17
+  },
+  "tags": [
+    "watermill",
+    "flour",
+    "grain",
+    "mill",
+    "gear",
+    "shaft",
+    "wood",
+    "oak",
+    "arbor",
+    "spindle",
+    "key",
+    "axle",
+    "machinery",
+    "drive"
+  ],
+  "placement": {
+    "Origin": "Centre of the first end",
+    "Axis": "Along positive Z",
+    "Body radius": "145 mm excluding trim",
+    "Length": "5039 mm"
+  }
+}

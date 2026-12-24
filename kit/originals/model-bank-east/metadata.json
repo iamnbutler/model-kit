@@ -1,0 +1,26 @@
+{
+  "id": "model-bank-east",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Rocky bank, right",
+  "category": "Games",
+  "description": "A painted miniature for a harbour diorama.",
+  "tags": [
+    "rocky",
+    "bank",
+    "right",
+    "toy",
+    "shoreline",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 24
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

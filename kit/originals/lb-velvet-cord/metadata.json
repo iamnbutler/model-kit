@@ -1,0 +1,57 @@
+{
+  "id": "lb-velvet-cord",
+  "name": "Claret gallery cord",
+  "category": "Objects",
+  "tags": [
+    "velvet",
+    "cord",
+    "museum",
+    "gallery",
+    "rail",
+    "barrier",
+    "rope",
+    "catenary",
+    "queue",
+    "drape",
+    "brass",
+    "exhibition",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/exhibitline.py#rope",
+  "description": "A hanging length with two swivel ferrules. Pivot halfway between the two mounting faces, each 704 mm out along X. Drops 197 mm on centre.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 19
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "With ferrules",
+      "description": "A hanging length with two swivel ferrules. Pivot halfway between the two mounting faces, each 704 mm out along X. Drops 197 mm on centre.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Ten curved segments and simpler shoulders."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Four-sided lay and short end fittings."
+    }
+  ]
+}

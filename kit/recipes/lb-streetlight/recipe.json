@@ -1,0 +1,46 @@
+{
+  "id": "lb-streetlight",
+  "name": "Street lamp with ladder bar",
+  "category": "Lighting",
+  "tags": [
+    "street",
+    "gas",
+    "lamppost",
+    "lamp",
+    "standing",
+    "night",
+    "lantern",
+    "terrace",
+    "pedestrian",
+    "pavement",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/mantle.py#streetlight",
+  "description": "A four-pane lantern on a fluted post. Use the outer edge of the pavement for the base.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 8
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-ladder-standard"
+    },
+    {
+      "id": "lb-mantle",
+      "translation": [
+        0.0,
+        2.8,
+        0.0
+      ]
+    }
+  ]
+}

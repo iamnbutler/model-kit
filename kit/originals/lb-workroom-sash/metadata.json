@@ -1,0 +1,46 @@
+{
+  "id": "lb-workroom-sash",
+  "name": "Six-over-six sash wall",
+  "category": "Architecture",
+  "tags": [
+    "sash",
+    "interior",
+    "workshop",
+    "window",
+    "wall",
+    "plaster",
+    "brass",
+    "pane",
+    "2m",
+    "timber",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/rooms.py#sash",
+  "description": "Daylight passes through the clear openings. Two sash tracks and a deep sill at 95.1 cm. The interior faces +Z.",
+  "preview": {
+    "azimuth": -27,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "down",
+  "states": [
+    {
+      "id": "down",
+      "name": "Closed",
+      "description": "Daylight passes through the clear openings. Two sash tracks and a deep sill at 95.1 cm. The interior faces +Z."
+    },
+    {
+      "id": "up",
+      "name": "Raised",
+      "description": "The lower frame slides up by 62.5 cm."
+    }
+  ]
+}

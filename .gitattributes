@@ -1,0 +1,5 @@
+*.glb binary
+*.webp binary
+bin/models text eol=lf
+app/controls.js linguist-generated
+app/vendor/three.js linguist-vendored -whitespace

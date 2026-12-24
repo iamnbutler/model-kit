@@ -1,0 +1,660 @@
+{
+  "id": "coast-supper",
+  "kind": "recipe",
+  "name": "Supper for two",
+  "category": "Furniture",
+  "tags": [
+    "table",
+    "dinner",
+    "fish",
+    "flower",
+    "terrace",
+    "chair",
+    "linen",
+    "candle",
+    "meal",
+    "wine",
+    "supper",
+    "restaurant",
+    "dining",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "An outdoor supper of grilled fish with lemon, bread, a bottle of white wine and fresh hibiscus. Everything lifts away from the table.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 29
+  },
+  "placement": {
+    "Table": "1.35 × 0.826 m, long axis along X",
+    "Linen surface": "Y 0.758 m",
+    "Seated": "At the two short ends"
+  },
+  "parts": [
+    {
+      "id": "lb-butterfly-table"
+    },
+    {
+      "id": "lb-tea-cloth",
+      "translation": [
+        0.0,
+        0.756,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-bow-chair",
+      "translation": [
+        -0.919,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "lb-bow-chair",
+      "translation": [
+        0.919,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "lb-rim-plate",
+      "translation": [
+        -0.455,
+        0.758,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        1.133,
+        1.133,
+        1.133
+      ]
+    },
+    {
+      "id": "lb-butter-knife",
+      "translation": [
+        -0.462,
+        0.758,
+        0.163
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "vale-best-fork",
+      "translation": [
+        -0.462,
+        0.758,
+        -0.163
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "coast-kerchief",
+      "translation": [
+        -0.45,
+        0.758,
+        -0.27
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        0.832,
+        0.832,
+        0.832
+      ]
+    },
+    {
+      "id": "lb-inn-plate",
+      "state": "table",
+      "translation": [
+        -0.463,
+        0.758,
+        0.277
+      ],
+      "rotation": [
+        0.0,
+        -0.113203214,
+        0.0,
+        0.993571856
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "vale-poppy-roll",
+      "translation": [
+        -0.463,
+        0.76535,
+        0.277
+      ],
+      "rotation": [
+        0.0,
+        -0.233445364,
+        0.0,
+        0.97236992
+      ],
+      "scale": [
+        0.911,
+        0.911,
+        0.911
+      ]
+    },
+    {
+      "id": "vale-gilt-wineglass",
+      "translation": [
+        -0.247,
+        0.758,
+        0.201
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "coast-wine",
+      "translation": [
+        -0.247,
+        0.758,
+        0.201
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-rim-plate",
+      "translation": [
+        0.455,
+        0.758,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        1.133,
+        1.133,
+        1.133
+      ]
+    },
+    {
+      "id": "lb-butter-knife",
+      "translation": [
+        0.462,
+        0.758,
+        -0.163
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "vale-best-fork",
+      "translation": [
+        0.462,
+        0.758,
+        0.163
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "coast-kerchief",
+      "translation": [
+        0.45,
+        0.758,
+        0.27
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        0.832,
+        0.832,
+        0.832
+      ]
+    },
+    {
+      "id": "lb-inn-plate",
+      "state": "table",
+      "translation": [
+        0.463,
+        0.758,
+        -0.277
+      ],
+      "rotation": [
+        0.0,
+        0.113203214,
+        0.0,
+        0.993571856
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "vale-poppy-roll",
+      "translation": [
+        0.463,
+        0.76535,
+        -0.277
+      ],
+      "rotation": [
+        0.0,
+        0.233445364,
+        0.0,
+        0.97236992
+      ],
+      "scale": [
+        0.911,
+        0.911,
+        0.911
+      ]
+    },
+    {
+      "id": "vale-gilt-wineglass",
+      "translation": [
+        0.247,
+        0.758,
+        -0.201
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "coast-wine",
+      "translation": [
+        0.247,
+        0.758,
+        -0.201
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "vale-oval-platter",
+      "translation": [
+        0.0,
+        0.758,
+        0.002
+      ],
+      "rotation": [
+        0.0,
+        0.669130606,
+        0.0,
+        0.743144825
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "coast-bream",
+      "translation": [
+        0.0,
+        0.772,
+        0.002
+      ],
+      "rotation": [
+        0.0,
+        0.669130606,
+        0.0,
+        0.743144825
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "coast-lemon",
+      "state": "half",
+      "translation": [
+        -0.0522258,
+        0.772,
+        0.077957
+      ],
+      "rotation": [
+        0.0,
+        0.824126189,
+        0.0,
+        0.566406237
+      ],
+      "scale": [
+        0.851,
+        0.851,
+        0.851
+      ]
+    },
+    {
+      "id": "coast-lemon",
+      "state": "half",
+      "translation": [
+        0.061175,
+        0.772,
+        -0.0825688
+      ],
+      "rotation": [
+        0.0,
+        0.507538363,
+        0.0,
+        0.86162916
+      ],
+      "scale": [
+        0.771,
+        0.771,
+        0.771
+      ]
+    },
+    {
+      "id": "coast-thyme",
+      "translation": [
+        0.0267088,
+        0.772,
+        0.0922864
+      ],
+      "rotation": [
+        0.0,
+        0.743144825,
+        0.0,
+        0.669130607
+      ],
+      "scale": [
+        0.892,
+        0.892,
+        0.892
+      ]
+    },
+    {
+      "id": "coast-thyme",
+      "translation": [
+        -0.069315,
+        0.772,
+        -0.0847204
+      ],
+      "rotation": [
+        0.0,
+        0.587785252,
+        0.0,
+        0.809016994
+      ],
+      "scale": [
+        0.801,
+        0.801,
+        0.801
+      ]
+    },
+    {
+      "id": "coast-flask",
+      "translation": [
+        -0.218,
+        0.758,
+        -0.274
+      ],
+      "rotation": [
+        0.0,
+        0.216439614,
+        0.0,
+        0.976296007
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "vale-brass-candle",
+      "translation": [
+        0.205,
+        0.758,
+        -0.284
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-stem-vase",
+      "scale": [
+        0.764,
+        0.764,
+        0.764
+      ],
+      "translation": [
+        0.0,
+        0.758,
+        -0.287
+      ],
+      "rotation": [
+        0.0,
+        -0.121869343,
+        0.0,
+        0.992546152
+      ]
+    },
+    {
+      "id": "coast-florist-spray",
+      "state": "distant",
+      "scale": [
+        0.764,
+        0.764,
+        0.764
+      ],
+      "translation": [
+        0.0,
+        0.758,
+        -0.287
+      ],
+      "rotation": [
+        0.0,
+        -0.121869343,
+        0.0,
+        0.992546152
+      ]
+    },
+    {
+      "id": "lb-red-hibiscus",
+      "state": "distant",
+      "translation": [
+        -0.0435363,
+        1.000952,
+        -0.2734458
+      ],
+      "rotation": [
+        0.296605226,
+        -0.517602994,
+        0.274270716,
+        0.75424668
+      ],
+      "scale": [
+        0.485904,
+        0.485904,
+        0.485904
+      ]
+    },
+    {
+      "id": "lb-red-hibiscus",
+      "state": "distant",
+      "translation": [
+        0.0337464,
+        0.993312,
+        -0.2518149
+      ],
+      "rotation": [
+        0.441568053,
+        0.230439809,
+        -0.106320552,
+        0.860587642
+      ],
+      "scale": [
+        0.529452,
+        0.529452,
+        0.529452
+      ]
+    },
+    {
+      "id": "lb-red-hibiscus",
+      "state": "distant",
+      "translation": [
+        0.009631,
+        1.030748,
+        -0.2940474
+      ],
+      "rotation": [
+        0.24978794,
+        -0.06514066,
+        -0.086296775,
+        0.962245055
+      ],
+      "scale": [
+        0.514172,
+        0.514172,
+        0.514172
+      ]
+    },
+    {
+      "id": "lb-red-hibiscus",
+      "state": "distant",
+      "translation": [
+        -0.010591,
+        0.994076,
+        -0.332947
+      ],
+      "rotation": [
+        -0.078659504,
+        0.855431957,
+        -0.51185917,
+        0.007002813
+      ],
+      "scale": [
+        0.514936,
+        0.514936,
+        0.514936
+      ]
+    }
+  ]
+}

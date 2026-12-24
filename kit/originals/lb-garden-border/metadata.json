@@ -1,0 +1,37 @@
+{
+  "id": "lb-garden-border",
+  "name": "Flowering border seat",
+  "category": "Architecture",
+  "tags": [
+    "garden",
+    "limestone",
+    "geranium",
+    "seat",
+    "wall",
+    "street",
+    "pot",
+    "red",
+    "flowers",
+    "far",
+    "park",
+    "distant",
+    "foliage",
+    "row",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/seatbatch.py#border",
+  "description": "A whole stone seat in one draw. Use along a street when the seat spans less than 220 pixels. The editable Geranium seat has matching marks for close work.",
+  "preview": {
+    "azimuth": 24.0,
+    "elevation": 16.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Both piers, pots and the coping share the same small sheet as the four projections of a flowering geranium. One masked draw. No scene lighting in the model."
+}

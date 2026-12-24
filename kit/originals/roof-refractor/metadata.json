@@ -1,0 +1,41 @@
+{
+  "id": "roof-refractor",
+  "kind": "model",
+  "name": "Standing brass refractor",
+  "category": "Equipment",
+  "tags": [
+    "telescope",
+    "astronomy",
+    "tripod",
+    "refractor",
+    "brass",
+    "optics",
+    "eyepiece",
+    "azimuth",
+    "sky",
+    "lens",
+    "mount",
+    "cherry",
+    "observatory"
+  ],
+  "description": "A brass telescope with a coated blue objective, a rack focus wheel and a swinging saddle on three split cherry legs.",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 16
+  },
+  "source": "Twitter",
+  "placement": {
+    "Origin": "Walk height, below the azimuth bearing",
+    "Sightline": "From the eyepiece up 32° towards +X",
+    "Axis": "Azimuth turns around local +Y at (0, 1284, 0) mm. The barrel crosses the axis at Y = 1510 mm.",
+    "Finder": "The 55.636 mm radius section accepts vale-finder. Its two rings share the drawtube axis."
+  },
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external artwork or animation.",
+  "notes": "The three sliding leg profiles, fittings, brass drawtube, enamel bands, recessed lens and fasteners are new. The paired rings of the unmodified finder register to a 32-sided tube. The bearing and lower hub meet on a horizontal seat. Only the azimuth is articulated. Elevation and the focus wheels are fixed. There is no animation clip. The smaller sight is a separate catalog placement."
+}

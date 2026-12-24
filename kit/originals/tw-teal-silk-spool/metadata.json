@@ -1,0 +1,31 @@
+{
+  "id": "tw-teal-silk-spool",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Teal silk spool",
+  "category": "Textiles",
+  "tags": [
+    "teal",
+    "silk",
+    "spool",
+    "ribbon",
+    "reel",
+    "sewing",
+    "thread",
+    "stylized",
+    "silk-spools"
+  ],
+  "family": "silk-spools",
+  "description": "A short reel of teal silk.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

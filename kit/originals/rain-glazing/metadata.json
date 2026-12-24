@@ -1,0 +1,26 @@
+{
+  "id": "rain-glazing",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Rain on the sash",
+  "category": "Architecture",
+  "description": "Six panes of glazing with a blue rim, individual rain beads and rivulets drawn as translucent triangles.",
+  "tags": [
+    "rain",
+    "sash",
+    "glass",
+    "window",
+    "weather",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 10,
+    "elevation": 12
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

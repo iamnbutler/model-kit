@@ -1,0 +1,71 @@
+{
+  "id": "lb-berry-yew",
+  "name": "Berry yew",
+  "category": "Nature",
+  "tags": [
+    "tree",
+    "fruit",
+    "berry",
+    "evergreen",
+    "yew",
+    "conifer",
+    "winter",
+    "garden",
+    "green",
+    "needle",
+    "branch",
+    "park",
+    "landscape",
+    "treewell",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/winteryew.py#build",
+  "description": "A single upright yew. Mark the base on the planting surface. Allow a 308 mm opening in a tree grate. Young branches stand on end, with small red arils among the shoots.",
+  "preview": {
+    "azimuth": 26.0,
+    "elevation": 12.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A fluted trunk and four patterns of green needles turn into an uneven winter crown. One material per distance.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A single upright yew. Mark the base on the planting surface. Allow a 308 mm opening in a tree grate. Young branches stand on end, with small red arils among the shoots.",
+      "lods": [
+        "yard",
+        "lane",
+        "distant",
+        "horizon"
+      ]
+    },
+    {
+      "id": "yard",
+      "name": "Yard",
+      "description": "Wide sprays on the same boughs."
+    },
+    {
+      "id": "lane",
+      "name": "Lane",
+      "description": "Keep the main shoots and a single central trunk."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Crossed profiles for a crown in the next garden."
+    },
+    {
+      "id": "horizon",
+      "name": "Horizon",
+      "description": "A small tree for a skyline or a large grove."
+    }
+  ]
+}

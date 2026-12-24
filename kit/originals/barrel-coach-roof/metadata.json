@@ -1,0 +1,40 @@
+{
+  "id": "barrel-coach-roof",
+  "kind": "model",
+  "category": "Transport",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Adapted from the CC0 1.0 Model Kit originals by Thimblewick (coast-saloon-car:near, coast-coach-ceiling). All new work is original CC0 1.0. No external art or animation inputs.",
+  "notes": "Parent coast-saloon-car:near. Parent coast-coach-ceiling. Built a new elliptical vault, curved seams, sawn rib, stays and end linings. Reused the single vent and adapted one bay of the panelled ceiling across the roof. Recessed the supporting perimeter so the panel, the five cross trim strips, their narrow fillets and both wider ribs face the interior. The vent and adapted lining are unchanged. A fixed partial roof with asymmetrical open framing. The lining and vent belong to this module. The rack and supports remain separate.",
+  "name": "Open barrel coach roof",
+  "description": "A short barrel roof with a gilded open rib, exposed cross ties, a crown vent and a walnut ceiling panel over the luggage end.",
+  "preview": {
+    "azimuth": -49,
+    "elevation": 27
+  },
+  "tags": [
+    "railway",
+    "carriage",
+    "barrel",
+    "roof",
+    "cutaway",
+    "rib",
+    "vent",
+    "panelled",
+    "ceiling",
+    "copper",
+    "vault",
+    "carline"
+  ],
+  "placement": {
+    "Origin": "End of car at eaves height on the transverse centreline",
+    "Fitting": "Set at (1980, 3490, 0) mm from rail centre",
+    "Span": "Runs across Z with a longer cut on the window side",
+    "Ceiling": "Flat section over the luggage rack"
+  }
+}

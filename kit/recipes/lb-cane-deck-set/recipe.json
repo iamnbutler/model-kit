@@ -1,0 +1,82 @@
+{
+  "id": "lb-cane-deck-set",
+  "name": "Upholstered steamer",
+  "category": "Furniture",
+  "tags": [
+    "steamer",
+    "chair",
+    "curved",
+    "cane",
+    "deck",
+    "recliner",
+    "seat",
+    "veranda",
+    "upholstery",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/squab.py#cane-deck-set",
+  "description": "A low bent cane frame with its matching corded mattress in place. Keep the two floor pivots together.",
+  "preview": {
+    "azimuth": 29.0,
+    "elevation": 18.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-scallop-steamer"
+    },
+    {
+      "id": "lb-channel-squab"
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A low bent cane frame with its matching corded mattress in place. Keep the two floor pivots together.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-scallop-steamer",
+          "state": "room"
+        },
+        {
+          "id": "lb-channel-squab",
+          "state": "room"
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-scallop-steamer",
+          "state": "distant"
+        },
+        {
+          "id": "lb-channel-squab",
+          "state": "distant"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "tw-worn-braided-rug",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Worn braided rug",
+  "category": "Textiles",
+  "tags": [
+    "worn",
+    "braided",
+    "rug",
+    "carpet",
+    "woven",
+    "mat",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Worn braided rug with a bottom-centre pivot. 226.8 × 3.9 × 226.8 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 46
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

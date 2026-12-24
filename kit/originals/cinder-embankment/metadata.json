@@ -1,0 +1,39 @@
+{
+  "id": "cinder-embankment",
+  "kind": "model",
+  "category": "Transport",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New section with a flat track bed. Small dark stones graduate into the shoulder and break the edge of each earth band. Each of the 72 grass tips now joins the folded base with a consistently wound triangle. A cut section with finished ends. The raised shoulders fit this bed width. The grass is stationary.",
+  "name": "Cut cinder embankment",
+  "description": "A chamfered railway embankment with sloping cinder shoulders, sparse grass and six exposed layers of gravel, clay and soil.",
+  "preview": {
+    "azimuth": -31,
+    "elevation": 23
+  },
+  "tags": [
+    "railway",
+    "train",
+    "embankment",
+    "cutaway",
+    "slab",
+    "ballast",
+    "earth",
+    "clay",
+    "cinder",
+    "stone",
+    "verge"
+  ],
+  "placement": {
+    "Origin": "Centre of flat track bed",
+    "Track bed": "4.80 × 3.28 m along X",
+    "Seat": "429 mm below rail height with eight-sleeper-track",
+    "Base": "521 mm below bed"
+  }
+}

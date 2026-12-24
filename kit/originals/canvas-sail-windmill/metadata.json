@@ -1,0 +1,33 @@
+{
+  "id": "canvas-sail-windmill",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Original miniature studies, Opus 5.5",
+  "createdFor": "Isometric world studies",
+  "creatorModel": "5.5 Opus",
+  "summary": "Original procedural shapes and colours.",
+  "name": "Canvas sail windmill",
+  "category": "Buildings",
+  "description": "The sails turn once in eight seconds and dip to 1.27 m. Approach from the side. Below 2 m, allow 2.14 m on either side of the axle at Z = 1.31 to 1.43 m, plus room for the player.",
+  "tags": [
+    "canvas",
+    "sail",
+    "windmill",
+    "tower",
+    "grain",
+    "wind",
+    "farm",
+    "mill",
+    "animated",
+    "rotor",
+    "low-poly"
+  ],
+  "source": "Isometric world studies",
+  "provenance": "Isolated the original numeric drawing and solid finishes. One miniature drawing unit is treated as one metre. Seated the door and foot, skipped three hidden bands and converted the rotating sails to a steady loop at 7.5 rpm. Omitted the surrounding island.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 15
+  },
+  "license": "CC0-1.0"
+}

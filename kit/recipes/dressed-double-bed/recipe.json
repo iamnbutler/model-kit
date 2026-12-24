@@ -1,0 +1,156 @@
+{
+  "id": "dressed-double-bed",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Quilted double bed",
+  "category": "Furniture",
+  "description": "An oak bed with a star quilt, embroidered pillows and a framed landscape.",
+  "tags": [
+    "quilted",
+    "double",
+    "bed",
+    "bedroom",
+    "bedding",
+    "quilt",
+    "cushion"
+  ],
+  "parts": [
+    {
+      "id": "tw-arched-double-bed",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-double-mattress",
+      "translation": [
+        2.0816681711721685e-16,
+        0.3574999892711639,
+        0.061999976634979026
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-star-coverlet",
+      "translation": [
+        0.007547736167907881,
+        0.3120207214355468,
+        0.3656561970710752
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-framed-hills",
+      "translation": [
+        2.220446049250313e-16,
+        1.5950000309944152,
+        -1.167500138282776
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-striped-cushion",
+      "translation": [
+        -0.15894512366503472,
+        0.6308880472183227,
+        -0.30683284997940086
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-floral-pillow",
+      "translation": [
+        0.45642220973968517,
+        0.6471191072463989,
+        -0.7769904136657717
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-cream-pillow",
+      "translation": [
+        0.4584782272577287,
+        0.5833720588684081,
+        -0.5000051259994508
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-floral-pillow",
+      "translation": [
+        -0.45642220973968517,
+        0.6471191072463989,
+        -0.7769904136657717
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-cream-pillow",
+      "translation": [
+        -0.4584782272577287,
+        0.5833720588684081,
+        -0.5000051259994508
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

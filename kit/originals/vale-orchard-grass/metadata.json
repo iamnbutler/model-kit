@@ -1,0 +1,28 @@
+{
+  "id": "vale-orchard-grass",
+  "name": "Golden orchard grass",
+  "category": "Nature",
+  "tags": [
+    "grass",
+    "meadow",
+    "daisies",
+    "flowers",
+    "summer",
+    "garden",
+    "field",
+    "ground"
+  ],
+  "description": "Tufted grass and buttercups on crossed cutout strips. Ground at Y zero.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 17
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

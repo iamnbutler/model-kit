@@ -1,0 +1,111 @@
+{
+  "id": "lb-loaf-and-board",
+  "name": "Bread for the table",
+  "category": "Food",
+  "tags": [
+    "bread",
+    "sandwich",
+    "tin",
+    "half",
+    "loaf",
+    "sliced",
+    "board",
+    "baker",
+    "tray",
+    "breakfast",
+    "crumbs",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tableware.py#loaf-and-board",
+  "description": "A cut loaf on a paddle with two slices and a little spray of crumbs.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 33
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-bread-paddle"
+    },
+    {
+      "id": "lb-tin-loaf",
+      "translation": [
+        -0.137,
+        0.024,
+        -0.04
+      ],
+      "rotation": [
+        0.0,
+        0.64944805,
+        0.0,
+        0.76040597
+      ]
+    },
+    {
+      "id": "lb-tin-slice",
+      "state": "fresh",
+      "translation": [
+        0.064,
+        0.024,
+        -0.003
+      ],
+      "rotation": [
+        0.0,
+        -0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "lb-tin-slice",
+      "state": "fresh",
+      "translation": [
+        0.067,
+        0.04,
+        0.01
+      ],
+      "rotation": [
+        0.0,
+        0.06104854,
+        0.0,
+        0.9981348
+      ]
+    },
+    {
+      "id": "lb-bread-crumbs",
+      "translation": [
+        -0.031,
+        0.024,
+        0.072
+      ],
+      "rotation": [
+        0.0,
+        0.37460659,
+        0.0,
+        0.92718385
+      ]
+    },
+    {
+      "id": "lb-butter-knife",
+      "translation": [
+        -0.106,
+        0.024,
+        0.111
+      ],
+      "rotation": [
+        0.0,
+        0.66262005,
+        0.0,
+        0.74895572
+      ]
+    }
+  ]
+}

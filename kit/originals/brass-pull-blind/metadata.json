@@ -1,0 +1,40 @@
+{
+  "id": "brass-pull-blind",
+  "kind": "model",
+  "category": "Textiles",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Adapted from the CC0 1.0 Model Kit originals by Thimblewick (coast-blind:raised). All new work is original CC0 1.0. No external art or animation inputs.",
+  "notes": "Parent coast-blind:raised. Kept the header and raised pleats, replaced the original pull with an independent two-strand drop and turned tassel, and added brass collars. Corrected the description to identify the gilt brass tassel at the end of the cord. The GLB is unchanged. Fixed raised cloth. The cord and weight are a single rigid pendulum. The socket holds the cord end. No animation clip is embedded.",
+  "name": "Blind with brass pull",
+  "description": "A raised blind with its two short end fittings, a suspended cord, garnet bead and fluted gilt brass weight.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 10
+  },
+  "tags": [
+    "window",
+    "blind",
+    "roller",
+    "pull",
+    "cord",
+    "brass",
+    "tassel",
+    "gilt",
+    "railway",
+    "shade",
+    "pivot",
+    "raised"
+  ],
+  "placement": {
+    "Origin": "Top centre at the wall",
+    "Facing": "Positive Z toward the room",
+    "Pivot": "Blind pull at (1114, −22, 52) mm",
+    "Axis": "Local Z through the top socket"
+  }
+}

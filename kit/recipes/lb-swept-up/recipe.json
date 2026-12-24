@@ -1,0 +1,128 @@
+{
+  "id": "lb-swept-up",
+  "name": "Trimmings in a dustpan",
+  "category": "Tools",
+  "tags": [
+    "potter",
+    "clay",
+    "dustpan",
+    "green",
+    "sweep",
+    "enamel",
+    "shavings",
+    "workshop",
+    "floor",
+    "brush",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/floorbrush.py#swept-up",
+  "description": "Loops and chips of different clays in a shallow metal pan.",
+  "preview": {
+    "azimuth": -37,
+    "elevation": 34
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-broad-pan"
+    },
+    {
+      "id": "lb-foot-ribbon",
+      "translation": [
+        0.039,
+        0.00218,
+        -0.144
+      ],
+      "rotation": [
+        0.0,
+        0.22495105,
+        0.0,
+        0.97437006
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "id": "lb-short-trims",
+      "translation": [
+        0.009,
+        0.00218,
+        -0.114
+      ],
+      "rotation": [
+        0.0,
+        -0.64944805,
+        0.0,
+        0.76040597
+      ],
+      "scale": [
+        0.82,
+        0.82,
+        0.82
+      ]
+    },
+    {
+      "id": "lb-buff-curl",
+      "translation": [
+        -0.051,
+        0.00218,
+        -0.127
+      ],
+      "rotation": [
+        0.0,
+        0.93041757,
+        0.0,
+        0.36650123
+      ]
+    },
+    {
+      "id": "lb-buff-curl",
+      "translation": [
+        0.056,
+        0.00218,
+        -0.094
+      ],
+      "rotation": [
+        0.0,
+        0.27563736,
+        0.0,
+        0.9612617
+      ],
+      "scale": [
+        0.84,
+        0.84,
+        0.84
+      ]
+    },
+    {
+      "id": "lb-foot-ribbon",
+      "translation": [
+        -0.027,
+        0.00218,
+        -0.104
+      ],
+      "rotation": [
+        0.0,
+        -0.60181502,
+        0.0,
+        0.79863551
+      ],
+      "scale": [
+        0.628,
+        0.628,
+        0.628
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tw-wooden-rowing-oar",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Wooden rowing oar",
+  "category": "Waterfront",
+  "tags": [
+    "wooden",
+    "rowing",
+    "oar",
+    "paddle",
+    "skiff",
+    "boat",
+    "stylized"
+  ],
+  "description": "A long wooden oar with an ochre blade.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 41
+  },
+  "license": "CC0-1.0"
+}

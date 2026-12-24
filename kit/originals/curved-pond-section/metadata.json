@@ -1,0 +1,40 @@
+{
+  "id": "curved-pond-section",
+  "kind": "model",
+  "category": "Nature",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "A rolled lip joins an opaque enamel top to a tinted side. Five small groups of bed stones leave the roots visible. The Window material uses glTF alpha blending on the near face. Keep alpha enabled. For a lit section, let light reach the bed through the water surface.",
+  "name": "Curved pond section",
+  "description": "A round cut through a pond with a glazed surface, translucent sides, a rolling bed, sparse stones and a clay underside.",
+  "preview": {
+    "azimuth": 5,
+    "elevation": 16
+  },
+  "tags": [
+    "pond",
+    "section",
+    "pool",
+    "water",
+    "cutaway",
+    "mud",
+    "stones",
+    "clay",
+    "circular",
+    "lake",
+    "wetland"
+  ],
+  "placement": {
+    "Origin": "Centre of the still water at Y = 0",
+    "Diameter": "5 m across the water lip",
+    "Bed": "About 600 mm beneath the water, with a gently varying profile",
+    "Base": "872 mm below water",
+    "Pairing": "Stands alone or shares its origin with mossy-pond-bank"
+  }
+}

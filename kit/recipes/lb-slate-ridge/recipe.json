@@ -1,0 +1,57 @@
+{
+  "id": "lb-slate-ridge",
+  "name": "Slated roof with twin stacks",
+  "category": "Architecture",
+  "tags": [
+    "terrace",
+    "roof",
+    "slate",
+    "assembly",
+    "chimney",
+    "street",
+    "skyline",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/ridge.py#slate-ridge",
+  "description": "Two independent brick stacks line up on a six-metre terrace roof.",
+  "preview": {
+    "azimuth": -39,
+    "elevation": 21
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-ridge-roof"
+    },
+    {
+      "id": "lb-paired-flue",
+      "translation": [
+        -2.58,
+        2.834,
+        -4.24
+      ]
+    },
+    {
+      "id": "lb-paired-flue",
+      "translation": [
+        2.58,
+        2.834,
+        -4.24
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

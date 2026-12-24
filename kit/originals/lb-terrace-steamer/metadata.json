@@ -1,0 +1,36 @@
+{
+  "id": "lb-terrace-steamer",
+  "name": "Distant steamer with a blue towel",
+  "category": "Furniture",
+  "tags": [
+    "chair",
+    "summer",
+    "terrace",
+    "distant",
+    "proxy",
+    "steamer",
+    "cushion",
+    "cane",
+    "wicker",
+    "towel",
+    "static",
+    "seating",
+    "instance",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/strawseat.py#weave",
+  "description": "A low wicker chair with two open arms, a quilted pillow and a sprigged towel. An opaque 230-triangle substitute for the five pieces of the dressed steamer. The print and cane share one small page.",
+  "preview": {
+    "azimuth": 28.0,
+    "elevation": 21.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "For repeating terrace seats. Use below about 90 pixels wide in place of distant lb-flower-deck-set. Same floor mark and +X foot end. One indexed draw with a single 128-pixel atlas."
+}

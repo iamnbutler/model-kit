@@ -1,0 +1,33 @@
+{
+  "id": "lb-counter-bell",
+  "name": "Brass counter bell",
+  "category": "Objects",
+  "tags": [
+    "service",
+    "hotel",
+    "bell",
+    "brass",
+    "reception",
+    "counter",
+    "shop",
+    "ivory",
+    "button",
+    "call",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/slip.py#shopbell",
+  "description": "Turned wood base, brass dome and an ivory button. Place it within reach at a desk or shop counter.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 17
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

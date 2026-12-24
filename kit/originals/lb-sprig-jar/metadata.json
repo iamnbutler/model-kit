@@ -1,0 +1,46 @@
+{
+  "id": "lb-sprig-jar",
+  "name": "Porcelain salve pot",
+  "category": "Containers",
+  "tags": [
+    "jar",
+    "ointment",
+    "cobalt",
+    "box",
+    "trinket",
+    "blooms",
+    "salve",
+    "ceramic",
+    "bird",
+    "lid",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/kiln.py#jar",
+  "description": "Blue flowers around a shallow round jar and a swallow on its fitted lid. The closed shell has no hidden cavity.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 32
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Blue flowers around a shallow round jar and a swallow on its fitted lid. The closed shell has no hidden cavity."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Hollow for a shelf or a dressing table. The lid is removed."
+    }
+  ]
+}

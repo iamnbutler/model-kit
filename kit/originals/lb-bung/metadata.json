@@ -1,0 +1,33 @@
+{
+  "id": "lb-bung",
+  "name": "Wide cork stopper",
+  "category": "Objects",
+  "tags": [
+    "bung",
+    "stopper",
+    "cork",
+    "pigment",
+    "pot",
+    "wide",
+    "jar",
+    "neck",
+    "lid",
+    "paint",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pigment.py#stopper",
+  "description": "A tapered stopper for a small pigment jar. Centre of the narrow end at the pivot. Neck diameter 37 mm.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 28
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

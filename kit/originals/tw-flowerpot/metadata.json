@@ -1,0 +1,27 @@
+{
+  "id": "tw-flowerpot",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Flowerpot",
+  "category": "Garden",
+  "tags": [
+    "flowerpot",
+    "flower",
+    "planter",
+    "pot",
+    "stylized",
+    "market"
+  ],
+  "description": "Flowerpot with a bottom-centre pivot. 103.9 × 98.6 × 100.1 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

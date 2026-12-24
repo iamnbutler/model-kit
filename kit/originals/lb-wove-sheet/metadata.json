@@ -1,0 +1,53 @@
+{
+  "id": "lb-wove-sheet",
+  "name": "Ivory drawing paper",
+  "category": "Stationery",
+  "tags": [
+    "paper",
+    "page",
+    "sheet",
+    "loose",
+    "stationery",
+    "drawing",
+    "sketch",
+    "note",
+    "leaf",
+    "wove",
+    "artist",
+    "tear",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/wove.py#sheet",
+  "description": "Loose ivory leaf, 148 × 210 mm, underside at zero. The short edge at −Z is the top. Thickness 0.19 mm.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 46
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Separate recto, verso and edges. The raised corner uses five samples across a 32 mm bend.",
+  "defaultState": "flat",
+  "states": [
+    {
+      "id": "flat",
+      "name": "Flat",
+      "description": "Loose ivory leaf, 148 × 210 mm, underside at zero. The short edge at −Z is the top. Thickness 0.19 mm."
+    },
+    {
+      "id": "torn",
+      "name": "Torn off",
+      "description": "Irregular top edge with a raised lower corner."
+    },
+    {
+      "id": "deckle",
+      "name": "Deckle edge",
+      "description": "Flat with the same torn top edge for stacking."
+    }
+  ]
+}

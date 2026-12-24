@@ -1,0 +1,27 @@
+{
+  "id": "vale-rose-floor",
+  "name": "Rose mosaic floor",
+  "category": "Materials",
+  "tags": [
+    "tile",
+    "floor",
+    "mosaic",
+    "bath",
+    "marble",
+    "rose",
+    "ivory"
+  ],
+  "description": "A warm pink variation of the fan mosaic. Repeat on a two metre grid.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 15,
+    "elevation": 51
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

@@ -1,0 +1,90 @@
+{
+  "id": "lb-tulip-press",
+  "name": "Tulip wardrobe",
+  "category": "Furniture",
+  "tags": [
+    "wardrobe",
+    "cupboard",
+    "armoire",
+    "press",
+    "linen",
+    "clothes",
+    "hanger",
+    "rod",
+    "bedroom",
+    "flower",
+    "painted",
+    "tulip",
+    "folky",
+    "folk",
+    "art",
+    "shelf",
+    "doors",
+    "hinge",
+    "moving",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tulipcase.py#press",
+  "description": "Two hand-painted doors over turned feet. Closed for dressing a room. The open and moving states have a clothes rail to the left and a set of shelves to the right.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Back at Z zero. Diameter 32 mm rail at Y 1.777 m, Z 0.283 m. Shelves at 187, 516, 834, 1174 and 1513 mm.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Two hand-painted doors over turned feet. Closed for dressing a room. The open and moving states have a clothes rail to the left and a set of shelves to the right.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simplified fittings and moulding."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Omit the interior and use a small copy of the flowers."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Both doors turned out 99 degrees.",
+      "lods": [
+        "room-open"
+      ]
+    },
+    {
+      "id": "room-open",
+      "name": "Room open",
+      "description": "Both bays accessible."
+    },
+    {
+      "id": "turn",
+      "name": "Opening",
+      "description": "Two doors opening on brass hinges.",
+      "lods": [
+        "room-turn"
+      ]
+    },
+    {
+      "id": "room-turn",
+      "name": "Room opening",
+      "description": "Moving doors with lighter hardware."
+    }
+  ]
+}

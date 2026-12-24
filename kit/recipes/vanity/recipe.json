@@ -1,0 +1,182 @@
+{
+  "id": "vanity",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Dressing table",
+  "category": "Furniture",
+  "description": "A dresser with perfume bottles, pressed flowers, a bouquet and three books.",
+  "tags": [
+    "dressing",
+    "table",
+    "dresser",
+    "vanity",
+    "perfume"
+  ],
+  "parts": [
+    {
+      "id": "tw-four-drawer-chest",
+      "translation": [
+        -1.1324882136232173e-08,
+        -0.004999999888241291,
+        0.037371749877929794
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-porcelain-bouquet",
+      "translation": [
+        -0.5771268942952152,
+        0.9573400020599365,
+        -0.018560414314269802
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-rust-book",
+      "translation": [
+        0.5153993195939497,
+        0.9555000066757202,
+        0.023980084833681636
+      ],
+      "rotation": [
+        0,
+        0.049979169270678414,
+        0,
+        0.9987502603949662
+      ]
+    },
+    {
+      "id": "tw-blue-book",
+      "translation": [
+        0.5298400480272647,
+        1.0115000009536743,
+        0.006996861566422097
+      ],
+      "rotation": [
+        0,
+        -0.01999866669333311,
+        0,
+        0.9998000066665779
+      ]
+    },
+    {
+      "id": "tw-sage-book",
+      "translation": [
+        0.5012838841822778,
+        1.0644999742507935,
+        0.018935416231227076
+      ],
+      "rotation": [
+        0,
+        -0.08987854919801092,
+        0,
+        0.9959527330119942
+      ]
+    },
+    {
+      "id": "tw-oval-vanity-tray",
+      "translation": [
+        0.012000024303268082,
+        0.953000009059906,
+        0.03499985214146939
+      ],
+      "rotation": [
+        0,
+        -0.07991469396917261,
+        0,
+        0.9968017063026193
+      ]
+    },
+    {
+      "id": "tw-round-scent-bottle",
+      "translation": [
+        -0.0990446467982855,
+        0.9850000143051147,
+        -0.011282616498804882
+      ],
+      "rotation": [
+        0,
+        -0.07991469396917261,
+        0,
+        0.9968017063026193
+      ]
+    },
+    {
+      "id": "tw-small-scent-bottle",
+      "translation": [
+        0.025324554942826483,
+        0.9850000143051147,
+        0.008788138961859811
+      ],
+      "rotation": [
+        0,
+        -0.07991469396917261,
+        0,
+        0.9968017063026193
+      ]
+    },
+    {
+      "id": "tw-wooden-comb",
+      "translation": [
+        0.05220058360849779,
+        0.9990000128746033,
+        0.09973145555963114
+      ],
+      "rotation": [
+        0,
+        -0.07991469396917261,
+        0,
+        0.9968017063026193
+      ]
+    },
+    {
+      "id": "tw-pressed-red-flowers",
+      "translation": [
+        0.34699997663497956,
+        1.4190000295639038,
+        -0.31307757377624507
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-pressed-blue-flowers",
+      "translation": [
+        -0.34700001418590515,
+        1.4190000295639038,
+        -0.31307757377624496
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

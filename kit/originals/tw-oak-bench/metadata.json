@@ -1,0 +1,30 @@
+{
+  "id": "tw-oak-bench",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Oak bench",
+  "category": "Furniture",
+  "description": "Three rounded planks on a timber apron and four splayed legs. The seat is 37.8 cm high.",
+  "tags": [
+    "oak",
+    "bench",
+    "wood",
+    "wooden",
+    "slat",
+    "stool",
+    "seat",
+    "low",
+    "stylized"
+  ],
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Original procedural geometry and finishes. Bottom-centre pivot.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

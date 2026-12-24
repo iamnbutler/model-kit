@@ -1,0 +1,66 @@
+{
+  "id": "coast-luggage",
+  "kind": "recipe",
+  "name": "Two cases at the station",
+  "category": "Transport",
+  "tags": [
+    "train",
+    "suitcase",
+    "leather",
+    "baggage",
+    "travel",
+    "overnight",
+    "luggage",
+    "platform",
+    "station",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A standing leather travelling case with the smaller brass-cornered one beside it.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 18
+  },
+  "parts": [
+    {
+      "id": "tw-leather-travelling-case",
+      "translation": [
+        -0.194,
+        0.20376,
+        -0.06
+      ],
+      "rotation": [
+        0.104517037,
+        0.699339824,
+        0.699339824,
+        -0.104517037
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "coast-valise",
+      "translation": [
+        0.18,
+        0.0,
+        0.19
+      ],
+      "rotation": [
+        0.0,
+        -0.147809411,
+        0.0,
+        0.989015863
+      ]
+    }
+  ]
+}

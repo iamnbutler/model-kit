@@ -1,0 +1,33 @@
+{
+  "id": "tw-rose-bow-hat",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Rose bow hat",
+  "category": "Textiles",
+  "tags": [
+    "rose",
+    "bow",
+    "hat",
+    "ribbon",
+    "plume",
+    "wide",
+    "brim",
+    "pink",
+    "millinery",
+    "stylized",
+    "bow-hats"
+  ],
+  "family": "bow-hats",
+  "description": "A rose-coloured hat with a pale bow on its ribbon.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lb-morning-cup",
+  "name": "Tea on a saucer",
+  "category": "Kitchen",
+  "tags": [
+    "cup",
+    "teacup",
+    "tea",
+    "saucer",
+    "bird",
+    "breakfast",
+    "porcelain",
+    "cobalt",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/kiln.py#morning-cup",
+  "description": "A single hot cup. Lift it to reveal the painted bird.",
+  "preview": {
+    "azimuth": 11,
+    "elevation": 28
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-flower-saucer"
+    },
+    {
+      "id": "lb-swallow-cup",
+      "state": "tea",
+      "translation": [
+        0.0,
+        0.007,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ]
+    }
+  ]
+}

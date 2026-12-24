@@ -1,0 +1,55 @@
+{
+  "id": "lb-display-plate",
+  "name": "Polished display plate",
+  "category": "Architecture",
+  "tags": [
+    "clear",
+    "glass",
+    "display",
+    "shop",
+    "window",
+    "panel",
+    "frosted",
+    "polished",
+    "silicate",
+    "hatch",
+    "transmission",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/displayhatch.py#plate",
+  "description": "A polished sheet with a green edge, two bands of foil and a tiny sunburst in each corner. Bottom centre at zero. The two parallel faces transmit and reflect the surrounding scene.",
+  "preview": {
+    "azimuth": 41,
+    "elevation": 17
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "719.72 by 1171.79 by 7.6 mm. Appearance depends on renderer support for transmission and reflected rays.",
+  "defaultState": "polished",
+  "states": [
+    {
+      "id": "polished",
+      "name": "Polished",
+      "description": "A polished sheet with a green edge, two bands of foil and a tiny sunburst in each corner. Bottom centre at zero. The two parallel faces transmit and reflect the surrounding scene.",
+      "lods": [
+        "thin"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Ground",
+      "description": "Diffuses the light for a privacy screen."
+    },
+    {
+      "id": "thin",
+      "name": "Single sheet",
+      "description": "Two triangles of glass with a plain border for long elevations."
+    }
+  ]
+}

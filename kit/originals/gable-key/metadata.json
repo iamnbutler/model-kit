@@ -1,0 +1,28 @@
+{
+  "id": "gable-key",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Gabled key",
+  "category": "Hardware",
+  "description": "The drawn key with a windowed bow, green roof, turned collars and stepped brass bit.",
+  "tags": [
+    "gabled",
+    "key",
+    "lock",
+    "house",
+    "brass",
+    "enamel",
+    "miniature",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": -18,
+    "elevation": 54
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

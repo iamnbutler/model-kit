@@ -1,0 +1,117 @@
+{
+  "id": "lb-bell-counter",
+  "name": "Pottery sales counter",
+  "category": "Furniture",
+  "tags": [
+    "shop",
+    "pottery",
+    "store",
+    "counter",
+    "ceramic",
+    "display",
+    "bell",
+    "shopkeeper",
+    "retail",
+    "merchant",
+    "sales",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/studio.py#bell-counter",
+  "description": "A brass bell, a pair of blue bells and glazed wares for sale. The pitcher faces the customer.",
+  "preview": {
+    "azimuth": -30,
+    "elevation": 17
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-panel-counter"
+    },
+    {
+      "id": "lb-counter-bell",
+      "translation": [
+        0.671,
+        0.9645,
+        0.091
+      ]
+    },
+    {
+      "id": "lb-honey-jug",
+      "translation": [
+        -0.296,
+        0.9645,
+        -0.106
+      ],
+      "rotation": [
+        0.0,
+        0.25038,
+        0.0,
+        0.96814764
+      ]
+    },
+    {
+      "id": "lb-blue-handbell",
+      "translation": [
+        -0.644,
+        0.9645,
+        0.086
+      ],
+      "rotation": [
+        0.0,
+        -0.16504761,
+        0.0,
+        0.9862856
+      ]
+    },
+    {
+      "id": "lb-blue-handbell",
+      "translation": [
+        -0.462,
+        0.9645,
+        0.117
+      ],
+      "rotation": [
+        0.0,
+        0.06975647,
+        0.0,
+        0.99756405
+      ]
+    },
+    {
+      "id": "lb-moss-milk-jug",
+      "translation": [
+        -0.105,
+        0.9645,
+        0.061
+      ],
+      "rotation": [
+        0.0,
+        -0.32556815,
+        0.0,
+        0.94551858
+      ]
+    },
+    {
+      "id": "lb-stem-vase",
+      "translation": [
+        -0.646,
+        0.9645,
+        -0.156
+      ],
+      "rotation": [
+        0.0,
+        0.06975647,
+        0.0,
+        0.99756405
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "tw-blue-water-jug",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Blue water jug",
+  "category": "Kitchen",
+  "tags": [
+    "blue",
+    "water",
+    "jug",
+    "pitcher",
+    "crack",
+    "ceramic",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Blue water jug with a bottom-centre pivot. 43 × 45.2 × 35.6 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

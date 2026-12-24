@@ -1,0 +1,81 @@
+{
+  "id": "lb-scroll-cup",
+  "name": "Gilt scroll cup",
+  "category": "Kitchen",
+  "tags": [
+    "tea",
+    "coffee",
+    "bone",
+    "china",
+    "porcelain",
+    "gilding",
+    "gold",
+    "scroll",
+    "handle",
+    "fancy",
+    "teacup",
+    "pottery",
+    "blank",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/scrollware.py#cup",
+  "description": "Flared lip and a double scroll drawn out into a thumb rest. A line of gold follows the grip on both sides. Origin on the centre of the foot.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 21
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One draw. Interior, exterior and grip share a metallic trim sheet. The foot fits the gilt footed saucer.",
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "Flared lip and a double scroll drawn out into a thumb rest. A line of gold follows the grip on both sides. Origin on the centre of the foot.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "tea",
+      "name": "With tea",
+      "description": "Amber tea, a shallow meniscus and 12 mm of headroom.",
+      "lods": [
+        "table-tea"
+      ]
+    },
+    {
+      "id": "bisque",
+      "name": "Biscuit fired",
+      "description": "Matte unpainted body for a pottery bench."
+    },
+    {
+      "id": "turned",
+      "name": "Before fitting the handle",
+      "description": "Unglazed and waiting for a handle."
+    },
+    {
+      "id": "table",
+      "name": "At table",
+      "description": "Reduced section count with the full scroll outline."
+    },
+    {
+      "id": "table-tea",
+      "name": "Tea at table",
+      "description": "Reduced bowl filled to the same level as the close view."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A single grip and a twelve-sided bowl for a dresser or shop window."
+    }
+  ]
+}

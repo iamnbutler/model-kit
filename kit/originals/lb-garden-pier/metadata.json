@@ -1,0 +1,59 @@
+{
+  "id": "lb-garden-pier",
+  "name": "Capped garden pier",
+  "category": "Architecture",
+  "tags": [
+    "garden",
+    "limestone",
+    "stone",
+    "masonry",
+    "outdoor",
+    "lichen",
+    "pillar",
+    "end",
+    "corner",
+    "square",
+    "plant",
+    "pedestal",
+    "post",
+    "gate",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/gardenstone.py#pier",
+  "description": "A square end pier with a warm stone cap. The 452 mm shaft meets the garden seat on any face. Place a pot or lamp at 844 mm. Pivot in the centre of the footprint.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Both faces and the coping share one trim sheet. Two different bonds with lime joints, tool marks and a little lichen. One opaque draw.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A square end pier with a warm stone cap. The 452 mm shaft meets the garden seat on any face. Place a pot or lamp at 844 mm. Pivot in the centre of the footprint.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Across a courtyard",
+      "description": "Reduced profile and a 256 pixel colour map."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A 128 pixel map on the essential silhouette."
+    }
+  ]
+}

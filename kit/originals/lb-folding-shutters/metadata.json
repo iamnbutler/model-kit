@@ -1,0 +1,90 @@
+{
+  "id": "lb-folding-shutters",
+  "name": "Folding outside shutters",
+  "category": "Architecture",
+  "tags": [
+    "shutter",
+    "folding",
+    "louvre",
+    "venetian",
+    "blinds",
+    "slats",
+    "articulated",
+    "animated",
+    "window",
+    "casement",
+    "shade",
+    "house",
+    "town",
+    "leaf",
+    "panel",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/louvre.py#leaves",
+  "description": "Pairs of louvred leaves for the sash with a geranium. Snap to its exact position. The second leaf travels parallel to the glass, folding to a 30 cm stack on each side.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Folded back",
+      "description": "Pairs of louvred leaves for the sash with a geranium. Snap to its exact position. The second leaf travels parallel to the glass, folding to a 30 cm stack on each side.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue paint",
+      "description": "Folded back, with a cool slate finish.",
+      "lods": [
+        "distant-blue"
+      ]
+    },
+    {
+      "id": "ajar",
+      "name": "Partly open",
+      "description": "Leaves resting at 118 degrees."
+    },
+    {
+      "id": "closed",
+      "name": "Shut",
+      "description": "Louvres catch a little light between the boards.",
+      "lods": [
+        "closed-far"
+      ]
+    },
+    {
+      "id": "fold",
+      "name": "Unfold and close",
+      "description": "Each pair opens in turn during a six-second cycle."
+    },
+    {
+      "id": "distant",
+      "name": "Distant open",
+      "description": "Two narrow folded leaves on cards."
+    },
+    {
+      "id": "distant-blue",
+      "name": "Distant blue",
+      "description": "Folded leaves with blue paint."
+    },
+    {
+      "id": "closed-far",
+      "name": "Distant closed",
+      "description": "A single painted screen."
+    }
+  ]
+}

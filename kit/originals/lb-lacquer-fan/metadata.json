@@ -1,0 +1,75 @@
+{
+  "id": "lb-lacquer-fan",
+  "name": "Gilt leaf fan",
+  "category": "Objects",
+  "tags": [
+    "silk",
+    "folding",
+    "fan",
+    "summer",
+    "lacquer",
+    "hand",
+    "reed",
+    "pin",
+    "leaves",
+    "brass",
+    "hinge",
+    "animated",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/fanlevels.py#L94",
+  "description": "Paired folds of russet silk and a darker reverse. Fifteen tapered reeds behind two inlaid guards. Attach at the pin with the cloth along +Y, painted face toward +Z.",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 21
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Spread",
+      "description": "Paired folds of russet silk and a darker reverse. Fifteen tapered reeds behind two inlaid guards. Attach at the pin with the cloth along +Y, painted face toward +Z.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "closed",
+      "name": "Folded",
+      "description": "The silk concertinas between the two lacquered guards.",
+      "lods": [
+        "packed"
+      ]
+    },
+    {
+      "id": "action",
+      "name": "Fold and open",
+      "description": "A slip stop above the pin leads the paired folds. The mesh closes and returns to the open position over one loop."
+    },
+    {
+      "id": "table",
+      "name": "On a table",
+      "description": "Open with a simpler frame and a smaller weave map."
+    },
+    {
+      "id": "distant",
+      "name": "Across the room",
+      "description": "A thin open fan with the contrasting finish on the reverse."
+    },
+    {
+      "id": "packed",
+      "name": "In a pocket",
+      "description": "Closed with a single wedge in place of the packed reeds and silk."
+    }
+  ]
+}

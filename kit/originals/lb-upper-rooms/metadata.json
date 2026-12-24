@@ -1,0 +1,67 @@
+{
+  "id": "lb-upper-rooms",
+  "name": "The rooms with the iron rail",
+  "category": "Buildings",
+  "tags": [
+    "house",
+    "upper",
+    "lodging",
+    "balcony",
+    "terracotta",
+    "red",
+    "iron",
+    "gable",
+    "street",
+    "exterior",
+    "lowpoly",
+    "village",
+    "distant",
+    "shutter",
+    "painted",
+    "plaster",
+    "mediterranean",
+    "hill",
+    "town",
+    "day",
+    "roof",
+    "pantile",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/hillrooms.py#upstairs",
+  "description": "A double bay in old rose stucco. A Juliet rail crosses the tall upper window. Exterior only. Set the origin on the pavement beneath the centre. The closed street door faces +Z. Wall footprint 4.88 × 3.66 m. Allow space for eaves on all sides.",
+  "preview": {
+    "azimuth": -27,
+    "elevation": 18
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "An opaque single-draw exterior with a common wall and roof atlas. The close state adds recessed lights, projecting sills and hollow chimney pots.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A double bay in old rose stucco. A Juliet rail crosses the tall upper window. Exterior only. Set the origin on the pavement beneath the centre. The closed street door faces +Z. Wall footprint 4.88 × 3.66 m. Allow space for eaves on all sides.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Across the street",
+      "description": "Simpler masonry and windows. Matching 256 px paint sheet."
+    },
+    {
+      "id": "distant",
+      "name": "Over the roofs",
+      "description": "Retains the roof profile and the chimney. The complete surface uses one 128 px sheet."
+    }
+  ]
+}

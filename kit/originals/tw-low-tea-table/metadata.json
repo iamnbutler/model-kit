@@ -1,0 +1,28 @@
+{
+  "id": "tw-low-tea-table",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Low tea table",
+  "category": "Furniture",
+  "tags": [
+    "low",
+    "tea",
+    "table",
+    "coffee",
+    "timber",
+    "wood",
+    "stylized"
+  ],
+  "description": "A low timber table with a planked top and brass details.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

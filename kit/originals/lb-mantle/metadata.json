@@ -1,0 +1,64 @@
+{
+  "id": "lb-mantle",
+  "name": "Four-pane gas lantern",
+  "category": "Lighting",
+  "tags": [
+    "lamp",
+    "lantern",
+    "street",
+    "gas",
+    "mantle",
+    "glass",
+    "gold",
+    "cast",
+    "finial",
+    "night",
+    "emissive",
+    "pier",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/mantle.py#head",
+  "description": "Tapered panes around an incandescent mantle. Set the light source just outside the glass, 34 cm above the heel. No light object is included.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 9
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "Tapered panes around an incandescent mantle. Set the light source just outside the glass, 34 cm above the heel. No light object is included.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "out",
+      "name": "Out",
+      "description": "A cold mantle behind blue glass.",
+      "lods": [
+        "distant-out"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant light",
+      "description": "Only the tapered casing, glass and lip remain."
+    },
+    {
+      "id": "distant-out",
+      "name": "Distant unlit",
+      "description": "Blue panes and a simple casing."
+    }
+  ]
+}

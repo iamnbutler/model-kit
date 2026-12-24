@@ -1,0 +1,59 @@
+{
+  "id": "lb-correspondence-knife",
+  "name": "Marbled paper knife",
+  "category": "Stationery",
+  "tags": [
+    "desk",
+    "paper",
+    "letter",
+    "mail",
+    "post",
+    "office",
+    "envelope",
+    "cutter",
+    "opener",
+    "steel",
+    "brass",
+    "marble",
+    "pen",
+    "tool",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/letterknife.py#build",
+  "description": "A dull letter opener with a narrow bevel on each side. The handle lies against negative X. The origin rests on the writing surface.",
+  "preview": {
+    "azimuth": 21.0,
+    "elevation": 33.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A low spine runs along the paper knife toward the swept point.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A dull letter opener with a narrow bevel on each side. The handle lies against negative X. The origin rests on the writing surface.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A smaller chart and simpler setting."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Vertex colour for the other side of the room."
+    }
+  ]
+}

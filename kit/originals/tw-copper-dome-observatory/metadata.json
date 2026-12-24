@@ -1,0 +1,53 @@
+{
+  "id": "tw-copper-dome-observatory",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Copper dome observatory",
+  "category": "Buildings",
+  "tags": [
+    "copper",
+    "dome",
+    "observatory",
+    "astronomy",
+    "telescope",
+    "clock",
+    "tower",
+    "planetarium",
+    "stars",
+    "landmark",
+    "building",
+    "architecture",
+    "exterior",
+    "village",
+    "stylized",
+    "animated"
+  ],
+  "description": "An octagonal observatory with a brass telescope, copper dome and revolving orrery.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Looped mechanical movement.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": -14,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "An octagonal observatory with a brass telescope, copper dome and revolving orrery.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Faceted copper dome, telescope and revolving orrery. Flat stonework and roof seams."
+    }
+  ]
+}

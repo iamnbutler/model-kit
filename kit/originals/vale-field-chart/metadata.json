@@ -1,0 +1,42 @@
+{
+  "id": "vale-field-chart",
+  "name": "Meteor plotting sheet",
+  "category": "Stationery",
+  "tags": [
+    "chart",
+    "sky",
+    "map",
+    "paper",
+    "stars",
+    "grid",
+    "meteor",
+    "plotting",
+    "pencil"
+  ],
+  "description": "An unmarked graticule on lightly curled stock. Large enough for a desk. Decorative sky and unlabelled colour key.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 63
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "grid",
+  "states": [
+    {
+      "id": "grid",
+      "name": "Grid",
+      "description": "An unmarked graticule on lightly curled stock. Large enough for a desk. Decorative sky and unlabelled colour key."
+    },
+    {
+      "id": "charted",
+      "name": "Plotted",
+      "description": "Forty-one separate pencil paths. Each trail has a small crossbar at the end."
+    }
+  ]
+}

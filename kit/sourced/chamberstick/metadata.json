@@ -1,0 +1,32 @@
+{
+  "id": "chamberstick",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Brass chamberstick",
+  "category": "Lighting",
+  "description": "A shallow spun dish with a finger loop and candle socket.",
+  "tags": [
+    "brass",
+    "chamberstick",
+    "candle",
+    "holder",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Lantern 01 by Rajil Jose Macatangay.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "references": [
+    "https://polyhaven.com/a/Lantern_01"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

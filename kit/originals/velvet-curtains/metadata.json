@@ -1,0 +1,29 @@
+{
+  "id": "velvet-curtains",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Velvet curtains",
+  "category": "Textiles",
+  "description": "Two unevenly drawn curtains hang from a recessed track. The leading edges turn into the bay.",
+  "tags": [
+    "velvet",
+    "curtains",
+    "drapes",
+    "parcel",
+    "curtain",
+    "fabric",
+    "drapery",
+    "interior",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 15,
+    "elevation": 9
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

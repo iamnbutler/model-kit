@@ -1,0 +1,57 @@
+{
+  "id": "lb-finial-post",
+  "name": "Brass gallery post",
+  "category": "Furniture",
+  "tags": [
+    "gallery",
+    "museum",
+    "display",
+    "stanchion",
+    "barrier",
+    "exhibition",
+    "brass",
+    "standard",
+    "queue",
+    "reception",
+    "hall",
+    "velvet",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/exhibitline.py#post",
+  "description": "Weighted foot and turned ball. Centre of base at grade. Mount a rope 781 mm high on either flat, 28 mm from the shaft axis.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 9
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Turned brass",
+      "description": "Weighted foot and turned ball. Centre of base at grade. Mount a rope 781 mm high on either flat, 28 mm from the shaft axis.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Keep the bead and collar."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The land for a rope stays 28 mm out."
+    }
+  ]
+}

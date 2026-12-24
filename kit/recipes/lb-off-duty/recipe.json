@@ -1,0 +1,153 @@
+{
+  "id": "lb-off-duty",
+  "name": "Apron on a hook",
+  "category": "Furniture",
+  "tags": [
+    "shelf",
+    "wall",
+    "hooks",
+    "apron",
+    "pottery",
+    "workshop",
+    "clay",
+    "studio",
+    "counter",
+    "pot",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/fabric.py#off-duty",
+  "description": "A splashed apron on the middle hook of a wall shelf. A sponge, slip and glaze brushes sit above.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 16
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-hook-ledge"
+    },
+    {
+      "id": "lb-potters-apron",
+      "translation": [
+        0.0,
+        -0.15047,
+        0.209
+      ]
+    },
+    {
+      "id": "lb-honeycomb-sponge",
+      "translation": [
+        0.342,
+        0.0,
+        0.143
+      ],
+      "rotation": [
+        0.0,
+        0.35836795,
+        0.0,
+        0.93358043
+      ]
+    },
+    {
+      "id": "lb-slip-bowl",
+      "translation": [
+        0.098,
+        0.0,
+        0.104
+      ]
+    },
+    {
+      "id": "lb-bands-pot",
+      "rotation": [
+        0.0,
+        0.15643447,
+        0.0,
+        0.98768834
+      ],
+      "translation": [
+        -0.285,
+        0.0,
+        0.108
+      ]
+    },
+    {
+      "id": "lb-liner-brush",
+      "translation": [
+        -0.2468107,
+        0.1282456,
+        0.0925706
+      ],
+      "rotation": [
+        0.12007999,
+        0.14828644,
+        0.61775801,
+        0.7628676
+      ],
+      "scale": [
+        1.12,
+        1.12,
+        1.12
+      ]
+    },
+    {
+      "id": "lb-liner-brush",
+      "translation": [
+        -0.2939424,
+        0.1173088,
+        0.0787505
+      ],
+      "rotation": [
+        0.52737756,
+        0.60667848,
+        0.39023885,
+        0.44891845
+      ]
+    },
+    {
+      "id": "lb-liner-brush",
+      "translation": [
+        -0.3280686,
+        0.1355734,
+        0.1072482
+      ],
+      "rotation": [
+        0.62929643,
+        0.77711637,
+        0.00549178,
+        0.00678179
+      ],
+      "scale": [
+        1.19,
+        1.19,
+        1.19
+      ]
+    },
+    {
+      "id": "lb-wash-brush",
+      "translation": [
+        -0.285,
+        0.10945,
+        0.135463
+      ],
+      "rotation": [
+        0.48224566,
+        0.51714516,
+        -0.48224567,
+        -0.51714516
+      ],
+      "scale": [
+        1.02,
+        1.02,
+        1.02
+      ]
+    }
+  ]
+}

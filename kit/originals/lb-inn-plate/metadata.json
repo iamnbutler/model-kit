@@ -1,0 +1,59 @@
+{
+  "id": "lb-inn-plate",
+  "name": "Green border bread plate",
+  "category": "Kitchen",
+  "tags": [
+    "bread",
+    "plate",
+    "hotel",
+    "dessert",
+    "tableware",
+    "small",
+    "table",
+    "stack",
+    "ceramic",
+    "china",
+    "green",
+    "cream",
+    "saucer",
+    "kitchen",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/innplate.py#plate",
+  "description": "A small bread plate with a brushed green and burnt orange border. Diameter 161 mm. Stack at 7.35 mm intervals.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 41
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A single turned surface. The pattern, gilt-free accents and glaze variations share a planar transfer.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A small bread plate with a brushed green and burnt orange border. Diameter 161 mm. Stack at 7.35 mm intervals.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "Twenty sides and the same painted borders."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Flat colour, retained foot and stacking pitch."
+    }
+  ]
+}

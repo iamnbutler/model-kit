@@ -1,0 +1,103 @@
+{
+  "id": "vale-mint-saucer",
+  "name": "Peppermints in a saucer",
+  "category": "Food",
+  "tags": [
+    "candy",
+    "mint",
+    "sweets",
+    "saucer",
+    "hall",
+    "hospitality"
+  ],
+  "description": "Nine loose mints on a blue-flowered saucer.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 47
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "lb-flower-saucer"
+    },
+    {
+      "id": "vale-mint",
+      "translation": [
+        0.0,
+        0.007,
+        0.0
+      ]
+    },
+    {
+      "id": "vale-mint",
+      "translation": [
+        0.029,
+        0.0076,
+        0.0
+      ]
+    },
+    {
+      "id": "vale-mint",
+      "translation": [
+        0.0205061,
+        0.0076,
+        0.0205061
+      ]
+    },
+    {
+      "id": "vale-mint",
+      "translation": [
+        0.0,
+        0.0076,
+        0.029
+      ]
+    },
+    {
+      "id": "vale-mint",
+      "translation": [
+        -0.0205061,
+        0.0076,
+        0.0205061
+      ]
+    },
+    {
+      "id": "vale-mint",
+      "translation": [
+        -0.029,
+        0.0076,
+        0.0
+      ]
+    },
+    {
+      "id": "vale-mint",
+      "translation": [
+        -0.0205061,
+        0.0076,
+        -0.0205061
+      ]
+    },
+    {
+      "id": "vale-mint",
+      "translation": [
+        -0.0,
+        0.0076,
+        -0.029
+      ]
+    },
+    {
+      "id": "vale-mint",
+      "translation": [
+        0.0205061,
+        0.0076,
+        -0.0205061
+      ]
+    }
+  ]
+}

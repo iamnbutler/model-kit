@@ -1,0 +1,77 @@
+{
+  "id": "lb-return-cans",
+  "name": "Churns to collect",
+  "category": "Containers",
+  "tags": [
+    "milk",
+    "farm",
+    "empty",
+    "dairy",
+    "bottle",
+    "delivery",
+    "can",
+    "churn",
+    "pickup",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dairy.py#return-cans",
+  "description": "A closed can and an empty one, with its stopper set aside for cleaning.",
+  "preview": {
+    "azimuth": -22,
+    "elevation": 29
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-milk-churn",
+      "translation": [
+        -0.23,
+        0.0,
+        0.049
+      ],
+      "rotation": [
+        0.0,
+        0.11320321,
+        0.0,
+        0.99357186
+      ]
+    },
+    {
+      "id": "lb-milk-churn",
+      "state": "open",
+      "translation": [
+        0.187,
+        0.0,
+        -0.091
+      ],
+      "rotation": [
+        0.0,
+        -0.0784591,
+        0.0,
+        0.99691733
+      ]
+    },
+    {
+      "id": "lb-churn-stopper",
+      "translation": [
+        0.122,
+        0.0,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.19936793,
+        0.0,
+        0.9799247
+      ]
+    }
+  ]
+}

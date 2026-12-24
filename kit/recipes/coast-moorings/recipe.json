@@ -1,0 +1,91 @@
+{
+  "id": "coast-moorings",
+  "kind": "recipe",
+  "name": "Pair of sailing skiffs",
+  "category": "Waterfront",
+  "tags": [
+    "sailboat",
+    "bay",
+    "boat",
+    "harbour",
+    "sailing",
+    "skiff",
+    "moored",
+    "canvas",
+    "furled",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "One lashed down beside a tanbark rig. Water is at Y zero.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 23
+  },
+  "parts": [
+    {
+      "id": "tw-painted-skiff",
+      "translation": [
+        -0.506,
+        -0.21,
+        -1.45
+      ],
+      "rotation": [
+        0.0,
+        -0.139173101,
+        0.0,
+        0.990268069
+      ]
+    },
+    {
+      "id": "coast-sprit-rig",
+      "state": "rust",
+      "translation": [
+        -0.506,
+        -0.21,
+        -1.45
+      ],
+      "rotation": [
+        0.0,
+        -0.139173101,
+        0.0,
+        0.990268069
+      ]
+    },
+    {
+      "id": "tw-painted-skiff",
+      "translation": [
+        0.16,
+        -0.21,
+        1.154
+      ],
+      "rotation": [
+        0.0,
+        -0.043619387,
+        0.0,
+        0.999048222
+      ]
+    },
+    {
+      "id": "coast-sprit-rig",
+      "state": "furled",
+      "translation": [
+        0.16,
+        -0.21,
+        1.154
+      ],
+      "rotation": [
+        0.0,
+        -0.043619387,
+        0.0,
+        0.999048222
+      ]
+    }
+  ]
+}

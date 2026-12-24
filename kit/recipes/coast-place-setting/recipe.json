@@ -1,0 +1,195 @@
+{
+  "id": "coast-place-setting",
+  "kind": "recipe",
+  "name": "Linen and a poppy roll",
+  "category": "Kitchen",
+  "tags": [
+    "place",
+    "setting",
+    "dinner",
+    "wine",
+    "glass",
+    "roll",
+    "napkin",
+    "plate",
+    "knife",
+    "bread",
+    "fork",
+    "side",
+    "table",
+    "meal",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A dinner plate with ivory-handled knife, fork, glass of white wine, linen and a seeded bread roll.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 40
+  },
+  "placement": {
+    "Pivot": "Middle of the dinner plate, at the tabletop",
+    "Guest": "+Z side"
+  },
+  "parts": [
+    {
+      "id": "lb-rim-plate",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.133,
+        1.133,
+        1.133
+      ]
+    },
+    {
+      "id": "lb-butter-knife",
+      "translation": [
+        0.163,
+        0.0,
+        0.007
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "vale-best-fork",
+      "translation": [
+        -0.163,
+        0.0,
+        0.007
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "coast-kerchief",
+      "translation": [
+        -0.27,
+        0.0,
+        -0.005
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.832,
+        0.832,
+        0.832
+      ]
+    },
+    {
+      "id": "lb-inn-plate",
+      "state": "table",
+      "translation": [
+        0.277,
+        0.0,
+        0.008
+      ],
+      "rotation": [
+        0.0,
+        -0.622514636,
+        0.0,
+        0.782608157
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "vale-poppy-roll",
+      "translation": [
+        0.277,
+        0.00735,
+        0.008
+      ],
+      "rotation": [
+        0.0,
+        -0.522498565,
+        0.0,
+        0.852640164
+      ],
+      "scale": [
+        0.911,
+        0.911,
+        0.911
+      ]
+    },
+    {
+      "id": "vale-gilt-wineglass",
+      "translation": [
+        0.201,
+        0.0,
+        -0.208
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "coast-wine",
+      "translation": [
+        0.201,
+        0.0,
+        -0.208
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ]
+}

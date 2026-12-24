@@ -1,0 +1,31 @@
+{
+  "id": "lb-trestle-pair",
+  "name": "Ware board trestle",
+  "category": "Furniture",
+  "tags": [
+    "trestle",
+    "wood",
+    "rack",
+    "support",
+    "pottery",
+    "workbench",
+    "horse",
+    "workshop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/slip.py#horse",
+  "description": "Splayed feet with a through tenon in each end. Supports a loose top or drying board at 77 cm.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 15
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "lb-pounce-bag",
+  "name": "Muslin pounce bag",
+  "category": "Tools",
+  "tags": [
+    "transfer",
+    "pounce",
+    "charcoal",
+    "sketch",
+    "dust",
+    "pattern",
+    "pottery",
+    "chalk",
+    "sewing",
+    "cloth",
+    "bag",
+    "cord",
+    "muslin",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pouncet.py#bag",
+  "description": "A small bundle of powdered charcoal in muslin. Tied twice with russet cord. Centre of the bottom at zero.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The cloth and knot share a single material. A flat heel for contact with the paper.",
+  "defaultState": "charcoal",
+  "states": [
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "description": "A small bundle of powdered charcoal in muslin. Tied twice with russet cord. Centre of the bottom at zero.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "clean",
+      "name": "Clean",
+      "description": "Fine pale cloth without charcoal staining."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Ten sides and a dark foot. The tie becomes a single band."
+    }
+  ]
+}

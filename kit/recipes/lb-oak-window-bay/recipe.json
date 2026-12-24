@@ -1,0 +1,150 @@
+{
+  "id": "lb-oak-window-bay",
+  "name": "Oak window in lime",
+  "category": "Architecture",
+  "tags": [
+    "oak",
+    "masonry",
+    "lime",
+    "casement",
+    "vine",
+    "window",
+    "leaf",
+    "wall",
+    "workshop",
+    "room",
+    "modular",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/alcove.py#oak-window-bay",
+  "description": "A complete 2.928 m square bay, open on the left as seen from inside. A hooked cane hangs over the sill. Join to the solid lime wall at either jamb.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 10
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-lime-casement"
+    },
+    {
+      "id": "lb-oak-casement",
+      "translation": [
+        0.0,
+        0.328,
+        -0.11
+      ]
+    },
+    {
+      "id": "lb-vine-eye",
+      "translation": [
+        -0.726,
+        2.1971326,
+        -0.0504985
+      ]
+    },
+    {
+      "id": "lb-vine-eye",
+      "state": "long",
+      "translation": [
+        0.29,
+        2.2106509,
+        -0.0504985
+      ]
+    },
+    {
+      "id": "lb-grape-arbour",
+      "translation": [
+        -0.789,
+        2.185,
+        -0.039
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A complete 2.928 m square bay, open on the left as seen from inside. A hooked cane hangs over the sill. Join to the solid lime wall at either jamb.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A complete 2.928 m square bay, open on the left as seen from inside. The simplified oak frame and opening are retained. Join to the solid lime wall at either jamb.",
+      "parts": [
+        {
+          "id": "lb-lime-casement",
+          "state": "distant"
+        },
+        {
+          "id": "lb-oak-casement",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.328,
+            -0.11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breeze-room",
+      "name": "Breeze, room",
+      "description": "A complete 2.928 m square bay, open on the left as seen from inside. The leaves turn in a breeze. Join to the solid lime wall at either jamb.",
+      "parts": [
+        {
+          "id": "lb-lime-casement",
+          "state": "room"
+        },
+        {
+          "id": "lb-oak-casement",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.328,
+            -0.11
+          ]
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small",
+          "translation": [
+            -0.726,
+            2.1974843,
+            -0.0504985
+          ]
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small-long",
+          "translation": [
+            0.29,
+            2.2105387,
+            -0.0504985
+          ]
+        },
+        {
+          "id": "lb-grape-arbour",
+          "state": "rustle",
+          "translation": [
+            -0.789,
+            2.185,
+            -0.039
+          ]
+        }
+      ]
+    }
+  ]
+}

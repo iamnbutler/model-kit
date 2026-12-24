@@ -1,0 +1,62 @@
+{
+  "id": "lb-step-arbour",
+  "name": "Through the arbour",
+  "category": "Architecture",
+  "tags": [
+    "oak",
+    "timber",
+    "frame",
+    "arch",
+    "garden",
+    "gateway",
+    "vine",
+    "grape",
+    "pergola",
+    "porch",
+    "steps",
+    "canopy",
+    "iron",
+    "bolts",
+    "trellis",
+    "street",
+    "shade",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/walkarch.py#portal",
+  "description": "Two braced oak uprights in iron shoes, with a pair of carved drops under the projecting lintel. The origin sits on the tread between the feet. Both faces take a vine cane.",
+  "preview": {
+    "azimuth": -33.0,
+    "elevation": 13.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Clear width 1.024 m between timber posts, 955 mm at the iron shoes. Centre headroom 2.116 m. Seat on a level stone tread at least 1.37 m wide and 288 mm deep.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Two braced oak uprights in iron shoes, with a pair of carved drops under the projecting lintel. The origin sits on the tread between the feet. Both faces take a vine cane.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Verandah",
+      "description": "Maintains the two mounting planes and clear opening."
+    },
+    {
+      "id": "distant",
+      "name": "From the street",
+      "description": "Untextured oak and dark shoes, with the same clear span."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "lb-treadle-wheel",
+  "name": "Treadle pottery wheel",
+  "category": "Equipment",
+  "tags": [
+    "clay",
+    "pottery",
+    "ceramic",
+    "foot",
+    "treadle",
+    "wheel",
+    "potter",
+    "throwing",
+    "animation",
+    "workshop",
+    "flywheel",
+    "crank",
+    "craft",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/treadle.py#wheel",
+  "description": "A sliding ash pedal drives the weighted wheel through a pin and slotted bar. Centre a pot on the spindle at 72 cm. The side ledges are 65.5 cm high.",
+  "preview": {
+    "azimuth": -32,
+    "elevation": 24
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The parked wheel uses one draw. The running state has three rigid groups with rotation and translation tracks.",
+  "defaultState": "parked",
+  "states": [
+    {
+      "id": "parked",
+      "name": "Parked",
+      "description": "A sliding ash pedal drives the weighted wheel through a pin and slotted bar. Centre a pot on the spindle at 72 cm. The side ledges are 65.5 cm high.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "turning",
+      "name": "Turning",
+      "description": "One revolution every 1.28 seconds. The treadle moves 15.6 cm along its guides."
+    },
+    {
+      "id": "throwing",
+      "name": "Throwing",
+      "description": "An unfinished bowl turns with the wheel. Leave the head clear of other props."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Reduced fixed wheel for workshop windows."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lb-wisteria",
+  "name": "Trailing wisteria",
+  "category": "Garden",
+  "tags": [
+    "purple",
+    "lavender",
+    "climber",
+    "flowers",
+    "hanging",
+    "vine",
+    "arbor",
+    "spring",
+    "raceme",
+    "trellis",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/botany.py#wisteria",
+  "description": "Flowering vine for a beam, porch or garden wall. Align the origin with a 2.4 m support. Blooms hang below it.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Flowering vine for a beam, porch or garden wall. Align the origin with a 2.4 m support. Blooms hang below it.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Fewer boughs and single sprays for long streets."
+    }
+  ]
+}

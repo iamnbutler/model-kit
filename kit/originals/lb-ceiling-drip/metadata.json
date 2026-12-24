@@ -1,0 +1,56 @@
+{
+  "id": "lb-ceiling-drip",
+  "name": "Bead of falling water",
+  "category": "Objects",
+  "tags": [
+    "rain",
+    "drop",
+    "droplet",
+    "drip",
+    "leak",
+    "water",
+    "bead",
+    "roof",
+    "ceiling",
+    "animation",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dripbeat.py#L94",
+  "description": "A bead of water at the impact point. It forms 2.899 m above the pivot, stretches, detaches and returns in a tiny splash. Match the slow tempo of the round ripple.",
+  "preview": {
+    "azimuth": 51,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "slow",
+  "states": [
+    {
+      "id": "slow",
+      "name": "Slow",
+      "description": "A bead of water at the impact point. It forms 2.899 m above the pivot, stretches, detaches and returns in a tiny splash. Match the slow tempo of the round ripple."
+    },
+    {
+      "id": "steady",
+      "name": "Steady",
+      "description": "Three drops in 4.8 seconds. Hang 2.883 m below the ceiling bead."
+    },
+    {
+      "id": "fast",
+      "name": "Quick",
+      "description": "Four drops in 4.8 seconds. Hang 2.834 m below the ceiling bead."
+    },
+    {
+      "id": "still",
+      "name": "At rest",
+      "description": "A single stationary bead, centre at the origin."
+    }
+  ]
+}

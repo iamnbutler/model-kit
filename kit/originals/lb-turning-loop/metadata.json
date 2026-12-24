@@ -1,0 +1,32 @@
+{
+  "id": "lb-turning-loop",
+  "name": "Trimming loop",
+  "category": "Tools",
+  "tags": [
+    "clay",
+    "turning",
+    "trimming",
+    "potter",
+    "blade",
+    "loop",
+    "tool",
+    "carving",
+    "ceramic",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/throwing.py#loop",
+  "description": "Octagonal wire loop, brass ferrule and turned handle. For cutting a foot ring in leather-hard clay.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 52
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

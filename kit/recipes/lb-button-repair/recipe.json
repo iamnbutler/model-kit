@@ -1,0 +1,95 @@
+{
+  "id": "lb-button-repair",
+  "name": "Replacing a button",
+  "category": "Objects",
+  "tags": [
+    "button",
+    "sewing",
+    "needle",
+    "thread",
+    "silk",
+    "spool",
+    "spare",
+    "thimble",
+    "mending",
+    "repair",
+    "brass",
+    "needlework",
+    "hemming",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/buttontray.py#button-repair",
+  "description": "A threaded sharp, a two-hole button, a thimble and a little maple reel of black silk. Four pieces ready to lift away.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 42
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-sewing-needle",
+      "state": "threaded",
+      "translation": [
+        0.0032,
+        0.0,
+        0.0105
+      ],
+      "rotation": [
+        0.0,
+        0.0784591,
+        0.0,
+        0.99691733
+      ]
+    },
+    {
+      "id": "lb-shell-button",
+      "translation": [
+        0.0254,
+        0.0,
+        -0.0058
+      ],
+      "rotation": [
+        0.0,
+        -0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "lb-sewing-thimble",
+      "translation": [
+        0.0065,
+        0.0,
+        -0.0101
+      ],
+      "rotation": [
+        0.0,
+        0.13052619,
+        0.0,
+        0.99144486
+      ]
+    },
+    {
+      "id": "lb-black-silk",
+      "translation": [
+        -0.0151,
+        0.0,
+        -0.0201
+      ],
+      "rotation": [
+        0.0,
+        -0.37460659,
+        0.0,
+        0.92718385
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "tw-leather-ankle-boots",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Leather ankle boots",
+  "category": "Textiles",
+  "tags": [
+    "leather",
+    "ankle",
+    "boots",
+    "cottage",
+    "stylized",
+    "shoes",
+    "footwear",
+    "pair",
+    "laces"
+  ],
+  "description": "Leather ankle boots with a bottom-centre pivot. 32.6 × 24.2 × 30.6 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

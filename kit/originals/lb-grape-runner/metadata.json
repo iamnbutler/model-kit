@@ -1,0 +1,72 @@
+{
+  "id": "lb-grape-runner",
+  "name": "Vine down a post",
+  "category": "Nature",
+  "tags": [
+    "green",
+    "summer",
+    "grape",
+    "runner",
+    "climbing",
+    "hanging",
+    "ivy",
+    "leaf",
+    "leaves",
+    "plant",
+    "stem",
+    "creeper",
+    "arbour",
+    "sway",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/ribbonvine.py#runner",
+  "description": "A hanging grape shoot with a woody stem, five forks and four fine coils near the tips. Fix at the top of a post and face the light along +Z.",
+  "preview": {
+    "azimuth": 22.0,
+    "elevation": -2.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A single cutout material. The stem starts at the pivot. The two breeze states share a 6.8125 second loop with the other summer vines.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A hanging grape shoot with a woody stem, five forks and four fine coils near the tips. Fix at the top of a post and face the light along +Z.",
+      "lods": [
+        "room",
+        "light"
+      ]
+    },
+    {
+      "id": "breeze",
+      "name": "In the wind",
+      "description": "The larger leaves turn gently on their stalks.",
+      "lods": [
+        "rustle"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Across a room",
+      "description": "A pleat down each blade, retaining the dark strokes of the shoot."
+    },
+    {
+      "id": "rustle",
+      "name": "Rustling in the shade",
+      "description": "The lighter folded leaves animated on the same stem."
+    },
+    {
+      "id": "light",
+      "name": "High on a wall",
+      "description": "Two triangles to a leaf and a narrow ribbon for the stem."
+    }
+  ]
+}

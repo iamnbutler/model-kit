@@ -1,0 +1,37 @@
+{
+  "id": "oak-writing-table",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Oak writing table",
+  "category": "Furniture",
+  "description": "Tapered legs and turned collars support a worn writing surface. Its scored top keeps the cup mark and two glue lines.",
+  "tags": [
+    "oak",
+    "writing",
+    "table",
+    "desk",
+    "furniture",
+    "drawer",
+    "joinery",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Lantern 01 by Rajil Jose Macatangay.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 24
+  },
+  "references": [
+    "https://polyhaven.com/a/oak_veneer_01",
+    "https://polyhaven.com/a/Lantern_01"
+  ],
+  "notes": "Floor pivot. The 1.35 × 0.94 m top stands 0.761 m high. Apron drawer is a removable fixed face with its backing and pull.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

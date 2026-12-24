@@ -1,0 +1,205 @@
+{
+  "id": "lb-half-shelled",
+  "name": "Half-shelled pods",
+  "category": "Food",
+  "tags": [
+    "vegetables",
+    "fresh",
+    "spring",
+    "peas",
+    "half",
+    "open",
+    "pod",
+    "loose",
+    "green",
+    "harvest",
+    "garden",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/shelling.py#half-shelled",
+  "description": "Three on the string and four loose, with two unopened pods.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 44
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-pea-pod",
+      "state": "empty"
+    },
+    {
+      "id": "lb-garden-pea",
+      "state": "late",
+      "translation": [
+        -0.03349928471560775,
+        0.0057436,
+        -0.000364336975043074
+      ],
+      "rotation": [
+        -0.21681724,
+        0.35990846,
+        0.17966892,
+        0.88948033
+      ],
+      "scale": [
+        0.771,
+        0.771,
+        0.771
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "state": "bulk",
+      "translation": [
+        -0.02378916018611053,
+        0.0021097,
+        -0.0015216822605319004
+      ],
+      "rotation": [
+        0.07320696,
+        0.11043985,
+        0.02669884,
+        0.99082337
+      ],
+      "scale": [
+        0.938,
+        0.938,
+        0.938
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "state": "bulk",
+      "translation": [
+        -0.013547955233642125,
+        0.0006994,
+        -0.0007834443221068121
+      ],
+      "rotation": [
+        -0.01342,
+        -0.63069329,
+        0.16739056,
+        0.75764522
+      ]
+    },
+    {
+      "id": "lb-pea-pod",
+      "state": "table",
+      "translation": [
+        -0.004,
+        0.0,
+        -0.029
+      ],
+      "rotation": [
+        0.0,
+        -0.05233596,
+        0.0,
+        0.99862953
+      ]
+    },
+    {
+      "id": "lb-pea-pod",
+      "state": "table",
+      "translation": [
+        0.007,
+        0.0,
+        -0.052
+      ],
+      "rotation": [
+        0.0,
+        0.01745241,
+        0.0,
+        0.9998477
+      ],
+      "scale": [
+        0.916,
+        0.916,
+        0.916
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "state": "bulk",
+      "translation": [
+        0.039,
+        0.0,
+        0.033
+      ],
+      "rotation": [
+        0.0,
+        0.35020738,
+        0.0,
+        0.93667219
+      ],
+      "scale": [
+        0.81,
+        0.81,
+        0.81
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "state": "bulk",
+      "translation": [
+        0.028,
+        0.0,
+        0.04
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ],
+      "scale": [
+        0.93,
+        0.93,
+        0.93
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "state": "bulk",
+      "translation": [
+        0.014,
+        0.0,
+        0.039
+      ],
+      "rotation": [
+        0.0,
+        0.51503807,
+        0.0,
+        0.8571673
+      ]
+    },
+    {
+      "id": "lb-garden-pea",
+      "state": "bulk",
+      "translation": [
+        0.026,
+        0.0,
+        0.051
+      ],
+      "rotation": [
+        0.0,
+        0.55193699,
+        0.0,
+        0.83388582
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    }
+  ]
+}

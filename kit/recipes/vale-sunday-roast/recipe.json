@@ -1,0 +1,39 @@
+{
+  "id": "vale-sunday-roast",
+  "name": "Chicken on an oval platter",
+  "category": "Food",
+  "tags": [
+    "roast",
+    "chicken",
+    "picnic",
+    "supper",
+    "platter",
+    "dish"
+  ],
+  "description": "A trussed roast on cream slipware. Remove the bird to reuse the dish.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 43,
+    "elevation": 34
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "vale-oval-platter"
+    },
+    {
+      "id": "vale-roast-hen",
+      "translation": [
+        0.0,
+        0.014,
+        -0.008
+      ]
+    }
+  ]
+}

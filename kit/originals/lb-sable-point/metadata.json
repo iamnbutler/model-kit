@@ -1,0 +1,64 @@
+{
+  "id": "lb-sable-point",
+  "name": "Sable miniature brush",
+  "category": "Tools",
+  "tags": [
+    "brush",
+    "round",
+    "paintbrush",
+    "watercolor",
+    "sable",
+    "wash",
+    "metal",
+    "wood",
+    "painting",
+    "watercolour",
+    "pottery",
+    "pigment",
+    "art",
+    "fine",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sables.py#L99",
+  "description": "A narrow point for fine strokes. Ground below the grip is zero. Grip at Y 3.48 mm, tip 43 mm along +X and tail 135 mm along −X. 178 mm overall.",
+  "preview": {
+    "azimuth": -24,
+    "elevation": 28
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A continuous shell, one opaque draw. Eight-bit colours and a shared 64 × 512 strip. A small metal and roughness map separates varnish, crimped ferrule and hair.",
+  "defaultState": "clean",
+  "states": [
+    {
+      "id": "clean",
+      "name": "Clean",
+      "description": "A narrow point for fine strokes. Ground below the grip is zero. Grip at Y 3.48 mm, tip 43 mm along +X and tail 135 mm along −X. 178 mm overall.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "loaded",
+      "name": "Cobalt",
+      "description": "Bristles charged with indigo blue."
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "Single crimp and six-sided wood. Keeps the finish and resting height."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Six-sided, flat colours with smoothed normals. Same grip and length."
+    }
+  ]
+}

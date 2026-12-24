@@ -1,0 +1,31 @@
+{
+  "id": "coast-oval-mirror",
+  "kind": "model",
+  "name": "Oval brass looking glass",
+  "category": "Signs & decor",
+  "tags": [
+    "mirror",
+    "oval",
+    "brass",
+    "glass",
+    "silver",
+    "hotel",
+    "door",
+    "train",
+    "wall",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A true reflective metal face with spun brass bezel, finials and side pivots. The origin is at the wall behind the centre.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 11
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "lb-crown-tie",
+  "name": "Crown tie",
+  "category": "Architecture",
+  "tags": [
+    "beam",
+    "gallery",
+    "iron",
+    "bracket",
+    "span",
+    "roof",
+    "tie",
+    "tension",
+    "arch",
+    "wheel",
+    "truss",
+    "conservatory",
+    "wrought",
+    "metal",
+    "openwork",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/rodtie.py#build",
+  "description": "Place at the same origin as an intermediate gallery rib. The three vertical stays take the shape of the underside of the arch. The lowest point of the centre boss is 27 mm above the wall heads.",
+  "preview": {
+    "azimuth": 9.0,
+    "elevation": 11.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A separate tie bar with two cast wheels. A line of brass on the wheel rims follows the raised edge of the arch.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Place at the same origin as an intermediate gallery rib. The three vertical stays take the shape of the underside of the arch. The lowest point of the centre boss is 27 mm above the wall heads.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Four spokes on each wheel."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Low openwork under a distant rib."
+    }
+  ]
+}

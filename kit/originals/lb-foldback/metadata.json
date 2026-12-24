@@ -1,0 +1,61 @@
+{
+  "id": "lb-foldback",
+  "name": "Broad folding shop door",
+  "category": "Architecture",
+  "tags": [
+    "door",
+    "opening",
+    "swinging",
+    "shop",
+    "street",
+    "exterior",
+    "panelling",
+    "brass",
+    "letterbox",
+    "transom",
+    "timber",
+    "animated",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/fronts.py#door",
+  "description": "A panelled 1.48 m entrance bay with a brass letter plate, reeded fanlight and offset hinges. Its companion display fits to the left.",
+  "preview": {
+    "azimuth": -24,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "shut",
+  "states": [
+    {
+      "id": "shut",
+      "name": "Closed",
+      "description": "A panelled 1.48 m entrance bay with a brass letter plate, reeded fanlight and offset hinges. Its companion display fits to the left.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Folded back",
+      "description": "The leaf folds against the adjoining frontage, leaving the entrance clear."
+    },
+    {
+      "id": "swing",
+      "name": "Open and close",
+      "description": "An eight-second loop with the outer leaf held open for customers."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Closed. Brass grips and letter plate painted into the shallow recess."
+    }
+  ]
+}

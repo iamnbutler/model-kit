@@ -1,0 +1,51 @@
+{
+  "id": "lb-bread-flat",
+  "name": "Bread delivery tray",
+  "category": "Containers",
+  "tags": [
+    "slatted",
+    "wood",
+    "bakery",
+    "transport",
+    "bread",
+    "box",
+    "crate",
+    "stack",
+    "produce",
+    "handle",
+    "returnable",
+    "delivery",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/carriers.py#tray",
+  "description": "72 × 46 cm. Lift through the two hand holes. Load at Y 0.032 m and stack at 0.198 m intervals. The feet run underneath the ends.",
+  "preview": {
+    "azimuth": 37,
+    "elevation": 27
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "72 × 46 cm. Lift through the two hand holes. Load at Y 0.032 m and stack at 0.198 m intervals. The feet run underneath the ends.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Single floor under the packing. Keeps both grips open."
+    }
+  ]
+}

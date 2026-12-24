@@ -1,0 +1,58 @@
+{
+  "id": "lb-sink-unit",
+  "name": "Scullery base cabinet",
+  "category": "Furniture",
+  "tags": [
+    "cabinet",
+    "sink",
+    "base",
+    "kitchen",
+    "butler",
+    "basin",
+    "cupboard",
+    "green",
+    "oak",
+    "ash",
+    "pine",
+    "doors",
+    "utility",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/butlers.py#base",
+  "description": "A stand for a 934 × 660 mm Belfast sink. Seat the basin at (0, 544, 464) mm. The tap ledge and side counter are 854 mm high. Origin against the wall.",
+  "preview": {
+    "azimuth": 36.0,
+    "elevation": 23.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Place a bridge tap over the rear ledge at (0, 854, 174) mm. For the ribbed board use (482, 854, 179) mm.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "A stand for a 934 × 660 mm Belfast sink. Seat the basin at (0, 544, 464) mm. The tap ledge and side counter are 854 mm high. Origin against the wall.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simpler panels, pulls and paint."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Colour-blocked case, with the same clear opening."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "lb-barley-bowl",
+  "name": "Barley bowl",
+  "category": "Kitchen",
+  "tags": [
+    "mixing",
+    "bowl",
+    "yellow",
+    "honey",
+    "cereal",
+    "round",
+    "serving",
+    "small",
+    "fruit",
+    "ceramic",
+    "clay",
+    "pottery",
+    "thrown",
+    "salt",
+    "glaze",
+    "craft",
+    "shop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/saltglaze.py#L136",
+  "description": "A small mixing bowl with a soft, rounded foot. Russet flecks on a golden slip. Nest another of the same size inside. Use 23.6729 mm between matching feet with their facets aligned. 64 mm tall. Origin centred on the foot.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 23
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One continuous shell. Original shared salt-glaze tile with relief, crackle and roughness. No baked highlights.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "A small mixing bowl with a soft, rounded foot. Russet flecks on a golden slip. Nest another of the same size inside. Use 23.6729 mm between matching feet with their facets aligned. 64 mm tall. Origin centred on the foot.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "Open profile and reduced fleck pattern."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Small silhouette and simple colour for a room. Use the full profile to fill the jar."
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "lb-wisteria-landing",
+  "name": "Houseboat at the arbour",
+  "category": "Waterfront",
+  "tags": [
+    "boat",
+    "houseboat",
+    "quay",
+    "jetty",
+    "arbour",
+    "wisteria",
+    "cabin",
+    "river",
+    "canal",
+    "rope",
+    "lantern",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/mooring.py#wisteria-landing",
+  "description": "A stern mooring with a gangplank between two slack lines. Set Y at the water surface. The landward end is on the left.",
+  "preview": {
+    "azimuth": -38,
+    "elevation": 27
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-canal-houseboat"
+    },
+    {
+      "id": "lb-jetty-bay",
+      "translation": [
+        -6.02,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-vine-frame",
+      "translation": [
+        -6.02,
+        0.62,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-wisteria",
+      "translation": [
+        -6.02,
+        3.69,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-tidal-pile",
+      "translation": [
+        -5.24,
+        0.0,
+        -0.886
+      ]
+    },
+    {
+      "id": "lb-tidal-pile",
+      "translation": [
+        -6.8,
+        0.0,
+        -0.886
+      ]
+    },
+    {
+      "id": "lb-spliced-line",
+      "translation": [
+        -5.24,
+        0.727,
+        -0.886
+      ]
+    },
+    {
+      "id": "lb-twining-stem",
+      "translation": [
+        -6.02,
+        0.62,
+        -1.12
+      ],
+      "rotation": [
+        0.0,
+        -0.3007058,
+        0.0,
+        0.95371695
+      ]
+    },
+    {
+      "id": "lb-tidal-pile",
+      "translation": [
+        -5.24,
+        0.0,
+        0.886
+      ]
+    },
+    {
+      "id": "lb-tidal-pile",
+      "translation": [
+        -6.8,
+        0.0,
+        0.886
+      ]
+    },
+    {
+      "id": "lb-spliced-line",
+      "translation": [
+        -5.24,
+        0.727,
+        0.886
+      ]
+    },
+    {
+      "id": "lb-twining-stem",
+      "translation": [
+        -6.02,
+        0.62,
+        1.12
+      ],
+      "rotation": [
+        0.0,
+        0.3007058,
+        0.0,
+        0.95371695
+      ]
+    },
+    {
+      "id": "lb-gangplank",
+      "translation": [
+        -4.86,
+        0.7528,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.01949409,
+        0.99980997
+      ]
+    },
+    {
+      "id": "lb-hawser",
+      "translation": [
+        -3.119,
+        0.6254,
+        0.497
+      ],
+      "rotation": [
+        0.00124558,
+        -0.24191869,
+        -0.00499576,
+        0.97028287
+      ],
+      "scale": [
+        0.91,
+        0.91,
+        0.91
+      ]
+    },
+    {
+      "id": "lb-storm-light",
+      "translation": [
+        -3.058,
+        0.6248,
+        -0.638
+      ],
+      "rotation": [
+        0.00098242,
+        -0.19080647,
+        -0.0050541,
+        0.98161417
+      ]
+    },
+    {
+      "id": "lb-storm-light",
+      "translation": [
+        -6.29,
+        0.62,
+        -0.72
+      ],
+      "rotation": [
+        0.0,
+        0.19936793,
+        0.0,
+        0.9799247
+      ]
+    },
+    {
+      "id": "lb-rope-fender",
+      "translation": [
+        -0.878,
+        0.611,
+        1.392
+      ]
+    },
+    {
+      "id": "lb-rope-fender",
+      "translation": [
+        1.318,
+        0.621,
+        1.365
+      ]
+    }
+  ]
+}

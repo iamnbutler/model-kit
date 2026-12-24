@@ -1,0 +1,36 @@
+{
+  "id": "lb-clay-cutouts",
+  "name": "Earthenware shelf insert",
+  "category": "Objects",
+  "tags": [
+    "pottery",
+    "shop",
+    "shelf",
+    "card",
+    "cutout",
+    "impostor",
+    "jars",
+    "silhouette",
+    "clay",
+    "storage",
+    "distant",
+    "crock",
+    "vase",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/frontpots.py#pots",
+  "description": "Distant front view of twenty-four clay bodies at five levels. Use within 25° of the front. Bottom shelf centred at zero, next tier 246 mm up.",
+  "preview": {
+    "azimuth": 6,
+    "elevation": 2
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Four colour and normal samples projected from the original pots. One masked draw. The clay stock room arrangement supports side views."
+}

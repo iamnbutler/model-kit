@@ -1,0 +1,100 @@
+{
+  "id": "panelled-room",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Panelled room",
+  "category": "Architecture",
+  "description": "A complete room with a door, window and beamed ceiling.",
+  "tags": [
+    "panelled",
+    "room",
+    "interior",
+    "walls"
+  ],
+  "parts": [
+    {
+      "id": "plank-floor",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "window-wall",
+      "translation": [
+        -0.013499984741210946,
+        0,
+        -1.92375
+      ]
+    },
+    {
+      "id": "left-wall",
+      "translation": [
+        -2.13375,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "right-wall",
+      "translation": [
+        2.13375,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "window-bay",
+      "translation": [
+        -1.38,
+        0,
+        -1.9
+      ]
+    },
+    {
+      "id": "entry-wall",
+      "translation": [
+        0,
+        0,
+        1.92375
+      ]
+    },
+    {
+      "id": "panel-door",
+      "translation": [
+        -0.37,
+        0,
+        1.9
+      ],
+      "rotation": [
+        0,
+        -1,
+        0,
+        6.123233995736766e-17
+      ]
+    },
+    {
+      "id": "beamed-ceiling",
+      "translation": [
+        0,
+        0,
+        0.0050000000000000044
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": -148,
+    "elevation": 18
+  },
+  "source": "Model Kit",
+  "credit": "Astral workshop with CC0 surfaces from Poly Haven. See part records.",
+  "provenance": "Fitted from individual CC0 parts.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

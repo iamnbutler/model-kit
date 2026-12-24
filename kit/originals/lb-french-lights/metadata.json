@@ -1,0 +1,98 @@
+{
+  "id": "lb-french-lights",
+  "name": "French casement with sliding bolts",
+  "category": "Architecture",
+  "tags": [
+    "window",
+    "casement",
+    "french",
+    "opening",
+    "glazing",
+    "lights",
+    "frame",
+    "oak",
+    "glass",
+    "brass",
+    "hinge",
+    "catch",
+    "astragal",
+    "daylight",
+    "animated",
+    "joinery",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/clearspan.py#model",
+  "description": "A pair of outward-opening timber leaves without a fixed centre post. The closing strip travels with the left leaf. Use a 1.824 m by 1.896 m opening. Pivot under the sill, handles to +Z.",
+  "preview": {
+    "azimuth": 27.0,
+    "elevation": 12.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The opening is unbroken when both leaves are out. Each pane has fine draw lines in the close model. The hand latch and two sliding bolts have separate pivots.",
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Both leaves open",
+      "description": "A pair of outward-opening timber leaves without a fixed centre post. The closing strip travels with the left leaf. Use a 1.824 m by 1.896 m opening. Pivot under the sill, handles to +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "right",
+      "name": "Right leaf open",
+      "description": "Open the active leaf. Both bolts still hold the left leaf in place."
+    },
+    {
+      "id": "shut",
+      "name": "Latched",
+      "description": "The hook bears against the iron plate. Brass bolts hold the opposite leaf.",
+      "lods": [
+        "room-shut",
+        "distant-shut"
+      ]
+    },
+    {
+      "id": "swing",
+      "name": "Turn, unbolt and open",
+      "description": "Release the hook, open the right leaf, draw both bolts and turn the left leaf. A short hold and the reverse in 8.92 seconds.",
+      "lods": [
+        "room-swing"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room open",
+      "description": "Light glazing, solid bars and a gold handle. The pivot matches the open pair."
+    },
+    {
+      "id": "room-shut",
+      "name": "Room shut",
+      "description": "The closed pair for an interior seen from the room."
+    },
+    {
+      "id": "room-swing",
+      "name": "Room in motion",
+      "description": "Two moving leaves and the hinged handle at room distance. The timing matches the full action."
+    },
+    {
+      "id": "distant",
+      "name": "Distant open",
+      "description": "Thin double-sided glazing bars and one sheet of glass per leaf."
+    },
+    {
+      "id": "distant-shut",
+      "name": "Distant shut",
+      "description": "Closed for positions beyond the lawn or across a street."
+    }
+  ]
+}

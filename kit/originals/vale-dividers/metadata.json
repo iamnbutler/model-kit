@@ -1,0 +1,27 @@
+{
+  "id": "vale-dividers",
+  "name": "Brass chart dividers",
+  "category": "Stationery",
+  "tags": [
+    "map",
+    "divider",
+    "drafting",
+    "compass",
+    "brass",
+    "drawing",
+    "measurement"
+  ],
+  "description": "Two needle points and a screw adjuster. Set flat on the paper, hinge at the upper end.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 46
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

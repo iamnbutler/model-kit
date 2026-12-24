@@ -1,0 +1,40 @@
+{
+  "id": "berry-sprig-jar",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 24
+  },
+  "name": "Berry sprig jar",
+  "category": "Containers",
+  "tags": [
+    "jar",
+    "stoneware",
+    "ceramic",
+    "blackberry",
+    "cobalt",
+    "flower",
+    "berry",
+    "sprig",
+    "glazed",
+    "storage",
+    "vase",
+    "pottery",
+    "blue-and-white"
+  ],
+  "description": "A round open jar with a tapered shoulder, four widely spaced blackberry sprigs and a thin cobalt collar on pale glaze.",
+  "placement": {
+    "Origin": "Centre of foot",
+    "Mouth": "About 61 mm clear at the lip",
+    "Height": "166 mm"
+  },
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "provenance": "Based on the CC0 1.0 Model Kit original lb-bramble-jar:near by Thimblewick workshop. New geometry, surface and any motion changes are original CC0 1.0 work. No external art inputs.",
+  "notes": "Parent lb-bramble-jar:near. Kept the turned jar, recessed foot and usable well. Replaced the dense transfer and gold lip with broad cobalt leaf strokes, berry dots, thin hoops and a cooler rim."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vale-red-bandbox",
+  "name": "Red floral hatbox",
+  "category": "Containers",
+  "tags": [
+    "hatbox",
+    "round",
+    "luggage",
+    "case",
+    "red",
+    "travel",
+    "silk"
+  ],
+  "description": "A deep papered bandbox with a cord handle, brass eyelets and removable lid.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 25
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A deep papered bandbox with a cord handle, brass eyelets and removable lid."
+    },
+    {
+      "id": "open",
+      "name": "Uncovered",
+      "description": "Lid set aside. The inside diameter is 402 mm."
+    }
+  ]
+}

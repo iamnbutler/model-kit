@@ -1,0 +1,30 @@
+{
+  "id": "tw-hanging-hat-sign",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Hanging hat sign",
+  "category": "Signs & decor",
+  "tags": [
+    "hanging",
+    "hat",
+    "sign",
+    "store",
+    "shop",
+    "gold",
+    "millinery",
+    "brass",
+    "stylized"
+  ],
+  "description": "A gilded hat suspended from two wires.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 15
+  },
+  "license": "CC0-1.0"
+}

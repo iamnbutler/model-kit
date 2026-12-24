@@ -1,0 +1,56 @@
+{
+  "id": "lb-floor-course",
+  "name": "Lime floor band",
+  "category": "Architecture",
+  "tags": [
+    "masonry",
+    "wall",
+    "lime",
+    "stucco",
+    "floor",
+    "storey",
+    "plaster",
+    "horizontal",
+    "band",
+    "cornice",
+    "modular",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/ringcourse.py#L16",
+  "description": "A 2.928 m strip, 244 mm high and deep. Fill the space between limewashed storeys. The lower inside edge is on Z = 0, the warmer tint faces out.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 22
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A 2.928 m strip, 244 mm high and deep. Fill the space between limewashed storeys. The lower inside edge is on Z = 0, the warmer tint faces out.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A shallow wash."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A simple colour block."
+    }
+  ]
+}

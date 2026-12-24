@@ -1,0 +1,60 @@
+{
+  "id": "vale-playing-card",
+  "name": "Playing card with star back",
+  "category": "Games",
+  "tags": [
+    "cards",
+    "deck",
+    "playing",
+    "picnic",
+    "game",
+    "suits",
+    "heart"
+  ],
+  "description": "An ivory playing card with a deep blue patterned back. Stack at 0.46 mm.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 58
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "five-hearts",
+  "states": [
+    {
+      "id": "five-hearts",
+      "name": "Five of hearts",
+      "description": "An ivory playing card with a deep blue patterned back. Stack at 0.46 mm."
+    },
+    {
+      "id": "ace-spades",
+      "name": "Ace of spades",
+      "description": "Ace of spades with a matching midnight back."
+    },
+    {
+      "id": "two-diamonds",
+      "name": "Two of diamonds",
+      "description": "Two of diamonds with a matching midnight back."
+    },
+    {
+      "id": "three-clubs",
+      "name": "Three of clubs",
+      "description": "Three of clubs with a matching midnight back."
+    },
+    {
+      "id": "four-diamonds",
+      "name": "Four of diamonds",
+      "description": "Four of diamonds with a matching midnight back."
+    },
+    {
+      "id": "six-spades",
+      "name": "Six of spades",
+      "description": "Six of spades with a matching midnight back."
+    }
+  ]
+}

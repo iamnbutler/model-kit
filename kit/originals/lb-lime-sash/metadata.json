@@ -1,0 +1,57 @@
+{
+  "id": "lb-lime-sash",
+  "name": "Lime wall for a sash",
+  "category": "Architecture",
+  "tags": [
+    "window",
+    "plaster",
+    "wall",
+    "lime",
+    "aperture",
+    "two",
+    "faces",
+    "upper",
+    "bay",
+    "sitting",
+    "room",
+    "kitchen",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sixlight.py#wall",
+  "description": "A high-sill window opening in a 2.928 m square bay. Opening 1.336 × 1.652 m at 762 mm from the floor. Inner face +Z, 244 mm deep.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "A high-sill window opening in a 2.928 m square bay. Opening 1.336 × 1.652 m at 762 mm from the floor. Inner face +Z, 244 mm deep.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Broad areas of plaster with the original returns."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Side returns without bevels. Matching aperture."
+    }
+  ]
+}

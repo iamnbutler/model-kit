@@ -1,0 +1,95 @@
+{
+  "id": "lb-pair-of-sandals",
+  "name": "Sundays in sandals",
+  "category": "Objects",
+  "tags": [
+    "pair",
+    "shoes",
+    "beach",
+    "brass",
+    "sandal",
+    "buckle",
+    "fastening",
+    "wardrobe",
+    "leather",
+    "clothing",
+    "summer",
+    "t-bar",
+    "walking",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pairsummer.py#pair-of-sandals",
+  "description": "Two low leather sandals with brass fittings. Both buckles can be lifted away. Centre on the floor between the ankles.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-sun-sandal",
+      "translation": [
+        0.085,
+        0.0,
+        0.013
+      ],
+      "rotation": [
+        0.0,
+        0.09584575,
+        0.0,
+        0.9953962
+      ]
+    },
+    {
+      "id": "lb-roller-buckle",
+      "translation": [
+        0.1319183,
+        0.099,
+        0.023745
+      ],
+      "rotation": [
+        0.54562098,
+        0.44977522,
+        0.44977522,
+        -0.54562098
+      ]
+    },
+    {
+      "id": "lb-sun-sandal",
+      "state": "right",
+      "translation": [
+        -0.085,
+        0.0,
+        -0.013
+      ],
+      "rotation": [
+        0.0,
+        -0.0784591,
+        0.0,
+        0.99691733
+      ]
+    },
+    {
+      "id": "lb-roller-buckle",
+      "translation": [
+        -0.1315147,
+        0.099,
+        -0.0006241
+      ],
+      "rotation": [
+        0.45922912,
+        -0.53768821,
+        0.53768821,
+        0.45922912
+      ]
+    }
+  ]
+}

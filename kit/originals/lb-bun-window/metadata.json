@@ -1,0 +1,76 @@
+{
+  "id": "lb-bun-window",
+  "name": "Canted bakery window",
+  "category": "Architecture",
+  "tags": [
+    "shopfront",
+    "bakery",
+    "canted",
+    "bay",
+    "shop",
+    "window",
+    "loaf",
+    "bread",
+    "baguettes",
+    "currants",
+    "buns",
+    "croissants",
+    "brass",
+    "gilded",
+    "wheat",
+    "sugar",
+    "front",
+    "display",
+    "glazed",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/baypanel.py#glasscase",
+  "description": "An angled display with a striped valance and painted shelves. One projecting 2.2 m bay. Two fit at X ±1.82 m beside a central 1.44 m door.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 10
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Evening",
+      "description": "An angled display with a striped valance and painted shelves. One projecting 2.2 m bay. Two fit at X ±1.82 m beside a central 1.44 m door.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "day",
+      "name": "Daylight",
+      "description": "Cool daylight over the loaves.",
+      "lods": [
+        "distant-day"
+      ]
+    },
+    {
+      "id": "clear",
+      "name": "Open display",
+      "description": "Open lights and a bare sill at 851 mm for your own stock."
+    },
+    {
+      "id": "distant",
+      "name": "Distant evening",
+      "description": "Lit bay, with real sloping sides."
+    },
+    {
+      "id": "distant-day",
+      "name": "Distant daylight",
+      "description": "Sunlit bay without an emission map."
+    }
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "id": "vale-willow-picnic",
+  "name": "Picnic with cherries and cards",
+  "category": "Food",
+  "tags": [
+    "picnic",
+    "cherry",
+    "chicken",
+    "fork",
+    "tablecloth",
+    "games",
+    "wineglass",
+    "cards",
+    "fruit"
+  ],
+  "description": "Four empty glasses, a single fork and a whole roast on a checked cloth. The cherries and cards can be moved individually.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 46
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "vale-checked-cloth"
+    },
+    {
+      "id": "vale-oval-platter",
+      "translation": [
+        -0.453,
+        0.005,
+        -0.267
+      ],
+      "rotation": [
+        0.0,
+        0.48480962,
+        0.0,
+        0.87461971
+      ]
+    },
+    {
+      "id": "vale-roast-hen",
+      "translation": [
+        -0.46,
+        0.019,
+        -0.27
+      ],
+      "rotation": [
+        0.0,
+        0.48480962,
+        0.0,
+        0.87461971
+      ]
+    },
+    {
+      "id": "vale-best-fork",
+      "translation": [
+        -0.364,
+        0.005,
+        -0.007
+      ],
+      "rotation": [
+        0.0,
+        0.25038,
+        0.0,
+        0.96814764
+      ]
+    },
+    {
+      "id": "vale-gilt-wineglass",
+      "translation": [
+        -0.128,
+        0.005,
+        -0.363
+      ]
+    },
+    {
+      "id": "vale-gilt-wineglass",
+      "translation": [
+        -0.201,
+        0.005,
+        -0.271
+      ]
+    },
+    {
+      "id": "vale-gilt-wineglass",
+      "translation": [
+        0.015,
+        0.005,
+        -0.414
+      ]
+    },
+    {
+      "id": "vale-gilt-wineglass",
+      "translation": [
+        -0.032,
+        0.005,
+        -0.308
+      ]
+    },
+    {
+      "id": "lb-bun-bag",
+      "state": "open",
+      "translation": [
+        0.54,
+        0.005,
+        -0.261
+      ],
+      "rotation": [
+        0.0,
+        -0.23344536,
+        0.0,
+        0.97236992
+      ],
+      "scale": [
+        0.71,
+        0.358,
+        0.71
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.511,
+        0.0056,
+        -0.288
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.511,
+        0.0056,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        0.96814764,
+        0.0,
+        0.25038
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.511,
+        0.0056,
+        -0.232
+      ],
+      "rotation": [
+        0.0,
+        0.48480962,
+        0.0,
+        -0.87461971
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.54,
+        0.0056,
+        -0.288
+      ],
+      "rotation": [
+        0.0,
+        -0.72537437,
+        0.0,
+        -0.68835458
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.54,
+        0.0056,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        -0.8480481,
+        0.0,
+        0.52991926
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.54,
+        0.0056,
+        -0.232
+      ],
+      "rotation": [
+        0.0,
+        0.3007058,
+        0.0,
+        0.95371695
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.569,
+        0.0056,
+        -0.288
+      ],
+      "rotation": [
+        0.0,
+        0.99862953,
+        0.0,
+        -0.05233596
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.569,
+        0.0056,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        0.19936793,
+        0.0,
+        -0.9799247
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.569,
+        0.0056,
+        -0.232
+      ],
+      "rotation": [
+        0.0,
+        -0.89879405,
+        0.0,
+        -0.43837115
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.511,
+        0.0316,
+        -0.288
+      ],
+      "rotation": [
+        0.0,
+        -0.64944805,
+        0.0,
+        0.76040597
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.511,
+        0.0316,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        0.57357644,
+        0.0,
+        0.81915204
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.511,
+        0.0316,
+        -0.232
+      ],
+      "rotation": [
+        0.0,
+        0.93667219,
+        0.0,
+        -0.35020738
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.54,
+        0.0316,
+        -0.288
+      ],
+      "rotation": [
+        0.0,
+        -0.10452846,
+        0.0,
+        -0.9945219
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.54,
+        0.0316,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        -0.98901586,
+        0.0,
+        -0.14780941
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.54,
+        0.0316,
+        -0.232
+      ],
+      "rotation": [
+        0.0,
+        -0.39073113,
+        0.0,
+        0.92050485
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.569,
+        0.0316,
+        -0.288
+      ],
+      "rotation": [
+        0.0,
+        0.79335334,
+        0.0,
+        0.60876143
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.569,
+        0.0316,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        0.78801075,
+        0.0,
+        -0.61566148
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.569,
+        0.0316,
+        -0.232
+      ],
+      "rotation": [
+        0.0,
+        -0.39874907,
+        0.0,
+        -0.91706007
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.511,
+        0.0576,
+        -0.288
+      ],
+      "rotation": [
+        0.0,
+        -0.98768834,
+        0.0,
+        0.15643447
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.511,
+        0.0576,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        -0.09584575,
+        0.0,
+        0.9953962
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.511,
+        0.0576,
+        -0.232
+      ],
+      "rotation": [
+        0.0,
+        0.93969262,
+        0.0,
+        0.34202014
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.54,
+        0.0576,
+        -0.288
+      ],
+      "rotation": [
+        0.0,
+        0.56640624,
+        0.0,
+        -0.82412619
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.54,
+        0.0576,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        -0.65605903,
+        0.0,
+        -0.75470958
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.54,
+        0.0576,
+        -0.232
+      ],
+      "rotation": [
+        0.0,
+        -0.89493436,
+        0.0,
+        0.44619781
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.569,
+        0.0576,
+        -0.288
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.569,
+        0.0576,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        0.99904822,
+        0.0,
+        0.04361939
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "state": "picked",
+      "translation": [
+        0.569,
+        0.0576,
+        -0.232
+      ],
+      "rotation": [
+        0.0,
+        0.2923717,
+        0.0,
+        -0.95630476
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "translation": [
+        0.511,
+        0.0836,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        -0.85264016,
+        0.0,
+        -0.52249856
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "translation": [
+        0.54,
+        0.0836,
+        -0.288
+      ],
+      "rotation": [
+        0.0,
+        -0.7193398,
+        0.0,
+        0.69465837
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "translation": [
+        0.54,
+        0.0836,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        0.49242356,
+        0.0,
+        0.8703557
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "translation": [
+        0.54,
+        0.0836,
+        -0.232
+      ],
+      "rotation": [
+        0.0,
+        0.96592583,
+        0.0,
+        -0.25881905
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "translation": [
+        0.569,
+        0.0836,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        -0.00872654,
+        0.0,
+        -0.99996192
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "translation": [
+        0.45,
+        0.005,
+        -0.184
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "translation": [
+        0.49,
+        0.005,
+        -0.151
+      ],
+      "rotation": [
+        0.0,
+        0.71325045,
+        0.0,
+        0.70090926
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "translation": [
+        0.402,
+        0.005,
+        -0.201
+      ],
+      "rotation": [
+        0.0,
+        0.9998477,
+        0.0,
+        -0.01745241
+      ]
+    },
+    {
+      "id": "vale-heart-cherry",
+      "translation": [
+        0.314,
+        0.005,
+        0.156
+      ],
+      "rotation": [
+        0.0,
+        0.68835458,
+        0.0,
+        -0.72537437
+      ]
+    },
+    {
+      "id": "vale-playing-card",
+      "state": "two-diamonds",
+      "translation": [
+        -0.483,
+        0.00525,
+        0.292
+      ],
+      "rotation": [
+        0.0,
+        0.30901699,
+        0.0,
+        0.95105652
+      ]
+    },
+    {
+      "id": "vale-playing-card",
+      "state": "ace-spades",
+      "translation": [
+        -0.209,
+        0.005287,
+        0.209
+      ],
+      "rotation": [
+        0.0,
+        0.06975647,
+        0.0,
+        0.99756405
+      ]
+    },
+    {
+      "id": "vale-playing-card",
+      "translation": [
+        0.609,
+        0.005324,
+        0.21
+      ],
+      "rotation": [
+        0.0,
+        -0.190809,
+        0.0,
+        0.98162718
+      ]
+    },
+    {
+      "id": "vale-playing-card",
+      "state": "six-spades",
+      "translation": [
+        0.143,
+        0.005361,
+        -0.093
+      ],
+      "rotation": [
+        0.0,
+        -0.09584575,
+        0.0,
+        0.9953962
+      ]
+    },
+    {
+      "id": "vale-playing-card",
+      "state": "three-clubs",
+      "translation": [
+        0.67,
+        0.005398,
+        -0.112
+      ],
+      "rotation": [
+        0.0,
+        0.14780941,
+        0.0,
+        0.98901586
+      ]
+    },
+    {
+      "id": "vale-playing-card",
+      "state": "four-diamonds",
+      "translation": [
+        0.051,
+        0.005435,
+        0.136
+      ],
+      "rotation": [
+        0.0,
+        0.44619781,
+        0.0,
+        0.89493436
+      ]
+    }
+  ]
+}

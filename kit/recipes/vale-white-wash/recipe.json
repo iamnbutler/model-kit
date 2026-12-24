@@ -1,0 +1,86 @@
+{
+  "id": "vale-white-wash",
+  "name": "White sheets in the breeze",
+  "category": "Garden",
+  "tags": [
+    "sheets",
+    "laundry",
+    "clothesline",
+    "pegs",
+    "breeze",
+    "garden"
+  ],
+  "description": "Two white sheets, four split pegs and a double span of cotton line.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 11
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "vale-washing-posts"
+    },
+    {
+      "id": "vale-cherry-linen",
+      "state": "line",
+      "translation": [
+        -1.29,
+        2.106,
+        0.0
+      ]
+    },
+    {
+      "id": "vale-cherry-linen",
+      "state": "line",
+      "translation": [
+        1.29,
+        2.106,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.927,
+        0.84
+      ]
+    },
+    {
+      "id": "vale-dolly-peg",
+      "translation": [
+        -2.49,
+        2.106,
+        0.0
+      ]
+    },
+    {
+      "id": "vale-dolly-peg",
+      "translation": [
+        -0.09,
+        2.106,
+        0.0
+      ]
+    },
+    {
+      "id": "vale-dolly-peg",
+      "translation": [
+        0.09,
+        2.106,
+        0.0
+      ]
+    },
+    {
+      "id": "vale-dolly-peg",
+      "translation": [
+        2.49,
+        2.106,
+        0.0
+      ]
+    }
+  ]
+}

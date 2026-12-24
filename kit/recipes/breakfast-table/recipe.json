@@ -1,0 +1,153 @@
+{
+  "id": "breakfast-table",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Breakfast table",
+  "category": "Furniture",
+  "description": "A pine table set with a striped runner, a loaf on a board and two turned chairs.",
+  "tags": [
+    "breakfast",
+    "table",
+    "cottage",
+    "stylized"
+  ],
+  "parts": [
+    {
+      "id": "tw-pine-kitchen-table",
+      "translation": [
+        -4.768371586472142e-09,
+        0,
+        8.493661884934056e-09
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-sage-chair",
+      "translation": [
+        -0.9988257058727229,
+        -0.0015017298283055425,
+        -0.06283692467275548
+      ],
+      "rotation": [
+        0,
+        0.6556174166971402,
+        0,
+        0.7550932412115529
+      ]
+    },
+    {
+      "id": "tw-walnut-chair",
+      "translation": [
+        1.027888456368097,
+        -0.0015017298283055425,
+        0.13217669979698587
+      ],
+      "rotation": [
+        0,
+        -0.6209859870365597,
+        0,
+        0.7838216658808492
+      ]
+    },
+    {
+      "id": "tw-linen-table-runner",
+      "translation": [
+        -0.2850000086426735,
+        0.5569999814033508,
+        1.043081288010228e-09
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-blue-rimmed-bowl",
+      "translation": [
+        -0.2849999862909317,
+        0.8019999861717224,
+        0.06999999761581421
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-oak-cutting-board",
+      "translation": [
+        0.40289909195154905,
+        0.7850000262260437,
+        0.041000013351440434
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-scored-loaf",
+      "translation": [
+        0.3192387920618057,
+        0.7590000033378601,
+        0.006276627182960515
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-rocking-duck",
+      "translation": [
+        0.520136374332305,
+        0.7948799729347229,
+        -0.26959925236447935
+      ],
+      "rotation": [
+        0,
+        -0.23770262642713458,
+        0,
+        0.9713379748520297
+      ]
+    },
+    {
+      "id": "tw-braided-kitchen-rug",
+      "translation": [
+        -4.768371586472142e-09,
+        0.008999999612569809,
+        4.768371586472142e-09
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

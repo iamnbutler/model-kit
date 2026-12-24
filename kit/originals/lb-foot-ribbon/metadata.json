@@ -1,0 +1,58 @@
+{
+  "id": "lb-foot-ribbon",
+  "name": "Long clay paring",
+  "category": "Tools",
+  "tags": [
+    "pottery",
+    "workshop",
+    "sweep",
+    "debris",
+    "floor",
+    "clay",
+    "trimmings",
+    "wheel",
+    "coil",
+    "spiral",
+    "curl",
+    "shaving",
+    "orange",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/parings.py#curl",
+  "description": "A thin loop of terracotta trimmed from the foot of a pot. Set the foot of the piece directly on the work surface.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 42
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Solid closed forms without transparency. A narrow triangular cut catches the light along one edge.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A thin loop of terracotta trimmed from the foot of a pot. Set the foot of the piece directly on the work surface.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Fewer segments."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Just the broad shapes for groupings."
+    }
+  ]
+}

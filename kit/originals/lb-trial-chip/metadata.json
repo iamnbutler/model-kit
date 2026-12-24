@@ -1,0 +1,53 @@
+{
+  "id": "lb-trial-chip",
+  "name": "Plate fragment for brush trials",
+  "category": "Tools",
+  "tags": [
+    "plate",
+    "fragment",
+    "broken",
+    "chip",
+    "scrap",
+    "art",
+    "painting",
+    "brush",
+    "strokes",
+    "cobalt",
+    "sample",
+    "pottery",
+    "glaze",
+    "test",
+    "ceramic",
+    "porcelain",
+    "sherd",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/innplate.py#scrap",
+  "description": "A brush trial on a piece of creamware. A section of the raised foot keeps the shard balanced on a level surface.",
+  "preview": {
+    "azimuth": -33,
+    "elevation": 54
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The rim and foot share their profile with the green border bread plate. The centre of the support arc is close to the pivot.",
+  "defaultState": "blue",
+  "states": [
+    {
+      "id": "blue",
+      "name": "Four shades of blue",
+      "description": "A brush trial on a piece of creamware. A section of the raised foot keeps the shard balanced on a level surface."
+    },
+    {
+      "id": "clean",
+      "name": "Unpainted",
+      "description": "Piece before brush testing. Original border remains intact."
+    }
+  ]
+}

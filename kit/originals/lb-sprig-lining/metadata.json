@@ -1,0 +1,61 @@
+{
+  "id": "lb-sprig-lining",
+  "name": "Sprig paper and dado",
+  "category": "Architecture",
+  "tags": [
+    "panel",
+    "wall",
+    "dado",
+    "moulding",
+    "wainscot",
+    "lining",
+    "trim",
+    "rail",
+    "skirting",
+    "wallpaper",
+    "stencil",
+    "green",
+    "wood",
+    "cornice",
+    "frieze",
+    "period",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/displayroom.py#room",
+  "description": "A half bay of painted joinery and a hand-blocked climbing sprig. 1.464 m wide by 2.928 m high. Repeat along X against a straight wall. Pivot centred at floor level on the back plane.",
+  "preview": {
+    "azimuth": 18.0,
+    "elevation": 6.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Raised panels",
+      "description": "A half bay of painted joinery and a hand-blocked climbing sprig. 1.464 m wide by 2.928 m high. Repeat along X against a straight wall. Pivot centred at floor level on the back plane.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simpler mouldings and a half-size print."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A 64 × 128 print with the rails in silhouette."
+    }
+  ]
+}

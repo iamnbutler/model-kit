@@ -1,0 +1,32 @@
+{
+  "id": "tw-pink-water-lily",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pink water lily",
+  "category": "Nature",
+  "tags": [
+    "pink",
+    "water",
+    "lily",
+    "pond",
+    "river",
+    "plant",
+    "leaf",
+    "aquatic",
+    "flower",
+    "petals",
+    "stylized"
+  ],
+  "description": "A nine-petalled flower floating on a notched pad.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 38
+  },
+  "license": "CC0-1.0"
+}

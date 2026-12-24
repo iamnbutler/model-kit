@@ -1,0 +1,53 @@
+{
+  "id": "lb-entry-bay",
+  "name": "Passage entrance",
+  "category": "Architecture",
+  "tags": [
+    "street",
+    "door",
+    "external",
+    "yard",
+    "service",
+    "stone",
+    "frame",
+    "panel",
+    "shop",
+    "rear",
+    "stair",
+    "narrow",
+    "2m",
+    "wall",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sideyard.py#passage",
+  "description": "A slim panelled door for service alleys. Set the outer plaster face at Z zero on the 2 m opening, level with the shop floor.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 14
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A slim panelled door for service alleys. Set the outer plaster face at Z zero on the 2 m opening, level with the shop floor.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Painted joinery over a shallow recess."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "tw-market-trestle-table",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Market trestle table",
+  "category": "Furniture",
+  "tags": [
+    "market",
+    "trestle",
+    "table",
+    "stall",
+    "timber",
+    "wooden",
+    "produce",
+    "shop",
+    "counter",
+    "stylized"
+  ],
+  "description": "A broad wooden market table on four square legs.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

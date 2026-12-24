@@ -1,0 +1,41 @@
+{
+  "id": "coast-tunnel-vault",
+  "kind": "model",
+  "name": "Tunnel lining",
+  "category": "Architecture",
+  "tags": [
+    "tunnel",
+    "railway",
+    "bore",
+    "arch",
+    "cutting",
+    "vault",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A twelve metre open barrel, starting at the near end and running along +X.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": -63,
+    "elevation": 12
+  },
+  "defaultState": "through",
+  "states": [
+    {
+      "id": "through",
+      "name": "Through",
+      "description": "A twelve metre open barrel, starting at the near end and running along +X."
+    },
+    {
+      "id": "end",
+      "name": "Dark end",
+      "description": "A short fall into shadow for tunnels seen only from outside."
+    }
+  ]
+}

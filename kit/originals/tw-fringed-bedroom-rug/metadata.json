@@ -1,0 +1,28 @@
+{
+  "id": "tw-fringed-bedroom-rug",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Fringed bedroom rug",
+  "category": "Textiles",
+  "tags": [
+    "fringed",
+    "bedroom",
+    "rug",
+    "cottage",
+    "stylized",
+    "carpet",
+    "mat"
+  ],
+  "description": "Fringed bedroom rug with a bottom-centre pivot. 240 × 0.9 × 386.2 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 49
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

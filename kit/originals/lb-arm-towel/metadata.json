@@ -1,0 +1,61 @@
+{
+  "id": "lb-arm-towel",
+  "name": "Bath sheet on an arm",
+  "category": "Textiles",
+  "tags": [
+    "blue",
+    "towel",
+    "cotton",
+    "folded",
+    "bath",
+    "terry",
+    "swim",
+    "cloth",
+    "drape",
+    "arm",
+    "carrying",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/carryfold.py#carried",
+  "description": "A bath sheet folded in two and doubled over a forearm. Thread the arm along X through the hole centred on the origin. The open ends face +Z.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 10
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "blue",
+  "states": [
+    {
+      "id": "blue",
+      "name": "Plain reverse",
+      "description": "A bath sheet folded in two and doubled over a forearm. Thread the arm along X through the hole centred on the origin. The open ends face +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "sprigs",
+      "name": "Flowered side",
+      "description": "Turn the print out. Both blue edges remain visible under the flowers."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter model with the full folded return still intact."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The two layers merge at this size into a single hanging fold."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "tw-braided-garden-hat",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Braided garden hat",
+  "category": "Textiles",
+  "tags": [
+    "braided",
+    "garden",
+    "hat",
+    "cottage",
+    "stylized",
+    "straw",
+    "sunhat",
+    "ribbon"
+  ],
+  "description": "Braided garden hat with a bottom-centre pivot. 55.8 × 55.8 × 23.1 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "provenance": "Isolated before the hall was batched.",
+  "credit": "Thimblewick workshop",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

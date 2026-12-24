@@ -1,0 +1,27 @@
+{
+  "id": "red-cord",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Red cord and stud",
+  "category": "Hardware",
+  "description": "Two curved lengths of red cord tied around a small brass stud.",
+  "tags": [
+    "red",
+    "cord",
+    "stud",
+    "tie",
+    "string",
+    "brass",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": -9,
+    "elevation": 54
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

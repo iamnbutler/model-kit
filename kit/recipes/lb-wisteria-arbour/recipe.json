@@ -1,0 +1,72 @@
+{
+  "id": "lb-wisteria-arbour",
+  "name": "Flowering arbour",
+  "category": "Garden",
+  "tags": [
+    "purple",
+    "arch",
+    "wisteria",
+    "flowers",
+    "vine",
+    "garden",
+    "overhead",
+    "trellis",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/botany.py#wisteria-arbour",
+  "description": "A timber garden entrance clothed in drooping blooms.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 10
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-vine-frame"
+    },
+    {
+      "id": "lb-wisteria",
+      "translation": [
+        0.0,
+        3.07,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-twining-stem",
+      "translation": [
+        -1.12,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.4539905,
+        0.0,
+        0.89100652
+      ]
+    },
+    {
+      "id": "lb-twining-stem",
+      "translation": [
+        1.12,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.08715574,
+        0.0,
+        0.9961947
+      ]
+    }
+  ]
+}

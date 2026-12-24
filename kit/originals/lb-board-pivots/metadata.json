@@ -1,0 +1,50 @@
+{
+  "id": "lb-board-pivots",
+  "name": "Brass sign pivots",
+  "category": "Hardware",
+  "tags": [
+    "shop",
+    "window",
+    "sign",
+    "screw",
+    "hinge",
+    "mount",
+    "bracket",
+    "brass",
+    "spindle",
+    "roller",
+    "bearing",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/turnboard.py#bracket",
+  "description": "A pair of cast mounts at 776 mm centres, for a rotating window sign. The wood facing the street sits 97 mm ahead of the axle. Align the origin with the spindle.",
+  "preview": {
+    "azimuth": -31,
+    "elevation": 21
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A pair of cast mounts at 776 mm centres, for a rotating window sign. The wood facing the street sits 97 mm ahead of the axle. Align the origin with the spindle.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simplified feet and collars."
+    }
+  ]
+}

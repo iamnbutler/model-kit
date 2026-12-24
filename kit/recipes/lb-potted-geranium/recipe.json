@@ -1,0 +1,124 @@
+{
+  "id": "lb-potted-geranium",
+  "name": "Geranium in terracotta",
+  "category": "Nature",
+  "tags": [
+    "geranium",
+    "red",
+    "flower",
+    "scarlet",
+    "pot",
+    "clay",
+    "front",
+    "outdoor",
+    "summer",
+    "garden",
+    "patio",
+    "doorway",
+    "porch",
+    "pelargonium",
+    "low-poly",
+    "distant",
+    "animation",
+    "breeze"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/flowerbox.py#potted-geranium",
+  "description": "A flowering geranium with eight heads in a round clay planter. Place the centre of the foot on the ground.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 11
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "The same 257 mm soil seat and bottom pivot at every distance. Change the angle for a different arrangement of the flowers.",
+  "parts": [
+    {
+      "id": "lb-doorstep-urn"
+    },
+    {
+      "id": "lb-scarlet-geranium",
+      "translation": [
+        0.0,
+        0.257,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A flowering geranium with eight heads in a round clay planter. Place the centre of the foot on the ground.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A lighter plant and pot for the other end of a room or a row of matching pots.",
+      "parts": [
+        {
+          "id": "lb-doorstep-urn",
+          "state": "room"
+        },
+        {
+          "id": "lb-scarlet-geranium",
+          "state": "light",
+          "translation": [
+            0.0,
+            0.257,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A whole flowering pot in two small draws. For borders and distant windows.",
+      "parts": [
+        {
+          "id": "lb-doorstep-urn",
+          "state": "distant"
+        },
+        {
+          "id": "lb-scarlet-geranium",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.257,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze",
+      "description": "Leaves and petals tremble independently, with the base of the plant fixed to the soil.",
+      "parts": [
+        {
+          "id": "lb-doorstep-urn"
+        },
+        {
+          "id": "lb-scarlet-geranium",
+          "state": "breeze",
+          "translation": [
+            0.0,
+            0.257,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

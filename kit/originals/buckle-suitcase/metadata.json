@@ -1,0 +1,27 @@
+{
+  "id": "buckle-suitcase",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Oxblood suitcase",
+  "category": "Containers",
+  "description": "Oxblood case with reinforced corners, buckles, tag and lighthouse stamp. Floor pivot, approximately 71 cm tall with handle.",
+  "tags": [
+    "oxblood",
+    "suitcase",
+    "luggage",
+    "leather",
+    "case",
+    "travel",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

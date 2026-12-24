@@ -1,0 +1,230 @@
+{
+  "id": "lb-dressed-sash",
+  "name": "Marigold window",
+  "category": "Architecture",
+  "tags": [
+    "sash",
+    "window",
+    "opening",
+    "air",
+    "raised",
+    "curtains",
+    "pleats",
+    "drapery",
+    "linen",
+    "view",
+    "lime",
+    "plaster",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/drawnlinen.py#dressed-sash",
+  "description": "A pair of light summer curtains at a raised sash. The placement origin is on the floor against the inner wall.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 11
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-lime-sash"
+    },
+    {
+      "id": "lb-box-sash",
+      "state": "raised",
+      "translation": [
+        0.0,
+        0.762,
+        -0.122
+      ]
+    },
+    {
+      "id": "lb-sash-pole",
+      "translation": [
+        0.0,
+        2.527,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-marigold-curtains",
+      "translation": [
+        0.0,
+        2.527,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A pair of light summer curtains at a raised sash. The placement origin is on the floor against the inner wall.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-lime-sash",
+          "state": "room"
+        },
+        {
+          "id": "lb-box-sash",
+          "state": "room-up",
+          "translation": [
+            0.0,
+            0.762,
+            -0.122
+          ]
+        },
+        {
+          "id": "lb-sash-pole",
+          "state": "room",
+          "translation": [
+            0.0,
+            2.527,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-marigold-curtains",
+          "state": "room",
+          "translation": [
+            0.0,
+            2.527,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-lime-sash",
+          "state": "distant"
+        },
+        {
+          "id": "lb-box-sash",
+          "state": "distant-up",
+          "translation": [
+            0.0,
+            0.762,
+            -0.122
+          ]
+        },
+        {
+          "id": "lb-sash-pole",
+          "state": "distant",
+          "translation": [
+            0.0,
+            2.527,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-marigold-curtains",
+          "state": "distant",
+          "translation": [
+            0.0,
+            2.527,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze",
+      "description": "Open sash with a breeze.",
+      "parts": [
+        {
+          "id": "lb-lime-sash"
+        },
+        {
+          "id": "lb-box-sash",
+          "state": "raised",
+          "translation": [
+            0.0,
+            0.762,
+            -0.122
+          ]
+        },
+        {
+          "id": "lb-sash-pole",
+          "translation": [
+            0.0,
+            2.527,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-marigold-curtains",
+          "state": "air",
+          "translation": [
+            0.0,
+            2.527,
+            0.0
+          ]
+        }
+      ],
+      "lods": [
+        "breeze-room"
+      ]
+    },
+    {
+      "id": "breeze-room",
+      "name": "Breeze, room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-lime-sash",
+          "state": "room"
+        },
+        {
+          "id": "lb-box-sash",
+          "state": "room-up",
+          "translation": [
+            0.0,
+            0.762,
+            -0.122
+          ]
+        },
+        {
+          "id": "lb-sash-pole",
+          "state": "room",
+          "translation": [
+            0.0,
+            2.527,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-marigold-curtains",
+          "state": "room-air",
+          "translation": [
+            0.0,
+            2.527,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lb-tidal-pile",
+  "name": "Banded mooring pile",
+  "category": "Waterfront",
+  "tags": [
+    "dock",
+    "timber",
+    "piling",
+    "post",
+    "bollard",
+    "landing",
+    "wharf",
+    "tidal",
+    "river",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dock.py#pile",
+  "description": "Rough oak with an iron hoop and a dark wet foot. Set the origin at low water. Pairs flank a 1.34 m deck.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 31
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Rough oak with an iron hoop and a dark wet foot. Set the origin at low water. Pairs flank a 1.34 m deck.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Six-sided far bank piling, lined up on the same tide mark."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "dressed-runner",
+  "kind": "model",
+  "category": "Equipment",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "provenance": "Related CC0 1.0 original by Thimblewick workshop (tw-rotating-millstone). All new work is original CC0 1.0. No external art inputs.",
+  "notes": "Parent tw-rotating-millstone. Retained the stone, bed, markings and material. Cut a spindle passage through the stationary bed. Put the upper post on the runner and shortened its projection to clear the roof. The bed stays fixed. Rotate only Grinding. The square spindle opening is lined by the bearing in stone-loft-frame. No motion clip.",
+  "name": "Dressed millstone and runner",
+  "description": "A stationary wooden bed and a furrowed stone runner. The top spindle and dressed stone share a working pivot.",
+  "preview": {
+    "azimuth": -31,
+    "elevation": 31
+  },
+  "tags": [
+    "watermill",
+    "flour",
+    "grain",
+    "millstone",
+    "runner",
+    "stone",
+    "spindle",
+    "grinding",
+    "bed",
+    "burr",
+    "furrow"
+  ],
+  "placement": {
+    "Origin": "Base centre",
+    "Axis": "Positive Y",
+    "Runner": "Grinding at Y = 1.265 m",
+    "Drive": "Allow a half-width of 134 mm at the bed passage"
+  }
+}

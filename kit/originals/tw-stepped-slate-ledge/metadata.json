@@ -1,0 +1,31 @@
+{
+  "id": "tw-stepped-slate-ledge",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Stepped slate ledge",
+  "category": "Nature",
+  "tags": [
+    "stepped",
+    "slate",
+    "ledge",
+    "stone",
+    "shelf",
+    "cliff",
+    "rock",
+    "stylized",
+    "slate-shelves"
+  ],
+  "family": "slate-shelves",
+  "description": "A faceted rock with a painted surface fitted to its individual faces.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 27
+  },
+  "license": "CC0-1.0"
+}

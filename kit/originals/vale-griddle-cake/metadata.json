@@ -1,0 +1,25 @@
+{
+  "id": "vale-griddle-cake",
+  "name": "Griddle cake",
+  "category": "Food",
+  "tags": [
+    "pancake",
+    "breakfast",
+    "griddle",
+    "cake",
+    "butter"
+  ],
+  "description": "Stack the cakes at 11.5 mm intervals. Turn to vary the browned top.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 32
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

@@ -1,0 +1,62 @@
+{
+  "id": "lb-chestnut-urn",
+  "name": "Chestnut storage urn",
+  "category": "Containers",
+  "tags": [
+    "large",
+    "vessel",
+    "red",
+    "brown",
+    "urn",
+    "jar",
+    "storage",
+    "flared",
+    "shoulder",
+    "ceramic",
+    "clay",
+    "pottery",
+    "thrown",
+    "salt",
+    "glaze",
+    "craft",
+    "shop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/saltglaze.py#L136",
+  "description": "A tall storage urn with a short straight collar. Rust-red slip, incised double ring and bare foot. 337 mm tall. Origin centred on the foot.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 23
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One continuous shell. Original shared salt-glaze tile with relief, crackle and roughness. No baked highlights.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "A tall storage urn with a short straight collar. Rust-red slip, incised double ring and bare foot. 337 mm tall. Origin centred on the foot.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "Open profile and reduced fleck pattern."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Small silhouette and simple colour for a room. Use the full profile to fill the jar."
+    }
+  ]
+}

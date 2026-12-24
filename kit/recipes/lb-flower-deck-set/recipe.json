@@ -1,0 +1,167 @@
+{
+  "id": "lb-flower-deck-set",
+  "name": "Steamer with a blue towel",
+  "category": "Furniture",
+  "tags": [
+    "deck",
+    "chair",
+    "steamer",
+    "chaise",
+    "wicker",
+    "cane",
+    "towel",
+    "summer",
+    "pillow",
+    "cream",
+    "recliner",
+    "low",
+    "seat",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/cooltowel.py#flower-deck-set",
+  "description": "A curved cane steamer chair dressed with a honey-coloured cushion, washed linen, a loose quilted pillow and an indigo bath sheet. All five pieces can be removed or replaced.",
+  "preview": {
+    "azimuth": 34.0,
+    "elevation": 18.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-scallop-steamer"
+    },
+    {
+      "id": "lb-channel-squab"
+    },
+    {
+      "id": "lb-porch-linen"
+    },
+    {
+      "id": "lb-quilted-rest",
+      "translation": [
+        -0.4221704,
+        0.4178626,
+        -0.014
+      ],
+      "scale": [
+        0.884,
+        0.884,
+        0.884
+      ],
+      "rotation": [
+        0.317236046,
+        0.631488054,
+        0.320621234,
+        -0.630702904
+      ]
+    },
+    {
+      "id": "lb-gathered-sprigs"
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A curved cane steamer chair dressed with a honey-coloured cushion, washed linen, a loose quilted pillow and an indigo bath sheet. All five pieces can be removed or replaced.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-scallop-steamer",
+          "state": "room"
+        },
+        {
+          "id": "lb-channel-squab",
+          "state": "room"
+        },
+        {
+          "id": "lb-porch-linen",
+          "state": "room"
+        },
+        {
+          "id": "lb-quilted-rest",
+          "state": "room",
+          "translation": [
+            -0.4261897,
+            0.4083789,
+            -0.014
+          ],
+          "scale": [
+            0.884,
+            0.884,
+            0.884
+          ],
+          "rotation": [
+            -0.315420712,
+            -0.613008751,
+            -0.322012396,
+            0.648874458
+          ]
+        },
+        {
+          "id": "lb-gathered-sprigs",
+          "state": "room"
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-scallop-steamer",
+          "state": "distant"
+        },
+        {
+          "id": "lb-channel-squab",
+          "state": "distant"
+        },
+        {
+          "id": "lb-porch-linen",
+          "state": "distant"
+        },
+        {
+          "id": "lb-quilted-rest",
+          "state": "distant",
+          "translation": [
+            -0.4244714,
+            0.4091152,
+            -0.014
+          ],
+          "scale": [
+            0.884,
+            0.884,
+            0.884
+          ],
+          "rotation": [
+            -0.3158142,
+            -0.597196616,
+            -0.320354899,
+            0.664071029
+          ]
+        },
+        {
+          "id": "lb-gathered-sprigs",
+          "state": "distant"
+        }
+      ]
+    }
+  ]
+}

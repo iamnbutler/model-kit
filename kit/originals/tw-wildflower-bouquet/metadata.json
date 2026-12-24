@@ -1,0 +1,27 @@
+{
+  "id": "tw-wildflower-bouquet",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Wildflower bouquet",
+  "category": "Garden",
+  "tags": [
+    "wildflower",
+    "bouquet",
+    "cottage",
+    "stylized",
+    "flowers",
+    "vase"
+  ],
+  "description": "Wildflower bouquet with a bottom-centre pivot. 38.6 × 60.7 × 41.2 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

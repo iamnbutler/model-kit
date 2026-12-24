@@ -1,0 +1,27 @@
+{
+  "id": "tw-striped-cushion",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Striped cushion",
+  "category": "Textiles",
+  "tags": [
+    "striped",
+    "cushion",
+    "cottage",
+    "stylized",
+    "pillow",
+    "bedding"
+  ],
+  "description": "Striped cushion with a bottom-centre pivot. 50.5 × 47.7 × 29.5 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

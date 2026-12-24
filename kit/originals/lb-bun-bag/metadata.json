@@ -1,0 +1,56 @@
+{
+  "id": "lb-bun-bag",
+  "name": "Striped paper bag",
+  "category": "Containers",
+  "tags": [
+    "bakery",
+    "paper",
+    "bag",
+    "groceries",
+    "roll",
+    "parcel",
+    "goods",
+    "lunch",
+    "bread",
+    "folded",
+    "gusset",
+    "flour",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/greaseproof.py#bag",
+  "description": "A flower bun fits through the wide mouth. Base centre pivot. The rolled lip faces forward.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 21
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "folded",
+  "states": [
+    {
+      "id": "folded",
+      "name": "Folded down",
+      "description": "A flower bun fits through the wide mouth. Base centre pivot. The rolled lip faces forward.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "An empty, standing bag. Red stripes mark the two edges."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Closed and pressed flat at the top for a display or a van shelf."
+    }
+  ]
+}

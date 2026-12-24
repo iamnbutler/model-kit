@@ -1,0 +1,50 @@
+{
+  "id": "wk-tower-windmill",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Tower windmill",
+  "category": "Buildings",
+  "tags": [
+    "windmill",
+    "mill",
+    "sails",
+    "tower",
+    "grain",
+    "working",
+    "animated",
+    "village",
+    "architecture",
+    "timber",
+    "plaster",
+    "brick",
+    "stylized"
+  ],
+  "description": "A tapered grain mill with a timber gallery, a tiled boat cap and striped linen sails that turn at six rpm.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Refitted the gallery, pushed the shaft forward and rigged the linen sails.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/windmill",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. windmill_tower_a, windmill_cap_a, windmill_sails_a, windmill_gallery_a. Retains the tapered tower shell and the boat-cap hull. The original sails and gallery supply dimensions only. New mesh details, vertex colours and finishes for Model Kit. Animation authored for this model.",
+  "notes": "Tower foot at ground level, door facing +Z. The ten-second loop turns about (0, 6.55, 3.28) m. Below 2 m, keep X from −2.81 to +2.81 and Z from 3.16 to 3.46 m clear. Approach from the side. Exterior only.",
+  "preview": {
+    "azimuth": -18,
+    "elevation": 16
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Entry": "Approach from the side",
+    "Door": "Faces +Z · exterior only",
+    "Sails": "10 s per turn",
+    "Axle centre": "(0, 6.55, 3.28) m",
+    "Sails below 2 m": "X ±2.81 m · Z 3.16–3.46 m"
+  }
+}

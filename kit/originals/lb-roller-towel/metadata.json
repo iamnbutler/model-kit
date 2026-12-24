@@ -1,0 +1,34 @@
+{
+  "id": "lb-roller-towel",
+  "name": "Striped hand towel",
+  "category": "Textiles",
+  "tags": [
+    "rolled",
+    "hand",
+    "towel",
+    "cotton",
+    "linen",
+    "wash",
+    "kitchen",
+    "bathroom",
+    "pottery",
+    "roller",
+    "cloth",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/fabric.py#towel",
+  "description": "Two unequal dry ends draped around a 32 mm bar. The pivot lies on the bar centreline.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 15
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

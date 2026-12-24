@@ -1,0 +1,93 @@
+{
+  "id": "vale-copper-rail",
+  "name": "Three pans on a brass rod",
+  "category": "Kitchen",
+  "tags": [
+    "copper",
+    "rail",
+    "pans",
+    "saucepan",
+    "skillet",
+    "griddle",
+    "kitchen",
+    "brass"
+  ],
+  "description": "Three graduated copper pans on a turned rail, with two wall brackets. Set the rail height at the mounting point.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 14
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "tw-copper-pan-rail",
+      "translation": [
+        0.0,
+        0.0,
+        0.111
+      ],
+      "scale": [
+        0.587,
+        0.587,
+        0.587
+      ]
+    },
+    {
+      "id": "lb-oak-peg",
+      "translation": [
+        -0.536,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-oak-peg",
+      "translation": [
+        0.536,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "tw-large-copper-pan",
+      "translation": [
+        -0.349,
+        -0.383966,
+        0.111
+      ],
+      "scale": [
+        0.682,
+        0.682,
+        0.682
+      ]
+    },
+    {
+      "id": "tw-large-copper-pan",
+      "translation": [
+        0.0,
+        -0.480239,
+        0.111
+      ],
+      "scale": [
+        0.853,
+        0.853,
+        0.853
+      ]
+    },
+    {
+      "id": "tw-large-copper-pan",
+      "translation": [
+        0.36,
+        -0.563,
+        0.111
+      ]
+    }
+  ]
+}

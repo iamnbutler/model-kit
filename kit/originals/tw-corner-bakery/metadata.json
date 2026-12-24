@@ -1,0 +1,50 @@
+{
+  "id": "tw-corner-bakery",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Corner bakery",
+  "category": "Buildings",
+  "tags": [
+    "corner",
+    "bakery",
+    "bread",
+    "loaf",
+    "store",
+    "shop",
+    "timber",
+    "awning",
+    "building",
+    "architecture",
+    "exterior",
+    "town",
+    "stylized"
+  ],
+  "description": "A timber bakery with two shop windows, a hanging loaf sign and an ochre awning.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Levelled the base, detached the exterior and extended the same joinery to the back. Replaced the individual shingles and any window stock with surface colours from the source meshes. No lettering or surrounding street props.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A timber bakery with two shop windows, a hanging loaf sign and an ochre awning.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Solid roof and simplified fittings for distant views. Same origin and footprint as the near version."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lb-flower-saucer",
+  "name": "Flower rim saucer",
+  "category": "Kitchen",
+  "tags": [
+    "cup",
+    "saucer",
+    "tea",
+    "cobalt",
+    "gilt",
+    "porcelain",
+    "china",
+    "bird",
+    "blue",
+    "flowers",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/kiln.py#plate",
+  "description": "A swallow appears as the cup is lifted. Set the foot of a cup 7 mm above the table.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 51
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A swallow appears as the cup is lifted. Set the foot of a cup 7 mm above the table.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A thinner section with the same centre well."
+    }
+  ]
+}

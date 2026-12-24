@@ -1,0 +1,235 @@
+{
+  "id": "lb-under-the-hatchet",
+  "name": "Under the hatchet",
+  "category": "Equipment",
+  "tags": [
+    "outdoor",
+    "kindling",
+    "yard",
+    "firewood",
+    "stove",
+    "ash",
+    "tool",
+    "cut",
+    "wood",
+    "timber",
+    "block",
+    "axe",
+    "split",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/kindling.py#under-the-hatchet",
+  "description": "The ash block stands at the centre. Two splits lie beside it. A third stands on its cut end. The axe rests in a notch to the right, with the handle out along positive X.",
+  "preview": {
+    "azimuth": 27.0,
+    "elevation": 27.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Four working faces of ash and one old hand axe. Each is a separate placement.",
+  "parts": [
+    {
+      "id": "lb-ash-chopping-round"
+    },
+    {
+      "id": "lb-ash-hand-axe",
+      "translation": [
+        0.125,
+        0.550807,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        -0.0797856,
+        0.78651,
+        0.042179
+      ],
+      "rotation": [
+        -0.67620958,
+        -0.20673802,
+        -0.20673802,
+        0.67620958
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        -0.0531503,
+        0.0,
+        0.482068
+      ],
+      "rotation": [
+        0.0,
+        0.53729961,
+        0.0,
+        0.84339145
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        -0.3808605,
+        0.0,
+        0.2141874
+      ],
+      "rotation": [
+        0.0,
+        -0.1287956,
+        0.0,
+        0.99167116
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "The ash block stands at the centre. Two splits lie beside it. A third stands on its cut end. The axe rests in a notch to the right, with the handle out along positive X.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A smaller set for the far side of the garden. Keep the same origin.",
+      "parts": [
+        {
+          "id": "lb-ash-chopping-round",
+          "state": "room"
+        },
+        {
+          "id": "lb-ash-hand-axe",
+          "state": "room",
+          "translation": [
+            0.125,
+            0.550807,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            -0.0797856,
+            0.78651,
+            0.042179
+          ],
+          "rotation": [
+            -0.67620958,
+            -0.20673802,
+            -0.20673802,
+            0.67620958
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            -0.0531503,
+            0.0,
+            0.482068
+          ],
+          "rotation": [
+            0.0,
+            0.53729961,
+            0.0,
+            0.84339145
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            -0.3808605,
+            0.0,
+            0.2141874
+          ],
+          "rotation": [
+            0.0,
+            -0.1287956,
+            0.0,
+            0.99167116
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Five placements in vertex colour for a view from the street.",
+      "parts": [
+        {
+          "id": "lb-ash-chopping-round",
+          "state": "distant"
+        },
+        {
+          "id": "lb-ash-hand-axe",
+          "state": "distant",
+          "translation": [
+            0.125,
+            0.550807,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-distant",
+          "translation": [
+            -0.0797856,
+            0.78651,
+            0.042179
+          ],
+          "rotation": [
+            -0.67620958,
+            -0.20673802,
+            -0.20673802,
+            0.67620958
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "distant",
+          "translation": [
+            -0.0531503,
+            0.0,
+            0.482068
+          ],
+          "rotation": [
+            0.0,
+            0.53729961,
+            0.0,
+            0.84339145
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-distant",
+          "translation": [
+            -0.3808605,
+            0.0,
+            0.2141874
+          ],
+          "rotation": [
+            0.0,
+            -0.1287956,
+            0.0,
+            0.99167116
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tw-floor-basket-plant",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Floor basket plant",
+  "category": "Garden",
+  "tags": [
+    "floor",
+    "basket",
+    "plant",
+    "cottage",
+    "stylized",
+    "wicker",
+    "pot"
+  ],
+  "description": "Floor basket plant with a bottom-centre pivot. 109.4 × 102.8 × 109.3 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

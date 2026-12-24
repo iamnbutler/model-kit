@@ -1,0 +1,56 @@
+{
+  "id": "vale-bath-towel",
+  "name": "Geranium bath towel",
+  "category": "Textiles",
+  "tags": [
+    "towel",
+    "red",
+    "bath",
+    "cloth",
+    "cotton",
+    "laundry",
+    "linen",
+    "terry"
+  ],
+  "description": "Triple fold with double ochre selvedge. Stack with a 64 mm pitch.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 30
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "folded",
+  "states": [
+    {
+      "id": "folded",
+      "name": "Folded",
+      "description": "Triple fold with double ochre selvedge. Stack with a 64 mm pitch."
+    },
+    {
+      "id": "rolled",
+      "name": "Rolled",
+      "description": "Spiral roll for a shelf or rack."
+    },
+    {
+      "id": "over-rim",
+      "name": "Over a bath",
+      "description": "Draped over the front of a roll-top bath. Place 180 mm left of the tub centre."
+    },
+    {
+      "id": "dropped",
+      "name": "Dropped",
+      "description": "A red colourway of the indigo bath sheet, fallen in folds."
+    },
+    {
+      "id": "carried",
+      "name": "Carried",
+      "description": "The doubled arm towel with a red pile. X is the hanging axis."
+    }
+  ]
+}

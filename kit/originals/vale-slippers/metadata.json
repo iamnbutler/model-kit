@@ -1,0 +1,26 @@
+{
+  "id": "vale-slippers",
+  "name": "Plum house slippers",
+  "category": "Textiles",
+  "tags": [
+    "footwear",
+    "shoes",
+    "plum",
+    "slippers",
+    "house",
+    "wool"
+  ],
+  "description": "Low open heels and gold-edged wool vamps. Toes towards −Z.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 40,
+    "elevation": 42
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

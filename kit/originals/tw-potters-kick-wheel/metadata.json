@@ -1,0 +1,31 @@
+{
+  "id": "tw-potters-kick-wheel",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Potter’s kick wheel",
+  "category": "Equipment",
+  "tags": [
+    "potter",
+    "kick",
+    "wheel",
+    "clay",
+    "pottery",
+    "throwing",
+    "ceramics",
+    "turntable",
+    "studio",
+    "stylized"
+  ],
+  "description": "A pair of circular platforms on a single spindle.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 28
+  },
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "lb-propping-tube",
+  "name": "Hollow kiln prop",
+  "category": "Tools",
+  "tags": [
+    "ceramic",
+    "fireclay",
+    "kiln",
+    "workshop",
+    "grog",
+    "pottery",
+    "tube",
+    "prop",
+    "shelf",
+    "column",
+    "furniture",
+    "support",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/saggar.py#prop",
+  "description": "A 224 mm tube of coarse fired clay. The ends are flat, with open bores at every distance.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 31
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Four workshop forms share one coarse fireclay surface. Raised grains, iron flecks and a pale kiln wash.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A 224 mm tube of coarse fired clay. The ends are flat, with open bores at every distance.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Fewer rings, same bearing surfaces."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Vertex colours for stacks and high shelves."
+    }
+  ]
+}

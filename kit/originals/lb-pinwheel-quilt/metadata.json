@@ -1,0 +1,59 @@
+{
+  "id": "lb-pinwheel-quilt",
+  "name": "Four star counterpane",
+  "category": "Textiles",
+  "tags": [
+    "quilt",
+    "bedding",
+    "blankets",
+    "bed",
+    "double",
+    "star",
+    "wheel",
+    "counterpane",
+    "cloth",
+    "patchwork",
+    "cotton",
+    "applique",
+    "embroidery",
+    "spread",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/counterpane.py#pane",
+  "description": "A pieced quilt with running stitches, a biased green binding and a rounded foot. Origin at the centre of a 1.5 × 2 m mattress top. The foot points along +Z.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 42
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "An unbroken 614.4 mm print repeat follows the cloth into the drop. Rest a small breakfast tray at (0, 39, 301) mm.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A pieced quilt with running stitches, a biased green binding and a rounded foot. Origin at the centre of a 1.5 × 2 m mattress top. The foot points along +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A smaller print and simpler hem."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Fewer facets for a bed seen through a door."
+    }
+  ]
+}

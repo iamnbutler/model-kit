@@ -1,0 +1,41 @@
+{
+  "id": "mill-gable",
+  "kind": "model",
+  "category": "Architecture",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "provenance": "Related CC0 1.0 original by Thimblewick workshop (tw-timber-watermill:near). All new work is original CC0 1.0. No external art inputs.",
+  "notes": "Parent tw-timber-watermill:near. Kept the detailed roof, flower box, front bay and casement from the near mill. Removed the other bays and built-in rotor. Re-seated the moss, stepped the shingle edges, and brought the king post 11 mm forward. A single cut gable for close use. The rear opens over a supporting truss. Original painted maps remain at their native resolution. Weathered clay tones across the thirteen tile courses and eight ridge caps. Recoloured the tiles only. The gable geometry, source images, planter and window are identical.",
+  "name": "Shingled mill gable",
+  "description": "A tiled cross gable with dark eaves, tufts of moss, a lit casement, flower box and hand-worn boards. Fits over an open mill loft.",
+  "preview": {
+    "azimuth": -25,
+    "elevation": 23
+  },
+  "tags": [
+    "mill",
+    "watermill",
+    "roof",
+    "gable",
+    "half-timbered",
+    "shingle",
+    "tile",
+    "moss",
+    "flower",
+    "box",
+    "timber",
+    "truss",
+    "casement"
+  ],
+  "placement": {
+    "Origin": "Parent mill datum, offset from the gable",
+    "Placement": "Offset by (−0.460, 1.811, −2.180) m relative to stone-loft-frame",
+    "Front": "Window faces positive Z",
+    "Roof ridge": "Along Z"
+  }
+}

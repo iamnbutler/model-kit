@@ -1,0 +1,88 @@
+{
+  "id": "vale-orchard-bed",
+  "name": "Oak bed with cherry linen",
+  "category": "Furniture",
+  "tags": [
+    "bed",
+    "double",
+    "mattress",
+    "pillows",
+    "linen",
+    "cherry",
+    "embroidery"
+  ],
+  "description": "Arched bed, mattress, feather pillows and an embroidered sheet, all independently removable.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 26
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "tw-arched-double-bed"
+    },
+    {
+      "id": "tw-double-mattress",
+      "translation": [
+        0.0,
+        0.3575,
+        0.062
+      ]
+    },
+    {
+      "id": "lb-feather-pillow",
+      "state": "room",
+      "translation": [
+        -0.449,
+        0.662,
+        -0.727
+      ],
+      "rotation": [
+        0.0,
+        0.06104854,
+        0.0,
+        0.9981348
+      ],
+      "scale": [
+        1.165,
+        1.165,
+        1.165
+      ]
+    },
+    {
+      "id": "lb-feather-pillow",
+      "state": "room",
+      "translation": [
+        0.449,
+        0.662,
+        -0.727
+      ],
+      "rotation": [
+        0.0,
+        0.9998477,
+        0.0,
+        0.01745241
+      ],
+      "scale": [
+        1.165,
+        1.165,
+        1.165
+      ]
+    },
+    {
+      "id": "vale-cherry-linen",
+      "translation": [
+        0.0,
+        0.662,
+        0.0
+      ]
+    }
+  ]
+}

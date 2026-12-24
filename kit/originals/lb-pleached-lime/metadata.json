@@ -1,0 +1,58 @@
+{
+  "id": "lb-pleached-lime",
+  "name": "Pleached lime",
+  "category": "Nature",
+  "tags": [
+    "street",
+    "avenue",
+    "narrow",
+    "tree",
+    "lime",
+    "linden",
+    "espalier",
+    "landscape",
+    "leaf",
+    "summer",
+    "walkway",
+    "foliage",
+    "pruning",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/pleached.py#tree",
+  "description": "A high clear stem with a narrow, clipped canopy. Set the foot on the pavement, with the long side parallel to Z and +X towards the street.",
+  "preview": {
+    "azimuth": 65.0,
+    "elevation": 8.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One opaque draw. The crown follows the kerb, leaving room for a sign or a shop window behind it. The three cuts share one ground mark.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Street level",
+      "description": "A high clear stem with a narrow, clipped canopy. Set the foot on the pavement, with the long side parallel to Z and +X towards the street.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Across the street",
+      "description": "Fewer shoots, a smaller sheet of leaves and the same line above the pavement."
+    },
+    {
+      "id": "distant",
+      "name": "Down the avenue",
+      "description": "A simple crown and fork. Vertex colours replace the leaf sheet."
+    }
+  ]
+}

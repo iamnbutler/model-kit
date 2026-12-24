@@ -1,0 +1,37 @@
+{
+  "id": "lb-orchard-tie",
+  "name": "Russet training tie",
+  "category": "Materials",
+  "tags": [
+    "belt",
+    "loop",
+    "strap",
+    "leather",
+    "orchard",
+    "fruit",
+    "tree",
+    "binding",
+    "tie",
+    "espaliers",
+    "trellis",
+    "wire",
+    "vineyard",
+    "band",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/cordsling.py#build",
+  "description": "A tapered strip for a single branch. The opening runs along Z, with the small return on the negative side. Scale Y and Z independently. Keep the 12.1 mm width on X.",
+  "preview": {
+    "azimuth": 66.0,
+    "elevation": 27.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A leather loop with a narrow lining, cut edges and a stronger outer turn. Use with a pair of wires, a branch or a garden cane."
+}

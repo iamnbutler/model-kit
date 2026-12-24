@@ -1,0 +1,27 @@
+{
+  "id": "vale-flying-terry",
+  "name": "Red towel on the line",
+  "category": "Textiles",
+  "tags": [
+    "towel",
+    "cotton",
+    "clothesline",
+    "breeze",
+    "laundry",
+    "drying",
+    "red"
+  ],
+  "description": "A windblown bath towel. Hang from its top edge.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 24
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

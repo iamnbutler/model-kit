@@ -1,0 +1,63 @@
+{
+  "id": "lb-glaze-display",
+  "name": "Pottery stand for a street",
+  "category": "Furniture",
+  "tags": [
+    "street",
+    "market",
+    "pottery",
+    "distant",
+    "model",
+    "grouped",
+    "display",
+    "batch",
+    "cobalt",
+    "jar",
+    "mug",
+    "jug",
+    "shelf",
+    "crock",
+    "workshop",
+    "repeat",
+    "shop",
+    "game",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/stockpots.py#display",
+  "description": "One mesh for the loaded stand in a shop window. Use Eight shelves of glaze for a close view or to move individual pots. Back centre at ground level.",
+  "preview": {
+    "azimuth": -17.0,
+    "elevation": 9.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One opaque draw for 26 vessels and the oak stand. All four sides visible. Unlit colours sampled directly from the original GLBs.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "One mesh for the loaded stand in a shop window. Use Eight shelves of glaze for a close view or to move individual pots. Back centre at ground level.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Across the shop",
+      "description": "Six-sided vessels on simplified oak shelves. Same pitch and pivot."
+    },
+    {
+      "id": "distant",
+      "name": "Across the street",
+      "description": "Small colour atlas with the same heights, rounded shapes and dark mouths."
+    }
+  ]
+}

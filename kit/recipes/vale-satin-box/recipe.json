@@ -1,0 +1,36 @@
+{
+  "id": "vale-satin-box",
+  "name": "Silk in an open bandbox",
+  "category": "Containers",
+  "tags": [
+    "case",
+    "open",
+    "satin",
+    "silk",
+    "hatbox",
+    "dressing",
+    "gown"
+  ],
+  "description": "Open the hatbox to a spill of red silk.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 24
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "vale-red-bandbox",
+      "state": "open"
+    },
+    {
+      "id": "vale-trailing-silk"
+    }
+  ]
+}

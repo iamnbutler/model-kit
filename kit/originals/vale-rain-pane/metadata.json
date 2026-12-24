@@ -1,0 +1,26 @@
+{
+  "id": "vale-rain-pane",
+  "name": "Running rain on glass",
+  "category": "Architecture",
+  "tags": [
+    "glass",
+    "window",
+    "rain",
+    "pane",
+    "wet",
+    "droplets"
+  ],
+  "description": "Translucent sheet with fine branching water tracks and raised beads. Mount at the centre of the lower edge.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 11,
+    "elevation": 10
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

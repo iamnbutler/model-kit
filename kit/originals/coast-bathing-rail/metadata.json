@@ -1,0 +1,36 @@
+{
+  "id": "coast-bathing-rail",
+  "kind": "model",
+  "name": "Brass sea stair rail",
+  "category": "Hardware",
+  "tags": [
+    "bath",
+    "pool",
+    "waterfront",
+    "rail",
+    "handrail",
+    "brass",
+    "stair",
+    "sea",
+    "seaside",
+    "steps",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A long handrail on four turned sockets. Repeat at the other side of four runs of limestone steps.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 64,
+    "elevation": 16
+  },
+  "placement": {
+    "Deck": "Y zero at the top edge, steps down +Z",
+    "Spacing": "1.352 m horizontally, 0.474 m vertically"
+  }
+}

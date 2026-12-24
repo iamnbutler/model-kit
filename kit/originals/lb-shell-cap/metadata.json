@@ -1,0 +1,32 @@
+{
+  "id": "lb-shell-cap",
+  "name": "Eggshell cap",
+  "category": "Food",
+  "tags": [
+    "breakfast",
+    "cut",
+    "boiled",
+    "egg",
+    "shell",
+    "cracked",
+    "top",
+    "half",
+    "kitchen",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/loaf.py#eggshell",
+  "description": "The little broken cap of a brown egg. Rests on the round end with the cut edge up.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 38
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

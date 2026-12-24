@@ -1,0 +1,53 @@
+{
+  "id": "coast-red-silk",
+  "kind": "recipe",
+  "name": "Silk dress on a peg",
+  "category": "Objects",
+  "tags": [
+    "wardrobe",
+    "dress",
+    "red",
+    "hanger",
+    "hook",
+    "peg",
+    "clothes",
+    "summer",
+    "silk",
+    "wall",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A vermilion satin dress hanging from a turned oak peg. Put the back of the peg against a wall.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 8
+  },
+  "parts": [
+    {
+      "id": "lb-oak-peg"
+    },
+    {
+      "id": "lb-beech-hanger",
+      "translation": [
+        0.0,
+        0.00506,
+        0.07546
+      ]
+    },
+    {
+      "id": "coast-silk-dress",
+      "translation": [
+        0.0,
+        0.00506,
+        0.07546
+      ]
+    }
+  ]
+}

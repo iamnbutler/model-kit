@@ -1,0 +1,79 @@
+{
+  "id": "lb-sun-sandal",
+  "name": "T-bar leather sandal",
+  "category": "Objects",
+  "tags": [
+    "shoe",
+    "pair",
+    "sandal",
+    "tan",
+    "leather",
+    "strap",
+    "band",
+    "t-bar",
+    "left",
+    "right",
+    "flat",
+    "summer",
+    "beach",
+    "foot",
+    "dressing",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sandals.py#sandal",
+  "description": "Two stitched straps, a T up the instep and a narrow heel sling. Flat fastening surface on the outside of the ankle. Set the pivot on the floor below the ankle, toe along +Z.",
+  "preview": {
+    "azimuth": 51,
+    "elevation": 29
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "For a complete pair with hardware, add roller buckles at the outer ankles. The matching buckle backs touch the leather 44 mm out, 99 mm up and 19.5 mm forward of each origin.",
+  "defaultState": "left",
+  "states": [
+    {
+      "id": "left",
+      "name": "Left",
+      "description": "Two stitched straps, a T up the instep and a narrow heel sling. Flat fastening surface on the outside of the ankle. Set the pivot on the floor below the ankle, toe along +Z.",
+      "lods": [
+        "left-room",
+        "left-far"
+      ]
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "description": "The mate to the left sandal.",
+      "lods": [
+        "right-room",
+        "right-far"
+      ]
+    },
+    {
+      "id": "left-room",
+      "name": "Left in a room",
+      "description": "A simplified heel and fewer bends at the ankle."
+    },
+    {
+      "id": "right-room",
+      "name": "Right in a room",
+      "description": "Matching right foot."
+    },
+    {
+      "id": "left-far",
+      "name": "Distant left",
+      "description": "The straps in silhouette without image maps."
+    },
+    {
+      "id": "right-far",
+      "name": "Distant right",
+      "description": "Matching silhouette."
+    }
+  ]
+}

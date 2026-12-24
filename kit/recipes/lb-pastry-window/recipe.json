@@ -1,0 +1,277 @@
+{
+  "id": "lb-pastry-window",
+  "name": "Pastries to take away",
+  "category": "Architecture",
+  "tags": [
+    "bakery",
+    "cake",
+    "slice",
+    "market",
+    "stand",
+    "counter",
+    "stall",
+    "serving",
+    "hatch",
+    "takeaway",
+    "food",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/packing.py#pastry-window",
+  "description": "Light display pastries at the side hatch and three striped paper bags. The folded and open bags work as separate props.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 18
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-bread-hatch"
+    },
+    {
+      "id": "lb-oven-tray",
+      "state": "distant",
+      "translation": [
+        -0.409,
+        0.893,
+        0.212
+      ],
+      "rotation": [
+        0.0,
+        -0.06104854,
+        0.0,
+        0.9981348
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.5731031,
+        0.8978,
+        0.0961372
+      ],
+      "rotation": [
+        0.0,
+        -0.1000702,
+        0.0,
+        0.99498038
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.4559826,
+        0.8978,
+        0.1105178
+      ],
+      "rotation": [
+        0.0,
+        -0.0920257,
+        0.0,
+        0.99575663
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.3388622,
+        0.8978,
+        0.1248984
+      ],
+      "rotation": [
+        0.0,
+        -0.0694627,
+        0.0,
+        0.99758455
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.2217417,
+        0.8978,
+        0.139279
+      ],
+      "rotation": [
+        0.0,
+        -0.04601032,
+        0.0,
+        0.99894096
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.5846807,
+        0.8978,
+        0.1904291
+      ],
+      "rotation": [
+        0.0,
+        -0.08991217,
+        0.0,
+        0.9959497
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.4675602,
+        0.8978,
+        0.2048097
+      ],
+      "rotation": [
+        0.0,
+        -0.09202212,
+        0.0,
+        0.99575696
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.3504398,
+        0.8978,
+        0.2191903
+      ],
+      "rotation": [
+        0.0,
+        -0.08242405,
+        0.0,
+        0.99659735
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.2333193,
+        0.8978,
+        0.2335709
+      ],
+      "rotation": [
+        0.0,
+        -0.04006438,
+        0.0,
+        0.9991971
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.5962583,
+        0.8978,
+        0.284721
+      ],
+      "rotation": [
+        0.0,
+        -0.08921189,
+        0.0,
+        0.99601267
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.4791378,
+        0.8978,
+        0.2991016
+      ],
+      "rotation": [
+        0.0,
+        -0.04143045,
+        0.0,
+        0.99914139
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.3620174,
+        0.8978,
+        0.3134822
+      ],
+      "rotation": [
+        0.0,
+        -0.04775985,
+        0.0,
+        0.99885885
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "state": "distant",
+      "translation": [
+        -0.2448969,
+        0.8978,
+        0.3278628
+      ],
+      "rotation": [
+        0.0,
+        -0.090082,
+        0.0,
+        0.99593435
+      ]
+    },
+    {
+      "id": "lb-bun-bag",
+      "translation": [
+        0.046,
+        0.893,
+        0.172
+      ],
+      "rotation": [
+        0.0,
+        0.06488064,
+        0.0,
+        0.99789303
+      ]
+    },
+    {
+      "id": "lb-bun-bag",
+      "translation": [
+        0.314,
+        0.893,
+        0.214
+      ],
+      "rotation": [
+        0.0,
+        -0.12186934,
+        0.0,
+        0.99254615
+      ]
+    },
+    {
+      "id": "lb-bun-bag",
+      "state": "open",
+      "translation": [
+        0.587,
+        0.893,
+        0.143
+      ],
+      "rotation": [
+        0.0,
+        0.012217,
+        0.0,
+        0.99992537
+      ]
+    }
+  ]
+}

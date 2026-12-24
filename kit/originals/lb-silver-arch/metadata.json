@@ -1,0 +1,60 @@
+{
+  "id": "lb-silver-arch",
+  "name": "Silvered arch mirror",
+  "category": "Furniture",
+  "tags": [
+    "looking",
+    "glass",
+    "mirror",
+    "silver",
+    "reflection",
+    "arch",
+    "wall",
+    "walnut",
+    "gilded",
+    "washstand",
+    "wardrobe",
+    "dressing",
+    "room",
+    "bedroom",
+    "hallway",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/lookingglass.py#mirror",
+  "description": "Round-headed walnut glass with light losses near the edges of the silver. Mount against the wall at Z zero. Reflection depends on the lighting and renderer.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 11
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The front of the silver lies at Z 12.94 mm. One material with a roughness and metalness texture.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Round-headed walnut glass with light losses near the edges of the silver. Mount against the wall at Z zero. Reflection depends on the lighting and renderer.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Twelve arcs over the top of the glass."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Lightweight mounting for a reflected glint."
+    }
+  ]
+}

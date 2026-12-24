@@ -1,0 +1,46 @@
+{
+  "id": "lb-test-line",
+  "name": "Glazes on a bracket shelf",
+  "category": "Furniture",
+  "tags": [
+    "test",
+    "pottery",
+    "wall",
+    "tile",
+    "glaze",
+    "shelf",
+    "sample",
+    "swatch",
+    "cobalt",
+    "studio",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sampleled.py#test-line",
+  "description": "Eight hanging samples. The top of the bracket shelf is clear.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 3
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-sample-rail"
+    },
+    {
+      "id": "lb-dip-line",
+      "translation": [
+        0.0,
+        -0.069,
+        0.028
+      ]
+    }
+  ]
+}

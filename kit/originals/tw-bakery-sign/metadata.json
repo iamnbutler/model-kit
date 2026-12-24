@@ -1,0 +1,29 @@
+{
+  "id": "tw-bakery-sign",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Bakery sign",
+  "category": "Signs & decor",
+  "tags": [
+    "bakery",
+    "sign",
+    "bread",
+    "hanging",
+    "shop",
+    "iron",
+    "stylized",
+    "market"
+  ],
+  "description": "Bakery sign with a bottom-centre pivot. 28.6 × 128.1 × 125.7 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 64,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

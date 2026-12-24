@@ -1,0 +1,203 @@
+{
+  "id": "lb-reed-bed",
+  "name": "Reeds and flag iris",
+  "category": "Nature",
+  "tags": [
+    "river",
+    "bank",
+    "reed",
+    "bed",
+    "marsh",
+    "pond",
+    "shoreline",
+    "summer",
+    "iris",
+    "flowers",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/water.py#reed-bed",
+  "description": "A wet margin with a low front edge. Repeat with gaps left for the current.",
+  "preview": {
+    "azimuth": 13,
+    "elevation": 19
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-reed-tuft",
+      "translation": [
+        -0.75,
+        0.0,
+        -0.17
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "lb-reed-tuft",
+      "translation": [
+        0.13,
+        0.0,
+        -0.214
+      ],
+      "rotation": [
+        0.0,
+        0.84339145,
+        0.0,
+        0.53729961
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "id": "lb-reed-tuft",
+      "translation": [
+        0.66,
+        0.0,
+        -0.186
+      ],
+      "rotation": [
+        0.0,
+        0.90630779,
+        0.0,
+        -0.42261826
+      ],
+      "scale": [
+        1.02,
+        1.02,
+        1.02
+      ]
+    },
+    {
+      "id": "lb-reed-tuft",
+      "translation": [
+        0.969,
+        0.0,
+        0.095
+      ],
+      "rotation": [
+        0.0,
+        0.13052619,
+        0.0,
+        -0.99144486
+      ],
+      "scale": [
+        1.1400000000000001,
+        1.1400000000000001,
+        1.1400000000000001
+      ]
+    },
+    {
+      "id": "lb-reed-tuft",
+      "translation": [
+        -0.452,
+        0.0,
+        0.234
+      ],
+      "rotation": [
+        0.0,
+        -0.76604444,
+        0.0,
+        -0.64278761
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "lb-reed-tuft",
+      "translation": [
+        -1.182,
+        0.0,
+        -0.05
+      ],
+      "rotation": [
+        0.0,
+        -0.95371695,
+        0.0,
+        0.3007058
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "id": "lb-bulrushes",
+      "translation": [
+        -0.867,
+        0.003,
+        0.046
+      ]
+    },
+    {
+      "id": "lb-bulrushes",
+      "translation": [
+        0.01,
+        0.0,
+        -0.076
+      ],
+      "rotation": [
+        0.0,
+        0.35836795,
+        0.0,
+        0.93358043
+      ],
+      "scale": [
+        1.204,
+        1.204,
+        1.204
+      ]
+    },
+    {
+      "id": "lb-flag-iris",
+      "translation": [
+        0.558,
+        0.0,
+        0.254
+      ],
+      "rotation": [
+        0.0,
+        0.25881905,
+        0.0,
+        0.96592583
+      ]
+    },
+    {
+      "id": "lb-flag-iris",
+      "translation": [
+        -0.416,
+        0.0,
+        0.48
+      ],
+      "rotation": [
+        0.0,
+        0.83867057,
+        0.0,
+        0.54463904
+      ],
+      "scale": [
+        0.756,
+        0.756,
+        0.756
+      ]
+    }
+  ]
+}

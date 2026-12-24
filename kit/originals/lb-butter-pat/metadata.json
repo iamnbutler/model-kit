@@ -1,0 +1,29 @@
+{
+  "id": "lb-butter-pat",
+  "name": "Pat of butter",
+  "category": "Food",
+  "tags": [
+    "dairy",
+    "yellow",
+    "butter",
+    "toast",
+    "breakfast",
+    "portion",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/loaf.py#butter",
+  "description": "One small square cut from a block. The lower edge is just beginning to soften.",
+  "preview": {
+    "azimuth": 37,
+    "elevation": 29
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "tw-copper-willow",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Copper willow",
+  "category": "Nature",
+  "tags": [
+    "copper",
+    "willow",
+    "waterfront",
+    "tree",
+    "foliage",
+    "canopy",
+    "leaves",
+    "autumn",
+    "red",
+    "orange",
+    "fall",
+    "stylized",
+    "river-willows"
+  ],
+  "family": "river-willows",
+  "description": "A many-rooted willow with drooping leaflets.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 13
+  },
+  "license": "CC0-1.0"
+}

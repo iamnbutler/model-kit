@@ -1,0 +1,61 @@
+{
+  "id": "lb-red-bay",
+  "name": "Rolled pantile roof bay",
+  "category": "Architecture",
+  "tags": [
+    "workshop",
+    "roof",
+    "pottery",
+    "clay",
+    "fired",
+    "terracotta",
+    "red",
+    "gable",
+    "tile",
+    "pantile",
+    "slate",
+    "pitched",
+    "gutter",
+    "eave",
+    "building",
+    "modular",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pantiles.py#bay",
+  "description": "A two-sided clay roof, 2.928 m along the ridge. Place on the wall head and repeat on X. The paired half-rounds meet the gutters on either side.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 27
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A repeatable double pitch, with worn clay, lichen, water tracks, lead gutters and shaped eaves.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A two-sided clay roof, 2.928 m along the ridge. Place on the wall head and repeat on X. The paired half-rounds meet the gutters on either side.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Fewer rolls and a lighter surface."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A flat pitch, simplified gutter and matching ends."
+    }
+  ]
+}

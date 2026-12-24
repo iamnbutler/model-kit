@@ -1,0 +1,62 @@
+{
+  "id": "lb-two-pears",
+  "name": "Two pears",
+  "category": "Food",
+  "tags": [
+    "fruit",
+    "pear",
+    "gold",
+    "kitchen",
+    "pantry",
+    "summer",
+    "orchard",
+    "harvest",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/orchardgold.py#two-pears",
+  "description": "One upright with a green shoulder and one turned on its cheek. Both origins on the table.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 28
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-gold-pear",
+      "translation": [
+        -0.039,
+        0.0,
+        -0.009
+      ],
+      "rotation": [
+        0.0,
+        0.89493436,
+        0.0,
+        0.44619781
+      ]
+    },
+    {
+      "id": "lb-gold-pear",
+      "state": "side",
+      "translation": [
+        0.024,
+        0.0,
+        0.037
+      ],
+      "rotation": [
+        0.0,
+        0.14780941,
+        0.0,
+        0.98901586
+      ]
+    }
+  ]
+}

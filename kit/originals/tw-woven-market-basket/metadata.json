@@ -1,0 +1,27 @@
+{
+  "id": "tw-woven-market-basket",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Woven market basket",
+  "category": "Containers",
+  "tags": [
+    "woven",
+    "market",
+    "basket",
+    "wicker",
+    "handles",
+    "stylized"
+  ],
+  "description": "Woven market basket with a bottom-centre pivot. 72.2 × 73.1 × 72.2 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

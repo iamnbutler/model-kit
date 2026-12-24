@@ -1,0 +1,54 @@
+{
+  "id": "lb-lined-envelope",
+  "name": "Envelope with a diamond lining",
+  "category": "Stationery",
+  "tags": [
+    "envelope",
+    "paper",
+    "handwriting",
+    "letter",
+    "post",
+    "lining",
+    "folded",
+    "parcel",
+    "mail",
+    "postage",
+    "stationery",
+    "flap",
+    "moving",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/airmail.py#L106",
+  "description": "A cream envelope with a diamond print along the inner flap. Place a folded A5 letter at Y 0.177 mm. Address down. Draw the letter towards −Z over the open flap.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 39
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "155 mm clear width. A 1.333 mm pocket between the paper faces. The four shape keys drive only the flap.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A cream envelope with a diamond print along the inner flap. Place a folded A5 letter at Y 0.177 mm. Address down. Draw the letter towards −Z over the open flap."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "One end open, the flap lying on the table."
+    },
+    {
+      "id": "unseal",
+      "name": "Lift flap",
+      "description": "Lift, leave open and close again."
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "id": "lb-flower-tray",
+  "name": "Six flower buns",
+  "category": "Food",
+  "tags": [
+    "breakfast",
+    "pastry",
+    "oven",
+    "baking",
+    "tray",
+    "rolls",
+    "case",
+    "bakery",
+    "display",
+    "sweet",
+    "kitchen",
+    "catering",
+    "rosette",
+    "glazed",
+    "bun",
+    "low-poly",
+    "shelf",
+    "counter",
+    "distant",
+    "lod"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tins.py#flower-tray",
+  "description": "Reusable pastries on a lined tray. Each piece sits individually on the paper.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 38
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-oven-tray"
+    },
+    {
+      "id": "lb-butter-paper",
+      "translation": [
+        0.0,
+        0.0048,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        -0.161,
+        0.00522,
+        -0.076
+      ],
+      "rotation": [
+        0.0,
+        -0.97672954,
+        0.0,
+        0.2144747
+      ],
+      "scale": [
+        0.9270160068813511,
+        0.9270160068813511,
+        0.9270160068813511
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        0.0,
+        0.00522,
+        -0.076
+      ],
+      "rotation": [
+        0.0,
+        -0.32885783,
+        0.0,
+        0.94437944
+      ],
+      "scale": [
+        0.9637040863556997,
+        0.9637040863556997,
+        0.9637040863556997
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        0.161,
+        0.00522,
+        -0.076
+      ],
+      "rotation": [
+        0.0,
+        -0.84999331,
+        0.0,
+        0.52679348
+      ],
+      "scale": [
+        0.9270188767355726,
+        0.9270188767355726,
+        0.9270188767355726
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        -0.161,
+        0.00522,
+        0.076
+      ],
+      "rotation": [
+        0.0,
+        -0.69363241,
+        0.0,
+        0.72032914
+      ],
+      "scale": [
+        0.9684374375623597,
+        0.9684374375623597,
+        0.9684374375623597
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        0.0,
+        0.00522,
+        0.076
+      ],
+      "rotation": [
+        0.0,
+        -0.83746998,
+        0.0,
+        0.54648333
+      ],
+      "scale": [
+        0.9673500637719483,
+        0.9673500637719483,
+        0.9673500637719483
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        0.161,
+        0.00522,
+        0.076
+      ],
+      "rotation": [
+        0.0,
+        0.37691275,
+        0.0,
+        0.92624877
+      ],
+      "scale": [
+        0.9285683412629445,
+        0.9285683412629445,
+        0.9285683412629445
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Reusable pastries on a lined tray. Each piece sits individually on the paper.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A tray of light pastries at counter distance. The steel is bare beneath them.",
+      "parts": [
+        {
+          "id": "lb-oven-tray",
+          "state": "distant"
+        },
+        {
+          "id": "lb-rosette-bun",
+          "state": "distant",
+          "translation": [
+            -0.161,
+            0.0048,
+            -0.076
+          ],
+          "rotation": [
+            0.0,
+            -0.97672954,
+            0.0,
+            0.2144747
+          ],
+          "scale": [
+            0.9270160068813511,
+            0.9270160068813511,
+            0.9270160068813511
+          ]
+        },
+        {
+          "id": "lb-rosette-bun",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.0048,
+            -0.076
+          ],
+          "rotation": [
+            0.0,
+            -0.32885783,
+            0.0,
+            0.94437944
+          ],
+          "scale": [
+            0.9637040863556997,
+            0.9637040863556997,
+            0.9637040863556997
+          ]
+        },
+        {
+          "id": "lb-rosette-bun",
+          "state": "distant",
+          "translation": [
+            0.161,
+            0.0048,
+            -0.076
+          ],
+          "rotation": [
+            0.0,
+            -0.84999331,
+            0.0,
+            0.52679348
+          ],
+          "scale": [
+            0.9270188767355726,
+            0.9270188767355726,
+            0.9270188767355726
+          ]
+        },
+        {
+          "id": "lb-rosette-bun",
+          "state": "distant",
+          "translation": [
+            -0.161,
+            0.0048,
+            0.076
+          ],
+          "rotation": [
+            0.0,
+            -0.69363241,
+            0.0,
+            0.72032914
+          ],
+          "scale": [
+            0.9684374375623597,
+            0.9684374375623597,
+            0.9684374375623597
+          ]
+        },
+        {
+          "id": "lb-rosette-bun",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.0048,
+            0.076
+          ],
+          "rotation": [
+            0.0,
+            -0.83746998,
+            0.0,
+            0.54648333
+          ],
+          "scale": [
+            0.9673500637719483,
+            0.9673500637719483,
+            0.9673500637719483
+          ]
+        },
+        {
+          "id": "lb-rosette-bun",
+          "state": "distant",
+          "translation": [
+            0.161,
+            0.0048,
+            0.076
+          ],
+          "rotation": [
+            0.0,
+            0.37691275,
+            0.0,
+            0.92624877
+          ],
+          "scale": [
+            0.9285683412629445,
+            0.9285683412629445,
+            0.9285683412629445
+          ]
+        }
+      ]
+    }
+  ]
+}

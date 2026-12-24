@@ -1,0 +1,35 @@
+{
+  "id": "wood-sorrel",
+  "kind": "model",
+  "category": "Nature",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "Rounded leaflets on separate petioles replace the pointed fan. Five small blooms vary in height and inclination. The thin leaves and petals are double-sided sheets. Bury the lower ends of the stems in soil.",
+  "name": "Wood sorrel",
+  "description": "A patch of trifoliate wood sorrel with creased green leaflets, five ivory flowers and warm yellow centres.",
+  "preview": {
+    "azimuth": -47,
+    "elevation": 19
+  },
+  "tags": [
+    "sorrel",
+    "flower",
+    "woodland",
+    "meadow",
+    "bank",
+    "clover",
+    "foliage",
+    "wildflower"
+  ],
+  "placement": {
+    "Origin": "Centre of planting at soil height",
+    "Foot": "Allow 32 mm below ground",
+    "Flowers": "About 347 mm tall at the highest bloom"
+  }
+}

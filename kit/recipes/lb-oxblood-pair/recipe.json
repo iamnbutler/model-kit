@@ -1,0 +1,69 @@
+{
+  "id": "lb-oxblood-pair",
+  "name": "Pair of oxblood pumps",
+  "category": "Objects",
+  "tags": [
+    "left",
+    "right",
+    "leather",
+    "footwear",
+    "shoes",
+    "pumps",
+    "oxblood",
+    "brown",
+    "sewing",
+    "stitched",
+    "cap",
+    "toe",
+    "low",
+    "heel",
+    "dressing",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pairedshoes.py#oxblood-pair",
+  "description": "A right and a left walking shoe, side by side with one a little ahead of the other. Origin on the floor between the ankles.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-walking-pump",
+      "translation": [
+        0.079,
+        0.0,
+        0.022
+      ],
+      "rotation": [
+        0.0,
+        0.05233596,
+        0.0,
+        0.99862953
+      ]
+    },
+    {
+      "id": "lb-walking-pump",
+      "state": "right",
+      "translation": [
+        -0.079,
+        0.0,
+        -0.022
+      ],
+      "rotation": [
+        0.0,
+        -0.06853767,
+        0.0,
+        0.99764853
+      ]
+    }
+  ]
+}

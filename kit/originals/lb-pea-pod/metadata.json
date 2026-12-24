@@ -1,0 +1,70 @@
+{
+  "id": "lb-pea-pod",
+  "name": "Garden pea pod",
+  "category": "Food",
+  "tags": [
+    "garden",
+    "pea",
+    "vegetable",
+    "pod",
+    "shell",
+    "green",
+    "food",
+    "kitchen",
+    "spring",
+    "summer",
+    "split",
+    "shelling",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/gardenpea.py#table",
+  "description": "A curved pod with a short stem to the right. The split states sit on the table with an open trough for up to seven peas.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 35
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Stem grows from the same folded sheet. All five versions rest on their lowest support face.",
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A curved pod with a short stem to the right. The split states sit on the table with an open trough for up to seven peas.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "split",
+      "name": "Shelled",
+      "description": "Two halves still joined at the string.",
+      "lods": [
+        "empty"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "Lighter geometry for a pile of unbroken pods."
+    },
+    {
+      "id": "empty",
+      "name": "Empty at table distance",
+      "description": "Simpler curve with the seam open."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Bare shape for a crate or the far end of a table."
+    }
+  ]
+}

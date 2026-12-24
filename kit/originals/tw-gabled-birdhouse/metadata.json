@@ -1,0 +1,29 @@
+{
+  "id": "tw-gabled-birdhouse",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Gabled birdhouse",
+  "category": "Garden",
+  "tags": [
+    "gabled",
+    "birdhouse",
+    "birds",
+    "nest",
+    "box",
+    "wren",
+    "garden",
+    "stylized"
+  ],
+  "description": "A small nesting box with a perch and a wall bracket.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

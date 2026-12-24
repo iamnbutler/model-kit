@@ -1,0 +1,30 @@
+{
+  "id": "tw-red-woodland-mushroom",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Red woodland mushroom",
+  "category": "Nature",
+  "tags": [
+    "red",
+    "woodland",
+    "mushroom",
+    "fungus",
+    "toadstool",
+    "cap",
+    "fungi",
+    "forest",
+    "stylized"
+  ],
+  "description": "A tapered red cap on a cream stem.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "lb-jug-stand",
+  "name": "Bracketed jug stand",
+  "category": "Furniture",
+  "tags": [
+    "oak",
+    "timber",
+    "bracket",
+    "shelf",
+    "kitchen",
+    "workshop",
+    "jug",
+    "pots",
+    "display",
+    "wall",
+    "rack",
+    "ware",
+    "shop",
+    "counter",
+    "pottery",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/tallpins.py#frame",
+  "description": "Eight narrow shelves on a pair of carved feet. The back centre at floor height is the pivot. Upper faces at 191, 497, 786, 1044, 1301, 1581, 1876 and 2166 mm.",
+  "preview": {
+    "azimuth": 25.0,
+    "elevation": 11.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One draw. Centre pots at Z 159 mm. Keep the two outer 6 cm free for the brackets under the next shelf.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Eight narrow shelves on a pair of carved feet. The back centre at floor height is the pivot. Upper faces at 191, 497, 786, 1044, 1301, 1581, 1876 and 2166 mm.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Faceted brackets and a smaller oak map on the same bearing planes."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simple oak silhouette and eight level boards."
+    }
+  ]
+}

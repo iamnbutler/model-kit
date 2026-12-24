@@ -1,0 +1,29 @@
+{
+  "id": "tw-draped-teal-runner",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Draped teal runner",
+  "category": "Textiles",
+  "tags": [
+    "draped",
+    "teal",
+    "runner",
+    "table",
+    "cloth",
+    "fabric",
+    "drape",
+    "stylized"
+  ],
+  "description": "A narrow cloth folded over the edge of a counter.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 45,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

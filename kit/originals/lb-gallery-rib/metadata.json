@@ -1,0 +1,59 @@
+{
+  "id": "lb-gallery-rib",
+  "name": "Gallery rib",
+  "category": "Architecture",
+  "tags": [
+    "gallery",
+    "iron",
+    "arch",
+    "vault",
+    "roof",
+    "span",
+    "glasshouse",
+    "truss",
+    "beam",
+    "hall",
+    "rib",
+    "archway",
+    "glazed",
+    "steel",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/palmrib.py#build",
+  "description": "A segmental iron rib for an 8.784 m clear opening. The origin lies between the two feet on top of the walls. The next rib stands 1.464 m along Z.",
+  "preview": {
+    "azimuth": 19.0,
+    "elevation": 12.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Two rolled flanges on a continuous web. The raised bands catch the light around the whole span.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A segmental iron rib for an 8.784 m clear opening. The origin lies between the two feet on top of the walls. The next rib stands 1.464 m along Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Both lips on a solid web."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "A four-sided section on the same bearings."
+    }
+  ]
+}

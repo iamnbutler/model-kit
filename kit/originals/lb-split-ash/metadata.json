@@ -1,0 +1,99 @@
+{
+  "id": "lb-split-ash",
+  "name": "Split ash",
+  "category": "Materials",
+  "tags": [
+    "wood",
+    "log",
+    "firewood",
+    "fire",
+    "split",
+    "winter",
+    "fireplace",
+    "fuel",
+    "bark",
+    "billet",
+    "grain",
+    "tree",
+    "stack",
+    "rick",
+    "woodpile",
+    "saw",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/billet.py#billet",
+  "description": "Three ash splits, 418, 433 and 392 mm long along Z. One cut face sits flat in Y. The pivot is halfway along the pith. Each distance keeps the support polygon.",
+  "preview": {
+    "azimuth": 29.0,
+    "elevation": 36.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A branch leaves a knot in the split face. Rings run into the sawn ends. A rough strip of bark stays on each of three cuts.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Quarter at close range",
+      "description": "Three ash splits, 418, 433 and 392 mm long along Z. One cut face sits flat in Y. The pivot is halfway along the pith. Each distance keeps the support polygon.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Quarter at room range",
+      "description": "Grain and branch marks on a straight cut."
+    },
+    {
+      "id": "distant",
+      "name": "Quarter at distance range",
+      "description": "The same bearings picked out in vertex colour."
+    },
+    {
+      "id": "third-near",
+      "name": "Third at close range",
+      "description": "Pale split, raised bark and two cut ends.",
+      "lods": [
+        "third-room",
+        "third-distant"
+      ]
+    },
+    {
+      "id": "third-room",
+      "name": "Third at room range",
+      "description": "Grain and branch marks on a straight cut."
+    },
+    {
+      "id": "third-distant",
+      "name": "Third at distance range",
+      "description": "The same bearings picked out in vertex colour."
+    },
+    {
+      "id": "half-near",
+      "name": "Half at close range",
+      "description": "Pale split, raised bark and two cut ends.",
+      "lods": [
+        "half-room",
+        "half-distant"
+      ]
+    },
+    {
+      "id": "half-room",
+      "name": "Half at room range",
+      "description": "Grain and branch marks on a straight cut."
+    },
+    {
+      "id": "half-distant",
+      "name": "Half at distance range",
+      "description": "The same bearings picked out in vertex colour."
+    }
+  ]
+}

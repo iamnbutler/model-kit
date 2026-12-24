@@ -1,0 +1,113 @@
+{
+  "id": "lb-swallow-service",
+  "name": "Swallow tea service",
+  "category": "Kitchen",
+  "tags": [
+    "tea",
+    "service",
+    "two",
+    "cups",
+    "saucer",
+    "jug",
+    "tray",
+    "porcelain",
+    "cobalt",
+    "kitchen",
+    "blue",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/kiln.py#swallow-service",
+  "description": "Two cups, two saucers, a pot and a milk jug on a green tray. Six pieces of china share a single printed sheet.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 30
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-lacquer-tray"
+    },
+    {
+      "id": "lb-swallow-pot",
+      "translation": [
+        -0.066,
+        0.016,
+        -0.065
+      ],
+      "rotation": [
+        0.0,
+        0.0348995,
+        0.0,
+        0.99939083
+      ]
+    },
+    {
+      "id": "lb-sprig-cream",
+      "translation": [
+        0.189,
+        0.016,
+        -0.075
+      ],
+      "rotation": [
+        0.0,
+        -0.20791169,
+        0.0,
+        0.9781476
+      ]
+    },
+    {
+      "id": "lb-flower-saucer",
+      "translation": [
+        -0.148,
+        0.016,
+        0.092
+      ]
+    },
+    {
+      "id": "lb-swallow-cup",
+      "state": "tea",
+      "translation": [
+        -0.148,
+        0.023,
+        0.092
+      ],
+      "rotation": [
+        0.0,
+        0.99254615,
+        0.0,
+        0.12186934
+      ]
+    },
+    {
+      "id": "lb-flower-saucer",
+      "translation": [
+        0.107,
+        0.016,
+        0.092
+      ]
+    },
+    {
+      "id": "lb-swallow-cup",
+      "state": "tea",
+      "translation": [
+        0.107,
+        0.023,
+        0.092
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ]
+    }
+  ]
+}

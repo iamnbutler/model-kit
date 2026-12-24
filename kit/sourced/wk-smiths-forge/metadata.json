@@ -1,0 +1,51 @@
+{
+  "id": "wk-smiths-forge",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Smith’s forge",
+  "category": "Buildings",
+  "tags": [
+    "forge",
+    "smithy",
+    "smith",
+    "blacksmith",
+    "hearth",
+    "chimney",
+    "bellows",
+    "anvil",
+    "quench",
+    "trough",
+    "tools",
+    "workshop",
+    "masonry",
+    "village",
+    "stylized"
+  ],
+  "description": "A wall-mounted forge with a tiled hood, glowing coals, leather bellows, a horned anvil and a quench trough.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Cut the roof around the flue and built a dressed hearth and fitted tools.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/smithy",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. forge_hood_a, forge_b, anvil_a, trough_quench_a. Retains hood timbers and feet, the anvil stump and the trough shell. Rebuilt the hearth, chimney, roof, bellows, ironwork, water and coals. New mesh details, vertex colours and finishes for Model Kit.",
+  "notes": "Place the rear ledger against a wall at Z 0 with the work area extending toward +Z. The host building is separate. The anvil and trough have their own ground pivots. Static coals use an emissive surface, with no light or particle system.",
+  "preview": {
+    "azimuth": -20,
+    "elevation": 11
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Rear ledger": "Flush with wall at Z = 0",
+    "Work area": "Extends toward +Z",
+    "Anvil and trough": "Separate ground pivots",
+    "Coals": "Emissive surface only"
+  }
+}

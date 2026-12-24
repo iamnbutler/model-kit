@@ -1,0 +1,30 @@
+{
+  "id": "tw-arched-mirror-frame",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Arched mirror frame",
+  "category": "Signs & decor",
+  "tags": [
+    "arched",
+    "mirror",
+    "frame",
+    "cottage",
+    "stylized",
+    "brass",
+    "wood",
+    "arch",
+    "wall"
+  ],
+  "description": "Arched mirror frame with a bottom-centre pivot. 120 × 217.6 × 28 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

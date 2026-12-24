@@ -1,0 +1,51 @@
+{
+  "id": "lb-oven-tray",
+  "name": "Blackened oven tray",
+  "category": "Kitchen",
+  "tags": [
+    "steel",
+    "bakeware",
+    "oven",
+    "bakery",
+    "tray",
+    "bread",
+    "biscuit",
+    "sheet",
+    "baking",
+    "pan",
+    "rim",
+    "scratched",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tins.py#tin",
+  "description": "Flat well 520 × 320 mm. Place food at Y 0.0048, or line it with the separate butter paper.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 30
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Flat well 520 × 320 mm. Place food at Y 0.0048, or line it with the separate butter paper.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Plain rim on the original footprint."
+    }
+  ]
+}

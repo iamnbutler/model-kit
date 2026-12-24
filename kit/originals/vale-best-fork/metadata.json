@@ -1,0 +1,26 @@
+{
+  "id": "vale-best-fork",
+  "name": "Silver table fork",
+  "category": "Kitchen",
+  "tags": [
+    "fork",
+    "cutlery",
+    "picnic",
+    "silver",
+    "table",
+    "dinner"
+  ],
+  "description": "A four-tine fork with a swelled handle and two inlaid studs.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 48
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rain-window",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Rain-streaked window",
+  "category": "Architecture",
+  "description": "An offset mullion divides two panes above a projecting painted sill. The rain and distant light are part of the opaque glass finish.",
+  "tags": [
+    "rain",
+    "streaked",
+    "window",
+    "glass",
+    "parcel",
+    "sash",
+    "architecture",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 9
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

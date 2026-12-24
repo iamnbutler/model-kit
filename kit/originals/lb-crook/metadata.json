@@ -1,0 +1,33 @@
+{
+  "id": "lb-crook",
+  "name": "Wharf lamp post",
+  "category": "Lighting",
+  "tags": [
+    "lamp",
+    "post",
+    "crane",
+    "hook",
+    "bracket",
+    "hanging",
+    "oak",
+    "quay",
+    "pier",
+    "jetty",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dock.py#postlamp",
+  "description": "Braced oak post with a bent hanger. Place the base of the storm light at (0.69, 1.27, 0) relative to the foot.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

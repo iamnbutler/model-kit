@@ -1,0 +1,61 @@
+{
+  "id": "coast-banquette",
+  "kind": "model",
+  "name": "Rolled velvet banquette",
+  "category": "Furniture",
+  "tags": [
+    "green",
+    "velvet",
+    "train",
+    "railway",
+    "sofa",
+    "seat",
+    "carriage",
+    "brass",
+    "footrest",
+    "upholstered",
+    "bench",
+    "saloon",
+    "settee",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Seven piped channels, rounded arms and a brass foot rail on turned feet. Faces +Z.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 17
+  },
+  "placement": {
+    "Seat height": "0.46 m",
+    "Top rail": "1.381 m",
+    "Width": "2.004 m including scrollwork"
+  },
+  "defaultState": "green",
+  "states": [
+    {
+      "id": "green",
+      "name": "Bottle green",
+      "description": "Seven piped channels, rounded arms and a brass foot rail on turned feet. Faces +Z.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simpler channels and arm panels for repeats."
+    },
+    {
+      "id": "claret",
+      "name": "Claret",
+      "description": "A matching seat in wine red."
+    }
+  ]
+}

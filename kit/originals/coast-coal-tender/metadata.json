@@ -1,0 +1,46 @@
+{
+  "id": "coast-coal-tender",
+  "kind": "model",
+  "name": "Coal and water tender",
+  "category": "Transport",
+  "tags": [
+    "railway",
+    "locomotive",
+    "steam",
+    "engine",
+    "train",
+    "coal",
+    "tender",
+    "bunker",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Three axles, raked coal, water cap and a ladder at the rear.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": -36,
+    "elevation": 20
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Three axles, raked coal, water cap and a ladder at the rear.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

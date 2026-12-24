@@ -1,0 +1,32 @@
+{
+  "id": "lb-lantern-shoe",
+  "name": "Iron lantern bracket",
+  "category": "Hardware",
+  "tags": [
+    "wall",
+    "scroll",
+    "wrought",
+    "iron",
+    "lamp",
+    "bracket",
+    "lantern",
+    "shoe",
+    "projection",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/mantle.py#shoe",
+  "description": "A square backplate for a wall light. The seat is 45.2 cm forward of the wall at pivot height.",
+  "preview": {
+    "azimuth": 68,
+    "elevation": 19
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

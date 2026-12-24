@@ -1,0 +1,84 @@
+{
+  "id": "yarn-bowl",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Bowl of knitting wool",
+  "category": "Tools",
+  "description": "Three colours of wool in a turned wooden bowl.",
+  "tags": [
+    "bowl",
+    "knitting",
+    "wool",
+    "sewing",
+    "craft",
+    "yarn"
+  ],
+  "parts": [
+    {
+      "id": "tw-wooden-yarn-bowl",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-green-yarn-ball",
+      "translation": [
+        -0.04749023914337158,
+        0.042999982833862305,
+        -0.07779186964035034
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-rust-yarn-ball",
+      "translation": [
+        -0.04749023914337158,
+        0.042999982833862305,
+        0.07779189944267273
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-cream-yarn-ball",
+      "translation": [
+        0.087,
+        0.058,
+        0
+      ],
+      "scale": [
+        1.28,
+        1.28,
+        1.28
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

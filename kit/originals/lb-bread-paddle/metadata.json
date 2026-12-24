@@ -1,0 +1,33 @@
+{
+  "id": "lb-bread-paddle",
+  "name": "Bread board",
+  "category": "Kitchen",
+  "tags": [
+    "cutting",
+    "board",
+    "bread",
+    "bakery",
+    "wooden",
+    "paddle",
+    "baker",
+    "wood",
+    "grain",
+    "handle",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tableware.py#paddle",
+  "description": "A thin board with a finger hole in the grip. Place a loaf 24 mm above the counter.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 42
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

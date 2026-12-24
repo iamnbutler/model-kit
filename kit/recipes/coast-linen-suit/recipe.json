@@ -1,0 +1,61 @@
+{
+  "id": "coast-linen-suit",
+  "kind": "recipe",
+  "name": "Travelling suit on a peg",
+  "category": "Objects",
+  "tags": [
+    "clothing",
+    "outfit",
+    "suit",
+    "hanger",
+    "peg",
+    "wardrobe",
+    "linen",
+    "ivory",
+    "waistcoat",
+    "trousers",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "The waistcoat hangs from the shoulders of the hanger and the trousers fold over its bar. Set the back of the peg on the wall.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 11
+  },
+  "parts": [
+    {
+      "id": "lb-oak-peg"
+    },
+    {
+      "id": "lb-beech-hanger",
+      "translation": [
+        0.0,
+        0.00506,
+        0.07546
+      ]
+    },
+    {
+      "id": "coast-waistcoat",
+      "translation": [
+        0.0,
+        0.00506,
+        0.07546
+      ]
+    },
+    {
+      "id": "coast-trousers",
+      "translation": [
+        0.0,
+        0.00506,
+        0.07546
+      ]
+    }
+  ]
+}

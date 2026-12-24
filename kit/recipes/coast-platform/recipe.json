@@ -1,0 +1,147 @@
+{
+  "id": "coast-platform",
+  "kind": "recipe",
+  "name": "Flagstone railway platform",
+  "category": "Architecture",
+  "tags": [
+    "station",
+    "platform",
+    "railway",
+    "train",
+    "flag",
+    "paving",
+    "stone",
+    "arch",
+    "terrace",
+    "modular",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A platform bay, including the footway pieces and low wall. Add a canopy at the same origin.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 18
+  },
+  "placement": {
+    "Length": "6.48 m",
+    "Rail position": "Y −0.87 m, Z 5.6 m, along X"
+  },
+  "parts": [
+    {
+      "id": "coast-platform-edge"
+    },
+    {
+      "id": "lb-flag-walk",
+      "translation": [
+        -1.62,
+        0.0,
+        -3.8
+      ]
+    },
+    {
+      "id": "lb-flag-walk",
+      "translation": [
+        -1.62,
+        0.0,
+        -2.357
+      ]
+    },
+    {
+      "id": "lb-flag-walk",
+      "translation": [
+        -1.62,
+        0.0,
+        -0.914
+      ]
+    },
+    {
+      "id": "lb-flag-walk",
+      "translation": [
+        -1.62,
+        0.0,
+        0.529
+      ]
+    },
+    {
+      "id": "lb-flag-walk",
+      "translation": [
+        -1.62,
+        0.0,
+        1.972
+      ]
+    },
+    {
+      "id": "lb-limestone-base",
+      "translation": [
+        -1.62,
+        0.0,
+        -3.508
+      ],
+      "scale": [
+        1.106557377,
+        0.882,
+        1.18
+      ]
+    },
+    {
+      "id": "lb-flag-walk",
+      "translation": [
+        1.62,
+        0.0,
+        -3.8
+      ]
+    },
+    {
+      "id": "lb-flag-walk",
+      "translation": [
+        1.62,
+        0.0,
+        -2.357
+      ]
+    },
+    {
+      "id": "lb-flag-walk",
+      "translation": [
+        1.62,
+        0.0,
+        -0.914
+      ]
+    },
+    {
+      "id": "lb-flag-walk",
+      "translation": [
+        1.62,
+        0.0,
+        0.529
+      ]
+    },
+    {
+      "id": "lb-flag-walk",
+      "translation": [
+        1.62,
+        0.0,
+        1.972
+      ]
+    },
+    {
+      "id": "lb-limestone-base",
+      "translation": [
+        1.62,
+        0.0,
+        -3.508
+      ],
+      "scale": [
+        1.106557377,
+        0.882,
+        1.18
+      ]
+    }
+  ]
+}

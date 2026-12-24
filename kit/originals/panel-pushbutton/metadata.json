@@ -1,0 +1,35 @@
+{
+  "id": "panel-pushbutton",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "category": "Hardware",
+  "credit": "Studio product workshop",
+  "createdFor": "Studio tempo controller study",
+  "summary": "Original control geometry, with simplified bevels and metallic finishes.",
+  "name": "Vermilion pushbutton",
+  "description": "A raised red key in a dark bezel. Mount the 20.5 × 13.4 mm back flush with a panel. Cap faces +Z.",
+  "tags": [
+    "vermilion",
+    "pushbutton",
+    "button",
+    "switch",
+    "press",
+    "tap",
+    "keypad",
+    "keycap",
+    "panel",
+    "input",
+    "hardware",
+    "electronics",
+    "red",
+    "rectangular"
+  ],
+  "source": "Studio tempo controller study",
+  "provenance": "Converted the original dial outlines to lighter solids with standard PBR finishes. Raised details touch their supports. Assumed 25 mm per drawing unit for a palm-sized case. No lettering, brand, case, font or scene.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 25
+  },
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "coast-blind",
+  "kind": "model",
+  "name": "Slatted privacy blind",
+  "category": "Textiles",
+  "tags": [
+    "venetian",
+    "shutter",
+    "blind",
+    "privacy",
+    "curtain",
+    "shade",
+    "railway",
+    "pull",
+    "cord",
+    "louvres",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Twenty-four woven strips with narrow light gaps. The pivot is at the centre of the fixed head rail.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 17
+  },
+  "defaultState": "raised",
+  "states": [
+    {
+      "id": "raised",
+      "name": "Raised",
+      "description": "Twenty-four woven strips with narrow light gaps. The pivot is at the centre of the fixed head rail."
+    },
+    {
+      "id": "drawn",
+      "name": "Lowered",
+      "description": "A blind at full drop with the brass hem just above the sill."
+    },
+    {
+      "id": "draw",
+      "name": "Draw and lift",
+      "description": "The strips travel individually as the weighted hem rises and falls."
+    }
+  ]
+}

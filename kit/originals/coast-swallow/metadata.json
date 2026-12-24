@@ -1,0 +1,49 @@
+{
+  "id": "coast-swallow",
+  "kind": "model",
+  "name": "Swallow on the wing",
+  "category": "Nature",
+  "tags": [
+    "bird",
+    "flight",
+    "swallow",
+    "fork",
+    "tail",
+    "sea",
+    "cliff",
+    "sky",
+    "wings",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A small fork-tailed bird gliding toward +X. Bank the whole body for turns.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 38
+  },
+  "defaultState": "soar",
+  "states": [
+    {
+      "id": "soar",
+      "name": "Soaring",
+      "description": "A small fork-tailed bird gliding toward +X. Bank the whole body for turns."
+    },
+    {
+      "id": "down",
+      "name": "Downstroke",
+      "description": "The wing tips dip below the breast."
+    },
+    {
+      "id": "flight",
+      "name": "Beating wings",
+      "description": "Three beats, a glide, then two beats in a 2.4 second loop. Shoulder and wrist bend independently. Move the bird along +X."
+    }
+  ]
+}

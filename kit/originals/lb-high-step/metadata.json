@@ -1,0 +1,48 @@
+{
+  "id": "lb-high-step",
+  "name": "Worn stone doorstep",
+  "category": "Architecture",
+  "tags": [
+    "step",
+    "threshold",
+    "worn",
+    "stone",
+    "stoop",
+    "stair",
+    "terrace",
+    "entrance",
+    "shop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/terraces.py#step",
+  "description": "A wide two-rise stoop. Align the back edge with the wall. The landing is 24 cm high and wears into a shallow hollow.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 29
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A wide two-rise stoop. Align the back edge with the wall. The landing is 24 cm high and wears into a shallow hollow.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Two simple stone runs with the same rise."
+    }
+  ]
+}

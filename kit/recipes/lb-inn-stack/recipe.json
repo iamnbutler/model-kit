@@ -1,0 +1,83 @@
+{
+  "id": "lb-inn-stack",
+  "name": "Small bread plates",
+  "category": "Kitchen",
+  "tags": [
+    "plate",
+    "stack",
+    "dessert",
+    "ceramic",
+    "porcelain",
+    "green",
+    "four",
+    "hotel",
+    "tableware",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/innplate.py#inn-stack",
+  "description": "A short stack of bread plates with the borders out of register. Four copies share one mesh.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 26
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-inn-plate",
+      "state": "table"
+    },
+    {
+      "id": "lb-inn-plate",
+      "state": "table",
+      "translation": [
+        0.00093,
+        0.00735,
+        0.00041
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "lb-inn-plate",
+      "state": "table",
+      "translation": [
+        0.00034,
+        0.0147,
+        -0.000672
+      ],
+      "rotation": [
+        0.0,
+        0.35836795,
+        0.0,
+        0.93358043
+      ]
+    },
+    {
+      "id": "lb-inn-plate",
+      "state": "table",
+      "translation": [
+        -0.00069,
+        0.02205,
+        0.00024
+      ],
+      "rotation": [
+        0.0,
+        0.0784591,
+        0.0,
+        0.99691733
+      ]
+    }
+  ]
+}

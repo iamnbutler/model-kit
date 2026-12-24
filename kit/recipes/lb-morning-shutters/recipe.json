@@ -1,0 +1,43 @@
+{
+  "id": "lb-morning-shutters",
+  "name": "Opening the shutters",
+  "category": "Architecture",
+  "tags": [
+    "morning",
+    "folding",
+    "sash",
+    "window",
+    "home",
+    "room",
+    "town",
+    "light",
+    "geranium",
+    "animated",
+    "shutter",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/lodgings.py#morning-shutters",
+  "description": "Four articulated leaves close over the lit sash. Mount the back of the frame on the wall, using the base of the sill at window height.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 13
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-street-sash"
+    },
+    {
+      "id": "lb-folding-shutters",
+      "state": "fold"
+    }
+  ]
+}

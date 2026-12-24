@@ -1,0 +1,48 @@
+{
+  "id": "lb-ladder-standard",
+  "name": "Cast-iron lamp standard",
+  "category": "Lighting",
+  "tags": [
+    "lamp",
+    "post",
+    "gas",
+    "ladder",
+    "pillar",
+    "iron",
+    "light",
+    "street",
+    "pole",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/mantle.py#standard",
+  "description": "A fluted cast base and a brass button on either end of the ladder bar. The head seats at Y 2.8.",
+  "preview": {
+    "azimuth": -37,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A fluted cast base and a brass button on either end of the ladder bar. The head seats at Y 2.8.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Six-sided shaft and a plain crossbar."
+    }
+  ]
+}

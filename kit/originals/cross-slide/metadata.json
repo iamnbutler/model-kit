@@ -1,0 +1,31 @@
+{
+  "id": "cross-slide",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cross slide",
+  "category": "Hardware",
+  "description": "Twin guide rods and a sliding crossbar with a knurled enamel wheel.",
+  "tags": [
+    "cross",
+    "slide",
+    "bench",
+    "tool",
+    "control",
+    "guide",
+    "rail",
+    "knob",
+    "brass",
+    "enamel",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 45
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

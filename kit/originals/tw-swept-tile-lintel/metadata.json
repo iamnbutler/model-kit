@@ -1,0 +1,29 @@
+{
+  "id": "tw-swept-tile-lintel",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Swept tile lintel",
+  "category": "Architecture",
+  "tags": [
+    "swept",
+    "tile",
+    "lintel",
+    "gate",
+    "temple",
+    "shrine",
+    "roof",
+    "stylized"
+  ],
+  "description": "A narrow roof of curved tiles with scalloped ends and a brass-lined crossbeam.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

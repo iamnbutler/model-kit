@@ -1,0 +1,147 @@
+{
+  "id": "waiting-area",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Station waiting area",
+  "category": "Furniture",
+  "description": "Two benches beneath suspended opaline lamps, flanked by steel ribs.",
+  "tags": [
+    "station",
+    "waiting",
+    "area",
+    "bench",
+    "lamps",
+    "terminal"
+  ],
+  "parts": [
+    {
+      "id": "slat-bench",
+      "translation": [
+        -1.85,
+        0,
+        0.801
+      ]
+    },
+    {
+      "id": "opal-pendant",
+      "translation": [
+        -1.85,
+        6.242,
+        0.73
+      ]
+    },
+    {
+      "id": "slat-bench",
+      "translation": [
+        1.85,
+        0,
+        0.801
+      ]
+    },
+    {
+      "id": "opal-pendant",
+      "translation": [
+        1.85,
+        6.242,
+        0.73
+      ]
+    },
+    {
+      "id": "column-plinth",
+      "translation": [
+        -3.7,
+        -1.9550324026340604e-08,
+        0.4620000063441694
+      ]
+    },
+    {
+      "id": "ceiling-girder",
+      "translation": [
+        -3.7,
+        6.093999862670898,
+        1.5199999958276749
+      ]
+    },
+    {
+      "id": "knee-rib",
+      "translation": [
+        -3.7,
+        1.057,
+        0.613
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "column-plinth",
+      "translation": [
+        0,
+        -1.9550324026340604e-08,
+        0.4620000063441694
+      ]
+    },
+    {
+      "id": "ceiling-girder",
+      "translation": [
+        0,
+        6.093999862670898,
+        1.5199999958276749
+      ]
+    },
+    {
+      "id": "knee-rib",
+      "translation": [
+        0,
+        1.057,
+        0.613
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "column-plinth",
+      "translation": [
+        3.7,
+        -1.9550324026340604e-08,
+        0.4620000063441694
+      ]
+    },
+    {
+      "id": "ceiling-girder",
+      "translation": [
+        3.7,
+        6.093999862670898,
+        1.5199999958276749
+      ]
+    },
+    {
+      "id": "knee-rib",
+      "translation": [
+        3.7,
+        1.057,
+        0.613
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    }
+  ],
+  "source": "Model Kit",
+  "credit": "Astral workshop",
+  "provenance": "Fitted from individual CC0 parts.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

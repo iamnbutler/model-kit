@@ -1,0 +1,112 @@
+{
+  "id": "stocked-rack",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Stocked chart rack",
+  "category": "Furniture",
+  "description": "Rolled maps, books and pencils fitted into an oak pigeonhole.",
+  "tags": [
+    "stocked",
+    "chart",
+    "rack",
+    "writing",
+    "stationery",
+    "shelf"
+  ],
+  "parts": [
+    {
+      "id": "oak-rack",
+      "translation": [
+        0.08409996032714817,
+        -0.235600004196167,
+        -1.1102230246251565e-16
+      ]
+    },
+    {
+      "id": "rolled-chart-1",
+      "translation": [
+        0.11799995422363274,
+        0.021500015258789085,
+        -0.15000000000000002
+      ]
+    },
+    {
+      "id": "rolled-chart-2",
+      "translation": [
+        0.09699996948242173,
+        0.09580001831054685,
+        -0.13
+      ]
+    },
+    {
+      "id": "rolled-chart-3",
+      "translation": [
+        0.10099998474121064,
+        0.16299999237060547,
+        -0.18000000000000005
+      ]
+    },
+    {
+      "id": "pencil-pot",
+      "translation": [
+        0.08300003051757798,
+        0.3223999786376953,
+        0.21999999999999986
+      ]
+    },
+    {
+      "id": "pencil-bunch",
+      "translation": [
+        0.0734469604492185,
+        0.3384097290039062,
+        0.22937641143798848
+      ]
+    },
+    {
+      "id": "pocket-book",
+      "translation": [
+        0.09221496582031241,
+        0.02180088043212891,
+        0.3166000366210936
+      ]
+    },
+    {
+      "id": "pocket-book",
+      "translation": [
+        0.09221496582031241,
+        0.04690090179443357,
+        0.312599983215332
+      ]
+    },
+    {
+      "id": "pocket-book",
+      "translation": [
+        0.09221496582031241,
+        0.07200088500976565,
+        0.30860000610351557
+      ]
+    },
+    {
+      "id": "pocket-book",
+      "translation": [
+        0.09221496582031241,
+        0.0971009063720703,
+        0.30460002899169913
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 59,
+    "elevation": 19
+  },
+  "source": "Model Kit",
+  "credit": "Astral workshop with CC0 surfaces from Poly Haven. See part records.",
+  "provenance": "Fitted from individual CC0 parts.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

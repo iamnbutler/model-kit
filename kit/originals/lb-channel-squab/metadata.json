@@ -1,0 +1,57 @@
+{
+  "id": "lb-channel-squab",
+  "name": "Corded steamer cushion",
+  "category": "Textiles",
+  "tags": [
+    "linen",
+    "mattress",
+    "pad",
+    "squab",
+    "shipboard",
+    "recliner",
+    "chair",
+    "chaise",
+    "folded",
+    "cushion",
+    "damask",
+    "piped",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/squab.py#pillow",
+  "description": "A low five-channel mattress in honey damask with narrow ochre piping. Folds at the lower back and follows the curved deck of the steamer chair. Shares its floor pivot.",
+  "preview": {
+    "azimuth": 36.0,
+    "elevation": 21.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One closed mesh with creased seams and thread relief. Each size has a fitted underside.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Corded",
+      "description": "A low five-channel mattress in honey damask with narrow ochre piping. Folds at the lower back and follows the curved deck of the steamer chair. Shares its floor pivot.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Narrow amber edging and five channels."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A short rounded diamond section with colour at the cord."
+    }
+  ]
+}

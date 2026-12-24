@@ -1,0 +1,104 @@
+{
+  "id": "lb-stack-pipe",
+  "name": "Kiln with ceiling pipe",
+  "category": "Architecture",
+  "tags": [
+    "kiln",
+    "flue",
+    "pipe",
+    "low",
+    "workshop",
+    "ceiling",
+    "chimney",
+    "decorated",
+    "studio",
+    "porcelain",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/shelveshot.py#stack-pipe",
+  "description": "A closed casting under a 2.928 m ceiling, with a separate seating collar and a length of flanged pipe.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 14
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-firemouth"
+    },
+    {
+      "id": "lb-iron-collar",
+      "translation": [
+        0.0,
+        2.112,
+        -0.374
+      ]
+    },
+    {
+      "id": "lb-height-pipe",
+      "translation": [
+        0.0,
+        2.124,
+        -0.374
+      ],
+      "scale": [
+        1.0,
+        0.7783155856727976,
+        1.0
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A closed casting under a 2.928 m ceiling, with a separate seating collar and a length of flanged pipe.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-firemouth",
+          "state": "room"
+        },
+        {
+          "id": "lb-iron-collar",
+          "state": "distant",
+          "translation": [
+            0.0,
+            2.112,
+            -0.374
+          ]
+        },
+        {
+          "id": "lb-height-pipe",
+          "state": "room",
+          "translation": [
+            0.0,
+            2.124,
+            -0.374
+          ],
+          "scale": [
+            1.0,
+            0.7783155856727976,
+            1.0
+          ]
+        }
+      ]
+    }
+  ]
+}

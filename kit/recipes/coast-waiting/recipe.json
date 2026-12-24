@@ -1,0 +1,92 @@
+{
+  "id": "coast-waiting",
+  "kind": "recipe",
+  "name": "Waiting by the lamp",
+  "category": "Furniture",
+  "tags": [
+    "garden",
+    "bench",
+    "light",
+    "station",
+    "seat",
+    "platform",
+    "lamp",
+    "geraniums",
+    "waiting",
+    "park",
+    "flowers",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A pair of rolled arms between a lit streetlamp and an urn of scarlet flowers.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 15,
+    "elevation": 13
+  },
+  "parts": [
+    {
+      "id": "coast-park-bench"
+    },
+    {
+      "id": "lb-ladder-standard",
+      "translation": [
+        -1.533,
+        0.0,
+        -0.199
+      ]
+    },
+    {
+      "id": "lb-mantle",
+      "translation": [
+        -1.533,
+        2.8,
+        -0.199
+      ]
+    },
+    {
+      "id": "lb-doorstep-urn",
+      "translation": [
+        1.374,
+        0.0,
+        0.07
+      ],
+      "rotation": [
+        0.0,
+        -0.233445364,
+        0.0,
+        0.97236992
+      ],
+      "scale": [
+        1.438,
+        1.438,
+        1.438
+      ]
+    },
+    {
+      "id": "lb-scarlet-geranium",
+      "translation": [
+        1.374,
+        0.369566,
+        0.07
+      ],
+      "rotation": [
+        0.0,
+        -0.233445364,
+        0.0,
+        0.97236992
+      ],
+      "scale": [
+        1.438,
+        1.438,
+        1.438
+      ]
+    }
+  ]
+}

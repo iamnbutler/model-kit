@@ -1,0 +1,54 @@
+{
+  "id": "lb-height-pipe",
+  "name": "Flue with ceiling rose",
+  "category": "Architecture",
+  "tags": [
+    "chimney",
+    "stove",
+    "pipe",
+    "ceiling",
+    "rose",
+    "iron",
+    "kitchen",
+    "fireplace",
+    "flue",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/castings.py#neck",
+  "description": "A 1,033 mm length of 226 mm black stove pipe with a moulded collar and a bolted rose. Use local Y scale to meet a ceiling.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 18
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Low angle",
+      "description": "A 1,033 mm length of 226 mm black stove pipe with a moulded collar and a bolted rose. Use local Y scale to meet a ceiling.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simpler socket and ceiling flange."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "One hollow pipe, flared at the ceiling."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "lb-pin-rack",
+  "name": "Pegged shop dresser",
+  "category": "Furniture",
+  "tags": [
+    "shelf",
+    "store",
+    "rack",
+    "wall",
+    "dresser",
+    "storage",
+    "shop",
+    "pottery",
+    "kitchen",
+    "oak",
+    "plank",
+    "display",
+    "peg",
+    "timber",
+    "wood",
+    "joinery",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/pinrack.py#L142",
+  "description": "Deep lower bay with a projecting counter. Working levels at 153, 661, 1051, 1462, 1829 and 2191 mm. Place against a wall at floor height. The centre of the back lower edge is the origin.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 19
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One material. Chamfered edges, short-range occlusion and turned pins.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "Deep lower bay with a projecting counter. Working levels at 153, 661, 1051, 1462, 1829 and 2191 mm. Place against a wall at floor height. The centre of the back lower edge is the origin.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simplified grain and a lighter frame."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Square sections. Original bearing planes."
+    }
+  ]
+}

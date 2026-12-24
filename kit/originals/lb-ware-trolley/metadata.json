@@ -1,0 +1,33 @@
+{
+  "id": "lb-ware-trolley",
+  "name": "Rolling ware rack",
+  "category": "Equipment",
+  "tags": [
+    "trolley",
+    "cart",
+    "caster",
+    "shelves",
+    "rack",
+    "wood",
+    "pottery",
+    "ceramics",
+    "warehouse",
+    "workshop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/slip.py#trolley",
+  "description": "Three pairs of open side runners carry loose boards at 20, 74.8 and 129.6 cm. Load from the long sides.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 20
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

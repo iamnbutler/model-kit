@@ -1,0 +1,34 @@
+{
+  "id": "lb-liner-brush",
+  "name": "Cobalt liner brush",
+  "category": "Tools",
+  "tags": [
+    "pottery",
+    "watercolor",
+    "ceramic",
+    "fine",
+    "liner",
+    "brush",
+    "paint",
+    "sable",
+    "cobalt",
+    "art",
+    "hand",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/throwing.py#pen",
+  "description": "A long tip charged with blue. Use it at a porcelain table or ink desk.",
+  "preview": {
+    "azimuth": 15,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

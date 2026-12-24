@@ -1,0 +1,31 @@
+{
+  "id": "tw-arched-mill-bridge",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Arched mill bridge",
+  "category": "Waterfront",
+  "tags": [
+    "arched",
+    "mill",
+    "bridge",
+    "river",
+    "wood",
+    "rope",
+    "plank",
+    "crossing",
+    "walkway",
+    "stylized"
+  ],
+  "description": "Arched wooden planks between uneven rope rails.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 27
+  },
+  "license": "CC0-1.0"
+}

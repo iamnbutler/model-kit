@@ -1,0 +1,26 @@
+{
+  "id": "vale-gilt-wineglass",
+  "name": "Gilt wineglass",
+  "category": "Kitchen",
+  "tags": [
+    "wineglass",
+    "empty",
+    "crystal",
+    "glass",
+    "stemware",
+    "picnic"
+  ],
+  "description": "A blown bowl and drawn stem on a broad foot. Thin crystal with a gilded lip.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 13
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

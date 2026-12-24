@@ -1,0 +1,62 @@
+{
+  "id": "coast-promontory",
+  "kind": "model",
+  "name": "Olive groves on a cape",
+  "category": "Nature",
+  "tags": [
+    "headland",
+    "coast",
+    "mountain",
+    "hill",
+    "bank",
+    "foliage",
+    "terrain",
+    "island",
+    "olive",
+    "grove",
+    "cliff",
+    "limestone",
+    "bay",
+    "shoreline",
+    "landscape",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A low ridge over shelves of exposed rock, with rounded ends. Overlap successive headlands to change the coastline.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 19
+  },
+  "placement": {
+    "Width": "About 140 m across X",
+    "Waterline": "1 to 2 m above the base"
+  },
+  "defaultState": "slope",
+  "states": [
+    {
+      "id": "slope",
+      "name": "Sloping",
+      "description": "A low ridge over shelves of exposed rock, with rounded ends. Overlap successive headlands to change the coastline.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "steep",
+      "name": "Steep",
+      "description": "Broken face and a higher, narrower crest for inland ranges."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

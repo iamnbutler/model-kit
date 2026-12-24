@@ -1,0 +1,28 @@
+{
+  "id": "tw-rolled-awning",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Rolled awning",
+  "category": "Textiles",
+  "tags": [
+    "rolled",
+    "awning",
+    "shop",
+    "canopy",
+    "cloth",
+    "stylized",
+    "market"
+  ],
+  "description": "Rolled awning with a bottom-centre pivot. 120.9 × 37.2 × 30.8 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 47
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

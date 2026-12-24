@@ -1,0 +1,1025 @@
+{
+  "id": "lb-clay-stock",
+  "name": "Dry pots on shelves",
+  "category": "Furniture",
+  "tags": [
+    "earthenware",
+    "vase",
+    "pottery",
+    "workshop",
+    "jar",
+    "storage",
+    "cupboard",
+    "press",
+    "interior",
+    "display",
+    "shelves",
+    "shop",
+    "studio",
+    "ceramic",
+    "low-poly",
+    "distant"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/raw_ware.py#clay-stock",
+  "description": "Twenty-four unglazed vessels on the counter and four upper levels. All are individually removable. Centre of the back at floor level.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 13
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-pot-press"
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "table",
+      "translation": [
+        -0.413,
+        0.765,
+        0.2306262
+      ],
+      "rotation": [
+        0.0,
+        0.16142934,
+        0.0,
+        0.98688427
+      ],
+      "scale": [
+        0.991,
+        0.991,
+        0.991
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "table",
+      "translation": [
+        -0.2082886,
+        0.765,
+        0.1960382
+      ],
+      "rotation": [
+        0.0,
+        0.33429879,
+        0.0,
+        0.94246714
+      ],
+      "scale": [
+        0.946,
+        0.946,
+        0.946
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        -0.0002574,
+        0.765,
+        0.2131004
+      ],
+      "rotation": [
+        0.0,
+        -0.61981662,
+        0.0,
+        0.78474669
+      ],
+      "scale": [
+        0.893,
+        0.893,
+        0.893
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        0.2087096,
+        0.765,
+        0.1980707
+      ],
+      "rotation": [
+        0.0,
+        -0.36734349,
+        0.0,
+        0.93008535
+      ],
+      "scale": [
+        0.951,
+        0.951,
+        0.951
+      ]
+    },
+    {
+      "id": "lb-turned-crock",
+      "state": "table",
+      "translation": [
+        0.4185917,
+        0.765,
+        0.1961881
+      ],
+      "rotation": [
+        0.0,
+        0.26639835,
+        0.0,
+        0.96386302
+      ],
+      "scale": [
+        1.14,
+        1.14,
+        1.14
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "table",
+      "translation": [
+        -0.413,
+        1.011,
+        0.2236832
+      ],
+      "rotation": [
+        0.0,
+        -0.47440374,
+        0.0,
+        0.88030739
+      ],
+      "scale": [
+        0.987,
+        0.987,
+        0.987
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "table",
+      "translation": [
+        -0.2069254,
+        1.011,
+        0.2194126
+      ],
+      "rotation": [
+        0.0,
+        -0.53436318,
+        0.0,
+        0.84525499
+      ],
+      "scale": [
+        0.919,
+        0.919,
+        0.919
+      ]
+    },
+    {
+      "id": "lb-turned-crock",
+      "state": "table",
+      "translation": [
+        0.0063673,
+        1.011,
+        0.1507814
+      ],
+      "rotation": [
+        0.0,
+        0.31677807,
+        0.0,
+        0.94849969
+      ],
+      "scale": [
+        1.09,
+        1.09,
+        1.09
+      ]
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "table",
+      "translation": [
+        0.2059909,
+        1.011,
+        0.1542194
+      ],
+      "rotation": [
+        0.0,
+        -0.09463499,
+        0.0,
+        0.99551204
+      ],
+      "scale": [
+        1.06,
+        1.06,
+        1.06
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "table",
+      "translation": [
+        0.4242697,
+        1.011,
+        0.1464156
+      ],
+      "rotation": [
+        0.0,
+        -0.02998381,
+        0.0,
+        0.99955038
+      ],
+      "scale": [
+        0.874,
+        0.874,
+        0.874
+      ]
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "table",
+      "translation": [
+        -0.404,
+        1.257,
+        0.1462844
+      ],
+      "rotation": [
+        0.0,
+        -0.65061642,
+        0.0,
+        0.75940653
+      ],
+      "scale": [
+        1.062,
+        1.062,
+        1.062
+      ]
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "table",
+      "translation": [
+        -0.1236727,
+        1.257,
+        0.1991837
+      ],
+      "rotation": [
+        0.0,
+        -0.11773013,
+        0.0,
+        0.99304563
+      ],
+      "scale": [
+        1.02,
+        1.02,
+        1.02
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "table",
+      "translation": [
+        0.1276403,
+        1.257,
+        0.2099919
+      ],
+      "rotation": [
+        0.0,
+        -0.33731128,
+        0.0,
+        0.94139317
+      ],
+      "scale": [
+        1.053,
+        1.053,
+        1.053
+      ]
+    },
+    {
+      "id": "lb-turned-crock",
+      "state": "table",
+      "translation": [
+        0.3802837,
+        1.257,
+        0.2232205
+      ],
+      "rotation": [
+        0.0,
+        0.21883843,
+        0.0,
+        0.97576111
+      ],
+      "scale": [
+        1.19,
+        1.19,
+        1.19
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "distant",
+      "translation": [
+        -0.413,
+        1.503,
+        0.1574316
+      ],
+      "rotation": [
+        0.0,
+        0.38523935,
+        0.0,
+        0.92281669
+      ],
+      "scale": [
+        0.932,
+        0.932,
+        0.932
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "distant",
+      "translation": [
+        -0.2115367,
+        1.503,
+        0.1831906
+      ],
+      "rotation": [
+        0.0,
+        0.00567776,
+        0.0,
+        0.99998388
+      ],
+      "scale": [
+        0.923,
+        0.923,
+        0.923
+      ]
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "distant",
+      "translation": [
+        0.0025283,
+        1.503,
+        0.2019095
+      ],
+      "rotation": [
+        0.0,
+        -0.39515353,
+        0.0,
+        0.91861509
+      ],
+      "scale": [
+        0.847,
+        0.847,
+        0.847
+      ]
+    },
+    {
+      "id": "lb-turned-crock",
+      "state": "distant",
+      "translation": [
+        0.2146048,
+        1.503,
+        0.2258845
+      ],
+      "rotation": [
+        0.0,
+        0.39336987,
+        0.0,
+        0.91938031
+      ],
+      "scale": [
+        1.04,
+        1.04,
+        1.04
+      ]
+    },
+    {
+      "id": "lb-turned-crock",
+      "state": "distant",
+      "translation": [
+        0.4310443,
+        1.503,
+        0.174247
+      ],
+      "rotation": [
+        0.0,
+        -0.42705619,
+        0.0,
+        0.90422509
+      ],
+      "scale": [
+        0.944,
+        0.944,
+        0.944
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "distant",
+      "translation": [
+        -0.413,
+        1.749,
+        0.1758904
+      ],
+      "rotation": [
+        0.0,
+        -0.2978143,
+        0.0,
+        0.95462382
+      ],
+      "scale": [
+        0.931,
+        0.931,
+        0.931
+      ]
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "distant",
+      "translation": [
+        -0.2185569,
+        1.749,
+        0.223595
+      ],
+      "rotation": [
+        0.0,
+        -0.48870245,
+        0.0,
+        0.87245052
+      ],
+      "scale": [
+        1.098,
+        1.098,
+        1.098
+      ]
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "distant",
+      "translation": [
+        -0.0041635,
+        1.749,
+        0.1890998
+      ],
+      "rotation": [
+        0.0,
+        0.13222899,
+        0.0,
+        0.9912192
+      ],
+      "scale": [
+        0.907,
+        0.907,
+        0.907
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "distant",
+      "translation": [
+        0.2116234,
+        1.749,
+        0.1840352
+      ],
+      "rotation": [
+        0.0,
+        0.55929103,
+        0.0,
+        0.82897138
+      ],
+      "scale": [
+        0.948,
+        0.948,
+        0.948
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "distant",
+      "translation": [
+        0.423103,
+        1.749,
+        0.1898394
+      ],
+      "rotation": [
+        0.0,
+        -0.49669936,
+        0.0,
+        0.86792266
+      ],
+      "scale": [
+        1.029,
+        1.029,
+        1.029
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Twenty-four unglazed vessels on the counter and four upper levels. All are individually removable. Centre of the back at floor level.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lightweight cupboard and eight-sided bodies. All vessels retain their shelf positions.",
+      "parts": [
+        {
+          "id": "lb-pot-press",
+          "state": "distant"
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            -0.413,
+            0.765,
+            0.2306262
+          ],
+          "rotation": [
+            0.0,
+            0.16142934,
+            0.0,
+            0.98688427
+          ],
+          "scale": [
+            0.991,
+            0.991,
+            0.991
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.2082886,
+            0.765,
+            0.1960382
+          ],
+          "rotation": [
+            0.0,
+            0.33429879,
+            0.0,
+            0.94246714
+          ],
+          "scale": [
+            0.946,
+            0.946,
+            0.946
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.0002574,
+            0.765,
+            0.2131004
+          ],
+          "rotation": [
+            0.0,
+            -0.61981662,
+            0.0,
+            0.78474669
+          ],
+          "scale": [
+            0.893,
+            0.893,
+            0.893
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.2087096,
+            0.765,
+            0.1980707
+          ],
+          "rotation": [
+            0.0,
+            -0.36734349,
+            0.0,
+            0.93008535
+          ],
+          "scale": [
+            0.951,
+            0.951,
+            0.951
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            0.4185917,
+            0.765,
+            0.1961881
+          ],
+          "rotation": [
+            0.0,
+            0.26639835,
+            0.0,
+            0.96386302
+          ],
+          "scale": [
+            1.14,
+            1.14,
+            1.14
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.413,
+            1.011,
+            0.2236832
+          ],
+          "rotation": [
+            0.0,
+            -0.47440374,
+            0.0,
+            0.88030739
+          ],
+          "scale": [
+            0.987,
+            0.987,
+            0.987
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.2069254,
+            1.011,
+            0.2194126
+          ],
+          "rotation": [
+            0.0,
+            -0.53436318,
+            0.0,
+            0.84525499
+          ],
+          "scale": [
+            0.919,
+            0.919,
+            0.919
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            0.0063673,
+            1.011,
+            0.1507814
+          ],
+          "rotation": [
+            0.0,
+            0.31677807,
+            0.0,
+            0.94849969
+          ],
+          "scale": [
+            1.09,
+            1.09,
+            1.09
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            0.2059909,
+            1.011,
+            0.1542194
+          ],
+          "rotation": [
+            0.0,
+            -0.09463499,
+            0.0,
+            0.99551204
+          ],
+          "scale": [
+            1.06,
+            1.06,
+            1.06
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            0.4242697,
+            1.011,
+            0.1464156
+          ],
+          "rotation": [
+            0.0,
+            -0.02998381,
+            0.0,
+            0.99955038
+          ],
+          "scale": [
+            0.874,
+            0.874,
+            0.874
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            -0.404,
+            1.257,
+            0.1462844
+          ],
+          "rotation": [
+            0.0,
+            -0.65061642,
+            0.0,
+            0.75940653
+          ],
+          "scale": [
+            1.062,
+            1.062,
+            1.062
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            -0.1236727,
+            1.257,
+            0.1991837
+          ],
+          "rotation": [
+            0.0,
+            -0.11773013,
+            0.0,
+            0.99304563
+          ],
+          "scale": [
+            1.02,
+            1.02,
+            1.02
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            0.1276403,
+            1.257,
+            0.2099919
+          ],
+          "rotation": [
+            0.0,
+            -0.33731128,
+            0.0,
+            0.94139317
+          ],
+          "scale": [
+            1.053,
+            1.053,
+            1.053
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            0.3802837,
+            1.257,
+            0.2232205
+          ],
+          "rotation": [
+            0.0,
+            0.21883843,
+            0.0,
+            0.97576111
+          ],
+          "scale": [
+            1.19,
+            1.19,
+            1.19
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.413,
+            1.503,
+            0.1574316
+          ],
+          "rotation": [
+            0.0,
+            0.38523935,
+            0.0,
+            0.92281669
+          ],
+          "scale": [
+            0.932,
+            0.932,
+            0.932
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.2115367,
+            1.503,
+            0.1831906
+          ],
+          "rotation": [
+            0.0,
+            0.00567776,
+            0.0,
+            0.99998388
+          ],
+          "scale": [
+            0.923,
+            0.923,
+            0.923
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            0.0025283,
+            1.503,
+            0.2019095
+          ],
+          "rotation": [
+            0.0,
+            -0.39515353,
+            0.0,
+            0.91861509
+          ],
+          "scale": [
+            0.847,
+            0.847,
+            0.847
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            0.2146048,
+            1.503,
+            0.2258845
+          ],
+          "rotation": [
+            0.0,
+            0.39336987,
+            0.0,
+            0.91938031
+          ],
+          "scale": [
+            1.04,
+            1.04,
+            1.04
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            0.4310443,
+            1.503,
+            0.174247
+          ],
+          "rotation": [
+            0.0,
+            -0.42705619,
+            0.0,
+            0.90422509
+          ],
+          "scale": [
+            0.944,
+            0.944,
+            0.944
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.413,
+            1.749,
+            0.1758904
+          ],
+          "rotation": [
+            0.0,
+            -0.2978143,
+            0.0,
+            0.95462382
+          ],
+          "scale": [
+            0.931,
+            0.931,
+            0.931
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            -0.2185569,
+            1.749,
+            0.223595
+          ],
+          "rotation": [
+            0.0,
+            -0.48870245,
+            0.0,
+            0.87245052
+          ],
+          "scale": [
+            1.098,
+            1.098,
+            1.098
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            -0.0041635,
+            1.749,
+            0.1890998
+          ],
+          "rotation": [
+            0.0,
+            0.13222899,
+            0.0,
+            0.9912192
+          ],
+          "scale": [
+            0.907,
+            0.907,
+            0.907
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.2116234,
+            1.749,
+            0.1840352
+          ],
+          "rotation": [
+            0.0,
+            0.55929103,
+            0.0,
+            0.82897138
+          ],
+          "scale": [
+            0.948,
+            0.948,
+            0.948
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            0.423103,
+            1.749,
+            0.1898394
+          ],
+          "rotation": [
+            0.0,
+            -0.49669936,
+            0.0,
+            0.86792266
+          ],
+          "scale": [
+            1.029,
+            1.029,
+            1.029
+          ]
+        }
+      ]
+    }
+  ]
+}

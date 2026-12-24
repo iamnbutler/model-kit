@@ -1,0 +1,324 @@
+{
+  "id": "lb-first-breakfast",
+  "name": "First breakfast",
+  "category": "Kitchen",
+  "tags": [
+    "tea",
+    "toast",
+    "breakfast",
+    "egg",
+    "bread",
+    "hot",
+    "china",
+    "kitchen",
+    "dining",
+    "table",
+    "room",
+    "morning",
+    "meal",
+    "tablecloth",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/joiners.py#first-breakfast",
+  "description": "A laid place and a crumb plate, with tea for two. The small cream jug sits between the settings.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 35
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-butterfly-table"
+    },
+    {
+      "id": "lb-tea-cloth",
+      "translation": [
+        0.0,
+        0.756,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-bow-chair",
+      "translation": [
+        -0.112,
+        0.0,
+        -0.555
+      ],
+      "rotation": [
+        0.0,
+        0.0784591,
+        0.0,
+        0.99691733
+      ]
+    },
+    {
+      "id": "lb-bow-chair",
+      "translation": [
+        0.1,
+        0.0,
+        0.702
+      ],
+      "rotation": [
+        0.0,
+        0.98901586,
+        0.0,
+        -0.14780941
+      ]
+    },
+    {
+      "id": "lb-rim-plate",
+      "translation": [
+        0.032,
+        0.758,
+        0.174
+      ],
+      "rotation": [
+        0.0,
+        -0.02617695,
+        0.0,
+        0.99965732
+      ]
+    },
+    {
+      "id": "lb-tin-slice",
+      "translation": [
+        0.0270069,
+        0.767,
+        0.1737383
+      ],
+      "rotation": [
+        0.0,
+        0.07845909,
+        0.0,
+        0.99691733
+      ]
+    },
+    {
+      "id": "lb-butter-pat",
+      "translation": [
+        0.0239947,
+        0.783,
+        0.1802902
+      ],
+      "rotation": [
+        0.0,
+        0.22495105,
+        0.0,
+        0.97437007
+      ]
+    },
+    {
+      "id": "lb-sprig-eggcup",
+      "translation": [
+        -0.0958981,
+        0.758,
+        0.0731681
+      ],
+      "rotation": [
+        0.0,
+        -0.02617695,
+        0.0,
+        0.99965732
+      ]
+    },
+    {
+      "id": "lb-brown-egg",
+      "state": "opened",
+      "translation": [
+        -0.0958981,
+        0.8,
+        0.0731681
+      ],
+      "rotation": [
+        0.0,
+        -0.02617695,
+        0.0,
+        0.99965732
+      ]
+    },
+    {
+      "id": "lb-butter-knife",
+      "translation": [
+        0.17449,
+        0.758,
+        0.1874758
+      ],
+      "rotation": [
+        0.0,
+        -0.09584575,
+        0.0,
+        0.9953962
+      ]
+    },
+    {
+      "id": "lb-salt-spoon",
+      "translation": [
+        -0.1157363,
+        0.758,
+        0.2033082
+      ],
+      "rotation": [
+        0.0,
+        0.00872654,
+        0.0,
+        0.99996192
+      ]
+    },
+    {
+      "id": "lb-shell-cap",
+      "translation": [
+        -0.1083966,
+        0.758,
+        0.120579
+      ],
+      "rotation": [
+        0.0,
+        0.26723837,
+        0.0,
+        0.96363045
+      ]
+    },
+    {
+      "id": "lb-bread-crumbs",
+      "translation": [
+        0.0996975,
+        0.767,
+        0.1815534
+      ],
+      "rotation": [
+        0.0,
+        -0.06975648,
+        0.0,
+        0.99756405
+      ],
+      "scale": [
+        0.47,
+        0.47,
+        0.47
+      ]
+    },
+    {
+      "id": "lb-flower-saucer",
+      "translation": [
+        0.299,
+        0.758,
+        0.082
+      ],
+      "rotation": [
+        0.0,
+        -0.14780941,
+        0.0,
+        0.98901586
+      ]
+    },
+    {
+      "id": "lb-swallow-cup",
+      "state": "tea",
+      "translation": [
+        0.299,
+        0.765,
+        0.082
+      ],
+      "rotation": [
+        0.0,
+        -0.04361939,
+        0.0,
+        0.99904822
+      ]
+    },
+    {
+      "id": "lb-flower-saucer",
+      "translation": [
+        -0.411,
+        0.758,
+        -0.114
+      ],
+      "rotation": [
+        0.0,
+        0.98162718,
+        0.0,
+        0.190809
+      ]
+    },
+    {
+      "id": "lb-swallow-cup",
+      "state": "tea",
+      "translation": [
+        -0.411,
+        0.765,
+        -0.114
+      ],
+      "rotation": [
+        0.0,
+        0.9961947,
+        0.0,
+        0.08715575
+      ]
+    },
+    {
+      "id": "lb-sprig-cream",
+      "translation": [
+        0.226,
+        0.758,
+        -0.086
+      ],
+      "rotation": [
+        0.0,
+        0.46947156,
+        0.0,
+        0.88294759
+      ]
+    },
+    {
+      "id": "lb-rim-plate",
+      "translation": [
+        -0.084,
+        0.758,
+        -0.193
+      ],
+      "rotation": [
+        0.0,
+        -0.11320321,
+        0.0,
+        0.99357186
+      ]
+    },
+    {
+      "id": "lb-bread-crumbs",
+      "translation": [
+        -0.09,
+        0.767,
+        -0.192
+      ],
+      "rotation": [
+        0.0,
+        0.26723838,
+        0.0,
+        0.96363045
+      ]
+    },
+    {
+      "id": "lb-butter-knife",
+      "translation": [
+        -0.242,
+        0.758,
+        -0.195
+      ],
+      "rotation": [
+        0.0,
+        0.9981348,
+        0.0,
+        0.06104854
+      ]
+    }
+  ]
+}

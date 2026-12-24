@@ -1,0 +1,54 @@
+{
+  "id": "lb-dip-line",
+  "name": "Eight hanging glaze trials",
+  "category": "Tools",
+  "tags": [
+    "sample",
+    "ceramic",
+    "kiln",
+    "slip",
+    "pottery",
+    "test",
+    "tile",
+    "colour",
+    "cobalt",
+    "oxide",
+    "iron",
+    "row",
+    "studio",
+    "glaze",
+    "workshop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/oxides.py#hanging",
+  "description": "Eight different glaze tests on brass pins. Align the pivot with a wall or the face of a rail, 441 mm to either outside pin. +Z faces the room.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 14
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "All eight tests and their supports share one material and one draw. Choose a single colour with Dip test on stoneware.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Eight different glaze tests on brass pins. Align the pivot with a wall or the face of a rail, 441 mm to either outside pin. +Z faces the room.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter samples on the same centres."
+    }
+  ]
+}

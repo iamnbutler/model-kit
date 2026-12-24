@@ -1,0 +1,102 @@
+{
+  "id": "firewood-stack",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Firewood stack",
+  "category": "Materials",
+  "description": "Nine cut logs stacked in staggered rows.",
+  "tags": [
+    "firewood",
+    "stack",
+    "timber",
+    "wood",
+    "log",
+    "kindling",
+    "pile"
+  ],
+  "parts": [
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        -0.98,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        -0.49,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        0.49,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        0.98,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        -0.735,
+        0.39,
+        0
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        -0.245,
+        0.39,
+        0
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        0.245,
+        0.39,
+        0
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        0.735,
+        0.39,
+        0
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

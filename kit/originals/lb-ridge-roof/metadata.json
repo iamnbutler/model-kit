@@ -1,0 +1,62 @@
+{
+  "id": "lb-ridge-roof",
+  "name": "Slate roof with half-round gutters",
+  "category": "Architecture",
+  "tags": [
+    "eaves",
+    "slate",
+    "roof",
+    "gable",
+    "facade",
+    "terrace",
+    "clay",
+    "pantile",
+    "gutter",
+    "tiles",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/ridge.py#roof",
+  "description": "A 6.48 m terrace pitch with a ridge at Z −4.24 and Y 2.834. Align its front edge datum with the wall plate. Oversailing gutters on both eaves.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "slate",
+  "states": [
+    {
+      "id": "slate",
+      "name": "Blue slate",
+      "description": "A 6.48 m terrace pitch with a ridge at Z −4.24 and Y 2.834. Align its front edge datum with the wall plate. Oversailing gutters on both eaves.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red clay",
+      "description": "Lichen on a mixed firing of red tiles, with a matching ridge.",
+      "lods": [
+        "clay-far"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant slate",
+      "description": "Retains the two gables and ridge with a smaller tile map."
+    },
+    {
+      "id": "clay-far",
+      "name": "Distant red clay",
+      "description": "Smaller red tiles without gutters."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "quay-capstan",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Four-bar capstan",
+  "category": "Waterfront",
+  "description": "An iron-banded oak drum on a stone foot. Four handspikes sweep a three metre circle. Pivot under the spindle.",
+  "credit": "Dawnmere workshop",
+  "createdFor": "Dawnmere on Godot",
+  "summary": "Original Dawnmere geometry with new plain finishes.",
+  "tags": [
+    "four",
+    "bar",
+    "capstan",
+    "winch",
+    "windlass",
+    "dock",
+    "ship",
+    "mooring",
+    "oak",
+    "iron",
+    "drum",
+    "nautical"
+  ],
+  "source": "Dawnmere on Godot",
+  "provenance": "Adapted the original geometry from the Godot project. New solid PBR colours replace the runtime drawing atlas and palette ramps. No external assets retained.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 30
+  },
+  "license": "CC0-1.0"
+}

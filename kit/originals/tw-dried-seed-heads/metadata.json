@@ -1,0 +1,29 @@
+{
+  "id": "tw-dried-seed-heads",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Dried seed heads",
+  "category": "Garden",
+  "tags": [
+    "dried",
+    "seed",
+    "heads",
+    "bundle",
+    "stems",
+    "herbs",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Dried seed heads with a bottom-centre pivot. 39 × 55.4 × 10.4 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tw-red-apple",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Red apple",
+  "category": "Food",
+  "tags": [
+    "red",
+    "apple",
+    "fruit",
+    "leaf",
+    "orchard",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Red apple with a bottom-centre pivot. 16.3 × 18.4 × 14.8 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

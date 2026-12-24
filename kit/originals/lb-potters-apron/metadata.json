@@ -1,0 +1,51 @@
+{
+  "id": "lb-potters-apron",
+  "name": "Hanging work apron",
+  "category": "Textiles",
+  "tags": [
+    "blue",
+    "denim",
+    "linen",
+    "cloth",
+    "apron",
+    "clay",
+    "uniform",
+    "hanging",
+    "fabric",
+    "studio",
+    "pottery",
+    "coverall",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/fabric.py#apron",
+  "description": "An indigo bib with two pockets, clay spots and loose ties. Hang the pivot from the inside of a hook.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 5
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "An indigo bib with two pockets, clay spots and loose ties. Hang the pivot from the inside of a hook.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter version without the brass studs."
+    }
+  ]
+}

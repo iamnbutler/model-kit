@@ -1,0 +1,58 @@
+{
+  "id": "lb-lime-wall",
+  "name": "Honey lime wall",
+  "category": "Architecture",
+  "tags": [
+    "lime",
+    "yellow",
+    "ochre",
+    "stucco",
+    "plaster",
+    "honey",
+    "wall",
+    "masonry",
+    "building",
+    "modular",
+    "module",
+    "room",
+    "solid",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/reveals.py#blank",
+  "description": "A full bay in lime plaster. Soft variation in the colour of the wash continues around the ends. Each bay is 2.928 m square and 244 mm thick. Pivot centred at floor level on the inside face. Room on +Z.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 16
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Solid masonry with a continuous mineral wash across interior and street sides. One opaque draw.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A full bay in lime plaster. Soft variation in the colour of the wash continues around the ends. Each bay is 2.928 m square and 244 mm thick. Pivot centred at floor level on the inside face. Room on +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "With the same opening and corner profile. Lighter finish."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Side returns and level seats retained. Unbevelled edges."
+    }
+  ]
+}

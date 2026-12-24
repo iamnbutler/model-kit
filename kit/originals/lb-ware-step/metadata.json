@@ -1,0 +1,59 @@
+{
+  "id": "lb-ware-step",
+  "name": "Little stock step",
+  "category": "Furniture",
+  "tags": [
+    "step",
+    "riser",
+    "kitchen",
+    "shop",
+    "shelf",
+    "plank",
+    "ledge",
+    "stall",
+    "stand",
+    "display",
+    "peg",
+    "timber",
+    "wood",
+    "joinery",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/pinrack.py#L142",
+  "description": "Low oak display stand with four side pins and a full loading surface. The flat top is 96 mm high, 840 mm wide and 396 mm deep. The centre of the back lower edge is the origin.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One material. Chamfered edges, short-range occlusion and turned pins.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "Low oak display stand with four side pins and a full loading surface. The flat top is 96 mm high, 840 mm wide and 396 mm deep. The centre of the back lower edge is the origin.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simplified grain and a lighter frame."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Square sections. Original bearing planes."
+    }
+  ]
+}

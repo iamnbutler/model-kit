@@ -1,0 +1,69 @@
+{
+  "id": "lb-reed-glass",
+  "name": "Fluted water tumbler",
+  "category": "Kitchen",
+  "tags": [
+    "glass",
+    "tumbler",
+    "drinking",
+    "water",
+    "rinse",
+    "liquid",
+    "clear",
+    "cup",
+    "reeded",
+    "pressed",
+    "kitchen",
+    "fluted",
+    "tableware",
+    "vessel",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tumbler.py#tumbler",
+  "description": "Pressed drinking glass, with a raised meniscus and a polished rim. Height 102.4 mm. Normal fill line at 67.8 mm.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Real glass and water volumes with distinct refractive indices and attenuation. Transmission needs support from the renderer. Flat previews show vertex colours alone.",
+  "defaultState": "water",
+  "states": [
+    {
+      "id": "water",
+      "name": "Drinking water",
+      "description": "Pressed drinking glass, with a raised meniscus and a polished rim. Height 102.4 mm. Normal fill line at 67.8 mm.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "Clear glass with a heavy base and a 9.05 mm floor."
+    },
+    {
+      "id": "rinsed",
+      "name": "Blue rinse",
+      "description": "A trace of blue pigment in the water."
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "A five-rib mould, half as many radial samples and a shorter profile."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Ten sides. Tinted opaque geometry for a distant table or a renderer without transmission."
+    }
+  ]
+}

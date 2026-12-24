@@ -1,0 +1,82 @@
+{
+  "id": "lb-box-sash",
+  "name": "Six-over-six box sash",
+  "category": "Architecture",
+  "tags": [
+    "window",
+    "brass",
+    "glass",
+    "clear",
+    "work",
+    "sash",
+    "catch",
+    "opening",
+    "lower",
+    "sliding",
+    "wood",
+    "timber",
+    "house",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sixlight.py#sash",
+  "description": "Faded cream rails, green lining and a pair of brass lifts. Set in a 1.336 × 1.652 m aperture. Centre the frame in a 244 mm reveal with +Z on the room side.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 9
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Sill at +61 mm. Glass responds to the scene lighting. No painted scenery. The lower sash and wall catch have separate pivots.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Faded cream rails, green lining and a pair of brass lifts. Set in a 1.336 × 1.652 m aperture. Centre the frame in a 244 mm reveal with +Z on the room side.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "raised",
+      "name": "Raised",
+      "description": "Thumb turned and the lower sash lifted 624 mm.",
+      "lods": [
+        "room-up",
+        "distant-up"
+      ]
+    },
+    {
+      "id": "slide",
+      "name": "Unlatch and lift",
+      "description": "Release the catch, lift, wait and close again. A 6.4 second loop."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Shut with the timber bars and clear panes."
+    },
+    {
+      "id": "room-up",
+      "name": "Room, raised",
+      "description": "For a kitchen open to the air."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Green casing, twelve clear lights and square edges."
+    },
+    {
+      "id": "distant-up",
+      "name": "Distant, raised",
+      "description": "The raised outline with clear panes."
+    }
+  ]
+}

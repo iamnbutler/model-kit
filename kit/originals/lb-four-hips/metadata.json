@@ -1,0 +1,62 @@
+{
+  "id": "lb-four-hips",
+  "name": "Clay roof with four hips",
+  "category": "Architecture",
+  "tags": [
+    "roof",
+    "four",
+    "hip",
+    "hipped",
+    "pyramid",
+    "pantile",
+    "terracotta",
+    "ceramic",
+    "tile",
+    "diagonal",
+    "cap",
+    "cottage",
+    "square",
+    "room",
+    "corner",
+    "eaves",
+    "canopy",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/redhip.py#cap",
+  "description": "Set the pivot at the centre of the wall heads. Covers a 2.928 m square room with 244 mm walls and 192 mm of overhang. Four slopes return to a single high point.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 22
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One opaque draw with the same clay sheet as the workshop roof. Shaded timber under the eaves and an enclosed ceiling.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Set the pivot at the centre of the wall heads. Covers a 2.928 m square room with 244 mm walls and 192 mm of overhang. Four slopes return to a single high point.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Simpler rolled profile. Full eaves and ridge sockets."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Plain underside with the same bearing and diagonal caps."
+    }
+  ]
+}

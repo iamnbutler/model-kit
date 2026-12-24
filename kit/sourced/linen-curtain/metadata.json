@@ -1,0 +1,36 @@
+{
+  "id": "linen-curtain",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Tied linen curtain",
+  "category": "Textiles",
+  "description": "A seven-pleat curtain gathered with a double cord. The hanging loops, hems and tieback are modelled.",
+  "tags": [
+    "tied",
+    "linen",
+    "curtain",
+    "drape",
+    "textile",
+    "drapery",
+    "tieback",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers, Lantern 01 by Rajil Jose Macatangay.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 6
+  },
+  "references": [
+    "https://polyhaven.com/a/rough_linen",
+    "https://polyhaven.com/a/Lantern_01"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

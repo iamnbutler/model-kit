@@ -1,0 +1,37 @@
+{
+  "id": "pond-rock-ledge",
+  "kind": "model",
+  "category": "Nature",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "One continuous shape replaces the stacked rocks. A shallow slope under the upper edge supports both a reed clump and ford stones. Place on a bed roughly 600 mm below water. Extend the base into the bed. The top is intentionally submerged.",
+  "name": "Pond rock ledge",
+  "description": "An asymmetric submerged outcrop with a worn seat for reeds, a low apron and a slanting seam in the rock.",
+  "preview": {
+    "azimuth": -46,
+    "elevation": 17
+  },
+  "tags": [
+    "rock",
+    "slate",
+    "shelf",
+    "ledge",
+    "reef",
+    "pond",
+    "water",
+    "river",
+    "submerged"
+  ],
+  "placement": {
+    "Origin": "Water level over the reed seat",
+    "Facing": "Apron extends toward +X",
+    "Top": "About 68 mm below the origin",
+    "Foot": "666 mm below the origin"
+  }
+}

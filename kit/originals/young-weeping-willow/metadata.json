@@ -1,0 +1,39 @@
+{
+  "id": "young-weeping-willow",
+  "kind": "model",
+  "category": "Nature",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "Folded leaves on 280 arching whips replace the flat fans. Rounded knots and a fluted root fan follow the fork. Full-detail tree for a near view. Double-sided leaf surfaces have no cutout textures. Each spray can pivot separately.",
+  "name": "Young weeping willow",
+  "description": "A leaning willow with exposed roots, a split trunk and long sprays of folded leaves.",
+  "preview": {
+    "azimuth": -34,
+    "elevation": 13
+  },
+  "tags": [
+    "willow",
+    "tree",
+    "river",
+    "pond",
+    "wetland",
+    "roots",
+    "foliage",
+    "weeping",
+    "broadleaf",
+    "summer"
+  ],
+  "placement": {
+    "Origin": "Centre of trunk at planting level",
+    "Reach": "The low arm grows toward +X",
+    "Crown": "3.28 m along X at rest",
+    "Root depth": "Allow 169 mm below ground",
+    "Pivots": "Spray 01 through Spray 10 each turn at a branch tip"
+  }
+}

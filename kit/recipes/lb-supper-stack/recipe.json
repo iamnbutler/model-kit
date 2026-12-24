@@ -1,0 +1,206 @@
+{
+  "id": "lb-supper-stack",
+  "name": "Bowls for four",
+  "category": "Kitchen",
+  "tags": [
+    "bowls",
+    "soup",
+    "supper",
+    "stack",
+    "nest",
+    "serving",
+    "home",
+    "pottery",
+    "glazed",
+    "ceramic",
+    "grey",
+    "set",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/quillstand.py#supper-stack",
+  "description": "Rubbed black edges show between the rims of these four stacked bowls. The feet sit 21.3 mm apart. Place at the centre of the lowest foot.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 24
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-supper-basin"
+    },
+    {
+      "id": "lb-supper-basin",
+      "translation": [
+        0.0,
+        0.021301,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "translation": [
+        0.0,
+        0.042602,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "translation": [
+        0.0,
+        0.063903,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        -0.70710678
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Rubbed black edges show between the rims of these four stacked bowls. The feet sit 21.3 mm apart. Place at the centre of the lowest foot.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-supper-basin",
+          "state": "table"
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "table",
+          "translation": [
+            0.0,
+            0.021301,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "table",
+          "translation": [
+            0.0,
+            0.042602,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "table",
+          "translation": [
+            0.0,
+            0.063903,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            -0.70710678
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-supper-basin",
+          "state": "distant"
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.021301,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.042602,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.063903,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            -0.70710678
+          ]
+        }
+      ]
+    }
+  ]
+}

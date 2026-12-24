@@ -1,0 +1,37 @@
+{
+  "id": "coast-fizz",
+  "kind": "model",
+  "name": "Citrus twist and bubbles",
+  "category": "Food",
+  "tags": [
+    "soda",
+    "citrus",
+    "bubbles",
+    "carbonation",
+    "orange",
+    "twist",
+    "spritz",
+    "water",
+    "drink",
+    "cocktail",
+    "garnish",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A short citrus twist and rising trails of bubbles. Drop on the origin of a water-filled fluted tumbler.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 11,
+    "elevation": 26
+  },
+  "placement": {
+    "Fits": "lb-reed-glass with water",
+    "Top of water": "67.8 mm from base"
+  }
+}

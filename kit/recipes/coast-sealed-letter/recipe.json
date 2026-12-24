@@ -1,0 +1,58 @@
+{
+  "id": "coast-sealed-letter",
+  "kind": "recipe",
+  "name": "Sealed letter",
+  "category": "Stationery",
+  "tags": [
+    "letter",
+    "envelope",
+    "wax",
+    "seal",
+    "paper",
+    "stationery",
+    "correspondence",
+    "folded",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A letter folded in thirds, inside a lined envelope. The separate red wax impression straddles the flap.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 54
+  },
+  "parts": [
+    {
+      "id": "lb-lined-envelope"
+    },
+    {
+      "id": "lb-three-panel-letter",
+      "state": "folded",
+      "translation": [
+        0.0,
+        0.000177,
+        0.0
+      ]
+    },
+    {
+      "id": "coast-blossom-wax",
+      "translation": [
+        0.0,
+        0.001885,
+        0.0052
+      ],
+      "rotation": [
+        0.0,
+        -0.182235525,
+        0.0,
+        0.983254908
+      ]
+    }
+  ]
+}

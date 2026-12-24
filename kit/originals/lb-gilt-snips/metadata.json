@@ -1,0 +1,70 @@
+{
+  "id": "lb-gilt-snips",
+  "name": "Wing scissors",
+  "category": "Tools",
+  "tags": [
+    "embroidery",
+    "scissors",
+    "tailor",
+    "sewing",
+    "silk",
+    "snips",
+    "shears",
+    "articulated",
+    "sharp",
+    "steel",
+    "gold",
+    "needlework",
+    "wing",
+    "mending",
+    "openwork",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/snipping.py#shears",
+  "description": "Small embroidery scissors with a pierced wing at each finger bow. The screw sits above the origin and the steel bill points along +X.",
+  "preview": {
+    "azimuth": 7,
+    "elevation": 61
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Each openwork handle is a continuous casting around the steel. One material with an extra moving piece only in the animated version.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Small embroidery scissors with a pierced wing at each finger bow. The screw sits above the origin and the steel bill points along +X.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "snip",
+      "name": "One snip",
+      "description": "The near bow opens by 36.4 degrees. A quick cut and a short pause."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Blades held apart at the widest angle."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Finger bows and screw in flat gilt and steel."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A pair of plain loops with a bright bill."
+    }
+  ]
+}

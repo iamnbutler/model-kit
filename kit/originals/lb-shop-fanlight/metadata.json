@@ -1,0 +1,84 @@
+{
+  "id": "lb-shop-fanlight",
+  "name": "Oak shop door with fanlight",
+  "category": "Architecture",
+  "tags": [
+    "street",
+    "door",
+    "fanlight",
+    "shop",
+    "entry",
+    "entrance",
+    "timber",
+    "wood",
+    "oak",
+    "opening",
+    "brass",
+    "hinge",
+    "glazed",
+    "glass",
+    "animation",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/workshopdoor.py#front",
+  "description": "A framed oak door with six upper panes, two sunk panels and a transom. Looks out along +Z, hinges on the right, swings inward. Opening 1216 by 2368 mm. Seat at the middle of the threshold.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The frame stays fixed. The pivot of the door is at the lower hinge axis and each lever follows the shaft. One set of wood, glass and metal finishes.",
+  "defaultState": "shut",
+  "states": [
+    {
+      "id": "shut",
+      "name": "Shut",
+      "description": "A framed oak door with six upper panes, two sunk panels and a transom. Looks out along +Z, hinges on the right, swings inward. Opening 1216 by 2368 mm. Seat at the middle of the threshold.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The door folded 101.5 degrees into the shop.",
+      "lods": [
+        "room-open",
+        "distant-open"
+      ]
+    },
+    {
+      "id": "turn",
+      "name": "Open and close",
+      "description": "The handle turns before the door opens. The same spindle drives both levers. A 6.74 second loop."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simpler metalwork with single panes. Closed."
+    },
+    {
+      "id": "room-open",
+      "name": "Room open",
+      "description": "The same reduced door held open."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "One light in the leaf and two above it."
+    },
+    {
+      "id": "distant-open",
+      "name": "Distant open",
+      "description": "Reduced street view with a clear passage."
+    }
+  ]
+}

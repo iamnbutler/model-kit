@@ -1,0 +1,50 @@
+{
+  "id": "lb-plain-mug",
+  "name": "Creamware mug",
+  "category": "Kitchen",
+  "tags": [
+    "blank",
+    "white",
+    "glazed",
+    "pottery",
+    "coffee",
+    "tea",
+    "mug",
+    "ceramic",
+    "bisque",
+    "handle",
+    "plain",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cupboard.py#mug",
+  "description": "A warm ivory glaze and plain rim. The finger hole stays open even on a high shelf.",
+  "preview": {
+    "azimuth": -23,
+    "elevation": 21
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A warm ivory glaze and plain rim. The finger hole stays open even on a high shelf.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Octagonal shop and pantry version."
+    }
+  ]
+}

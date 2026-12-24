@@ -1,0 +1,52 @@
+{
+  "id": "lb-red-hibiscus",
+  "name": "Scarlet hibiscus",
+  "category": "Nature",
+  "tags": [
+    "tropical",
+    "scarlet",
+    "flower",
+    "hibiscus",
+    "red",
+    "bloom",
+    "pin",
+    "buttonhole",
+    "petal",
+    "pollen",
+    "stamen",
+    "hair",
+    "accessory",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/hibiscus.py#flower",
+  "description": "Five ruffled petals, a wine-red eye and a long bent style dusted with yellow pollen. Place the calyx at the pivot with the flower facing up.",
+  "preview": {
+    "azimuth": 4,
+    "elevation": 59
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One draw, with folded geometry, capillary colour and a small tangent-space crimp map.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "Five ruffled petals, a wine-red eye and a long bent style dusted with yellow pollen. Place the calyx at the pivot with the flower facing up.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Five light petals and a bright cluster for a plant or a distant buttonhole."
+    }
+  ]
+}

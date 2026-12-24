@@ -1,0 +1,57 @@
+{
+  "id": "lb-high-panes",
+  "name": "High workroom panes",
+  "category": "Architecture",
+  "tags": [
+    "window",
+    "shop",
+    "street",
+    "light",
+    "atelier",
+    "clear",
+    "workshop",
+    "facade",
+    "daylight",
+    "panel",
+    "wall",
+    "2m",
+    "stone",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sideyard.py#worklight",
+  "description": "Twelve open panes and a projecting stone sill. The external plaster faces +Z. Set the inside face 18 cm behind the wall line.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "clear",
+  "states": [
+    {
+      "id": "clear",
+      "name": "Clear lights",
+      "description": "Twelve open panes and a projecting stone sill. The external plaster faces +Z. Set the inside face 18 cm behind the wall line."
+    },
+    {
+      "id": "closed",
+      "name": "Reflections",
+      "description": "Blue-grey reflections screen off an empty room.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A shallow projected reflection panel."
+    }
+  ]
+}

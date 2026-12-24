@@ -1,0 +1,39 @@
+{
+  "id": "coast-loggia",
+  "kind": "model",
+  "name": "Mosaic arcade bay",
+  "category": "Architecture",
+  "tags": [
+    "arcade",
+    "colonnade",
+    "seafront",
+    "loggia",
+    "open",
+    "arch",
+    "pillar",
+    "mosaic",
+    "stone",
+    "arches",
+    "public",
+    "bath",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A clear-span arch under a three-band cornice, with ceramic inlays and brass sun studs. Repeat along X.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 7
+  },
+  "placement": {
+    "Stride": "2.928 m",
+    "Floor above": "3.66 m high",
+    "Clear span": "2.35 m at the spring line"
+  }
+}

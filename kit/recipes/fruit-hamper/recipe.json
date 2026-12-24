@@ -1,0 +1,90 @@
+{
+  "id": "fruit-hamper",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Fruit hamper",
+  "category": "Food",
+  "description": "A woven hamper with three apples and a pear.",
+  "tags": [
+    "fruit",
+    "hamper",
+    "picnic",
+    "basket",
+    "orchard"
+  ],
+  "parts": [
+    {
+      "id": "tw-wicker-basket",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-red-apple",
+      "translation": [
+        0.144,
+        0.273,
+        0.04
+      ]
+    },
+    {
+      "id": "tw-orchard-apple",
+      "translation": [
+        -0.05,
+        0.272,
+        0.102
+      ]
+    },
+    {
+      "id": "tw-pear",
+      "translation": [
+        0.027,
+        0.267,
+        -0.079
+      ],
+      "rotation": [
+        0,
+        -0.19866933079506122,
+        0,
+        0.9800665778412416
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "tw-red-apple",
+      "translation": [
+        -0.163,
+        0.265,
+        -0.038
+      ],
+      "rotation": [
+        0,
+        0.7173560908995228,
+        0,
+        0.6967067093471654
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

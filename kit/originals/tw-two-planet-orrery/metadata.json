@@ -1,0 +1,33 @@
+{
+  "id": "tw-two-planet-orrery",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Two-planet orrery",
+  "category": "Objects",
+  "tags": [
+    "two",
+    "planet",
+    "orrery",
+    "astronomy",
+    "sun",
+    "planets",
+    "science",
+    "solar",
+    "orbit",
+    "instrument",
+    "stylized",
+    "animated"
+  ],
+  "description": "Two planets on a rotating brass orbit.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Looped mechanical movement.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 31
+  },
+  "license": "CC0-1.0"
+}

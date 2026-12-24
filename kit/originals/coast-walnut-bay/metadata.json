@@ -1,0 +1,38 @@
+{
+  "id": "coast-walnut-bay",
+  "kind": "model",
+  "name": "Panoramic carriage window",
+  "category": "Architecture",
+  "tags": [
+    "train",
+    "window",
+    "wall",
+    "saloon",
+    "compartment",
+    "panel",
+    "carved",
+    "walnut",
+    "brass",
+    "frame",
+    "rail",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A real clear opening, with layered brass surrounds, a rubbed sill and six recessed panels. Face the room towards +Z.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 9
+  },
+  "placement": {
+    "Opening": "2.07 m wide and 1.22 m high",
+    "Deck": "Y zero",
+    "Shade header": "2.226 m"
+  }
+}

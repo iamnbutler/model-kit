@@ -1,0 +1,48 @@
+{
+  "id": "coast-bolt",
+  "kind": "model",
+  "name": "Sliding barrel bolt",
+  "category": "Hardware",
+  "tags": [
+    "bolt",
+    "brass",
+    "hardware",
+    "door",
+    "latch",
+    "privacy",
+    "sliding",
+    "lock",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A polished 46 mm throw bolt and receiver on screw plates. Fixed back at Z zero.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Withdrawn",
+      "description": "A polished 46 mm throw bolt and receiver on screw plates. Fixed back at Z zero."
+    },
+    {
+      "id": "locked",
+      "name": "Shot",
+      "description": "The pin extends into the keeper."
+    },
+    {
+      "id": "lock",
+      "name": "Throw and return",
+      "description": "Unlocked, shot, then withdrawn."
+    }
+  ]
+}

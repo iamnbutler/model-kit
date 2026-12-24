@@ -1,0 +1,28 @@
+{
+  "id": "tw-striped-awning",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Striped awning",
+  "category": "Textiles",
+  "tags": [
+    "striped",
+    "awning",
+    "shop",
+    "canopy",
+    "fabric",
+    "stylized",
+    "market"
+  ],
+  "description": "Striped awning with a bottom-centre pivot. 393.4 × 108.2 × 96.2 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 47
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

@@ -1,0 +1,63 @@
+{
+  "id": "cobalt-dip-line",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -6,
+    "elevation": 8
+  },
+  "name": "Eight cobalt glaze trials",
+  "category": "Tools",
+  "tags": [
+    "cobalt",
+    "concentration",
+    "pigment",
+    "sample",
+    "glaze",
+    "glazing",
+    "stamp",
+    "stoneware",
+    "trial",
+    "tiles",
+    "ceramic",
+    "pottery",
+    "kiln",
+    "blue",
+    "slip",
+    "oxide",
+    "test",
+    "hooks",
+    "close-up",
+    "texture"
+  ],
+  "description": "Eight dipping tests on brass pins progress from a faint grey-blue wash to deep cobalt. The stamped tops show raw clay above the two dip contours.",
+  "placement": {
+    "Origin": "Wall pivot centred between pins",
+    "Facing": "Positive Z faces the room",
+    "Pin pitch": "126 mm at X ±63, ±189, ±315 and ±441 mm"
+  },
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "provenance": "Based on the CC0 1.0 Model Kit original lb-dip-line:near by Thimblewick workshop. Thimblewick workshop and Twitter workshop made the cobalt trials. Twitter workshop prepared the high-resolution glaze maps for the close view.",
+  "notes": "Parent lb-dip-line:near. Changed only dipped texels from mixed oxides to a graded series of eight cobalt strengths. Kept the pin geometry, marks, bare clay, grooves, glaze relief and roughness. Compare the single cobalt chip in lb-oxide-test. The close state keeps this mesh, UVs, pins and mixtures with colour, tangent normals and packed occlusion, roughness and metalness regenerated at eight times the dimensions by Twitter workshop. Intended for close offline renders.",
+  "defaultState": "standard",
+  "states": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Eight dipping tests on brass pins progress from a faint grey-blue wash to deep cobalt. The stamped tops show raw clay above the two dip contours."
+    },
+    {
+      "id": "close",
+      "name": "Close detail",
+      "description": "Eight clay samples on brass pins for close views of round punch marks, two cobalt dips, three incised lines and pooled glaze. High-resolution relief catches narrow reflections.",
+      "lods": [
+        "standard"
+      ]
+    }
+  ]
+}

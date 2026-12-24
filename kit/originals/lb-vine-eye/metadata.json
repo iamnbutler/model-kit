@@ -1,0 +1,64 @@
+{
+  "id": "lb-vine-eye",
+  "name": "Training hook",
+  "category": "Nature",
+  "tags": [
+    "gardener",
+    "iron",
+    "hook",
+    "vine",
+    "bracket",
+    "training",
+    "wall",
+    "orchard",
+    "cane",
+    "wire",
+    "hanger",
+    "screw",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/espalier.py#hook_iron",
+  "description": "A small wrought hook with its mounting plate against the wall. Rest a cane across the saddle about 15 mm below the origin. Clear reach 61 mm along +Z.",
+  "preview": {
+    "azimuth": 62,
+    "elevation": 18
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "short",
+  "states": [
+    {
+      "id": "short",
+      "name": "Short",
+      "description": "A small wrought hook with its mounting plate against the wall. Rest a cane across the saddle about 15 mm below the origin. Clear reach 61 mm along +Z.",
+      "lods": [
+        "small"
+      ]
+    },
+    {
+      "id": "long",
+      "name": "Long",
+      "description": "A deeper hook, with 94 mm of reach.",
+      "lods": [
+        "small-long"
+      ]
+    },
+    {
+      "id": "small",
+      "name": "Room",
+      "description": "Short hook with a simplified bend and foot."
+    },
+    {
+      "id": "small-long",
+      "name": "Long in a room",
+      "description": "Long hook with the same simplified profile."
+    }
+  ]
+}

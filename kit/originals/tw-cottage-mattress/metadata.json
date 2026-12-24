@@ -1,0 +1,28 @@
+{
+  "id": "tw-cottage-mattress",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cottage mattress",
+  "category": "Textiles",
+  "tags": [
+    "cottage",
+    "mattress",
+    "stylized",
+    "single",
+    "bed",
+    "foam",
+    "bedding"
+  ],
+  "description": "Cottage mattress with a bottom-centre pivot. 150 × 20 × 215 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 49
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

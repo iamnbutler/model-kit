@@ -1,0 +1,56 @@
+{
+  "id": "lb-drawing-block",
+  "name": "Block of drawing paper",
+  "category": "Stationery",
+  "tags": [
+    "art",
+    "stationery",
+    "book",
+    "pad",
+    "paper",
+    "sketch",
+    "tablet",
+    "drawing",
+    "folio",
+    "desk",
+    "artist",
+    "sketchbook",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/wove.py#pad",
+  "description": "Forty-eight leaves on a card back. Bound at −Z, facing the seated reader. Lay a loose sheet at Y 10.74 mm.",
+  "preview": {
+    "azimuth": -19,
+    "elevation": 49
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A single 12-triangle box. Front, paper edges and card occupy one opaque material.",
+  "defaultState": "blank",
+  "states": [
+    {
+      "id": "blank",
+      "name": "Ready to draw",
+      "description": "Forty-eight leaves on a card back. Bound at −Z, facing the seated reader. Lay a loose sheet at Y 10.74 mm.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "covered",
+      "name": "Printed wrapper",
+      "description": "Indigo paper cover with a split nib engraved in three colours."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A single box of blank paper and cloth spine."
+    }
+  ]
+}

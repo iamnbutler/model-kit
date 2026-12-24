@@ -1,0 +1,27 @@
+{
+  "id": "tw-clay-pot-plant",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Clay pot plant",
+  "category": "Garden",
+  "tags": [
+    "clay",
+    "pot",
+    "plant",
+    "cottage",
+    "stylized",
+    "terracotta"
+  ],
+  "description": "Clay pot plant with a bottom-centre pivot. 61.4 × 73.3 × 58.5 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

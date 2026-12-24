@@ -1,0 +1,52 @@
+{
+  "id": "vale-on-the-griddle",
+  "name": "Pancake on the stove",
+  "category": "Kitchen",
+  "tags": [
+    "iron",
+    "skillet",
+    "frying",
+    "pan",
+    "griddle",
+    "pancake",
+    "kitchen",
+    "breakfast"
+  ],
+  "description": "A mottled pancake sitting on the griddle.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 47
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "vale-iron-griddle"
+    },
+    {
+      "id": "vale-griddle-cake",
+      "translation": [
+        0.0,
+        0.0067,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.19936793,
+        0.0,
+        0.9799247
+      ],
+      "scale": [
+        1.047,
+        1.047,
+        1.047
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "domino-1-2",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Domino 1–2",
+  "category": "Games",
+  "family": "double-six",
+  "tags": [
+    "domino",
+    "dominoes",
+    "dominos",
+    "tile",
+    "brass",
+    "tabletop",
+    "ivory",
+    "double-six",
+    "pips"
+  ],
+  "description": "A polished ivory-coloured tile with a dark foot, inlaid pips and brass spinner. The pivot is under the centre.",
+  "credit": "Astral workshop",
+  "source": "Astral",
+  "provenance": "Original tile constructor with blank and single faces added. Procedural stock and brass. No board art.",
+  "preview": {
+    "azimuth": -19,
+    "elevation": 53
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

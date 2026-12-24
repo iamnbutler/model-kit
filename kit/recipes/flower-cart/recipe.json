@@ -1,0 +1,93 @@
+{
+  "id": "flower-cart",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Flower cart",
+  "category": "Transport",
+  "description": "A handcart with a wooden crate, two buckets of flowers and a wicker basket.",
+  "tags": [
+    "flower",
+    "cart",
+    "wagon",
+    "market",
+    "garden",
+    "stand",
+    "stall"
+  ],
+  "parts": [
+    {
+      "id": "tw-market-cart",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-slatted-crate",
+      "translation": [
+        1.17,
+        0.84,
+        0
+      ],
+      "rotation": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "tw-flower-bucket",
+      "translation": [
+        0.47,
+        0.84,
+        0.19
+      ]
+    },
+    {
+      "id": "tw-flower-bucket",
+      "translation": [
+        0.16,
+        0.84,
+        -0.17
+      ],
+      "rotation": [
+        0,
+        0.479425538604203,
+        0,
+        0.8775825618903728
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "id": "tw-woven-market-basket",
+      "translation": [
+        -0.515,
+        0.84,
+        0.01
+      ],
+      "rotation": [
+        0,
+        0.1444924297105264,
+        0,
+        0.9895059058723947
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 27,
+    "elevation": 31
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

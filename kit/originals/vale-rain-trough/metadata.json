@@ -1,0 +1,40 @@
+{
+  "id": "vale-rain-trough",
+  "name": "Bent eaves gutter",
+  "category": "Architecture",
+  "tags": [
+    "eaves",
+    "gutter",
+    "pipe",
+    "rain",
+    "trough",
+    "bracket",
+    "roof"
+  ],
+  "description": "A short length of zinc on six brackets. A pronounced dip to the right of centre.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 18
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "bent",
+  "states": [
+    {
+      "id": "bent",
+      "name": "Bent",
+      "description": "A short length of zinc on six brackets. A pronounced dip to the right of centre."
+    },
+    {
+      "id": "straight",
+      "name": "Straight",
+      "description": "An undamaged trough with a fall of 18 mm over three metres."
+    }
+  ]
+}

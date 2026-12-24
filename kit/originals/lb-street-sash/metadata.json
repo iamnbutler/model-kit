@@ -1,0 +1,70 @@
+{
+  "id": "lb-street-sash",
+  "name": "Sash with a geranium",
+  "category": "Architecture",
+  "tags": [
+    "terrace",
+    "window",
+    "curtain",
+    "reflection",
+    "facade",
+    "exterior",
+    "day",
+    "dusk",
+    "night",
+    "light",
+    "lamp",
+    "emissive",
+    "stone",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/lightwell.py#sash",
+  "description": "A lamp behind drawn-back curtains, a pot and a jug. Mount the sill at wall height with its back at Z zero. An opaque painted room works on solid house shells.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "lamp",
+  "states": [
+    {
+      "id": "lamp",
+      "name": "Lamplit room",
+      "description": "A lamp behind drawn-back curtains, a pot and a jug. Mount the sill at wall height with its back at Z zero. An opaque painted room works on solid house shells.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "day",
+      "name": "Daylight",
+      "description": "Blue reflections of the opposite roofs.",
+      "lods": [
+        "distant-day"
+      ]
+    },
+    {
+      "id": "quiet",
+      "name": "Curtains",
+      "description": "A dark room with the curtains nearly closed."
+    },
+    {
+      "id": "distant",
+      "name": "Distant lights",
+      "description": "The same lamp, bars and shade painted on one panel."
+    },
+    {
+      "id": "distant-day",
+      "name": "Distant daylight",
+      "description": "A compressed frame with sky reflections."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "lb-orchard-wires",
+  "name": "Four training wires",
+  "category": "Architecture",
+  "tags": [
+    "garden",
+    "posts",
+    "trellis",
+    "wire",
+    "support",
+    "espalier",
+    "taut",
+    "training",
+    "orchard",
+    "vineyard",
+    "wooden",
+    "fence",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/cordwire.py#build",
+  "description": "Two oak posts with four runs of strained wire. Plant from the mid point at soil level. Wire heights 0.608, 1.128, 1.648 and 2.168 m along the X axis.",
+  "preview": {
+    "azimuth": 21.0,
+    "elevation": 10.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Sloping tips and four aligned courses. The wire is in the centre plane, leaving the whole front of the frame for a trained fruit tree.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Two oak posts with four runs of strained wire. Plant from the mid point at soil level. Wire heights 0.608, 1.128, 1.648 and 2.168 m along the X axis.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Softened caps",
+      "description": "Keep the sloping heads and all four wires."
+    },
+    {
+      "id": "distant",
+      "name": "At the garden end",
+      "description": "Two square posts and four strands in vertex colour."
+    }
+  ]
+}

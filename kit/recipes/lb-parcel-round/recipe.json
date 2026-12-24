@@ -1,0 +1,620 @@
+{
+  "id": "lb-parcel-round",
+  "name": "Parcel round",
+  "category": "Transport",
+  "tags": [
+    "delivery",
+    "bicycle",
+    "hamper",
+    "parcels",
+    "basket",
+    "mail",
+    "messenger",
+    "courier",
+    "cargo",
+    "low-poly",
+    "pedalling",
+    "animation",
+    "riding"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pannier.py#parcel-round",
+  "description": "Three brown paper parcels on a cycle with an empty sign space and a brass bell.",
+  "preview": {
+    "azimuth": -58,
+    "elevation": 17
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-carrier-cycle"
+    },
+    {
+      "id": "lb-porter-hamper",
+      "translation": [
+        0.0,
+        0.644,
+        0.682
+      ]
+    },
+    {
+      "id": "lb-tied-parcel",
+      "translation": [
+        -0.098,
+        0.658,
+        0.682
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ],
+      "scale": [
+        0.784,
+        0.784,
+        0.784
+      ]
+    },
+    {
+      "id": "lb-tied-parcel",
+      "translation": [
+        0.098,
+        0.658,
+        0.683
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ],
+      "scale": [
+        0.784,
+        0.784,
+        0.784
+      ]
+    },
+    {
+      "id": "lb-tied-parcel",
+      "translation": [
+        0.0059392,
+        0.7694653,
+        0.6853218
+      ],
+      "rotation": [
+        -0.00220003,
+        0.00959822,
+        -0.0004378,
+        0.99995142
+      ],
+      "scale": [
+        1.11,
+        1.11,
+        1.11
+      ]
+    },
+    {
+      "id": "lb-rack-buckle",
+      "translation": [
+        -0.251,
+        0.644,
+        0.597
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-rack-buckle",
+      "translation": [
+        -0.251,
+        0.644,
+        0.767
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-rack-buckle",
+      "translation": [
+        0.251,
+        0.644,
+        0.597
+      ]
+    },
+    {
+      "id": "lb-rack-buckle",
+      "translation": [
+        0.251,
+        0.644,
+        0.767
+      ]
+    }
+  ],
+  "defaultState": "parked",
+  "states": [
+    {
+      "id": "parked",
+      "name": "Parked",
+      "description": "Three brown paper parcels on a cycle with an empty sign space and a brass bell.",
+      "lods": [
+        "street",
+        "distant"
+      ]
+    },
+    {
+      "id": "street",
+      "name": "Parked, street",
+      "description": "Parcel round · street.",
+      "parts": [
+        {
+          "id": "lb-carrier-cycle",
+          "state": "street"
+        },
+        {
+          "id": "lb-porter-hamper",
+          "state": "street",
+          "translation": [
+            0.0,
+            0.644,
+            0.682
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "state": "distant",
+          "translation": [
+            -0.098,
+            0.658,
+            0.682
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.784,
+            0.784,
+            0.784
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "state": "distant",
+          "translation": [
+            0.098,
+            0.658,
+            0.683
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.784,
+            0.784,
+            0.784
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "state": "distant",
+          "translation": [
+            0.006,
+            0.757568,
+            0.685
+          ],
+          "rotation": [
+            0.0,
+            0.00959916,
+            0.0,
+            0.99995393
+          ],
+          "scale": [
+            1.11,
+            1.11,
+            1.11
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "state": "street",
+          "translation": [
+            -0.251,
+            0.644,
+            0.597
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "state": "street",
+          "translation": [
+            -0.251,
+            0.644,
+            0.767
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "state": "street",
+          "translation": [
+            0.251,
+            0.644,
+            0.597
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "state": "street",
+          "translation": [
+            0.251,
+            0.644,
+            0.767
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Parked, distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-carrier-cycle",
+          "state": "distant"
+        },
+        {
+          "id": "lb-porter-hamper",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.644,
+            0.682
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "state": "distant",
+          "translation": [
+            -0.098,
+            0.658,
+            0.682
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.784,
+            0.784,
+            0.784
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "state": "distant",
+          "translation": [
+            0.098,
+            0.658,
+            0.683
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.784,
+            0.784,
+            0.784
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "state": "distant",
+          "translation": [
+            0.006,
+            0.757568,
+            0.685
+          ],
+          "rotation": [
+            0.0,
+            0.00959916,
+            0.0,
+            0.99995393
+          ],
+          "scale": [
+            1.11,
+            1.11,
+            1.11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ride",
+      "name": "Riding",
+      "description": "Pedals and wheels turning. Move along +Z at 2.78136 m/s to match the gearing.",
+      "parts": [
+        {
+          "id": "lb-carrier-cycle",
+          "state": "ride"
+        },
+        {
+          "id": "lb-porter-hamper",
+          "translation": [
+            0.0,
+            0.644,
+            0.682
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "translation": [
+            -0.098,
+            0.658,
+            0.682
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.784,
+            0.784,
+            0.784
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "translation": [
+            0.098,
+            0.658,
+            0.683
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.784,
+            0.784,
+            0.784
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "translation": [
+            0.0059392,
+            0.7694653,
+            0.6853218
+          ],
+          "rotation": [
+            -0.00220003,
+            0.00959822,
+            -0.0004378,
+            0.99995142
+          ],
+          "scale": [
+            1.11,
+            1.11,
+            1.11
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "translation": [
+            -0.251,
+            0.644,
+            0.597
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "translation": [
+            -0.251,
+            0.644,
+            0.767
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "translation": [
+            0.251,
+            0.644,
+            0.597
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "translation": [
+            0.251,
+            0.644,
+            0.767
+          ]
+        }
+      ],
+      "lods": [
+        "ride-street"
+      ]
+    },
+    {
+      "id": "ride-street",
+      "name": "Riding, street",
+      "description": "Pedals and wheels turning. Move along +Z at 2.78136 m/s to match the gearing.",
+      "parts": [
+        {
+          "id": "lb-carrier-cycle",
+          "state": "coast"
+        },
+        {
+          "id": "lb-porter-hamper",
+          "state": "street",
+          "translation": [
+            0.0,
+            0.644,
+            0.682
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "state": "distant",
+          "translation": [
+            -0.098,
+            0.658,
+            0.682
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.784,
+            0.784,
+            0.784
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "state": "distant",
+          "translation": [
+            0.098,
+            0.658,
+            0.683
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.784,
+            0.784,
+            0.784
+          ]
+        },
+        {
+          "id": "lb-tied-parcel",
+          "state": "distant",
+          "translation": [
+            0.006,
+            0.757568,
+            0.685
+          ],
+          "rotation": [
+            0.0,
+            0.00959916,
+            0.0,
+            0.99995393
+          ],
+          "scale": [
+            1.11,
+            1.11,
+            1.11
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "state": "street",
+          "translation": [
+            -0.251,
+            0.644,
+            0.597
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "state": "street",
+          "translation": [
+            -0.251,
+            0.644,
+            0.767
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "state": "street",
+          "translation": [
+            0.251,
+            0.644,
+            0.597
+          ]
+        },
+        {
+          "id": "lb-rack-buckle",
+          "state": "street",
+          "translation": [
+            0.251,
+            0.644,
+            0.767
+          ]
+        }
+      ]
+    }
+  ]
+}

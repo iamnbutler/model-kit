@@ -1,0 +1,70 @@
+{
+  "id": "lb-scarlet-geranium",
+  "name": "Scarlet geranium",
+  "category": "Nature",
+  "tags": [
+    "geranium",
+    "summer",
+    "pelargonium",
+    "plant",
+    "scarlet",
+    "red",
+    "bloom",
+    "flower",
+    "leaves",
+    "garden",
+    "window",
+    "shop",
+    "houseplant",
+    "terrace",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pelargonium.py#plant",
+  "description": "A sprawling geranium with scalloped leaves and eight scarlet flower heads. Set the pivot at the soil level in a pot or a border.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One cutout material. Two distinct rounded leaves and two floret patterns with shallow normals. Use the static choices for rows and borders.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "A sprawling geranium with scalloped leaves and eight scarlet flower heads. Set the pivot at the soil level in a pot or a border.",
+      "lods": [
+        "room",
+        "light",
+        "distant"
+      ]
+    },
+    {
+      "id": "breeze",
+      "name": "Stirring",
+      "description": "A light breeze turns the edges of the leaves and flutters the petals."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Fewer sides on the stems and a simplified fold in each leaf."
+    },
+    {
+      "id": "light",
+      "name": "Light",
+      "description": "Simple cutouts and open growth, retaining depth. For a row of pots."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Selected outer leaves and crossed sprays. Use when the plant stands under 56 pixels tall."
+    }
+  ]
+}

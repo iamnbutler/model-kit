@@ -1,0 +1,36 @@
+{
+  "id": "lb-banked-ash",
+  "name": "Banked ash",
+  "category": "Materials",
+  "tags": [
+    "stacked",
+    "ash",
+    "silhouette",
+    "firewood",
+    "log",
+    "fire",
+    "fuel",
+    "woodpile",
+    "rick",
+    "wood",
+    "stack",
+    "winter",
+    "distance",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/banked.py#flat",
+  "description": "A row of split ash on a single solid bearer. Width 1.088 m. Stand the centred pivot on the floor of a rack, with either cut face towards the lane.",
+  "preview": {
+    "azimuth": 35.0,
+    "elevation": 22.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A light mesh for a whole stack in the distance. A broken ridge follows the top logs. A small atlas carries the grain on all six sides."
+}

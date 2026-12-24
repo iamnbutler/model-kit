@@ -1,0 +1,30 @@
+{
+  "id": "tw-striped-flour-sack",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Striped flour sack",
+  "category": "Containers",
+  "tags": [
+    "striped",
+    "flour",
+    "sack",
+    "bag",
+    "burlap",
+    "mill",
+    "grain",
+    "food",
+    "stylized"
+  ],
+  "description": "A grain sack tied at the neck and marked with two red stripes.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

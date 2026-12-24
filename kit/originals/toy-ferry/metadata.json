@@ -1,0 +1,27 @@
+{
+  "id": "toy-ferry",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Painted toy ferry",
+  "category": "Games",
+  "description": "Toy boat with brass portholes and a striped funnel. Hull base pivot, approximately 29 cm long.",
+  "tags": [
+    "painted",
+    "toy",
+    "ferry",
+    "boat",
+    "ship",
+    "steamer",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

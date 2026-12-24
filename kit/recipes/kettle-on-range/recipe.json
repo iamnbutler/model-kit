@@ -1,0 +1,44 @@
+{
+  "id": "kettle-on-range",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Kettle on a range",
+  "category": "Kitchen",
+  "description": "A red kettle with an arched handle on a freestanding iron range.",
+  "tags": [
+    "kettle",
+    "range",
+    "oven",
+    "stove",
+    "iron"
+  ],
+  "parts": [
+    {
+      "id": "tw-black-iron-range",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-red-kettle",
+      "translation": [
+        -0.099,
+        0.8125,
+        0.094
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

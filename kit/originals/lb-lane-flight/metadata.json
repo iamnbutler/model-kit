@@ -1,0 +1,61 @@
+{
+  "id": "lb-lane-flight",
+  "name": "Eight steps with rain channels",
+  "category": "Architecture",
+  "tags": [
+    "stone",
+    "stair",
+    "street",
+    "stairs",
+    "hillside",
+    "stepped",
+    "path",
+    "alley",
+    "lane",
+    "drain",
+    "run",
+    "limestone",
+    "gutter",
+    "flume",
+    "pavement",
+    "footway",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/crossfall.py#steps",
+  "description": "Walk down towards −Z. Top pivot at the centre of the street. Each run drops 1.264 m over 2.928 m. Continue from the lower end. Width 1.952 m including the drains. Set into a slope against retaining walls.",
+  "preview": {
+    "azimuth": 151,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "An open terrain surface in a single draw. The inner 1.596 m stays level on every tread. Repeat without rotating.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Walk down towards −Z. Top pivot at the centre of the street. Each run drops 1.264 m over 2.928 m. Continue from the lower end. Width 1.952 m including the drains. Set into a slope against retaining walls.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "One flag per tread, with the same worn nosing and a simpler rill."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Straight treads and open V channels."
+    }
+  ]
+}

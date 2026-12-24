@@ -1,0 +1,31 @@
+{
+  "id": "coast-corridor",
+  "kind": "model",
+  "name": "Carriage screen",
+  "category": "Architecture",
+  "tags": [
+    "compartment",
+    "wall",
+    "blind",
+    "screen",
+    "passage",
+    "rail",
+    "corridor",
+    "part",
+    "partition",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A clear central doorway flanked by two slatted blinds. Insert a door separately.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 14
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "tw-climbing-roses",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Climbing roses",
+  "category": "Garden",
+  "tags": [
+    "climbing",
+    "roses",
+    "vine",
+    "garden",
+    "trellis",
+    "flowers",
+    "stylized",
+    "market"
+  ],
+  "description": "Climbing roses with a bottom-centre pivot. 275.7 × 340.4 × 50.6 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "6.3 Astra"
+}

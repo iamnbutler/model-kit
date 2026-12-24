@@ -1,0 +1,29 @@
+{
+  "id": "tw-striped-hand-towel",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Striped hand towel",
+  "category": "Textiles",
+  "tags": [
+    "striped",
+    "hand",
+    "towel",
+    "draped",
+    "cotton",
+    "washing",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Striped hand towel with a bottom-centre pivot. 30.1 × 47.4 × 16.8 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

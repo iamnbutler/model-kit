@@ -1,0 +1,98 @@
+{
+  "id": "lb-caught-water",
+  "name": "Rain in a copper pan",
+  "category": "Kitchen",
+  "tags": [
+    "pan",
+    "saucepan",
+    "kitchen",
+    "tool",
+    "water",
+    "copper",
+    "rain",
+    "drop",
+    "ripple",
+    "animation",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dripbeat.py#caught-water",
+  "description": "Water in a copper pot, filled to 43 mm. The raised edge follows the actual facets of the metal. A separate drop can be added at the same pivot as the water.",
+  "preview": {
+    "azimuth": 41,
+    "elevation": 41
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-saucepan"
+    },
+    {
+      "id": "lb-water-ring",
+      "state": "steady",
+      "translation": [
+        0.0,
+        0.043,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Water in a copper pot, filled to 43 mm. The raised edge follows the actual facets of the metal. A separate drop can be added at the same pivot as the water.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-saucepan",
+          "state": "room"
+        },
+        {
+          "id": "lb-water-ring",
+          "state": "room-steady",
+          "translation": [
+            0.0,
+            0.043,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-saucepan",
+          "state": "distant"
+        },
+        {
+          "id": "lb-water-ring",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.043,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

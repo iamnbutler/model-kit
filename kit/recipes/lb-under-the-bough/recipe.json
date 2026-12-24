@@ -1,0 +1,100 @@
+{
+  "id": "lb-under-the-bough",
+  "name": "Under the bough",
+  "category": "Kitchen",
+  "tags": [
+    "teapot",
+    "tea",
+    "pot",
+    "lid",
+    "porcelain",
+    "pearlware",
+    "blue",
+    "cobalt",
+    "china",
+    "floral",
+    "gold",
+    "table",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/branchpot.py#under-the-bough",
+  "description": "Two pieces of pearlware. The lid sits neatly on the rim. Spout towards −X. Lift the lid at least 8 mm before sliding it to one side.",
+  "preview": {
+    "azimuth": -21.0,
+    "elevation": 21.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "A complete teapot with an open vent and a continuous passage through the spout. Both parts remain individually selectable.",
+  "parts": [
+    {
+      "id": "lb-bough-teapot"
+    },
+    {
+      "id": "lb-bough-lid",
+      "translation": [
+        0.0,
+        0.0992,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Two pieces of pearlware. The lid sits neatly on the rim. Spout towards −X. Lift the lid at least 8 mm before sliding it to one side.",
+      "lods": [
+        "room",
+        "small"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A lighter pair with the same lid height and open spout.",
+      "parts": [
+        {
+          "id": "lb-bough-teapot",
+          "state": "room"
+        },
+        {
+          "id": "lb-bough-lid",
+          "state": "room",
+          "translation": [
+            0.0,
+            0.0992,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "name": "Small",
+      "description": "Twelve-sided pot and lid for a distant table.",
+      "parts": [
+        {
+          "id": "lb-bough-teapot",
+          "state": "small"
+        },
+        {
+          "id": "lb-bough-lid",
+          "state": "small",
+          "translation": [
+            0.0,
+            0.0992,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

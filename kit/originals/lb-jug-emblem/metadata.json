@@ -1,0 +1,55 @@
+{
+  "id": "lb-jug-emblem",
+  "name": "Terracotta jug sign",
+  "category": "Signs & decor",
+  "tags": [
+    "pitcher",
+    "pottery",
+    "jug",
+    "trade",
+    "red",
+    "clay",
+    "hanging",
+    "shop",
+    "sign",
+    "animated",
+    "sway",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/trades.py#emblem",
+  "description": "A fired jug with a scroll handle suspended by two wires. Its origin sits at the mounting lug above the sign.",
+  "preview": {
+    "azimuth": 63,
+    "elevation": 6
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "still",
+  "states": [
+    {
+      "id": "still",
+      "name": "Still",
+      "description": "A fired jug with a scroll handle suspended by two wires. Its origin sits at the mounting lug above the sign.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "breeze",
+      "name": "In a breeze",
+      "description": "The jug swings gently on its clevis in a four-second loop."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A simplified profile with a single hanger."
+    }
+  ]
+}

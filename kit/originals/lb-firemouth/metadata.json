@@ -1,0 +1,85 @@
+{
+  "id": "lb-firemouth",
+  "name": "Firebrick decorating kiln",
+  "category": "Architecture",
+  "tags": [
+    "workshop",
+    "ceramic",
+    "pottery",
+    "china",
+    "kiln",
+    "chamber",
+    "oven",
+    "metal",
+    "hinge",
+    "door",
+    "firebrick",
+    "arch",
+    "furnace",
+    "masonry",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/firemouth.py#kiln",
+  "description": "A compact workshop kiln on its own plinth. Origin at floor centre, door toward +Z. Chamber floor at 564 mm. Stack seat at (0, 2.112, −0.374) m. Swing clears the left jamb.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 14
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One material across the brickwork, cast door, brass grip and clay. Static choices have one draw, moving ones have three.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Door closed",
+      "description": "A compact workshop kiln on its own plinth. Origin at floor centre, door toward +Z. Chamber floor at 564 mm. Stack seat at (0, 2.112, −0.374) m. Swing clears the left jamb.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Loading",
+      "description": "Refractory lining visible. Clear the floor at the left of the door.",
+      "lods": [
+        "room-open"
+      ]
+    },
+    {
+      "id": "turn",
+      "name": "Release and open",
+      "description": "Thumb latch turns first. The iron leaf opens 112 degrees and returns in 5.375 seconds.",
+      "lods": [
+        "room-turn"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room, closed",
+      "description": "Same fittings, fewer rivets and a smaller colour sheet."
+    },
+    {
+      "id": "room-open",
+      "name": "Room, loading",
+      "description": "A lighter chamber for open-front workshop scenes."
+    },
+    {
+      "id": "room-turn",
+      "name": "Room, opening",
+      "description": "Same timing and hinge lines."
+    },
+    {
+      "id": "distant",
+      "name": "Through a door",
+      "description": "Closed casting and simplified straps."
+    }
+  ]
+}

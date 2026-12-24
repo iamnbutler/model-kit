@@ -1,0 +1,31 @@
+{
+  "id": "tw-inlaid-bronze-wheel",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Inlaid bronze wheel",
+  "category": "Signs & decor",
+  "tags": [
+    "inlaid",
+    "bronze",
+    "wheel",
+    "ring",
+    "dial",
+    "brass",
+    "arch",
+    "clock",
+    "sun",
+    "stylized"
+  ],
+  "description": "Three nested brass rings with blue inlays and long cardinal points.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 15,
+    "elevation": 12
+  },
+  "license": "CC0-1.0"
+}

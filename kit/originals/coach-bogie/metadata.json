@@ -1,0 +1,39 @@
+{
+  "id": "coach-bogie",
+  "kind": "model",
+  "category": "Transport",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Adapted from the CC0 1.0 Model Kit originals by Thimblewick (coast-saloon-car:near). All new work is original CC0 1.0. No external art or animation inputs.",
+  "notes": "Parent coast-saloon-car:near. Isolated one truck, added fastenings, bearing covers and brake detail. Rotated each 14-sided wheel by half a segment about its own axle so all four tyres meet rail level. Seated all eight stays in the bronze covers, with their upper ends tied into the spring posts or longitudinal rails. No change to wheel geometry or normals. A static bogie with a common swivel pivot. The four wheels share one mesh and have fixed indexed treads. Wheel travel and rail curves are outside this asset.",
+  "name": "Passenger coach bogie",
+  "description": "One two-axle railway truck with four flanged wheels, leaf springs, bronze bearing caps, diagonal stays and exposed brake pipes.",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 14
+  },
+  "tags": [
+    "railway",
+    "train",
+    "wheel",
+    "bogie",
+    "axle",
+    "spring",
+    "undercarriage",
+    "truck",
+    "coach",
+    "suspension",
+    "brake"
+  ],
+  "placement": {
+    "Origin": "Centre of bogie projected onto rail height",
+    "Axles": "X ±1027 mm at Y 415 mm, along Z",
+    "Gauge": "1435 mm",
+    "Turning centre": "Vertical axis through origin"
+  }
+}

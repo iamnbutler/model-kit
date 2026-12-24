@@ -1,0 +1,56 @@
+{
+  "id": "coast-sprit-rig",
+  "kind": "model",
+  "name": "Dinghy spritsail rig",
+  "category": "Waterfront",
+  "tags": [
+    "mast",
+    "sail",
+    "rig",
+    "sailboat",
+    "skiff",
+    "boat",
+    "spritsail",
+    "sailing",
+    "pennant",
+    "sea",
+    "dinghy",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A full bellying main, triangular jib, red pennant and standing rigging. Add to the painted skiff without moving its pivot.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 12
+  },
+  "placement": {
+    "Hull": "tw-painted-skiff",
+    "Waterline": "Y 0.21 m",
+    "Bow": "+X"
+  },
+  "defaultState": "ivory",
+  "states": [
+    {
+      "id": "ivory",
+      "name": "Cream canvas",
+      "description": "A full bellying main, triangular jib, red pennant and standing rigging. Add to the painted skiff without moving its pivot."
+    },
+    {
+      "id": "rust",
+      "name": "Tanbark",
+      "description": "A russet sail on the same spars."
+    },
+    {
+      "id": "furled",
+      "name": "Sails in",
+      "description": "Main lashed to the boom, jib taken down."
+    }
+  ]
+}

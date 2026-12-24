@@ -1,0 +1,28 @@
+{
+  "id": "mooring-bitt",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Double-horn mooring bitt",
+  "category": "Waterfront",
+  "description": "A twin post for securing a vessel to the quay.",
+  "tags": [
+    "double",
+    "horn",
+    "mooring",
+    "bitt",
+    "dock",
+    "ship",
+    "rope",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

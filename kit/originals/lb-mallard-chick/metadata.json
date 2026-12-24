@@ -1,0 +1,50 @@
+{
+  "id": "lb-mallard-chick",
+  "name": "Mallard duckling",
+  "category": "Nature",
+  "tags": [
+    "duck",
+    "duckling",
+    "mallard",
+    "chick",
+    "bird",
+    "waterfowl",
+    "animal",
+    "down",
+    "wildlife",
+    "small",
+    "pond",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/flock.py#<lambda>",
+  "description": "Yellow down, brown cap and a dark stripe through the eye. Faces +X. Place at water level.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 17
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Yellow down, brown cap and a dark stripe through the eye. Faces +X. Place at water level.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Smaller contour mesh for swimming in groups."
+    }
+  ]
+}

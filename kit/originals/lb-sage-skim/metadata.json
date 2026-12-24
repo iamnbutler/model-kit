@@ -1,0 +1,73 @@
+{
+  "id": "lb-sage-skim",
+  "name": "Sage skim coat",
+  "category": "Architecture",
+  "tags": [
+    "lime",
+    "marble",
+    "mineral",
+    "wall",
+    "plaster",
+    "texture",
+    "float",
+    "pale",
+    "burnished",
+    "interior",
+    "plasterwork",
+    "green",
+    "sage",
+    "damp",
+    "finish",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/marbleflour.py#coat",
+  "description": "A fine plaster finish with short marks from the float. One 569 mm square, facing +Z with the pivot in the centre. Tile the dry coat in either direction.",
+  "preview": {
+    "azimuth": 9.0,
+    "elevation": 14.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Use in front of a wall or as its inner face. Set adjacent origins 569 mm apart. The damp version repeats along X at floor level.",
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "A fine plaster finish with short marks from the float. One 569 mm square, facing +Z with the pivot in the centre. Tile the dry coat in either direction.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Across the room",
+      "description": "Pale wash with a reduced sheet of colour."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "A small tile for the opposite lane."
+    },
+    {
+      "id": "damp",
+      "name": "Rising damp",
+      "description": "The bottom fifth darkens near the floor. Set the centre 284.5 mm above the floor.",
+      "lods": [
+        "damp-room"
+      ]
+    },
+    {
+      "id": "damp-room",
+      "name": "Damp at room scale",
+      "description": "A small water stain in the colour layer."
+    }
+  ]
+}

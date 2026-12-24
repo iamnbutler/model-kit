@@ -1,0 +1,41 @@
+{
+  "id": "roof-lunar-book",
+  "kind": "model",
+  "name": "Open lunar notebook",
+  "category": "Stationery",
+  "tags": [
+    "notebook",
+    "book",
+    "lunar",
+    "phases",
+    "astronomy",
+    "observing",
+    "paper",
+    "charts",
+    "sky",
+    "stars",
+    "binding",
+    "ribbon",
+    "open",
+    "journal"
+  ],
+  "description": "An open observing book with eight moon studies on one page, a circular finder chart on the other and a red ribbon in the gutter.",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "preview": {
+    "azimuth": -15,
+    "elevation": 61
+  },
+  "source": "Twitter",
+  "placement": {
+    "Origin": "Centre of the binding at Y = 0 m",
+    "Front": "Red ribbon points along +Z",
+    "Scale": "253 × 210 mm overall on the table"
+  },
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Adapted from the CC0 1.0 original vale-watch-book:open by Thimblewick. All new work is original CC0 1.0. No external art.",
+  "notes": "I retained the binding, ribbon, page construction, UVs and material layout of vale-watch-book in its open state. The flat paper blocks end 0.40 mm inboard. Their narrow end strips sit 0.55 mm inboard. A new wordless 480 × 336 map replaces the ruled spread. The binding is open and static. The stars form a decorative chart. There is no lettering or supplied artwork."
+}

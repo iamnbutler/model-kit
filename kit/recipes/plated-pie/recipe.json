@@ -1,0 +1,46 @@
+{
+  "id": "plated-pie",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Plated lattice pie",
+  "category": "Food",
+  "description": "A fruit tart on a blue serving plate.",
+  "tags": [
+    "plated",
+    "lattice",
+    "pie",
+    "pastry",
+    "dish",
+    "dessert",
+    "bakery"
+  ],
+  "parts": [
+    {
+      "id": "tw-blue-pie-platter",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-lattice-pie",
+      "translation": [
+        0,
+        0.045,
+        0
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 15,
+    "elevation": 47
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

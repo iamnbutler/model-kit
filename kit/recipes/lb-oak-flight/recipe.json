@@ -1,0 +1,38 @@
+{
+  "id": "lb-oak-flight",
+  "name": "Stair to a half landing",
+  "category": "Architecture",
+  "tags": [
+    "stairs",
+    "staircase",
+    "riser",
+    "oak",
+    "green",
+    "railing",
+    "interior",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/landings.py#oak-flight",
+  "description": "An oak flight with one turned balustrade on the left. Width 1.464 m. Stack with a second flight and a landing to gain 3.172 m.",
+  "preview": {
+    "azimuth": 143,
+    "elevation": 22
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-house-stair"
+    },
+    {
+      "id": "lb-stair-rail"
+    }
+  ]
+}

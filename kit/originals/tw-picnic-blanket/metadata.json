@@ -1,0 +1,28 @@
+{
+  "id": "tw-picnic-blanket",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Picnic blanket",
+  "category": "Textiles",
+  "tags": [
+    "picnic",
+    "blanket",
+    "rug",
+    "checked",
+    "cloth",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Picnic blanket with a bottom-centre pivot. 198.2 × 3.6 × 135.8 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 46
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

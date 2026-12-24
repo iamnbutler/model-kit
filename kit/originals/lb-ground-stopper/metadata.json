@@ -1,0 +1,56 @@
+{
+  "id": "lb-ground-stopper",
+  "name": "Ground ink stopper",
+  "category": "Stationery",
+  "tags": [
+    "ink",
+    "black",
+    "glass",
+    "pen",
+    "stationery",
+    "bottle",
+    "cap",
+    "plug",
+    "finial",
+    "brass",
+    "writing",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/waveink.py#stopper",
+  "description": "A faceted glass knob with an inset of brass. Pivot at the small end of the plug. The wide shoulder is 10.41 mm above the pivot.",
+  "preview": {
+    "azimuth": -21.0,
+    "elevation": 13.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "For the cut ink bottle. Leave upright on a desk or set the plug into the mouth of the bottle.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A faceted glass knob with an inset of brass. Pivot at the small end of the plug. The wide shoulder is 10.41 mm above the pivot.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A smaller chart and simpler setting."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Vertex colour for the other side of the room."
+    }
+  ]
+}

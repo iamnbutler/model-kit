@@ -1,0 +1,30 @@
+{
+  "id": "tw-blue-rim-dinner-plate",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Blue rim dinner plate",
+  "category": "Kitchen",
+  "tags": [
+    "blue",
+    "rim",
+    "dinner",
+    "plate",
+    "china",
+    "ceramic",
+    "dish",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Blue rim dinner plate with a bottom-centre pivot. 35 × 3 × 35 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 46
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

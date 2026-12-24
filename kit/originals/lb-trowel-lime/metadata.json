@@ -1,0 +1,52 @@
+{
+  "id": "lb-trowel-lime",
+  "name": "Fine limewash",
+  "category": "Materials",
+  "tags": [
+    "plaster",
+    "limewash",
+    "trowel",
+    "lime",
+    "render",
+    "chalk",
+    "finish",
+    "wall",
+    "tile",
+    "material",
+    "normal",
+    "roughness",
+    "interior",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/closework.py#limewash",
+  "description": "A pale grey-green wall finish with grit and shallow trowel marks. One 462 mm repeat in X and Y facing +Z. Origin at centre.",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 9
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Seamless colour, tangent-space normal, roughness and occlusion on a single quad.",
+  "defaultState": "relief",
+  "states": [
+    {
+      "id": "relief",
+      "name": "With relief",
+      "description": "A pale grey-green wall finish with grit and shallow trowel marks. One 462 mm repeat in X and Y facing +Z. Origin at centre.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Colour only. Same orientation and repeat."
+    }
+  ]
+}

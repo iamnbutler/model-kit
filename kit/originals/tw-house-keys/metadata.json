@@ -1,0 +1,30 @@
+{
+  "id": "tw-house-keys",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "House keys",
+  "category": "Hardware",
+  "tags": [
+    "house",
+    "keys",
+    "cottage",
+    "stylized",
+    "key",
+    "ring",
+    "lock",
+    "iron",
+    "brass"
+  ],
+  "description": "House keys with a bottom-centre pivot. 15.6 × 27.8 × 3.6 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "provenance": "Isolated before the hall was batched.",
+  "credit": "Thimblewick workshop",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

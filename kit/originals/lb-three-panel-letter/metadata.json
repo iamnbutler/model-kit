@@ -1,0 +1,63 @@
+{
+  "id": "lb-three-panel-letter",
+  "name": "Three-panel letter",
+  "category": "Stationery",
+  "tags": [
+    "paper",
+    "letter",
+    "post",
+    "note",
+    "page",
+    "open",
+    "trifold",
+    "folded",
+    "mail",
+    "correspondence",
+    "fold",
+    "unfold",
+    "crease",
+    "morph",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/notelet.py#note",
+  "description": "Ivory writing paper, 148 × 210 mm. The top is at −Z. Folds into thirds with the lower panel over the upper panel. The underside remains at Y zero.",
+  "preview": {
+    "azimuth": 15,
+    "elevation": 49
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The narrow creases take half the opening angle, using eight shape keys in the moving version.",
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Ivory writing paper, 148 × 210 mm. The top is at −Z. Folds into thirds with the lower panel over the upper panel. The underside remains at Y zero.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "folded",
+      "name": "Folded",
+      "description": "Pocket size, 148 × 71.63 mm."
+    },
+    {
+      "id": "turn",
+      "name": "Unfold",
+      "description": "Open, pause and return the two folds in order."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "An unprinted note for a desk."
+    }
+  ]
+}

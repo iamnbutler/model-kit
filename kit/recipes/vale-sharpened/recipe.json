@@ -1,0 +1,118 @@
+{
+  "id": "vale-sharpened",
+  "name": "Six sharpened pencils",
+  "category": "Stationery",
+  "tags": [
+    "pencils",
+    "drawing",
+    "writing",
+    "blacklead",
+    "cedar",
+    "slate",
+    "six"
+  ],
+  "description": "Two loose pencils and four spares, in two finishes. Each can be lifted out.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 58
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "lb-blacklead",
+      "state": "cedar",
+      "translation": [
+        0.043,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.00959916,
+        0.0,
+        0.99995393
+      ]
+    },
+    {
+      "id": "lb-blacklead",
+      "state": "slate",
+      "translation": [
+        0.04,
+        0.0,
+        0.0118
+      ],
+      "rotation": [
+        0.0,
+        0.00863799,
+        0.0,
+        0.99996269
+      ]
+    },
+    {
+      "id": "lb-blacklead",
+      "state": "cedar",
+      "translation": [
+        0.037,
+        0.0,
+        0.0236
+      ],
+      "rotation": [
+        0.0,
+        0.00594694,
+        0.0,
+        0.99998232
+      ]
+    },
+    {
+      "id": "lb-blacklead",
+      "state": "slate",
+      "translation": [
+        0.034,
+        0.0,
+        0.0354
+      ],
+      "rotation": [
+        0.0,
+        0.00206486,
+        0.0,
+        0.99999787
+      ]
+    },
+    {
+      "id": "lb-blacklead",
+      "translation": [
+        -0.018,
+        0.0,
+        0.103
+      ],
+      "rotation": [
+        0.0,
+        0.9953962,
+        0.0,
+        0.09584575
+      ]
+    },
+    {
+      "id": "lb-blacklead",
+      "state": "slate",
+      "translation": [
+        0.021,
+        0.0,
+        0.081
+      ],
+      "rotation": [
+        0.0,
+        -0.08715574,
+        0.0,
+        0.9961947
+      ]
+    }
+  ]
+}

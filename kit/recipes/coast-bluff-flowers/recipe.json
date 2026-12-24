@@ -1,0 +1,169 @@
+{
+  "id": "coast-bluff-flowers",
+  "kind": "recipe",
+  "name": "Rock garden on a ledge",
+  "category": "Garden",
+  "tags": [
+    "foliage",
+    "flower",
+    "coast",
+    "stone",
+    "boulder",
+    "aloe",
+    "geranium",
+    "cliff",
+    "shrub",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A flowering aloe with red geraniums and scrub between three weathered rocks.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 17
+  },
+  "parts": [
+    {
+      "id": "coast-headland-scrub",
+      "state": "distant",
+      "translation": [
+        0.39,
+        0.0,
+        -0.34
+      ],
+      "rotation": [
+        0.0,
+        0.587785252,
+        0.0,
+        0.809016994
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    {
+      "id": "coast-torch-aloe",
+      "translation": [
+        -0.27,
+        0.0,
+        -0.17
+      ],
+      "rotation": [
+        0.0,
+        0.147809411,
+        0.0,
+        0.989015863
+      ],
+      "scale": [
+        0.91,
+        0.91,
+        0.91
+      ]
+    },
+    {
+      "id": "lb-scarlet-geranium",
+      "state": "light",
+      "translation": [
+        0.39,
+        0.0,
+        0.19
+      ],
+      "rotation": [
+        0.0,
+        0.182235525,
+        0.0,
+        0.983254908
+      ],
+      "scale": [
+        1.26,
+        1.26,
+        1.26
+      ]
+    },
+    {
+      "id": "lb-scarlet-geranium",
+      "state": "light",
+      "translation": [
+        -0.143,
+        0.0,
+        0.257
+      ],
+      "rotation": [
+        0.0,
+        0.999961923,
+        0.0,
+        0.008726535
+      ],
+      "scale": [
+        0.88,
+        0.88,
+        0.88
+      ]
+    },
+    {
+      "id": "tw-river-boulder",
+      "translation": [
+        -0.66,
+        -0.022,
+        0.203
+      ],
+      "rotation": [
+        0.0,
+        0.139173101,
+        0.0,
+        0.990268069
+      ],
+      "scale": [
+        0.295,
+        0.2124,
+        0.295
+      ]
+    },
+    {
+      "id": "tw-river-boulder",
+      "translation": [
+        0.725,
+        -0.022,
+        0.116
+      ],
+      "rotation": [
+        0.0,
+        0.656059029,
+        0.0,
+        0.75470958
+      ],
+      "scale": [
+        0.38,
+        0.2736,
+        0.38
+      ]
+    },
+    {
+      "id": "tw-river-boulder",
+      "translation": [
+        0.078,
+        -0.022,
+        0.439
+      ],
+      "rotation": [
+        0.0,
+        0.898794046,
+        0.0,
+        0.438371147
+      ],
+      "scale": [
+        0.19,
+        0.1368,
+        0.19
+      ]
+    }
+  ]
+}

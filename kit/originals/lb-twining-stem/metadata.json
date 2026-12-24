@@ -1,0 +1,31 @@
+{
+  "id": "lb-twining-stem",
+  "name": "Twining flower vine",
+  "category": "Garden",
+  "tags": [
+    "climbing",
+    "vine",
+    "wisteria",
+    "stem",
+    "post",
+    "spiral",
+    "pillar",
+    "flowers",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/botany.py#twiner",
+  "description": "Twines around a 14 cm garden post. Pivot on the centreline of the support at ground level.",
+  "preview": {
+    "azimuth": -39,
+    "elevation": 19
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

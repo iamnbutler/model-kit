@@ -1,0 +1,52 @@
+{
+  "id": "lb-painting-table",
+  "name": "Painter’s worktable",
+  "category": "Furniture",
+  "tags": [
+    "wood",
+    "oak",
+    "clay",
+    "pottery",
+    "painting",
+    "table",
+    "bench",
+    "plank",
+    "workbench",
+    "mortise",
+    "workshop",
+    "craftsman",
+    "beech",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pinework.py#bench",
+  "description": "A level top rubbed with clay, a low stretcher held with wedges and pegged rails. Width 1.588 m. Place wares at 824 mm above the ground.",
+  "preview": {
+    "azimuth": -28,
+    "elevation": 22
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Worn grain on a 244 mm repeat. The top remains level to within 1.1 mm of the front and back edges.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "A level top rubbed with clay, a low stretcher held with wedges and pegged rails. Width 1.588 m. Place wares at 824 mm above the ground.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simplified joints and plank ends with matching dimensions."
+    }
+  ]
+}

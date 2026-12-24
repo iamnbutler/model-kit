@@ -1,0 +1,63 @@
+{
+  "id": "lb-boarded-landing",
+  "name": "Boarded landing",
+  "category": "Architecture",
+  "tags": [
+    "landing",
+    "ceiling",
+    "timber",
+    "floor",
+    "board",
+    "stair",
+    "storey",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/joistbed.py#boarded-landing",
+  "description": "Dark boards on top, lime underneath. One 1.464 × 0.732 m patch, 244 mm deep.",
+  "preview": {
+    "azimuth": 27.0,
+    "elevation": 33.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-plaster-soffit"
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        -0.366,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-smoked-boards",
+      "translation": [
+        0.366,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    }
+  ]
+}

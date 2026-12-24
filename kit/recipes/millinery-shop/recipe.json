@@ -1,0 +1,427 @@
+{
+  "id": "millinery-shop",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Millinery shop",
+  "category": "Textiles",
+  "description": "A hat display, ribbon shelves, sewing table and tea setting in a cutaway shop.",
+  "tags": [
+    "millinery",
+    "shop",
+    "milliner",
+    "store",
+    "room",
+    "interior",
+    "cutaway",
+    "boutique",
+    "sewing",
+    "hats"
+  ],
+  "parts": [
+    {
+      "id": "tw-panelled-room-shell",
+      "translation": [
+        0,
+        -0.655,
+        -0.0325
+      ]
+    },
+    {
+      "id": "tw-brass-edged-steps",
+      "translation": [
+        0,
+        -0.58,
+        5.03375
+      ]
+    },
+    {
+      "id": "tw-diamond-threshold-mat",
+      "translation": [
+        0,
+        0.0005,
+        3.977
+      ]
+    },
+    {
+      "id": "tw-draped-shop-window",
+      "translation": [
+        -0.45,
+        1.295,
+        -4.1045
+      ]
+    },
+    {
+      "id": "tw-rose-medallion-rug",
+      "translation": [
+        0.001143,
+        0.01,
+        0.84
+      ]
+    },
+    {
+      "id": "tw-hat-display-pedestal",
+      "translation": [
+        4.06,
+        0,
+        0.43
+      ]
+    },
+    {
+      "id": "tw-green-bow-hat",
+      "translation": [
+        4.06,
+        1.185,
+        0.43
+      ]
+    },
+    {
+      "id": "tw-brass-band-worktable",
+      "translation": [
+        -3.89,
+        0,
+        0.055
+      ]
+    },
+    {
+      "id": "tw-draped-teal-runner",
+      "translation": [
+        -4.944,
+        0.3115,
+        0.152
+      ]
+    },
+    {
+      "id": "tw-open-blank-ledger",
+      "translation": [
+        -3.44,
+        1.054,
+        0.06
+      ]
+    },
+    {
+      "id": "tw-octagonal-carry-lantern",
+      "translation": [
+        -4.615,
+        1.054,
+        -0.24
+      ],
+      "scale": [
+        0.64,
+        0.64,
+        0.64
+      ]
+    },
+    {
+      "id": "tw-daisy-flowerpot",
+      "translation": [
+        -0.523,
+        1.447,
+        -4.053
+      ],
+      "scale": [
+        0.76,
+        0.76,
+        0.76
+      ]
+    },
+    {
+      "id": "tw-octagonal-carry-lantern",
+      "translation": [
+        0.656,
+        1.447,
+        -4.013
+      ]
+    },
+    {
+      "id": "tw-low-tea-table",
+      "translation": [
+        -4.381,
+        0,
+        3.305
+      ]
+    },
+    {
+      "id": "tw-plum-tea-chair",
+      "translation": [
+        -4.381,
+        0,
+        2.23
+      ]
+    },
+    {
+      "id": "tw-plain-china-saucer",
+      "translation": [
+        -5.021,
+        0.654,
+        3.305
+      ]
+    },
+    {
+      "id": "tw-cream-teacup",
+      "translation": [
+        -5.097,
+        0.704,
+        3.305
+      ]
+    },
+    {
+      "id": "tw-gold-rim-milk-dish",
+      "translation": [
+        -3.731,
+        0.654,
+        3.305
+      ]
+    },
+    {
+      "id": "tw-jam-shortbread",
+      "translation": [
+        -4.498,
+        0.654,
+        3.188
+      ]
+    },
+    {
+      "id": "tw-jam-shortbread",
+      "translation": [
+        -4.498,
+        0.654,
+        3.305
+      ]
+    },
+    {
+      "id": "tw-jam-shortbread",
+      "translation": [
+        -4.498,
+        0.654,
+        3.422
+      ]
+    },
+    {
+      "id": "tw-jam-shortbread",
+      "translation": [
+        -4.381,
+        0.654,
+        3.188
+      ]
+    },
+    {
+      "id": "tw-jam-shortbread",
+      "translation": [
+        -4.381,
+        0.654,
+        3.305
+      ]
+    },
+    {
+      "id": "tw-jam-shortbread",
+      "translation": [
+        -4.381,
+        0.654,
+        3.422
+      ]
+    },
+    {
+      "id": "tw-jam-shortbread",
+      "translation": [
+        -4.264,
+        0.654,
+        3.188
+      ]
+    },
+    {
+      "id": "tw-jam-shortbread",
+      "translation": [
+        -4.264,
+        0.654,
+        3.305
+      ]
+    },
+    {
+      "id": "tw-jam-shortbread",
+      "translation": [
+        -4.264,
+        0.654,
+        3.422
+      ]
+    },
+    {
+      "id": "tw-boutique-shelves",
+      "translation": [
+        -4.14,
+        -0.004,
+        -3.8685
+      ]
+    },
+    {
+      "id": "tw-round-hat-box",
+      "translation": [
+        -5.063,
+        0.258,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-round-hat-box",
+      "translation": [
+        -4.14,
+        0.258,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-round-hat-box",
+      "translation": [
+        -3.217,
+        0.258,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-rose-bow-hat",
+      "translation": [
+        -4.83,
+        2.575,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-green-bow-hat",
+      "translation": [
+        -3.45,
+        2.575,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-green-bow-hat",
+      "translation": [
+        -4.83,
+        1.503,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-rose-bow-hat",
+      "translation": [
+        -3.45,
+        1.503,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-boutique-shelves",
+      "translation": [
+        3.81,
+        -0.004,
+        -3.8685
+      ]
+    },
+    {
+      "id": "tw-round-hat-box",
+      "translation": [
+        2.887,
+        0.258,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-round-hat-box",
+      "translation": [
+        3.81,
+        0.258,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-round-hat-box",
+      "translation": [
+        4.733,
+        0.258,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-rose-bow-hat",
+      "translation": [
+        3.12,
+        2.575,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-green-bow-hat",
+      "translation": [
+        4.5,
+        2.575,
+        -3.66
+      ]
+    },
+    {
+      "id": "tw-scarlet-silk-spool",
+      "translation": [
+        2.61,
+        1.503,
+        -3.673
+      ]
+    },
+    {
+      "id": "tw-teal-silk-spool",
+      "translation": [
+        3.01,
+        1.503,
+        -3.673
+      ]
+    },
+    {
+      "id": "tw-scarlet-silk-spool",
+      "translation": [
+        3.41,
+        1.503,
+        -3.673
+      ]
+    },
+    {
+      "id": "tw-teal-silk-spool",
+      "translation": [
+        3.81,
+        1.503,
+        -3.673
+      ]
+    },
+    {
+      "id": "tw-scarlet-silk-spool",
+      "translation": [
+        4.21,
+        1.503,
+        -3.673
+      ]
+    },
+    {
+      "id": "tw-teal-silk-spool",
+      "translation": [
+        4.61,
+        1.503,
+        -3.673
+      ]
+    },
+    {
+      "id": "tw-scarlet-silk-spool",
+      "translation": [
+        5.01,
+        1.503,
+        -3.673
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 13,
+    "elevation": 31
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

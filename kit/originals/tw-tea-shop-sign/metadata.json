@@ -1,0 +1,29 @@
+{
+  "id": "tw-tea-shop-sign",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Tea shop sign",
+  "category": "Signs & decor",
+  "tags": [
+    "tea",
+    "shop",
+    "sign",
+    "cup",
+    "hanging",
+    "iron",
+    "stylized",
+    "market"
+  ],
+  "description": "Tea shop sign with a bottom-centre pivot. 22.4 × 128.1 × 125.7 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 64,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

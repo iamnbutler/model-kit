@@ -1,0 +1,29 @@
+{
+  "id": "tw-trailing-ivy",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Trailing ivy",
+  "category": "Garden",
+  "tags": [
+    "trailing",
+    "ivy",
+    "vine",
+    "hanging",
+    "leaf",
+    "plant",
+    "stylized",
+    "market"
+  ],
+  "description": "Trailing ivy with a bottom-centre pivot. 199.9 × 129.2 × 35.6 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

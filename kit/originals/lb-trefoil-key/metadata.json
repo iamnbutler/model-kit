@@ -1,0 +1,75 @@
+{
+  "id": "lb-trefoil-key",
+  "name": "Trefoil door key",
+  "category": "Hardware",
+  "tags": [
+    "key",
+    "brass",
+    "iron",
+    "steel",
+    "trefoil",
+    "lock",
+    "shop",
+    "warded",
+    "hollow",
+    "pipe",
+    "bore",
+    "stem",
+    "turn",
+    "lever",
+    "pocket",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/bowkey.py#key",
+  "description": "A small key with a hollow steel pipe, stepped bit and brass bow. The nose points down −Z. Origin at the outside face of the lock, 31.66 mm from the nose.",
+  "preview": {
+    "azimuth": 56,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Bow centre 40.72 mm along +Z. Blade projects down along −Y. Seated and turning versions start at the same stop.",
+  "defaultState": "loose",
+  "states": [
+    {
+      "id": "loose",
+      "name": "Full key",
+      "description": "A small key with a hollow steel pipe, stepped bit and brass bow. The nose points down −Z. Origin at the outside face of the lock, 31.66 mm from the nose.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "On a table",
+      "description": "Resting on its left side with the bow to the right."
+    },
+    {
+      "id": "seated",
+      "name": "In the lock",
+      "description": "At the stop. The hidden length inside the lock is omitted."
+    },
+    {
+      "id": "turn",
+      "name": "Turn",
+      "description": "Seated shaft. One full turn, with a pause to change grip."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Fewer teeth and a lighter bow."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The pipe, bit and bow in a simpler outline."
+    }
+  ]
+}

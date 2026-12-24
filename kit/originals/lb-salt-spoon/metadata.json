@@ -1,0 +1,33 @@
+{
+  "id": "lb-salt-spoon",
+  "name": "Small silver spoon",
+  "category": "Kitchen",
+  "tags": [
+    "tea",
+    "salt",
+    "coffee",
+    "silver",
+    "spoon",
+    "sugar",
+    "egg",
+    "cutlery",
+    "plate",
+    "kitchen",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tableware.py#spoon",
+  "description": "A dished bowl, a curved stem and a flared handle, sized for breakfast eggs and salt.",
+  "preview": {
+    "azimuth": 64,
+    "elevation": 43
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

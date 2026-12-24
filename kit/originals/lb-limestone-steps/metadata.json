@@ -1,0 +1,61 @@
+{
+  "id": "lb-limestone-steps",
+  "name": "Three limestone steps",
+  "category": "Architecture",
+  "tags": [
+    "stone",
+    "building",
+    "entrance",
+    "limestone",
+    "rough",
+    "shop",
+    "street",
+    "rustic",
+    "stair",
+    "seat",
+    "stoop",
+    "step",
+    "threshold",
+    "stairs",
+    "doorway",
+    "porch",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/stepsquare.py#three",
+  "description": "Three rises of 158 mm. The top landing is 526 mm deep, with two 41 cm treads. Place the rear edge against the wall at ground level. The top meets a floor 474 mm up.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 25
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One stone material. Fine sand, seams in the bedding and tiny shells come from the same repeating relief field.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Three rises of 158 mm. The top landing is 526 mm deep, with two 41 cm treads. Place the rear edge against the wall at ground level. The top meets a floor 474 mm up.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simplified outer profile and a small colour map."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Solid colours, same rise, run and bearing surfaces."
+    }
+  ]
+}

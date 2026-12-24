@@ -1,0 +1,32 @@
+{
+  "id": "rope-suspension-bridge",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Original miniature studies, Opus 5.5",
+  "createdFor": "Isometric world studies",
+  "creatorModel": "5.5 Opus",
+  "summary": "Original procedural shapes and colours.",
+  "name": "Rope suspension bridge",
+  "category": "Architecture",
+  "description": "A sagging footbridge with 23 boards and two rope rails. Place the first end at the origin. The opposite deck centre is 6.6 m along +X.",
+  "tags": [
+    "rope",
+    "suspension",
+    "bridge",
+    "wood",
+    "footbridge",
+    "suspended",
+    "plank",
+    "walkway",
+    "hanging",
+    "crossing"
+  ],
+  "source": "Isometric world studies",
+  "provenance": "Isolated the original numeric drawing and solid finishes. One miniature drawing unit is treated as one metre. Fixed level endpoints 6.6 m apart, used 24 spans per rope and restarted the original seeded plank roll. No landscape or scene anchors.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0"
+}

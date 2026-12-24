@@ -1,0 +1,51 @@
+{
+  "id": "lb-label-block",
+  "name": "Small brass ticket rest",
+  "category": "Objects",
+  "tags": [
+    "name",
+    "ticket",
+    "label",
+    "card",
+    "business",
+    "desk",
+    "brass",
+    "wedge",
+    "stand",
+    "display",
+    "museum",
+    "placard",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cabinetglass.py#mount",
+  "description": "An angled brass rest for 152 × 58 mm cards. Place the centre 31 mm along the sloping face, pitched −57 degrees about X. Pivot at the front edge.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 31
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "An angled brass rest for 152 × 58 mm cards. Place the centre 31 mm along the sloping face, pitched −57 degrees about X. Pivot at the front edge.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Plain",
+      "description": "Solid silhouette without pins."
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "vale-berry-bowl",
+  "name": "Strawberries in celadon",
+  "category": "Food",
+  "tags": [
+    "breakfast",
+    "strawberries",
+    "fruit",
+    "bowl",
+    "kitchen",
+    "berry"
+  ],
+  "description": "A dozen hulled berries with the last three still in leaf. Each is separately placeable.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 34
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "lb-slip-bowl"
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        0.0127007,
+        0.011,
+        0.0249538
+      ],
+      "rotation": [
+        0.07763328,
+        -0.00307462,
+        0.03945377,
+        0.99619628
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        -0.0198078,
+        0.011,
+        0.0197902
+      ],
+      "rotation": [
+        -0.03474457,
+        0.92827306,
+        -0.07981018,
+        0.36156919
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        -0.0249426,
+        0.011,
+        -0.0127228
+      ],
+      "rotation": [
+        -0.02401691,
+        0.68165576,
+        0.08370592,
+        -0.72647225
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        0.0043924,
+        0.011,
+        -0.0276533
+      ],
+      "rotation": [
+        0.0718152,
+        -0.42993654,
+        -0.04936446,
+        -0.89864359
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        0.0276572,
+        0.011,
+        -0.0043679
+      ],
+      "rotation": [
+        -0.08681979,
+        -0.9936865,
+        -0.00752446,
+        0.07066015
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        -0.0479181,
+        0.032,
+        -0.002802
+      ],
+      "rotation": [
+        -0.00507476,
+        -0.00044322,
+        -0.08700637,
+        0.99619473
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        -0.0276858,
+        0.032,
+        -0.0392109
+      ],
+      "rotation": [
+        -0.07276494,
+        0.92556563,
+        0.04779406,
+        0.36844165
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        0.0133945,
+        0.032,
+        -0.0460932
+      ],
+      "rotation": [
+        0.07774553,
+        0.67791305,
+        0.039322,
+        -0.72996117
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        0.0443885,
+        0.032,
+        -0.0182664
+      ],
+      "rotation": [
+        -0.00481446,
+        -0.43128925,
+        -0.08696779,
+        -0.89799944
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        0.041957,
+        0.032,
+        0.0233154
+      ],
+      "rotation": [
+        -0.07300478,
+        -0.99399502,
+        0.04746081,
+        0.06626972
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        0.0079311,
+        0.032,
+        0.0473402
+      ],
+      "rotation": [
+        0.077654,
+        -0.30074367,
+        0.03954659,
+        0.94971531
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "state": "hulled",
+      "translation": [
+        -0.0320671,
+        0.032,
+        0.0357169
+      ],
+      "rotation": [
+        -0.00441933,
+        0.77656994,
+        -0.08693413,
+        0.62398883
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "translation": [
+        0.004943,
+        0.0495,
+        -0.02041
+      ],
+      "rotation": [
+        -0.08469502,
+        0.00173996,
+        0.02046563,
+        0.9961952
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "translation": [
+        0.015204,
+        0.0495,
+        0.0144858
+      ],
+      "rotation": [
+        0.08064397,
+        0.92548716,
+        -0.03276348,
+        0.3686416
+      ]
+    },
+    {
+      "id": "vale-field-strawberry",
+      "translation": [
+        -0.0201471,
+        0.0495,
+        0.0059242
+      ],
+      "rotation": [
+        -0.07495413,
+        0.67789816,
+        0.0444112,
+        -0.72997508
+      ]
+    }
+  ]
+}

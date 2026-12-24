@@ -1,0 +1,47 @@
+{
+  "id": "coast-column-cypress",
+  "kind": "model",
+  "name": "Coastal cypress",
+  "category": "Nature",
+  "tags": [
+    "conifer",
+    "cypress",
+    "column",
+    "evergreen",
+    "tree",
+    "italian",
+    "mediterranean",
+    "foliage",
+    "screening",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A narrow, wind-bent companion to the simple cypress. Dark upturned sprays keep the silhouette pointed.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 7
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A narrow, wind-bent companion to the simple cypress. Dark upturned sprays keep the silhouette pointed.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

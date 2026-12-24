@@ -1,0 +1,117 @@
+{
+  "id": "coast-hibiscus",
+  "kind": "recipe",
+  "name": "Hibiscus and citrus blossom",
+  "category": "Signs & decor",
+  "tags": [
+    "flowers",
+    "red",
+    "bouquet",
+    "vase",
+    "table",
+    "citrus",
+    "porcelain",
+    "blossom",
+    "hibiscus",
+    "floral",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Four hibiscus blooms among the white stars of citrus blossom, in a narrow blue vase. The stems and individual flowers remain separate.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 18
+  },
+  "parts": [
+    {
+      "id": "lb-stem-vase"
+    },
+    {
+      "id": "coast-florist-spray"
+    },
+    {
+      "id": "lb-red-hibiscus",
+      "translation": [
+        -0.051,
+        0.318,
+        0.031
+      ],
+      "rotation": [
+        0.327819568,
+        -0.421825312,
+        0.23607926,
+        0.811704577
+      ],
+      "scale": [
+        0.636,
+        0.636,
+        0.636
+      ]
+    },
+    {
+      "id": "lb-red-hibiscus",
+      "translation": [
+        0.054,
+        0.308,
+        0.034
+      ],
+      "rotation": [
+        0.425319456,
+        0.333601396,
+        -0.159341663,
+        0.826089404
+      ],
+      "scale": [
+        0.693,
+        0.693,
+        0.693
+      ]
+    },
+    {
+      "id": "lb-red-hibiscus",
+      "translation": [
+        0.01,
+        0.357,
+        -0.012
+      ],
+      "rotation": [
+        0.237409127,
+        0.052613062,
+        -0.116095024,
+        0.963011276
+      ],
+      "scale": [
+        0.673,
+        0.673,
+        0.673
+      ]
+    },
+    {
+      "id": "lb-red-hibiscus",
+      "state": "distant",
+      "translation": [
+        -0.028,
+        0.309,
+        -0.055
+      ],
+      "rotation": [
+        -0.140453129,
+        0.849909125,
+        -0.498457667,
+        -0.097300316
+      ],
+      "scale": [
+        0.674,
+        0.674,
+        0.674
+      ]
+    }
+  ]
+}

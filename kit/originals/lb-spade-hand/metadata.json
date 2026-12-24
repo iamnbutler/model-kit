@@ -1,0 +1,57 @@
+{
+  "id": "lb-spade-hand",
+  "name": "Spade hour hand",
+  "category": "Objects",
+  "tags": [
+    "clock",
+    "face",
+    "time",
+    "iron",
+    "pendulum",
+    "dial",
+    "horology",
+    "metal",
+    "brass",
+    "hanger",
+    "hand",
+    "hour",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/clockwork.py#hour",
+  "description": "A blued steel hour hand with a hole for the spindle. Set it 108 mm from the wall on the octagonal drop dial. Zero points up.",
+  "preview": {
+    "azimuth": -21,
+    "elevation": 8
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Viewed from +Z, turn 30 degrees clockwise for each hour and half a degree for each minute.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A blued steel hour hand with a hole for the spindle. Set it 108 mm from the wall on the octagonal drop dial. Zero points up.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Bore and outline, without the brass shoulder."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A broader shaft to stay visible in a small dial."
+    }
+  ]
+}

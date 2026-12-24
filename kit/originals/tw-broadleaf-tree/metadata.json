@@ -1,0 +1,30 @@
+{
+  "id": "tw-broadleaf-tree",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Broadleaf tree",
+  "category": "Garden",
+  "tags": [
+    "broadleaf",
+    "tree",
+    "shade",
+    "park",
+    "leaves",
+    "foliage",
+    "nature",
+    "stylized",
+    "market"
+  ],
+  "description": "Broadleaf tree with a bottom-centre pivot. 802.5 × 771.7 × 753.6 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

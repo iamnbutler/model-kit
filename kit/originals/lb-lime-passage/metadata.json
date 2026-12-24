@@ -1,0 +1,54 @@
+{
+  "id": "lb-lime-passage",
+  "name": "Lime wall with passage",
+  "category": "Architecture",
+  "tags": [
+    "inside",
+    "partition",
+    "lime",
+    "plaster",
+    "opening",
+    "doorway",
+    "cottage",
+    "passage",
+    "wall",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/landingdoor.py#wall",
+  "description": "A plaster partition with a 1,088 × 2,226 mm opening. A 2.928 m square bay, 244 mm deep. Origin at floor level, centred on the +Z face.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 9
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A plaster partition with a 1,088 × 2,226 mm opening. A 2.928 m square bay, 244 mm deep. Origin at floor level, centred on the +Z face.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Natural edge without fine plaster relief."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A plain opening."
+    }
+  ]
+}

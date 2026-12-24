@@ -1,0 +1,69 @@
+{
+  "id": "lb-display-hatch",
+  "name": "Oak delivery hatch",
+  "category": "Architecture",
+  "tags": [
+    "shop",
+    "display",
+    "serving",
+    "counter",
+    "hatch",
+    "opening",
+    "street",
+    "oak",
+    "mullion",
+    "transom",
+    "sidelight",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/displayhatch.py#post",
+  "description": "An open counter under three little lights. A brass strip along the sill takes the knocks from parcels. Switch to the beaded frame for removable glazing.",
+  "preview": {
+    "azimuth": 146,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Bottom centre of sill. Fits an 836 by 1530 mm opening. The lower field accepts a separate plate or can be left open. Street is +Z.",
+  "defaultState": "counter",
+  "states": [
+    {
+      "id": "counter",
+      "name": "Open counter",
+      "description": "An open counter under three little lights. A brass strip along the sill takes the knocks from parcels. Switch to the beaded frame for removable glazing.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "beaded",
+      "name": "Display frame",
+      "description": "Inside bead held with six brass screws. Insert the plate 66 mm up from the origin.",
+      "lods": [
+        "beaded-room"
+      ]
+    },
+    {
+      "id": "beaded-room",
+      "name": "Display frame in a room",
+      "description": "Plain rebates and lighter joinery."
+    },
+    {
+      "id": "room",
+      "name": "Counter in a room",
+      "description": "A lighter open counter."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Top light and outside members only."
+    }
+  ]
+}

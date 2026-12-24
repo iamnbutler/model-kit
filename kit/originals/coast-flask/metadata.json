@@ -1,0 +1,45 @@
+{
+  "id": "coast-flask",
+  "kind": "model",
+  "name": "Green glass wine bottle",
+  "category": "Kitchen",
+  "tags": [
+    "wine",
+    "flask",
+    "bottle",
+    "glass",
+    "dinner",
+    "unbranded",
+    "green",
+    "label",
+    "cork",
+    "table",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Curved paper label with a small sunburst, deep punt and foil collar. Open, with the first glasses poured.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 12
+  },
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Curved paper label with a small sunburst, deep punt and foil collar. Open, with the first glasses poured."
+    },
+    {
+      "id": "sealed",
+      "name": "Unopened",
+      "description": "Full, with a cork and the foil still intact."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "lb-at-wheel",
+  "name": "At the throwing wheel",
+  "category": "Equipment",
+  "tags": [
+    "clay",
+    "pottery",
+    "workstation",
+    "studio",
+    "wheel",
+    "turning",
+    "stool",
+    "animation",
+    "bowl",
+    "tools",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/throwing.py#at-wheel",
+  "description": "A wet bowl turning on the head, a sponge and tools on the two ledges. The saddle leaves room for the full pedal stroke.",
+  "preview": {
+    "azimuth": -50,
+    "elevation": 26
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-treadle-wheel",
+      "state": "throwing"
+    },
+    {
+      "id": "lb-saddle-seat",
+      "translation": [
+        0.064,
+        0.0,
+        0.816
+      ],
+      "rotation": [
+        0.0,
+        -0.06975647,
+        0.0,
+        0.99756405
+      ]
+    },
+    {
+      "id": "lb-slip-bowl",
+      "translation": [
+        0.332,
+        0.655,
+        -0.134
+      ],
+      "rotation": [
+        0.0,
+        0.21643961,
+        0.0,
+        0.97629601
+      ]
+    },
+    {
+      "id": "lb-honeycomb-sponge",
+      "translation": [
+        0.341,
+        0.655,
+        0.048
+      ],
+      "rotation": [
+        0.0,
+        0.2419219,
+        0.0,
+        0.97029573
+      ]
+    },
+    {
+      "id": "lb-turning-loop",
+      "translation": [
+        0.339,
+        0.655,
+        0.185
+      ],
+      "rotation": [
+        0.0,
+        0.52991926,
+        0.0,
+        0.8480481
+      ]
+    },
+    {
+      "id": "lb-boxwood-rib",
+      "translation": [
+        -0.335,
+        0.655,
+        0.077
+      ],
+      "rotation": [
+        0.0,
+        0.18223553,
+        0.0,
+        0.98325491
+      ]
+    },
+    {
+      "id": "lb-liner-brush",
+      "translation": [
+        -0.28,
+        0.655,
+        -0.115
+      ],
+      "rotation": [
+        0.0,
+        0.66262005,
+        0.0,
+        0.74895572
+      ]
+    },
+    {
+      "id": "lb-wash-brush",
+      "translation": [
+        -0.363,
+        0.655,
+        -0.116
+      ],
+      "rotation": [
+        0.0,
+        0.69465837,
+        0.0,
+        0.7193398
+      ]
+    }
+  ]
+}

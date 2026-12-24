@@ -1,0 +1,57 @@
+{
+  "id": "lb-inkstand",
+  "name": "Double inkstand",
+  "category": "Stationery",
+  "tags": [
+    "polished",
+    "walnut",
+    "desk",
+    "letter",
+    "writing",
+    "stationery",
+    "pen",
+    "ink",
+    "brass",
+    "tidy",
+    "recess",
+    "tray",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/inkledge.py#build",
+  "description": "The two square wells are 82 mm either side of centre, 19 mm to the back. Stand each bottle on Y 11 mm. Set a pen in the groove at Y 17.6 mm, Z 48.3 mm. Origin at the bottom centre.",
+  "preview": {
+    "azimuth": 26.0,
+    "elevation": 36.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A double brass lip and a shallow pen tray cut below the surface of a walnut block.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "The two square wells are 82 mm either side of centre, 19 mm to the back. Stand each bottle on Y 11 mm. Set a pen in the groove at Y 17.6 mm, Z 48.3 mm. Origin at the bottom centre.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A smaller chart and simpler setting."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Vertex colour for the other side of the room."
+    }
+  ]
+}

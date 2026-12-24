@@ -1,0 +1,79 @@
+{
+  "id": "lb-sulphur",
+  "name": "Yellow butterfly",
+  "category": "Nature",
+  "tags": [
+    "butterfly",
+    "insect",
+    "yellow",
+    "wing",
+    "flutter",
+    "wildlife",
+    "animal",
+    "garden",
+    "moth",
+    "perched",
+    "flight",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sulphur.py#insect",
+  "description": "Four yellow wings, two amber spots and a dark leading edge. Head points up Y. Place the origin at the resting surface, with the insect on its positive Z side.",
+  "preview": {
+    "azimuth": -32,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original scales and venation. Separate upper and lower colours at close range. Both wing pairs turn about their own local Y axes.",
+  "defaultState": "spread",
+  "states": [
+    {
+      "id": "spread",
+      "name": "Basking",
+      "description": "Four yellow wings, two amber spots and a dark leading edge. Head points up Y. Place the origin at the resting surface, with the insect on its positive Z side.",
+      "lods": [
+        "garden",
+        "distant"
+      ]
+    },
+    {
+      "id": "closed",
+      "name": "Wings together",
+      "description": "Showing the two small ivory spots underneath each hindwing."
+    },
+    {
+      "id": "resting",
+      "name": "Resting",
+      "description": "Raise and lower the wings once without lifting the feet."
+    },
+    {
+      "id": "flight",
+      "name": "Flight",
+      "description": "Six uneven wingbeats. Steer the whole object along a path for flight.",
+      "lods": [
+        "drift"
+      ]
+    },
+    {
+      "id": "garden",
+      "name": "Garden",
+      "description": "For a second row of flowers. Flat gold reverses and a simplified body."
+    },
+    {
+      "id": "drift",
+      "name": "In flight at a distance",
+      "description": "The flight loop with each wing reduced to its outline."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A golden fleck, small enough to scatter in a flower border."
+    }
+  ]
+}

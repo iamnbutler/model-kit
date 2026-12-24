@@ -1,0 +1,71 @@
+{
+  "id": "lb-saggar-stack",
+  "name": "Covered saggars",
+  "category": "Containers",
+  "tags": [
+    "kiln",
+    "ceramics",
+    "workshop",
+    "saggars",
+    "boxes",
+    "lids",
+    "stack",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/shelveshot.py#saggar-stack",
+  "description": "Three round saggars in a column, with a loose cover.",
+  "preview": {
+    "azimuth": -33,
+    "elevation": 29
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-saggar"
+    },
+    {
+      "id": "lb-saggar",
+      "translation": [
+        0.0,
+        0.152,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.31730466,
+        0.0,
+        0.94832366
+      ]
+    },
+    {
+      "id": "lb-saggar",
+      "translation": [
+        0.0,
+        0.304,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.60181502,
+        0.0,
+        0.79863551
+      ]
+    },
+    {
+      "id": "lb-saggar-cover",
+      "translation": [
+        0.0,
+        0.456,
+        0.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "coast-headland-scrub",
+  "kind": "model",
+  "name": "Headland scrub",
+  "category": "Nature",
+  "tags": [
+    "shrub",
+    "spurge",
+    "brush",
+    "coastal",
+    "foliage",
+    "bush",
+    "gold",
+    "flower",
+    "low",
+    "groundcover",
+    "maquis",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Evergreen ground cover with fine sprays and low spreading branches for a bank or cliff edge.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 16
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Evergreen ground cover with fine sprays and low spreading branches for a bank or cliff edge.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "flower",
+      "name": "In flower",
+      "description": "Heads of yellow flowers along the top of the bush."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

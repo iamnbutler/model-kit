@@ -1,0 +1,32 @@
+{
+  "id": "pocket-book",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Pocket book",
+  "category": "Stationery",
+  "description": "A small clothbound volume for a narrow shelf.",
+  "tags": [
+    "pocket",
+    "book",
+    "paper",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers, Lantern 01 by Rajil Jose Macatangay.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 18
+  },
+  "references": [
+    "https://polyhaven.com/a/rough_linen",
+    "https://polyhaven.com/a/Lantern_01"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "lb-stem-vase",
+  "name": "Blue stem vase",
+  "category": "Containers",
+  "tags": [
+    "bud",
+    "vase",
+    "tulip",
+    "pottery",
+    "wheel",
+    "narrow",
+    "cobalt",
+    "flowers",
+    "blue",
+    "bottle",
+    "glaze",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/slip.py#<lambda>",
+  "description": "A rounded bottle pulled to a slender stem. The opening takes a single flower.",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 18
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

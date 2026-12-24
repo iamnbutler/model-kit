@@ -1,0 +1,30 @@
+{
+  "id": "tw-pine-kitchen-table",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pine kitchen table",
+  "category": "Furniture",
+  "tags": [
+    "pine",
+    "kitchen",
+    "table",
+    "cottage",
+    "stylized",
+    "wood",
+    "turned",
+    "dining",
+    "farmhouse"
+  ],
+  "description": "Pine kitchen table with a bottom-centre pivot. 157.6 × 78.5 × 91 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

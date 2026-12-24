@@ -1,0 +1,28 @@
+{
+  "id": "vale-trailing-silk",
+  "name": "Silk wrap over a rim",
+  "category": "Textiles",
+  "tags": [
+    "silk",
+    "ribbon",
+    "wrap",
+    "red",
+    "dressing",
+    "gown",
+    "satin",
+    "draped"
+  ],
+  "description": "Crimson satin, fine edging and a loose tie. Centre at the foot of a bandbox.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 23
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

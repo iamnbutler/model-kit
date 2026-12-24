@@ -1,0 +1,60 @@
+{
+  "id": "lb-rill-end",
+  "name": "End flag with two gulley traps",
+  "category": "Architecture",
+  "tags": [
+    "stairs",
+    "drain",
+    "gully",
+    "rain",
+    "gutter",
+    "trap",
+    "grate",
+    "stone",
+    "flag",
+    "street",
+    "lane",
+    "crossfall",
+    "limestone",
+    "end",
+    "cap",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/bellmouth.py#end",
+  "description": "Match the straight edge of the eight steps at grade. Projects 244 mm towards +Z. Turn by 180° at the foot of the run. The inner 1.596 m remains flat.",
+  "preview": {
+    "azimuth": 149.0,
+    "elevation": 33.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The same pair of slots closes the two ends of a stepped street. No second stone is needed at a joint between flights.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Match the straight edge of the eight steps at grade. Projects 244 mm towards +Z. Turn by 180° at the foot of the run. The inner 1.596 m remains flat.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Simpler grating, same seat and width."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A single taper where each rill meets the street."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "lb-rubbed-ledge",
+  "name": "Rubbed oak shelf",
+  "category": "Furniture",
+  "tags": [
+    "slab",
+    "display",
+    "stepped",
+    "shelf",
+    "board",
+    "plank",
+    "wood",
+    "oak",
+    "counter",
+    "wall",
+    "shop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/closework.py#ledge",
+  "description": "A heavy plank with uneven chamfers, rubbed grain and a flat top. Centre back on the underside. Extends 349 mm towards +Z. Set objects at 32 mm.",
+  "preview": {
+    "azimuth": -32,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Colour, roughness, occlusion and normal share a 280 mm repeating grain. A single draw.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "A heavy plank with uneven chamfers, rubbed grain and a flat top. Centre back on the underside. Extends 349 mm towards +Z. Set objects at 32 mm.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Six planes across the section and a small colour sheet."
+    }
+  ]
+}

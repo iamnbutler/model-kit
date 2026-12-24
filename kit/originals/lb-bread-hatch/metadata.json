@@ -1,0 +1,70 @@
+{
+  "id": "lb-bread-hatch",
+  "name": "Serving window with lifting shutter",
+  "category": "Architecture",
+  "tags": [
+    "hatch",
+    "back",
+    "lane",
+    "alley",
+    "bakery",
+    "counter",
+    "shutter",
+    "serving",
+    "window",
+    "cafe",
+    "bread",
+    "food",
+    "door",
+    "side",
+    "service",
+    "animated",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/hatch.py#booth",
+  "description": "Fits a 2 m bay. The locking flap becomes a canopy. Counter height 893 mm above the shop floor, projecting 437 mm into the lane.",
+  "preview": {
+    "azimuth": -30,
+    "elevation": 9
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "trading",
+  "states": [
+    {
+      "id": "trading",
+      "name": "Open for trade",
+      "description": "Fits a 2 m bay. The locking flap becomes a canopy. Counter height 893 mm above the shop floor, projecting 437 mm into the lane.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "clear",
+      "name": "Clear passage",
+      "description": "Street and room meet at the counter. No painted stock."
+    },
+    {
+      "id": "shut",
+      "name": "Shut",
+      "description": "Counter empty and shutter down."
+    },
+    {
+      "id": "raise",
+      "name": "Raise and lower",
+      "description": "Open the shutter over a lit serving window in eight seconds."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The tilted canopy over a painted recess."
+    }
+  ]
+}

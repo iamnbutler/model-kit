@@ -1,0 +1,47 @@
+{
+  "id": "lb-potter-sign",
+  "name": "Potter’s hanging sign",
+  "category": "Signs & decor",
+  "tags": [
+    "potter",
+    "jug",
+    "iron",
+    "sign",
+    "shop",
+    "front",
+    "projection",
+    "bracket",
+    "street",
+    "hanging",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/trades.py#potter-sign",
+  "description": "Fix the backplate to a wall. The terracotta jug swings separately from the ironwork.",
+  "preview": {
+    "azimuth": -67,
+    "elevation": 8
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-curling-iron"
+    },
+    {
+      "id": "lb-jug-emblem",
+      "state": "breeze",
+      "translation": [
+        0.0,
+        -0.026,
+        1.133
+      ]
+    }
+  ]
+}

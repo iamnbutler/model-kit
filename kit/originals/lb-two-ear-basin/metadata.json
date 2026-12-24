@@ -1,0 +1,63 @@
+{
+  "id": "lb-two-ear-basin",
+  "name": "Two-eared mixing basin",
+  "category": "Containers",
+  "tags": [
+    "pottery",
+    "ceramic",
+    "mixing",
+    "glaze",
+    "pan",
+    "basin",
+    "terracotta",
+    "kitchen",
+    "open",
+    "footed",
+    "handles",
+    "loops",
+    "large",
+    "red",
+    "clay",
+    "iron",
+    "slip",
+    "pot",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/earpan.py#pan",
+  "description": "Two folded handles, a rolled rim and a tall dark foot. A 346 mm opening and 267 mm overall height. Centre at the bottom of the foot.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Single opaque surface with two real through-holes. A narrow incised band marks the shoulder.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "Two folded handles, a rolled rim and a tall dark foot. A 346 mm opening and 267 mm overall height. Centre at the bottom of the foot.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simpler pulls and a shorter profile."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Broad planes with the same paired openings, height and footprint."
+    }
+  ]
+}

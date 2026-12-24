@@ -1,0 +1,43 @@
+{
+  "id": "tw-water-lily",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Water lily",
+  "category": "Nature",
+  "tags": [
+    "water",
+    "lily",
+    "pond",
+    "pad",
+    "blossom",
+    "aquatic",
+    "flower",
+    "leaf",
+    "stylized"
+  ],
+  "description": "A pink flower on a notched green leaf.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 41
+  },
+  "license": "CC0-1.0",
+  "defaultState": "bloom",
+  "states": [
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "description": "A pink water lily with a single pad."
+    },
+    {
+      "id": "pad",
+      "name": "Leaf only",
+      "description": "A notched leaf without the flower."
+    }
+  ]
+}

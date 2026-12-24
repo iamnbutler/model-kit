@@ -1,0 +1,33 @@
+{
+  "id": "lb-thrown-cylinder",
+  "name": "Freshly thrown pot",
+  "category": "Materials",
+  "tags": [
+    "clay",
+    "cylinder",
+    "wet",
+    "wheel",
+    "unfired",
+    "jar",
+    "ceramic",
+    "throwing",
+    "pottery",
+    "craft",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/slip.py#blank",
+  "description": "Soft clay with a thick foot, still waiting for the final cut from the wheel.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 31
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

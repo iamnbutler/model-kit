@@ -1,0 +1,324 @@
+{
+  "id": "lb-gable-loft",
+  "name": "Jettied floor and attic rooms",
+  "category": "Architecture",
+  "tags": [
+    "roof",
+    "gable",
+    "loft",
+    "floor",
+    "timber",
+    "framed",
+    "plastered",
+    "chimney",
+    "radiant",
+    "windows",
+    "long",
+    "narrow",
+    "plot",
+    "building",
+    "street",
+    "upper",
+    "architectural",
+    "low-poly",
+    "gables",
+    "plaster",
+    "lod",
+    "distance"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/garret.py#gable-loft",
+  "description": "A whole upper storey for a narrow plot. Set the pivot on the street wall plate, 3.24 m up. Eight independently lit casements and room for a neighbour on the right.",
+  "preview": {
+    "azimuth": -23,
+    "elevation": 14
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-jettied-floor"
+    },
+    {
+      "id": "lb-oak-verge",
+      "translation": [
+        0.0,
+        3.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-loft-stack",
+      "translation": [
+        0.958,
+        5.8342791,
+        -6.723
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "translation": [
+        -0.706,
+        0.76,
+        0.282
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "translation": [
+        0.706,
+        0.76,
+        0.282
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "translation": [
+        0.0,
+        3.944,
+        0.282
+      ],
+      "scale": [
+        0.846,
+        0.846,
+        0.846
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "state": "day",
+      "translation": [
+        -0.706,
+        0.76,
+        -8.476
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "translation": [
+        0.706,
+        0.76,
+        -8.476
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "state": "day",
+      "translation": [
+        0.0,
+        3.944,
+        -8.476
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.846,
+        0.846,
+        0.846
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "state": "day",
+      "translation": [
+        -3.151,
+        0.76,
+        -7.361
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-diamond-light",
+      "translation": [
+        -3.151,
+        0.76,
+        -0.833
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A whole upper storey for a narrow plot. Set the pivot on the street wall plate, 3.24 m up. Eight independently lit casements and room for a neighbour on the right.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "For the far side of a square. The floor, roof, chimney and eight windows share the full detail placements.",
+      "parts": [
+        {
+          "id": "lb-jettied-floor",
+          "state": "distant"
+        },
+        {
+          "id": "lb-oak-verge",
+          "state": "distant",
+          "translation": [
+            0.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-loft-stack",
+          "state": "distant",
+          "translation": [
+            0.958,
+            5.8342791,
+            -6.723
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant",
+          "translation": [
+            -0.706,
+            0.76,
+            0.282
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant",
+          "translation": [
+            0.706,
+            0.76,
+            0.282
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant",
+          "translation": [
+            0.0,
+            3.944,
+            0.282
+          ],
+          "scale": [
+            0.846,
+            0.846,
+            0.846
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant-day",
+          "translation": [
+            -0.706,
+            0.76,
+            -8.476
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant",
+          "translation": [
+            0.706,
+            0.76,
+            -8.476
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant-day",
+          "translation": [
+            0.0,
+            3.944,
+            -8.476
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.846,
+            0.846,
+            0.846
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant-day",
+          "translation": [
+            -3.216,
+            0.76,
+            -7.361
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-diamond-light",
+          "state": "distant",
+          "translation": [
+            -3.216,
+            0.76,
+            -0.833
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        }
+      ]
+    }
+  ]
+}

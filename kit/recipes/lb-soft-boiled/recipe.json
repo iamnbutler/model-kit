@@ -1,0 +1,46 @@
+{
+  "id": "lb-soft-boiled",
+  "name": "Soft-boiled egg",
+  "category": "Food",
+  "tags": [
+    "boiled",
+    "soft",
+    "breakfast",
+    "egg",
+    "cup",
+    "yolk",
+    "porcelain",
+    "kitchen",
+    "hotel",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/loaf.py#soft-boiled",
+  "description": "Brown shell in a blue and white eggcup. The wider part of the egg catches the inner edge of the cup.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 31
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-sprig-eggcup"
+    },
+    {
+      "id": "lb-brown-egg",
+      "state": "opened",
+      "translation": [
+        0.0,
+        0.042,
+        0.0
+      ]
+    }
+  ]
+}

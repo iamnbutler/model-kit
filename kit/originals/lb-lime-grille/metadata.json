@@ -1,0 +1,61 @@
+{
+  "id": "lb-lime-grille",
+  "name": "Linden grate",
+  "category": "Architecture",
+  "tags": [
+    "tree",
+    "grille",
+    "grate",
+    "casting",
+    "iron",
+    "bronze",
+    "root",
+    "guard",
+    "pit",
+    "footway",
+    "sidewalk",
+    "raised",
+    "curb",
+    "well",
+    "street",
+    "rain",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/ironleaves.py#grille",
+  "description": "A ground-mounted, open-backed iron casting with a 308 mm open centre for a small trunk. Align the pivot with a street tree at pavement level. The outer square is 510 mm across.",
+  "preview": {
+    "azimuth": 29.0,
+    "elevation": 49.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Twenty pierced rain slots and four small square dogs in a single opaque draw. Exterior pivot on the paving at the centre of the opening.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Cast iron",
+      "description": "A ground-mounted, open-backed iron casting with a 308 mm open centre for a small trunk. Align the pivot with a street tree at pavement level. The outer square is 510 mm across.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Across the walk",
+      "description": "Eight wider slots on a simpler frame."
+    },
+    {
+      "id": "distant",
+      "name": "Down the street",
+      "description": "A single dark rim with an open centre."
+    }
+  ]
+}

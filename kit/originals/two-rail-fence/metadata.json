@@ -1,0 +1,31 @@
+{
+  "id": "two-rail-fence",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Two rail fence",
+  "category": "Architecture",
+  "tags": [
+    "two",
+    "rail",
+    "fence",
+    "wooden",
+    "post",
+    "garden",
+    "modular",
+    "low-poly",
+    "stylized"
+  ],
+  "description": "Two rail fence with a bottom-centre pivot. 97.8 × 64.6 × 14.8 cm (width, height, depth).",
+  "source": "Isometric world studies",
+  "credit": "Original miniature studies, astra-6-3",
+  "provenance": "Procedural geometry and colours. Static pose, with scene animation and light effects removed.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Isometric world studies",
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "6.3 Astra"
+}

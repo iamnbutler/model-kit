@@ -1,0 +1,48 @@
+{
+  "id": "coast-spandrel",
+  "kind": "model",
+  "name": "Scrollwork corner bracket",
+  "category": "Architecture",
+  "tags": [
+    "iron",
+    "scroll",
+    "cast",
+    "spandrel",
+    "filigree",
+    "arcade",
+    "platform",
+    "bracket",
+    "canopy",
+    "truss",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Openwork bracket with two curls, a wheel and a brass edge. Hang from the top joint and run the long edge along +X.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 13
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Openwork bracket with two curls, a wheel and a brass edge. Hang from the top joint and run the long edge along +X.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

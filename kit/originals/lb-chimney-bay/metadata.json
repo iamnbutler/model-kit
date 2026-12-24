@@ -1,0 +1,61 @@
+{
+  "id": "lb-chimney-bay",
+  "name": "Pantile bay with stack opening",
+  "category": "Architecture",
+  "tags": [
+    "workshop",
+    "roof",
+    "pottery",
+    "clay",
+    "fired",
+    "terracotta",
+    "red",
+    "gable",
+    "tile",
+    "pantile",
+    "slate",
+    "pitched",
+    "gutter",
+    "eave",
+    "building",
+    "modular",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pantiles.py#L156",
+  "description": "A cut-out on the negative Z pitch. Fit the stack at X 0, Y 0.7795, Z −0.950.",
+  "preview": {
+    "azimuth": 154,
+    "elevation": 27
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A repeatable double pitch, with worn clay, lichen, water tracks, lead gutters and shaped eaves.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A cut-out on the negative Z pitch. Fit the stack at X 0, Y 0.7795, Z −0.950.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Fewer rolls and a lighter surface."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A flat pitch, simplified gutter and matching ends."
+    }
+  ]
+}

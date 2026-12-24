@@ -1,0 +1,35 @@
+{
+  "id": "lb-tin-loaf",
+  "name": "Half a tin loaf",
+  "category": "Food",
+  "tags": [
+    "bread",
+    "bake",
+    "loaf",
+    "tin",
+    "white",
+    "slice",
+    "flour",
+    "kitchen",
+    "sandwich",
+    "cafe",
+    "bakery",
+    "shop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/loaf.py#halfloaf",
+  "description": "A round heel, high shoulders and an open cut face. The shape and painted crumb match the loose slices.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 20
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

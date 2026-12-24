@@ -1,0 +1,33 @@
+{
+  "id": "lb-churn-stopper",
+  "name": "Milk churn lid",
+  "category": "Hardware",
+  "tags": [
+    "cap",
+    "dairy",
+    "milk",
+    "can",
+    "press",
+    "metal",
+    "galvanised",
+    "lid",
+    "stopper",
+    "churn",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dairy.py#stopper",
+  "description": "A loose can stopper with a folded lifting bar. Insert at Y 0.557 m in the open milk churn.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

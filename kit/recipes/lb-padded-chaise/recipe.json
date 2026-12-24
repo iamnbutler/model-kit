@@ -1,0 +1,87 @@
+{
+  "id": "lb-padded-chaise",
+  "name": "Daybed in ticking",
+  "category": "Furniture",
+  "tags": [
+    "chaise",
+    "longue",
+    "lounger",
+    "daybed",
+    "wicker",
+    "recliner",
+    "bent",
+    "wood",
+    "veranda",
+    "cushion",
+    "striped",
+    "cotton",
+    "bedroom",
+    "seat",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/settlebed.py#padded-chaise",
+  "description": "A fitted cushion seated on the six-legged cane frame. Both pieces share the same floor pivot.",
+  "preview": {
+    "azimuth": 38,
+    "elevation": 22
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-caned-chaise"
+    },
+    {
+      "id": "lb-ticking-pad"
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A fitted cushion seated on the six-legged cane frame. Both pieces share the same floor pivot.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A lighter frame and seat with the open work and curled arms.",
+      "parts": [
+        {
+          "id": "lb-caned-chaise",
+          "state": "room"
+        },
+        {
+          "id": "lb-ticking-pad",
+          "state": "room"
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Turned feet and the back rails baked at small scale, padded with a plain cushion.",
+      "parts": [
+        {
+          "id": "lb-caned-chaise",
+          "state": "distant"
+        },
+        {
+          "id": "lb-ticking-pad",
+          "state": "distant"
+        }
+      ]
+    }
+  ]
+}

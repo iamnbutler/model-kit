@@ -1,0 +1,53 @@
+{
+  "id": "coast-tassel-lamp",
+  "kind": "model",
+  "name": "Amber drop sconce",
+  "category": "Lighting",
+  "tags": [
+    "amber",
+    "light",
+    "lamp",
+    "rail",
+    "wall",
+    "glass",
+    "sconce",
+    "fringe",
+    "brass",
+    "tulip",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Eighteen flutes and drops of amber glass over a curved bracket. Mount the round plate flush at Z zero.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 41,
+    "elevation": 9
+  },
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "Eighteen flutes and drops of amber glass over a curved bracket. Mount the round plate flush at Z zero.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "out",
+      "name": "Extinguished",
+      "description": "The same amber shade in daylight."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Twelve drops and a simplified globe."
+    }
+  ]
+}

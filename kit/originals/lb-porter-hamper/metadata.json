@@ -1,0 +1,57 @@
+{
+  "id": "lb-porter-hamper",
+  "name": "Willow carrier hamper",
+  "category": "Transport",
+  "tags": [
+    "cycle",
+    "delivery",
+    "basket",
+    "market",
+    "flowers",
+    "willow",
+    "porter",
+    "hamper",
+    "newspapers",
+    "carrying",
+    "cargo",
+    "tradesman",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pannier.py#basket",
+  "description": "A rectangular willow hamper with reinforced corners. The 454 × 318 mm base fits a porter rack. Interior bed 14 mm above the bottom. Opening 481 × 333 mm.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 31
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A rectangular willow hamper with reinforced corners. The 454 × 318 mm base fits a porter rack. Interior bed 14 mm above the bottom. Opening 481 × 333 mm.",
+      "lods": [
+        "street",
+        "distant"
+      ]
+    },
+    {
+      "id": "street",
+      "name": "Street",
+      "description": "Baked willow with a lighter wrapped rim."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Colour only."
+    }
+  ]
+}

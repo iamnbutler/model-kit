@@ -1,0 +1,49 @@
+{
+  "id": "coast-date-palm",
+  "kind": "model",
+  "name": "Leaning date palm",
+  "category": "Nature",
+  "tags": [
+    "tree",
+    "foliage",
+    "tropical",
+    "mediterranean",
+    "palm",
+    "seafront",
+    "date",
+    "frond",
+    "coast",
+    "terrace",
+    "garden",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A ringed trunk under a crown of arching fronds. Place at paving level. Rotate and scale it to break up an avenue.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 4
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A ringed trunk under a crown of arching fronds. Place at paving level. Rotate and scale it to break up an avenue.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

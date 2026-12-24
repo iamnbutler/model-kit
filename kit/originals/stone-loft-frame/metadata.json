@@ -1,0 +1,44 @@
+{
+  "id": "stone-loft-frame",
+  "kind": "model",
+  "category": "Buildings",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New oak frame, pegged joints, braced door, mullions, working clearances, bearing seats, loading edge and floor planking. The rear and one side stay open. Detailed cutaway shell. The free-standing piers extend into the bank. The upper end and the wheel bearing are designed to take separate fittings.",
+  "name": "Timber mill with open gear floor",
+  "description": "A limewashed gable end, a green ledged door, a lit upper casement and a ladder beside the open machinery floor. A boarded stone floor sits above the spindle bearing.",
+  "preview": {
+    "azimuth": -33,
+    "elevation": 20
+  },
+  "tags": [
+    "watermill",
+    "timber",
+    "frame",
+    "ladder",
+    "wall",
+    "door",
+    "weatherboard",
+    "loft",
+    "floor",
+    "mill",
+    "cutaway",
+    "oak",
+    "window",
+    "bearing",
+    "gear"
+  ],
+  "placement": {
+    "Datum": "Shared with mill-race-bank",
+    "Loft floor": "Y = 3.650 m",
+    "Wheel axis": "X = 0.930 m, Y = 1.470 m along Z",
+    "Roof": "Place mill-gable at (−0.460, 1.811, −2.180) m",
+    "Spindle": "X = −0.51206 m, Z = −1.460 m"
+  }
+}

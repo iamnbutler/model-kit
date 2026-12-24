@@ -1,0 +1,41 @@
+{
+  "id": "vale-watch-book",
+  "name": "Blue observing book",
+  "category": "Stationery",
+  "tags": [
+    "book",
+    "logbook",
+    "journal",
+    "sky",
+    "stars",
+    "notebook",
+    "blue",
+    "paper"
+  ],
+  "description": "Ruled observation columns and pencil marks. The spine runs down the centre.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 41
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Ruled observation columns and pencil marks. The spine runs down the centre."
+    },
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Blind blue board with gilt borders and a star stamp."
+    }
+  ]
+}

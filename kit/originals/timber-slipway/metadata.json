@@ -1,0 +1,32 @@
+{
+  "id": "timber-slipway",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Timber slipway",
+  "category": "Waterfront",
+  "description": "Two parallel timber runners on seven transverse sleepers. Length 6.8 m along X, 1.4 m between rail centres.",
+  "credit": "Dawnmere workshop",
+  "createdFor": "Dawnmere on Godot",
+  "summary": "Original Dawnmere geometry with new plain finishes.",
+  "tags": [
+    "timber",
+    "slipway",
+    "boat",
+    "launch",
+    "rails",
+    "shore",
+    "wooden",
+    "sleepers",
+    "dock",
+    "slip",
+    "ramp"
+  ],
+  "source": "Dawnmere on Godot",
+  "provenance": "Adapted the original geometry from the Godot project. New solid PBR colours replace the runtime drawing atlas and palette ramps. No external assets retained.",
+  "preview": {
+    "azimuth": 39,
+    "elevation": 34
+  },
+  "license": "CC0-1.0"
+}

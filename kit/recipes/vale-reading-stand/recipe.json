@@ -1,0 +1,60 @@
+{
+  "id": "vale-reading-stand",
+  "name": "Lectern with marked copy",
+  "category": "Furniture",
+  "tags": [
+    "reading",
+    "lectern",
+    "stand",
+    "water",
+    "glass",
+    "page",
+    "oak",
+    "hall"
+  ],
+  "description": "A marked sheet in the reading position and a tumbler of water on the side rest.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": -153,
+    "elevation": 31
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "vale-reading-desk"
+    },
+    {
+      "id": "vale-reading-copy",
+      "translation": [
+        -0.032,
+        1.106,
+        -0.108
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-reed-glass",
+      "translation": [
+        0.334,
+        1.161,
+        0.042
+      ],
+      "scale": [
+        1.24,
+        1.24,
+        1.24
+      ]
+    }
+  ]
+}

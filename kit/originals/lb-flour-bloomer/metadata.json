@@ -1,0 +1,52 @@
+{
+  "id": "lb-flour-bloomer",
+  "name": "Flour-dusted bloomer",
+  "category": "Food",
+  "tags": [
+    "bread",
+    "bakery",
+    "roll",
+    "loaf",
+    "wheat",
+    "fresh",
+    "flour",
+    "scored",
+    "sourdough",
+    "crust",
+    "bloomer",
+    "oven",
+    "cut",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/bloomer.py#bloomer",
+  "description": "Four open slashes across a 38 cm hand-shaped loaf. Rest on the heel, long axis along X.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 28
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Crisp, lifted score lips and a powdery crust. More geometry over the top of the loaf than at the heel.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Four open slashes across a 38 cm hand-shaped loaf. Rest on the heel, long axis along X.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Keeps the four baked slashes on a simpler rounded hull."
+    }
+  ]
+}

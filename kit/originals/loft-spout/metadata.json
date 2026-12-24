@@ -1,0 +1,38 @@
+{
+  "id": "loft-spout",
+  "kind": "model",
+  "category": "Equipment",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New fixed chute between the millstone floor and a receiving bag. The chute is solid behind the mouth. No simulated grain or particles.",
+  "name": "Flour spout",
+  "description": "An inclined wooden flour chute with iron straps, bronze rivets and a square rim at the bag end.",
+  "preview": {
+    "azimuth": 47,
+    "elevation": -11
+  },
+  "tags": [
+    "watermill",
+    "mill",
+    "flour",
+    "chute",
+    "spout",
+    "sack",
+    "grain",
+    "iron",
+    "wood",
+    "timber",
+    "collar"
+  ],
+  "placement": {
+    "Origin": "Centre of the intake mounting",
+    "Outlet": "X = −0.574 m, Y = −2.308 m, Z = 0 m at the lower metal band",
+    "Fit": "Drop toward negative X"
+  }
+}

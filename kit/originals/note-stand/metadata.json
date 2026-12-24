@@ -1,0 +1,26 @@
+{
+  "id": "note-stand",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Tilting note stand",
+  "category": "Stationery",
+  "description": "A sloping wooden writing board with a ledge and brass pins.",
+  "tags": [
+    "tilting",
+    "note",
+    "stand",
+    "desk",
+    "wood",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 8,
+    "elevation": 55
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "lb-sample-shelves",
+  "name": "Narrow sample shelves",
+  "category": "Furniture",
+  "tags": [
+    "oak",
+    "wood",
+    "sample",
+    "shelf",
+    "cupboard",
+    "rack",
+    "shop",
+    "pottery",
+    "library",
+    "market",
+    "display",
+    "shelves",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/slimpress.py#showcase",
+  "description": "An open rack for the strip of wall beside a door. A cut apron ties the front feet together. The back centre at floor height is the pivot. Shelves at 166, 544, 927, 1314 and 1713 mm.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One material. The opening is 272 mm wide. Place jars on the centreline at Z 148 mm.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "An open rack for the strip of wall beside a door. A cut apron ties the front feet together. The back centre at floor height is the pivot. Shelves at 166, 544, 927, 1314 and 1713 mm.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Square edges and a simplified apron on the same feet."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Five bearing surfaces, two ends, a back and a rail in flat colours."
+    }
+  ]
+}

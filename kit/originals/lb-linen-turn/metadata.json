@@ -1,0 +1,56 @@
+{
+  "id": "lb-linen-turn",
+  "name": "Turned sheet",
+  "category": "Textiles",
+  "tags": [
+    "cloth",
+    "linen",
+    "sheet",
+    "fold",
+    "turn",
+    "bed",
+    "white",
+    "green",
+    "embroidery",
+    "stripe",
+    "top",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/turnback.py#fold",
+  "description": "A pressed fold of double bed linen with woven green lines. Drapes over a four star counterpane. Origin on the mattress top, at its centre.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 27
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A pressed fold of double bed linen with woven green lines. Drapes over a four star counterpane. Origin on the mattress top, at its centre.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter hem and grain."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Thin sheet in broad folds."
+    }
+  ]
+}

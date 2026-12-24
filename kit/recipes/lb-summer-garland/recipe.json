@@ -1,0 +1,255 @@
+{
+  "id": "lb-summer-garland",
+  "name": "Fruit on the cane",
+  "category": "Nature",
+  "tags": [
+    "grapes",
+    "fruit",
+    "vine",
+    "trained",
+    "climbing",
+    "window",
+    "shade",
+    "lintel",
+    "garden",
+    "leaf",
+    "leaves",
+    "trellis",
+    "summer",
+    "hanging",
+    "garland",
+    "sprig",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/greengrape.py#summer-garland",
+  "description": "A trained cane, two young sprays and two clusters of small green grapes. Place the lower left end of the trained cane at the lintel. Front is +Z.",
+  "preview": {
+    "azimuth": 7.0,
+    "elevation": 3.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-grape-arbour",
+      "state": "room"
+    },
+    {
+      "id": "lb-summer-whip",
+      "translation": [
+        0.143,
+        0.022,
+        0.034
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ],
+      "scale": [
+        0.882,
+        0.882,
+        0.882
+      ]
+    },
+    {
+      "id": "lb-green-bunches",
+      "translation": [
+        0.763,
+        0.034,
+        0.053
+      ],
+      "rotation": [
+        0.0,
+        -0.06975647,
+        0.0,
+        0.99756405
+      ],
+      "scale": [
+        1.027,
+        1.027,
+        1.027
+      ]
+    },
+    {
+      "id": "lb-summer-whip",
+      "translation": [
+        1.184,
+        0.031,
+        0.066
+      ],
+      "rotation": [
+        0.0,
+        0.14780941,
+        0.0,
+        0.98901586
+      ],
+      "scale": [
+        0.609,
+        0.609,
+        0.609
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A trained cane, two young sprays and two clusters of small green grapes. Place the lower left end of the trained cane at the lintel. Front is +Z.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A light garland for the shady storey or a garden wall across the street. Place the lower left end of the trained cane at the lintel. Front is +Z.",
+      "parts": [
+        {
+          "id": "lb-grape-arbour",
+          "state": "light"
+        },
+        {
+          "id": "lb-summer-whip",
+          "state": "light",
+          "translation": [
+            0.143,
+            0.022,
+            0.034
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            0.882,
+            0.882,
+            0.882
+          ]
+        },
+        {
+          "id": "lb-green-bunches",
+          "state": "light",
+          "translation": [
+            0.763,
+            0.034,
+            0.053
+          ],
+          "rotation": [
+            0.0,
+            -0.06975647,
+            0.0,
+            0.99756405
+          ],
+          "scale": [
+            1.027,
+            1.027,
+            1.027
+          ]
+        },
+        {
+          "id": "lb-summer-whip",
+          "state": "light",
+          "translation": [
+            1.184,
+            0.031,
+            0.066
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ],
+          "scale": [
+            0.609,
+            0.609,
+            0.609
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breeze-room",
+      "name": "Breeze, room",
+      "description": "A light breeze moves three separate hanging shoots. The cane keeps its silhouette. Place the lower left end of the trained cane at the lintel. Front is +Z.",
+      "parts": [
+        {
+          "id": "lb-grape-arbour",
+          "state": "room"
+        },
+        {
+          "id": "lb-summer-whip",
+          "state": "rustle",
+          "translation": [
+            0.143,
+            0.022,
+            0.034
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            0.882,
+            0.882,
+            0.882
+          ]
+        },
+        {
+          "id": "lb-green-bunches",
+          "state": "rustle",
+          "translation": [
+            0.763,
+            0.034,
+            0.053
+          ],
+          "rotation": [
+            0.0,
+            -0.06975647,
+            0.0,
+            0.99756405
+          ],
+          "scale": [
+            1.027,
+            1.027,
+            1.027
+          ]
+        },
+        {
+          "id": "lb-summer-whip",
+          "state": "rustle",
+          "translation": [
+            1.184,
+            0.031,
+            0.066
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ],
+          "scale": [
+            0.609,
+            0.609,
+            0.609
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "lb-wedging-bench",
+  "name": "Preparing clay",
+  "category": "Equipment",
+  "tags": [
+    "pottery",
+    "workshop",
+    "wire",
+    "wedging",
+    "brush",
+    "bench",
+    "artisan",
+    "clay",
+    "ceramic",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/studio.py#wedging-bench",
+  "description": "Clay, cutters and a sponge, with an unfinished cylinder on the back of the bench and spare clay below.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 26
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-window-bench",
+      "state": "open"
+    },
+    {
+      "id": "lb-cut-clay",
+      "translation": [
+        -0.276,
+        0.828,
+        0.008
+      ],
+      "rotation": [
+        0.0,
+        -0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "lb-cutting-wire",
+      "translation": [
+        0.088,
+        0.828,
+        0.116
+      ],
+      "rotation": [
+        0.0,
+        0.13052619,
+        0.0,
+        0.99144486
+      ]
+    },
+    {
+      "id": "lb-turning-loop",
+      "translation": [
+        0.445,
+        0.6565,
+        0.454
+      ],
+      "rotation": [
+        0.0,
+        -0.0784591,
+        0.0,
+        0.99691733
+      ]
+    },
+    {
+      "id": "lb-wash-brush",
+      "translation": [
+        0.461,
+        0.828,
+        -0.045
+      ],
+      "rotation": [
+        0.0,
+        -0.52991926,
+        0.0,
+        0.8480481
+      ]
+    },
+    {
+      "id": "lb-boxwood-rib",
+      "translation": [
+        0.347,
+        0.828,
+        0.093
+      ],
+      "rotation": [
+        0.0,
+        0.19936793,
+        0.0,
+        0.9799247
+      ]
+    },
+    {
+      "id": "lb-thrown-cylinder",
+      "translation": [
+        -0.653,
+        0.828,
+        -0.172
+      ]
+    },
+    {
+      "id": "lb-honeycomb-sponge",
+      "translation": [
+        -0.607,
+        0.828,
+        0.11
+      ],
+      "rotation": [
+        0.0,
+        0.18223553,
+        0.0,
+        0.98325491
+      ]
+    },
+    {
+      "id": "lb-slip-bowl",
+      "translation": [
+        0.656,
+        0.828,
+        -0.133
+      ]
+    },
+    {
+      "id": "lb-cut-clay",
+      "translation": [
+        -0.378,
+        0.237,
+        0.01
+      ],
+      "rotation": [
+        0.0,
+        -0.02617695,
+        0.0,
+        0.99965732
+      ]
+    },
+    {
+      "id": "lb-cut-clay",
+      "translation": [
+        -0.059,
+        0.237,
+        0.003
+      ],
+      "rotation": [
+        0.0,
+        0.06975647,
+        0.0,
+        0.99756405
+      ]
+    }
+  ]
+}

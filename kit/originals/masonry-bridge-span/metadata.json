@@ -1,0 +1,32 @@
+{
+  "id": "masonry-bridge-span",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Stone bridge span",
+  "category": "Architecture",
+  "description": "A single stone arch with diamond cutwaters and raised coping. The road runs along X, just over 6 m above the bed.",
+  "credit": "Dawnmere workshop",
+  "createdFor": "Dawnmere on Godot",
+  "summary": "Original Dawnmere geometry with new plain finishes.",
+  "tags": [
+    "stone",
+    "bridge",
+    "span",
+    "arch",
+    "river",
+    "masonry",
+    "pier",
+    "cutwater",
+    "road",
+    "waterfront",
+    "parapet"
+  ],
+  "source": "Dawnmere on Godot",
+  "provenance": "Adapted the original geometry from the Godot project. New solid PBR colours replace the runtime drawing atlas and palette ramps. No external assets retained. Closed the projecting trim back to the masonry and omitted two overlapping strips at the spring line.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}

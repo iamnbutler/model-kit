@@ -1,0 +1,42 @@
+{
+  "id": "loft-hoist",
+  "kind": "model",
+  "category": "Equipment",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New braced post and lift with a fixed rope return and an idle hook clear of its load. Parked display pose. The jib, sheave, rope and hook form one fixed piece. Support the foot and rope return on a continuous deck.",
+  "name": "Sack hoist with waiting hook",
+  "description": "A short gallows crane for a loading edge, with a strapped timber jib, bronze cheeks, a rope over the sheave and an open iron hook.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 8
+  },
+  "tags": [
+    "mill",
+    "grain",
+    "sack",
+    "hoist",
+    "derrick",
+    "winch",
+    "rope",
+    "oak",
+    "pulley",
+    "hook",
+    "gantry",
+    "loft",
+    "flour",
+    "warehouse",
+    "crane"
+  ],
+  "placement": {
+    "Origin": "Centre of the main post at deck level",
+    "Reach": "1.313 m along positive X to the free end",
+    "Drop": "2.608 m from deck to the bottom of the hook"
+  }
+}

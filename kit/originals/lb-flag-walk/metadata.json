@@ -1,0 +1,55 @@
+{
+  "id": "lb-flag-walk",
+  "name": "Flagstone footway",
+  "category": "Architecture",
+  "tags": [
+    "wet",
+    "modular",
+    "street",
+    "stone",
+    "paving",
+    "rain",
+    "flags",
+    "block",
+    "path",
+    "sidewalk",
+    "pavement",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pavers.py#walk",
+  "description": "Start at the back edge and repeat every 3.24 m along X. The footway ends at Z 1.443. Add a kerb at the same pivot.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 38
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Start at the back edge and repeat every 3.24 m along X. The footway ends at Z 1.443. Add a kerb at the same pivot.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "wet",
+      "name": "Wet",
+      "description": "Rain catches in the seams between the stones."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The same street placement with a simplified surface."
+    }
+  ]
+}

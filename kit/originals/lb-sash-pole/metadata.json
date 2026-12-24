@@ -1,0 +1,55 @@
+{
+  "id": "lb-sash-pole",
+  "name": "Beech pole and brass loops",
+  "category": "Hardware",
+  "tags": [
+    "curtain",
+    "rail",
+    "pole",
+    "brass",
+    "eye",
+    "hooks",
+    "rings",
+    "wall",
+    "window",
+    "rod",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/drawnlinen.py#pole",
+  "description": "Mount against a wall with the axis 203 mm into the room. Nine hanging points on each side of a 1.336 m high-sill opening.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Mount against a wall with the axis 203 mm into the room. Nine hanging points on each side of a 1.336 m high-sill opening.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simpler finials and rings."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Pole with short support tabs."
+    }
+  ]
+}

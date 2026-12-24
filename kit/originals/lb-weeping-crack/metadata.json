@@ -1,0 +1,54 @@
+{
+  "id": "lb-weeping-crack",
+  "name": "Wet crack in plaster",
+  "category": "Architecture",
+  "tags": [
+    "water",
+    "leak",
+    "ceiling",
+    "stain",
+    "damp",
+    "weathering",
+    "indoor",
+    "rain",
+    "old",
+    "wall",
+    "plaster",
+    "decal",
+    "surface",
+    "peeling",
+    "brown",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tidestain.py#L114",
+  "description": "A small active leak around a cluster of hairline cracks. 207 mm across. Set the origin against the wall, +Z facing out.",
+  "preview": {
+    "azimuth": 8,
+    "elevation": 6
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Two triangles. A painted opacity falloff, slight relief and a darker wet centre.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A small active leak around a cluster of hairline cracks. 207 mm across. Set the origin against the wall, +Z facing out.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Soft fade without relief."
+    }
+  ]
+}

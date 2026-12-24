@@ -1,0 +1,28 @@
+{
+  "id": "tw-slatted-crate",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Slatted crate",
+  "category": "Containers",
+  "tags": [
+    "slatted",
+    "crate",
+    "wooden",
+    "box",
+    "storage",
+    "stylized",
+    "market"
+  ],
+  "description": "Slatted crate with a bottom-centre pivot. 90.5 × 57 × 63.3 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

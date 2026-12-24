@@ -1,0 +1,70 @@
+{
+  "id": "hat-rack",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Hat and scarf",
+  "category": "Hardware",
+  "description": "An oak rail with a ribboned straw hat and a striped scarf.",
+  "tags": [
+    "hat",
+    "scarf",
+    "hooks",
+    "coat",
+    "pegs"
+  ],
+  "parts": [
+    {
+      "id": "tw-wooden-coat-pegs",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-ribboned-straw-hat",
+      "translation": [
+        -0.343999981880188,
+        -0.4226107597351074,
+        0.10658502578735347
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-striped-muffler",
+      "translation": [
+        0.3893623948097229,
+        -0.9280000925064087,
+        0.04136574268341025
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

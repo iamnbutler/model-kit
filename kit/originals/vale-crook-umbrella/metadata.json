@@ -1,0 +1,26 @@
+{
+  "id": "vale-crook-umbrella",
+  "name": "Furled umbrella",
+  "category": "Objects",
+  "tags": [
+    "rain",
+    "umbrella",
+    "handle",
+    "shelter",
+    "hall",
+    "wet"
+  ],
+  "description": "Folded plum fabric with a leather keeper and a crook handle. Rest on its iron point.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 16
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

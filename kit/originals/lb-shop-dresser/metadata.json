@@ -1,0 +1,58 @@
+{
+  "id": "lb-shop-dresser",
+  "name": "Distant stoneware dresser",
+  "category": "Furniture",
+  "tags": [
+    "shelf",
+    "office",
+    "kitchen",
+    "crockery",
+    "pottery",
+    "display",
+    "craft",
+    "shop",
+    "furniture",
+    "background",
+    "store",
+    "distant",
+    "proxy",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/shop_distance.py#display_rack",
+  "description": "Single-piece substitute for the full pantry display. Place its back at the same floor mark. Switch to the 76 editable parts before a visitor reaches for a tool.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 17
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One opaque draw. No light, shadows or views in the colour sheet. Three cuts preserve the crown, foot and side openings.",
+  "defaultState": "window",
+  "states": [
+    {
+      "id": "window",
+      "name": "Window",
+      "description": "Single-piece substitute for the full pantry display. Place its back at the same floor mark. Switch to the 76 editable parts before a visitor reaches for a tool.",
+      "lods": [
+        "street",
+        "lane"
+      ]
+    },
+    {
+      "id": "street",
+      "name": "Street",
+      "description": "Three-dimensional foreground, quieter back row."
+    },
+    {
+      "id": "lane",
+      "name": "Lane",
+      "description": "The crown, shelves, posts and sides keep their depth. Stock below the crown shares one 128 pixel page."
+    }
+  ]
+}

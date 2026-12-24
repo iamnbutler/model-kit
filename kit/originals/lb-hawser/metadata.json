@@ -1,0 +1,47 @@
+{
+  "id": "lb-hawser",
+  "name": "Coil of hemp rope",
+  "category": "Waterfront",
+  "tags": [
+    "mooring",
+    "hawser",
+    "rope",
+    "coil",
+    "dock",
+    "boat",
+    "ship",
+    "rigging",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dock.py#coil",
+  "description": "Three hanks of laid hemp with a whipped end. Centre the coil on a deck, clear on the right for the tail.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 44
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Three hanks of laid hemp with a whipped end. Centre the coil on a deck, clear on the right for the tail.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A bundled hank for distant decks, without a trailing end."
+    }
+  ]
+}

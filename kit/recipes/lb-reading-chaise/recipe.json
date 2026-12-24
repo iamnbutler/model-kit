@@ -1,0 +1,150 @@
+{
+  "id": "lb-reading-chaise",
+  "name": "Rest in the sun",
+  "category": "Furniture",
+  "tags": [
+    "chaise",
+    "cane",
+    "rattan",
+    "reading",
+    "daybed",
+    "seat",
+    "pillow",
+    "cloth",
+    "towel",
+    "summer",
+    "veranda",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/armchair.py#reading-chaise",
+  "description": "Sloping cane daybed on six turned feet with a striped pad, washed cover and a quilted pillow. A blue bath sheet trails off the near arm. All five pieces can be removed or replaced.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 18
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-caned-chaise"
+    },
+    {
+      "id": "lb-ticking-pad"
+    },
+    {
+      "id": "lb-linen-slip"
+    },
+    {
+      "id": "lb-quilted-rest",
+      "translation": [
+        -0.4706608,
+        0.5420324,
+        -0.014
+      ],
+      "rotation": [
+        0.309006307,
+        0.640335411,
+        0.328607695,
+        -0.62169337
+      ]
+    },
+    {
+      "id": "lb-bath-drape"
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Sloping cane daybed on six turned feet with a striped pad, washed cover and a quilted pillow. A blue bath sheet trails off the near arm. All five pieces can be removed or replaced.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-caned-chaise",
+          "state": "room"
+        },
+        {
+          "id": "lb-ticking-pad",
+          "state": "room"
+        },
+        {
+          "id": "lb-linen-slip",
+          "state": "room"
+        },
+        {
+          "id": "lb-quilted-rest",
+          "state": "room",
+          "translation": [
+            -0.4810437,
+            0.5551083,
+            -0.014
+          ],
+          "rotation": [
+            0.309006307,
+            0.640335411,
+            0.328607695,
+            -0.62169337
+          ]
+        },
+        {
+          "id": "lb-bath-drape",
+          "state": "room"
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-caned-chaise",
+          "state": "distant"
+        },
+        {
+          "id": "lb-ticking-pad",
+          "state": "distant"
+        },
+        {
+          "id": "lb-linen-slip",
+          "state": "distant"
+        },
+        {
+          "id": "lb-quilted-rest",
+          "state": "distant",
+          "translation": [
+            -0.46348,
+            0.5551171,
+            -0.014
+          ],
+          "rotation": [
+            0.309006307,
+            0.640335411,
+            0.328607695,
+            -0.62169337
+          ]
+        },
+        {
+          "id": "lb-bath-drape",
+          "state": "distant"
+        }
+      ]
+    }
+  ]
+}

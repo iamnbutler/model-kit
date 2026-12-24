@@ -1,0 +1,57 @@
+{
+  "id": "lb-gathered-sprigs",
+  "name": "Gathered sprigged towel",
+  "category": "Textiles",
+  "tags": [
+    "towel",
+    "bath",
+    "blue",
+    "sprig",
+    "floral",
+    "gathered",
+    "chair",
+    "steamer",
+    "cloth",
+    "cotton",
+    "terry",
+    "drape",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/cooltowel.py#towel",
+  "description": "An indigo bath sheet gathered in one hand over a low cane arm. The full rectangular cut of flowered cotton pools on the floor. Shares the floor pivot of the steamer chair.",
+  "preview": {
+    "azimuth": 23.0,
+    "elevation": 19.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One printed sheet, settled over the assembled chair. Two UV scales separate individual threads from the double hem and floral printing.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Loop pile",
+      "description": "An indigo bath sheet gathered in one hand over a low cane arm. The full rectangular cut of flowered cotton pools on the floor. Shares the floor pivot of the steamer chair.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter folds over the sprung rail."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Same cloth in silhouette."
+    }
+  ]
+}

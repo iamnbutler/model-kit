@@ -1,0 +1,26 @@
+{
+  "id": "rolling-shutter",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Rolling oak shutter",
+  "category": "Architecture",
+  "description": "A slatted shutter for a service counter.",
+  "tags": [
+    "rolling",
+    "oak",
+    "shutter",
+    "window",
+    "ticket",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

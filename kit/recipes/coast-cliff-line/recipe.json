@@ -1,0 +1,293 @@
+{
+  "id": "coast-cliff-line",
+  "kind": "recipe",
+  "name": "Steam train on the bend",
+  "category": "Transport",
+  "tags": [
+    "viaduct",
+    "train",
+    "cliff",
+    "railway",
+    "steam",
+    "engine",
+    "bridge",
+    "curved",
+    "express",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A six-span curve with three coaches. The arch, railway, tender, engine and coaches remain individually movable.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": -51,
+    "elevation": 14
+  },
+  "placement": {
+    "Bend": "168 m centre radius toward −Z",
+    "Length": "72 m along the arc",
+    "Rail top": "Y = 0"
+  },
+  "parts": [
+    {
+      "id": "coast-viaduct",
+      "state": "curve",
+      "translation": [
+        -29.84081524,
+        0.0,
+        -2.67146119
+      ],
+      "rotation": [
+        0.0,
+        -0.089167132,
+        0.0,
+        0.996016678
+      ]
+    },
+    {
+      "id": "coast-viaduct",
+      "state": "curve",
+      "translation": [
+        -17.96558099,
+        0.0,
+        -0.9633636
+      ],
+      "rotation": [
+        0.0,
+        -0.053545808,
+        0.0,
+        0.998565394
+      ]
+    },
+    {
+      "id": "coast-viaduct",
+      "state": "curve",
+      "translation": [
+        -5.99872457,
+        0.0,
+        -0.10713147
+      ],
+      "rotation": [
+        0.0,
+        -0.017856194,
+        0.0,
+        0.999840565
+      ]
+    },
+    {
+      "id": "coast-viaduct",
+      "state": "curve",
+      "translation": [
+        5.99872457,
+        0.0,
+        -0.10713147
+      ],
+      "rotation": [
+        0.0,
+        0.017856194,
+        0.0,
+        0.999840565
+      ]
+    },
+    {
+      "id": "coast-viaduct",
+      "state": "curve",
+      "translation": [
+        17.96558099,
+        0.0,
+        -0.9633636
+      ],
+      "rotation": [
+        0.0,
+        0.053545808,
+        0.0,
+        0.998565394
+      ]
+    },
+    {
+      "id": "coast-viaduct",
+      "state": "curve",
+      "translation": [
+        29.84081524,
+        0.0,
+        -2.67146119
+      ],
+      "rotation": [
+        0.0,
+        0.089167132,
+        0.0,
+        0.996016678
+      ]
+    },
+    {
+      "id": "coast-railway",
+      "state": "curve-far",
+      "translation": [
+        -29.84081524,
+        0.0,
+        -2.67146119
+      ],
+      "rotation": [
+        0.0,
+        -0.089167132,
+        0.0,
+        0.996016678
+      ]
+    },
+    {
+      "id": "coast-railway",
+      "state": "curve-far",
+      "translation": [
+        -17.96558099,
+        0.0,
+        -0.9633636
+      ],
+      "rotation": [
+        0.0,
+        -0.053545808,
+        0.0,
+        0.998565394
+      ]
+    },
+    {
+      "id": "coast-railway",
+      "state": "curve-far",
+      "translation": [
+        -5.99872457,
+        0.0,
+        -0.10713147
+      ],
+      "rotation": [
+        0.0,
+        -0.017856194,
+        0.0,
+        0.999840565
+      ]
+    },
+    {
+      "id": "coast-railway",
+      "state": "curve-far",
+      "translation": [
+        5.99872457,
+        0.0,
+        -0.10713147
+      ],
+      "rotation": [
+        0.0,
+        0.017856194,
+        0.0,
+        0.999840565
+      ]
+    },
+    {
+      "id": "coast-railway",
+      "state": "curve-far",
+      "translation": [
+        17.96558099,
+        0.0,
+        -0.9633636
+      ],
+      "rotation": [
+        0.0,
+        0.053545808,
+        0.0,
+        0.998565394
+      ]
+    },
+    {
+      "id": "coast-railway",
+      "state": "curve-far",
+      "translation": [
+        29.84081524,
+        0.0,
+        -2.67146119
+      ],
+      "rotation": [
+        0.0,
+        0.089167132,
+        0.0,
+        0.996016678
+      ]
+    },
+    {
+      "id": "coast-steam-engine",
+      "state": "distant",
+      "translation": [
+        23.91403708,
+        0.0,
+        -1.74205646
+      ],
+      "rotation": [
+        0.0,
+        0.071367848,
+        0.0,
+        0.997450064
+      ]
+    },
+    {
+      "id": "coast-coal-tender",
+      "state": "distant",
+      "translation": [
+        14.63074327,
+        0.0,
+        -0.64632237
+      ],
+      "rotation": [
+        0.0,
+        0.043587377,
+        0.0,
+        0.999049619
+      ]
+    },
+    {
+      "id": "coast-saloon-car",
+      "state": "distant",
+      "translation": [
+        4.05822745,
+        -0.006,
+        -0.1060393
+      ],
+      "rotation": [
+        0.0,
+        0.012083039,
+        0.0,
+        0.999926997
+      ]
+    },
+    {
+      "id": "coast-saloon-car",
+      "state": "distant",
+      "translation": [
+        -9.930831,
+        -0.006,
+        -0.35087282
+      ],
+      "rotation": [
+        0.0,
+        -0.029579018,
+        0.0,
+        0.999562445
+      ]
+    },
+    {
+      "id": "coast-saloon-car",
+      "state": "distant",
+      "translation": [
+        -23.85096525,
+        -0.006,
+        -1.7592628
+      ],
+      "rotation": [
+        0.0,
+        -0.071189731,
+        0.0,
+        0.997462792
+      ]
+    }
+  ]
+}

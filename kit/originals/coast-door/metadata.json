@@ -1,0 +1,29 @@
+{
+  "id": "coast-door",
+  "kind": "model",
+  "name": "Polished cabin door",
+  "category": "Architecture",
+  "tags": [
+    "railway",
+    "door",
+    "wood",
+    "cabin",
+    "partition",
+    "walnut",
+    "brass",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A single panel door with stepped architrave, brass inlay and turned grip.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 14
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "id": "coast-compartment",
+  "kind": "recipe",
+  "name": "Green velvet saloon",
+  "category": "Furniture",
+  "tags": [
+    "saloon",
+    "velvet",
+    "railway",
+    "compartment",
+    "seat",
+    "cabin",
+    "train",
+    "interior",
+    "banquette",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Two opposite seats, luggage racks, a table on rails, two glass lamps and a working blind. Add the separate corridor screen behind the camera.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 9,
+    "elevation": 12
+  },
+  "placement": {
+    "Window": "Along X, facing +Z",
+    "Deck": "2.70 m wide by 2.20 m deep",
+    "Door placement": "Z = 2.20 m, rotate by 180°",
+    "Tray height": "0.744 m"
+  },
+  "parts": [
+    {
+      "id": "coast-carpet"
+    },
+    {
+      "id": "coast-walnut-bay"
+    },
+    {
+      "id": "coast-sunshade",
+      "translation": [
+        0.0,
+        2.226,
+        -0.116
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "coast-blind",
+      "state": "draw",
+      "translation": [
+        0.0,
+        2.226,
+        0.061
+      ]
+    },
+    {
+      "id": "coast-slide-table",
+      "state": "slide",
+      "translation": [
+        0.0,
+        0.704,
+        0.048
+      ]
+    },
+    {
+      "id": "coast-saloon-wall",
+      "translation": [
+        -1.351,
+        0.0,
+        1.1
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-banquette",
+      "translation": [
+        -0.916,
+        0.0,
+        1.103
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-luggage-rack",
+      "translation": [
+        -1.325,
+        1.867,
+        1.27
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-tassel-lamp",
+      "state": "room",
+      "translation": [
+        -1.324,
+        1.618,
+        0.255
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        0.774,
+        0.774,
+        0.774
+      ]
+    },
+    {
+      "id": "coast-saloon-wall",
+      "translation": [
+        1.351,
+        0.0,
+        1.1
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-banquette",
+      "translation": [
+        0.916,
+        0.0,
+        1.103
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-luggage-rack",
+      "translation": [
+        1.325,
+        1.867,
+        1.27
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-tassel-lamp",
+      "state": "room",
+      "translation": [
+        1.324,
+        1.618,
+        0.255
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        0.774,
+        0.774,
+        0.774
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "lb-kitchen-pan",
+  "name": "Straight mixing pan",
+  "category": "Kitchen",
+  "tags": [
+    "mixing",
+    "bowl",
+    "kitchen",
+    "deep",
+    "glaze",
+    "pan",
+    "cream",
+    "beige",
+    "straight",
+    "dough",
+    "iron",
+    "stoneware",
+    "hearth",
+    "thrown",
+    "pottery",
+    "shop",
+    "ceramic",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/shino.py#L158",
+  "description": "A deep mixing pan with a flat inside base and a heavy bead under the rim. A pair of fine turning lines show above the foot. Height 102 mm. Centre the base on the work surface.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One surface. Shared iron-speckled slip with aligned relief and glaze response. Three levels share the origin and top height.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "At hand",
+      "description": "A deep mixing pan with a flat inside base and a heavy bead under the rim. A pair of fine turning lines show above the foot. Height 102 mm. Centre the base on the work surface.",
+      "lods": [
+        "table",
+        "distant"
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "Reduced profile with a real hollow and the same seating planes."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Reduced silhouette and a short return inside the mouth."
+    }
+  ]
+}

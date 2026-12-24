@@ -1,0 +1,64 @@
+{
+  "id": "lb-bramble-jar",
+  "name": "Bramble jar",
+  "category": "Kitchen",
+  "tags": [
+    "ceramics",
+    "porcelain",
+    "blue",
+    "cobalt",
+    "blackberry",
+    "flower",
+    "bramble",
+    "china",
+    "salt",
+    "glaze",
+    "firing",
+    "vessel",
+    "pot",
+    "ginger",
+    "bud",
+    "tea",
+    "caddy",
+    "round",
+    "shoulder",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/brambles.py#L148",
+  "description": "A round-shouldered jar with a gold-brown lip, trailing blackberry canes and a recessed foot. The turned foot sits on Y zero.",
+  "preview": {
+    "azimuth": 25.0,
+    "elevation": 14.2
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A single shell. Shared salt-glaze transfer with a separate leaf band, a rounded rim and a hollow interior.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A round-shouldered jar with a gold-brown lip, trailing blackberry canes and a recessed foot. The turned foot sits on Y zero.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Smaller transfer, reduced profile and full mouth."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Shaped silhouette and a small shared transfer."
+    }
+  ]
+}

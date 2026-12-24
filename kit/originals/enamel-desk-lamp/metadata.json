@@ -1,0 +1,31 @@
+{
+  "id": "enamel-desk-lamp",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Enamel desk lamp",
+  "category": "Lighting",
+  "description": "A bent brass arm carries an enamel shade over a turned foot. The bronze collar has 42 modeled flutes.",
+  "tags": [
+    "enamel",
+    "desk",
+    "lamp",
+    "light",
+    "reading",
+    "parcel",
+    "brass",
+    "bronze",
+    "lighting",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 65,
+    "elevation": 19
+  },
+  "notes": "The pivot is at the centre of the felt foot at table height. Includes surface glow without the light rig.",
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

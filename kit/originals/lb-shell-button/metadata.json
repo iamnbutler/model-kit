@@ -1,0 +1,74 @@
+{
+  "id": "lb-shell-button",
+  "name": "Two-hole shell button",
+  "category": "Objects",
+  "tags": [
+    "button",
+    "pearl",
+    "shell",
+    "fastening",
+    "two",
+    "holes",
+    "sewn",
+    "sewing",
+    "tiny",
+    "spare",
+    "clothes",
+    "costume",
+    "stitch",
+    "polished",
+    "nacre",
+    "cream",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pearlwork.py#shell_button",
+  "description": "A slightly cupped shell button, 14.2 mm across. Two drilled eyes run through to a flat back on the mounting plane. Show the face along +Y.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 47
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Faint diagonal growth lines and a shift between cream, pink and blue-green across the polished face. One material.",
+  "defaultState": "loose",
+  "states": [
+    {
+      "id": "loose",
+      "name": "Loose",
+      "description": "A slightly cupped shell button, 14.2 mm across. Two drilled eyes run through to a flat back on the mounting plane. Show the face along +Y.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "sewn",
+      "name": "Sewn",
+      "description": "Two strands of near-black thread through the eyelets.",
+      "lods": [
+        "fast"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simplified shell, with both openings still clear."
+    },
+    {
+      "id": "fast",
+      "name": "Stitched at a distance",
+      "description": "Black thread in a simple pearl cup."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A tiny point of light at a fastener."
+    }
+  ]
+}

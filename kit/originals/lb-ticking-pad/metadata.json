@@ -1,0 +1,55 @@
+{
+  "id": "lb-ticking-pad",
+  "name": "Striped chaise pad",
+  "category": "Textiles",
+  "tags": [
+    "cushion",
+    "pillow",
+    "chaise",
+    "seat",
+    "daybed",
+    "lounge",
+    "cream",
+    "ticking",
+    "cotton",
+    "welt",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/ticking.py#pad",
+  "description": "Fitted cushion with dark warp threads, turned welt and a gentle bend behind the knee. Shares the floor pivot of the rolled-arm chaise.",
+  "preview": {
+    "azimuth": 44,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Fitted cushion with dark warp threads, turned welt and a gentle bend behind the knee. Shares the floor pivot of the rolled-arm chaise.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A reduced section through the upholstery."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Solid ticking for distant shots."
+    }
+  ]
+}

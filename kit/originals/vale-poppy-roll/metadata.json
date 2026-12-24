@@ -1,0 +1,27 @@
+{
+  "id": "vale-poppy-roll",
+  "name": "Poppy seed roll",
+  "category": "Food",
+  "tags": [
+    "bread",
+    "roll",
+    "bun",
+    "poppy",
+    "seed",
+    "bakery",
+    "breakfast"
+  ],
+  "description": "A split crust studded with dark seeds. The broad side faces forward.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 35,
+    "elevation": 32
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

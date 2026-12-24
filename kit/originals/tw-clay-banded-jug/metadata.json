@@ -1,0 +1,32 @@
+{
+  "id": "tw-clay-banded-jug",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Clay banded jug",
+  "category": "Containers",
+  "tags": [
+    "clay",
+    "banded",
+    "jug",
+    "pot",
+    "ceramic",
+    "pottery",
+    "earthenware",
+    "red",
+    "stylized",
+    "banded-jugs"
+  ],
+  "family": "banded-jugs",
+  "description": "A terracotta vessel with a pale waist band.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

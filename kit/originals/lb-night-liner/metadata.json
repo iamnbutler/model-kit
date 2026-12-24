@@ -1,0 +1,56 @@
+{
+  "id": "lb-night-liner",
+  "name": "Indigo velvet liner",
+  "category": "Furniture",
+  "tags": [
+    "display",
+    "tray",
+    "cloth",
+    "mat",
+    "velvet",
+    "gold",
+    "gallery",
+    "cabinet",
+    "fabric",
+    "felt",
+    "jewellery",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/velour.py#blank",
+  "description": "A replaceable slip of deep indigo velvet. Place the underside at zero and rest objects on the nap at 2.4 mm. It fits within the brass bead of lb-velvet-dais.",
+  "preview": {
+    "azimuth": -23.0,
+    "elevation": 55.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Opaque, with one repeating colour swatch. Short clipped corners and a pressed binding sit below the bearing surface.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A replaceable slip of deep indigo velvet. Place the underside at zero and rest objects on the nap at 2.4 mm. It fits within the brass bead of lb-velvet-dais.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Counter",
+      "description": "Short border and filtered cloth."
+    },
+    {
+      "id": "distant",
+      "name": "Case",
+      "description": "Plain nap at the same height."
+    }
+  ]
+}

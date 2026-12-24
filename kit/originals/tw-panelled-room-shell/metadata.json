@@ -1,0 +1,33 @@
+{
+  "id": "tw-panelled-room-shell",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Panelled room shell",
+  "category": "Architecture",
+  "tags": [
+    "panelled",
+    "room",
+    "shell",
+    "cutaway",
+    "walls",
+    "timber",
+    "plank",
+    "floor",
+    "interior",
+    "shop",
+    "workshop",
+    "stylized"
+  ],
+  "description": "An unfurnished cutaway with timber braces, a planked floor and wainscoting.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 31
+  },
+  "license": "CC0-1.0"
+}

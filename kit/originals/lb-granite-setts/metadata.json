@@ -1,0 +1,67 @@
+{
+  "id": "lb-granite-setts",
+  "name": "Worn granite setts",
+  "category": "Materials",
+  "tags": [
+    "cobbles",
+    "street",
+    "terrace",
+    "rain",
+    "water",
+    "wet",
+    "stone",
+    "road",
+    "square",
+    "pavement",
+    "ground",
+    "roughness",
+    "normal",
+    "tile",
+    "seamless",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pavers.py#road",
+  "description": "A 3.24 m square of rounded granite setts in staggered courses. The relief, quartz flecks and dark joints repeat along both axes.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 44
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Two triangles. Embedded base colour, tangent normal and packed occlusion and roughness maps.",
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry street",
+      "description": "A 3.24 m square of rounded granite setts in staggered courses. The relief, quartz flecks and dark joints repeat along both axes.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "wet",
+      "name": "After rain",
+      "description": "Water fills low stones and joints. Rougher crowns break up reflections.",
+      "lods": [
+        "distant-wet"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant dry",
+      "description": "Half-resolution colour for distant ground."
+    },
+    {
+      "id": "distant-wet",
+      "name": "Distant wet",
+      "description": "Darker road with one wet roughness value."
+    }
+  ]
+}

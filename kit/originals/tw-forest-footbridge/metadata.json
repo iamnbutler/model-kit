@@ -1,0 +1,32 @@
+{
+  "id": "tw-forest-footbridge",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Forest footbridge",
+  "category": "Waterfront",
+  "tags": [
+    "forest",
+    "footbridge",
+    "wood",
+    "timber",
+    "bridge",
+    "crossing",
+    "river",
+    "walkway",
+    "rope",
+    "posts",
+    "stylized"
+  ],
+  "description": "A bowed timber footbridge with posts and rope lashings.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 28
+  },
+  "license": "CC0-1.0"
+}

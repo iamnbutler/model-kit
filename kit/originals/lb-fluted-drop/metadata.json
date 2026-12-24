@@ -1,0 +1,80 @@
+{
+  "id": "lb-fluted-drop",
+  "name": "Fluted drop",
+  "category": "Lighting",
+  "tags": [
+    "pendant",
+    "brass",
+    "green",
+    "opal",
+    "lamp",
+    "light",
+    "hall",
+    "arcade",
+    "hanging",
+    "pressed",
+    "fluted",
+    "glass",
+    "enamel",
+    "ceiling",
+    "shade",
+    "globe",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/lamppetal.py#build",
+  "description": "A pressed milk-glass pendant with six flutes. Origin at the ceiling. The upper plate is less than 32 mm deep along Z. Hang by the centre of the bar. The finial is 709 mm below it.",
+  "preview": {
+    "azimuth": 13.0,
+    "elevation": -14.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "An amber bud in each panel. The fixed shade has a separate emission map and shares one surface with the brass fittings.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Lit",
+      "description": "A pressed milk-glass pendant with six flutes. Origin at the ceiling. The upper plate is less than 32 mm deep along Z. Hang by the centre of the bar. The finial is 709 mm below it.",
+      "lods": [
+        "hall",
+        "distant"
+      ]
+    },
+    {
+      "id": "off",
+      "name": "Unlit",
+      "description": "Same fitting in cold glass.",
+      "lods": [
+        "hall-off",
+        "distant-off"
+      ]
+    },
+    {
+      "id": "hall",
+      "name": "Hall",
+      "description": "Fewer facets on the lips and stem. The same lit fitting."
+    },
+    {
+      "id": "hall-off",
+      "name": "Hall, unlit",
+      "description": "Across the hall with the light out."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Small bowl and a low-cost map."
+    },
+    {
+      "id": "distant-off",
+      "name": "Distance, unlit",
+      "description": "Small bowl after daylight."
+    }
+  ]
+}

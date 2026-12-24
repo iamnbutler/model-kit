@@ -1,0 +1,26 @@
+{
+  "id": "deck-span",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Promenade span",
+  "category": "Waterfront",
+  "description": "A planked section with capped rails, life rings and rope.",
+  "tags": [
+    "promenade",
+    "span",
+    "deck",
+    "ship",
+    "dock",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

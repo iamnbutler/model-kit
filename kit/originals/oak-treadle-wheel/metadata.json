@@ -1,0 +1,57 @@
+{
+  "id": "oak-treadle-wheel",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 24
+  },
+  "name": "Oak treadle wheel",
+  "category": "Equipment",
+  "tags": [
+    "pottery",
+    "potter",
+    "wheel",
+    "kick",
+    "treadle",
+    "foot",
+    "wood",
+    "oak",
+    "iron",
+    "glaze",
+    "animation",
+    "pedal",
+    "tools",
+    "equipment",
+    "throwing"
+  ],
+  "description": "A muted oak wheel with an empty throwing head, slip wipe and two pins. A brass crank in a slotted bar moves the pedal. The head, flywheel and crank each have an axle pivot.",
+  "placement": {
+    "Origin": "Below the axle on the floor",
+    "Head": "Y 720 mm, pins to 723 mm at X ±130 mm, pin radius 6 mm",
+    "Pedal": "156 mm stroke along Z, neutral at the origin",
+    "Side ledges": "Y 655 mm",
+    "Turning": "1.28 seconds per cycle, empty head"
+  },
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "provenance": "Based on the CC0 1.0 Model Kit original lb-treadle-wheel:turning by Thimblewick workshop. New geometry, surface and any motion changes are original CC0 1.0 work. No external art inputs.",
+  "notes": "Parent lb-treadle-wheel:turning. Reworked the orange ledges and splash pan, added end-grain heel details and pegs, repainted the head, split the three rotating groups and doubled the slide sampling. Same bearing surfaces.",
+  "defaultState": "parked",
+  "states": [
+    {
+      "id": "parked",
+      "name": "Parked",
+      "description": "Empty head at rest, with independent axle parts."
+    },
+    {
+      "id": "turning",
+      "name": "Turning",
+      "description": "The empty head rotates once in 1.28 s and the pedal slides through 156 mm."
+    }
+  ]
+}

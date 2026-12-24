@@ -1,0 +1,26 @@
+{
+  "id": "slat-bench",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Curved slat bench",
+  "category": "Furniture",
+  "description": "Curved slat bench for a vaulted hall.",
+  "tags": [
+    "curved",
+    "slat",
+    "bench",
+    "seat",
+    "wood",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

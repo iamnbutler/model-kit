@@ -1,0 +1,35 @@
+{
+  "id": "lb-butter-paper",
+  "name": "Used butter paper",
+  "category": "Kitchen",
+  "tags": [
+    "baking",
+    "parchment",
+    "liner",
+    "paper",
+    "greaseproof",
+    "wax",
+    "tray",
+    "kitchen",
+    "pastry",
+    "bun",
+    "sugar",
+    "wrapper",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tins.py#paper",
+  "description": "A little oil, stray sugar and a few raised creases around a flat centre. Set its lowest folds on the tray at Y 0.0048. Sit food 0.42 mm above that.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 44
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

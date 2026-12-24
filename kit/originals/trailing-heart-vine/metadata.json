@@ -1,0 +1,40 @@
+{
+  "id": "trailing-heart-vine",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 24
+  },
+  "name": "Trailing heart vine",
+  "category": "Garden",
+  "tags": [
+    "plant",
+    "potted",
+    "vine",
+    "trailing",
+    "creeper",
+    "leaf",
+    "heart",
+    "foliage",
+    "shelf",
+    "indoor",
+    "glaze",
+    "pot",
+    "houseplant"
+  ],
+  "description": "A potted vine for a shelf end. Folded heart-shaped leaves hang over one side of a clay pot with a green band.",
+  "placement": {
+    "Origin": "Centre of the pot foot",
+    "Trailing side": "Positive X, place the foot centre about 90 mm from a shelf end",
+    "Pot height": "163 mm"
+  },
+  "credit": "Thimblewick workshop and Twitter workshop",
+  "provenance": "Based on the CC0 1.0 Model Kit original tw-trailing-desk-plant by Thimblewick workshop. New geometry, surface and any motion changes are original CC0 1.0 work. No external art inputs.",
+  "notes": "Parent tw-trailing-desk-plant. Redrew the parent’s trailing silhouette with new curled blades, paired lobes, fine veins, grouped tips, new stems, soil and a thrown green-banded pot. Pivot moved to the pot foot."
+}

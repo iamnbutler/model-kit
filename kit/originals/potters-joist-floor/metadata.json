@@ -1,0 +1,38 @@
+{
+  "id": "potters-joist-floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 24
+  },
+  "name": "Potter’s joist floor",
+  "category": "Architecture",
+  "tags": [
+    "workshop",
+    "pottery",
+    "studio",
+    "timber",
+    "oak",
+    "floor",
+    "joists",
+    "boards",
+    "cutaway",
+    "platform",
+    "interior"
+  ],
+  "description": "A cut section of scrubbed oak floor with exposed joists, a corner return and a raised loading step. A pale walking path, slip droplets and a damp ring sit in the finish.",
+  "placement": {
+    "Origin": "Working floor at Y = 0",
+    "Loading step": "206 mm high, 1.38 m wide, centred at X −254 mm and Z −844 mm",
+    "Joist depth": "272 mm including 42 mm boards",
+    "Front": "Positive Z faces the cut return"
+  },
+  "credit": "Twitter workshop",
+  "provenance": "Original mesh and procedural finishes made for Twitter. No external art inputs."
+}

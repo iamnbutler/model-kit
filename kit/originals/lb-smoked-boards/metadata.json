@@ -1,0 +1,52 @@
+{
+  "id": "lb-smoked-boards",
+  "name": "Dark workroom boards",
+  "category": "Materials",
+  "tags": [
+    "interior",
+    "wood",
+    "timber",
+    "floorboard",
+    "plank",
+    "sawn",
+    "dark",
+    "stained",
+    "old",
+    "join",
+    "floor",
+    "workshop",
+    "repeat",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pinework.py#boards",
+  "description": "Six worn boards with shallow dark joints. One square repeats every 732 mm along X and Z. The bearing surface is level with the pivot.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 47
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The wood grain repeats three times per tile. Recessed seams and a tiny chamfer catch side light. One draw.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "Six worn boards with shallow dark joints. One square repeats every 732 mm along X and Z. The bearing surface is level with the pivot.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "One span across each course and a small pigment sheet."
+    }
+  ]
+}

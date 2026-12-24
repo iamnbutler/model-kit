@@ -1,0 +1,58 @@
+{
+  "id": "lb-black-silk",
+  "name": "Black button silk",
+  "category": "Textiles",
+  "tags": [
+    "button",
+    "thread",
+    "silk",
+    "black",
+    "sewing",
+    "tailoring",
+    "haberdashery",
+    "embroidery",
+    "maple",
+    "bobbin",
+    "reel",
+    "spool",
+    "mending",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/mercer.py#reel",
+  "description": "Dark thread cross-wound over a maple spool. On end with a 5.6 mm bore along +Y and the origin directly under it.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 32
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The close reel has a small relief map for crossed turns of the silk and a second, rougher surface on the wood.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Dark thread cross-wound over a maple spool. On end with a 5.6 mm bore along +Y and the origin directly under it.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Ten sides. A plain winding and colour on the end grain."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The reel and its two ends reduced to seven sides."
+    }
+  ]
+}

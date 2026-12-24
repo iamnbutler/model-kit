@@ -1,0 +1,51 @@
+{
+  "id": "coast-valise",
+  "kind": "model",
+  "name": "Brass-cornered overnight case",
+  "category": "Containers",
+  "tags": [
+    "suitcase",
+    "leather",
+    "travel",
+    "valise",
+    "brass",
+    "luggage",
+    "bag",
+    "case",
+    "train",
+    "overnight",
+    "box",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A small leather case with a stitched handle, twin clasps and rolled guards. Closed without hidden contents.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 21
+  },
+  "placement": {
+    "Tray height": "66 mm",
+    "Width": "394 mm",
+    "Front": "+Z handle"
+  },
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A small leather case with a stitched handle, twin clasps and rolled guards. Closed without hidden contents."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The lid stands at 106 degrees. Gathered dark silk lies below two tray ledges."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "vale-wool-check",
+  "name": "Wool plaid with fringe",
+  "category": "Textiles",
+  "tags": [
+    "blanket",
+    "wool",
+    "shawl",
+    "check",
+    "plaid",
+    "chair",
+    "rail",
+    "drape"
+  ],
+  "description": "A slate and amber check draped over a chair back. The hanging edge has thirty loose ends of wool.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 19
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "placement": {
+    "Pivot": "Top of back or rail",
+    "Minimum width": "365 mm"
+  },
+  "defaultState": "chair",
+  "states": [
+    {
+      "id": "chair",
+      "name": "Chair",
+      "description": "A slate and amber check draped over a chair back. The hanging edge has thirty loose ends of wool."
+    },
+    {
+      "id": "rail",
+      "name": "Over a rail",
+      "description": "Folds fall straight down on both sides of a railing."
+    },
+    {
+      "id": "oat",
+      "name": "Light wool",
+      "description": "Ochre and oatmeal wool on the same chair."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "picnic",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Picnic for two",
+  "category": "Food",
+  "description": "A checked blanket with a fruit hamper, two mugs, jam and a lattice pie.",
+  "tags": [
+    "picnic",
+    "two",
+    "outdoor",
+    "blanket",
+    "basket",
+    "jam",
+    "lunch"
+  ],
+  "parts": [
+    {
+      "id": "tw-picnic-blanket",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-wicker-basket",
+      "translation": [
+        0.5,
+        0.032,
+        -0.32
+      ]
+    },
+    {
+      "id": "tw-red-apple",
+      "translation": [
+        0.644,
+        0.30500000000000005,
+        -0.28
+      ]
+    },
+    {
+      "id": "tw-orchard-apple",
+      "translation": [
+        0.45,
+        0.30400000000000005,
+        -0.21800000000000003
+      ]
+    },
+    {
+      "id": "tw-pear",
+      "translation": [
+        0.527,
+        0.29900000000000004,
+        -0.399
+      ],
+      "rotation": [
+        0,
+        -0.19866933079506122,
+        0,
+        0.9800665778412416
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "tw-red-apple",
+      "translation": [
+        0.33699999999999997,
+        0.29700000000000004,
+        -0.358
+      ],
+      "rotation": [
+        0,
+        0.7173560908995228,
+        0,
+        0.6967067093471654
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    {
+      "id": "tw-blue-pie-platter",
+      "translation": [
+        0,
+        0.032,
+        0.14
+      ]
+    },
+    {
+      "id": "tw-lattice-pie",
+      "translation": [
+        0,
+        0.077,
+        0.14
+      ]
+    },
+    {
+      "id": "tw-tin-camping-mug",
+      "translation": [
+        -0.53,
+        0.032,
+        0.24
+      ]
+    },
+    {
+      "id": "tw-tin-camping-mug",
+      "translation": [
+        0.53,
+        0.032,
+        0.22
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        6.123233995736766e-17
+      ]
+    },
+    {
+      "id": "tw-berry-jam",
+      "translation": [
+        -0.49,
+        0.032,
+        -0.32
+      ]
+    },
+    {
+      "id": "tw-marmalade",
+      "translation": [
+        -0.25,
+        0.032,
+        -0.26
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 13,
+    "elevation": 50
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "vale-claret-seat",
+  "name": "Worn velvet window seat",
+  "category": "Furniture",
+  "tags": [
+    "window",
+    "seat",
+    "bench",
+    "velvet",
+    "built-in",
+    "claret",
+    "cushion",
+    "drawers"
+  ],
+  "description": "Faded heel marks at the left of a long claret cushion. Three inset panels with ring pulls.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 23
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "placement": {
+    "Cushion top": "525 mm",
+    "Overall length": "2.496 m"
+  }
+}

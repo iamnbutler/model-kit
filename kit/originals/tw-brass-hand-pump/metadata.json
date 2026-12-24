@@ -1,0 +1,30 @@
+{
+  "id": "tw-brass-hand-pump",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Brass hand pump",
+  "category": "Equipment",
+  "tags": [
+    "brass",
+    "hand",
+    "pump",
+    "water",
+    "handle",
+    "garden",
+    "well",
+    "hardware",
+    "stylized"
+  ],
+  "description": "A cast hand pump with brass collars and offset lever.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

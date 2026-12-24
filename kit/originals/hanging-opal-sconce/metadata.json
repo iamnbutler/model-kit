@@ -1,0 +1,40 @@
+{
+  "id": "hanging-opal-sconce",
+  "kind": "model",
+  "category": "Lighting",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Adapted from the CC0 1.0 Model Kit originals by Thimblewick (coast-tassel-lamp:lit). All new work is original CC0 1.0. No external art or animation inputs.",
+  "notes": "Parent coast-tassel-lamp:lit. Separated the opal pendant from the brass arm, gave it a hinge, added collars and balanced the emission of the drops and shade. Aligned both hinge collars with the local Z pin. The hook, pendant and pivot are unchanged. The glass emits a warm colour. Separate practical lighting, motion and controls are left to the user. The hook and collars meet at the pivot.",
+  "name": "Hanging opal sconce",
+  "description": "A projecting wall lamp with fluted warm glass, pendant drops and two brass hinge collars under the fixed hook.",
+  "preview": {
+    "azimuth": -28,
+    "elevation": 18
+  },
+  "tags": [
+    "lamp",
+    "opal",
+    "brass",
+    "hanging",
+    "pendant",
+    "glass",
+    "railway",
+    "wall",
+    "sconce",
+    "hinge",
+    "light",
+    "shade"
+  ],
+  "placement": {
+    "Origin": "Centre of wall plate",
+    "Facing": "Positive Z into the room",
+    "Pivot": "Opal pendant at (0, 118, 310) mm",
+    "Axis": "Local Z at the hinge"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "knee-rib",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Riveted knee rib",
+  "category": "Architecture",
+  "description": "Riveted knee rib for a vaulted hall.",
+  "tags": [
+    "riveted",
+    "knee",
+    "rib",
+    "metal",
+    "beam",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

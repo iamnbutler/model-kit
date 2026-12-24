@@ -1,0 +1,111 @@
+{
+  "id": "coast-anise-plate",
+  "kind": "recipe",
+  "name": "Plate of aniseed biscuits",
+  "category": "Food",
+  "tags": [
+    "cookie",
+    "aniseed",
+    "biscuit",
+    "tea",
+    "plate",
+    "crumbs",
+    "food",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Three small rings and a few crumbs on the diamond-rimmed side plate.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 57
+  },
+  "parts": [
+    {
+      "id": "lb-inn-plate",
+      "state": "table"
+    },
+    {
+      "id": "coast-anise",
+      "translation": [
+        -0.024,
+        0.00735,
+        0.018
+      ],
+      "rotation": [
+        0.0,
+        0.366501227,
+        0.0,
+        0.930417568
+      ],
+      "scale": [
+        0.914,
+        0.914,
+        0.914
+      ]
+    },
+    {
+      "id": "coast-anise",
+      "translation": [
+        0.022,
+        0.00735,
+        0.013
+      ],
+      "rotation": [
+        0.0,
+        -0.147809411,
+        0.0,
+        0.989015863
+      ],
+      "scale": [
+        0.914,
+        0.914,
+        0.914
+      ]
+    },
+    {
+      "id": "coast-anise",
+      "translation": [
+        -0.003,
+        0.00735,
+        -0.027
+      ],
+      "rotation": [
+        0.0,
+        0.970295726,
+        0.0,
+        0.241921896
+      ],
+      "scale": [
+        0.914,
+        0.914,
+        0.914
+      ]
+    },
+    {
+      "id": "lb-bread-crumbs",
+      "translation": [
+        0.0,
+        0.00735,
+        0.039
+      ],
+      "rotation": [
+        0.0,
+        0.446197813,
+        0.0,
+        0.894934362
+      ],
+      "scale": [
+        0.47,
+        0.47,
+        0.47
+      ]
+    }
+  ]
+}

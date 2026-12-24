@@ -1,0 +1,48 @@
+{
+  "id": "coast-blossom-wax",
+  "kind": "model",
+  "name": "Blossom sealing wax",
+  "category": "Stationery",
+  "tags": [
+    "seal",
+    "sealing",
+    "wax",
+    "flower",
+    "stamp",
+    "red",
+    "blossom",
+    "letter",
+    "stationery",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Hand-poured pool of wax with a pressed five-petal flower and a raised rim. Put the underside on the closed flap.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 48
+  },
+  "placement": {
+    "Die": "16 mm across",
+    "Origin": "Centre of the impression on the paper"
+  },
+  "defaultState": "claret",
+  "states": [
+    {
+      "id": "claret",
+      "name": "Claret",
+      "description": "Hand-poured pool of wax with a pressed five-petal flower and a raised rim. Put the underside on the closed flap."
+    },
+    {
+      "id": "blue",
+      "name": "Midnight blue",
+      "description": "A blue impression of the same die."
+    }
+  ]
+}

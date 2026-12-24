@@ -1,0 +1,4476 @@
+{
+  "id": "lb-pantry-display",
+  "name": "A shop full of stoneware",
+  "category": "Furniture",
+  "tags": [
+    "shelves",
+    "workshop",
+    "shop",
+    "storage",
+    "containers",
+    "craft",
+    "dresser",
+    "iron",
+    "pantry",
+    "pottery",
+    "ceramic",
+    "brush",
+    "caddy",
+    "kitchen",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/dresserwares.py#pantry-display",
+  "description": "Six tiers with brewing pots, a narrow brush tray, covered caddies and several stacks of bowls. Pick up any of the lids or tools. The origin is at floor height at the centre of the back.",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 12
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "A working dresser. Repeated pieces share the same resources. The jars, step, tray and tools remain separate objects.",
+  "parts": [
+    {
+      "id": "lb-pin-rack"
+    },
+    {
+      "id": "lb-ware-step",
+      "translation": [
+        -0.441,
+        0.153001,
+        0.078
+      ]
+    },
+    {
+      "id": "lb-kitchen-pan",
+      "state": "table",
+      "translation": [
+        -0.609,
+        0.249002,
+        0.227
+      ],
+      "rotation": [
+        0.0,
+        0.35020738,
+        0.0,
+        0.93667219
+      ],
+      "scale": [
+        1.242,
+        1.242,
+        1.242
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "translation": [
+        -0.303,
+        0.249002,
+        0.372
+      ],
+      "rotation": [
+        0.0,
+        -0.0348995,
+        0.0,
+        0.99939083
+      ],
+      "scale": [
+        1.347,
+        1.347,
+        1.347
+      ]
+    },
+    {
+      "id": "lb-pickle-caddy",
+      "state": "table",
+      "translation": [
+        -0.148,
+        0.249002,
+        0.191
+      ],
+      "rotation": [
+        0.0,
+        0.9799247,
+        0.0,
+        0.19936793
+      ],
+      "scale": [
+        0.949,
+        0.949,
+        0.949
+      ]
+    },
+    {
+      "id": "lb-ember-cup",
+      "state": "table",
+      "translation": [
+        -0.672,
+        0.249002,
+        0.423
+      ],
+      "rotation": [
+        0.0,
+        0.31730466,
+        0.0,
+        0.94832366
+      ],
+      "scale": [
+        0.942,
+        0.942,
+        0.942
+      ]
+    },
+    {
+      "id": "lb-turned-crock",
+      "state": "table",
+      "translation": [
+        -0.414,
+        0.249002,
+        0.181
+      ],
+      "rotation": [
+        0.0,
+        -0.72537437,
+        0.0,
+        0.68835458
+      ],
+      "scale": [
+        0.969,
+        0.969,
+        0.969
+      ]
+    },
+    {
+      "id": "lb-rubbed-ledge",
+      "translation": [
+        0.431,
+        0.153001,
+        0.098
+      ],
+      "scale": [
+        0.9511904761904761,
+        0.909375,
+        1.2292263610315186
+      ]
+    },
+    {
+      "id": "lb-round-brewing-pot",
+      "translation": [
+        0.224,
+        0.182102,
+        0.311
+      ],
+      "rotation": [
+        0.0,
+        -0.28401534,
+        0.0,
+        0.95881973
+      ],
+      "scale": [
+        1.087,
+        1.087,
+        1.087
+      ]
+    },
+    {
+      "id": "lb-dew-vial",
+      "state": "table",
+      "translation": [
+        0.465,
+        0.182102,
+        0.432
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ],
+      "scale": [
+        1.124,
+        1.124,
+        1.124
+      ]
+    },
+    {
+      "id": "lb-balm-store",
+      "state": "table",
+      "translation": [
+        0.661,
+        0.182102,
+        0.306
+      ],
+      "rotation": [
+        0.0,
+        -0.0784591,
+        0.0,
+        0.99691733
+      ],
+      "scale": [
+        0.951,
+        0.951,
+        0.951
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        0.469,
+        0.182102,
+        0.192
+      ],
+      "rotation": [
+        0.0,
+        -0.10452846,
+        0.0,
+        0.9945219
+      ],
+      "scale": [
+        0.777,
+        0.777,
+        0.777
+      ]
+    },
+    {
+      "id": "lb-florist-baluster",
+      "translation": [
+        -0.739,
+        0.661001,
+        0.326
+      ],
+      "rotation": [
+        0.0,
+        -0.19936793,
+        0.0,
+        0.9799247
+      ],
+      "scale": [
+        1.03,
+        1.03,
+        1.03
+      ]
+    },
+    {
+      "id": "lb-ember-cup",
+      "translation": [
+        -0.782,
+        0.661001,
+        0.534
+      ],
+      "rotation": [
+        0.0,
+        0.47715876,
+        0.0,
+        0.87881711
+      ],
+      "scale": [
+        1.058,
+        1.058,
+        1.058
+      ]
+    },
+    {
+      "id": "lb-balm-store",
+      "translation": [
+        -0.017,
+        0.661001,
+        0.191
+      ],
+      "rotation": [
+        0.0,
+        0.06104854,
+        0.0,
+        0.9981348
+      ],
+      "scale": [
+        0.988,
+        0.988,
+        0.988
+      ]
+    },
+    {
+      "id": "lb-rubbed-ledge",
+      "translation": [
+        -0.194,
+        0.661001,
+        0.308
+      ],
+      "scale": [
+        0.8833333333333333,
+        0.65625,
+        0.47277936962750716
+      ]
+    },
+    {
+      "id": "lb-kitchen-pan",
+      "state": "table",
+      "translation": [
+        -0.457,
+        0.682002,
+        0.367
+      ],
+      "rotation": [
+        0.0,
+        0.62932039,
+        0.0,
+        0.77714596
+      ],
+      "scale": [
+        0.994,
+        0.994,
+        0.994
+      ]
+    },
+    {
+      "id": "lb-quill-keeper",
+      "state": "table",
+      "translation": [
+        -0.159,
+        0.682002,
+        0.413
+      ],
+      "rotation": [
+        0.0,
+        -0.35020738,
+        0.0,
+        0.93667219
+      ],
+      "scale": [
+        1.042,
+        1.042,
+        1.042
+      ]
+    },
+    {
+      "id": "lb-sable-mop",
+      "state": "table",
+      "translation": [
+        -0.1307459,
+        0.8806821,
+        0.4521907
+      ],
+      "rotation": [
+        -0.34944906,
+        -0.376311,
+        0.58388683,
+        0.62876987
+      ],
+      "scale": [
+        1.237896,
+        1.237896,
+        1.237896
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "distant",
+      "translation": [
+        -0.1115188,
+        0.8643412,
+        0.4259694
+      ],
+      "rotation": [
+        -0.04896857,
+        -0.05446019,
+        0.66682501,
+        0.74160675
+      ],
+      "scale": [
+        1.267072,
+        1.267072,
+        1.267072
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "distant",
+      "translation": [
+        -0.104504,
+        0.8811336,
+        0.4178115
+      ],
+      "rotation": [
+        -0.06679579,
+        -0.07813212,
+        0.64636952,
+        0.75606887
+      ],
+      "scale": [
+        1.403574,
+        1.403574,
+        1.403574
+      ]
+    },
+    {
+      "id": "lb-sable-mop",
+      "state": "table",
+      "translation": [
+        -0.1218227,
+        0.8881311,
+        0.3826184
+      ],
+      "rotation": [
+        0.26037514,
+        0.2768049,
+        0.63375718,
+        0.67374748
+      ],
+      "scale": [
+        1.285828,
+        1.285828,
+        1.285828
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "distant",
+      "translation": [
+        -0.1469419,
+        0.8482714,
+        0.3641226
+      ],
+      "rotation": [
+        0.4102544,
+        0.48556452,
+        0.49820965,
+        0.58966564
+      ],
+      "scale": [
+        1.158704,
+        1.158704,
+        1.158704
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "distant",
+      "translation": [
+        -0.1640077,
+        0.8865054,
+        0.3633552
+      ],
+      "rotation": [
+        0.48417385,
+        0.52937165,
+        0.47018127,
+        0.51407287
+      ],
+      "scale": [
+        1.429624,
+        1.429624,
+        1.429624
+      ]
+    },
+    {
+      "id": "lb-sable-mop",
+      "state": "distant",
+      "translation": [
+        -0.199433,
+        0.873519,
+        0.3747479
+      ],
+      "rotation": [
+        0.60273769,
+        0.71979016,
+        0.22110761,
+        0.26404701
+      ],
+      "scale": [
+        1.209762,
+        1.209762,
+        1.209762
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "distant",
+      "translation": [
+        -0.1980571,
+        0.8604945,
+        0.3909118
+      ],
+      "rotation": [
+        0.67071654,
+        0.70106358,
+        0.16741494,
+        0.17498974
+      ],
+      "scale": [
+        1.230602,
+        1.230602,
+        1.230602
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        -0.2115847,
+        0.8704359,
+        0.4037752
+      ],
+      "rotation": [
+        0.64391372,
+        0.75088789,
+        0.09554429,
+        0.11141718
+      ],
+      "scale": [
+        1.322298,
+        1.322298,
+        1.322298
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "distant",
+      "translation": [
+        -0.2026564,
+        0.8931897,
+        0.4378592
+      ],
+      "rotation": [
+        0.65087278,
+        0.70800069,
+        -0.1854674,
+        -0.2017461
+      ],
+      "scale": [
+        1.478598,
+        1.478598,
+        1.478598
+      ]
+    },
+    {
+      "id": "lb-sable-mop",
+      "state": "distant",
+      "translation": [
+        -0.1824592,
+        0.8719035,
+        0.456103
+      ],
+      "rotation": [
+        0.59267571,
+        0.65314101,
+        -0.31672527,
+        -0.34903786
+      ],
+      "scale": [
+        1.18267,
+        1.18267,
+        1.18267
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "distant",
+      "translation": [
+        -0.1556698,
+        0.8772081,
+        0.4665155
+      ],
+      "rotation": [
+        0.45701243,
+        0.53314707,
+        -0.46335761,
+        -0.54054931
+      ],
+      "scale": [
+        1.373356,
+        1.373356,
+        1.373356
+      ]
+    },
+    {
+      "id": "lb-dew-vial",
+      "translation": [
+        0.055,
+        0.682002,
+        0.428
+      ],
+      "rotation": [
+        0.0,
+        0.43837115,
+        0.0,
+        0.89879405
+      ],
+      "scale": [
+        1.069,
+        1.069,
+        1.069
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "translation": [
+        -0.42,
+        0.661001,
+        0.551
+      ],
+      "rotation": [
+        0.0,
+        -0.50753836,
+        0.0,
+        0.86162916
+      ],
+      "scale": [
+        1.059,
+        1.059,
+        1.059
+      ]
+    },
+    {
+      "id": "lb-pickle-caddy",
+      "translation": [
+        0.293,
+        0.661001,
+        0.423
+      ],
+      "rotation": [
+        0.0,
+        0.16504761,
+        0.0,
+        0.9862856
+      ],
+      "scale": [
+        0.948,
+        0.948,
+        0.948
+      ]
+    },
+    {
+      "id": "lb-pickle-cover",
+      "translation": [
+        0.293,
+        0.8130609,
+        0.423
+      ],
+      "rotation": [
+        0.0,
+        0.16504761,
+        0.0,
+        0.9862856
+      ],
+      "scale": [
+        0.948,
+        0.948,
+        0.948
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "translation": [
+        0.593,
+        0.661001,
+        0.547
+      ],
+      "rotation": [
+        0.0,
+        -0.02617695,
+        0.0,
+        0.99965732
+      ],
+      "scale": [
+        0.938,
+        0.938,
+        0.938
+      ]
+    },
+    {
+      "id": "lb-pickle-caddy",
+      "state": "table",
+      "translation": [
+        0.583,
+        0.661001,
+        0.306
+      ],
+      "rotation": [
+        0.0,
+        0.80901699,
+        0.0,
+        0.58778525
+      ],
+      "scale": [
+        0.888,
+        0.888,
+        0.888
+      ]
+    },
+    {
+      "id": "lb-pickle-cover",
+      "state": "table",
+      "translation": [
+        0.583,
+        0.8034368,
+        0.306
+      ],
+      "rotation": [
+        0.0,
+        0.80901699,
+        0.0,
+        0.58778525
+      ],
+      "scale": [
+        0.888,
+        0.888,
+        0.888
+      ]
+    },
+    {
+      "id": "lb-turned-crock",
+      "state": "table",
+      "translation": [
+        0.781,
+        0.661001,
+        0.408
+      ],
+      "rotation": [
+        0.0,
+        0.21643961,
+        0.0,
+        0.97629601
+      ],
+      "scale": [
+        1.039,
+        1.039,
+        1.039
+      ]
+    },
+    {
+      "id": "lb-round-brewing-pot",
+      "state": "table",
+      "translation": [
+        0.307,
+        0.661001,
+        0.17
+      ],
+      "rotation": [
+        0.0,
+        0.09584575,
+        0.0,
+        0.9953962
+      ],
+      "scale": [
+        0.797,
+        0.797,
+        0.797
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        0.746,
+        0.661001,
+        0.154
+      ],
+      "rotation": [
+        0.0,
+        -0.65605903,
+        0.0,
+        0.75470958
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "table",
+      "translation": [
+        -0.382,
+        0.661001,
+        0.156
+      ],
+      "rotation": [
+        0.0,
+        -0.26723838,
+        0.0,
+        0.96363045
+      ],
+      "scale": [
+        1.196,
+        1.196,
+        1.196
+      ]
+    },
+    {
+      "id": "lb-pickle-caddy",
+      "state": "table",
+      "translation": [
+        -0.745,
+        1.051001,
+        0.338
+      ],
+      "rotation": [
+        0.0,
+        0.06104854,
+        0.0,
+        0.9981348
+      ],
+      "scale": [
+        1.311,
+        1.311,
+        1.311
+      ]
+    },
+    {
+      "id": "lb-quill-keeper",
+      "state": "table",
+      "translation": [
+        -0.473,
+        1.051001,
+        0.399
+      ],
+      "rotation": [
+        0.0,
+        -0.28401534,
+        0.0,
+        0.95881973
+      ],
+      "scale": [
+        0.887,
+        0.887,
+        0.887
+      ]
+    },
+    {
+      "id": "lb-balm-store",
+      "state": "table",
+      "translation": [
+        -0.368,
+        1.051001,
+        0.177
+      ],
+      "rotation": [
+        0.0,
+        0.58778525,
+        0.0,
+        0.80901699
+      ],
+      "scale": [
+        0.845,
+        0.845,
+        0.845
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "state": "table",
+      "translation": [
+        -0.204,
+        1.051001,
+        0.408
+      ],
+      "rotation": [
+        0.0,
+        0.15643447,
+        0.0,
+        0.98768834
+      ],
+      "scale": [
+        0.973,
+        0.973,
+        0.973
+      ]
+    },
+    {
+      "id": "lb-round-brewing-pot",
+      "state": "table",
+      "translation": [
+        0.002,
+        1.051001,
+        0.192
+      ],
+      "rotation": [
+        0.0,
+        0.33380686,
+        0.0,
+        0.94264149
+      ],
+      "scale": [
+        0.974,
+        0.974,
+        0.974
+      ]
+    },
+    {
+      "id": "lb-ember-cup",
+      "state": "table",
+      "translation": [
+        0.026,
+        1.051001,
+        0.412
+      ],
+      "rotation": [
+        0.0,
+        -0.39073113,
+        0.0,
+        0.92050485
+      ],
+      "scale": [
+        0.977,
+        0.977,
+        0.977
+      ]
+    },
+    {
+      "id": "lb-dew-vial",
+      "state": "table",
+      "translation": [
+        0.178,
+        1.051001,
+        0.361
+      ],
+      "rotation": [
+        0.0,
+        0.12186934,
+        0.0,
+        0.99254615
+      ],
+      "scale": [
+        0.949,
+        0.949,
+        0.949
+      ]
+    },
+    {
+      "id": "lb-pickle-caddy",
+      "state": "table",
+      "translation": [
+        0.383,
+        1.051001,
+        0.348
+      ],
+      "rotation": [
+        0.0,
+        0.49242356,
+        0.0,
+        0.8703557
+      ],
+      "scale": [
+        1.008,
+        1.008,
+        1.008
+      ]
+    },
+    {
+      "id": "lb-chestnut-urn",
+      "state": "table",
+      "translation": [
+        0.669,
+        1.051001,
+        0.206
+      ],
+      "rotation": [
+        0.0,
+        -0.0348995,
+        0.0,
+        0.99939083
+      ],
+      "scale": [
+        0.906,
+        0.906,
+        0.906
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "state": "table",
+      "translation": [
+        0.678,
+        1.051001,
+        0.425
+      ],
+      "rotation": [
+        0.0,
+        0.26723838,
+        0.0,
+        0.96363045
+      ],
+      "scale": [
+        0.871,
+        0.871,
+        0.871
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "state": "table",
+      "translation": [
+        0.678,
+        1.0695542,
+        0.425
+      ],
+      "rotation": [
+        0.0,
+        0.8703557,
+        0.0,
+        0.49242356
+      ],
+      "scale": [
+        0.871,
+        0.871,
+        0.871
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "state": "table",
+      "translation": [
+        0.678,
+        1.0881073,
+        0.425
+      ],
+      "rotation": [
+        0.0,
+        0.96363045,
+        0.0,
+        -0.26723838
+      ],
+      "scale": [
+        0.871,
+        0.871,
+        0.871
+      ]
+    },
+    {
+      "id": "lb-round-brewing-pot",
+      "state": "distant",
+      "translation": [
+        -0.682,
+        1.462001,
+        0.198
+      ],
+      "rotation": [
+        0.0,
+        0.33380686,
+        0.0,
+        0.94264149
+      ],
+      "scale": [
+        1.127,
+        1.127,
+        1.127
+      ]
+    },
+    {
+      "id": "lb-dew-vial",
+      "state": "distant",
+      "translation": [
+        -0.519,
+        1.462001,
+        0.381
+      ],
+      "rotation": [
+        0.0,
+        0.61566148,
+        0.0,
+        0.78801075
+      ],
+      "scale": [
+        1.313,
+        1.313,
+        1.313
+      ]
+    },
+    {
+      "id": "lb-pickle-caddy",
+      "state": "distant",
+      "translation": [
+        -0.304,
+        1.462001,
+        0.255
+      ],
+      "rotation": [
+        0.0,
+        -0.62932039,
+        0.0,
+        0.77714596
+      ],
+      "scale": [
+        1.098,
+        1.098,
+        1.098
+      ]
+    },
+    {
+      "id": "lb-pickle-cover",
+      "state": "distant",
+      "translation": [
+        -0.304,
+        1.638121,
+        0.255
+      ],
+      "rotation": [
+        0.0,
+        -0.62932039,
+        0.0,
+        0.77714596
+      ],
+      "scale": [
+        1.098,
+        1.098,
+        1.098
+      ]
+    },
+    {
+      "id": "lb-turned-crock",
+      "state": "distant",
+      "translation": [
+        -0.047,
+        1.462001,
+        0.218
+      ],
+      "rotation": [
+        0.0,
+        -0.15643447,
+        0.0,
+        0.98768834
+      ],
+      "scale": [
+        1.34,
+        1.34,
+        1.34
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "distant",
+      "translation": [
+        0.179,
+        1.462001,
+        0.175
+      ],
+      "rotation": [
+        0.0,
+        -0.28401534,
+        0.0,
+        0.95881973
+      ],
+      "scale": [
+        1.317,
+        1.317,
+        1.317
+      ]
+    },
+    {
+      "id": "lb-florist-baluster",
+      "state": "distant",
+      "translation": [
+        0.471,
+        1.462001,
+        0.198
+      ],
+      "rotation": [
+        0.0,
+        0.08715574,
+        0.0,
+        0.9961947
+      ],
+      "scale": [
+        1.116,
+        1.116,
+        1.116
+      ]
+    },
+    {
+      "id": "lb-kitchen-pan",
+      "state": "distant",
+      "translation": [
+        0.758,
+        1.462001,
+        0.279
+      ],
+      "rotation": [
+        0.0,
+        0.32556815,
+        0.0,
+        0.94551858
+      ],
+      "scale": [
+        1.056,
+        1.056,
+        1.056
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "state": "distant",
+      "translation": [
+        0.061,
+        1.462001,
+        0.392
+      ],
+      "scale": [
+        0.961,
+        0.961,
+        0.961
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "state": "distant",
+      "translation": [
+        0.061,
+        1.4824713,
+        0.392
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ],
+      "scale": [
+        0.961,
+        0.961,
+        0.961
+      ]
+    },
+    {
+      "id": "lb-supper-basin",
+      "state": "distant",
+      "translation": [
+        0.061,
+        1.5029415,
+        0.392
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.961,
+        0.961,
+        0.961
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "distant",
+      "translation": [
+        -0.745,
+        1.829001,
+        0.156
+      ],
+      "rotation": [
+        0.0,
+        0.06104854,
+        0.0,
+        0.9981348
+      ],
+      "scale": [
+        1.211,
+        1.211,
+        1.211
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "distant",
+      "translation": [
+        -0.536,
+        1.829001,
+        0.194
+      ],
+      "rotation": [
+        0.0,
+        0.35020738,
+        0.0,
+        0.93667219
+      ],
+      "scale": [
+        0.953,
+        0.953,
+        0.953
+      ]
+    },
+    {
+      "id": "lb-balm-store",
+      "state": "distant",
+      "translation": [
+        -0.231,
+        1.829001,
+        0.226
+      ],
+      "rotation": [
+        0.0,
+        -0.22495105,
+        0.0,
+        0.97437006
+      ],
+      "scale": [
+        1.011,
+        1.011,
+        1.011
+      ]
+    },
+    {
+      "id": "lb-ember-cup",
+      "state": "distant",
+      "translation": [
+        -0.464,
+        1.829001,
+        0.358
+      ],
+      "rotation": [
+        0.0,
+        0.5591929,
+        0.0,
+        0.82903757
+      ],
+      "scale": [
+        1.112,
+        1.112,
+        1.112
+      ]
+    },
+    {
+      "id": "lb-pickle-caddy",
+      "state": "distant",
+      "translation": [
+        0.184,
+        1.829001,
+        0.209
+      ],
+      "rotation": [
+        0.0,
+        -0.43837115,
+        0.0,
+        0.89879405
+      ],
+      "scale": [
+        1.119,
+        1.119,
+        1.119
+      ]
+    },
+    {
+      "id": "lb-pickle-cover",
+      "state": "distant",
+      "translation": [
+        0.184,
+        2.0084894,
+        0.209
+      ],
+      "rotation": [
+        0.0,
+        -0.43837115,
+        0.0,
+        0.89879405
+      ],
+      "scale": [
+        1.119,
+        1.119,
+        1.119
+      ]
+    },
+    {
+      "id": "lb-ash-brush-pot",
+      "state": "distant",
+      "translation": [
+        0.016,
+        1.829001,
+        0.367
+      ],
+      "rotation": [
+        0.0,
+        0.51503807,
+        0.0,
+        0.8571673
+      ],
+      "scale": [
+        1.313,
+        1.313,
+        1.313
+      ]
+    },
+    {
+      "id": "lb-round-brewing-pot",
+      "state": "distant",
+      "translation": [
+        0.666,
+        1.829001,
+        0.286
+      ],
+      "rotation": [
+        0.0,
+        -0.74314483,
+        0.0,
+        0.66913061
+      ],
+      "scale": [
+        0.898,
+        0.898,
+        0.898
+      ]
+    },
+    {
+      "id": "lb-balm-store",
+      "state": "distant",
+      "translation": [
+        -0.606,
+        2.191001,
+        0.241
+      ],
+      "rotation": [
+        0.0,
+        0.19936793,
+        0.0,
+        0.9799247
+      ],
+      "scale": [
+        1.131,
+        1.131,
+        1.131
+      ]
+    },
+    {
+      "id": "lb-florist-baluster",
+      "state": "distant",
+      "translation": [
+        -0.174,
+        2.191001,
+        0.234
+      ],
+      "rotation": [
+        0.0,
+        -0.28401534,
+        0.0,
+        0.95881973
+      ],
+      "scale": [
+        1.082,
+        1.082,
+        1.082
+      ]
+    },
+    {
+      "id": "lb-kitchen-pan",
+      "state": "distant",
+      "translation": [
+        0.272,
+        2.191001,
+        0.192
+      ],
+      "rotation": [
+        0.0,
+        0.05233596,
+        0.0,
+        0.99862953
+      ],
+      "scale": [
+        1.417,
+        1.417,
+        1.417
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "distant",
+      "translation": [
+        0.691,
+        2.191001,
+        0.245
+      ],
+      "rotation": [
+        0.0,
+        -0.09584575,
+        0.0,
+        0.9953962
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Six tiers with brewing pots, a narrow brush tray, covered caddies and several stacks of bowls. Pick up any of the lids or tools. The origin is at floor height at the centre of the back.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-pin-rack",
+          "state": "room"
+        },
+        {
+          "id": "lb-ware-step",
+          "state": "room",
+          "translation": [
+            -0.441,
+            0.153001,
+            0.078
+          ]
+        },
+        {
+          "id": "lb-kitchen-pan",
+          "state": "table",
+          "translation": [
+            -0.609,
+            0.249002,
+            0.227
+          ],
+          "rotation": [
+            0.0,
+            0.35020738,
+            0.0,
+            0.93667219
+          ],
+          "scale": [
+            1.242,
+            1.242,
+            1.242
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "table",
+          "translation": [
+            -0.303,
+            0.249002,
+            0.372
+          ],
+          "rotation": [
+            0.0,
+            -0.0348995,
+            0.0,
+            0.99939083
+          ],
+          "scale": [
+            1.347,
+            1.347,
+            1.347
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "table",
+          "translation": [
+            -0.148,
+            0.249002,
+            0.191
+          ],
+          "rotation": [
+            0.0,
+            0.9799247,
+            0.0,
+            0.19936793
+          ],
+          "scale": [
+            0.949,
+            0.949,
+            0.949
+          ]
+        },
+        {
+          "id": "lb-ember-cup",
+          "state": "distant",
+          "translation": [
+            -0.672,
+            0.249002,
+            0.423
+          ],
+          "rotation": [
+            0.0,
+            0.31730466,
+            0.0,
+            0.94832366
+          ],
+          "scale": [
+            0.942,
+            0.942,
+            0.942
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            -0.414,
+            0.249002,
+            0.181
+          ],
+          "rotation": [
+            0.0,
+            -0.72537437,
+            0.0,
+            0.68835458
+          ],
+          "scale": [
+            0.969,
+            0.969,
+            0.969
+          ]
+        },
+        {
+          "id": "lb-rubbed-ledge",
+          "state": "distant",
+          "translation": [
+            0.431,
+            0.153001,
+            0.098
+          ],
+          "scale": [
+            0.9511904761904761,
+            0.909375,
+            1.2292263610315186
+          ]
+        },
+        {
+          "id": "lb-round-brewing-pot",
+          "state": "table",
+          "translation": [
+            0.224,
+            0.182102,
+            0.311
+          ],
+          "rotation": [
+            0.0,
+            -0.28401534,
+            0.0,
+            0.95881973
+          ],
+          "scale": [
+            1.087,
+            1.087,
+            1.087
+          ]
+        },
+        {
+          "id": "lb-dew-vial",
+          "state": "distant",
+          "translation": [
+            0.465,
+            0.182102,
+            0.432
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ],
+          "scale": [
+            1.124,
+            1.124,
+            1.124
+          ]
+        },
+        {
+          "id": "lb-balm-store",
+          "state": "table",
+          "translation": [
+            0.661,
+            0.182102,
+            0.306
+          ],
+          "rotation": [
+            0.0,
+            -0.0784591,
+            0.0,
+            0.99691733
+          ],
+          "scale": [
+            0.951,
+            0.951,
+            0.951
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.469,
+            0.182102,
+            0.192
+          ],
+          "rotation": [
+            0.0,
+            -0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            0.777,
+            0.777,
+            0.777
+          ]
+        },
+        {
+          "id": "lb-florist-baluster",
+          "state": "table",
+          "translation": [
+            -0.739,
+            0.661001,
+            0.326
+          ],
+          "rotation": [
+            0.0,
+            -0.19936793,
+            0.0,
+            0.9799247
+          ],
+          "scale": [
+            1.03,
+            1.03,
+            1.03
+          ]
+        },
+        {
+          "id": "lb-ember-cup",
+          "state": "table",
+          "translation": [
+            -0.782,
+            0.661001,
+            0.534
+          ],
+          "rotation": [
+            0.0,
+            0.47715876,
+            0.0,
+            0.87881711
+          ],
+          "scale": [
+            1.058,
+            1.058,
+            1.058
+          ]
+        },
+        {
+          "id": "lb-balm-store",
+          "state": "table",
+          "translation": [
+            -0.017,
+            0.661001,
+            0.191
+          ],
+          "rotation": [
+            0.0,
+            0.06104854,
+            0.0,
+            0.9981348
+          ],
+          "scale": [
+            0.988,
+            0.988,
+            0.988
+          ]
+        },
+        {
+          "id": "lb-rubbed-ledge",
+          "state": "distant",
+          "translation": [
+            -0.194,
+            0.661001,
+            0.308
+          ],
+          "scale": [
+            0.8833333333333333,
+            0.65625,
+            0.47277936962750716
+          ]
+        },
+        {
+          "id": "lb-kitchen-pan",
+          "state": "table",
+          "translation": [
+            -0.457,
+            0.682002,
+            0.367
+          ],
+          "rotation": [
+            0.0,
+            0.62932039,
+            0.0,
+            0.77714596
+          ],
+          "scale": [
+            0.994,
+            0.994,
+            0.994
+          ]
+        },
+        {
+          "id": "lb-quill-keeper",
+          "state": "distant",
+          "translation": [
+            -0.159,
+            0.682002,
+            0.413
+          ],
+          "rotation": [
+            0.0,
+            -0.35020738,
+            0.0,
+            0.93667219
+          ],
+          "scale": [
+            1.042,
+            1.042,
+            1.042
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            -0.1316908,
+            0.8808843,
+            0.4504287
+          ],
+          "rotation": [
+            -0.35146583,
+            -0.37442808,
+            0.58725661,
+            0.62562374
+          ],
+          "scale": [
+            1.237896,
+            1.237896,
+            1.237896
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.115188,
+            0.8647919,
+            0.4254275
+          ],
+          "rotation": [
+            -0.04956023,
+            -0.05392233,
+            0.67488196,
+            0.73428231
+          ],
+          "scale": [
+            1.267072,
+            1.267072,
+            1.267072
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.1055259,
+            0.8813226,
+            0.417598
+          ],
+          "rotation": [
+            -0.06701422,
+            -0.07794485,
+            0.64848317,
+            0.75425676
+          ],
+          "scale": [
+            1.403574,
+            1.403574,
+            1.403574
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            -0.1231761,
+            0.8882997,
+            0.3839563
+          ],
+          "rotation": [
+            0.26173314,
+            0.27552119,
+            0.6370626,
+            0.67062291
+          ],
+          "scale": [
+            1.285828,
+            1.285828,
+            1.285828
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.1476216,
+            0.8489235,
+            0.3676003
+          ],
+          "rotation": [
+            0.4158175,
+            0.48080909,
+            0.50496543,
+            0.58389069
+          ],
+          "scale": [
+            1.158704,
+            1.158704,
+            1.158704
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.1640446,
+            0.8863558,
+            0.3620954
+          ],
+          "rotation": [
+            0.48243125,
+            0.53096021,
+            0.46848904,
+            0.51561552
+          ],
+          "scale": [
+            1.429624,
+            1.429624,
+            1.429624
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            -0.1989999,
+            0.8736383,
+            0.3751152
+          ],
+          "rotation": [
+            0.60387977,
+            0.71883226,
+            0.22152657,
+            0.26369561
+          ],
+          "scale": [
+            1.209762,
+            1.209762,
+            1.209762
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.196547,
+            0.8606056,
+            0.3917157
+          ],
+          "rotation": [
+            0.67432356,
+            0.69759484,
+            0.16831527,
+            0.17412392
+          ],
+          "scale": [
+            1.230602,
+            1.230602,
+            1.230602
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.2084088,
+            0.8710037,
+            0.4047389
+          ],
+          "rotation": [
+            0.65096439,
+            0.74478376,
+            0.09659048,
+            0.11051145
+          ],
+          "scale": [
+            1.322298,
+            1.322298,
+            1.322298
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.1997289,
+            0.8935393,
+            0.4360435
+          ],
+          "rotation": [
+            0.65698695,
+            0.70233077,
+            -0.18720964,
+            -0.20013044
+          ],
+          "scale": [
+            1.478598,
+            1.478598,
+            1.478598
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            -0.181268,
+            0.8721686,
+            0.4543208
+          ],
+          "rotation": [
+            0.59661269,
+            0.64954674,
+            -0.31882919,
+            -0.34711709
+          ],
+          "scale": [
+            1.18267,
+            1.18267,
+            1.18267
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.1556385,
+            0.8767819,
+            0.4687869
+          ],
+          "rotation": [
+            0.45368165,
+            0.53598426,
+            -0.45998059,
+            -0.54342589
+          ],
+          "scale": [
+            1.373356,
+            1.373356,
+            1.373356
+          ]
+        },
+        {
+          "id": "lb-dew-vial",
+          "state": "table",
+          "translation": [
+            0.055,
+            0.682002,
+            0.428
+          ],
+          "rotation": [
+            0.0,
+            0.43837115,
+            0.0,
+            0.89879405
+          ],
+          "scale": [
+            1.069,
+            1.069,
+            1.069
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "table",
+          "translation": [
+            -0.42,
+            0.661001,
+            0.551
+          ],
+          "rotation": [
+            0.0,
+            -0.50753836,
+            0.0,
+            0.86162916
+          ],
+          "scale": [
+            1.059,
+            1.059,
+            1.059
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "table",
+          "translation": [
+            0.293,
+            0.661001,
+            0.423
+          ],
+          "rotation": [
+            0.0,
+            0.16504761,
+            0.0,
+            0.9862856
+          ],
+          "scale": [
+            0.948,
+            0.948,
+            0.948
+          ]
+        },
+        {
+          "id": "lb-pickle-cover",
+          "state": "table",
+          "translation": [
+            0.293,
+            0.8130609,
+            0.423
+          ],
+          "rotation": [
+            0.0,
+            0.16504761,
+            0.0,
+            0.9862856
+          ],
+          "scale": [
+            0.948,
+            0.948,
+            0.948
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "table",
+          "translation": [
+            0.593,
+            0.661001,
+            0.547
+          ],
+          "rotation": [
+            0.0,
+            -0.02617695,
+            0.0,
+            0.99965732
+          ],
+          "scale": [
+            0.938,
+            0.938,
+            0.938
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            0.583,
+            0.661001,
+            0.306
+          ],
+          "rotation": [
+            0.0,
+            0.80901699,
+            0.0,
+            0.58778525
+          ],
+          "scale": [
+            0.888,
+            0.888,
+            0.888
+          ]
+        },
+        {
+          "id": "lb-pickle-cover",
+          "state": "distant",
+          "translation": [
+            0.583,
+            0.8034368,
+            0.306
+          ],
+          "rotation": [
+            0.0,
+            0.80901699,
+            0.0,
+            0.58778525
+          ],
+          "scale": [
+            0.888,
+            0.888,
+            0.888
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            0.781,
+            0.661001,
+            0.408
+          ],
+          "rotation": [
+            0.0,
+            0.21643961,
+            0.0,
+            0.97629601
+          ],
+          "scale": [
+            1.039,
+            1.039,
+            1.039
+          ]
+        },
+        {
+          "id": "lb-round-brewing-pot",
+          "state": "table",
+          "translation": [
+            0.307,
+            0.661001,
+            0.17
+          ],
+          "rotation": [
+            0.0,
+            0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            0.797,
+            0.797,
+            0.797
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.746,
+            0.661001,
+            0.154
+          ],
+          "rotation": [
+            0.0,
+            -0.65605903,
+            0.0,
+            0.75470958
+          ],
+          "scale": [
+            1.18,
+            1.18,
+            1.18
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.382,
+            0.661001,
+            0.156
+          ],
+          "rotation": [
+            0.0,
+            -0.26723838,
+            0.0,
+            0.96363045
+          ],
+          "scale": [
+            1.196,
+            1.196,
+            1.196
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            -0.745,
+            1.051001,
+            0.338
+          ],
+          "rotation": [
+            0.0,
+            0.06104854,
+            0.0,
+            0.9981348
+          ],
+          "scale": [
+            1.311,
+            1.311,
+            1.311
+          ]
+        },
+        {
+          "id": "lb-quill-keeper",
+          "state": "distant",
+          "translation": [
+            -0.473,
+            1.051001,
+            0.399
+          ],
+          "rotation": [
+            0.0,
+            -0.28401534,
+            0.0,
+            0.95881973
+          ],
+          "scale": [
+            0.887,
+            0.887,
+            0.887
+          ]
+        },
+        {
+          "id": "lb-balm-store",
+          "state": "distant",
+          "translation": [
+            -0.368,
+            1.051001,
+            0.177
+          ],
+          "rotation": [
+            0.0,
+            0.58778525,
+            0.0,
+            0.80901699
+          ],
+          "scale": [
+            0.845,
+            0.845,
+            0.845
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            -0.204,
+            1.051001,
+            0.408
+          ],
+          "rotation": [
+            0.0,
+            0.15643447,
+            0.0,
+            0.98768834
+          ],
+          "scale": [
+            0.973,
+            0.973,
+            0.973
+          ]
+        },
+        {
+          "id": "lb-round-brewing-pot",
+          "state": "distant",
+          "translation": [
+            0.002,
+            1.051001,
+            0.192
+          ],
+          "rotation": [
+            0.0,
+            0.33380686,
+            0.0,
+            0.94264149
+          ],
+          "scale": [
+            0.974,
+            0.974,
+            0.974
+          ]
+        },
+        {
+          "id": "lb-ember-cup",
+          "state": "distant",
+          "translation": [
+            0.026,
+            1.051001,
+            0.412
+          ],
+          "rotation": [
+            0.0,
+            -0.39073113,
+            0.0,
+            0.92050485
+          ],
+          "scale": [
+            0.977,
+            0.977,
+            0.977
+          ]
+        },
+        {
+          "id": "lb-dew-vial",
+          "state": "distant",
+          "translation": [
+            0.178,
+            1.051001,
+            0.361
+          ],
+          "rotation": [
+            0.0,
+            0.12186934,
+            0.0,
+            0.99254615
+          ],
+          "scale": [
+            0.949,
+            0.949,
+            0.949
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            0.383,
+            1.051001,
+            0.348
+          ],
+          "rotation": [
+            0.0,
+            0.49242356,
+            0.0,
+            0.8703557
+          ],
+          "scale": [
+            1.008,
+            1.008,
+            1.008
+          ]
+        },
+        {
+          "id": "lb-chestnut-urn",
+          "state": "distant",
+          "translation": [
+            0.669,
+            1.051001,
+            0.206
+          ],
+          "rotation": [
+            0.0,
+            -0.0348995,
+            0.0,
+            0.99939083
+          ],
+          "scale": [
+            0.906,
+            0.906,
+            0.906
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.678,
+            1.051001,
+            0.425
+          ],
+          "rotation": [
+            0.0,
+            0.26723838,
+            0.0,
+            0.96363045
+          ],
+          "scale": [
+            0.871,
+            0.871,
+            0.871
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.678,
+            1.0695542,
+            0.425
+          ],
+          "rotation": [
+            0.0,
+            0.8703557,
+            0.0,
+            0.49242356
+          ],
+          "scale": [
+            0.871,
+            0.871,
+            0.871
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.678,
+            1.0881073,
+            0.425
+          ],
+          "rotation": [
+            0.0,
+            0.96363045,
+            0.0,
+            -0.26723838
+          ],
+          "scale": [
+            0.871,
+            0.871,
+            0.871
+          ]
+        },
+        {
+          "id": "lb-round-brewing-pot",
+          "state": "distant",
+          "translation": [
+            -0.682,
+            1.462001,
+            0.198
+          ],
+          "rotation": [
+            0.0,
+            0.33380686,
+            0.0,
+            0.94264149
+          ],
+          "scale": [
+            1.127,
+            1.127,
+            1.127
+          ]
+        },
+        {
+          "id": "lb-dew-vial",
+          "state": "distant",
+          "translation": [
+            -0.519,
+            1.462001,
+            0.381
+          ],
+          "rotation": [
+            0.0,
+            0.61566148,
+            0.0,
+            0.78801075
+          ],
+          "scale": [
+            1.313,
+            1.313,
+            1.313
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            -0.304,
+            1.462001,
+            0.255
+          ],
+          "rotation": [
+            0.0,
+            -0.62932039,
+            0.0,
+            0.77714596
+          ],
+          "scale": [
+            1.098,
+            1.098,
+            1.098
+          ]
+        },
+        {
+          "id": "lb-pickle-cover",
+          "state": "distant",
+          "translation": [
+            -0.304,
+            1.638121,
+            0.255
+          ],
+          "rotation": [
+            0.0,
+            -0.62932039,
+            0.0,
+            0.77714596
+          ],
+          "scale": [
+            1.098,
+            1.098,
+            1.098
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            -0.047,
+            1.462001,
+            0.218
+          ],
+          "rotation": [
+            0.0,
+            -0.15643447,
+            0.0,
+            0.98768834
+          ],
+          "scale": [
+            1.34,
+            1.34,
+            1.34
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.179,
+            1.462001,
+            0.175
+          ],
+          "rotation": [
+            0.0,
+            -0.28401534,
+            0.0,
+            0.95881973
+          ],
+          "scale": [
+            1.317,
+            1.317,
+            1.317
+          ]
+        },
+        {
+          "id": "lb-florist-baluster",
+          "state": "distant",
+          "translation": [
+            0.471,
+            1.462001,
+            0.198
+          ],
+          "rotation": [
+            0.0,
+            0.08715574,
+            0.0,
+            0.9961947
+          ],
+          "scale": [
+            1.116,
+            1.116,
+            1.116
+          ]
+        },
+        {
+          "id": "lb-kitchen-pan",
+          "state": "distant",
+          "translation": [
+            0.758,
+            1.462001,
+            0.279
+          ],
+          "rotation": [
+            0.0,
+            0.32556815,
+            0.0,
+            0.94551858
+          ],
+          "scale": [
+            1.056,
+            1.056,
+            1.056
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.061,
+            1.462001,
+            0.392
+          ],
+          "scale": [
+            0.961,
+            0.961,
+            0.961
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.061,
+            1.4824713,
+            0.392
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.961,
+            0.961,
+            0.961
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.061,
+            1.5029415,
+            0.392
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.961,
+            0.961,
+            0.961
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.745,
+            1.829001,
+            0.156
+          ],
+          "rotation": [
+            0.0,
+            0.06104854,
+            0.0,
+            0.9981348
+          ],
+          "scale": [
+            1.211,
+            1.211,
+            1.211
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.536,
+            1.829001,
+            0.194
+          ],
+          "rotation": [
+            0.0,
+            0.35020738,
+            0.0,
+            0.93667219
+          ],
+          "scale": [
+            0.953,
+            0.953,
+            0.953
+          ]
+        },
+        {
+          "id": "lb-balm-store",
+          "state": "distant",
+          "translation": [
+            -0.231,
+            1.829001,
+            0.226
+          ],
+          "rotation": [
+            0.0,
+            -0.22495105,
+            0.0,
+            0.97437006
+          ],
+          "scale": [
+            1.011,
+            1.011,
+            1.011
+          ]
+        },
+        {
+          "id": "lb-ember-cup",
+          "state": "distant",
+          "translation": [
+            -0.464,
+            1.829001,
+            0.358
+          ],
+          "rotation": [
+            0.0,
+            0.5591929,
+            0.0,
+            0.82903757
+          ],
+          "scale": [
+            1.112,
+            1.112,
+            1.112
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            0.184,
+            1.829001,
+            0.209
+          ],
+          "rotation": [
+            0.0,
+            -0.43837115,
+            0.0,
+            0.89879405
+          ],
+          "scale": [
+            1.119,
+            1.119,
+            1.119
+          ]
+        },
+        {
+          "id": "lb-pickle-cover",
+          "state": "distant",
+          "translation": [
+            0.184,
+            2.0084894,
+            0.209
+          ],
+          "rotation": [
+            0.0,
+            -0.43837115,
+            0.0,
+            0.89879405
+          ],
+          "scale": [
+            1.119,
+            1.119,
+            1.119
+          ]
+        },
+        {
+          "id": "lb-ash-brush-pot",
+          "state": "distant",
+          "translation": [
+            0.016,
+            1.829001,
+            0.367
+          ],
+          "rotation": [
+            0.0,
+            0.51503807,
+            0.0,
+            0.8571673
+          ],
+          "scale": [
+            1.313,
+            1.313,
+            1.313
+          ]
+        },
+        {
+          "id": "lb-round-brewing-pot",
+          "state": "distant",
+          "translation": [
+            0.666,
+            1.829001,
+            0.286
+          ],
+          "rotation": [
+            0.0,
+            -0.74314483,
+            0.0,
+            0.66913061
+          ],
+          "scale": [
+            0.898,
+            0.898,
+            0.898
+          ]
+        },
+        {
+          "id": "lb-balm-store",
+          "state": "distant",
+          "translation": [
+            -0.606,
+            2.191001,
+            0.241
+          ],
+          "rotation": [
+            0.0,
+            0.19936793,
+            0.0,
+            0.9799247
+          ],
+          "scale": [
+            1.131,
+            1.131,
+            1.131
+          ]
+        },
+        {
+          "id": "lb-florist-baluster",
+          "state": "distant",
+          "translation": [
+            -0.174,
+            2.191001,
+            0.234
+          ],
+          "rotation": [
+            0.0,
+            -0.28401534,
+            0.0,
+            0.95881973
+          ],
+          "scale": [
+            1.082,
+            1.082,
+            1.082
+          ]
+        },
+        {
+          "id": "lb-kitchen-pan",
+          "state": "distant",
+          "translation": [
+            0.272,
+            2.191001,
+            0.192
+          ],
+          "rotation": [
+            0.0,
+            0.05233596,
+            0.0,
+            0.99862953
+          ],
+          "scale": [
+            1.417,
+            1.417,
+            1.417
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.691,
+            2.191001,
+            0.245
+          ],
+          "rotation": [
+            0.0,
+            -0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-pin-rack",
+          "state": "distant"
+        },
+        {
+          "id": "lb-ware-step",
+          "state": "distant",
+          "translation": [
+            -0.441,
+            0.153001,
+            0.078
+          ]
+        },
+        {
+          "id": "lb-kitchen-pan",
+          "state": "distant",
+          "translation": [
+            -0.609,
+            0.249002,
+            0.227
+          ],
+          "rotation": [
+            0.0,
+            0.35020738,
+            0.0,
+            0.93667219
+          ],
+          "scale": [
+            1.242,
+            1.242,
+            1.242
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            -0.303,
+            0.249002,
+            0.372
+          ],
+          "rotation": [
+            0.0,
+            -0.0348995,
+            0.0,
+            0.99939083
+          ],
+          "scale": [
+            1.347,
+            1.347,
+            1.347
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            -0.148,
+            0.249002,
+            0.191
+          ],
+          "rotation": [
+            0.0,
+            0.9799247,
+            0.0,
+            0.19936793
+          ],
+          "scale": [
+            0.949,
+            0.949,
+            0.949
+          ]
+        },
+        {
+          "id": "lb-ember-cup",
+          "state": "distant",
+          "translation": [
+            -0.672,
+            0.249002,
+            0.423
+          ],
+          "rotation": [
+            0.0,
+            0.31730466,
+            0.0,
+            0.94832366
+          ],
+          "scale": [
+            0.942,
+            0.942,
+            0.942
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            -0.414,
+            0.249002,
+            0.181
+          ],
+          "rotation": [
+            0.0,
+            -0.72537437,
+            0.0,
+            0.68835458
+          ],
+          "scale": [
+            0.969,
+            0.969,
+            0.969
+          ]
+        },
+        {
+          "id": "lb-rubbed-ledge",
+          "state": "distant",
+          "translation": [
+            0.431,
+            0.153001,
+            0.098
+          ],
+          "scale": [
+            0.9511904761904761,
+            0.909375,
+            1.2292263610315186
+          ]
+        },
+        {
+          "id": "lb-round-brewing-pot",
+          "state": "distant",
+          "translation": [
+            0.224,
+            0.182102,
+            0.311
+          ],
+          "rotation": [
+            0.0,
+            -0.28401534,
+            0.0,
+            0.95881973
+          ],
+          "scale": [
+            1.087,
+            1.087,
+            1.087
+          ]
+        },
+        {
+          "id": "lb-dew-vial",
+          "state": "distant",
+          "translation": [
+            0.465,
+            0.182102,
+            0.432
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ],
+          "scale": [
+            1.124,
+            1.124,
+            1.124
+          ]
+        },
+        {
+          "id": "lb-balm-store",
+          "state": "distant",
+          "translation": [
+            0.661,
+            0.182102,
+            0.306
+          ],
+          "rotation": [
+            0.0,
+            -0.0784591,
+            0.0,
+            0.99691733
+          ],
+          "scale": [
+            0.951,
+            0.951,
+            0.951
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.469,
+            0.182102,
+            0.192
+          ],
+          "rotation": [
+            0.0,
+            -0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            0.777,
+            0.777,
+            0.777
+          ]
+        },
+        {
+          "id": "lb-florist-baluster",
+          "state": "distant",
+          "translation": [
+            -0.739,
+            0.661001,
+            0.326
+          ],
+          "rotation": [
+            0.0,
+            -0.19936793,
+            0.0,
+            0.9799247
+          ],
+          "scale": [
+            1.03,
+            1.03,
+            1.03
+          ]
+        },
+        {
+          "id": "lb-ember-cup",
+          "state": "distant",
+          "translation": [
+            -0.782,
+            0.661001,
+            0.534
+          ],
+          "rotation": [
+            0.0,
+            0.47715876,
+            0.0,
+            0.87881711
+          ],
+          "scale": [
+            1.058,
+            1.058,
+            1.058
+          ]
+        },
+        {
+          "id": "lb-balm-store",
+          "state": "distant",
+          "translation": [
+            -0.017,
+            0.661001,
+            0.191
+          ],
+          "rotation": [
+            0.0,
+            0.06104854,
+            0.0,
+            0.9981348
+          ],
+          "scale": [
+            0.988,
+            0.988,
+            0.988
+          ]
+        },
+        {
+          "id": "lb-rubbed-ledge",
+          "state": "distant",
+          "translation": [
+            -0.194,
+            0.661001,
+            0.308
+          ],
+          "scale": [
+            0.8833333333333333,
+            0.65625,
+            0.47277936962750716
+          ]
+        },
+        {
+          "id": "lb-kitchen-pan",
+          "state": "distant",
+          "translation": [
+            -0.457,
+            0.682002,
+            0.367
+          ],
+          "rotation": [
+            0.0,
+            0.62932039,
+            0.0,
+            0.77714596
+          ],
+          "scale": [
+            0.994,
+            0.994,
+            0.994
+          ]
+        },
+        {
+          "id": "lb-quill-keeper",
+          "state": "distant",
+          "translation": [
+            -0.159,
+            0.682002,
+            0.413
+          ],
+          "rotation": [
+            0.0,
+            -0.35020738,
+            0.0,
+            0.93667219
+          ],
+          "scale": [
+            1.042,
+            1.042,
+            1.042
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            -0.1316908,
+            0.8808843,
+            0.4504287
+          ],
+          "rotation": [
+            -0.35146583,
+            -0.37442808,
+            0.58725661,
+            0.62562374
+          ],
+          "scale": [
+            1.237896,
+            1.237896,
+            1.237896
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.115188,
+            0.8647919,
+            0.4254275
+          ],
+          "rotation": [
+            -0.04956023,
+            -0.05392233,
+            0.67488196,
+            0.73428231
+          ],
+          "scale": [
+            1.267072,
+            1.267072,
+            1.267072
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.1055259,
+            0.8813226,
+            0.417598
+          ],
+          "rotation": [
+            -0.06701422,
+            -0.07794485,
+            0.64848317,
+            0.75425676
+          ],
+          "scale": [
+            1.403574,
+            1.403574,
+            1.403574
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            -0.1231761,
+            0.8882997,
+            0.3839563
+          ],
+          "rotation": [
+            0.26173314,
+            0.27552119,
+            0.6370626,
+            0.67062291
+          ],
+          "scale": [
+            1.285828,
+            1.285828,
+            1.285828
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.1476216,
+            0.8489235,
+            0.3676003
+          ],
+          "rotation": [
+            0.4158175,
+            0.48080909,
+            0.50496543,
+            0.58389069
+          ],
+          "scale": [
+            1.158704,
+            1.158704,
+            1.158704
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.1640446,
+            0.8863558,
+            0.3620954
+          ],
+          "rotation": [
+            0.48243125,
+            0.53096021,
+            0.46848904,
+            0.51561552
+          ],
+          "scale": [
+            1.429624,
+            1.429624,
+            1.429624
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            -0.1989999,
+            0.8736383,
+            0.3751152
+          ],
+          "rotation": [
+            0.60387977,
+            0.71883226,
+            0.22152657,
+            0.26369561
+          ],
+          "scale": [
+            1.209762,
+            1.209762,
+            1.209762
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.196547,
+            0.8606056,
+            0.3917157
+          ],
+          "rotation": [
+            0.67432356,
+            0.69759484,
+            0.16831527,
+            0.17412392
+          ],
+          "scale": [
+            1.230602,
+            1.230602,
+            1.230602
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.2084088,
+            0.8710037,
+            0.4047389
+          ],
+          "rotation": [
+            0.65096439,
+            0.74478376,
+            0.09659048,
+            0.11051145
+          ],
+          "scale": [
+            1.322298,
+            1.322298,
+            1.322298
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.1997289,
+            0.8935393,
+            0.4360435
+          ],
+          "rotation": [
+            0.65698695,
+            0.70233077,
+            -0.18720964,
+            -0.20013044
+          ],
+          "scale": [
+            1.478598,
+            1.478598,
+            1.478598
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            -0.181268,
+            0.8721686,
+            0.4543208
+          ],
+          "rotation": [
+            0.59661269,
+            0.64954674,
+            -0.31882919,
+            -0.34711709
+          ],
+          "scale": [
+            1.18267,
+            1.18267,
+            1.18267
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.1556385,
+            0.8767819,
+            0.4687869
+          ],
+          "rotation": [
+            0.45368165,
+            0.53598426,
+            -0.45998059,
+            -0.54342589
+          ],
+          "scale": [
+            1.373356,
+            1.373356,
+            1.373356
+          ]
+        },
+        {
+          "id": "lb-dew-vial",
+          "state": "distant",
+          "translation": [
+            0.055,
+            0.682002,
+            0.428
+          ],
+          "rotation": [
+            0.0,
+            0.43837115,
+            0.0,
+            0.89879405
+          ],
+          "scale": [
+            1.069,
+            1.069,
+            1.069
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            -0.42,
+            0.661001,
+            0.551
+          ],
+          "rotation": [
+            0.0,
+            -0.50753836,
+            0.0,
+            0.86162916
+          ],
+          "scale": [
+            1.059,
+            1.059,
+            1.059
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            0.293,
+            0.661001,
+            0.423
+          ],
+          "rotation": [
+            0.0,
+            0.16504761,
+            0.0,
+            0.9862856
+          ],
+          "scale": [
+            0.948,
+            0.948,
+            0.948
+          ]
+        },
+        {
+          "id": "lb-pickle-cover",
+          "state": "distant",
+          "translation": [
+            0.293,
+            0.8130609,
+            0.423
+          ],
+          "rotation": [
+            0.0,
+            0.16504761,
+            0.0,
+            0.9862856
+          ],
+          "scale": [
+            0.948,
+            0.948,
+            0.948
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.593,
+            0.661001,
+            0.547
+          ],
+          "rotation": [
+            0.0,
+            -0.02617695,
+            0.0,
+            0.99965732
+          ],
+          "scale": [
+            0.938,
+            0.938,
+            0.938
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            0.583,
+            0.661001,
+            0.306
+          ],
+          "rotation": [
+            0.0,
+            0.80901699,
+            0.0,
+            0.58778525
+          ],
+          "scale": [
+            0.888,
+            0.888,
+            0.888
+          ]
+        },
+        {
+          "id": "lb-pickle-cover",
+          "state": "distant",
+          "translation": [
+            0.583,
+            0.8034368,
+            0.306
+          ],
+          "rotation": [
+            0.0,
+            0.80901699,
+            0.0,
+            0.58778525
+          ],
+          "scale": [
+            0.888,
+            0.888,
+            0.888
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            0.781,
+            0.661001,
+            0.408
+          ],
+          "rotation": [
+            0.0,
+            0.21643961,
+            0.0,
+            0.97629601
+          ],
+          "scale": [
+            1.039,
+            1.039,
+            1.039
+          ]
+        },
+        {
+          "id": "lb-round-brewing-pot",
+          "state": "distant",
+          "translation": [
+            0.307,
+            0.661001,
+            0.17
+          ],
+          "rotation": [
+            0.0,
+            0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            0.797,
+            0.797,
+            0.797
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.746,
+            0.661001,
+            0.154
+          ],
+          "rotation": [
+            0.0,
+            -0.65605903,
+            0.0,
+            0.75470958
+          ],
+          "scale": [
+            1.18,
+            1.18,
+            1.18
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.382,
+            0.661001,
+            0.156
+          ],
+          "rotation": [
+            0.0,
+            -0.26723838,
+            0.0,
+            0.96363045
+          ],
+          "scale": [
+            1.196,
+            1.196,
+            1.196
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            -0.745,
+            1.051001,
+            0.338
+          ],
+          "rotation": [
+            0.0,
+            0.06104854,
+            0.0,
+            0.9981348
+          ],
+          "scale": [
+            1.311,
+            1.311,
+            1.311
+          ]
+        },
+        {
+          "id": "lb-quill-keeper",
+          "state": "distant",
+          "translation": [
+            -0.473,
+            1.051001,
+            0.399
+          ],
+          "rotation": [
+            0.0,
+            -0.28401534,
+            0.0,
+            0.95881973
+          ],
+          "scale": [
+            0.887,
+            0.887,
+            0.887
+          ]
+        },
+        {
+          "id": "lb-balm-store",
+          "state": "distant",
+          "translation": [
+            -0.368,
+            1.051001,
+            0.177
+          ],
+          "rotation": [
+            0.0,
+            0.58778525,
+            0.0,
+            0.80901699
+          ],
+          "scale": [
+            0.845,
+            0.845,
+            0.845
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            -0.204,
+            1.051001,
+            0.408
+          ],
+          "rotation": [
+            0.0,
+            0.15643447,
+            0.0,
+            0.98768834
+          ],
+          "scale": [
+            0.973,
+            0.973,
+            0.973
+          ]
+        },
+        {
+          "id": "lb-round-brewing-pot",
+          "state": "distant",
+          "translation": [
+            0.002,
+            1.051001,
+            0.192
+          ],
+          "rotation": [
+            0.0,
+            0.33380686,
+            0.0,
+            0.94264149
+          ],
+          "scale": [
+            0.974,
+            0.974,
+            0.974
+          ]
+        },
+        {
+          "id": "lb-ember-cup",
+          "state": "distant",
+          "translation": [
+            0.026,
+            1.051001,
+            0.412
+          ],
+          "rotation": [
+            0.0,
+            -0.39073113,
+            0.0,
+            0.92050485
+          ],
+          "scale": [
+            0.977,
+            0.977,
+            0.977
+          ]
+        },
+        {
+          "id": "lb-dew-vial",
+          "state": "distant",
+          "translation": [
+            0.178,
+            1.051001,
+            0.361
+          ],
+          "rotation": [
+            0.0,
+            0.12186934,
+            0.0,
+            0.99254615
+          ],
+          "scale": [
+            0.949,
+            0.949,
+            0.949
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            0.383,
+            1.051001,
+            0.348
+          ],
+          "rotation": [
+            0.0,
+            0.49242356,
+            0.0,
+            0.8703557
+          ],
+          "scale": [
+            1.008,
+            1.008,
+            1.008
+          ]
+        },
+        {
+          "id": "lb-chestnut-urn",
+          "state": "distant",
+          "translation": [
+            0.669,
+            1.051001,
+            0.206
+          ],
+          "rotation": [
+            0.0,
+            -0.0348995,
+            0.0,
+            0.99939083
+          ],
+          "scale": [
+            0.906,
+            0.906,
+            0.906
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.678,
+            1.051001,
+            0.425
+          ],
+          "rotation": [
+            0.0,
+            0.26723838,
+            0.0,
+            0.96363045
+          ],
+          "scale": [
+            0.871,
+            0.871,
+            0.871
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.678,
+            1.0695542,
+            0.425
+          ],
+          "rotation": [
+            0.0,
+            0.8703557,
+            0.0,
+            0.49242356
+          ],
+          "scale": [
+            0.871,
+            0.871,
+            0.871
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.678,
+            1.0881073,
+            0.425
+          ],
+          "rotation": [
+            0.0,
+            0.96363045,
+            0.0,
+            -0.26723838
+          ],
+          "scale": [
+            0.871,
+            0.871,
+            0.871
+          ]
+        },
+        {
+          "id": "lb-round-brewing-pot",
+          "state": "distant",
+          "translation": [
+            -0.682,
+            1.462001,
+            0.198
+          ],
+          "rotation": [
+            0.0,
+            0.33380686,
+            0.0,
+            0.94264149
+          ],
+          "scale": [
+            1.127,
+            1.127,
+            1.127
+          ]
+        },
+        {
+          "id": "lb-dew-vial",
+          "state": "distant",
+          "translation": [
+            -0.519,
+            1.462001,
+            0.381
+          ],
+          "rotation": [
+            0.0,
+            0.61566148,
+            0.0,
+            0.78801075
+          ],
+          "scale": [
+            1.313,
+            1.313,
+            1.313
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            -0.304,
+            1.462001,
+            0.255
+          ],
+          "rotation": [
+            0.0,
+            -0.62932039,
+            0.0,
+            0.77714596
+          ],
+          "scale": [
+            1.098,
+            1.098,
+            1.098
+          ]
+        },
+        {
+          "id": "lb-pickle-cover",
+          "state": "distant",
+          "translation": [
+            -0.304,
+            1.638121,
+            0.255
+          ],
+          "rotation": [
+            0.0,
+            -0.62932039,
+            0.0,
+            0.77714596
+          ],
+          "scale": [
+            1.098,
+            1.098,
+            1.098
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            -0.047,
+            1.462001,
+            0.218
+          ],
+          "rotation": [
+            0.0,
+            -0.15643447,
+            0.0,
+            0.98768834
+          ],
+          "scale": [
+            1.34,
+            1.34,
+            1.34
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.179,
+            1.462001,
+            0.175
+          ],
+          "rotation": [
+            0.0,
+            -0.28401534,
+            0.0,
+            0.95881973
+          ],
+          "scale": [
+            1.317,
+            1.317,
+            1.317
+          ]
+        },
+        {
+          "id": "lb-florist-baluster",
+          "state": "distant",
+          "translation": [
+            0.471,
+            1.462001,
+            0.198
+          ],
+          "rotation": [
+            0.0,
+            0.08715574,
+            0.0,
+            0.9961947
+          ],
+          "scale": [
+            1.116,
+            1.116,
+            1.116
+          ]
+        },
+        {
+          "id": "lb-kitchen-pan",
+          "state": "distant",
+          "translation": [
+            0.758,
+            1.462001,
+            0.279
+          ],
+          "rotation": [
+            0.0,
+            0.32556815,
+            0.0,
+            0.94551858
+          ],
+          "scale": [
+            1.056,
+            1.056,
+            1.056
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.061,
+            1.462001,
+            0.392
+          ],
+          "scale": [
+            0.961,
+            0.961,
+            0.961
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.061,
+            1.4824713,
+            0.392
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.961,
+            0.961,
+            0.961
+          ]
+        },
+        {
+          "id": "lb-supper-basin",
+          "state": "distant",
+          "translation": [
+            0.061,
+            1.5029415,
+            0.392
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.961,
+            0.961,
+            0.961
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.745,
+            1.829001,
+            0.156
+          ],
+          "rotation": [
+            0.0,
+            0.06104854,
+            0.0,
+            0.9981348
+          ],
+          "scale": [
+            1.211,
+            1.211,
+            1.211
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.536,
+            1.829001,
+            0.194
+          ],
+          "rotation": [
+            0.0,
+            0.35020738,
+            0.0,
+            0.93667219
+          ],
+          "scale": [
+            0.953,
+            0.953,
+            0.953
+          ]
+        },
+        {
+          "id": "lb-balm-store",
+          "state": "distant",
+          "translation": [
+            -0.231,
+            1.829001,
+            0.226
+          ],
+          "rotation": [
+            0.0,
+            -0.22495105,
+            0.0,
+            0.97437006
+          ],
+          "scale": [
+            1.011,
+            1.011,
+            1.011
+          ]
+        },
+        {
+          "id": "lb-ember-cup",
+          "state": "distant",
+          "translation": [
+            -0.464,
+            1.829001,
+            0.358
+          ],
+          "rotation": [
+            0.0,
+            0.5591929,
+            0.0,
+            0.82903757
+          ],
+          "scale": [
+            1.112,
+            1.112,
+            1.112
+          ]
+        },
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant",
+          "translation": [
+            0.184,
+            1.829001,
+            0.209
+          ],
+          "rotation": [
+            0.0,
+            -0.43837115,
+            0.0,
+            0.89879405
+          ],
+          "scale": [
+            1.119,
+            1.119,
+            1.119
+          ]
+        },
+        {
+          "id": "lb-pickle-cover",
+          "state": "distant",
+          "translation": [
+            0.184,
+            2.0084894,
+            0.209
+          ],
+          "rotation": [
+            0.0,
+            -0.43837115,
+            0.0,
+            0.89879405
+          ],
+          "scale": [
+            1.119,
+            1.119,
+            1.119
+          ]
+        },
+        {
+          "id": "lb-ash-brush-pot",
+          "state": "distant",
+          "translation": [
+            0.016,
+            1.829001,
+            0.367
+          ],
+          "rotation": [
+            0.0,
+            0.51503807,
+            0.0,
+            0.8571673
+          ],
+          "scale": [
+            1.313,
+            1.313,
+            1.313
+          ]
+        },
+        {
+          "id": "lb-round-brewing-pot",
+          "state": "distant",
+          "translation": [
+            0.666,
+            1.829001,
+            0.286
+          ],
+          "rotation": [
+            0.0,
+            -0.74314483,
+            0.0,
+            0.66913061
+          ],
+          "scale": [
+            0.898,
+            0.898,
+            0.898
+          ]
+        },
+        {
+          "id": "lb-balm-store",
+          "state": "distant",
+          "translation": [
+            -0.606,
+            2.191001,
+            0.241
+          ],
+          "rotation": [
+            0.0,
+            0.19936793,
+            0.0,
+            0.9799247
+          ],
+          "scale": [
+            1.131,
+            1.131,
+            1.131
+          ]
+        },
+        {
+          "id": "lb-florist-baluster",
+          "state": "distant",
+          "translation": [
+            -0.174,
+            2.191001,
+            0.234
+          ],
+          "rotation": [
+            0.0,
+            -0.28401534,
+            0.0,
+            0.95881973
+          ],
+          "scale": [
+            1.082,
+            1.082,
+            1.082
+          ]
+        },
+        {
+          "id": "lb-kitchen-pan",
+          "state": "distant",
+          "translation": [
+            0.272,
+            2.191001,
+            0.192
+          ],
+          "rotation": [
+            0.0,
+            0.05233596,
+            0.0,
+            0.99862953
+          ],
+          "scale": [
+            1.417,
+            1.417,
+            1.417
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.691,
+            2.191001,
+            0.245
+          ],
+          "rotation": [
+            0.0,
+            -0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      ]
+    }
+  ]
+}

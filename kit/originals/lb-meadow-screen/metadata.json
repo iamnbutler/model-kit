@@ -1,0 +1,78 @@
+{
+  "id": "lb-meadow-screen",
+  "name": "Water meadow folding screen",
+  "category": "Furniture",
+  "tags": [
+    "screen",
+    "divider",
+    "partition",
+    "privacy",
+    "changing",
+    "oak",
+    "linen",
+    "brass",
+    "folding",
+    "hinge",
+    "animation",
+    "nature",
+    "water",
+    "marsh",
+    "bird",
+    "swallow",
+    "iris",
+    "flowers",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/privacy.py#privacy",
+  "description": "Three painted drops on an oak clothes screen. The centre leaf stands on the origin with the painting towards +Z. Clearance under the rail is 111 mm.",
+  "preview": {
+    "azimuth": 9,
+    "elevation": 5
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "An original print of evening swallows over flag irises and reeds. Plain lining on the reverse. All three wings share a material, with one draw in every static pose.",
+  "defaultState": "standing",
+  "states": [
+    {
+      "id": "standing",
+      "name": "Standing",
+      "description": "Three painted drops on an oak clothes screen. The centre leaf stands on the origin with the painting towards +Z. Clearance under the rail is 111 mm.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "fold",
+      "name": "Folding",
+      "description": "Two hinge axes. The left leaf closes behind the centre, the right across the printed face."
+    },
+    {
+      "id": "folded",
+      "name": "Packed",
+      "description": "Three leaves together, resting on the same floor."
+    },
+    {
+      "id": "flat",
+      "name": "Extended",
+      "description": "Both wings straight. Support the full width against a wall."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "No applied beads and a smaller print. Same standing shape."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A plain frame, simplified crest and a small colour print."
+    }
+  ]
+}

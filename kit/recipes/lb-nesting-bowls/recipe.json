@@ -1,0 +1,89 @@
+{
+  "id": "lb-nesting-bowls",
+  "name": "Stack of barley bowls",
+  "category": "Kitchen",
+  "tags": [
+    "clay",
+    "pot",
+    "bowls",
+    "cereal",
+    "serve",
+    "dinner",
+    "pottery",
+    "stack",
+    "round",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/jarful.py#nesting-bowls",
+  "description": "A set of four with the facets aligned and the rims seated against the next bowl.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 26
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-barley-bowl",
+      "state": "table",
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "lb-barley-bowl",
+      "state": "table",
+      "translation": [
+        0.0,
+        0.0236729,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.77714596,
+        0.0,
+        0.62932039
+      ]
+    },
+    {
+      "id": "lb-barley-bowl",
+      "state": "table",
+      "translation": [
+        0.0,
+        0.0473458,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.9945219,
+        0.0,
+        -0.10452846
+      ]
+    },
+    {
+      "id": "lb-barley-bowl",
+      "state": "table",
+      "translation": [
+        0.0,
+        0.0710187,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ]
+    }
+  ]
+}

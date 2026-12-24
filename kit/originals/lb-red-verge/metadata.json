@@ -1,0 +1,61 @@
+{
+  "id": "lb-red-verge",
+  "name": "Gable and pantile verge",
+  "category": "Architecture",
+  "tags": [
+    "workshop",
+    "roof",
+    "pottery",
+    "clay",
+    "fired",
+    "terracotta",
+    "red",
+    "gable",
+    "tile",
+    "pantile",
+    "slate",
+    "pitched",
+    "gutter",
+    "eave",
+    "building",
+    "modular",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/pantiles.py#verge",
+  "description": "Finish a pantile roof at the inner face of the end wall. Eaves to +X. Turn 180 degrees on the left.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 27
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A repeatable double pitch, with worn clay, lichen, water tracks, lead gutters and shaped eaves.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Finish a pantile roof at the inner face of the end wall. Eaves to +X. Turn 180 degrees on the left.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Fewer rolls and a lighter surface."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A flat pitch, simplified gutter and matching ends."
+    }
+  ]
+}

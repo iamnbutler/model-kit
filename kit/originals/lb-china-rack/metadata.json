@@ -1,0 +1,51 @@
+{
+  "id": "lb-china-rack",
+  "name": "Six-shelf dresser",
+  "category": "Furniture",
+  "tags": [
+    "ceramic",
+    "display",
+    "shelves",
+    "cupboard",
+    "china",
+    "pottery",
+    "dish",
+    "shop",
+    "rack",
+    "plate",
+    "timber",
+    "cabinet",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cupboard.py#rack",
+  "description": "Six shelves with 30.7 cm between courses, starting at 19.6 cm. A raised strip holds up plates on the fifth. The back meets the wall at Z zero.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 14
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Six shelves with 30.7 cm between courses, starting at 19.6 cm. A raised strip holds up plates on the fifth. The back meets the wall at Z zero.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Open shelves and plate strip, with reduced trim."
+    }
+  ]
+}

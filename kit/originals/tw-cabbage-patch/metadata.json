@@ -1,0 +1,31 @@
+{
+  "id": "tw-cabbage-patch",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cabbage patch",
+  "category": "Garden",
+  "tags": [
+    "cabbage",
+    "patch",
+    "vegetable",
+    "greens",
+    "farm",
+    "raised",
+    "bed",
+    "kitchen",
+    "garden",
+    "stylized"
+  ],
+  "description": "Two rows of cabbages in a low timber bed.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 32
+  },
+  "license": "CC0-1.0"
+}

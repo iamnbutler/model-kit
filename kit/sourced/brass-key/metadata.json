@@ -1,0 +1,36 @@
+{
+  "id": "brass-key",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Warded brass key",
+  "category": "Hardware",
+  "description": "A flat ring bow, turned collar, hollow nose and two unequal notches on a single bit.",
+  "tags": [
+    "warded",
+    "brass",
+    "key",
+    "lock",
+    "wards",
+    "metal",
+    "hardware",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Lantern 01 by Rajil Jose Macatangay.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 63
+  },
+  "references": [
+    "https://polyhaven.com/a/Lantern_01"
+  ],
+  "notes": "The original pickup pivot lies on the shaft axis. The nose points along +X.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

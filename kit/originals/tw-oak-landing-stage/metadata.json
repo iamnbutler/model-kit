@@ -1,0 +1,31 @@
+{
+  "id": "tw-oak-landing-stage",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Oak landing stage",
+  "category": "Waterfront",
+  "tags": [
+    "oak",
+    "landing",
+    "stage",
+    "dock",
+    "pier",
+    "boards",
+    "jetty",
+    "wooden",
+    "wharf",
+    "stylized"
+  ],
+  "description": "A low boardwalk with a timber handrail.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 31
+  },
+  "license": "CC0-1.0"
+}

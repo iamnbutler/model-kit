@@ -1,0 +1,59 @@
+{
+  "id": "coast-silk-dress",
+  "kind": "model",
+  "name": "Bias-cut silk dress",
+  "category": "Objects",
+  "tags": [
+    "clothing",
+    "dress",
+    "satin",
+    "silk",
+    "red",
+    "wardrobe",
+    "evening",
+    "hanger",
+    "slip",
+    "sundress",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A short red satin dress with a draped back, turned hem and two fine straps. Uses the shoulder and strap pattern of the linen sundress.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 7
+  },
+  "placement": {
+    "Fits": "lb-beech-hanger, matching detail",
+    "Derived from": "lb-summer-frock",
+    "Pivot": "Centre of a 32 mm rail"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A short red satin dress with a draped back, turned hem and two fine straps. Uses the shoulder and strap pattern of the linen sundress.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Same bias drape on the room hanger, with simpler bindings."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lb-lifebuoy",
+  "name": "Canvas lifebuoy",
+  "category": "Waterfront",
+  "tags": [
+    "life-belt",
+    "lifebuoy",
+    "ring",
+    "coast",
+    "buoy",
+    "rope",
+    "safety",
+    "boat",
+    "orange",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dock.py#life",
+  "description": "Segmented vermilion canvas with four ivory bands and a slack grab line. Upright with the eye facing +Z.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Segmented vermilion canvas with four ivory bands and a slack grab line. Upright with the eye facing +Z.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Keep the four bands. Omit the grab line."
+    }
+  ]
+}

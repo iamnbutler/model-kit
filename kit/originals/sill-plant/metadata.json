@@ -1,0 +1,30 @@
+{
+  "id": "sill-plant",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Potted sill plant",
+  "category": "Garden",
+  "description": "Eleven arching leaves with folded ribs and pale undersides rise from a fluted terracotta pot and saucer.",
+  "tags": [
+    "potted",
+    "sill",
+    "plant",
+    "leaves",
+    "parcel",
+    "foliage",
+    "terracotta",
+    "pot",
+    "interior",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

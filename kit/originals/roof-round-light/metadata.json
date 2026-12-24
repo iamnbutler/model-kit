@@ -1,0 +1,41 @@
+{
+  "id": "roof-round-light",
+  "kind": "model",
+  "name": "Round attic light",
+  "category": "Architecture",
+  "tags": [
+    "attic",
+    "window",
+    "porthole",
+    "circular",
+    "glazing",
+    "panes",
+    "amber",
+    "light",
+    "oak",
+    "brass",
+    "gable",
+    "round",
+    "mullion"
+  ],
+  "description": "Four warm panes sit inside a turned oak rim with a brass bead, inset stops, crossbars and a small central boss.",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "preview": {
+    "azimuth": -27,
+    "elevation": 15
+  },
+  "source": "Twitter",
+  "placement": {
+    "Origin": "Axis of the turning, at the centre of the reveal",
+    "Front": "Oak bead and studs face +Z",
+    "Seat": "The rear shoulder bears on a wall at Z = 35.5 mm. The outer radius is 402 mm.",
+    "Opening": "Fits the 752 mm nominal diameter in roof-gable-walk. Place at (0, −655, 1133.5) mm."
+  },
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external artwork or animation.",
+  "notes": "The deep stepped rim, double glazing bars and interior stop are new. A radial apricot map darkens towards the putty. Both faces are finished. The flange now rests flat against the gable. The panes use an opaque, emissive map for a lit miniature. They are not transparent glazing. There is no point light in the model."
+}

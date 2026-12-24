@@ -1,0 +1,34 @@
+{
+  "id": "tw-greenhouse-facade",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Greenhouse facade",
+  "category": "Buildings",
+  "tags": [
+    "greenhouse",
+    "facade",
+    "nursery",
+    "glasshouse",
+    "glass",
+    "conservatory",
+    "garden",
+    "florist",
+    "building",
+    "architecture",
+    "exterior",
+    "village",
+    "stylized"
+  ],
+  "description": "An open-backed greenhouse facade and pitched roof for a garden backdrop.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 15,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

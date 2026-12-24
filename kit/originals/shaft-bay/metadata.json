@@ -1,0 +1,27 @@
+{
+  "id": "shaft-bay",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Curved shaft bay",
+  "category": "Architecture",
+  "description": "A 45-degree section with expansion joints. Rotate about Y to repeat.",
+  "tags": [
+    "curved",
+    "shaft",
+    "bay",
+    "wall",
+    "modular",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "provenance": "Original geometry with new solid finishes. Generated maps were removed.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

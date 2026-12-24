@@ -1,0 +1,28 @@
+{
+  "id": "vale-last-leaf",
+  "name": "Ledger at the last leaf",
+  "category": "Stationery",
+  "tags": [
+    "book",
+    "pages",
+    "logbook",
+    "notes",
+    "blue",
+    "watch",
+    "gilt",
+    "ledger"
+  ],
+  "description": "A filled-in version of the observing book, with two lines below the last rule. Abstract pen strokes run over the lower edge.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 43
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

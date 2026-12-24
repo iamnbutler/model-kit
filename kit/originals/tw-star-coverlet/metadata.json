@@ -1,0 +1,28 @@
+{
+  "id": "tw-star-coverlet",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Star coverlet",
+  "category": "Textiles",
+  "tags": [
+    "star",
+    "coverlet",
+    "cottage",
+    "stylized",
+    "bedding",
+    "quilt",
+    "blanket"
+  ],
+  "description": "Star coverlet with a bottom-centre pivot. 223.1 × 57.3 × 186.1 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

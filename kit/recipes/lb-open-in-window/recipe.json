@@ -1,0 +1,91 @@
+{
+  "id": "lb-open-in-window",
+  "name": "Swivel sign in a shop window",
+  "category": "Architecture",
+  "tags": [
+    "sign",
+    "shop",
+    "open",
+    "closed",
+    "window",
+    "glass",
+    "opening",
+    "hours",
+    "store",
+    "pottery",
+    "brass",
+    "spindle",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/turnboard.py#open-in-window",
+  "description": "The sign swivels between two cast supports set behind the main pane. Fits the 836 mm opening in a lime shop front.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 14
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-clear-light"
+    },
+    {
+      "id": "lb-board-pivots",
+      "translation": [
+        0.0,
+        0.713,
+        -0.159
+      ]
+    },
+    {
+      "id": "lb-turning-sign",
+      "translation": [
+        0.0,
+        0.713,
+        -0.159
+      ]
+    }
+  ],
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The sign swivels between two cast supports set behind the main pane. Fits the 836 mm opening in a lime shop front."
+    },
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Closed for the day.",
+      "parts": [
+        {
+          "id": "lb-clear-light"
+        },
+        {
+          "id": "lb-board-pivots",
+          "translation": [
+            0.0,
+            0.713,
+            -0.159
+          ]
+        },
+        {
+          "id": "lb-turning-sign",
+          "state": "closed",
+          "translation": [
+            0.0,
+            0.713,
+            -0.159
+          ]
+        }
+      ]
+    }
+  ]
+}

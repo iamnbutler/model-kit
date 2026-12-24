@@ -1,0 +1,61 @@
+{
+  "id": "coast-mirror-door",
+  "kind": "recipe",
+  "name": "Compartment looking glass",
+  "category": "Architecture",
+  "tags": [
+    "brass",
+    "mirror",
+    "sliding",
+    "bolt",
+    "corridor",
+    "door",
+    "train",
+    "railway",
+    "cabin",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "The door, brass bolt, oval mirror and the two screened corridor windows.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": -19,
+    "elevation": 8
+  },
+  "parts": [
+    {
+      "id": "coast-corridor"
+    },
+    {
+      "id": "coast-door",
+      "translation": [
+        0.0,
+        0.0,
+        0.02
+      ]
+    },
+    {
+      "id": "coast-oval-mirror",
+      "translation": [
+        0.0,
+        1.555,
+        0.044
+      ]
+    },
+    {
+      "id": "coast-bolt",
+      "state": "locked",
+      "translation": [
+        0.421,
+        1.216,
+        0.055
+      ]
+    }
+  ]
+}

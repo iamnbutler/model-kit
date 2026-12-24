@@ -1,0 +1,39 @@
+{
+  "id": "luggage-rack-hangers",
+  "kind": "model",
+  "category": "Hardware",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New supports with a chamfered header, rear boards, suspension collars and ties. The mounting points follow the rear plates and front rail of the Coast rack. For the existing rack and a fixed ceiling. The two mounting straps overlap the rack plates and the top header keys into the lining. The shelf and luggage are separate.",
+  "name": "Overhead luggage rack hangers",
+  "description": "Two suspended walnut stays joined by a short header. Brass rods carry the outer edge of a luggage rack in an open compartment.",
+  "preview": {
+    "azimuth": -23,
+    "elevation": 18
+  },
+  "tags": [
+    "railway",
+    "carriage",
+    "luggage",
+    "rack",
+    "brass",
+    "hardware",
+    "bracket",
+    "hanger",
+    "suspension",
+    "overhead",
+    "support"
+  ],
+  "placement": {
+    "Origin": "Same pivot as coast-luggage-rack",
+    "Facing": "Positive Z toward the front guard",
+    "Hangers": "X ±786 mm",
+    "Header": "Lower edge of the gilt strip at Y 336 mm"
+  }
+}

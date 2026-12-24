@@ -1,0 +1,29 @@
+{
+  "id": "tw-brass-teaspoon",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Brass teaspoon",
+  "category": "Kitchen",
+  "tags": [
+    "brass",
+    "teaspoon",
+    "spoon",
+    "cutlery",
+    "tea",
+    "coffee",
+    "utensil",
+    "stylized"
+  ],
+  "description": "A slim metal spoon resting flat, with an oval bowl.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": -33,
+    "elevation": 49
+  },
+  "license": "CC0-1.0"
+}

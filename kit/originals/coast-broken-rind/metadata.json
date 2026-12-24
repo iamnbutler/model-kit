@@ -1,0 +1,29 @@
+{
+  "id": "coast-broken-rind",
+  "kind": "model",
+  "name": "Opened tangerine skin",
+  "category": "Food",
+  "tags": [
+    "fruit",
+    "tangerine",
+    "peel",
+    "orange",
+    "rind",
+    "citrus",
+    "pith",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Five broken lobes of rind with a strip curled back towards +Z. A shallow bed of pith supports the fruit.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 34
+  }
+}

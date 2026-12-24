@@ -1,0 +1,32 @@
+{
+  "id": "tw-planetary-table",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Planetary table",
+  "category": "Equipment",
+  "tags": [
+    "planetary",
+    "table",
+    "orrery",
+    "model",
+    "planet",
+    "sun",
+    "moon",
+    "space",
+    "astronomy",
+    "science",
+    "stylized"
+  ],
+  "description": "A freestanding sun, two planets and a moon above a brass-inlaid tabletop.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 24
+  },
+  "license": "CC0-1.0"
+}

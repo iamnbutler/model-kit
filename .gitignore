@@ -1,0 +1,19 @@
+# Work in progress and local catalogs
+/_work/
+/review/
+/library/
+/intake/
+/.cache/
+*.sqlite3*
+*.zip
+
+# Local settings and dependencies
+.env
+.env.*
+.reforge/
+.wrangler/
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store

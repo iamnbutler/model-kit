@@ -1,0 +1,30 @@
+{
+  "id": "coast-coach-ceiling",
+  "kind": "model",
+  "name": "Panelled carriage ceiling",
+  "category": "Architecture",
+  "tags": [
+    "train",
+    "wood",
+    "ceiling",
+    "roof",
+    "interior",
+    "walnut",
+    "coffer",
+    "room",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Drop over the saloon to close the cutaway. The pivot is on the floor under the window.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": -31
+  }
+}

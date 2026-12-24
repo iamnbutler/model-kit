@@ -1,0 +1,27 @@
+{
+  "id": "vale-hot-bottle",
+  "name": "Ribbed hot-water bottle",
+  "category": "Objects",
+  "tags": [
+    "hot",
+    "water",
+    "bottle",
+    "rubber",
+    "red",
+    "warmer",
+    "bed"
+  ],
+  "description": "A rubber bed warmer with thirteen ribs and a pale screw stopper.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 44
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

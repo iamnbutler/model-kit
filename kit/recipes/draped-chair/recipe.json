@@ -1,0 +1,43 @@
+{
+  "id": "draped-chair",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Chair with a wool throw",
+  "category": "Furniture",
+  "description": "A spindle chair with indigo wool draped over its back.",
+  "tags": [
+    "chair",
+    "wool",
+    "throw",
+    "seat",
+    "blanket"
+  ],
+  "parts": [
+    {
+      "id": "spindle-chair",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "wool-throw",
+      "translation": [
+        0,
+        0.897,
+        -0.225
+      ]
+    }
+  ],
+  "source": "Model Kit",
+  "credit": "Astral workshop with CC0 surfaces from Poly Haven. See part records.",
+  "provenance": "Fitted from individual CC0 parts.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

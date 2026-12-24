@@ -1,0 +1,1298 @@
+{
+  "id": "lb-ash-under-cover",
+  "name": "Ash under cover",
+  "category": "Garden",
+  "tags": [
+    "winter",
+    "logs",
+    "rack",
+    "stacked",
+    "firewood",
+    "woodpile",
+    "cabin",
+    "fuel",
+    "stack",
+    "garden",
+    "zinc",
+    "wood",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/rickload.py#ash-under-cover",
+  "description": "41 split logs under a raked zinc cap. The three cuts are independently placed. The origin sits under the centre of the rack, with the open side facing +Z.",
+  "preview": {
+    "azimuth": 31.0,
+    "elevation": 17.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "An open front and sides for seasoned wood. Individual pieces can be lifted out from the top. Stand and three cuts share four meshes.",
+  "parts": [
+    {
+      "id": "lb-rick-stand"
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        -0.4350695,
+        0.1010015,
+        0.0263404
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        -0.2579455,
+        0.1010016,
+        0.0198108
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        -0.0893758,
+        0.1010016,
+        -0.0284164
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        0.0937004,
+        0.1010015,
+        -0.0300299
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        0.2171405,
+        0.1010015,
+        -0.0033185
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        0.4111405,
+        0.1010016,
+        -0.0113559
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        -0.3958568,
+        0.168721,
+        0.0236401
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.12735747,
+        0.99185688
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        -0.1735923,
+        0.2888626,
+        -0.0251103
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.92645894,
+        -0.37639585
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        -0.0404466,
+        0.1691416,
+        0.0186049
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.06171954,
+        0.99809353
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        0.1210764,
+        0.267816,
+        -0.013361
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.98760363,
+        -0.15696838
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        0.2928945,
+        0.1931856,
+        0.0298844
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.47294418,
+        0.88109239
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        0.4989398,
+        0.2802329,
+        -0.0193567
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.99555623,
+        0.09416898
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        -0.488405,
+        0.2094649,
+        0.0004876
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.22233089,
+        0.97497127
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        -0.2880043,
+        0.2831079,
+        0.027592
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.99523042,
+        -0.09755213
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        -0.1246405,
+        0.2467815,
+        0.0181728
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0821587,
+        0.99661926
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        0.0446815,
+        0.3565742,
+        0.0170962
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.94254652,
+        -0.33407492
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        0.2956051,
+        0.1953075,
+        -0.0056996
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.32581222,
+        0.9454345
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        0.4675755,
+        0.3683422,
+        0.0211617
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.96081607,
+        -0.27718673
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        -0.4244209,
+        0.3015262,
+        0.0001621
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.11514535,
+        0.99334865
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        -0.2838113,
+        0.3950508,
+        0.0302675
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.84958083,
+        -0.52745845
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        -0.1633837,
+        0.337935,
+        -0.0165601
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.00538031,
+        0.99998553
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        0.0082692,
+        0.4233055,
+        0.0138951
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.99781927,
+        -0.06600537
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        0.2415903,
+        0.273103,
+        -0.0144088
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.19409362,
+        0.98098301
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        0.3540485,
+        0.4040658,
+        -0.0247015
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.98640878,
+        -0.16430982
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        -0.4703221,
+        0.3834093,
+        -0.019007
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.11099396,
+        0.99382108
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        -0.2474529,
+        0.4651322,
+        -0.0253702
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.99891405,
+        -0.04659103
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        -0.1823334,
+        0.4530579,
+        -0.0231038
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.10549032,
+        0.99442033
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        0.0154269,
+        0.5124264,
+        -0.0079713
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.99743589,
+        0.07156573
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        0.1394358,
+        0.2770434,
+        -0.0111717
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.39299126,
+        0.9195422
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        0.444293,
+        0.4416827,
+        -0.0210542
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.97892582,
+        -0.20421618
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        -0.480265,
+        0.4843644,
+        -0.0279836
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.15257409,
+        0.98829204
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        -0.2671447,
+        0.5544373,
+        0.0226572
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.99115917,
+        -0.13267816
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        -0.0681463,
+        0.5244828,
+        -0.0021932
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.07156572,
+        0.99743589
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        0.157306,
+        0.4993354,
+        -0.026839
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.99981073,
+        0.01945526
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        0.1616147,
+        0.3873971,
+        0.0278792
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.05239546,
+        0.99862641
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        0.3384265,
+        0.4935879,
+        -0.0254061
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.98952983,
+        -0.1443285
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "half-near",
+      "translation": [
+        -0.3444168,
+        0.5333826,
+        -0.0184879
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.13262513,
+        0.99116627
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        -0.2793694,
+        0.5782904,
+        0.0270595
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.35342502,
+        -0.93546286
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        0.049903,
+        0.5035184,
+        -0.0099735
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.01945526,
+        0.99981073
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "state": "third-near",
+      "translation": [
+        0.2581388,
+        0.5645449,
+        -0.0207398
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.99999203,
+        -0.00399301
+      ]
+    },
+    {
+      "id": "lb-split-ash",
+      "translation": [
+        0.4325937,
+        0.4406198,
+        -0.0009686
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.04535106,
+        0.99897111
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "41 split logs under a raked zinc cap. The three cuts are independently placed. The origin sits under the centre of the rack, with the open side facing +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A lighter version with every piece kept in place. Each cut has its own bark and end grain.",
+      "parts": [
+        {
+          "id": "lb-rick-stand",
+          "state": "room"
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            -0.4350695,
+            0.1010015,
+            0.0263404
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            -0.2579455,
+            0.1010016,
+            0.0198108
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            -0.0893758,
+            0.1010016,
+            -0.0284164
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            0.0937004,
+            0.1010015,
+            -0.0300299
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            0.2171405,
+            0.1010015,
+            -0.0033185
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            0.4111405,
+            0.1010016,
+            -0.0113559
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            -0.3958568,
+            0.168721,
+            0.0236401
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -0.12735747,
+            0.99185688
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            -0.1735923,
+            0.2888626,
+            -0.0251103
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.92645894,
+            -0.37639585
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            -0.0404466,
+            0.1691416,
+            0.0186049
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.06171954,
+            0.99809353
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            0.1210764,
+            0.267816,
+            -0.013361
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.98760363,
+            -0.15696838
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            0.2928945,
+            0.1931856,
+            0.0298844
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -0.47294418,
+            0.88109239
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            0.4989398,
+            0.2802329,
+            -0.0193567
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.99555623,
+            0.09416898
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            -0.488405,
+            0.2094649,
+            0.0004876
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.22233089,
+            0.97497127
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            -0.2880043,
+            0.2831079,
+            0.027592
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.99523042,
+            -0.09755213
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            -0.1246405,
+            0.2467815,
+            0.0181728
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0821587,
+            0.99661926
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            0.0446815,
+            0.3565742,
+            0.0170962
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.94254652,
+            -0.33407492
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            0.2956051,
+            0.1953075,
+            -0.0056996
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.32581222,
+            0.9454345
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            0.4675755,
+            0.3683422,
+            0.0211617
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.96081607,
+            -0.27718673
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            -0.4244209,
+            0.3015262,
+            0.0001621
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -0.11514535,
+            0.99334865
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            -0.2838113,
+            0.3950508,
+            0.0302675
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.84958083,
+            -0.52745845
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            -0.1633837,
+            0.337935,
+            -0.0165601
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -0.00538031,
+            0.99998553
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            0.0082692,
+            0.4233055,
+            0.0138951
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.99781927,
+            -0.06600537
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            0.2415903,
+            0.273103,
+            -0.0144088
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.19409362,
+            0.98098301
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            0.3540485,
+            0.4040658,
+            -0.0247015
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.98640878,
+            -0.16430982
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            -0.4703221,
+            0.3834093,
+            -0.019007
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.11099396,
+            0.99382108
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            -0.2474529,
+            0.4651322,
+            -0.0253702
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.99891405,
+            -0.04659103
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            -0.1823334,
+            0.4530579,
+            -0.0231038
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -0.10549032,
+            0.99442033
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            0.0154269,
+            0.5124264,
+            -0.0079713
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.99743589,
+            0.07156573
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            0.1394358,
+            0.2770434,
+            -0.0111717
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.39299126,
+            0.9195422
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            0.444293,
+            0.4416827,
+            -0.0210542
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.97892582,
+            -0.20421618
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            -0.480265,
+            0.4843644,
+            -0.0279836
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -0.15257409,
+            0.98829204
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            -0.2671447,
+            0.5544373,
+            0.0226572
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.99115917,
+            -0.13267816
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            -0.0681463,
+            0.5244828,
+            -0.0021932
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -0.07156572,
+            0.99743589
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            0.157306,
+            0.4993354,
+            -0.026839
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.99981073,
+            0.01945526
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            0.1616147,
+            0.3873971,
+            0.0278792
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -0.05239546,
+            0.99862641
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            0.3384265,
+            0.4935879,
+            -0.0254061
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.98952983,
+            -0.1443285
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "half-room",
+          "translation": [
+            -0.3444168,
+            0.5333826,
+            -0.0184879
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.13262513,
+            0.99116627
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            -0.2793694,
+            0.5782904,
+            0.0270595
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.35342502,
+            -0.93546286
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            0.049903,
+            0.5035184,
+            -0.0099735
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -0.01945526,
+            0.99981073
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "third-room",
+          "translation": [
+            0.2581388,
+            0.5645449,
+            -0.0207398
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.99999203,
+            -0.00399301
+          ]
+        },
+        {
+          "id": "lb-split-ash",
+          "state": "room",
+          "translation": [
+            0.4325937,
+            0.4406198,
+            -0.0009686
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.04535106,
+            0.99897111
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The loaded wood rack at street distance. A single low relief takes the place of individual logs. The open side faces +Z.",
+      "parts": [
+        {
+          "id": "lb-rick-stand",
+          "state": "distant"
+        },
+        {
+          "id": "lb-banked-ash",
+          "translation": [
+            0.0,
+            0.101,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

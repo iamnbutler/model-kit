@@ -1,0 +1,44 @@
+{
+  "id": "vale-fruiting-cherry",
+  "name": "Orchard cherry tree",
+  "category": "Nature",
+  "tags": [
+    "tree",
+    "cherry",
+    "fruit",
+    "leaves",
+    "orchard",
+    "bough",
+    "summer",
+    "garden"
+  ],
+  "description": "Low open forks and layered sprays of serrated leaves with small clusters of ripe fruit. Sink the roots to the pivot.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 47,
+    "elevation": 13
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Low open forks and layered sprays of serrated leaves with small clusters of ripe fruit. Sink the roots to the pivot.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Pairs of sprays keep the volume at distance."
+    }
+  ]
+}

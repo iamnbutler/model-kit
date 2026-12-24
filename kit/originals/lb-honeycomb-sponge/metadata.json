@@ -1,0 +1,31 @@
+{
+  "id": "lb-honeycomb-sponge",
+  "name": "Honeycomb sponge",
+  "category": "Tools",
+  "tags": [
+    "bath",
+    "sponge",
+    "natural",
+    "clay",
+    "painting",
+    "water",
+    "wash",
+    "pottery",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/throwing.py#sponge",
+  "description": "A soft palm-sized sponge. The larger pores are painted into a 128 by 64 sheet.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 30
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

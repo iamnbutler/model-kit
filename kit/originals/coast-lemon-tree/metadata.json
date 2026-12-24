@@ -1,0 +1,57 @@
+{
+  "id": "coast-lemon-tree",
+  "kind": "model",
+  "name": "Orchard lemon",
+  "category": "Nature",
+  "tags": [
+    "lemon",
+    "tree",
+    "fruit",
+    "citrus",
+    "foliage",
+    "orchard",
+    "canopy",
+    "summer",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Low, spreading citrus for the edge of an orchard. Place the trunk at soil level.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 8
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Low, spreading citrus for the edge of an orchard. Place the trunk at soil level.",
+      "lods": [
+        "grove",
+        "distant"
+      ]
+    },
+    {
+      "id": "wall",
+      "name": "Wall trained",
+      "description": "The same tree fanned along X. Keep the stem 0.64 m out from a sunny wall."
+    },
+    {
+      "id": "grove",
+      "name": "Grove",
+      "description": "Fewer branches and broader sprays for groups of trees."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

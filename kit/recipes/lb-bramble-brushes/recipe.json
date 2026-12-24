@@ -1,0 +1,617 @@
+{
+  "id": "lb-bramble-brushes",
+  "name": "Sables in bramble ware",
+  "category": "Tools",
+  "tags": [
+    "artist",
+    "studio",
+    "pottery",
+    "ceramics",
+    "vase",
+    "flower",
+    "pot",
+    "paint",
+    "brush",
+    "jar",
+    "watercolour",
+    "sable",
+    "point",
+    "wash",
+    "nib",
+    "tool",
+    "pen",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/inkstand.py#bramble-brushes",
+  "description": "A fan of six points and three round brushes in a salt-glazed pot. The long handles lean against the inner neck.",
+  "preview": {
+    "azimuth": -27.0,
+    "elevation": 12.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Ten independent pieces. Place the centre of the foot ring on a work surface. The wet end faces up.",
+  "parts": [
+    {
+      "id": "lb-bramble-pot"
+    },
+    {
+      "id": "lb-sable-mop",
+      "state": "table",
+      "translation": [
+        0.0542668,
+        0.1648105,
+        -0.0064474
+      ],
+      "rotation": [
+        0.04408205,
+        0.05518102,
+        0.62259436,
+        0.77935107
+      ],
+      "scale": [
+        1.063,
+        1.063,
+        1.063
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        0.0398326,
+        0.1608303,
+        -0.0381601
+      ],
+      "rotation": [
+        0.23548567,
+        0.30471158,
+        0.56432941,
+        0.73022576
+      ],
+      "scale": [
+        1.167,
+        1.167,
+        1.167
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        0.0117975,
+        0.1700153,
+        -0.0537689
+      ],
+      "rotation": [
+        0.40663803,
+        0.50211723,
+        0.48034024,
+        0.59312483
+      ],
+      "scale": [
+        1.223,
+        1.223,
+        1.223
+      ]
+    },
+    {
+      "id": "lb-sable-mop",
+      "translation": [
+        -0.0327291,
+        0.1925637,
+        -0.0508732
+      ],
+      "rotation": [
+        0.54742611,
+        0.67884422,
+        0.3072012,
+        0.38094961
+      ],
+      "scale": [
+        1.249,
+        1.249,
+        1.249
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        -0.0611847,
+        0.1975566,
+        -0.0219044
+      ],
+      "rotation": [
+        0.60562597,
+        0.77969861,
+        0.09754771,
+        0.12558545
+      ],
+      "scale": [
+        1.448,
+        1.448,
+        1.448
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "translation": [
+        -0.0549138,
+        0.1844179,
+        0.0170128
+      ],
+      "rotation": [
+        0.62514342,
+        0.76267304,
+        -0.10517403,
+        -0.12831199
+      ],
+      "scale": [
+        1.329,
+        1.329,
+        1.329
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        -0.032112,
+        0.1445754,
+        0.0397008
+      ],
+      "rotation": [
+        0.54645071,
+        0.70774531,
+        -0.27364213,
+        -0.35441245
+      ],
+      "scale": [
+        1.042,
+        1.042,
+        1.042
+      ]
+    },
+    {
+      "id": "lb-sable-mop",
+      "state": "table",
+      "translation": [
+        -0.0008037,
+        0.2086375,
+        0.064302
+      ],
+      "rotation": [
+        0.45362715,
+        0.55983597,
+        -0.43653516,
+        -0.53874219
+      ],
+      "scale": [
+        1.358,
+        1.358,
+        1.358
+      ]
+    },
+    {
+      "id": "lb-sable-point",
+      "state": "table",
+      "translation": [
+        0.0404148,
+        0.1685671,
+        0.0359238
+      ],
+      "rotation": [
+        0.21404251,
+        0.26148329,
+        -0.59615777,
+        -0.72829129
+      ],
+      "scale": [
+        1.209,
+        1.209,
+        1.209
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A fan of six points and three round brushes in a salt-glazed pot. The long handles lean against the inner neck.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-bramble-pot",
+          "state": "room"
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "table",
+          "translation": [
+            0.0538083,
+            0.1649304,
+            -0.0063821
+          ],
+          "rotation": [
+            0.04416418,
+            0.0551153,
+            0.62375444,
+            0.77842291
+          ],
+          "scale": [
+            1.063,
+            1.063,
+            1.063
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "table",
+          "translation": [
+            0.0396957,
+            0.1608863,
+            -0.0380218
+          ],
+          "rotation": [
+            0.23568139,
+            0.30456022,
+            0.56479844,
+            0.72986305
+          ],
+          "scale": [
+            1.167,
+            1.167,
+            1.167
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "table",
+          "translation": [
+            0.0116369,
+            0.1702453,
+            -0.0528093
+          ],
+          "rotation": [
+            0.40815603,
+            0.50088407,
+            0.48213337,
+            0.59166816
+          ],
+          "scale": [
+            1.223,
+            1.223,
+            1.223
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "table",
+          "translation": [
+            -0.03241,
+            0.1925851,
+            -0.0503503
+          ],
+          "rotation": [
+            0.54856093,
+            0.67792752,
+            0.30783804,
+            0.38043518
+          ],
+          "scale": [
+            1.249,
+            1.249,
+            1.249
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "table",
+          "translation": [
+            -0.0601403,
+            0.1978644,
+            -0.021559
+          ],
+          "rotation": [
+            0.60790059,
+            0.77792648,
+            0.09791408,
+            0.12530002
+          ],
+          "scale": [
+            1.448,
+            1.448,
+            1.448
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "table",
+          "translation": [
+            -0.0546151,
+            0.1844894,
+            0.0169093
+          ],
+          "rotation": [
+            0.62583174,
+            0.76210831,
+            -0.10528983,
+            -0.12821698
+          ],
+          "scale": [
+            1.329,
+            1.329,
+            1.329
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "table",
+          "translation": [
+            -0.0315662,
+            0.1448356,
+            0.0389712
+          ],
+          "rotation": [
+            0.54883064,
+            0.70590136,
+            -0.27483391,
+            -0.35348907
+          ],
+          "scale": [
+            1.042,
+            1.042,
+            1.042
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "table",
+          "translation": [
+            -0.0008036,
+            0.2086376,
+            0.0643019
+          ],
+          "rotation": [
+            0.4536273,
+            0.55983585,
+            -0.4365353,
+            -0.53874208
+          ],
+          "scale": [
+            1.358,
+            1.358,
+            1.358
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "table",
+          "translation": [
+            0.0403594,
+            0.1685835,
+            0.0358782
+          ],
+          "rotation": [
+            0.21410146,
+            0.26143502,
+            -0.59632197,
+            -0.72815685
+          ],
+          "scale": [
+            1.209,
+            1.209,
+            1.209
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-bramble-pot",
+          "state": "distant"
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            0.0531279,
+            0.1651056,
+            -0.0062853
+          ],
+          "rotation": [
+            0.04428578,
+            0.05501764,
+            0.6254718,
+            0.77704366
+          ],
+          "scale": [
+            1.063,
+            1.063,
+            1.063
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            0.0394145,
+            0.1610004,
+            -0.0377376
+          ],
+          "rotation": [
+            0.23608292,
+            0.30424908,
+            0.56576068,
+            0.72911741
+          ],
+          "scale": [
+            1.167,
+            1.167,
+            1.167
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            0.0115133,
+            0.1704181,
+            -0.0520707
+          ],
+          "rotation": [
+            0.40932017,
+            0.49993319,
+            0.48350852,
+            0.59054493
+          ],
+          "scale": [
+            1.223,
+            1.223,
+            1.223
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            -0.0331438,
+            0.1922312,
+            -0.0515525
+          ],
+          "rotation": [
+            0.54594814,
+            0.68003341,
+            0.30637181,
+            0.38161695
+          ],
+          "scale": [
+            1.249,
+            1.249,
+            1.249
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.0619848,
+            0.1973161,
+            -0.022169
+          ],
+          "rotation": [
+            0.6038773,
+            0.78105374,
+            0.09726605,
+            0.12580372
+          ],
+          "scale": [
+            1.448,
+            1.448,
+            1.448
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.0554449,
+            0.1842893,
+            0.0171967
+          ],
+          "rotation": [
+            0.62391756,
+            0.7636762,
+            -0.10496779,
+            -0.12848076
+          ],
+          "scale": [
+            1.329,
+            1.329,
+            1.329
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            -0.0323433,
+            0.1444631,
+            0.04001
+          ],
+          "rotation": [
+            0.54543904,
+            0.70852527,
+            -0.27313553,
+            -0.35480302
+          ],
+          "scale": [
+            1.042,
+            1.042,
+            1.042
+          ]
+        },
+        {
+          "id": "lb-sable-mop",
+          "state": "distant",
+          "translation": [
+            -0.0008351,
+            0.2084344,
+            0.0651207
+          ],
+          "rotation": [
+            0.45247451,
+            0.56076797,
+            -0.43542595,
+            -0.53963908
+          ],
+          "scale": [
+            1.358,
+            1.358,
+            1.358
+          ]
+        },
+        {
+          "id": "lb-sable-point",
+          "state": "distant",
+          "translation": [
+            0.0392136,
+            0.1689148,
+            0.0349336
+          ],
+          "rotation": [
+            0.21531726,
+            0.26043461,
+            -0.59970824,
+            -0.72537047
+          ],
+          "scale": [
+            1.209,
+            1.209,
+            1.209
+          ]
+        }
+      ]
+    }
+  ]
+}

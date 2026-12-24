@@ -1,0 +1,39 @@
+{
+  "id": "seaside-pocket-guide",
+  "kind": "model",
+  "category": "Stationery",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Adapted from the CC0 1.0 Model Kit originals by Thimblewick (vale-watch-book:open). All new work is original CC0 1.0. No external art or animation inputs.",
+  "notes": "Parent vale-watch-book:open. Retained the open spine, pages and ribbon. Replaced the ruled log artwork with an original two-page coastal illustration and route map, drawn without text. Fixed open spread with a decorative route. No geographical data, type, page turn or external image.",
+  "name": "Seaside pocket guide",
+  "description": "An open clothbound guide with a ribbon, a small sailing boat in a coastal inlet and a facing map with seven stops.",
+  "preview": {
+    "azimuth": -14,
+    "elevation": 56
+  },
+  "tags": [
+    "book",
+    "pocket",
+    "guide",
+    "travel",
+    "holiday",
+    "coastal",
+    "map",
+    "open",
+    "illustrated",
+    "route",
+    "sea",
+    "sailboat"
+  ],
+  "placement": {
+    "Origin": "Resting plane under the open book",
+    "Facing": "Read from positive Z",
+    "Page art": "768 × 538 px"
+  }
+}

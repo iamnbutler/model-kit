@@ -1,0 +1,39 @@
+{
+  "id": "coast-soda",
+  "kind": "recipe",
+  "name": "Soda with a twist",
+  "category": "Kitchen",
+  "tags": [
+    "glass",
+    "tumbler",
+    "drink",
+    "soda",
+    "water",
+    "citrus",
+    "bubbles",
+    "orange",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A water-filled reeded glass with a twist of orange, served without a coaster.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 29
+  },
+  "parts": [
+    {
+      "id": "lb-reed-glass",
+      "state": "table"
+    },
+    {
+      "id": "coast-fizz"
+    }
+  ]
+}

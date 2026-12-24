@@ -1,0 +1,49 @@
+{
+  "id": "coast-viaduct",
+  "kind": "model",
+  "name": "Ashlar viaduct span",
+  "category": "Architecture",
+  "tags": [
+    "rail",
+    "train",
+    "viaduct",
+    "bridge",
+    "arch",
+    "stone",
+    "limestone",
+    "railway",
+    "modular",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A load-bearing arch with a deep keystone, projecting spring courses and coping. Repeat at 12 m intervals on X.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 12
+  },
+  "placement": {
+    "Pivot": "On rail centre, 0.5 m above the deck",
+    "Opening": "9.492 m across",
+    "Foundation": "16.72 m below rail"
+  },
+  "defaultState": "straight",
+  "states": [
+    {
+      "id": "straight",
+      "name": "Straight",
+      "description": "A load-bearing arch with a deep keystone, projecting spring courses and coping. Repeat at 12 m intervals on X."
+    },
+    {
+      "id": "curve",
+      "name": "Curve",
+      "description": "Bent on a 168 m radius to fit the curved rail section."
+    }
+  ]
+}

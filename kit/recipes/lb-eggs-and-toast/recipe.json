@@ -1,0 +1,146 @@
+{
+  "id": "lb-eggs-and-toast",
+  "name": "Egg and toast",
+  "category": "Food",
+  "tags": [
+    "breakfast",
+    "toast",
+    "blue",
+    "rim",
+    "plate",
+    "egg",
+    "silver",
+    "spoon",
+    "kitchen",
+    "morning",
+    "butter",
+    "knife",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tableware.py#eggs-and-toast",
+  "description": "A brown egg in a sprigged cup, toast, butter and the cracked shell beside a knife and spoon.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 55
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-rim-plate"
+    },
+    {
+      "id": "lb-tin-slice",
+      "translation": [
+        -0.005,
+        0.009,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "lb-butter-pat",
+      "translation": [
+        -0.0076651,
+        0.025,
+        0.0067005
+      ],
+      "rotation": [
+        0.0,
+        0.25038,
+        0.0,
+        0.96814764
+      ]
+    },
+    {
+      "id": "lb-sprig-eggcup",
+      "translation": [
+        -0.133,
+        0.0,
+        -0.094
+      ]
+    },
+    {
+      "id": "lb-brown-egg",
+      "state": "opened",
+      "translation": [
+        -0.133,
+        0.042,
+        -0.094
+      ]
+    },
+    {
+      "id": "lb-butter-knife",
+      "translation": [
+        0.143,
+        0.0,
+        0.006
+      ],
+      "rotation": [
+        0.0,
+        -0.06975647,
+        0.0,
+        0.99756405
+      ]
+    },
+    {
+      "id": "lb-salt-spoon",
+      "translation": [
+        -0.146,
+        0.0,
+        0.037
+      ],
+      "rotation": [
+        0.0,
+        0.0348995,
+        0.0,
+        0.99939083
+      ]
+    },
+    {
+      "id": "lb-shell-cap",
+      "translation": [
+        -0.143,
+        0.0,
+        -0.046
+      ],
+      "rotation": [
+        0.0,
+        0.2923717,
+        0.0,
+        0.95630476
+      ]
+    },
+    {
+      "id": "lb-bread-crumbs",
+      "translation": [
+        0.068,
+        0.009,
+        0.004
+      ],
+      "rotation": [
+        0.0,
+        -0.04361939,
+        0.0,
+        0.99904822
+      ],
+      "scale": [
+        0.47,
+        0.47,
+        0.47
+      ]
+    }
+  ]
+}

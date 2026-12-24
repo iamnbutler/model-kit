@@ -1,0 +1,59 @@
+{
+  "id": "lb-spark-cowl",
+  "name": "Workshop flue with a bell cowl",
+  "category": "Architecture",
+  "tags": [
+    "chimney",
+    "stack",
+    "pot",
+    "pottery",
+    "kiln",
+    "vent",
+    "cap",
+    "brick",
+    "clay",
+    "flashing",
+    "lead",
+    "tile",
+    "cowl",
+    "roof",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sparkhat.py#chimney",
+  "description": "Warm brick shaft, rolled chimney pot and a little zinc cap on iron legs. Use with the pantile bay opening at (0, 0.7795, −0.950) m.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 16
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The apron folds down onto the crest of every pantile. Match its state to the adjoining roof.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Warm brick shaft, rolled chimney pot and a little zinc cap on iron legs. Use with the pantile bay opening at (0, 0.7795, −0.950) m.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Folded apron matched to the street roof."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Flat pitch, simple zinc cap."
+    }
+  ]
+}

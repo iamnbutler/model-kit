@@ -1,0 +1,49 @@
+{
+  "id": "coast-novel",
+  "kind": "recipe",
+  "name": "Illustrated holiday novel",
+  "category": "Stationery",
+  "tags": [
+    "book",
+    "novel",
+    "summer",
+    "beach",
+    "travel",
+    "illustration",
+    "reading",
+    "cover",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A wide straw hat, scarlet ribbons and a sailing boat on a removable book jacket.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": -24,
+    "elevation": 59
+  },
+  "parts": [
+    {
+      "id": "tw-sage-book",
+      "translation": [
+        0.0,
+        0.00018,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "coast-seaside-jacket"
+    }
+  ]
+}

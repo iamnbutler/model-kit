@@ -1,0 +1,58 @@
+{
+  "id": "lb-oxblood-writing-pad",
+  "name": "Oxblood writing pad",
+  "category": "Stationery",
+  "tags": [
+    "tooled",
+    "gilt",
+    "border",
+    "leather",
+    "red",
+    "desk",
+    "letter",
+    "blotter",
+    "writing",
+    "pad",
+    "mat",
+    "stationery",
+    "office",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/redpad.py#build",
+  "description": "A dark red leather desk pad with four pressed corners. Origin at bottom centre. Place paper at Y 8.17 mm. The long edges lie parallel to X.",
+  "preview": {
+    "azimuth": 12.0,
+    "elevation": 44.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Two narrow gilded rules, a bevelled edge and four pairs of leaves tooled into the leather.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A dark red leather desk pad with four pressed corners. Origin at bottom centre. Place paper at Y 8.17 mm. The long edges lie parallel to X.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simple bevel and smaller print."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Low outline and a small leather map."
+    }
+  ]
+}

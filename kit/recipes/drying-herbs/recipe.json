@@ -1,0 +1,43 @@
+{
+  "id": "drying-herbs",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Drying herbs",
+  "category": "Garden",
+  "description": "A bunch of seed heads tied to the middle peg of a timber rack.",
+  "tags": [
+    "drying",
+    "herbs",
+    "seeds",
+    "rail"
+  ],
+  "parts": [
+    {
+      "id": "tw-three-peg-board",
+      "translation": [
+        0,
+        0.39,
+        0
+      ]
+    },
+    {
+      "id": "tw-dried-seed-heads",
+      "translation": [
+        0,
+        0,
+        0.111
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "alarm-clock",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Twin-bell alarm clock",
+  "category": "Signs & decor",
+  "description": "Twin-bell alarm clock with a winding key and tern on the face. Base pivot, 18 cm tall.",
+  "tags": [
+    "twin",
+    "bell",
+    "alarm",
+    "clock",
+    "brass",
+    "dial",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

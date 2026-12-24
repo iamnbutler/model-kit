@@ -1,0 +1,64 @@
+{
+  "id": "fishing-basket",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Fishing basket",
+  "category": "Waterfront",
+  "description": "Two river fish in a handled basket.",
+  "tags": [
+    "fishing",
+    "basket",
+    "fish",
+    "catch",
+    "wicker",
+    "market"
+  ],
+  "parts": [
+    {
+      "id": "tw-wicker-basket",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.91,
+        0.86
+      ]
+    },
+    {
+      "id": "tw-river-fish",
+      "translation": [
+        -0.03,
+        0.237,
+        0.081
+      ]
+    },
+    {
+      "id": "tw-river-fish",
+      "translation": [
+        0.03,
+        0.237,
+        -0.081
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        6.123233995736766e-17
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

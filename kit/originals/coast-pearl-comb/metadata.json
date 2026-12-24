@@ -1,0 +1,29 @@
+{
+  "id": "coast-pearl-comb",
+  "kind": "model",
+  "name": "Pearl dressing comb",
+  "category": "Objects",
+  "tags": [
+    "pearl",
+    "hair",
+    "comb",
+    "ivory",
+    "toiletries",
+    "dressing",
+    "accessory",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Fifteen pearls set along the spine above 27 tapered teeth.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 48
+  }
+}

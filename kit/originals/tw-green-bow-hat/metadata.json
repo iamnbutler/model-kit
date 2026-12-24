@@ -1,0 +1,32 @@
+{
+  "id": "tw-green-bow-hat",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Green bow hat",
+  "category": "Textiles",
+  "tags": [
+    "green",
+    "bow",
+    "hat",
+    "ribbon",
+    "plume",
+    "wide",
+    "brim",
+    "millinery",
+    "stylized",
+    "bow-hats"
+  ],
+  "family": "bow-hats",
+  "description": "A broad green brim and a pale ribbon bow.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

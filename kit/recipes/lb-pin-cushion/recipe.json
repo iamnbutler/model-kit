@@ -1,0 +1,100 @@
+{
+  "id": "lb-pin-cushion",
+  "name": "Four pearl pins",
+  "category": "Tools",
+  "tags": [
+    "pearls",
+    "sewing",
+    "pins",
+    "needle",
+    "tomato",
+    "velvet",
+    "pincushion",
+    "pin",
+    "tailoring",
+    "mending",
+    "embroidery",
+    "stuffed",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/needleset.py#pin-cushion",
+  "description": "Four separate dress pins share one steel and pearl mesh. Pull each one straight out along its local −X axis.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 34
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-velvet-pincushion"
+    },
+    {
+      "id": "lb-pearl-pin",
+      "state": "point",
+      "translation": [
+        0.0133674,
+        0.01185,
+        -0.0009347
+      ],
+      "rotation": [
+        0.0,
+        -0.110059982,
+        -0.808484542,
+        0.578134539
+      ]
+    },
+    {
+      "id": "lb-pearl-pin",
+      "state": "point",
+      "translation": [
+        0.008333,
+        0.018,
+        0.0128317
+      ],
+      "rotation": [
+        0.0,
+        0.149756065,
+        -0.73001813,
+        0.666818304
+      ]
+    },
+    {
+      "id": "lb-pearl-pin",
+      "state": "point",
+      "translation": [
+        -0.0066543,
+        0.01385,
+        0.0110746
+      ],
+      "rotation": [
+        0.0,
+        0.195225249,
+        -0.556442278,
+        0.80762559
+      ]
+    },
+    {
+      "id": "lb-pearl-pin",
+      "state": "point",
+      "translation": [
+        -0.0048966,
+        0.01733,
+        -0.0100395
+      ],
+      "rotation": [
+        0.0,
+        -0.17443574,
+        -0.559051773,
+        0.810575898
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "lb-rain-chute",
+  "name": "Folded rain chute",
+  "category": "Hardware",
+  "tags": [
+    "eaves",
+    "gutter",
+    "zinc",
+    "spout",
+    "catcher",
+    "diverter",
+    "roof",
+    "rainwater",
+    "weather",
+    "collector",
+    "garden",
+    "metal",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/leadchute.py#chute",
+  "description": "An open folded chute for collecting runoff at a tiled eave. The rear low point is the pivot. Set it 40.8 mm above and 136 mm behind a gutter lip. The mouth turns down towards +Z.",
+  "preview": {
+    "azimuth": 36.0,
+    "elevation": 29.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Rolled hems around a clear channel. A pitched bed and a swept, narrowing return carry water past a gutter without cutting into it.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "An open folded chute for collecting runoff at a tiled eave. The rear low point is the pivot. Set it 40.8 mm above and 136 mm behind a gutter lip. The mouth turns down towards +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Narrowed return and folded edge."
+    },
+    {
+      "id": "distant",
+      "name": "Distance",
+      "description": "Simple straight lip on a four-station channel."
+    }
+  ]
+}

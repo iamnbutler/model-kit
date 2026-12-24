@@ -1,0 +1,58 @@
+{
+  "id": "lb-rush-whisk",
+  "name": "Bound rush hand broom",
+  "category": "Tools",
+  "tags": [
+    "broom",
+    "hand",
+    "brush",
+    "rush",
+    "grain",
+    "sweep",
+    "whisk",
+    "straw",
+    "workshop",
+    "cleaning",
+    "kitchen",
+    "housework",
+    "household",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/handwhisk.py#brush",
+  "description": "A combed fan of rushes with crossed stitching, a turned grip and a hide loop. Pivot on the middle of the cut edge. Hold at y = 246 mm, handle diameter 30 mm.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 16
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One indexed material. Long fibres run with the flare, die away inside the cord and break the silhouette below the stitching.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A combed fan of rushes with crossed stitching, a turned grip and a hide loop. Pivot on the middle of the cut edge. Hold at y = 246 mm, handle diameter 30 mm.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Ten divisions across the fan, fewer loose rushes."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A flat-cut bundle for a shelf or doorway."
+    }
+  ]
+}

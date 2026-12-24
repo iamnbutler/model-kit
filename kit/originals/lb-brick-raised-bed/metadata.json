@@ -1,0 +1,57 @@
+{
+  "id": "lb-brick-raised-bed",
+  "name": "Low raised bed of clay brick",
+  "category": "Architecture",
+  "tags": [
+    "garden",
+    "raised",
+    "bed",
+    "brick",
+    "masonry",
+    "planter",
+    "vegetables",
+    "soil",
+    "brickwork",
+    "ground",
+    "wall",
+    "planting",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/brickbed.py#build",
+  "description": "Four courses of clay brick with a rolled coping and winter loam. Set on ground level. Plant 216 mm above the pivot in a 2.778 m by 282 mm bed.",
+  "preview": {
+    "azimuth": 23.0,
+    "elevation": 26.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A narrow run of brick with a band of damp soil below the rounded coping. The 216 mm planting height stays fixed.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Four courses of clay brick with a rolled coping and winter loam. Set on ground level. Plant 216 mm above the pivot in a 2.778 m by 282 mm bed.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Bundled brickwork",
+      "description": "Small facing sheet and three ledges."
+    },
+    {
+      "id": "distant",
+      "name": "Across the lane",
+      "description": "Clay and soil in one silhouette."
+    }
+  ]
+}

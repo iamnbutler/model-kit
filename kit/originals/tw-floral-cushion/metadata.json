@@ -1,0 +1,27 @@
+{
+  "id": "tw-floral-cushion",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Floral cushion",
+  "category": "Textiles",
+  "tags": [
+    "floral",
+    "cushion",
+    "cottage",
+    "stylized",
+    "pillow",
+    "bedding"
+  ],
+  "description": "Floral cushion with a bottom-centre pivot. 65.5 × 53.2 × 34.7 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

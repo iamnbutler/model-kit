@@ -1,0 +1,41 @@
+{
+  "id": "eight-sleeper-track",
+  "kind": "model",
+  "category": "Transport",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Adapted from the CC0 1.0 Model Kit originals by Thimblewick (coast-railway:straight). All new work is original CC0 1.0. No external art or animation inputs.",
+  "notes": "Parent coast-railway:straight. Shortened the straight track and narrowed its gravel bed. Kept the section and pitch, replaced the high-contrast ballast image, and added end faces, rail crowns, fasteners and timber cuts. Retained one polished strip per rail and allowed 4 mm at each end for the cap. The crowns meet the static treads at Y = 0. Static, straight and end-capped. No deformation spline. The 41 mm polished strip stands 0.28 mm proud of the surrounding head.",
+  "name": "Eight-sleeper track",
+  "description": "A 4.8 m track section with eight timber sleepers, dark broken ballast, polished running strips, exposed end grain and fasteners.",
+  "preview": {
+    "azimuth": -34,
+    "elevation": 27
+  },
+  "tags": [
+    "railway",
+    "train",
+    "track",
+    "straight",
+    "sleeper",
+    "ties",
+    "rail",
+    "standard",
+    "gauge",
+    "cutaway",
+    "gravel",
+    "iron"
+  ],
+  "placement": {
+    "Origin": "Midpoint between rail heads, Y = 0",
+    "Direction": "Along X, rail centres at Z ±750 mm",
+    "Gauge": "1435 mm between head faces",
+    "Pitch": "600 mm, first sleeper 300 mm in from each end",
+    "Bed": "429 mm below rail"
+  }
+}

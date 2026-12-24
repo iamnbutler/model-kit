@@ -1,0 +1,28 @@
+{
+  "id": "vale-iron-griddle",
+  "name": "Iron griddle with boxwood handle",
+  "category": "Kitchen",
+  "tags": [
+    "iron",
+    "skillet",
+    "frying",
+    "pan",
+    "griddle",
+    "stove",
+    "seasoned",
+    "handle"
+  ],
+  "description": "A shallow seasoned pan with a turned grip and a small hanging loop. Cooking surface 6 mm above the origin.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 35
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

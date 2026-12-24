@@ -1,0 +1,10 @@
+export {
+  Box3, Vector3, Spherical, Matrix4, MathUtils, Color, DirectionalLight, HemisphereLight,
+  DoubleSide, LinearMipmapLinearFilter, LoadingManager, NeutralToneMapping, ACESFilmicToneMapping,
+  Group, Scene, Mesh, MeshBasicMaterial, MeshDepthMaterial, MeshStandardMaterial,
+  ShaderMaterial, PerspectiveCamera, OrthographicCamera, PlaneGeometry,
+  WebGLRenderTarget, WebGLRenderer, PMREMGenerator, AnimationMixer
+} from "three";
+export { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+export { OrbitControls } from "three/addons/controls/OrbitControls.js";
+export { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";

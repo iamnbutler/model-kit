@@ -1,0 +1,31 @@
+{
+  "id": "tw-three-peg-board",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Three peg board",
+  "category": "Hardware",
+  "tags": [
+    "three",
+    "peg",
+    "board",
+    "hooks",
+    "rack",
+    "rail",
+    "wood",
+    "hanger",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Three peg board with a bottom-centre pivot. 104 × 12.6 × 19.5 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 46
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

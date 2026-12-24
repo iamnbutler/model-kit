@@ -1,0 +1,87 @@
+{
+  "id": "model-village",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Paper village",
+  "category": "Games",
+  "description": "Eight individual cottages in two rows.",
+  "tags": [
+    "paper",
+    "village",
+    "miniature",
+    "houses"
+  ],
+  "parts": [
+    {
+      "id": "model-cottage-1",
+      "translation": [
+        -0.10500000000000001,
+        0,
+        0.026250000000000002
+      ]
+    },
+    {
+      "id": "model-cottage-2",
+      "translation": [
+        -0.052500000000000005,
+        0,
+        0.026250000000000002
+      ]
+    },
+    {
+      "id": "model-cottage-3",
+      "translation": [
+        0,
+        0,
+        0.026250000000000002
+      ]
+    },
+    {
+      "id": "model-cottage-4",
+      "translation": [
+        0.052500000000000005,
+        0,
+        0.026250000000000002
+      ]
+    },
+    {
+      "id": "model-cottage-5",
+      "translation": [
+        0.10500000000000001,
+        0,
+        0.026250000000000002
+      ]
+    },
+    {
+      "id": "model-cottage-6",
+      "translation": [
+        -0.052500000000000005,
+        0,
+        -0.026250000000000002
+      ]
+    },
+    {
+      "id": "model-cottage-7",
+      "translation": [
+        0,
+        0,
+        -0.026250000000000002
+      ]
+    },
+    {
+      "id": "model-cottage-8",
+      "translation": [
+        0.052500000000000005,
+        0,
+        -0.026250000000000002
+      ]
+    }
+  ],
+  "source": "Model Kit",
+  "credit": "Astral workshop",
+  "provenance": "Fitted from individual CC0 parts.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

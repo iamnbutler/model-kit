@@ -1,0 +1,34 @@
+{
+  "id": "barrel-roof-glasshouse",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Original miniature studies, Gemini 4 Neon",
+  "createdFor": "Isometric world studies",
+  "creatorModel": "Gemini 4 Neon",
+  "summary": "Original procedural shapes and colours.",
+  "name": "Barrel-roof glasshouse",
+  "category": "Buildings",
+  "description": "A compact glasshouse with a clear barrel vault, iron hoop ribs and brass ridge on a stone plinth. Exterior model.",
+  "tags": [
+    "barrel",
+    "roof",
+    "glasshouse",
+    "garden",
+    "greenhouse",
+    "glass",
+    "conservatory",
+    "nursery",
+    "iron",
+    "arch",
+    "curved",
+    "horticulture"
+  ],
+  "source": "Isometric world studies",
+  "provenance": "Isolated the original shape and solid finishes. One miniature drawing unit is treated as one metre. Matched glass edges to the vault, removed interior panes and reduced rib sections. Preserved plain glass tint and opacity in place of real-time transmission. Omitted soil, pots, glow and procedural bump map.",
+  "preview": {
+    "azimuth": 40,
+    "elevation": 23
+  },
+  "license": "CC0-1.0"
+}

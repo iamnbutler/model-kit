@@ -1,0 +1,49 @@
+{
+  "id": "lb-sprig-cream",
+  "name": "Sprigged cream jug",
+  "category": "Kitchen",
+  "tags": [
+    "milk",
+    "jug",
+    "cream",
+    "pitcher",
+    "cobalt",
+    "china",
+    "ceramic",
+    "floral",
+    "porcelain",
+    "spout",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/kiln.py#creamer",
+  "description": "Blue flower sprigs circle the shoulder. The rim pulls out to a lip on −X.",
+  "preview": {
+    "azimuth": -36,
+    "elevation": 26
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Blue flower sprigs circle the shoulder. The rim pulls out to a lip on −X.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A simplified handle, lip and belly for a dresser."
+    }
+  ]
+}

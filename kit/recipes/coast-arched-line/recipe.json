@@ -1,0 +1,70 @@
+{
+  "id": "coast-arched-line",
+  "kind": "recipe",
+  "name": "Railway over three arches",
+  "category": "Transport",
+  "tags": [
+    "bridge",
+    "train",
+    "stone",
+    "railway",
+    "arch",
+    "viaduct",
+    "track",
+    "crossing",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Three interchangeable spans. Place the wheels on Y zero.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 19
+  },
+  "parts": [
+    {
+      "id": "coast-viaduct",
+      "translation": [
+        -12,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "coast-viaduct"
+    },
+    {
+      "id": "coast-viaduct",
+      "translation": [
+        12,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "coast-railway",
+      "translation": [
+        -12,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "coast-railway"
+    },
+    {
+      "id": "coast-railway",
+      "translation": [
+        12,
+        0,
+        0
+      ]
+    }
+  ]
+}

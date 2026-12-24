@@ -1,0 +1,54 @@
+{
+  "id": "lb-ash-drainer",
+  "name": "Ash draining board",
+  "category": "Kitchen",
+  "tags": [
+    "wooden",
+    "drainer",
+    "dishes",
+    "sink",
+    "draining",
+    "board",
+    "ash",
+    "kitchen",
+    "grooves",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/butlers.py#drain",
+  "description": "Nine wet channels cut into a scrubbed board. Water runs down a 16 mm fall towards −X. The origin marks the edge of the supporting counter.",
+  "preview": {
+    "azimuth": -25.0,
+    "elevation": 31.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Nine wet channels cut into a scrubbed board. Water runs down a 16 mm fall towards −X. The origin marks the edge of the supporting counter.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Seven simple grooves."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The same slope and nosing."
+    }
+  ]
+}

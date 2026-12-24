@@ -1,0 +1,156 @@
+{
+  "id": "tiled-range",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Tiled kitchen range",
+  "category": "Kitchen",
+  "description": "An iron range with a tiled surround, a copper kettle and hanging pans.",
+  "tags": [
+    "tiled",
+    "kitchen",
+    "range",
+    "oven",
+    "stove",
+    "fireplace",
+    "cooker"
+  ],
+  "parts": [
+    {
+      "id": "tw-tiled-hearth",
+      "translation": [
+        3.5762782735204723e-09,
+        -1.490116086078075e-10,
+        4.1359030627651384e-25
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-iron-cookstove",
+      "translation": [
+        1.6614794304259384e-08,
+        0.06000000238418579,
+        0.07675004005432129
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-copper-pan-rail",
+      "translation": [
+        1.847743952287928e-08,
+        1.8380000591278076,
+        -0.25999999046325684
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-copper-kettle",
+      "translation": [
+        -0.34194070149457956,
+        0.9319999814033508,
+        0.204747188264283
+      ],
+      "rotation": [
+        0,
+        0.11474668839366375,
+        0,
+        0.9933947843142159
+      ]
+    },
+    {
+      "id": "tw-mantel-clock",
+      "translation": [
+        -0.23399996399879497,
+        2.0804998874664307,
+        0.0893555879592895
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-copper-saucepan",
+      "translation": [
+        -0.3599999809265141,
+        1.440000057220459,
+        -0.23044574260711675
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-large-copper-pan",
+      "translation": [
+        -0.7799999976158145,
+        1.2940000295639038,
+        -0.2304457426071168
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-copper-saucepan",
+      "translation": [
+        0.3599999809265141,
+        1.440000057220459,
+        -0.23044574260711675
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tw-large-copper-pan",
+      "translation": [
+        0.7799999976158145,
+        1.2940000295639038,
+        -0.2304457426071168
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

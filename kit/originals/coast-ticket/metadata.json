@@ -1,0 +1,54 @@
+{
+  "id": "coast-ticket",
+  "kind": "model",
+  "name": "Perforated first class ticket",
+  "category": "Stationery",
+  "tags": [
+    "railway",
+    "ticket",
+    "pass",
+    "fare",
+    "admission",
+    "first",
+    "class",
+    "paper",
+    "train",
+    "stub",
+    "perforated",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Buff stock with a numbered carriage, guilloche print and fifteen paper bridges to the gold stub.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 13,
+    "elevation": 62
+  },
+  "placement": {
+    "After tearing": "Use the used and stub states at a common origin to reassemble."
+  },
+  "defaultState": "full",
+  "states": [
+    {
+      "id": "full",
+      "name": "Whole ticket",
+      "description": "Buff stock with a numbered carriage, guilloche print and fifteen paper bridges to the gold stub."
+    },
+    {
+      "id": "used",
+      "name": "Ticket only",
+      "description": "Main section after tearing."
+    },
+    {
+      "id": "stub",
+      "name": "Stub only",
+      "description": "The smaller section, still in position beside the main ticket."
+    }
+  ]
+}

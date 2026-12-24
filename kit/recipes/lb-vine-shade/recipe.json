@@ -1,0 +1,316 @@
+{
+  "id": "lb-vine-shade",
+  "name": "Garden arch in leaf",
+  "category": "Architecture",
+  "tags": [
+    "timber",
+    "trellis",
+    "pergola",
+    "steps",
+    "entry",
+    "gate",
+    "garden",
+    "wood",
+    "oak",
+    "climbing",
+    "grapevine",
+    "wall",
+    "shade",
+    "breeze",
+    "low-poly",
+    "rustle",
+    "distant"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/walkshade.py#vine-shade",
+  "description": "A grape cane rests in two iron hooks inside the lintel. Two unequal shoots hang down the posts. Place on a single tread. The leafy face looks towards −Z.",
+  "preview": {
+    "azimuth": 153.0,
+    "elevation": 11.0
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Four different objects. The arch, two hook lengths, a cane and two instances of one trailing grape shoot. The foliage moves in the same breeze.",
+  "parts": [
+    {
+      "id": "lb-step-arbour"
+    },
+    {
+      "id": "lb-vine-eye",
+      "translation": [
+        0.726,
+        2.1851326,
+        -0.107
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-vine-eye",
+      "state": "long",
+      "translation": [
+        -0.29,
+        2.1986509,
+        -0.107
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-grape-arbour",
+      "state": "breeze",
+      "translation": [
+        0.789,
+        2.173,
+        -0.1184985
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-grape-runner",
+      "state": "breeze",
+      "translation": [
+        -0.518,
+        2.186,
+        -0.1995
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-grape-runner",
+      "state": "breeze",
+      "translation": [
+        0.646,
+        2.195,
+        -0.1525
+      ],
+      "rotation": [
+        0.03056668,
+        0.9931155,
+        0.04063194,
+        -0.10552876
+      ],
+      "scale": [
+        0.574,
+        0.574,
+        0.574
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A grape cane rests in two iron hooks inside the lintel. Two unequal shoots hang down the posts. Place on a single tread. The leafy face looks towards −Z.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-step-arbour",
+          "state": "room"
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small",
+          "translation": [
+            0.726,
+            2.1854843,
+            -0.107
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small-long",
+          "translation": [
+            -0.29,
+            2.1985387,
+            -0.107
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-arbour",
+          "state": "rustle",
+          "translation": [
+            0.789,
+            2.173,
+            -0.1184985
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-runner",
+          "state": "rustle",
+          "translation": [
+            -0.518,
+            2.186,
+            -0.1995
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-runner",
+          "state": "rustle",
+          "translation": [
+            0.646,
+            2.195,
+            -0.1525
+          ],
+          "rotation": [
+            0.03056668,
+            0.9931155,
+            0.04063194,
+            -0.10552876
+          ],
+          "scale": [
+            0.574,
+            0.574,
+            0.574
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Four different objects. The arch, two hook lengths, a cane and two instances of one trailing grape shoot. The finest wire and the leaf movement are omitted.",
+      "parts": [
+        {
+          "id": "lb-step-arbour",
+          "state": "distant"
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small",
+          "translation": [
+            0.726,
+            2.1818216,
+            -0.107
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-vine-eye",
+          "state": "small-long",
+          "translation": [
+            -0.29,
+            2.196818,
+            -0.107
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-arbour",
+          "state": "light",
+          "translation": [
+            0.789,
+            2.173,
+            -0.1184985
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-runner",
+          "state": "light",
+          "translation": [
+            -0.518,
+            2.186,
+            -0.1995
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-grape-runner",
+          "state": "light",
+          "translation": [
+            0.646,
+            2.195,
+            -0.1525
+          ],
+          "rotation": [
+            0.03056668,
+            0.9931155,
+            0.04063194,
+            -0.10552876
+          ],
+          "scale": [
+            0.574,
+            0.574,
+            0.574
+          ]
+        }
+      ]
+    }
+  ]
+}

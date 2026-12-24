@@ -1,0 +1,29 @@
+{
+  "id": "tw-quill-and-inkwell",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Quill and inkwell",
+  "category": "Stationery",
+  "tags": [
+    "quill",
+    "inkwell",
+    "feather",
+    "ink",
+    "pen",
+    "writing",
+    "pot",
+    "stylized"
+  ],
+  "description": "A pale quill in a dark octagonal inkpot.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

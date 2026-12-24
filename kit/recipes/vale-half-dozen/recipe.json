@@ -1,0 +1,131 @@
+{
+  "id": "vale-half-dozen",
+  "name": "Six eggcups and a bill",
+  "category": "Objects",
+  "tags": [
+    "pots",
+    "ceramic",
+    "eggcup",
+    "china",
+    "sale",
+    "dishes",
+    "set",
+    "receipt"
+  ],
+  "description": "A pair of staggered rows of eggcups and a stamped bill on a lacquer tray.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 43
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "lb-lacquer-tray"
+    },
+    {
+      "id": "vale-desk-paper",
+      "state": "bill",
+      "translation": [
+        -0.151,
+        0.016,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ],
+      "scale": [
+        0.975,
+        0.975,
+        0.975
+      ]
+    },
+    {
+      "id": "lb-sprig-eggcup",
+      "translation": [
+        0.011,
+        0.016,
+        -0.071
+      ]
+    },
+    {
+      "id": "lb-sprig-eggcup",
+      "translation": [
+        0.105,
+        0.016,
+        -0.071
+      ],
+      "rotation": [
+        0.0,
+        0.39874907,
+        0.0,
+        0.91706007
+      ]
+    },
+    {
+      "id": "lb-sprig-eggcup",
+      "translation": [
+        0.199,
+        0.016,
+        -0.071
+      ],
+      "rotation": [
+        0.0,
+        0.7313537,
+        0.0,
+        0.68199836
+      ]
+    },
+    {
+      "id": "lb-sprig-eggcup",
+      "translation": [
+        0.027,
+        0.016,
+        0.071
+      ],
+      "rotation": [
+        0.0,
+        0.54463904,
+        0.0,
+        0.83867057
+      ]
+    },
+    {
+      "id": "lb-sprig-eggcup",
+      "translation": [
+        0.121,
+        0.016,
+        0.071
+      ],
+      "rotation": [
+        0.0,
+        0.83388582,
+        0.0,
+        0.55193699
+      ]
+    },
+    {
+      "id": "lb-sprig-eggcup",
+      "translation": [
+        0.215,
+        0.016,
+        0.071
+      ],
+      "rotation": [
+        0.0,
+        0.98480775,
+        0.0,
+        0.17364818
+      ]
+    }
+  ]
+}

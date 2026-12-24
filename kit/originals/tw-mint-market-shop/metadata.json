@@ -1,0 +1,51 @@
+{
+  "id": "tw-mint-market-shop",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Mint market shop",
+  "category": "Buildings",
+  "tags": [
+    "mint",
+    "market",
+    "shop",
+    "store",
+    "awning",
+    "striped",
+    "retail",
+    "green",
+    "grocer",
+    "building",
+    "architecture",
+    "exterior",
+    "village",
+    "stylized"
+  ],
+  "description": "A mint green shop with a tiled roof and teal striped blind.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 16
+  },
+  "license": "CC0-1.0",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A mint green shop with a tiled roof and teal striped blind.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Striped awning, tiled roof and lighter window boxes."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "tw-letter-slot",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Letter slot",
+  "category": "Hardware",
+  "tags": [
+    "letter",
+    "slot",
+    "cottage",
+    "stylized",
+    "mail",
+    "brass",
+    "door",
+    "post",
+    "opening"
+  ],
+  "description": "Letter slot with a bottom-centre pivot. 39.1 × 9.4 × 6.1 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "provenance": "Isolated before the hall was batched.",
+  "credit": "Thimblewick workshop",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 47
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

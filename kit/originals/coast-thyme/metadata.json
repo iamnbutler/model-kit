@@ -1,0 +1,31 @@
+{
+  "id": "coast-thyme",
+  "kind": "model",
+  "name": "Fresh herb garnish",
+  "category": "Food",
+  "tags": [
+    "sprig",
+    "leaf",
+    "food",
+    "garnish",
+    "thyme",
+    "fresh",
+    "herb",
+    "cooking",
+    "kitchen",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Three sprigs to lay on a dish or cutting board. Stems meet at the origin.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 52
+  }
+}

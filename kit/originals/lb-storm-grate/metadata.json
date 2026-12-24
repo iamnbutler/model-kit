@@ -1,0 +1,50 @@
+{
+  "id": "lb-storm-grate",
+  "name": "Ten-bar storm grate",
+  "category": "Architecture",
+  "tags": [
+    "rainstorm",
+    "sewer",
+    "gutter",
+    "runoff",
+    "drain",
+    "grate",
+    "street",
+    "cast",
+    "iron",
+    "pavement",
+    "ground",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/drains.py#grate",
+  "description": "A dark slot between ten iron bars in a stone collar. Place on the roadway. The opening is self-contained and requires no holes in the ground mesh.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 44
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A dark slot between ten iron bars in a stone collar. Place on the roadway. The opening is self-contained and requires no holes in the ground mesh.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "One set of painted slots with a granite surround."
+    }
+  ]
+}

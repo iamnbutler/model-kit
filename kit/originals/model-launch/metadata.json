@@ -1,0 +1,30 @@
+{
+  "id": "model-launch",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Model motor launch",
+  "category": "Games",
+  "description": "A red-hulled model boat with portholes, a folded pennant and a signal lamp above the cabin.",
+  "tags": [
+    "model",
+    "motor",
+    "launch",
+    "boat",
+    "ship",
+    "toy",
+    "miniature",
+    "lantern",
+    "nautical",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

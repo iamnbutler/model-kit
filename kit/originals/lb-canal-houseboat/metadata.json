@@ -1,0 +1,51 @@
+{
+  "id": "lb-canal-houseboat",
+  "name": "Green canal houseboat",
+  "category": "Transport",
+  "tags": [
+    "boat",
+    "river",
+    "launch",
+    "narrowboat",
+    "cabin",
+    "barge",
+    "curtains",
+    "brass",
+    "summer",
+    "porthole",
+    "timber",
+    "hire",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/haul.py#boat",
+  "description": "A curved canvas roof, stove pipe and warm cabin lights. Set the origin on the water. The bow points along +X. Clear stern deck for cargo at −3.05 m.",
+  "preview": {
+    "azimuth": -39,
+    "elevation": 21
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Nine hull stations and a 512 × 256 trim sheet for planks, curtains, lining and varnished doors. One opaque material.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A curved canvas roof, stove pipe and warm cabin lights. Set the origin on the water. The bow points along +X. Clear stern deck for cargo at −3.05 m.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Same waterline and silhouette. Flat cabin details for the far bank."
+    }
+  ]
+}

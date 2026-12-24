@@ -1,0 +1,28 @@
+{
+  "id": "tw-rust-yarn-ball",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Rust yarn ball",
+  "category": "Materials",
+  "tags": [
+    "rust",
+    "yarn",
+    "ball",
+    "cottage",
+    "stylized",
+    "knitting",
+    "wool"
+  ],
+  "description": "Rust yarn ball with a bottom-centre pivot. 17 × 17.6 × 17.4 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

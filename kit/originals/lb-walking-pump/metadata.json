@@ -1,0 +1,80 @@
+{
+  "id": "lb-walking-pump",
+  "name": "Oxblood walking shoe",
+  "category": "Objects",
+  "tags": [
+    "shoe",
+    "leather",
+    "low",
+    "heel",
+    "clothing",
+    "foot",
+    "slip",
+    "on",
+    "flats",
+    "welt",
+    "pump",
+    "left",
+    "right",
+    "walking",
+    "oxblood",
+    "burgundy",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/lasts.py#court",
+  "description": "A round-toed walking shoe in dark red leather, with a low heel, welt and lined interior. Place the pivot on the floor below the ankle, toe pointing along +Z.",
+  "preview": {
+    "azimuth": 49,
+    "elevation": 31
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Stitched welt, piping on the turned edge and separate heel and ball bearing areas on the floor. A single opaque material.",
+  "defaultState": "left",
+  "states": [
+    {
+      "id": "left",
+      "name": "Left",
+      "description": "A round-toed walking shoe in dark red leather, with a low heel, welt and lined interior. Place the pivot on the floor below the ankle, toe pointing along +Z.",
+      "lods": [
+        "left-room",
+        "left-far"
+      ]
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "description": "The mate, retaining the curve of the arch.",
+      "lods": [
+        "right-room",
+        "right-far"
+      ]
+    },
+    {
+      "id": "left-room",
+      "name": "Left in a room",
+      "description": "Simplified lining and a small colour sheet."
+    },
+    {
+      "id": "right-room",
+      "name": "Right in a room",
+      "description": "Matching right shoe."
+    },
+    {
+      "id": "left-far",
+      "name": "Distant left",
+      "description": "Reduced silhouette, no texture."
+    },
+    {
+      "id": "right-far",
+      "name": "Distant right",
+      "description": "Matching outline."
+    }
+  ]
+}

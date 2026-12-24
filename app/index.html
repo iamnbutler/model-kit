@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Model Kit</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; connect-src 'self' blob: data:; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Browse 3D models and recipes by category, tag, triangle count and file size.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <!-- Original 24-unit icons. -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <defs>
+      <g id="i-cost-yellow">
+        <path d="M10.1 3.9a2.2 2.2 0 0 1 3.8 0l8.5 14.3a2.1 2.1 0 0 1-1.9 3.2h-17a2.1 2.1 0 0 1-1.9-3.2z" fill="#ffd143" stroke="#ac7700" stroke-width="1.15"/>
+        <path d="M12 8.7v5.6M12 17.8v.1" stroke="#523703" stroke-width="2.5"/>
+      </g>
+      <g id="i-cost-red">
+        <path d="M8.1 1.6h7.8a1.3 1.3 0 0 1 .9.4L22 7.2c.3.3.4.6.4.9v7.8c0 .3-.1.6-.4.9L16.8 22c-.3.3-.6.4-.9.4H8.1c-.3 0-.6-.1-.9-.4L2 16.8a1.3 1.3 0 0 1-.4-.9V8.1c0-.3.1-.6.4-.9L7.2 2c.3-.3.6-.4.9-.4z" fill="#db3932" stroke="#b51e1c" stroke-width="1"/>
+        <path d="M12 6.4v7M12 17.4v.1" stroke="#fff" stroke-width="2.6"/>
+      </g>
+      <g id="i-box"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></g>
+      <g id="i-star"><path d="m12 2 3.06 6.33L22 9.39l-5.05 4.91 1.2 6.98L12 18l-6.15 3.28 1.2-6.98L2 9.39l6.94-1.06z"/></g>
+      <g id="i-menu"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M9 4v16"/></g>
+      <g id="i-close"><path d="m6 6 12 12M6 18 18 6"/></g>
+      <g id="i-search"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></g>
+      <g id="i-next"><path d="m9 5 7 7-7 7"/></g>
+      <g id="i-prev"><path d="m15 5-7 7 7 7"/></g>
+      <g id="i-down"><path d="m6 9 6 6 6-6"/></g>
+      <g id="i-back"><path d="M20 12H4m7-7-7 7 7 7"/></g>
+      <g id="i-refresh"><path d="M20.5 10a8.5 8.5 0 1 0-1.3 7M21 4v6h-6"/></g>
+      <g id="i-grid"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></g>
+      <g id="i-list"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></g>
+      <g id="i-sort"><path d="M5 4v16m-3-3 3 3 3-3M10 5h12m-12 6h9m-9 6h6"/></g>
+      <g id="i-filter"><path d="M3 6h5m4 0h9M3 12h11m4 0h3M3 18h3m4 0h11"/><circle cx="10" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></g>
+      <g id="i-keyboard"><rect x="1" y="5" width="22" height="14" rx="2.5"/><path d="M5 9h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1M19 9h.1M5 12h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1M8 15.5h8"/></g>
+      <g id="i-drive"><path d="m2.2 14 3.5-8.6A2 2 0 0 1 7.6 4h8.8a2 2 0 0 1 1.9 1.4l3.5 8.6"/><rect x="2" y="13" width="20" height="7" rx="2"/><path d="M6 16.5h.1m3 0h.1"/></g>
+      <g id="i-download"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></g>
+      <g id="i-pack"><path d="M3 4h18v5H3zM5 9v11h14V9m-9 4h4"/></g>
+      <g id="i-file"><path d="M5 2h9l5 5v15H5zM14 2v6h5m-10 5h6m-6 4h4"/></g>
+      <g id="i-minus"><path d="M5 12h14"/></g>
+      <g id="i-plus"><path d="M5 12h14M12 5v14"/></g>
+      <g id="i-fit"><path d="M8 3H3v5m0 8v5h5m8 0h5v-5m0-8V3h-5"/><rect x="8" y="8" width="8" height="8" rx="1"/></g>
+      <g id="i-lod"><path d="m12 2 10 7-4 11H6L2 9zM2 9l10 4 10-4M12 2v11l6 7m-6-7-6 7"/></g>
+      <g id="i-expand"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></g>
+      <g id="i-shrink"><path d="M20 10h-6V4m6 0-6 6M10 20v-6H4m0 6 6-6"/></g>
+      <g id="i-ground"><path d="M6 5h12l4 14H2zM10 5 9 19m5-14 1 14M5 8.5h14M4 13h16"/></g>
+      <g id="i-orbit"><path d="M17 8c3 1 5 2.5 5 4.5 0 3-4.5 5.5-10 5.5S2 15.5 2 12.5 6.5 7 12 7m-2.5-3 3 3-3 3"/></g>
+      <g id="i-play"><path d="M7 4.8v14.4L19 12z" fill="currentColor"/></g>
+      <g id="i-pause" stroke-width="3.6"><path d="M8.5 5.8v12.4m7-12.4v12.4"/></g>
+      <g id="i-stop"><rect x="6" y="6" width="12" height="12" rx="1" fill="currentColor"/></g>
+      <g id="i-replay"><path d="M4.5 10a8 8 0 1 1 1 7M4 4v6h6"/><path d="m11 9.5 4 2.5-4 2.5z" fill="currentColor" stroke-width="1"/></g>
+      <g id="i-info"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.1"/></g>
+      <g id="i-source-layers"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></g>
+      <g id="i-creator"><ellipse cx="12" cy="12" rx="10" ry="4.3"/><ellipse cx="12" cy="12" rx="10" ry="4.3" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.3" transform="rotate(120 12 12)"/></g>
+      <g id="i-source-mesh"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5V13"/></g>
+    </defs>
+  </svg>
+
+  <div id="library">
+    <a href="#results" class="skip" id="skip-results">Skip to results</a>
+    <header class="mast">
+      <div class="brand">
+        <button class="icon-button" id="menu" aria-label="Show categories" title="Show categories" aria-controls="shade" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg></button>
+        <span>Model Kit</span>
+      </div>
+      <div class="tools">
+        <div id="scope-tabs" role="group" aria-label="Browse">
+          <button data-scope="models">Models</button><button data-scope="recipes">Recipes</button><button data-scope="favorites">Favorites</button>
+        </div>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="search" type="search" spellcheck="false" autocomplete="off" placeholder="Search" aria-label="Search models and recipes" aria-controls="results" aria-describedby="warning" aria-keyshortcuts="/">
+          <kbd>/</kbd>
+        </label>
+      </div>
+    </header>
+    <dialog id="shade" aria-label="Library categories">
+      <button class="text-button" id="close-filters" autofocus>Close categories</button>
+    </dialog>
+    <aside id="filters" aria-label="Library categories">
+      <nav aria-label="Browse by category">
+        <button id="all" aria-pressed="true">Models<span class="total"></span></button>
+        <button id="recipes" aria-pressed="false">Recipes<span class="total"></span></button>
+        <button id="favorites" aria-pressed="false">Favorites<span class="total"></span></button>
+        <section>
+          <h2>Categories</h2>
+          <div id="categories"></div>
+        </section>
+
+      </nav>
+      <footer class="usage">
+        <a href="./kit/LICENSE-CC0.txt" target="_blank" rel="noopener" title="License text for files marked CC0-1.0">CC0 1.0</a>
+        <a id="bulk" href="./downloads/model-kit.zip" title="All models, recipes and previews" download>Kit ZIP</a>
+        <button class="icon-button" id="refresh" title="Refresh library" aria-label="Refresh library"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-refresh"/></svg></button>
+        <button class="icon-button" data-help aria-label="Keyboard shortcuts and help" title="Keyboard shortcuts and help (?)"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-keyboard"/></svg></button>
+      </footer>
+    </aside>
+    <main id="browse">
+      <div class="toolbar">
+        <div class="result-title">
+          <h1 id="heading">Models</h1>
+          <span id="count"></span>
+          <span id="load-status" role="status"><span></span></span>
+          <span class="sr-only" id="result-status" role="status"></span>
+        </div>
+        <div class="gallery-actions">
+          <button class="icon-button" id="filter-toggle" tabindex="0" title="Filters" aria-label="Filters" aria-haspopup="dialog" aria-controls="filter-panel" aria-expanded="false" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-filter"/></svg>
+          </button>
+          <div class="panel-root" id="filter-root"></div>
+          <button class="icon-button sort" id="sort" tabindex="0" title="Sort by · Featured" aria-label="Sort by" aria-haspopup="dialog" aria-controls="sort-panel" aria-expanded="false" value="featured">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sort"/></svg>
+          </button>
+          <div class="panel-root" id="sort-root"></div>
+          <div class="segmented" role="group" aria-label="Layout">
+            <button class="icon-button" id="grid" tabindex="0" title="Grid view" aria-label="Grid view" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-grid"/></svg></button>
+            <button class="icon-button" id="list" tabindex="0" title="List view" aria-label="List view" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-list"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <p id="warning" role="alert" hidden></p>
+      <div id="results" tabindex="-1" aria-busy="true">
+        <section id="recipe-hero" aria-label="Featured recipes" data-ids="willow-cove stargazers-roof window-table-carriage" hidden>
+          <div class="hero-cards"></div>
+          <a class="more-recipes" href="?scope=recipes"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-next"/></svg></a>
+        </section>
+        <div class="empty" id="empty" role="status" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-box"/></svg><h2></h2><p></p>
+          <button class="action" hidden></button>
+        </div>
+        <ul id="assets" role="list" aria-labelledby="heading">
+          <li class="skeleton" aria-hidden="true"></li>
+          <li class="skeleton" aria-hidden="true"></li>
+          <li class="skeleton" aria-hidden="true"></li>
+          <li class="skeleton" aria-hidden="true"></li>
+          <li class="skeleton" aria-hidden="true"></li>
+          <li class="skeleton" aria-hidden="true"></li>
+          <li class="skeleton" aria-hidden="true"></li>
+        </ul>
+      </div>
+    </main>
+  </div>
+
+  <template id="cost-icon">
+    <i class="cost-icon" role="img"><svg viewBox="0 0 24 24" aria-hidden="true"><use/></svg></i>
+  </template>
+  <template id="card">
+    <li class="asset">
+      <a class="asset-link">
+        <div class="thumb" data-state="waiting"><img alt="" draggable="false"><span>Preview unavailable</span></div>
+        <span class="model-name"></span>
+        <span class="source-badge" role="img" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><use/></svg></span>
+        <span class="category"></span>
+        <span class="permission"></span>
+        <span class="bytes"></span>
+      </a>
+      <button class="icon-button star" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></button>
+    </li>
+  </template>
+
+  <main id="inspect" hidden aria-labelledby="name">
+    <header class="inspect-head">
+      <div class="breadcrumb">
+        <button class="back" id="back" aria-label="Back to library" title="Back to library (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-back"/></svg><span>Library</span></button>
+        <label class="scene-switch" hidden>
+          <select id="scene" aria-label="Scene"></select>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
+        </label>
+      </div>
+      <div class="pagination" role="group" aria-label="Browse results">
+        <button class="icon-button" id="previous" aria-label="Previous model" title="Previous model (←)"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-prev"/></svg></button>
+        <span id="position"></span>
+        <button class="icon-button" id="next" aria-label="Next model" title="Next model (→)"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-next"/></svg></button>
+      </div>
+      <div class="tools">
+        <button class="icon-button" data-help aria-label="Viewer controls and shortcuts" title="Viewer controls and shortcuts (?)"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-keyboard"/></svg></button>
+      </div>
+    </header>
+    <section id="stage" aria-label="3D preview">
+      <div class="stage-view">
+        <img id="transition" alt="" hidden><div id="viewport" aria-busy="true"></div>
+        <div class="stage-message" id="stage-message" role="status"><span></span><p>Loading model…</p><button class="action" hidden>Try again</button></div>
+        <div class="stage-tools">
+          <div id="materials" class="segmented" role="group" aria-label="Surface display">
+            <button data-mode="material" aria-pressed="true">Material</button>
+            <button data-mode="clay" aria-pressed="false">Clay</button>
+            <button data-mode="wire" aria-pressed="false">Wireframe</button>
+          </div>
+          <div class="stage-actions">
+            <button class="icon-button" id="lod" tabindex="0" aria-label="Level of detail" aria-controls="lod-panel" aria-haspopup="dialog" aria-expanded="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lod"/></svg></button>
+            <div class="panel-root" id="lod-root"></div>
+            <button class="icon-button" id="expand" aria-pressed="false" aria-controls="stage" aria-expanded="false" title="Expand viewer (E)" aria-label="Expand viewer"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-expand"/></svg></button>
+          </div>
+          <div id="scale"><span></span><i></i></div>
+          <div class="dock" role="group" aria-label="Camera">
+            <button class="icon-button" id="spin" title="Turntable (Space)" aria-pressed="false" aria-label="Turntable"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-orbit"/></svg></button>
+            <button class="icon-button" id="ground" title="Ground grid (G)" aria-pressed="false" aria-label="Ground grid"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ground"/></svg></button>
+            <div class="rule"></div>
+            <button class="icon-button" id="minus" title="Zoom out (−)" aria-label="Zoom out"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-minus"/></svg></button>
+            <button class="icon-button" id="plus" title="Zoom in (+)" aria-label="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></button>
+            <button class="icon-button" id="fit" title="Fit to view (F)" aria-label="Fit to view"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fit"/></svg></button>
+            <button class="icon-button" id="reset" title="Reset camera (R)" aria-label="Reset camera"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-refresh"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div id="transport" role="group" aria-label="Animation playback" hidden>
+        <div class="player">
+          <button class="icon-button" id="play" title="Play animation (Space)" aria-label="Play animation"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button>
+          <button class="icon-button" id="stop" title="Stop and restore rest pose" aria-label="Stop and restore rest pose" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stop"/></svg></button>
+          <button class="icon-button" id="replay" title="Replay from the beginning" aria-label="Replay animation"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-replay"/></svg></button>
+          <div class="track">
+            <div class="track-label">
+              <span id="clip-name"></span>
+              <label class="clip-switch">
+                <select id="clip" aria-label="Animation clip" hidden></select>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
+              </label>
+              <span id="clip-time"></span>
+            </div>
+            <input id="scrub" type="range" min="0" step="any" value="0" aria-label="Animation time">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article id="details" tabindex="-1">
+      <div class="detail-body">
+        <div class="context"><button id="category" class="text-button"><span></span></button><span id="status" class="permission"><span></span></span></div>
+        <div class="name-row">
+          <h1 id="name" tabindex="-1"></h1>
+          <button class="icon-button star" id="save" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></button>
+        </div>
+        <details id="budget" hidden>
+          <summary></summary>
+          <p></p>
+        </details>
+        <div id="state-picker" hidden>
+          <div class="state-row state-labels"><span id="state-label">State</span><span>Triangles</span><span>File size</span></div>
+          <div id="state-options" role="group" aria-labelledby="state-label"></div>
+        </div>
+        <p id="description"></p>
+        <div id="tags"></div>
+        <section id="ingredients" hidden>
+          <h2><span>Parts</span><span id="parts-count"></span></h2>
+          <ul id="parts" role="list"></ul>
+        </section>
+        <section id="geometry">
+          <h2><span id="dimension-title">Dimensions</span><span id="policy">Y up</span></h2>
+          <dl class="dimensions">
+            <div><dt>Width</dt><dd id="width">—</dd></div>
+            <div><dt>Height</dt><dd id="height">—</dd></div>
+            <div><dt>Depth</dt><dd id="depth">—</dd></div>
+          </dl>
+          <div id="placement" hidden></div>
+          <dl class="stats">
+            <dt>Format</dt><dd id="format">GLB 2.0</dd>
+            <dt>Triangles</dt><dd id="triangles">—</dd>
+            <dt>Meshes</dt><dd id="meshes">—</dd>
+            <dt>Materials</dt><dd id="surfaces">—</dd>
+          </dl>
+        </section>
+        <section class="terms">
+          <h2>License and credit</h2>
+          <a id="license" href="./kit/LICENSE-CC0.txt" target="_blank" rel="noopener"></a>
+          <div class="credit-row"><h3>Credit</h3><div>
+            <p id="credit"></p>
+            <div id="creator" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-creator"/></svg><span></span></div>
+          </div></div>
+          <p id="outside-credit" hidden></p><div id="references"></div>
+        </section>
+        <section class="origin">
+          <h2>Source</h2>
+          <p id="source"></p>
+          <a id="metadata" class="text-button" download><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-file"/></svg>Download metadata</a>
+          <a id="still-file" class="text-button" download>Download preview</a>
+        </section>
+      </div>
+      <div class="detail-actions">
+        <a id="kit" class="action primary" download><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pack"/></svg>Get ZIP</a>
+        <a id="download" class="action" download><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg>Download GLB</a>
+      </div>
+    </article>
+  </main>
+
+  <dialog id="help" aria-labelledby="help-title">
+    <form method="dialog">
+      <h2 id="help-title">Viewer controls</h2>
+      <button class="icon-button" aria-label="Close help" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </form>
+    <dl>
+      <dt>Search</dt><dd><kbd>/</kbd></dd>
+      <dt>Previous / next</dt><dd><kbd>←</kbd> <kbd>→</kbd></dd>
+      <dt>First / last</dt><dd><kbd>Home</kbd> <kbd>End</kbd></dd>
+      <dt>Back</dt><dd><kbd>Esc</kbd></dd>
+    </dl>
+    <dl>
+      <dt>Orbit</dt><dd>Drag or <kbd>Alt</kbd> + arrows</dd>
+      <dt>Pan</dt><dd><kbd>Shift</kbd> + drag</dd>
+      <dt>Zoom</dt><dd>Scroll, pinch or <kbd>−</kbd> <kbd>+</kbd></dd>
+      <dt>Zoom or fit</dt><dd>Double-click</dd>
+      <dt>Fit view</dt><dd><kbd>F</kbd></dd>
+      <dt>Reset camera</dt><dd><kbd>R</kbd></dd>
+    </dl>
+    <dl>
+      <dt>Grid</dt><dd><kbd>G</kbd></dd>
+      <dt id="space-action">Turntable</dt><dd><kbd>Space</kbd></dd>
+      <dt>Expand</dt><dd><kbd>E</kbd></dd>
+      <dt>Help</dt><dd><kbd>?</kbd></dd>
+    </dl>
+    <footer>
+      <a href="./catalog.json" class="text-button" download>Download catalog</a>
+      <a href="./vendor/LICENSE.txt" class="text-button" target="_blank" rel="noopener">Software licenses</a>
+    </footer>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+  <noscript>Enable JavaScript to browse Model Kit.</noscript>
+</body>
+</html>

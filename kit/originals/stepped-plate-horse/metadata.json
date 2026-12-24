@@ -1,0 +1,40 @@
+{
+  "id": "stepped-plate-horse",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "source": "Twitter",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 24
+  },
+  "name": "Stepped plate horse",
+  "category": "Furniture",
+  "tags": [
+    "plate",
+    "rack",
+    "dresser",
+    "horse",
+    "shelf",
+    "plates",
+    "ceramics",
+    "oak",
+    "wares",
+    "display",
+    "freestanding",
+    "open",
+    "shelves"
+  ],
+  "description": "A backless, pegged oak rack with a short top shelf. Two pairs of pegs hold plates facing opposite aisles. Brass pins and rubbed edges catch the light.",
+  "placement": {
+    "Origin": "Centre of the feet at floor level",
+    "Shelf tops": "156, 523, 883, 1224 and 1553 mm",
+    "Rear rail": "Face at Z −170 mm, centre about Y 1175 mm",
+    "Plate centres": "X −311 and −98 mm on upper full shelf"
+  },
+  "credit": "Twitter workshop",
+  "provenance": "Original mesh and procedural finishes made for Twitter. No external art inputs."
+}

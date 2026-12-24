@@ -1,0 +1,52 @@
+{
+  "id": "lb-elder-ewer",
+  "name": "Elderflower ewer",
+  "category": "Kitchen",
+  "tags": [
+    "water",
+    "ewer",
+    "wash",
+    "jug",
+    "pitcher",
+    "cream",
+    "gold",
+    "botanical",
+    "botanical-print",
+    "ceramic",
+    "glaze",
+    "floral",
+    "pouring",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/elder.py#ewer",
+  "description": "A large water jug with a pulled pouring lip. Elder sprays sit between teal and gold lines with a bare ochre heel.",
+  "preview": {
+    "azimuth": -19,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A large water jug with a pulled pouring lip. Elder sprays sit between teal and gold lines with a bare ochre heel.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "In the window",
+      "description": "A short inner throat and a broad handle for repeating on a shelf."
+    }
+  ]
+}

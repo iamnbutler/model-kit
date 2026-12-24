@@ -1,0 +1,51 @@
+{
+  "id": "coast-orchard-limb",
+  "kind": "model",
+  "name": "Pruned orchard limb",
+  "category": "Nature",
+  "tags": [
+    "tree",
+    "bark",
+    "branch",
+    "limb",
+    "modular",
+    "foliage",
+    "citrus",
+    "pruned",
+    "fruit",
+    "wood",
+    "fork",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A metre of fluted bark with pale pruning scars. Join a trunk to a hand-placed spray. Scale along X to set the reach.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 23
+  },
+  "placement": {
+    "Butt": "Origin",
+    "Tip": "(1, 0, 0)",
+    "Radius": "46 mm to 18 mm"
+  },
+  "defaultState": "single",
+  "states": [
+    {
+      "id": "single",
+      "name": "Single",
+      "description": "A metre of fluted bark with pale pruning scars. Join a trunk to a hand-placed spray. Scale along X to set the reach."
+    },
+    {
+      "id": "fork",
+      "name": "Fork",
+      "description": "Adds an upper spur for a second spray at (0.841, 0.378, −0.14)."
+    }
+  ]
+}

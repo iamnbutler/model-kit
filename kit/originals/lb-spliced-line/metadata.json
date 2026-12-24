@@ -1,0 +1,33 @@
+{
+  "id": "lb-spliced-line",
+  "name": "Mooring line",
+  "category": "Waterfront",
+  "tags": [
+    "rope",
+    "mooring",
+    "line",
+    "dock",
+    "boat",
+    "yacht",
+    "hawser",
+    "hemp",
+    "spliced",
+    "loop",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/mooring.py#bridle",
+  "description": "The large eye fits a 27 cm post at the origin. The small eye sits 1.68 m along +X. Drop between eyes is 17 cm.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 32
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

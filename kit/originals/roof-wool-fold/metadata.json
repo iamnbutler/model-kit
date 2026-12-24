@@ -1,0 +1,39 @@
+{
+  "id": "roof-wool-fold",
+  "kind": "model",
+  "name": "Folded wool check",
+  "category": "Textiles",
+  "tags": [
+    "blanket",
+    "folded",
+    "plaid",
+    "wool",
+    "cloth",
+    "check",
+    "selvedge",
+    "throw",
+    "fringe",
+    "weave",
+    "textile",
+    "tartan"
+  ],
+  "description": "One length of garnet wool folded in thirds with stitched selvedges, rounded turns and a short fringe at the two free ends.",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 32
+  },
+  "source": "Twitter",
+  "placement": {
+    "Origin": "Middle of the lower fold on Y = 0 m",
+    "Front": "Long checked edge along X",
+    "Free ends": "Upper fringe on −X, lower fringe on +X"
+  },
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external artwork or animation.",
+  "notes": "The check, woven borders, rolled turns and tapered fringe are new. The underside rests flat across the sheet lead. The two turns connect all three layers into a single length of wool. A static folded prop. It has no cloth simulation, unfolding rig or extra states."
+}

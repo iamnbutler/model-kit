@@ -1,0 +1,57 @@
+{
+  "id": "coast-slide-table",
+  "kind": "model",
+  "name": "Sliding walnut table",
+  "category": "Furniture",
+  "tags": [
+    "train",
+    "table",
+    "wall",
+    "foldaway",
+    "slide",
+    "compartment",
+    "tray",
+    "shelf",
+    "brass",
+    "carriage",
+    "rail",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Two runners, a turned drop, inset surface and raised brass gallery. Put objects 40 mm above the pivot.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 24
+  },
+  "placement": {
+    "Width": "546 mm",
+    "Set objects": "Y + 0.040 m",
+    "Top centre": "Z + 0.261 m",
+    "Slide": "194 mm along X"
+  },
+  "defaultState": "center",
+  "states": [
+    {
+      "id": "center",
+      "name": "Centred",
+      "description": "Two runners, a turned drop, inset surface and raised brass gallery. Put objects 40 mm above the pivot."
+    },
+    {
+      "id": "parked",
+      "name": "To the side",
+      "description": "Shifted 194 mm along the same rails."
+    },
+    {
+      "id": "slide",
+      "name": "Slide and return",
+      "description": "The top and its two stays move as one."
+    }
+  ]
+}

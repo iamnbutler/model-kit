@@ -1,0 +1,228 @@
+{
+  "id": "lb-bread-round",
+  "name": "Stack for a bread round",
+  "category": "Transport",
+  "tags": [
+    "bakery",
+    "van",
+    "cart",
+    "transport",
+    "goods",
+    "shipping",
+    "carried",
+    "stack",
+    "crates",
+    "loaves",
+    "distant",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/carriers.py#bread-round",
+  "description": "Nine display loaves in three light delivery trays. Load the bottom tray at the van floor.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 25
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-bread-flat",
+      "state": "distant",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "state": "distant",
+      "translation": [
+        -0.22,
+        0.032,
+        0.004
+      ],
+      "rotation": [
+        0.0,
+        -0.68835458,
+        0.0,
+        0.72537437
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "state": "distant",
+      "translation": [
+        0.001,
+        0.032,
+        -0.014
+      ],
+      "rotation": [
+        0.0,
+        0.7193398,
+        0.0,
+        0.69465837
+      ],
+      "scale": [
+        0.972,
+        0.972,
+        0.972
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "state": "distant",
+      "translation": [
+        0.222,
+        0.032,
+        -0.004
+      ],
+      "rotation": [
+        0.0,
+        0.69779046,
+        0.0,
+        0.71630194
+      ],
+      "scale": [
+        0.991,
+        0.991,
+        0.991
+      ]
+    },
+    {
+      "id": "lb-bread-flat",
+      "state": "distant",
+      "translation": [
+        0.0,
+        0.198,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "state": "distant",
+      "translation": [
+        -0.22,
+        0.23,
+        0.004
+      ],
+      "rotation": [
+        0.0,
+        -0.68835458,
+        0.0,
+        0.72537437
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "state": "distant",
+      "translation": [
+        0.001,
+        0.23,
+        -0.014
+      ],
+      "rotation": [
+        0.0,
+        0.7193398,
+        0.0,
+        0.69465837
+      ],
+      "scale": [
+        0.972,
+        0.972,
+        0.972
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "state": "distant",
+      "translation": [
+        0.222,
+        0.23,
+        -0.004
+      ],
+      "rotation": [
+        0.0,
+        0.69779046,
+        0.0,
+        0.71630194
+      ],
+      "scale": [
+        0.991,
+        0.991,
+        0.991
+      ]
+    },
+    {
+      "id": "lb-bread-flat",
+      "state": "distant",
+      "translation": [
+        0.0,
+        0.396,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "state": "distant",
+      "translation": [
+        -0.22,
+        0.428,
+        0.004
+      ],
+      "rotation": [
+        0.0,
+        -0.68835458,
+        0.0,
+        0.72537437
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "state": "distant",
+      "translation": [
+        0.001,
+        0.428,
+        -0.014
+      ],
+      "rotation": [
+        0.0,
+        0.7193398,
+        0.0,
+        0.69465837
+      ],
+      "scale": [
+        0.972,
+        0.972,
+        0.972
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "state": "distant",
+      "translation": [
+        0.222,
+        0.428,
+        -0.004
+      ],
+      "rotation": [
+        0.0,
+        0.69779046,
+        0.0,
+        0.71630194
+      ],
+      "scale": [
+        0.991,
+        0.991,
+        0.991
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "tw-sage-chair",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Sage chair",
+  "category": "Furniture",
+  "tags": [
+    "sage",
+    "chair",
+    "cottage",
+    "stylized",
+    "seat",
+    "wooden",
+    "dining",
+    "kitchen"
+  ],
+  "description": "Sage chair with a bottom-centre pivot. 46.6 × 105.1 × 49.9 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

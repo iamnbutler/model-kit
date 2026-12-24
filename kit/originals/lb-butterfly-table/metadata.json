@@ -1,0 +1,51 @@
+{
+  "id": "lb-butterfly-table",
+  "name": "Butterfly-key kitchen table",
+  "category": "Furniture",
+  "tags": [
+    "walnut",
+    "maple",
+    "table",
+    "kitchen",
+    "breakfast",
+    "drawer",
+    "turned",
+    "legs",
+    "key",
+    "cleats",
+    "work",
+    "wood",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/joiners.py#table",
+  "description": "A 135 by 82.6 cm top repaired with three butterfly keys. The surface sits 75.6 cm above the floor.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 21
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A 135 by 82.6 cm top repaired with three butterfly keys. The surface sits 75.6 cm above the floor.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Plain legs and apron with the same repaired top."
+    }
+  ]
+}

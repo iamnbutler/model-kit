@@ -1,0 +1,32 @@
+{
+  "id": "coast-far-sail",
+  "kind": "model",
+  "name": "Distant sailing dinghy",
+  "category": "Waterfront",
+  "tags": [
+    "sailboat",
+    "white",
+    "boat",
+    "mast",
+    "dinghy",
+    "harbour",
+    "horizon",
+    "distant",
+    "sail",
+    "skiff",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Simplified silhouette for open water with the same pivot as the full sailing skiff. Keep the lower hull under water.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 14
+  }
+}

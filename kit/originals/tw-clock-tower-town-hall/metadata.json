@@ -1,0 +1,50 @@
+{
+  "id": "tw-clock-tower-town-hall",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Clock tower town hall",
+  "category": "Buildings",
+  "tags": [
+    "clock",
+    "tower",
+    "town",
+    "hall",
+    "townhall",
+    "guildhall",
+    "civic",
+    "public",
+    "building",
+    "architecture",
+    "exterior",
+    "village",
+    "stylized"
+  ],
+  "description": "A clock turret and gilded swallow crown this teal-roofed town hall.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 16
+  },
+  "license": "CC0-1.0",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A clock turret and gilded swallow crown this teal-roofed town hall.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Clock turret, gilded swallow and a tiled roof with lighter window boxes."
+    }
+  ]
+}

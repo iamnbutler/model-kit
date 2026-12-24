@@ -1,0 +1,28 @@
+{
+  "id": "tw-wash-basin",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Wash basin",
+  "category": "Kitchen",
+  "tags": [
+    "wash",
+    "basin",
+    "bowl",
+    "ceramic",
+    "china",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Wash basin with a bottom-centre pivot. 61 × 17.5 × 61 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 46
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

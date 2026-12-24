@@ -1,0 +1,69 @@
+{
+  "id": "lb-brush-box",
+  "name": "Divided brush box",
+  "category": "Tools",
+  "tags": [
+    "box",
+    "case",
+    "wood",
+    "drawing",
+    "pencil",
+    "brush",
+    "paint",
+    "storage",
+    "lid",
+    "brass",
+    "marquetry",
+    "inlay",
+    "workshop",
+    "artist",
+    "sliding",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/penbox.py#case",
+  "description": "Two baize-lined channels, 235 × 37.4 mm. Rest objects at 6.2 mm, centred at Z ±20.3 mm. The lid slides toward −X. Centre of base at zero.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 38
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One material for the body and lid. Five and three-quarter millimetre grooves let the 4.9 mm slide withdraw to the left.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Two baize-lined channels, 235 × 37.4 mm. Rest objects at 6.2 mm, centred at Z ±20.3 mm. The lid slides toward −X. Centre of base at zero.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "drawn",
+      "name": "Lid drawn out",
+      "description": "The last 38 mm of lid stay in the grooves."
+    },
+    {
+      "id": "uncovered",
+      "name": "Lid removed",
+      "description": "Use the separate slide for a tabletop arrangement."
+    },
+    {
+      "id": "slide",
+      "name": "Slide open and shut",
+      "description": "A 207 mm travel in grooved rails, returning in 2.68 seconds."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Shut, for high shelves."
+    }
+  ]
+}

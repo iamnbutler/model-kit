@@ -1,0 +1,32 @@
+{
+  "id": "tw-mill-drive-gear",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Mill drive gear",
+  "category": "Equipment",
+  "tags": [
+    "mill",
+    "drive",
+    "gear",
+    "cog",
+    "wheel",
+    "timber",
+    "mechanism",
+    "clockwork",
+    "brass",
+    "stylized",
+    "animated"
+  ],
+  "description": "A twenty-tooth drive wheel with a brass rim.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Looped mechanical movement.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 15
+  },
+  "license": "CC0-1.0"
+}

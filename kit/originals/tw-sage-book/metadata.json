@@ -1,0 +1,26 @@
+{
+  "id": "tw-sage-book",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Sage book",
+  "category": "Stationery",
+  "tags": [
+    "sage",
+    "book",
+    "cottage",
+    "stylized",
+    "paper"
+  ],
+  "description": "Sage book with a bottom-centre pivot. 23.6 × 4.5 × 16.7 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 49
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

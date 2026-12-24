@@ -1,0 +1,57 @@
+{
+  "id": "lb-bath-drape",
+  "name": "Bath sheet over a rolled arm",
+  "category": "Textiles",
+  "tags": [
+    "terry",
+    "cotton",
+    "towel",
+    "blue",
+    "bath",
+    "flowers",
+    "chaise",
+    "daybed",
+    "cloth",
+    "pooled",
+    "drape",
+    "beach",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/bath_test.py#loose",
+  "description": "An indigo bath sheet with a pale double hem and a print of five-petalled sprigs. The entire rectangular cut falls over the near arm of the linen chaise. Both pieces share the floor origin.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 22
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Cloth settled off line on the actual frame and cushions. Single material with a repeating normal map for the loop pile.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Over an arm",
+      "description": "An indigo bath sheet with a pale double hem and a print of five-petalled sprigs. The entire rectangular cut falls over the near arm of the linen chaise. Both pieces share the floor origin.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Reduced creases fitted to the same arm."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Just the long folds in a small blue silhouette."
+    }
+  ]
+}

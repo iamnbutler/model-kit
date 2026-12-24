@@ -1,0 +1,33 @@
+{
+  "id": "tw-ruled-notebook",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Ruled notebook",
+  "category": "Stationery",
+  "description": "Open leather notebook with hand-drawn pen strokes, ruled cream paper, brass spine bands and a cloth marker.",
+  "tags": [
+    "ruled",
+    "notebook",
+    "book",
+    "sketchbook",
+    "journal",
+    "diary",
+    "paper",
+    "red",
+    "writing",
+    "leather",
+    "open",
+    "stylized"
+  ],
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Original procedural geometry and finishes. Bottom-centre pivot.",
+  "preview": {
+    "azimuth": -20,
+    "elevation": 56
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

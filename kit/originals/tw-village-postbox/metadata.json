@@ -1,0 +1,29 @@
+{
+  "id": "tw-village-postbox",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Village postbox",
+  "category": "Objects",
+  "tags": [
+    "village",
+    "postbox",
+    "mailbox",
+    "letter",
+    "post",
+    "mail",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Village postbox with a bottom-centre pivot. 53.9 × 167.3 × 50.9 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural geometry and colours. Static pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

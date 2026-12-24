@@ -1,0 +1,41 @@
+{
+  "id": "vale-desk-paper",
+  "name": "Paper with a pencilled margin",
+  "category": "Stationery",
+  "tags": [
+    "paper",
+    "letter",
+    "copy",
+    "notebook",
+    "handwriting",
+    "pencil",
+    "receipt",
+    "invoice"
+  ],
+  "description": "A curled leaf with three groups of short lines and two hands in the margin. Nonverbal pen marks.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 61
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "pencil",
+  "states": [
+    {
+      "id": "pencil",
+      "name": "Pencil",
+      "description": "A curled leaf with three groups of short lines and two hands in the margin. Nonverbal pen marks."
+    },
+    {
+      "id": "bill",
+      "name": "Receipted",
+      "description": "Ruled invoice with a red star stamp and a note beneath the total."
+    }
+  ]
+}

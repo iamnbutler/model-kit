@@ -1,0 +1,29 @@
+{
+  "id": "tw-oval-vanity-tray",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Oval vanity tray",
+  "category": "Objects",
+  "tags": [
+    "oval",
+    "vanity",
+    "tray",
+    "cottage",
+    "stylized",
+    "porcelain",
+    "dish",
+    "dresser"
+  ],
+  "description": "Oval vanity tray with a bottom-centre pivot. 45.4 × 4.2 × 27.4 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 49
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

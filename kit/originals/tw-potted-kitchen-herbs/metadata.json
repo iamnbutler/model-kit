@@ -1,0 +1,29 @@
+{
+  "id": "tw-potted-kitchen-herbs",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Potted kitchen herbs",
+  "category": "Garden",
+  "tags": [
+    "potted",
+    "kitchen",
+    "herbs",
+    "cottage",
+    "stylized",
+    "herb",
+    "pot",
+    "plant"
+  ],
+  "description": "Potted kitchen herbs with a bottom-centre pivot. 67.5 × 77.1 × 67.4 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

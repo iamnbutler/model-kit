@@ -1,0 +1,28 @@
+{
+  "id": "sighting-ring",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Brass sighting ring",
+  "category": "Hardware",
+  "description": "A single removable bezel with a red tab and a real opening through its centre.",
+  "tags": [
+    "brass",
+    "sighting",
+    "ring",
+    "bezel",
+    "marker",
+    "miniature",
+    "dial",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 16
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

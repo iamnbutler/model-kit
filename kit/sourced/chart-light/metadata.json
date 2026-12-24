@@ -1,0 +1,35 @@
+{
+  "id": "chart-light",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Brass chart light",
+  "category": "Lighting",
+  "description": "A turned backplate and curved crook support a spun hood with a rolled lip and a warm luminous underside.",
+  "tags": [
+    "brass",
+    "chart",
+    "light",
+    "sconce",
+    "wall",
+    "lamp",
+    "fixture",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Lantern 01 by Rajil Jose Macatangay.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 54,
+    "elevation": 3
+  },
+  "references": [
+    "https://polyhaven.com/a/Lantern_01"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

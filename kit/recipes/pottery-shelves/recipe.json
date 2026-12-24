@@ -1,0 +1,272 @@
+{
+  "id": "pottery-shelves",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pottery shelves",
+  "category": "Furniture",
+  "description": "Three shelves of blue, jade and terracotta pots.",
+  "tags": [
+    "pottery",
+    "shelves",
+    "drying",
+    "rack",
+    "studio",
+    "ceramic",
+    "display"
+  ],
+  "parts": [
+    {
+      "id": "tw-pottery-drying-rack",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-blue-banded-jug",
+      "translation": [
+        -1.2625,
+        0.52,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "tw-clay-banded-jug",
+      "translation": [
+        -0.7575,
+        0.52,
+        0
+      ],
+      "scale": [
+        0.9450000000000001,
+        0.9450000000000001,
+        0.9450000000000001
+      ]
+    },
+    {
+      "id": "tw-jade-banded-jug",
+      "translation": [
+        -0.2525,
+        0.52,
+        0
+      ],
+      "scale": [
+        0.8350000000000001,
+        0.8350000000000001,
+        0.8350000000000001
+      ]
+    },
+    {
+      "id": "tw-clay-banded-jug",
+      "translation": [
+        0.2525,
+        0.52,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "tw-blue-banded-jug",
+      "translation": [
+        0.7575,
+        0.52,
+        0
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "tw-clay-banded-jug",
+      "translation": [
+        1.2625,
+        0.52,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "tw-jade-banded-jug",
+      "translation": [
+        -1.2625,
+        1.16,
+        0
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "tw-clay-banded-jug",
+      "translation": [
+        -0.7575,
+        1.16,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "tw-blue-banded-jug",
+      "translation": [
+        -0.2525,
+        1.16,
+        0
+      ],
+      "scale": [
+        0.9450000000000001,
+        0.9450000000000001,
+        0.9450000000000001
+      ]
+    },
+    {
+      "id": "tw-clay-banded-jug",
+      "translation": [
+        0.2525,
+        1.16,
+        0
+      ],
+      "scale": [
+        0.8350000000000001,
+        0.8350000000000001,
+        0.8350000000000001
+      ]
+    },
+    {
+      "id": "tw-jade-banded-jug",
+      "translation": [
+        0.7575,
+        1.16,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "tw-clay-banded-jug",
+      "translation": [
+        1.2625,
+        1.16,
+        0
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "tw-blue-banded-jug",
+      "translation": [
+        -1.2625,
+        1.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "tw-clay-banded-jug",
+      "translation": [
+        -0.7575,
+        1.8,
+        0
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "tw-jade-banded-jug",
+      "translation": [
+        -0.2525,
+        1.8,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "tw-clay-banded-jug",
+      "translation": [
+        0.2525,
+        1.8,
+        0
+      ],
+      "scale": [
+        0.9450000000000001,
+        0.9450000000000001,
+        0.9450000000000001
+      ]
+    },
+    {
+      "id": "tw-blue-banded-jug",
+      "translation": [
+        0.7575,
+        1.8,
+        0
+      ],
+      "scale": [
+        0.8350000000000001,
+        0.8350000000000001,
+        0.8350000000000001
+      ]
+    },
+    {
+      "id": "tw-clay-banded-jug",
+      "translation": [
+        1.2625,
+        1.8,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

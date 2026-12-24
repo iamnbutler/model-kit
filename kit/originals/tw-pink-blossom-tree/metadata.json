@@ -1,0 +1,33 @@
+{
+  "id": "tw-pink-blossom-tree",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pink blossom tree",
+  "category": "Nature",
+  "tags": [
+    "pink",
+    "blossom",
+    "tree",
+    "canopy",
+    "leaves",
+    "foliage",
+    "trunk",
+    "cherry",
+    "bloom",
+    "flowering",
+    "spring",
+    "stylized"
+  ],
+  "description": "A branching tree with painted leaf clusters and a faceted trunk.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 13
+  },
+  "license": "CC0-1.0"
+}

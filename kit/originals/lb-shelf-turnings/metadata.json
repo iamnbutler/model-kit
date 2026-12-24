@@ -1,0 +1,36 @@
+{
+  "id": "lb-shelf-turnings",
+  "name": "Six rows of clay pots",
+  "category": "Objects",
+  "tags": [
+    "display",
+    "pottery",
+    "jars",
+    "shelves",
+    "drying",
+    "shop",
+    "brush",
+    "tray",
+    "window",
+    "card",
+    "impostor",
+    "normal",
+    "silhouette",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/saltdistance.py#cards",
+  "description": "An insert for a distant drying rack. Each pot, group of bowls and jar of brushes is a separate projection with relief normals. The pivot is the rack footprint.",
+  "preview": {
+    "azimuth": 8,
+    "elevation": 3
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One masked draw, including two solid boards. Best for a display seen from the front at 180 pixels or less."
+}

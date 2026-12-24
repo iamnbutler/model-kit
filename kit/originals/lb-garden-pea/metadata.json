@@ -1,0 +1,60 @@
+{
+  "id": "lb-garden-pea",
+  "name": "Garden pea",
+  "category": "Food",
+  "tags": [
+    "pea",
+    "garden",
+    "vegetable",
+    "food",
+    "green",
+    "seed",
+    "shelled",
+    "kitchen",
+    "spring",
+    "dry",
+    "summer",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/gardenpea.py#seed",
+  "description": "A plump green pea with a pale scar, just under a centimetre in diameter. The pivot is on the table under the seed.",
+  "preview": {
+    "azimuth": 47,
+    "elevation": 23
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Turn about a centre 4.773 mm above the pivot when fresh and 3.88 mm when dry.",
+  "defaultState": "picked",
+  "states": [
+    {
+      "id": "picked",
+      "name": "Newly picked",
+      "description": "A plump green pea with a pale scar, just under a centimetre in diameter. The pivot is on the table under the seed.",
+      "lods": [
+        "bulk"
+      ]
+    },
+    {
+      "id": "bulk",
+      "name": "In a bowl",
+      "description": "A light twenty-face seed with the same vertical radius."
+    },
+    {
+      "id": "late",
+      "name": "Pale green",
+      "description": "A paler twenty-face seed for a mixed handful."
+    },
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Shrunken yellow skin, wrinkles and a deep dimple."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vale-field-strawberry",
+  "name": "Field strawberry",
+  "category": "Food",
+  "tags": [
+    "strawberry",
+    "fruit",
+    "red",
+    "berry",
+    "leaves",
+    "breakfast"
+  ],
+  "description": "Hand-painted achenes and a green cap. Position on the berry tip.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 28
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "Hand-painted achenes and a green cap. Position on the berry tip."
+    },
+    {
+      "id": "hulled",
+      "name": "Hulled",
+      "description": "Open at the pale core."
+    }
+  ]
+}

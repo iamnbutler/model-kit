@@ -1,0 +1,112 @@
+{
+  "id": "made-berth",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Made-up berth",
+  "category": "Furniture",
+  "description": "A canopy bed with a tied curtain, storage drawer and quilt.",
+  "tags": [
+    "made",
+    "up",
+    "berth",
+    "bed",
+    "linen"
+  ],
+  "parts": [
+    {
+      "id": "oak-bed-frame",
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "curtain-rail",
+      "translation": [
+        -0.25750000000000006,
+        2.18,
+        0
+      ]
+    },
+    {
+      "id": "linen-curtain",
+      "translation": [
+        -0.25750000000000006,
+        2.18,
+        -0.76
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "mattress",
+      "translation": [
+        0.02499366760253907,
+        0.4120000076293946,
+        -0.00040000915527349523
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "linen-pillow",
+      "translation": [
+        0.0005509948730468839,
+        0.630900001525879,
+        -0.7484274828433991
+      ]
+    },
+    {
+      "id": "star-quilt",
+      "translation": [
+        0.009499999999999842,
+        0.6282000000000001,
+        0.24
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "oak-drawer",
+      "translation": [
+        -0.35749999999999993,
+        0.29000000000000004,
+        0
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": -55,
+    "elevation": 17
+  },
+  "source": "Model Kit",
+  "credit": "Astral workshop with CC0 surfaces from Poly Haven. See part records.",
+  "provenance": "Fitted from individual CC0 parts.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

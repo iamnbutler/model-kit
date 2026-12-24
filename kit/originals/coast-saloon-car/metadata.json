@@ -1,0 +1,67 @@
+{
+  "id": "coast-saloon-car",
+  "kind": "model",
+  "name": "Four-bay saloon coach",
+  "category": "Transport",
+  "tags": [
+    "railway",
+    "train",
+    "passenger",
+    "carriage",
+    "express",
+    "coach",
+    "green",
+    "striped",
+    "awning",
+    "vestibule",
+    "rail",
+    "travel",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Deep green, with a curved roof, gilt panels, four pairs of striped sun shades and two bogies. Exterior model.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": -46,
+    "elevation": 13
+  },
+  "placement": {
+    "Track centre": "X axis, rail tops at zero",
+    "Coach centres": "14 m apart on straight track",
+    "Floor": "1.115 m above rail",
+    "Window pitch": "2.7 m",
+    "Bogies": "8.512 m between pivots"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Deep green, with a curved roof, gilt panels, four pairs of striped sun shades and two bogies. Exterior model.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "retracted",
+      "name": "Shades stowed",
+      "description": "Exposed curtain windows for station stops."
+    },
+    {
+      "id": "buffet",
+      "name": "Refreshment car",
+      "description": "Eight narrow lights to either side of the dining car."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

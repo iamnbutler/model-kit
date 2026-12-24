@@ -1,0 +1,190 @@
+{
+  "id": "lb-packing-bench",
+  "name": "Bakery packing bench",
+  "category": "Furniture",
+  "tags": [
+    "bakery",
+    "work",
+    "preparation",
+    "kitchen",
+    "packing",
+    "bread",
+    "loaf",
+    "orders",
+    "buns",
+    "bags",
+    "parcel",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/packing.py#packing-bench",
+  "description": "The morning orders, a tray of fresh loaves and a bun set aside. Lift the tray from either end.",
+  "preview": {
+    "azimuth": -28,
+    "elevation": 31
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-window-bench"
+    },
+    {
+      "id": "lb-bread-flat",
+      "translation": [
+        -0.431,
+        0.828,
+        -0.017
+      ],
+      "rotation": [
+        0.0,
+        -0.05233596,
+        0.0,
+        0.99862953
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "translation": [
+        -0.6502129,
+        0.86,
+        -0.0360182
+      ],
+      "rotation": [
+        0.0,
+        -0.72537437,
+        0.0,
+        0.68835457
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "translation": [
+        -0.4285421,
+        0.86,
+        -0.0308188
+      ],
+      "rotation": [
+        0.0,
+        0.68199836,
+        0.0,
+        0.7313537
+      ],
+      "scale": [
+        0.972,
+        0.972,
+        0.972
+      ]
+    },
+    {
+      "id": "lb-flour-bloomer",
+      "translation": [
+        -0.209798,
+        0.86,
+        0.0022272
+      ],
+      "rotation": [
+        0.0,
+        0.65934582,
+        0.0,
+        0.75183981
+      ],
+      "scale": [
+        0.991,
+        0.991,
+        0.991
+      ]
+    },
+    {
+      "id": "lb-tied-parcel",
+      "translation": [
+        0.165,
+        0.828,
+        0.117
+      ],
+      "rotation": [
+        0.0,
+        -0.09584575,
+        0.0,
+        0.9953962
+      ]
+    },
+    {
+      "id": "lb-bun-bag",
+      "translation": [
+        0.536,
+        0.828,
+        0.121
+      ],
+      "rotation": [
+        0.0,
+        0.0558215,
+        0.0,
+        0.99844076
+      ]
+    },
+    {
+      "id": "lb-bun-bag",
+      "state": "open",
+      "translation": [
+        0.638,
+        0.828,
+        -0.134
+      ],
+      "rotation": [
+        0.0,
+        0.12186934,
+        0.0,
+        0.99254615
+      ]
+    },
+    {
+      "id": "lb-rim-plate",
+      "translation": [
+        0.151,
+        0.828,
+        -0.157
+      ],
+      "rotation": [
+        0.0,
+        0.01745241,
+        0.0,
+        0.9998477
+      ]
+    },
+    {
+      "id": "lb-rosette-bun",
+      "translation": [
+        0.151,
+        0.837,
+        -0.157
+      ],
+      "rotation": [
+        0.0,
+        -0.39874907,
+        0.0,
+        0.91706007
+      ]
+    },
+    {
+      "id": "lb-bread-crumbs",
+      "translation": [
+        0.421,
+        0.828,
+        -0.137
+      ],
+      "rotation": [
+        0.0,
+        0.39874907,
+        0.0,
+        0.91706007
+      ]
+    }
+  ]
+}

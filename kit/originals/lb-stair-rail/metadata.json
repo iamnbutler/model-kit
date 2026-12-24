@@ -1,0 +1,58 @@
+{
+  "id": "lb-stair-rail",
+  "name": "Green stair rail",
+  "category": "Architecture",
+  "tags": [
+    "interior",
+    "stair",
+    "staircase",
+    "house",
+    "oak",
+    "handrail",
+    "balusters",
+    "left",
+    "green",
+    "painted",
+    "spindle",
+    "railing",
+    "rise",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/landings.py#rails",
+  "description": "The left rail for a nine-rise oak half flight. Posts sit on the sloping string at X −675 mm. Use the same pivot as the stair.",
+  "preview": {
+    "azimuth": 132.0,
+    "elevation": 17.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "The left rail for a nine-rise oak half flight. Posts sit on the sloping string at X −675 mm. Use the same pivot as the stair.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simpler woodwork and paint."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The same run with no woodgrain."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "cut-twine",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cut parcel twine",
+  "category": "Materials",
+  "description": "Two waxed plies twist along a single loose loop, lifting over the pad and tapering into frayed ends.",
+  "tags": [
+    "cut",
+    "parcel",
+    "twine",
+    "string",
+    "wrapping",
+    "cord",
+    "packaging",
+    "rope",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 61,
+    "elevation": 61
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

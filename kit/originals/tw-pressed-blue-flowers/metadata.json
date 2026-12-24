@@ -1,0 +1,29 @@
+{
+  "id": "tw-pressed-blue-flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pressed blue flowers",
+  "category": "Signs & decor",
+  "tags": [
+    "pressed",
+    "blue",
+    "flowers",
+    "cottage",
+    "stylized",
+    "botanical",
+    "framed",
+    "print"
+  ],
+  "description": "Pressed blue flowers with a bottom-centre pivot. 60 × 84.2 × 8.7 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

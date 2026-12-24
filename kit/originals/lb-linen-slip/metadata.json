@@ -1,0 +1,56 @@
+{
+  "id": "lb-linen-slip",
+  "name": "Linen cover for a chaise",
+  "category": "Textiles",
+  "tags": [
+    "chaise",
+    "throw",
+    "cloth",
+    "sheet",
+    "washable",
+    "linen",
+    "seat",
+    "draped",
+    "daybed",
+    "hem",
+    "curtain",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/daylinen.py#throw",
+  "description": "A throw gathered over the side of the padded chaise. Lower the pivot to the same floor origin. Notches leave both elbow rests exposed.",
+  "preview": {
+    "azimuth": 46,
+    "elevation": 23
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "A flat cut settled with offline stretch, shear, bending and contact constraints. The hem, yarn and folds share a single draw.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A throw gathered over the side of the padded chaise. Lower the pivot to the same floor origin. Notches leave both elbow rests exposed.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "The same notches, stitching and outer creases on a smaller mesh."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Unprinted cover reduced to the folds that shape the outline."
+    }
+  ]
+}

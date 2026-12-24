@@ -1,0 +1,57 @@
+{
+  "id": "candle-shelf",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Wall-mounted candle shelf",
+  "category": "Lighting",
+  "description": "A bracket shelf with its brass chamberstick and lit taper.",
+  "tags": [
+    "wall",
+    "mounted",
+    "candle",
+    "shelf",
+    "bracket"
+  ],
+  "parts": [
+    {
+      "id": "bracket-shelf",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "chamberstick",
+      "translation": [
+        -0.01,
+        0.0002,
+        0.1043
+      ],
+      "rotation": [
+        0,
+        -0.2035671599,
+        0,
+        0.9790609845
+      ]
+    },
+    {
+      "id": "tallow-candle",
+      "translation": [
+        -0.01,
+        0.030199999999999998,
+        0.1043
+      ]
+    }
+  ],
+  "source": "Model Kit",
+  "credit": "Astral workshop with CC0 surfaces from Poly Haven. See part records.",
+  "provenance": "Fitted from individual CC0 parts.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

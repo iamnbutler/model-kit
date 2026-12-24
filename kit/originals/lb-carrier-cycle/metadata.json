@@ -1,0 +1,73 @@
+{
+  "id": "lb-carrier-cycle",
+  "name": "Red carrier bicycle",
+  "category": "Transport",
+  "tags": [
+    "transport",
+    "cycling",
+    "bicycle",
+    "salesman",
+    "delivery",
+    "bike",
+    "rack",
+    "tray",
+    "cargo",
+    "pedal",
+    "wire",
+    "wheel",
+    "animation",
+    "tradesman",
+    "cycle",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/porteur.py#cycle",
+  "description": "A sprung saddle and rod brakes, curved guards and a deep red enamel chain case. Rack centred at (0, 0.644, 0.682) with 500 × 410 mm of level space. +Z forward. Ground pivot halfway between the axles.",
+  "preview": {
+    "azimuth": -62,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "parked",
+  "states": [
+    {
+      "id": "parked",
+      "name": "Parked",
+      "description": "A sprung saddle and rod brakes, curved guards and a deep red enamel chain case. Rack centred at (0, 0.644, 0.682) with 500 × 410 mm of level space. +Z forward. Ground pivot halfway between the axles.",
+      "lods": [
+        "street",
+        "distant"
+      ]
+    },
+    {
+      "id": "ride",
+      "name": "Riding",
+      "description": "Advance at 2.78136 m/s along local +Z. Three rear turns, four front and two crank revolutions in 2.25 seconds.",
+      "lods": [
+        "coast"
+      ]
+    },
+    {
+      "id": "street",
+      "name": "Street",
+      "description": "Parked, lighter tubes and rim."
+    },
+    {
+      "id": "coast",
+      "name": "Riding · street",
+      "description": "The same gear and pedal animation with simpler geometry."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Fixed silhouette, open wheels and fewer spokes."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "lb-brass-rail",
+  "name": "Turned towel rail",
+  "category": "Hardware",
+  "tags": [
+    "rail",
+    "bar",
+    "roller",
+    "wooden",
+    "brass",
+    "towel",
+    "sink",
+    "bathroom",
+    "kitchen",
+    "wall",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/fabric.py#rail",
+  "description": "Two round brass rose plates and a beech roller. The axle is 87 mm from the wall.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 19
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

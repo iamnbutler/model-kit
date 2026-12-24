@@ -1,0 +1,38 @@
+{
+  "id": "seven-segment-display",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "category": "Hardware",
+  "credit": "Studio product workshop",
+  "createdFor": "Studio tempo controller study",
+  "summary": "Original control geometry, with simplified bevels and metallic finishes.",
+  "name": "Three-digit LED display",
+  "description": "Three raised seven-segment digits fixed at 120, plus a round pilot light. The 39 mm bezel mounts flush at the rear and faces +Z.",
+  "tags": [
+    "three",
+    "digit",
+    "led",
+    "display",
+    "seven-segment",
+    "numeric",
+    "digits",
+    "electronic",
+    "panel",
+    "screen",
+    "numbers",
+    "status",
+    "clock",
+    "readout",
+    "indicator",
+    "fixed",
+    "120"
+  ],
+  "source": "Studio tempo controller study",
+  "provenance": "Converted the original dial outlines to lighter solids with standard PBR finishes. Raised details touch their supports. Assumed 25 mm per drawing unit for a palm-sized case. No lettering, brand, case, font or scene.",
+  "preview": {
+    "azimuth": -15,
+    "elevation": 13
+  },
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "tw-hanging-light-strand",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Hanging light strand",
+  "category": "Lighting",
+  "tags": [
+    "hanging",
+    "light",
+    "strand",
+    "festoon",
+    "string",
+    "bulbs",
+    "cable",
+    "festival",
+    "gold",
+    "stylized"
+  ],
+  "description": "Six gold drops along a curved cord.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 11,
+    "elevation": 18
+  },
+  "license": "CC0-1.0"
+}

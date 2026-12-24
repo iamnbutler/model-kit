@@ -1,0 +1,38 @@
+{
+  "id": "sill-lantern",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Vented sill lantern",
+  "category": "Lighting",
+  "description": "A small turned lantern in a brass and oak seat. Two staggered rows of vents pierce the chimney cap.",
+  "tags": [
+    "vented",
+    "sill",
+    "lantern",
+    "lamp",
+    "light",
+    "brass",
+    "flame",
+    "miniature",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Lantern 01 by Rajil Jose Macatangay, Vintage Oil Lamp by Monsta3D.",
+  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 13
+  },
+  "references": [
+    "https://polyhaven.com/a/oak_veneer_01",
+    "https://polyhaven.com/a/Lantern_01",
+    "https://polyhaven.com/a/vintage_oil_lamp"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

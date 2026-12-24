@@ -1,0 +1,29 @@
+{
+  "id": "tw-potters-stool",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Potter’s stool",
+  "category": "Furniture",
+  "tags": [
+    "potter",
+    "stool",
+    "wood",
+    "round",
+    "work",
+    "seat",
+    "pottery",
+    "stylized"
+  ],
+  "description": "A circular wooden seat on a turned base.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

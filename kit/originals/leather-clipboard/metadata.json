@@ -1,0 +1,26 @@
+{
+  "id": "leather-clipboard",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Leather clipboard",
+  "category": "Stationery",
+  "description": "A tooled backing with a narrow border and a rolled brass spring clip.",
+  "tags": [
+    "leather",
+    "clipboard",
+    "paper",
+    "stationery",
+    "brass",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 52
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

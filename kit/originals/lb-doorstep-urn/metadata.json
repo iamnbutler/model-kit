@@ -1,0 +1,65 @@
+{
+  "id": "lb-doorstep-urn",
+  "name": "Terracotta doorstep urn",
+  "category": "Objects",
+  "tags": [
+    "clay",
+    "red",
+    "pot",
+    "patio",
+    "urn",
+    "dirt",
+    "plant",
+    "flower",
+    "outdoor",
+    "pottery",
+    "garden",
+    "porch",
+    "soil",
+    "weathered",
+    "terracotta",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/doorclay.py#body",
+  "description": "A round terracotta planter with a broad rolled rim and a 217 mm mouth. Roots start at 257 mm. Turn it to vary the stains.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 24
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Fired clay with a fine throwing line, iron streaks and patches of mineral scale. The soil is level at 257 mm at every distance.",
+  "defaultState": "soil",
+  "states": [
+    {
+      "id": "soil",
+      "name": "Planted soil",
+      "description": "A round terracotta planter with a broad rolled rim and a 217 mm mouth. Roots start at 257 mm. Turn it to vary the stains.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "A hollow vessel. The drainage hole runs through to the foot."
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A full pot with a simple profile and a small colour map."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A full pot with a shaded foot and warm rim. No images."
+    }
+  ]
+}

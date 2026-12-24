@@ -1,0 +1,56 @@
+{
+  "id": "lb-lit-stock",
+  "name": "Backboard with lit shelves",
+  "category": "Architecture",
+  "tags": [
+    "display",
+    "shop",
+    "backdrop",
+    "pottery",
+    "bakery",
+    "facade",
+    "window",
+    "interior",
+    "emissive",
+    "light",
+    "illusion",
+    "bread",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dresserlight.py#case",
+  "description": "Painted stock for a shallow shop display. Set it behind a row of real stock to give depth without filling the room. Centred at the base of the painting.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 11
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "pots",
+  "states": [
+    {
+      "id": "pots",
+      "name": "Pottery",
+      "description": "Painted stock for a shallow shop display. Set it behind a row of real stock to give depth without filling the room. Centred at the base of the painting.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "bread",
+      "name": "Bread",
+      "description": "A baker’s shelves with bread and stoneware."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Stock on one panel for distant shops."
+    }
+  ]
+}

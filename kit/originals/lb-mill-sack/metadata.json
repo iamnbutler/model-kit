@@ -1,0 +1,61 @@
+{
+  "id": "lb-mill-sack",
+  "name": "Gathered mill sack",
+  "category": "Containers",
+  "tags": [
+    "flour",
+    "mill",
+    "grain",
+    "ticking",
+    "salt",
+    "delivery",
+    "produce",
+    "linen",
+    "dry",
+    "goods",
+    "trade",
+    "sack",
+    "bag",
+    "shoulder",
+    "fibre",
+    "twine",
+    "cord",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sacking.py#sack",
+  "description": "Linen with two worn stripes each side. Set the broad, compressed foot on the floor. The mouth gathers under a three-strand tie, or folds back over a scoop of flour.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 18
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "tied",
+  "states": [
+    {
+      "id": "tied",
+      "name": "Tied",
+      "description": "Linen with two worn stripes each side. Set the broad, compressed foot on the floor. The mouth gathers under a three-strand tie, or folds back over a scoop of flour.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "flour",
+      "name": "Flour",
+      "description": "Cuff rolled back over a shallow hollow in the flour."
+    },
+    {
+      "id": "distant",
+      "name": "Distant tied",
+      "description": "Plain cord with a creased silhouette."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lb-plate-hood",
+  "name": "Plate glass display hood",
+  "category": "Objects",
+  "tags": [
+    "display",
+    "glass",
+    "vitrine",
+    "cover",
+    "cabinet",
+    "case",
+    "glassware",
+    "museum",
+    "exhibition",
+    "bevel",
+    "transmission",
+    "cloche",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cabinetglass.py#pane",
+  "description": "A lift-off cover in 4 mm polished plate with a brass keeper around the top. Inside space 526 × 350 mm, 248 mm high. Origin at the centre of the footprint.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 17
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "bevel",
+  "states": [
+    {
+      "id": "bevel",
+      "name": "Thick plate",
+      "description": "A lift-off cover in 4 mm polished plate with a brass keeper around the top. Inside space 526 × 350 mm, 248 mm high. Origin at the centre of the footprint.",
+      "lods": [
+        "thin"
+      ]
+    },
+    {
+      "id": "thin",
+      "name": "Thin",
+      "description": "Single two-sided shell for a more distant display."
+    }
+  ]
+}

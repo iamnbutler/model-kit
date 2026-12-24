@@ -1,0 +1,437 @@
+{
+  "id": "watch-room",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Watch room",
+  "category": "Architecture",
+  "description": "A furnished cutaway with a writing table, window bay, chart rack and built-in berth. Each part can be reused independently.",
+  "tags": [
+    "watch",
+    "room",
+    "furnished",
+    "bedroom",
+    "office",
+    "cabin",
+    "cutaway"
+  ],
+  "parts": [
+    {
+      "id": "plank-floor",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "window-wall",
+      "translation": [
+        -0.013499984741210946,
+        0,
+        -1.92375
+      ]
+    },
+    {
+      "id": "left-wall",
+      "translation": [
+        -2.13375,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "right-wall",
+      "translation": [
+        2.13375,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "window-bay",
+      "translation": [
+        -1.38,
+        0,
+        -1.9
+      ]
+    },
+    {
+      "id": "oak-writing-table",
+      "translation": [
+        -0.02,
+        0,
+        -0.86
+      ]
+    },
+    {
+      "id": "tea-mug",
+      "translation": [
+        -0.45,
+        0.7609,
+        -1.04
+      ]
+    },
+    {
+      "id": "russet-book",
+      "translation": [
+        0.44027029037475585,
+        0.7604068040847778,
+        -1.1582644271850588
+      ]
+    },
+    {
+      "id": "slate-book",
+      "translation": [
+        0.4501666069030762,
+        0.7879890131950379,
+        -1.148264198303223
+      ]
+    },
+    {
+      "id": "ochre-book",
+      "translation": [
+        0.44049041748046874,
+        0.8073973286151886,
+        -1.1482623958587648
+      ]
+    },
+    {
+      "id": "oak-rack",
+      "translation": [
+        -2.0259000396728517,
+        0.9643999958038332,
+        0.009999999999999898
+      ]
+    },
+    {
+      "id": "rolled-chart-1",
+      "translation": [
+        -1.9920000457763671,
+        1.2215000152587892,
+        -0.14
+      ]
+    },
+    {
+      "id": "rolled-chart-2",
+      "translation": [
+        -2.013000030517578,
+        1.2958000183105471,
+        -0.12
+      ]
+    },
+    {
+      "id": "rolled-chart-3",
+      "translation": [
+        -2.0090000152587892,
+        1.3629999923706055,
+        -0.17000000000000004
+      ]
+    },
+    {
+      "id": "pencil-pot",
+      "translation": [
+        -2.026999969482422,
+        1.5223999786376954,
+        0.22999999999999987
+      ]
+    },
+    {
+      "id": "pencil-bunch",
+      "translation": [
+        -2.0365530395507814,
+        1.5384097290039063,
+        0.2393764114379885
+      ]
+    },
+    {
+      "id": "pocket-book",
+      "translation": [
+        -2.0177850341796875,
+        1.221800880432129,
+        0.3266000366210936
+      ]
+    },
+    {
+      "id": "pocket-book",
+      "translation": [
+        -2.0177850341796875,
+        1.2469009017944337,
+        0.322599983215332
+      ]
+    },
+    {
+      "id": "pocket-book",
+      "translation": [
+        -2.0177850341796875,
+        1.2720008850097657,
+        0.3186000061035156
+      ]
+    },
+    {
+      "id": "pocket-book",
+      "translation": [
+        -2.0177850341796875,
+        1.2971009063720704,
+        0.31460002899169914
+      ]
+    },
+    {
+      "id": "chart-light",
+      "translation": [
+        0.4,
+        2.24,
+        -1.9
+      ]
+    },
+    {
+      "id": "sill-lantern",
+      "translation": [
+        -1.46,
+        1.07,
+        -1.65
+      ]
+    },
+    {
+      "id": "oak-bed-frame",
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ],
+      "translation": [
+        1.6775,
+        0,
+        -0.33999999999999997
+      ]
+    },
+    {
+      "id": "curtain-rail",
+      "translation": [
+        1.42,
+        2.18,
+        -0.33999999999999997
+      ]
+    },
+    {
+      "id": "linen-curtain",
+      "translation": [
+        1.42,
+        2.18,
+        -1.1
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "mattress",
+      "translation": [
+        1.702493667602539,
+        0.4120000076293946,
+        -0.34040000915527346
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "linen-pillow",
+      "translation": [
+        1.6780509948730469,
+        0.630900001525879,
+        -1.088427482843399
+      ]
+    },
+    {
+      "id": "star-quilt",
+      "translation": [
+        1.6869999999999998,
+        0.6282000000000001,
+        -0.09999999999999998
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "oak-drawer",
+      "translation": [
+        1.32,
+        0.29000000000000004,
+        -0.33999999999999997
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "spindle-chair",
+      "translation": [
+        -1.665,
+        0,
+        -1.01
+      ],
+      "rotation": [
+        0,
+        0.5311861979208834,
+        0,
+        0.8472551110134161
+      ]
+    },
+    {
+      "id": "wool-throw",
+      "translation": [
+        -1.8675225994897138,
+        0.897,
+        -1.1080285504122602
+      ],
+      "rotation": [
+        0,
+        0.5311861979208834,
+        0,
+        0.8472551110134161
+      ]
+    },
+    {
+      "id": "woven-rug",
+      "translation": [
+        -0.03,
+        0,
+        0.09
+      ],
+      "rotation": [
+        0,
+        -0.026496898504736587,
+        0,
+        0.9996488955476466
+      ]
+    },
+    {
+      "id": "oak-stool",
+      "translation": [
+        -0.08,
+        0,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        0.10480716882888248,
+        0,
+        0.9944925627484974
+      ]
+    },
+    {
+      "id": "pond-yacht",
+      "translation": [
+        -1.005,
+        1.07,
+        -1.635
+      ],
+      "rotation": [
+        0,
+        -0.012499674481709789,
+        0,
+        0.9999218760172474
+      ]
+    },
+    {
+      "id": "rain-glazing",
+      "translation": [
+        -1.38,
+        1.116,
+        -1.979
+      ]
+    },
+    {
+      "id": "bracket-shelf",
+      "translation": [
+        -2.1072,
+        1.33,
+        -1.1
+      ],
+      "rotation": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "chamberstick",
+      "translation": [
+        -2.0029000000000003,
+        1.3302,
+        -1.09
+      ],
+      "rotation": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "tallow-candle",
+      "translation": [
+        -2.0029000000000003,
+        1.3602,
+        -1.09
+      ],
+      "rotation": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "enamel-desk-lamp",
+      "translation": [
+        0.45,
+        0.761,
+        -0.75
+      ]
+    },
+    {
+      "id": "leather-clipboard",
+      "translation": [
+        -0.04,
+        0.764,
+        -0.83
+      ],
+      "rotation": [
+        0,
+        0.05497227502706773,
+        0,
+        0.9984878812375985
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": -7.5,
+    "elevation": 17
+  },
+  "source": "Model Kit",
+  "credit": "Astral workshop with CC0 surfaces from Poly Haven. See part records.",
+  "provenance": "Fitted from individual CC0 parts.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

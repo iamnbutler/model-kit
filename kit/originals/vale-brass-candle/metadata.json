@@ -1,0 +1,30 @@
+{
+  "id": "vale-brass-candle",
+  "name": "Tall brass candlestick",
+  "category": "Lighting",
+  "tags": [
+    "candle",
+    "brass",
+    "tall",
+    "flame",
+    "lit",
+    "wax",
+    "light"
+  ],
+  "description": "Turned base with a flared drip pan, beeswax taper and emissive flame.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 14
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "placement": {
+    "Light centre": "Y 407 mm"
+  }
+}

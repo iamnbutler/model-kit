@@ -1,0 +1,35 @@
+{
+  "id": "woven-rug",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Woven runner",
+  "category": "Textiles",
+  "description": "A bound terracotta runner with individual strands of fringe and a diamond weave.",
+  "tags": [
+    "woven",
+    "runner",
+    "rug",
+    "carpet",
+    "linen",
+    "textile",
+    "fringe",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers.",
+  "provenance": "Poly Haven inputs are CC0 1.0. The field uses a new procedural weave.",
+  "preview": {
+    "azimuth": 6,
+    "elevation": 62
+  },
+  "references": [
+    "https://polyhaven.com/a/rough_linen"
+  ],
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Astral",
+  "summary": "Original geometry with sourced textures."
+}

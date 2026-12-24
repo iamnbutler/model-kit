@@ -1,0 +1,45 @@
+{
+  "id": "coast-torch-aloe",
+  "kind": "model",
+  "name": "Torch aloe",
+  "category": "Garden",
+  "tags": [
+    "aloe",
+    "garden",
+    "agave",
+    "succulent",
+    "blossom",
+    "flower",
+    "mediterranean",
+    "cliff",
+    "coastal",
+    "foliage",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A blue-green rosette with pale margins and an orange torch of flowers.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 16
+  },
+  "defaultState": "flower",
+  "states": [
+    {
+      "id": "flower",
+      "name": "Flowering",
+      "description": "A blue-green rosette with pale margins and an orange torch of flowers."
+    },
+    {
+      "id": "rosette",
+      "name": "Rosette",
+      "description": "The leaves before the flower spike rises."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "coast-engine-pair",
+  "kind": "recipe",
+  "name": "Locomotive and tender",
+  "category": "Transport",
+  "tags": [
+    "railway",
+    "engine",
+    "coal",
+    "train",
+    "steam",
+    "locomotive",
+    "tender",
+    "rolling-stock",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "The pair facing +X. Move 5.278 m per coupling-rod cycle for slow departures.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 39,
+    "elevation": 14
+  },
+  "parts": [
+    {
+      "id": "coast-steam-engine",
+      "state": "running"
+    },
+    {
+      "id": "coast-coal-tender",
+      "translation": [
+        -9.35,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

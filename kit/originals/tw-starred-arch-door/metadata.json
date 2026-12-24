@@ -1,0 +1,30 @@
+{
+  "id": "tw-starred-arch-door",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Starred arch door",
+  "category": "Architecture",
+  "tags": [
+    "starred",
+    "arch",
+    "door",
+    "blue",
+    "entrance",
+    "night",
+    "star",
+    "gold",
+    "stylized"
+  ],
+  "description": "A midnight blue door with a gold star and wooden lintel.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

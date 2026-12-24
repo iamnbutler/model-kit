@@ -1,0 +1,52 @@
+{
+  "id": "tw-rose-awning-shop",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Rose awning shop",
+  "category": "Buildings",
+  "tags": [
+    "rose",
+    "awning",
+    "shop",
+    "market",
+    "store",
+    "boutique",
+    "striped",
+    "retail",
+    "florist",
+    "red",
+    "building",
+    "architecture",
+    "exterior",
+    "village",
+    "stylized"
+  ],
+  "description": "A peach storefront with a striped blind and trailing flowers.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 16
+  },
+  "license": "CC0-1.0",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A peach storefront with a striped blind and trailing flowers.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Striped awning, tiled roof and lighter window boxes."
+    }
+  ]
+}

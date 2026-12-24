@@ -1,0 +1,60 @@
+{
+  "id": "lb-gold-hoop",
+  "name": "Oval gold hoop",
+  "category": "Objects",
+  "tags": [
+    "hoop",
+    "earring",
+    "jewellery",
+    "jewelry",
+    "oval",
+    "costume",
+    "fashion",
+    "gold",
+    "post",
+    "wire",
+    "accessory",
+    "pierce",
+    "ear",
+    "pair",
+    "dressing",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sunwire.py#hoop",
+  "description": "One small gold hoop with a tapered lower curve and a 0.9 mm post. The midpoint of the post is at zero along X. Hang it along −Y.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 8
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One continuous loop, heavier at the bottom. The post provides the pivot for swinging the hoop.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "One small gold hoop with a tapered lower curve and a 0.9 mm post. The midpoint of the post is at zero along X. Hang it along −Y.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "A shorter arc and a narrow post."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A slim oval for a moving figure."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "coast-anise",
+  "kind": "model",
+  "name": "Aniseed ring biscuit",
+  "category": "Food",
+  "tags": [
+    "cookie",
+    "anise",
+    "ring",
+    "aniseed",
+    "biscuit",
+    "seed",
+    "baking",
+    "tea",
+    "food",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A small baked ring with toasted edges and scattered aniseeds. Place directly on a plate.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 49
+  }
+}

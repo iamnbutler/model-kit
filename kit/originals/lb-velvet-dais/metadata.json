@@ -1,0 +1,56 @@
+{
+  "id": "lb-velvet-dais",
+  "name": "Velvet display plinth",
+  "category": "Furniture",
+  "tags": [
+    "cushion",
+    "felt",
+    "museum",
+    "jewellery",
+    "shop",
+    "glass",
+    "plinth",
+    "display",
+    "stand",
+    "presentation",
+    "tray",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cabinetglass.py#cushion",
+  "description": "Dark velvet with a thin brass line around the rim. Bearing surface 44 mm above the underside. The gilt line leaves room for a glass hood.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 33
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Dark velvet with a thin brass line around the rim. Bearing surface 44 mm above the underside. The gilt line leaves room for a glass hood.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Simpler edge."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Small grain texture."
+    }
+  ]
+}

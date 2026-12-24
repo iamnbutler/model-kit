@@ -1,0 +1,30 @@
+{
+  "id": "layered-pine",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Layered pine",
+  "category": "Garden",
+  "tags": [
+    "layered",
+    "pine",
+    "conifer",
+    "evergreen",
+    "tree",
+    "forest",
+    "low-poly",
+    "stylized"
+  ],
+  "description": "Layered pine with a bottom-centre pivot. 154.2 × 310.9 × 154.2 cm (width, height, depth).",
+  "source": "Isometric world studies",
+  "credit": "Original miniature studies, astra-6-3",
+  "provenance": "Procedural geometry and colours. Static pose, with scene animation and light effects removed.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Isometric world studies",
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "6.3 Astra"
+}

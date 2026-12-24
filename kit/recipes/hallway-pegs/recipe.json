@@ -1,0 +1,54 @@
+{
+  "id": "hallway-pegs",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Hallway pegs",
+  "category": "Hardware",
+  "description": "A set of keys and a straw hat hanging on an oak rail.",
+  "tags": [
+    "hallway",
+    "pegs",
+    "front",
+    "door",
+    "entrance",
+    "coat",
+    "hooks"
+  ],
+  "parts": [
+    {
+      "id": "tw-five-peg-rail",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-house-keys",
+      "translation": [
+        0.48523150384426117,
+        -0.16542720794677734,
+        0.058500051498413086
+      ]
+    },
+    {
+      "id": "tw-braided-garden-hat",
+      "translation": [
+        -0.2500000223517418,
+        -0.33500003814697266,
+        0.058500051498413086
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 21,
+    "elevation": 14
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

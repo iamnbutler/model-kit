@@ -1,0 +1,30 @@
+{
+  "id": "tw-copper-saucepan",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Copper saucepan",
+  "category": "Kitchen",
+  "tags": [
+    "copper",
+    "saucepan",
+    "cottage",
+    "stylized",
+    "cookware",
+    "pan",
+    "hanging",
+    "handle",
+    "metal"
+  ],
+  "description": "Copper saucepan with a bottom-centre pivot. 26 × 45.1 × 11.4 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

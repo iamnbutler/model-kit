@@ -1,0 +1,35 @@
+{
+  "id": "coast-quay",
+  "kind": "model",
+  "name": "Quay with mooring eyes",
+  "category": "Waterfront",
+  "tags": [
+    "quay",
+    "harbour",
+    "waterfront",
+    "masonry",
+    "stone",
+    "wall",
+    "mooring",
+    "sea",
+    "dock",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "An eight metre length of sea wall with stone coping, timber fenders and iron rings. Water lies on the +Z side.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 22
+  },
+  "placement": {
+    "Coping": "Y zero, repeat along X every 8 m",
+    "Suggested waterline": "−1.1 to −2.4 m"
+  }
+}

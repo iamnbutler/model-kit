@@ -1,0 +1,57 @@
+{
+  "id": "lb-clear-light",
+  "name": "Tall shop window",
+  "category": "Architecture",
+  "tags": [
+    "shop",
+    "window",
+    "single",
+    "pane",
+    "light",
+    "sidelight",
+    "oak",
+    "fanlight",
+    "reveal",
+    "display",
+    "glass",
+    "street",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/workshopdoor.py#sidelight",
+  "description": "A broad clear pane for a sign or a shop display. Three small lights above it. Bottom centred at zero. Fits an opening 836 by 1530 mm.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 14
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "For the smaller opening in the lime entrance. The main sheet is empty, so the objects behind it can change.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A broad clear pane for a sign or a shop display. Three small lights above it. Bottom centred at zero. Fits an opening 836 by 1530 mm.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "The same sight lines with lighter joinery."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "One upper light and simple unbroken glass."
+    }
+  ]
+}

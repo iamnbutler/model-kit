@@ -1,0 +1,55 @@
+{
+  "id": "potters-wheel",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pottery work station",
+  "category": "Equipment",
+  "description": "A clay pot on a kick wheel and a low stool.",
+  "tags": [
+    "pottery",
+    "work",
+    "station",
+    "ceramic",
+    "throwing",
+    "stool",
+    "workbench",
+    "workshop"
+  ],
+  "parts": [
+    {
+      "id": "tw-potters-kick-wheel",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-clay-banded-jug",
+      "translation": [
+        0,
+        0.94,
+        0
+      ]
+    },
+    {
+      "id": "tw-potters-stool",
+      "translation": [
+        -0.88,
+        0,
+        0
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

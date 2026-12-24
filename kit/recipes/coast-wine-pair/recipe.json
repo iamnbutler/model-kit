@@ -1,0 +1,78 @@
+{
+  "id": "coast-wine-pair",
+  "kind": "recipe",
+  "name": "Bottle and two glasses",
+  "category": "Kitchen",
+  "tags": [
+    "wine",
+    "pair",
+    "drink",
+    "glass",
+    "poured",
+    "bottle",
+    "table",
+    "still-life",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A green bottle and a pair of matching gold-rimmed glasses with white wine. Glasses and contents have matching origins.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 18
+  },
+  "parts": [
+    {
+      "id": "coast-flask",
+      "translation": [
+        -0.04,
+        0.0,
+        -0.069
+      ],
+      "rotation": [
+        0.0,
+        0.139173101,
+        0.0,
+        0.990268069
+      ]
+    },
+    {
+      "id": "vale-gilt-wineglass",
+      "translation": [
+        -0.046,
+        0.0,
+        0.056
+      ]
+    },
+    {
+      "id": "coast-wine",
+      "translation": [
+        -0.046,
+        0.0,
+        0.056
+      ]
+    },
+    {
+      "id": "vale-gilt-wineglass",
+      "translation": [
+        0.071,
+        0.0,
+        0.003
+      ]
+    },
+    {
+      "id": "coast-wine",
+      "translation": [
+        0.071,
+        0.0,
+        0.003
+      ]
+    }
+  ]
+}

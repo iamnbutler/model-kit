@@ -1,0 +1,50 @@
+{
+  "id": "wk-produce-stall",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Produce stall",
+  "category": "Buildings",
+  "tags": [
+    "produce",
+    "stall",
+    "market",
+    "canopy",
+    "awning",
+    "fabric",
+    "fruit",
+    "groceries",
+    "vendor",
+    "striped",
+    "timber",
+    "market-stall",
+    "stylized"
+  ],
+  "description": "A timber market stall with a red scalloped canopy, a painted pear sign and three trays of fresh produce.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Rehung the canopy and fitted tilted trays to the counter.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/market-corner",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. stall_frame_a, stall_cloth_red_a, stall_goods_produce_a. Retains the structural posts, counter, boards, rafters and bearers. New lintels, cloth, crates, fruit, paint and badge. New mesh details, vertex colours and finishes for Model Kit.",
+  "notes": "Ground pivot between the posts. The counter faces +Z. Lift the trays at Y 1 m or remove the canopy at its front rail. The pear sign stays on the frame.",
+  "preview": {
+    "azimuth": -22,
+    "elevation": 15
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground between posts",
+    "Counter": "Faces +Z",
+    "Trays": "Lift at 1 m",
+    "Canopy": "Detaches at the front rail",
+    "Pear sign": "Fixed to frame"
+  }
+}

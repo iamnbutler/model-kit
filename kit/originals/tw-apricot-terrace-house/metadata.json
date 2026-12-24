@@ -1,0 +1,55 @@
+{
+  "id": "tw-apricot-terrace-house",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Apricot terrace house",
+  "category": "Buildings",
+  "tags": [
+    "apricot",
+    "terrace",
+    "house",
+    "townhouse",
+    "home",
+    "row",
+    "residential",
+    "shutters",
+    "chimney",
+    "red",
+    "slate",
+    "building",
+    "architecture",
+    "exterior",
+    "town",
+    "stylized",
+    "riverside-terraces"
+  ],
+  "family": "riverside-terraces",
+  "description": "Apricot plaster, red shutters and a slate roof.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Levelled the base, detached the exterior and extended the same joinery to the back. Replaced the individual shingles and any window stock with surface colours from the source meshes. No lettering or surrounding street props.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Apricot plaster, red shutters and a slate roof.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Solid roof and simplified fittings for distant views. Same origin and footprint as the near version."
+    }
+  ]
+}

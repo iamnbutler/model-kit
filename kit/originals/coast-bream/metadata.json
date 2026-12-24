@@ -1,0 +1,31 @@
+{
+  "id": "coast-bream",
+  "kind": "model",
+  "name": "Grilled sea bream",
+  "category": "Food",
+  "tags": [
+    "fish",
+    "bream",
+    "dinner",
+    "whole",
+    "grilled",
+    "roast",
+    "seafood",
+    "coast",
+    "kitchen",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A whole grilled fish with crisped fins, a forked tail and sear marks. The head points along +Z. Set on the centre of an oval platter.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 51,
+    "elevation": 54
+  }
+}

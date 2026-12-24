@@ -1,0 +1,361 @@
+{
+  "id": "lb-oxide-ledge",
+  "name": "A shelf of glaze tests",
+  "category": "Furniture",
+  "tags": [
+    "workshop",
+    "shelves",
+    "pottery",
+    "ceramic",
+    "stoneware",
+    "clay",
+    "iron",
+    "oxide",
+    "test",
+    "glaze",
+    "wall",
+    "sample",
+    "tile",
+    "storage",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sampleled.py#oxide-ledge",
+  "description": "Four types of unglazed ware above a line of dips. The shelf is placed by its top at the wall.",
+  "preview": {
+    "azimuth": 13,
+    "elevation": 11
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-sample-rail"
+    },
+    {
+      "id": "lb-dip-line",
+      "translation": [
+        0.0,
+        -0.069,
+        0.028
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        -0.52,
+        0.0,
+        0.103
+      ],
+      "rotation": [
+        0.0,
+        0.82412619,
+        0.0,
+        0.56640624
+      ],
+      "scale": [
+        0.906,
+        0.906,
+        0.906
+      ]
+    },
+    {
+      "id": "lb-sienna-jar",
+      "state": "table",
+      "translation": [
+        -0.336,
+        0.0,
+        0.105
+      ],
+      "rotation": [
+        0.0,
+        0.75470958,
+        0.0,
+        -0.65605903
+      ],
+      "scale": [
+        1.13,
+        1.13,
+        1.13
+      ]
+    },
+    {
+      "id": "lb-buff-jar",
+      "state": "table",
+      "translation": [
+        -0.153,
+        0.0,
+        0.119
+      ],
+      "rotation": [
+        0.0,
+        0.72537437,
+        0.0,
+        0.68835458
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "lb-turned-crock",
+      "state": "table",
+      "translation": [
+        0.119,
+        0.0,
+        0.123
+      ],
+      "rotation": [
+        0.0,
+        0.2419219,
+        0.0,
+        0.97029573
+      ],
+      "scale": [
+        0.871,
+        0.871,
+        0.871
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        0.264,
+        0.0,
+        0.079
+      ],
+      "rotation": [
+        0.0,
+        0.68199836,
+        0.0,
+        0.7313537
+      ],
+      "scale": [
+        0.88,
+        0.88,
+        0.88
+      ]
+    },
+    {
+      "id": "lb-onion-bottle",
+      "state": "table",
+      "translation": [
+        0.394,
+        0.0,
+        0.095
+      ],
+      "rotation": [
+        0.0,
+        0.4539905,
+        0.0,
+        0.89100652
+      ],
+      "scale": [
+        0.776,
+        0.776,
+        0.776
+      ]
+    },
+    {
+      "id": "lb-turned-crock",
+      "state": "table",
+      "translation": [
+        0.525,
+        0.0,
+        0.108
+      ],
+      "rotation": [
+        0.0,
+        0.0784591,
+        0.0,
+        0.99691733
+      ],
+      "scale": [
+        0.918,
+        0.918,
+        0.918
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Four types of unglazed ware above a line of dips. The shelf is placed by its top at the wall.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-sample-rail",
+          "state": "room"
+        },
+        {
+          "id": "lb-dip-line",
+          "state": "room",
+          "translation": [
+            0.0,
+            -0.069,
+            0.028
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            -0.52,
+            0.0,
+            0.103
+          ],
+          "rotation": [
+            0.0,
+            0.82412619,
+            0.0,
+            0.56640624
+          ],
+          "scale": [
+            0.906,
+            0.906,
+            0.906
+          ]
+        },
+        {
+          "id": "lb-sienna-jar",
+          "state": "distant",
+          "translation": [
+            -0.336,
+            0.0,
+            0.105
+          ],
+          "rotation": [
+            0.0,
+            0.75470958,
+            0.0,
+            -0.65605903
+          ],
+          "scale": [
+            1.13,
+            1.13,
+            1.13
+          ]
+        },
+        {
+          "id": "lb-buff-jar",
+          "state": "distant",
+          "translation": [
+            -0.153,
+            0.0,
+            0.119
+          ],
+          "rotation": [
+            0.0,
+            0.72537437,
+            0.0,
+            0.68835458
+          ],
+          "scale": [
+            0.89,
+            0.89,
+            0.89
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            0.119,
+            0.0,
+            0.123
+          ],
+          "rotation": [
+            0.0,
+            0.2419219,
+            0.0,
+            0.97029573
+          ],
+          "scale": [
+            0.871,
+            0.871,
+            0.871
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.264,
+            0.0,
+            0.079
+          ],
+          "rotation": [
+            0.0,
+            0.68199836,
+            0.0,
+            0.7313537
+          ],
+          "scale": [
+            0.88,
+            0.88,
+            0.88
+          ]
+        },
+        {
+          "id": "lb-onion-bottle",
+          "state": "distant",
+          "translation": [
+            0.394,
+            0.0,
+            0.095
+          ],
+          "rotation": [
+            0.0,
+            0.4539905,
+            0.0,
+            0.89100652
+          ],
+          "scale": [
+            0.776,
+            0.776,
+            0.776
+          ]
+        },
+        {
+          "id": "lb-turned-crock",
+          "state": "distant",
+          "translation": [
+            0.525,
+            0.0,
+            0.108
+          ],
+          "rotation": [
+            0.0,
+            0.0784591,
+            0.0,
+            0.99691733
+          ],
+          "scale": [
+            0.918,
+            0.918,
+            0.918
+          ]
+        }
+      ]
+    }
+  ]
+}

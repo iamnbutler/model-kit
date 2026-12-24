@@ -1,0 +1,70 @@
+{
+  "id": "lb-paired-walls",
+  "name": "Front room walls",
+  "category": "Architecture",
+  "tags": [
+    "wall",
+    "plaster",
+    "brick",
+    "ashlar",
+    "sandstone",
+    "residential",
+    "facade",
+    "infill",
+    "terrace",
+    "street",
+    "house",
+    "apartment",
+    "threshold",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/rowwalls.py#returns",
+  "description": "Convert a 5.84 m shopfront opening into two blank house walls with a 1.48 m door in the centre. Set at the floor. Place sills at X ±1.931 and Y 0.48.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "lime",
+  "states": [
+    {
+      "id": "lime",
+      "name": "Limewash",
+      "description": "Convert a 5.84 m shopfront opening into two blank house walls with a 1.48 m door in the centre. Set at the floor. Place sills at X ±1.931 and Y 0.48.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "brick",
+      "name": "Brick",
+      "description": "Running bond and interior limewash.",
+      "lods": [
+        "distant-brick"
+      ]
+    },
+    {
+      "id": "sandstone",
+      "name": "Stone",
+      "description": "Mottled ashlar."
+    },
+    {
+      "id": "distant",
+      "name": "Distant limewash",
+      "description": "Omit the inside of the room."
+    },
+    {
+      "id": "distant-brick",
+      "name": "Distant brick",
+      "description": "Brick facing for an exterior."
+    }
+  ]
+}

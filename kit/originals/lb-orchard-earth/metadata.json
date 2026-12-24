@@ -1,0 +1,61 @@
+{
+  "id": "lb-orchard-earth",
+  "name": "Summer orchard floor",
+  "category": "Nature",
+  "tags": [
+    "garden",
+    "turf",
+    "grass",
+    "earth",
+    "dirt",
+    "ground",
+    "tile",
+    "planting",
+    "soil",
+    "tree",
+    "orchard",
+    "patch",
+    "verge",
+    "mulch",
+    "summer",
+    "moss",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/orchard_floor.py#tile",
+  "description": "The back edge measures 3.24 m and the bed projects 2.886 m. Repeat in either direction. Centre a trunk on the flat patch at X 0, Y 0.026 and Z 1.443 m.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 43
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One opaque material. Tiled grit, mulch and straw follow the low relief. Edges meet a footway at ground height.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "The back edge measures 3.24 m and the bed projects 2.886 m. Repeat in either direction. Centre a trunk on the flat patch at X 0, Y 0.026 and Z 1.443 m.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Garden",
+      "description": "Half as many tufts and a coarser surface. Same planting patch."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Low relief, no upright grass. One small tile."
+    }
+  ]
+}

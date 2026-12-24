@@ -1,0 +1,53 @@
+{
+  "id": "tw-forest-cottage",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Forest cottage",
+  "category": "Buildings",
+  "tags": [
+    "forest",
+    "cottage",
+    "house",
+    "woodland",
+    "green",
+    "door",
+    "clay",
+    "tile",
+    "roof",
+    "country",
+    "home",
+    "building",
+    "architecture",
+    "exterior",
+    "village",
+    "stylized"
+  ],
+  "description": "An ivory cottage with red barrel tiles, a round attic window and a green arched door.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "An ivory cottage with red barrel tiles, a round attic window and a green arched door.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Red barrel tiles drawn in continuous rows. Arched door and attic window."
+    }
+  ]
+}

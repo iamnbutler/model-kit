@@ -1,0 +1,62 @@
+{
+  "id": "lb-blue-sprig",
+  "name": "Blue sprig splashback",
+  "category": "Architecture",
+  "tags": [
+    "kitchen",
+    "tile",
+    "tilework",
+    "square",
+    "washroom",
+    "bathroom",
+    "splashback",
+    "porcelain",
+    "blue",
+    "enamel",
+    "glaze",
+    "flower",
+    "herb",
+    "plant",
+    "sprig",
+    "wall",
+    "pattern",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/wallglaze.py#bank",
+  "description": "Four runs of four hand-painted 122 mm tiles. Origin on the wall at the lower left. Link bays on the 488 mm grid. Finished face towards +Z.",
+  "preview": {
+    "azimuth": 31.0,
+    "elevation": 12.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One 12-triangle box. The full 512 px repeat includes the relief of the glaze and the bedding. A 13 mm projection from the wall.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "Four runs of four hand-painted 122 mm tiles. Origin on the wall at the lower left. Link bays on the 488 mm grid. Finished face towards +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Pigment and grout only."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A tiny repeating colour map."
+    }
+  ]
+}

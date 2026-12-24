@@ -1,0 +1,40 @@
+{
+  "id": "narrow-velvet-banquette",
+  "kind": "model",
+  "category": "Furniture",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Thimblewick and Twitter workshop",
+  "provenance": "Adapted from the CC0 1.0 Model Kit originals by Thimblewick (coast-banquette:green). All new work is original CC0 1.0. No external art or animation inputs.",
+  "notes": "Parent coast-banquette:green. Removed three central channels, retained the curved ends, toned down the contrast of the velvet and added a fine directional nap. Built a lined magazine pocket and brass guard on the seat back. Inset the two rear horizontal metal strips 1 mm into the back panel. The upholstery and seat height are unchanged. One rigid seat. The rear pocket has a solid inset. It is decorative and does not open.",
+  "name": "Narrow velvet banquette",
+  "description": "A compact four-channel green velvet seat with curved piping, brass feet and a fitted walnut map pocket on the reverse.",
+  "preview": {
+    "azimuth": -28,
+    "elevation": 21
+  },
+  "tags": [
+    "railway",
+    "train",
+    "banquette",
+    "seat",
+    "bench",
+    "bottle",
+    "green",
+    "velvet",
+    "moquette",
+    "pocket",
+    "chair",
+    "cushion"
+  ],
+  "placement": {
+    "Origin": "Centre of base on the floor",
+    "Facing": "Positive Z",
+    "Seat": "Nominal 460 mm sitting height, top of the padded crown at 471 mm",
+    "Back": "Pocket faces negative Z"
+  }
+}

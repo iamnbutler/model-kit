@@ -1,0 +1,29 @@
+{
+  "id": "tw-orchard-bushel",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Orchard bushel",
+  "category": "Containers",
+  "tags": [
+    "orchard",
+    "bushel",
+    "barrel",
+    "fruit",
+    "basket",
+    "wood",
+    "tub",
+    "stylized"
+  ],
+  "description": "A tapered wooden tub with a flared rim.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 29
+  },
+  "license": "CC0-1.0"
+}

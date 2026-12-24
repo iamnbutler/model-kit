@@ -1,0 +1,38 @@
+{
+  "id": "lily-raft-roots",
+  "kind": "model",
+  "category": "Nature",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "Long curved stalks replace bright elbows and bubbles. All five converge on the same rhizome and lift from a low pivot. Pair with the five-pad raft or use the socket table for other leaves. Rootlets extend into the bed.",
+  "name": "Lily raft roots",
+  "description": "Five bending stalks meeting one planted rhizome with a bud, two small leaves and fine roots.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 9
+  },
+  "tags": [
+    "water",
+    "lily",
+    "raft",
+    "stems",
+    "roots",
+    "rhizome",
+    "pond",
+    "underwater",
+    "botanical"
+  ],
+  "placement": {
+    "Origin": "Water level at the centre of the pad group",
+    "Sockets": "Match lb-lily-raft at the same placement",
+    "Tips": "Five sockets at Y = 7 mm",
+    "Pivot": "Stems at (−48, −589, 39) mm",
+    "Foot": "Allow about 734 mm from waterline to the lowest root"
+  }
+}

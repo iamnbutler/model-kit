@@ -1,0 +1,63 @@
+{
+  "id": "lb-drying-press",
+  "name": "Cupboard of drying pots",
+  "category": "Furniture",
+  "tags": [
+    "shelf",
+    "cupboard",
+    "clay",
+    "cabinet",
+    "oak",
+    "pot",
+    "display",
+    "studio",
+    "terracotta",
+    "jar",
+    "storage",
+    "craft",
+    "shelves",
+    "kitchen",
+    "shop",
+    "pottery",
+    "distant",
+    "press",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/pressload.py#display_press",
+  "description": "Twenty-four unglazed pots on five shelves. A single piece for the middle and far distance. Place the centre of the back on the floor. For movable pieces use Dry pots on shelves.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Single opaque draw. Same floor mark and extent as lb-clay-stock. Use the original assembly to open the doors or pick up a pot.",
+  "defaultState": "aisle",
+  "states": [
+    {
+      "id": "aisle",
+      "name": "Aisle",
+      "description": "Twenty-four unglazed pots on five shelves. A single piece for the middle and far distance. Place the centre of the back on the floor. For movable pieces use Dry pots on shelves.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Five sides to each of the twenty-four vessels. The bottles retain their narrow necks."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Recessed shelf panels carry the colours of the pots. The case, counter and four shelf fronts retain depth."
+    }
+  ]
+}

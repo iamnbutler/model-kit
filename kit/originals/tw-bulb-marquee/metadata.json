@@ -1,0 +1,31 @@
+{
+  "id": "tw-bulb-marquee",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Bulb marquee",
+  "category": "Signs & decor",
+  "tags": [
+    "bulb",
+    "marquee",
+    "cinema",
+    "theatre",
+    "awning",
+    "canopy",
+    "lights",
+    "sign",
+    "blank",
+    "stylized"
+  ],
+  "description": "Two rows of bulbs frame a blank red canopy for a theatre entrance.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 12
+  },
+  "license": "CC0-1.0"
+}

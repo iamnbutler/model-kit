@@ -1,0 +1,38 @@
+{
+  "id": "coast-platform-edge",
+  "kind": "model",
+  "name": "Grooved railway platform edge",
+  "category": "Architecture",
+  "tags": [
+    "station",
+    "platform",
+    "railway",
+    "rail",
+    "train",
+    "coping",
+    "edging",
+    "border",
+    "modular",
+    "stone",
+    "flagstone",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A 6.48 m platform base with a pale band and five grooves along the projecting stone coping. Finish the surface with ten flagstones.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 13,
+    "elevation": 23
+  },
+  "placement": {
+    "Top": "Y zero, outer edge at Z 3.8 m",
+    "Track": "Run along X with railheads at Y −0.87 m, Z 5.6 m",
+    "Paving": "Two footways side by side along X and five rows, starting at Z −3.8 m"
+  }
+}

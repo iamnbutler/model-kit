@@ -1,0 +1,88 @@
+{
+  "id": "furnished-washstand",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Washstand with basin",
+  "category": "Furniture",
+  "description": "A water jug, wash basin, two inverted cups and striped towel on a painted cupboard.",
+  "tags": [
+    "washstand",
+    "basin",
+    "bathroom",
+    "pitcher",
+    "towel"
+  ],
+  "parts": [
+    {
+      "id": "tw-old-washstand",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tw-wash-basin",
+      "translation": [
+        0.14,
+        0.756,
+        -0.025
+      ]
+    },
+    {
+      "id": "tw-blue-water-jug",
+      "translation": [
+        -0.45,
+        0.756,
+        -0.025
+      ]
+    },
+    {
+      "id": "tw-enamel-wash-cup",
+      "translation": [
+        -0.204,
+        0.896,
+        0.204
+      ],
+      "rotation": [
+        1,
+        0,
+        0,
+        6.123233995736766e-17
+      ]
+    },
+    {
+      "id": "tw-enamel-wash-cup",
+      "translation": [
+        0.506,
+        0.896,
+        0.204
+      ],
+      "rotation": [
+        1,
+        0,
+        0,
+        6.123233995736766e-17
+      ]
+    },
+    {
+      "id": "tw-striped-hand-towel",
+      "translation": [
+        0.315,
+        0.338,
+        0.326
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "source": "Model Kit",
+  "credit": "Thimblewick workshop",
+  "provenance": "Components keep their original source records.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

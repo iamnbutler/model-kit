@@ -1,0 +1,61 @@
+{
+  "id": "lb-terrace-face",
+  "name": "Retaining wall in honey stone",
+  "category": "Architecture",
+  "tags": [
+    "stone",
+    "summer",
+    "street",
+    "ashlar",
+    "masonry",
+    "ochre",
+    "limestone",
+    "terrace",
+    "bank",
+    "retaining",
+    "abutment",
+    "cliff",
+    "slope",
+    "downhill",
+    "terrain",
+    "wall",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/rubble.py#wall",
+  "description": "Upper edge centred at the pivot. Extends 2.928 m along X and 1.264 m down. Faces +Z. Repeat downwards and sideways. The buried back is open.",
+  "preview": {
+    "azimuth": 24.0,
+    "elevation": 9.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One opaque draw. Irregular stretchers, pale mortar and moss in the joints share a repeating bed of stone.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Upper edge centred at the pivot. Extends 2.928 m along X and 1.264 m down. Faces +Z. Repeat downwards and sideways. The buried back is open.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Street",
+      "description": "Smaller colour sheet, with the same span."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A compact silhouette and a small, filtered colour map."
+    }
+  ]
+}

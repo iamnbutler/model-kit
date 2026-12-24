@@ -1,0 +1,33 @@
+{
+  "id": "vale-wide-light",
+  "name": "Wide six-light frame",
+  "category": "Architecture",
+  "tags": [
+    "wood",
+    "window",
+    "frame",
+    "glazing",
+    "bay",
+    "sill",
+    "walnut",
+    "rain"
+  ],
+  "description": "Six large panes with a low, deep sill for books and lamps. Glaze or leave open.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 15
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs.",
+  "placement": {
+    "Glass datum": "Y 740 mm",
+    "Sill surface": "668 mm",
+    "Jamb spacing": "2,180 mm"
+  }
+}

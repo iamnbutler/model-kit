@@ -1,0 +1,28 @@
+{
+  "id": "tw-framed-hills",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Framed hills",
+  "category": "Signs & decor",
+  "tags": [
+    "framed",
+    "hills",
+    "cottage",
+    "stylized",
+    "wall",
+    "landscape",
+    "painting"
+  ],
+  "description": "Framed hills with a bottom-centre pivot. 139 × 88 × 6.5 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

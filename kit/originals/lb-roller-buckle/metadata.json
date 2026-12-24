@@ -1,0 +1,58 @@
+{
+  "id": "lb-roller-buckle",
+  "name": "Brass shoe buckle",
+  "category": "Objects",
+  "tags": [
+    "metal",
+    "brass",
+    "buckle",
+    "roller",
+    "fastening",
+    "shoe",
+    "belt",
+    "sandal",
+    "heel",
+    "gold",
+    "pin",
+    "haberdashery",
+    "seamstress",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/buckles.py#buckle",
+  "description": "A rounded brass frame taking a 16 mm strap. A curled pin rests against the roller. Long axis along +X, back face on the ground.",
+  "preview": {
+    "azimuth": -29,
+    "elevation": 48
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "A rounded brass frame taking a 16 mm strap. A curled pin rests against the roller. Long axis along +X, back face on the ground.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Plain wire at the outer end. Keep the curled tongue."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A squared-off glint of metal with a real opening."
+    }
+  ]
+}

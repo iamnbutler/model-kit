@@ -1,0 +1,27 @@
+{
+  "id": "tw-trailing-basket",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Trailing basket",
+  "category": "Garden",
+  "tags": [
+    "trailing",
+    "basket",
+    "cottage",
+    "stylized",
+    "plant",
+    "hanging"
+  ],
+  "description": "Trailing basket with a bottom-centre pivot. 57.3 × 99.3 × 59.3 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

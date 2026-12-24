@@ -1,0 +1,53 @@
+{
+  "id": "lb-loft-stack",
+  "name": "Tall brick stack on a pitch",
+  "category": "Architecture",
+  "tags": [
+    "gabled",
+    "slope",
+    "verge",
+    "pantile",
+    "loft",
+    "chimney",
+    "fireplace",
+    "smoke",
+    "flue",
+    "pots",
+    "kiln",
+    "brick",
+    "tile",
+    "roof",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/stacks.py#tall",
+  "description": "Two ribbed chimney pots over a stepped crown. Set the foot at X 0.958, Y 2.8343 on the oak gable, or turn it halfway round on the far pitch.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 18
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Two ribbed chimney pots over a stepped crown. Set the foot at X 0.958, Y 2.8343 on the oak gable, or turn it halfway round on the far pitch.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Fewer courses and plain pots."
+    }
+  ]
+}

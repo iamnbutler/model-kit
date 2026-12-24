@@ -1,0 +1,29 @@
+{
+  "id": "vale-shirt",
+  "name": "Fallen lawn shirt",
+  "category": "Textiles",
+  "tags": [
+    "shirt",
+    "ivory",
+    "collar",
+    "buttons",
+    "sleeves",
+    "cuffs",
+    "clothing",
+    "cotton",
+    "floor"
+  ],
+  "description": "A loose ivory shirt with shell buttons, one bent sleeve, topstitched cuffs and a collar on the fold.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 56
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

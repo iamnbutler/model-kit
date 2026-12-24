@@ -1,0 +1,28 @@
+{
+  "id": "plank-tabletop",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Walnut plank tabletop",
+  "category": "Furniture",
+  "description": "Ten staggered walnut planks with softened edges, varied stain and a fine varnish grain.",
+  "tags": [
+    "walnut",
+    "plank",
+    "tabletop",
+    "wood",
+    "table",
+    "planks",
+    "surface",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 46
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

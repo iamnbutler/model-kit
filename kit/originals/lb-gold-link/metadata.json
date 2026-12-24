@@ -1,0 +1,60 @@
+{
+  "id": "lb-gold-link",
+  "name": "Round gilt strap link",
+  "category": "Objects",
+  "tags": [
+    "strap",
+    "ring",
+    "link",
+    "gilt",
+    "gold",
+    "fastening",
+    "bag",
+    "costume",
+    "swimwear",
+    "waist",
+    "sash",
+    "brass",
+    "loop",
+    "trim",
+    "fitting",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/sunwire.py#link",
+  "description": "A small rounded link, just over 20 mm across. Lies flat. Origin below the 15 mm opening with the polished edge up.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 48
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Thinner at the mounting face than the domed side. Single metal finish with colour along the inside lip.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "A small rounded link, just over 20 mm across. Lies flat. Origin below the 15 mm opening with the polished edge up.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Twelve sides and a rolled highlight."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Light ring for a distant costume."
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": "vale-writing-surface",
+  "name": "Walnut writing table",
+  "category": "Furniture",
+  "tags": [
+    "walnut",
+    "desk",
+    "table",
+    "writing",
+    "notebook",
+    "mug",
+    "books",
+    "pencil",
+    "lamp"
+  ],
+  "description": "A walnut writing table with a shaded brass lamp, a ruled notebook and a sharpened pencil on the right.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 27
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "walnut-desk",
+      "scale": [
+        1.849,
+        1.127,
+        1.25
+      ]
+    },
+    {
+      "id": "tw-ruled-notebook",
+      "translation": [
+        -0.072,
+        0.83,
+        0.174
+      ],
+      "rotation": [
+        0.0,
+        -0.06975647,
+        0.0,
+        0.99756405
+      ],
+      "scale": [
+        1.251,
+        1.251,
+        1.251
+      ]
+    },
+    {
+      "id": "lb-blacklead",
+      "state": "slate",
+      "translation": [
+        0.192,
+        0.831,
+        0.196
+      ],
+      "rotation": [
+        0.0,
+        0.43837115,
+        0.0,
+        0.89879405
+      ]
+    },
+    {
+      "id": "lb-flower-saucer",
+      "matrix": [
+        0.838670571,
+        0.0,
+        0.54463903,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.54463903,
+        0.0,
+        0.838670571,
+        0.0,
+        0.436,
+        0.83,
+        0.18,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-swallow-cup",
+      "matrix": [
+        0.933580426,
+        0.0,
+        0.358367951,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.358367951,
+        0.0,
+        0.933580426,
+        0.0,
+        0.436,
+        0.837,
+        0.18,
+        1.0
+      ],
+      "state": "tea"
+    },
+    {
+      "id": "enamel-desk-lamp",
+      "translation": [
+        0.579,
+        0.83,
+        -0.194
+      ],
+      "rotation": [
+        0.0,
+        -0.30901699,
+        0.0,
+        0.95105652
+      ],
+      "scale": [
+        1.383,
+        1.383,
+        1.383
+      ]
+    },
+    {
+      "id": "tw-blue-book",
+      "translation": [
+        -0.536,
+        0.83,
+        -0.139
+      ],
+      "rotation": [
+        0.0,
+        -0.12186934,
+        0.0,
+        0.99254615
+      ]
+    },
+    {
+      "id": "tw-rust-book",
+      "translation": [
+        -0.523,
+        0.884,
+        -0.129
+      ],
+      "rotation": [
+        0.0,
+        -0.06975647,
+        0.0,
+        0.99756405
+      ]
+    }
+  ]
+}

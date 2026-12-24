@@ -1,0 +1,104 @@
+{
+  "id": "vale-marble-vanity",
+  "name": "Marble washstand with brass taps",
+  "category": "Furniture",
+  "tags": [
+    "washstand",
+    "basin",
+    "bathroom",
+    "towel",
+    "marble",
+    "brass",
+    "soap"
+  ],
+  "description": "Washstand, bridge tap, fresh towels and shell soap on a glazed rack.",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "provenance": "Original arrangement of CC0 parts.",
+  "parts": [
+    {
+      "id": "vale-rose-basin"
+    },
+    {
+      "id": "lb-bridge-tap",
+      "translation": [
+        0.0,
+        0.86,
+        -0.15
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ]
+    },
+    {
+      "id": "lb-soap-rack",
+      "translation": [
+        0.398,
+        0.86,
+        0.107
+      ],
+      "rotation": [
+        0.0,
+        0.190809,
+        0.0,
+        0.98162718
+      ]
+    },
+    {
+      "id": "vale-shell-soap",
+      "translation": [
+        0.398,
+        0.876,
+        0.107
+      ],
+      "rotation": [
+        0.0,
+        0.190809,
+        0.0,
+        0.98162718
+      ]
+    },
+    {
+      "id": "vale-bath-towel",
+      "translation": [
+        -0.432,
+        0.86,
+        0.066
+      ]
+    },
+    {
+      "id": "vale-bath-towel",
+      "state": "rolled",
+      "translation": [
+        -0.423,
+        0.925,
+        0.062
+      ]
+    },
+    {
+      "id": "lb-honeycomb-sponge",
+      "translation": [
+        0.53,
+        0.86,
+        -0.148
+      ],
+      "rotation": [
+        0.0,
+        0.22495105,
+        0.0,
+        0.97437006
+      ]
+    }
+  ]
+}

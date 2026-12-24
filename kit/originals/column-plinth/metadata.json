@@ -1,0 +1,27 @@
+{
+  "id": "column-plinth",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Column plinth",
+  "category": "Architecture",
+  "description": "Column plinth for a vaulted hall.",
+  "tags": [
+    "column",
+    "plinth",
+    "brass",
+    "base",
+    "glazed",
+    "green",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 27
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

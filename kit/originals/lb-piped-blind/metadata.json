@@ -1,0 +1,61 @@
+{
+  "id": "lb-piped-blind",
+  "name": "Scalloped sunblind",
+  "category": "Architecture",
+  "tags": [
+    "awning",
+    "canvas",
+    "valance",
+    "red",
+    "cloth",
+    "textile",
+    "street",
+    "bakery",
+    "cafe",
+    "terrace",
+    "shop",
+    "shade",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/trades.py#blind",
+  "description": "Fourteen scallops tipped in gold braid, with hinged iron supports. Mount the winding bar just below the cornice, at Z zero on the wall.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 12
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "red",
+  "states": [
+    {
+      "id": "red",
+      "name": "Oxblood",
+      "description": "Fourteen scallops tipped in gold braid, with hinged iron supports. Mount the winding bar just below the cornice, at Z zero on the wall.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "rolled",
+      "name": "Rolled",
+      "description": "Wound up with the braided valance still hanging free."
+    },
+    {
+      "id": "stripe",
+      "name": "Striped",
+      "description": "Seven broad runs of cream and green ticking."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Retain the oxblood silhouette without the ironwork."
+    }
+  ]
+}

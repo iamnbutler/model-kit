@@ -1,0 +1,77 @@
+{
+  "id": "lb-worn-doorstone",
+  "name": "Worn doorstone",
+  "category": "Architecture",
+  "tags": [
+    "limestone",
+    "threshold",
+    "door",
+    "sill",
+    "porch",
+    "garden",
+    "entrance",
+    "step",
+    "rain",
+    "wet",
+    "dry",
+    "stone",
+    "worn",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/stoneyard.py#slab",
+  "description": "A low outside tread with a hollow worn across the middle. Origin at the middle of the back edge at ground level. Height 114 mm at the door. Approach from +Z.",
+  "preview": {
+    "azimuth": 29.0,
+    "elevation": 32.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Water runs off a rounded nose. Small shell marks, scratches and two bands of pale lichen share one stone surface.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A low outside tread with a hollow worn across the middle. Origin at the middle of the back edge at ground level. Height 114 mm at the door. Approach from +Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "From the gate",
+      "description": "A light tread with a faceted front."
+    },
+    {
+      "id": "distant",
+      "name": "From across the street",
+      "description": "Simple edge in vertex colour."
+    },
+    {
+      "id": "wet",
+      "name": "After rain",
+      "description": "Polished in the middle. The exposed edges darken.",
+      "lods": [
+        "wet-room",
+        "wet-distant"
+      ]
+    },
+    {
+      "id": "wet-room",
+      "name": "Wet, from the gate",
+      "description": "A darker stone with a damp sheen."
+    },
+    {
+      "id": "wet-distant",
+      "name": "Wet, across the street",
+      "description": "Wet facet in vertex colour."
+    }
+  ]
+}

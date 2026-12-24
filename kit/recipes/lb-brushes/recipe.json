@@ -1,0 +1,115 @@
+{
+  "id": "lb-brushes",
+  "name": "Glaze brushes",
+  "category": "Tools",
+  "tags": [
+    "pottery",
+    "paint",
+    "brush",
+    "cup",
+    "tools",
+    "studio",
+    "liner",
+    "glaze",
+    "ceramic",
+    "brushes",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cupboard.py#brushes",
+  "description": "Three liners and a flat brush in a banded mug. Their handles reach the bottom of the pot.",
+  "preview": {
+    "azimuth": -31,
+    "elevation": 17
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-bands-pot",
+      "rotation": [
+        0.0,
+        0.0348995,
+        0.0,
+        0.99939083
+      ]
+    },
+    {
+      "id": "lb-liner-brush",
+      "translation": [
+        0.0407876,
+        0.1282456,
+        -0.0057323
+      ],
+      "rotation": [
+        0.04389917,
+        0.05421096,
+        0.6277874,
+        0.77525287
+      ],
+      "scale": [
+        1.12,
+        1.12,
+        1.12
+      ]
+    },
+    {
+      "id": "lb-liner-brush",
+      "translation": [
+        -0.0016007,
+        0.1173088,
+        -0.030544
+      ],
+      "rotation": [
+        0.47588841,
+        0.54744699,
+        0.45160123,
+        0.51950779
+      ]
+    },
+    {
+      "id": "lb-liner-brush",
+      "translation": [
+        -0.0416074,
+        0.1355734,
+        -0.0111487
+      ],
+      "rotation": [
+        0.62393647,
+        0.77049737,
+        0.08214279,
+        0.1014379
+      ],
+      "scale": [
+        1.19,
+        1.19,
+        1.19
+      ]
+    },
+    {
+      "id": "lb-wash-brush",
+      "translation": [
+        -0.0066439,
+        0.10945,
+        0.0266472
+      ],
+      "rotation": [
+        0.53742204,
+        0.57631458,
+        -0.41988012,
+        -0.4502663
+      ],
+      "scale": [
+        1.02,
+        1.02,
+        1.02
+      ]
+    }
+  ]
+}

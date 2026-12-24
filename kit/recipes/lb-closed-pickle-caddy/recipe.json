@@ -1,0 +1,100 @@
+{
+  "id": "lb-closed-pickle-caddy",
+  "name": "Covered pickle caddy",
+  "category": "Containers",
+  "tags": [
+    "jar",
+    "covered",
+    "storage",
+    "grey",
+    "pantry",
+    "dish",
+    "lid",
+    "iron",
+    "pottery",
+    "glazed",
+    "ceramic",
+    "set",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/quillstand.py#closed-pickle-caddy",
+  "description": "The return beneath the lift-off lid fits the 98 mm opening of the caddy. Place at the centre of the lowest foot.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 24
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-pickle-caddy"
+    },
+    {
+      "id": "lb-pickle-cover",
+      "translation": [
+        0.0,
+        0.1604007,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "The return beneath the lift-off lid fits the 98 mm opening of the caddy. Place at the centre of the lowest foot.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-pickle-caddy",
+          "state": "table"
+        },
+        {
+          "id": "lb-pickle-cover",
+          "state": "table",
+          "translation": [
+            0.0,
+            0.1604007,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-pickle-caddy",
+          "state": "distant"
+        },
+        {
+          "id": "lb-pickle-cover",
+          "state": "distant",
+          "translation": [
+            0.0,
+            0.1604007,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

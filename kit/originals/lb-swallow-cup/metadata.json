@@ -1,0 +1,54 @@
+{
+  "id": "lb-swallow-cup",
+  "name": "Swallow teacup",
+  "category": "Kitchen",
+  "tags": [
+    "cup",
+    "teacup",
+    "swallow",
+    "cobalt",
+    "bird",
+    "gilt",
+    "porcelain",
+    "china",
+    "tea",
+    "handle",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/kiln.py#teacup",
+  "description": "Two flying swallows on warm porcelain. A curled lower handle and a fine gilt lip. The foot fits the flower saucer.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 21
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "Two flying swallows on warm porcelain. A curled lower handle and a fine gilt lip. The foot fits the flower saucer.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "tea",
+      "name": "With tea",
+      "description": "Filled to 16 mm below the rim. No hidden interior under the liquid."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simplified foot and handle with the same printed swallows."
+    }
+  ]
+}

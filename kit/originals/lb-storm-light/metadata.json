@@ -1,0 +1,45 @@
+{
+  "id": "lb-storm-light",
+  "name": "Six-pane storm light",
+  "category": "Lighting",
+  "tags": [
+    "lantern",
+    "wick",
+    "oil",
+    "brass",
+    "lamp",
+    "warm",
+    "dock",
+    "portable",
+    "boat",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dock.py#lantern",
+  "description": "Hexagonal oil lantern with a copper cap and wire bail. The loop is 53 cm above the base.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 15
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "Hexagonal oil lantern with a copper cap and wire bail. The loop is 53 cm above the base."
+    },
+    {
+      "id": "unlit",
+      "name": "Unlit",
+      "description": "Daylight glass, cold wick and no emission."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "coast-sunshade",
+  "kind": "model",
+  "name": "Striped train sunshade",
+  "category": "Textiles",
+  "tags": [
+    "striped",
+    "awning",
+    "red",
+    "cream",
+    "canopy",
+    "saloon",
+    "window",
+    "scalloped",
+    "train",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A compact version of a scalloped shop blind, sized to fit the rolling stock. Mount the top bar on an exterior wall.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 16
+  }
+}

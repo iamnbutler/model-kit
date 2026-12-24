@@ -1,0 +1,31 @@
+{
+  "id": "tw-octagonal-carry-lantern",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Octagonal carry lantern",
+  "category": "Lighting",
+  "tags": [
+    "octagonal",
+    "carry",
+    "lantern",
+    "lamp",
+    "light",
+    "ring",
+    "handle",
+    "hand",
+    "brass",
+    "stylized"
+  ],
+  "description": "A timber-framed lamp with a ring handle and brass bands.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

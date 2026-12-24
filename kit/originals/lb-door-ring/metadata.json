@@ -1,0 +1,52 @@
+{
+  "id": "lb-door-ring",
+  "name": "Brass drop knocker",
+  "category": "Hardware",
+  "tags": [
+    "door",
+    "ring",
+    "brass",
+    "hardware",
+    "porch",
+    "rap",
+    "knock",
+    "double",
+    "animated",
+    "letter",
+    "box",
+    "fitting",
+    "entrance",
+    "merchant",
+    "handle",
+    "metal",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/brass.py#knocker",
+  "description": "An old brass loop, hinged just above the plate. Use the top pivot at the door surface, about 1.4 m above the threshold.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 11
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "quiet",
+  "states": [
+    {
+      "id": "quiet",
+      "name": "Still",
+      "description": "An old brass loop, hinged just above the plate. Use the top pivot at the door surface, about 1.4 m above the threshold."
+    },
+    {
+      "id": "rap",
+      "name": "Two knocks",
+      "description": "Rotate on the axle, strike the boss and bounce. Two knocks every 3.6 seconds."
+    }
+  ]
+}

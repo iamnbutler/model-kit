@@ -1,0 +1,81 @@
+{
+  "id": "lb-gilt-mount",
+  "name": "Gilt slip portrait frame",
+  "category": "Objects",
+  "tags": [
+    "frame",
+    "photograph",
+    "portrait",
+    "image",
+    "print",
+    "easel",
+    "gilt",
+    "picture",
+    "mount",
+    "mat",
+    "walnut",
+    "bedside",
+    "tabletop",
+    "wall",
+    "miter",
+    "mitre",
+    "hinge",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/keepsake.py#build",
+  "description": "A walnut frame with a narrow gilt slip around the mount. Seat a 105 × 143 mm print at (0, 100, 7.84) mm before tilting −10° about X. The wall states are upright.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "The face can take a separate, thin print. Pivot at the centre of the bottom rear edge in all six states.",
+  "defaultState": "easel",
+  "states": [
+    {
+      "id": "easel",
+      "name": "On the easel",
+      "description": "A walnut frame with a narrow gilt slip around the mount. Seat a 105 × 143 mm print at (0, 100, 7.84) mm before tilting −10° about X. The wall states are upright.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Thinner detail on the brass slip."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The three bearing edges retained."
+    },
+    {
+      "id": "wall",
+      "name": "Wall",
+      "description": "Mount flush to a wall at Z zero.",
+      "lods": [
+        "wall-room",
+        "wall-distant"
+      ]
+    },
+    {
+      "id": "wall-room",
+      "name": "Wall across room",
+      "description": "For a row of small prints."
+    },
+    {
+      "id": "wall-distant",
+      "name": "Distant wall",
+      "description": "Untextured upright frame."
+    }
+  ]
+}

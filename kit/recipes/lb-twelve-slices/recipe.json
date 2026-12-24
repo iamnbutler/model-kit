@@ -1,0 +1,426 @@
+{
+  "id": "lb-twelve-slices",
+  "name": "A dozen currant slices",
+  "category": "Food",
+  "tags": [
+    "breakfast",
+    "pastry",
+    "oven",
+    "baking",
+    "tray",
+    "rolls",
+    "case",
+    "bakery",
+    "display",
+    "sweet",
+    "kitchen",
+    "catering",
+    "currant",
+    "fruit",
+    "slice",
+    "sugar",
+    "low-poly",
+    "shelf",
+    "counter",
+    "distant",
+    "lod"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/tins.py#twelve-slices",
+  "description": "Reusable pastries on a lined tray. Each piece sits individually on the paper.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 38
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-oven-tray"
+    },
+    {
+      "id": "lb-butter-paper",
+      "translation": [
+        0.0,
+        0.0048,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        -0.177,
+        0.00522,
+        -0.095
+      ],
+      "rotation": [
+        0.0,
+        -0.03914145,
+        0.0,
+        0.99923368
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        -0.059,
+        0.00522,
+        -0.095
+      ],
+      "rotation": [
+        0.0,
+        -0.03106457,
+        0.0,
+        0.99951738
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        0.059,
+        0.00522,
+        -0.095
+      ],
+      "rotation": [
+        0.0,
+        -0.00843206,
+        0.0,
+        0.99996445
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        0.177,
+        0.00522,
+        -0.095
+      ],
+      "rotation": [
+        0.0,
+        0.01505939,
+        0.0,
+        0.9998866
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        -0.177,
+        0.00522,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.02894319,
+        0.0,
+        0.99958106
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        -0.059,
+        0.00522,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.03106097,
+        0.0,
+        0.99951749
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        0.059,
+        0.00522,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0214295,
+        0.0,
+        0.99977036
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        0.177,
+        0.00522,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.02100987,
+        0.0,
+        0.99977927
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        -0.177,
+        0.00522,
+        0.095
+      ],
+      "rotation": [
+        0.0,
+        -0.02824037,
+        0.0,
+        0.99960116
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        -0.059,
+        0.00522,
+        0.095
+      ],
+      "rotation": [
+        0.0,
+        0.01964295,
+        0.0,
+        0.99980706
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        0.059,
+        0.00522,
+        0.095
+      ],
+      "rotation": [
+        0.0,
+        0.01330811,
+        0.0,
+        0.99991144
+      ]
+    },
+    {
+      "id": "lb-currant-slice",
+      "translation": [
+        0.177,
+        0.00522,
+        0.095
+      ],
+      "rotation": [
+        0.0,
+        -0.02911364,
+        0.0,
+        0.99957611
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Reusable pastries on a lined tray. Each piece sits individually on the paper.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A tray of light pastries at counter distance. The steel is bare beneath them.",
+      "parts": [
+        {
+          "id": "lb-oven-tray",
+          "state": "distant"
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            -0.177,
+            0.0048,
+            -0.095
+          ],
+          "rotation": [
+            0.0,
+            -0.03914145,
+            0.0,
+            0.99923368
+          ]
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            -0.059,
+            0.0048,
+            -0.095
+          ],
+          "rotation": [
+            0.0,
+            -0.03106457,
+            0.0,
+            0.99951738
+          ]
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            0.059,
+            0.0048,
+            -0.095
+          ],
+          "rotation": [
+            0.0,
+            -0.00843206,
+            0.0,
+            0.99996445
+          ]
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            0.177,
+            0.0048,
+            -0.095
+          ],
+          "rotation": [
+            0.0,
+            0.01505939,
+            0.0,
+            0.9998866
+          ]
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            -0.177,
+            0.0048,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.02894319,
+            0.0,
+            0.99958106
+          ]
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            -0.059,
+            0.0048,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.03106097,
+            0.0,
+            0.99951749
+          ]
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            0.059,
+            0.0048,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.0214295,
+            0.0,
+            0.99977036
+          ]
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            0.177,
+            0.0048,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.02100987,
+            0.0,
+            0.99977927
+          ]
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            -0.177,
+            0.0048,
+            0.095
+          ],
+          "rotation": [
+            0.0,
+            -0.02824037,
+            0.0,
+            0.99960116
+          ]
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            -0.059,
+            0.0048,
+            0.095
+          ],
+          "rotation": [
+            0.0,
+            0.01964295,
+            0.0,
+            0.99980706
+          ]
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            0.059,
+            0.0048,
+            0.095
+          ],
+          "rotation": [
+            0.0,
+            0.01330811,
+            0.0,
+            0.99991144
+          ]
+        },
+        {
+          "id": "lb-currant-slice",
+          "state": "distant",
+          "translation": [
+            0.177,
+            0.0048,
+            0.095
+          ],
+          "rotation": [
+            0.0,
+            -0.02911364,
+            0.0,
+            0.99957611
+          ]
+        }
+      ]
+    }
+  ]
+}

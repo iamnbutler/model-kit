@@ -1,0 +1,28 @@
+{
+  "id": "tw-cream-pillow",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cream pillow",
+  "category": "Textiles",
+  "tags": [
+    "cream",
+    "pillow",
+    "cottage",
+    "stylized",
+    "cushion",
+    "bedding",
+    "bed"
+  ],
+  "description": "Cream pillow with a bottom-centre pivot. 83.7 × 46.4 × 38.4 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lb-spun-mat",
+  "name": "Fringed flax mat",
+  "category": "Textiles",
+  "tags": [
+    "flax",
+    "mat",
+    "linen",
+    "textile",
+    "cloth",
+    "fringe",
+    "place",
+    "setting",
+    "table",
+    "woven",
+    "napkin",
+    "runner",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/closework.py#runner",
+  "description": "Puckered hems and loose ends on two edges. A 437 mm wide mat with a clear setting area of 425 × 238 mm at 2.9 mm above the table.",
+  "preview": {
+    "azimuth": -13,
+    "elevation": 39
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "An 86.4 mm woven repeat. Tangent-space fibre relief. One two-sided draw with opaque geometry at the edges.",
+  "defaultState": "fringed",
+  "states": [
+    {
+      "id": "fringed",
+      "name": "Fringed",
+      "description": "Puckered hems and loose ends on two edges. A 437 mm wide mat with a clear setting area of 425 × 238 mm at 2.9 mm above the table.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Grouped hem and a small, flat colour sheet."
+    }
+  ]
+}

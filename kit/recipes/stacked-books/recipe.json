@@ -1,0 +1,51 @@
+{
+  "id": "stacked-books",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Stack of clothbound books",
+  "category": "Stationery",
+  "description": "Three closed books with gilt spines.",
+  "tags": [
+    "stack",
+    "clothbound",
+    "books",
+    "desk",
+    "reading"
+  ],
+  "parts": [
+    {
+      "id": "russet-book",
+      "translation": [
+        0.00027029037475584383,
+        -0.0005931959152221666,
+        0.0017355728149414107
+      ]
+    },
+    {
+      "id": "slate-book",
+      "translation": [
+        0.010166606903076192,
+        0.026989013195037843,
+        0.011735801696777348
+      ]
+    },
+    {
+      "id": "ochre-book",
+      "translation": [
+        0.0004904174804687411,
+        0.0463973286151886,
+        0.01173760414123537
+      ]
+    }
+  ],
+  "source": "Model Kit",
+  "credit": "Astral workshop with CC0 surfaces from Poly Haven. See part records.",
+  "provenance": "Fitted from individual CC0 parts.",
+  "license": "CC0-1.0",
+  "sourcedInputs": [
+    "textures"
+  ],
+  "createdFor": "Model Kit",
+  "summary": "See the individual parts for their sources."
+}

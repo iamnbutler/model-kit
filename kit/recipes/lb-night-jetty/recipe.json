@@ -1,0 +1,184 @@
+{
+  "id": "lb-night-jetty",
+  "name": "Lamplit landing",
+  "category": "Waterfront",
+  "tags": [
+    "dock",
+    "pier",
+    "light",
+    "river",
+    "mooring",
+    "wharf",
+    "jetty",
+    "wood",
+    "safety",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/dock.py#night-jetty",
+  "description": "Two repeating oak bays with a shared pair of centre piles, a hanging light and safety gear. Set origin at the water.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 18
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-jetty-bay",
+      "translation": [
+        -1.2,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-jetty-bay",
+      "translation": [
+        1.2,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-tidal-pile",
+      "translation": [
+        -2.198,
+        0.0,
+        -0.787
+      ],
+      "rotation": [
+        0.0,
+        -0.77986263,
+        0.0,
+        0.62595069
+      ]
+    },
+    {
+      "id": "lb-tidal-pile",
+      "translation": [
+        0.0,
+        0.0,
+        -0.787
+      ],
+      "rotation": [
+        0.0,
+        -0.43791617,
+        0.0,
+        0.89901581
+      ]
+    },
+    {
+      "id": "lb-tidal-pile",
+      "translation": [
+        2.198,
+        0.0,
+        -0.787
+      ],
+      "rotation": [
+        0.0,
+        -0.01211229,
+        0.0,
+        0.99992664
+      ]
+    },
+    {
+      "id": "lb-tidal-pile",
+      "translation": [
+        -2.198,
+        0.0,
+        0.787
+      ],
+      "rotation": [
+        0.0,
+        0.01211229,
+        0.0,
+        0.99992664
+      ]
+    },
+    {
+      "id": "lb-tidal-pile",
+      "translation": [
+        0.0,
+        0.0,
+        0.787
+      ],
+      "rotation": [
+        0.0,
+        0.43791617,
+        0.0,
+        0.89901581
+      ]
+    },
+    {
+      "id": "lb-tidal-pile",
+      "translation": [
+        2.198,
+        0.0,
+        0.787
+      ],
+      "rotation": [
+        0.0,
+        0.77986263,
+        0.0,
+        0.62595069
+      ]
+    },
+    {
+      "id": "lb-hawser",
+      "translation": [
+        1.75,
+        0.62,
+        0.243
+      ],
+      "rotation": [
+        0.0,
+        0.19936793,
+        0.0,
+        0.9799247
+      ]
+    },
+    {
+      "id": "lb-crook",
+      "translation": [
+        -2.07,
+        0.62,
+        -0.447
+      ]
+    },
+    {
+      "id": "lb-storm-light",
+      "translation": [
+        -1.38,
+        1.888,
+        -0.447
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-lifebuoy",
+      "translation": [
+        -2.068,
+        0.62,
+        -0.224
+      ],
+      "rotation": [
+        0.0,
+        -0.06104854,
+        0.0,
+        0.9981348
+      ]
+    }
+  ]
+}

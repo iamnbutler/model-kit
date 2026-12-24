@@ -1,0 +1,57 @@
+{
+  "id": "lb-ebon-stand",
+  "name": "Gilt stretcher display stand",
+  "category": "Furniture",
+  "tags": [
+    "display",
+    "table",
+    "furniture",
+    "museum",
+    "wooden",
+    "counter",
+    "stand",
+    "turned",
+    "lamp",
+    "hall",
+    "pedestal",
+    "plinth",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/cabinetglass.py#stand",
+  "description": "Deep green legs with brass collars, a low stretcher and a striped apron. Flat walnut top at 978 mm, 618 × 444 mm.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 13
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Deep green legs with brass collars, a low stretcher and a striped apron. Flat walnut top at 978 mm, 618 × 444 mm.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "Faceted collars."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Straight legs for rows of stands."
+    }
+  ]
+}

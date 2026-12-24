@@ -1,0 +1,29 @@
+{
+  "id": "tw-painted-saucer",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Painted saucer",
+  "category": "Kitchen",
+  "tags": [
+    "painted",
+    "saucer",
+    "plate",
+    "tea",
+    "china",
+    "ceramic",
+    "stylized",
+    "market"
+  ],
+  "description": "Painted saucer with a bottom-centre pivot. 33.8 × 5 × 33.8 cm (width, height, depth).",
+  "credit": "Thimblewick workshop",
+  "source": "Thimblewick",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 47
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

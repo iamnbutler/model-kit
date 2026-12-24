@@ -1,0 +1,31 @@
+{
+  "id": "tw-fruiting-pear-tree",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Fruiting pear tree",
+  "category": "Garden",
+  "tags": [
+    "fruiting",
+    "pear",
+    "tree",
+    "fruit",
+    "orchard",
+    "trunk",
+    "foliage",
+    "branches",
+    "yellow",
+    "stylized"
+  ],
+  "description": "A branching orchard tree with clusters of yellow pears.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "source": "Thimblewick",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
+  "summary": "Original procedural shape and colours.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

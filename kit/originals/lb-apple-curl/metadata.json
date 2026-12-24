@@ -1,0 +1,32 @@
+{
+  "id": "lb-apple-curl",
+  "name": "Long apple paring",
+  "category": "Food",
+  "tags": [
+    "peel",
+    "apple",
+    "fruit",
+    "spiral",
+    "paring",
+    "curl",
+    "skin",
+    "kitchen",
+    "scraps",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/ribbon.py#peel",
+  "description": "One continuous strip with a green outside and a pale cut side. Put the pivot on the table under a 15 cm saucer.",
+  "preview": {
+    "azimuth": 71,
+    "elevation": 24
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

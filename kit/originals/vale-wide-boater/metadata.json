@@ -1,0 +1,28 @@
+{
+  "id": "vale-wide-boater",
+  "name": "Wide straw hat",
+  "category": "Textiles",
+  "tags": [
+    "hat",
+    "sun",
+    "straw",
+    "ribbon",
+    "garden",
+    "broad",
+    "wide",
+    "brim"
+  ],
+  "description": "A wide undulating brim with concentric courses and a tied cherry ribbon. Rests on the lowest point of the brim.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "license": "CC0-1.0",
+  "source": "Thimblewick",
+  "preview": {
+    "azimuth": 41,
+    "elevation": 26
+  },
+  "provenance": "Original geometry and procedural finishes authored for Thimblewick. No external artwork or third-party inputs."
+}

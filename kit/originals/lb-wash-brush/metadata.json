@@ -1,0 +1,33 @@
+{
+  "id": "lb-wash-brush",
+  "name": "Slip wash brush",
+  "category": "Tools",
+  "tags": [
+    "art",
+    "ceramics",
+    "slip",
+    "wash",
+    "glaze",
+    "paint",
+    "flat",
+    "hake",
+    "brush",
+    "bristles",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/throwing.py#flatbrush",
+  "description": "A broad square brush with a three-rivet ferrule. The bristles hold a trace of green glaze.",
+  "preview": {
+    "azimuth": -21,
+    "elevation": 39
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tw-ribboned-straw-hat",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Ribboned straw hat",
+  "category": "Textiles",
+  "tags": [
+    "ribboned",
+    "straw",
+    "hat",
+    "cottage",
+    "stylized",
+    "sunhat",
+    "bow"
+  ],
+  "description": "Ribboned straw hat with a bottom-centre pivot. 63.2 × 62.3 × 29.6 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

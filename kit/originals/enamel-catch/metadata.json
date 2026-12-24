@@ -1,0 +1,26 @@
+{
+  "id": "enamel-catch",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Enamel catch",
+  "category": "Hardware",
+  "description": "A hinged lifting bow with a folding handle and sprung jaws.",
+  "tags": [
+    "enamel",
+    "catch",
+    "brass",
+    "lever",
+    "latch",
+    "detailed"
+  ],
+  "source": "Astral",
+  "credit": "Astral workshop",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 45
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Astral",
+  "summary": "Original geometry and finishes."
+}

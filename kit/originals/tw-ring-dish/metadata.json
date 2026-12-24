@@ -1,0 +1,28 @@
+{
+  "id": "tw-ring-dish",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Ring dish",
+  "category": "Objects",
+  "tags": [
+    "ring",
+    "dish",
+    "cottage",
+    "stylized",
+    "jewelry",
+    "ceramic",
+    "tray"
+  ],
+  "description": "Ring dish with a bottom-centre pivot. 22.2 × 4.1 × 22.2 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 49
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

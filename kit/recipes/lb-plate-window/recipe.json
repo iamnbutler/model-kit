@@ -1,0 +1,96 @@
+{
+  "id": "lb-plate-window",
+  "name": "Plate glass display",
+  "category": "Architecture",
+  "tags": [
+    "oak",
+    "shop",
+    "glass",
+    "panel",
+    "hatch",
+    "window",
+    "street",
+    "display",
+    "low-poly"
+  ],
+  "kind": "recipe",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/displayhatch.py#plate-window",
+  "description": "A removable display panel between two strips of oak. Rippled top lights remain in place when the pane is removed.",
+  "preview": {
+    "azimuth": 153,
+    "elevation": 15
+  },
+  "provenance": "Original placement of CC0 Model Kit parts.",
+  "summary": "Editable arrangement. Repeated parts share geometry.",
+  "parts": [
+    {
+      "id": "lb-display-hatch",
+      "state": "beaded"
+    },
+    {
+      "id": "lb-display-plate",
+      "translation": [
+        0.0,
+        0.066002,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "plate",
+  "states": [
+    {
+      "id": "plate",
+      "name": "Plate glass",
+      "description": "A removable display panel between two strips of oak. Rippled top lights remain in place when the pane is removed.",
+      "lods": [
+        "room"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Plate glass, room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-display-hatch",
+          "state": "beaded-room"
+        },
+        {
+          "id": "lb-display-plate",
+          "state": "thin",
+          "translation": [
+            0.0,
+            0.066002,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ground",
+      "name": "Ground glass",
+      "description": "Ground glass display.",
+      "parts": [
+        {
+          "id": "lb-display-hatch",
+          "state": "beaded"
+        },
+        {
+          "id": "lb-display-plate",
+          "state": "cloud",
+          "translation": [
+            0.0,
+            0.066002,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "lb-looped-linen",
+  "name": "Loop-fringed linen",
+  "category": "Textiles",
+  "tags": [
+    "tablecloth",
+    "mat",
+    "flax",
+    "linen",
+    "shelf",
+    "loop",
+    "fringe",
+    "tuck",
+    "threads",
+    "ivory",
+    "dresser",
+    "tea",
+    "table",
+    "runner",
+    "textile",
+    "place",
+    "setting",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/loopcloth.py#textile",
+  "description": "A long rectangle of plain weave with a rolled back edge and loose loops at the front. Bottom centre pivot. Set objects at 3.81 mm. The level field spans 438 mm along X and 276 mm along Z.",
+  "preview": {
+    "azimuth": 11.0,
+    "elevation": 31.0
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One draw for the weave and loose warp ends. The front edge faces +Z. Keep objects between 159 mm behind the centre and 117 mm in front.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "A long rectangle of plain weave with a rolled back edge and loose loops at the front. Bottom centre pivot. Set objects at 3.81 mm. The level field spans 438 mm along X and 276 mm along Z.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "On a sideboard",
+      "description": "Lighter hems. The same cloth and open loops on a smaller sheet."
+    },
+    {
+      "id": "distant",
+      "name": "Across the room",
+      "description": "A continuous hem and a flat centre for small settings. One opaque draw."
+    }
+  ]
+}

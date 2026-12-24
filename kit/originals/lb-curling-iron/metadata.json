@@ -1,0 +1,48 @@
+{
+  "id": "lb-curling-iron",
+  "name": "Scrollwork sign bracket",
+  "category": "Hardware",
+  "tags": [
+    "hanging",
+    "sign",
+    "trade",
+    "shop",
+    "bracket",
+    "wrought",
+    "iron",
+    "frontage",
+    "street",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/trades.py#bracket",
+  "description": "Hand-formed scrolls on a braced cantilever. Hang a trade sign at Z 1.133, Y −0.026 relative to the wall pivot.",
+  "preview": {
+    "azimuth": -67,
+    "elevation": 16
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close view",
+      "description": "Hand-formed scrolls on a braced cantilever. Hang a trade sign at Z 1.133, Y −0.026 relative to the wall pivot.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Only the bar, support and suspension lug remain."
+    }
+  ]
+}

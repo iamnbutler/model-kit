@@ -1,0 +1,30 @@
+{
+  "id": "tw-overgrown-column",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Overgrown column",
+  "category": "Architecture",
+  "tags": [
+    "overgrown",
+    "column",
+    "pillar",
+    "broken",
+    "ruin",
+    "stone",
+    "garden",
+    "ivy",
+    "stylized"
+  ],
+  "description": "A broken fluted column with brass bands and foliage spilling over the top.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 14
+  },
+  "license": "CC0-1.0"
+}

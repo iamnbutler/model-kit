@@ -1,0 +1,34 @@
+{
+  "id": "lb-saddle-seat",
+  "name": "Ash saddle stool",
+  "category": "Furniture",
+  "tags": [
+    "splayed",
+    "stool",
+    "three",
+    "legs",
+    "dowel",
+    "saddle",
+    "seat",
+    "oak",
+    "workshop",
+    "desk",
+    "wheel",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/throwing.py#saddle",
+  "description": "Dished seat with three wedged legs and a triangular foot brace. The middle of the seat is 53 cm high.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

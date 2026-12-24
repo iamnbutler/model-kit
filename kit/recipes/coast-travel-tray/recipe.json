@@ -1,0 +1,112 @@
+{
+  "id": "coast-travel-tray",
+  "kind": "recipe",
+  "name": "Citrus on walnut",
+  "category": "Furniture",
+  "tags": [
+    "tray",
+    "table",
+    "citrus",
+    "soda",
+    "tangerine",
+    "drink",
+    "glasses",
+    "peel",
+    "railway",
+    "compartment",
+    "still-life",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "The fluted glass and its garnish share a pivot. A fine linen fold lifts the strip of peel off the walnut.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 10,
+    "elevation": 53
+  },
+  "parts": [
+    {
+      "id": "coast-slide-table"
+    },
+    {
+      "id": "lb-reed-glass",
+      "state": "table",
+      "translation": [
+        -0.126,
+        0.04,
+        0.183
+      ],
+      "scale": [
+        1.14,
+        1.14,
+        1.14
+      ]
+    },
+    {
+      "id": "coast-fizz",
+      "translation": [
+        -0.126,
+        0.04,
+        0.183
+      ],
+      "scale": [
+        1.14,
+        1.14,
+        1.14
+      ]
+    },
+    {
+      "id": "coast-sunglasses",
+      "translation": [
+        -0.097,
+        0.04,
+        0.339
+      ],
+      "rotation": [
+        0.0,
+        -0.069756474,
+        0.0,
+        0.99756405
+      ],
+      "scale": [
+        1.07,
+        1.07,
+        1.07
+      ]
+    },
+    {
+      "id": "coast-kerchief",
+      "translation": [
+        0.121,
+        0.04,
+        0.261
+      ],
+      "rotation": [
+        0.0,
+        0.078459096,
+        0.0,
+        0.996917334
+      ]
+    },
+    {
+      "id": "coast-peel",
+      "translation": [
+        0.127,
+        0.0507,
+        0.262
+      ],
+      "rotation": [
+        0.0,
+        -0.601815023,
+        0.0,
+        0.79863551
+      ]
+    }
+  ]
+}

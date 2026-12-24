@@ -1,0 +1,71 @@
+{
+  "id": "lb-diamond-light",
+  "name": "Pair of leaded lights",
+  "category": "Architecture",
+  "tags": [
+    "casement",
+    "diamond",
+    "lead",
+    "lattice",
+    "glass",
+    "window",
+    "glowing",
+    "light",
+    "amber",
+    "night",
+    "street",
+    "timber",
+    "geranium",
+    "curtain",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/leadlight.py#light",
+  "description": "Oak frame with a brass latch and two rows of rippling diamond panes. Mount on a blank wall at the underside of the sill. Fits between the jetty posts.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 9
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours.",
+  "defaultState": "lamp",
+  "states": [
+    {
+      "id": "lamp",
+      "name": "Lamplight",
+      "description": "Oak frame with a brass latch and two rows of rippling diamond panes. Mount on a blank wall at the underside of the sill. Fits between the jetty posts.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "day",
+      "name": "Blue sky",
+      "description": "Reflected chimneys in the glass.",
+      "lods": [
+        "distant-day"
+      ]
+    },
+    {
+      "id": "drawn",
+      "name": "Drawn curtains",
+      "description": "Pale fabric behind unlit glass."
+    },
+    {
+      "id": "distant",
+      "name": "Distant lamplight",
+      "description": "Small painted oak frame with a separate light mask."
+    },
+    {
+      "id": "distant-day",
+      "name": "Distant daylight",
+      "description": "Reflections and frame on a single surface."
+    }
+  ]
+}

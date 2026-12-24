@@ -1,0 +1,59 @@
+{
+  "id": "coast-steam-engine",
+  "kind": "model",
+  "name": "Six-coupled steam engine",
+  "category": "Transport",
+  "tags": [
+    "railway",
+    "train",
+    "locomotive",
+    "express",
+    "steam",
+    "engine",
+    "boiler",
+    "brass",
+    "driving",
+    "wheels",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "A 4-6-0 with green boiler cladding, cab steps, two pilot axles and three coupled driving axles.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "preview": {
+    "azimuth": 49,
+    "elevation": 12
+  },
+  "placement": {
+    "Forward": "+X",
+    "Railhead": "Y = 0",
+    "Driver diameter": "1.68 m",
+    "Tender centre": "9.35 m behind the pivot"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Close",
+      "description": "A 4-6-0 with green boiler cladding, cab steps, two pilot axles and three coupled driving axles.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "running",
+      "name": "Running gear",
+      "description": "Quartered cranks drive both rods through one revolution in 2.4 s."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
+    }
+  ]
+}

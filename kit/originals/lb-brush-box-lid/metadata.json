@@ -1,0 +1,34 @@
+{
+  "id": "lb-brush-box-lid",
+  "name": "Inlaid box slide",
+  "category": "Tools",
+  "tags": [
+    "lid",
+    "brush",
+    "paint",
+    "pencil",
+    "inlay",
+    "brass",
+    "slide",
+    "cover",
+    "wood",
+    "case",
+    "drawing",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/penbox.py#slider",
+  "description": "The removable 245 × 84 mm cover. Lower face centred at the pivot. Seat in the brush box at X −6.42 mm, Y 23.5 mm.",
+  "preview": {
+    "azimuth": -17,
+    "elevation": 54
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "Original indexed geometry with baked vertex colours."
+}

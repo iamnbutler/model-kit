@@ -1,0 +1,29 @@
+{
+  "id": "tw-tiled-hearth",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Tiled hearth",
+  "category": "Architecture",
+  "tags": [
+    "tiled",
+    "hearth",
+    "cottage",
+    "stylized",
+    "fireplace",
+    "ceramic",
+    "tile",
+    "mantel"
+  ],
+  "description": "Tiled hearth with a bottom-centre pivot. 239 × 304 × 95 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

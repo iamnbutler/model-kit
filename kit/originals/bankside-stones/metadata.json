@@ -1,0 +1,36 @@
+{
+  "id": "bankside-stones",
+  "kind": "model",
+  "category": "Nature",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "Clipped patches of moss meet the pebble contours. Rounded shoulders carry a few small mineral inclusions. The four stones form a single partly buried group. Seat the lower half in a bank or riverbed.",
+  "name": "Bankside stones",
+  "description": "Four rounded river stones with two patches of moss following the contours of the larger stones.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 22
+  },
+  "tags": [
+    "stones",
+    "bank",
+    "river",
+    "rocks",
+    "moss",
+    "shore",
+    "boulder",
+    "shallow"
+  ],
+  "placement": {
+    "Origin": "Centre of group near water level",
+    "Facing": "Bank toward −Z, smaller stones toward +Z",
+    "Foot": "Lowest point 298 mm below the origin",
+    "Crown": "Highest patch 231 mm above the origin"
+  }
+}

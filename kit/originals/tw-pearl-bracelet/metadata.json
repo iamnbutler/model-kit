@@ -1,0 +1,29 @@
+{
+  "id": "tw-pearl-bracelet",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pearl bracelet",
+  "category": "Objects",
+  "tags": [
+    "pearl",
+    "bracelet",
+    "cottage",
+    "stylized",
+    "jewelry",
+    "gold",
+    "bangle",
+    "beads"
+  ],
+  "description": "Pearl bracelet with a bottom-centre pivot. 14.2 × 2 × 14 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 49
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

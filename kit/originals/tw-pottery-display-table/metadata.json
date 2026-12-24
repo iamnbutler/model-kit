@@ -1,0 +1,32 @@
+{
+  "id": "tw-pottery-display-table",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Pottery display table",
+  "category": "Furniture",
+  "tags": [
+    "pottery",
+    "display",
+    "table",
+    "side",
+    "market",
+    "small",
+    "vendor",
+    "square",
+    "wood",
+    "timber",
+    "stylized"
+  ],
+  "description": "A narrow wooden display table on four straight legs.",
+  "source": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "summary": "Original procedural shape and colours.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 20
+  },
+  "license": "CC0-1.0"
+}

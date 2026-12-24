@@ -1,0 +1,552 @@
+{
+  "id": "coast-baths",
+  "kind": "recipe",
+  "name": "Lodgings above the baths",
+  "category": "Buildings",
+  "tags": [
+    "bathing",
+    "sea",
+    "baths",
+    "arcade",
+    "lodging",
+    "waterfront",
+    "loggia",
+    "hotel",
+    "terrace",
+    "mosaic",
+    "seaside",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Three open arches across a tiled promenade, a fanlight door and two arched lights beneath a shuttered lodging.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 11
+  },
+  "placement": {
+    "Front": "Arcade runs along X at Z zero",
+    "Upper floors": "The lodging has a separate pivot 3.66 m above the arcade"
+  },
+  "parts": [
+    {
+      "id": "coast-quay",
+      "translation": [
+        0.0,
+        -0.009,
+        -3.47
+      ],
+      "scale": [
+        1.098,
+        1.19,
+        3.234
+      ]
+    },
+    {
+      "id": "coast-loggia",
+      "translation": [
+        -2.928,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        -3.66,
+        0.0,
+        -0.7319
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        -2.196,
+        0.0,
+        -0.7319
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        -3.66,
+        0.0,
+        -2.1959
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        -2.196,
+        0.0,
+        -2.1959
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "vale-sun-arch",
+      "translation": [
+        -2.928,
+        0.0,
+        -2.811
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        -2.928,
+        2.928,
+        -2.811
+      ],
+      "scale": [
+        1.0,
+        0.233,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        -2.928,
+        0.0,
+        -6.854
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.232923497,
+        1.0
+      ]
+    },
+    {
+      "id": "coast-loggia"
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        -0.732,
+        0.0,
+        -0.7319
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        0.732,
+        0.0,
+        -0.7319
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        -0.732,
+        0.0,
+        -2.1959
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        0.732,
+        0.0,
+        -2.1959
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "lb-arched-door",
+      "translation": [
+        0.0,
+        0.0,
+        -2.811
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        -1.102,
+        0.0,
+        -2.811
+      ],
+      "scale": [
+        0.24726776,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        1.102,
+        0.0,
+        -2.811
+      ],
+      "scale": [
+        0.24726776,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        0.0,
+        2.8,
+        -2.811
+      ],
+      "scale": [
+        0.505464481,
+        0.043715847,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        0.0,
+        2.928,
+        -2.811
+      ],
+      "scale": [
+        1.0,
+        0.233,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        0.0,
+        0.0,
+        -6.854
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.232923497,
+        1.0
+      ]
+    },
+    {
+      "id": "coast-loggia",
+      "translation": [
+        2.928,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        2.196,
+        0.0,
+        -0.7319
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        3.66,
+        0.0,
+        -0.7319
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        2.196,
+        0.0,
+        -2.1959
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "lb-fan-mosaic",
+      "translation": [
+        3.66,
+        0.0,
+        -2.1959
+      ],
+      "scale": [
+        0.732,
+        0.732,
+        0.732
+      ]
+    },
+    {
+      "id": "vale-sun-arch",
+      "translation": [
+        2.928,
+        0.0,
+        -2.811
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        2.928,
+        2.928,
+        -2.811
+      ],
+      "scale": [
+        1.0,
+        0.233,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        2.928,
+        0.0,
+        -6.854
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.232923497,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        -4.389,
+        0.0,
+        -4.846
+      ],
+      "rotation": [
+        0.0,
+        -0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        1.390368852,
+        1.232923497,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        4.389,
+        0.0,
+        -4.846
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        1.390368852,
+        1.232923497,
+        1.0
+      ]
+    },
+    {
+      "id": "lb-lime-wall",
+      "translation": [
+        0.0,
+        3.66,
+        0.962
+      ],
+      "rotation": [
+        -0.707106781,
+        0.0,
+        0.0,
+        0.707106781
+      ],
+      "scale": [
+        3.0,
+        2.670423497,
+        0.895
+      ]
+    },
+    {
+      "id": "lb-gallery-rail",
+      "state": "distant",
+      "translation": [
+        -4.392,
+        3.66,
+        0.91
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "lb-gallery-rail",
+      "state": "distant",
+      "translation": [
+        -2.196,
+        3.66,
+        0.91
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "lb-gallery-rail",
+      "state": "distant",
+      "translation": [
+        0.0,
+        3.66,
+        0.91
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "lb-gallery-rail",
+      "state": "distant",
+      "translation": [
+        2.196,
+        3.66,
+        0.91
+      ],
+      "rotation": [
+        0.0,
+        0.707106781,
+        0.0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "lb-gallery-rail",
+      "state": "distant",
+      "translation": [
+        -4.367,
+        3.66,
+        -0.128
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        0.472677596
+      ]
+    },
+    {
+      "id": "lb-gallery-rail",
+      "state": "distant",
+      "translation": [
+        4.367,
+        3.66,
+        -0.128
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        0.472677596
+      ]
+    },
+    {
+      "id": "coast-pensione",
+      "translation": [
+        0.0,
+        3.66,
+        -3.421
+      ]
+    },
+    {
+      "id": "lb-lifebuoy",
+      "translation": [
+        1.097,
+        0.756,
+        -2.749
+      ],
+      "scale": [
+        0.689,
+        0.689,
+        0.689
+      ]
+    }
+  ]
+}

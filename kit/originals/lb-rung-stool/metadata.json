@@ -1,0 +1,54 @@
+{
+  "id": "lb-rung-stool",
+  "name": "High stool with a footrest",
+  "category": "Furniture",
+  "tags": [
+    "tall",
+    "high",
+    "stool",
+    "painter",
+    "turned",
+    "wood",
+    "rung",
+    "footrest",
+    "dowel",
+    "seat",
+    "potter",
+    "studio",
+    "chair",
+    "bar",
+    "wooden",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/rungs.py#stool",
+  "description": "A round seat at 640 mm and splayed legs with a pair of side rails. The broad front rung is at 351 mm. The top of the lower rung is at 221.5 mm.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 18
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One draw with the grain laid along each turning. Shares the worktable’s beech textures.",
+  "defaultState": "close",
+  "states": [
+    {
+      "id": "close",
+      "name": "Close",
+      "description": "A round seat at 640 mm and splayed legs with a pair of side rails. The broad front rung is at 351 mm. The top of the lower rung is at 221.5 mm.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simplified legs and rails with the same points of contact."
+    }
+  ]
+}

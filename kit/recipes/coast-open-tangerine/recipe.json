@@ -1,0 +1,167 @@
+{
+  "id": "coast-open-tangerine",
+  "kind": "recipe",
+  "name": "Partly peeled tangerine",
+  "category": "Food",
+  "tags": [
+    "citrus",
+    "fruit",
+    "orange",
+    "tangerine",
+    "segment",
+    "peeled",
+    "peel",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Seven individual segments sit in a torn rind. Lift one at a time. Two segments are already missing from the front.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 38
+  },
+  "parts": [
+    {
+      "id": "coast-broken-rind"
+    },
+    {
+      "id": "coast-segment",
+      "translation": [
+        0.00025115,
+        0.03051,
+        0.000145
+      ],
+      "scale": [
+        1.0,
+        1.116,
+        1.116
+      ],
+      "rotation": [
+        0.683012702,
+        0.683012702,
+        0.183012702,
+        0.183012702
+      ]
+    },
+    {
+      "id": "coast-segment",
+      "translation": [
+        0.00028559,
+        0.03051,
+        -5.036e-05
+      ],
+      "scale": [
+        1.0,
+        1.116,
+        1.116
+      ],
+      "rotation": [
+        0.704416026,
+        0.704416026,
+        -0.061628417,
+        -0.061628417
+      ]
+    },
+    {
+      "id": "coast-segment",
+      "translation": [
+        0.00018641,
+        0.03051,
+        -0.00022215
+      ],
+      "scale": [
+        1.0,
+        1.116,
+        1.116
+      ],
+      "rotation": [
+        0.640856382,
+        0.640856382,
+        -0.298836239,
+        -0.298836239
+      ]
+    },
+    {
+      "id": "coast-segment",
+      "translation": [
+        0.0,
+        0.03051,
+        -0.00029
+      ],
+      "scale": [
+        1.0,
+        1.116,
+        1.116
+      ],
+      "rotation": [
+        0.5,
+        0.5,
+        -0.5,
+        -0.5
+      ]
+    },
+    {
+      "id": "coast-segment",
+      "translation": [
+        -0.00018641,
+        0.03051,
+        -0.00022215
+      ],
+      "scale": [
+        1.0,
+        1.116,
+        1.116
+      ],
+      "rotation": [
+        -0.298836239,
+        -0.298836239,
+        0.640856382,
+        0.640856382
+      ]
+    },
+    {
+      "id": "coast-segment",
+      "translation": [
+        -0.00028559,
+        0.03051,
+        -5.036e-05
+      ],
+      "scale": [
+        1.0,
+        1.116,
+        1.116
+      ],
+      "rotation": [
+        -0.061628417,
+        -0.061628417,
+        0.704416026,
+        0.704416026
+      ]
+    },
+    {
+      "id": "coast-segment",
+      "translation": [
+        -0.00025115,
+        0.03051,
+        0.000145
+      ],
+      "scale": [
+        1.0,
+        1.116,
+        1.116
+      ],
+      "rotation": [
+        0.183012702,
+        0.183012702,
+        0.683012702,
+        0.683012702
+      ]
+    }
+  ]
+}

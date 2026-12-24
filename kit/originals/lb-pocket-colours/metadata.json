@@ -1,0 +1,73 @@
+{
+  "id": "lb-pocket-colours",
+  "name": "Pocket watercolours",
+  "category": "Tools",
+  "tags": [
+    "art",
+    "paint",
+    "artist",
+    "pocket",
+    "paintbox",
+    "tin",
+    "watercolour",
+    "watercolor",
+    "palette",
+    "travel",
+    "supplies",
+    "hinged",
+    "metal",
+    "holiday",
+    "painting",
+    "enamel",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/travelpaint.py#paintbox",
+  "description": "A blue pocket tin with an enamel sailing boat and a sprung clasp. Packed away, without the hidden paints. Pivot below centre.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 43
+  },
+  "provenance": "Original mesh and finishes made for Model Kit. All surfaces authored procedurally. No external assets.",
+  "summary": "One indexed material for the case, artwork, cakes and enamel. The moving version separates the lid for two draws. Closed and distant states omit all ten cakes.",
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A blue pocket tin with an enamel sailing boat and a sprung clasp. Packed away, without the hidden paints. Pivot below centre.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Ready to paint",
+      "description": "Ten used cakes, two mixing wells and a fresh pool of blue. Lid back by 157 degrees.",
+      "lods": [
+        "table"
+      ]
+    },
+    {
+      "id": "action",
+      "name": "Open and close",
+      "description": "The hinge turns about the centre of the nickel barrel."
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "description": "The open tin with simplified pans, for wider views."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Shut, with a small brass catch and no textures."
+    }
+  ]
+}

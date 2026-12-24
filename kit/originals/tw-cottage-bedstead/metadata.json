@@ -1,0 +1,27 @@
+{
+  "id": "tw-cottage-bedstead",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "name": "Cottage bedstead",
+  "category": "Furniture",
+  "tags": [
+    "cottage",
+    "bedstead",
+    "stylized",
+    "bed",
+    "frame",
+    "wood"
+  ],
+  "description": "Cottage bedstead with a bottom-centre pivot. 170 × 123.9 × 226.6 cm (width, height, depth).",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "createdFor": "Thimblewick",
+  "summary": "Original procedural shape and colours."
+}

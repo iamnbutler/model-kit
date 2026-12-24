@@ -1,0 +1,42 @@
+{
+  "id": "mill-mitre-10",
+  "kind": "model",
+  "category": "Equipment",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "sourcedInputs": [],
+  "createdFor": "Twitter",
+  "scale": "Metres, Y up.",
+  "source": "Twitter",
+  "credit": "Twitter workshop",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
+  "notes": "New matched spherical involute profile, bright lands, dark roots, rivets and bronze seat. Intended for a rigged display with clearance. The shaft end fits into a solid hub.",
+  "name": "Ten-tooth mill mitre",
+  "description": "A tapered brass wheel on a dark iron hub with ten straight bevel teeth. A second copy turns a drive through a right angle without changing its speed.",
+  "preview": {
+    "azimuth": -135,
+    "elevation": 21
+  },
+  "tags": [
+    "mill",
+    "watermill",
+    "mitre",
+    "miter",
+    "bevel",
+    "pinion",
+    "gear",
+    "cone",
+    "brass",
+    "iron",
+    "spindle",
+    "mechanical",
+    "10-tooth"
+  ],
+  "placement": {
+    "Origin": "Pitch cone apex at the intersection of both shafts",
+    "Axis": "Positive Z toward the hub",
+    "Pitch cone": "45 degrees",
+    "Flank radii": "365–680 mm from apex",
+    "Mate": "A second copy on a perpendicular axis with a common apex"
+  }
+}
