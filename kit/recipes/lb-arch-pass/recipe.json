@@ -1,0 +1,370 @@
+{
+  "id": "lb-arch-pass",
+  "name": "Red arch pass",
+  "category": "Nature",
+  "section": "Paths & trails",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/waterside.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A walk between the red sandstone pillars. The path runs along Z through the centre of three cells.",
+  "tags": [
+    "landscape",
+    "environment",
+    "arch",
+    "sandstone",
+    "trail",
+    "path",
+    "gateway",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 21,
+    "elevation": 19
+  },
+  "summary": "A walk between the red sandstone pillars. The path runs along Z through the centre of three cells.",
+  "parts": [
+    {
+      "id": "lb-trail-straight",
+      "state": "earth"
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        -4.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-red-rock-arch",
+      "state": "dry",
+      "translation": [
+        0.104,
+        0.0,
+        -0.059
+      ]
+    },
+    {
+      "id": "lb-desert-hoodoo",
+      "state": "dry",
+      "translation": [
+        -4.073,
+        0.0,
+        -0.467
+      ],
+      "rotation": [
+        0.0,
+        0.27563736,
+        0.0,
+        0.9612617
+      ],
+      "scale": [
+        1.095,
+        1.095,
+        1.095
+      ]
+    },
+    {
+      "id": "lb-clifftop-pine",
+      "state": "green",
+      "translation": [
+        3.866,
+        0.0,
+        -0.739
+      ],
+      "rotation": [
+        0.0,
+        0.18223553,
+        0.0,
+        0.98325491
+      ],
+      "scale": [
+        0.606,
+        0.606,
+        0.606
+      ]
+    },
+    {
+      "id": "lb-creeping-juniper",
+      "state": "green",
+      "translation": [
+        3.146,
+        0.0,
+        0.865
+      ],
+      "rotation": [
+        0.0,
+        -0.39874907,
+        0.0,
+        0.91706007
+      ],
+      "scale": [
+        0.802,
+        0.802,
+        0.802
+      ]
+    },
+    {
+      "id": "lb-limestone-seat",
+      "state": "dry",
+      "translation": [
+        4.793,
+        0.0,
+        0.389
+      ],
+      "rotation": [
+        0.0,
+        -0.19936793,
+        0.0,
+        0.9799247
+      ],
+      "scale": [
+        0.942,
+        0.942,
+        0.942
+      ]
+    },
+    {
+      "id": "lb-slate-scree",
+      "translation": [
+        -2.952,
+        0.0,
+        0.779
+      ],
+      "rotation": [
+        0.0,
+        0.35020738,
+        0.0,
+        0.93667219
+      ],
+      "scale": [
+        1.117,
+        1.117,
+        1.117
+      ]
+    },
+    {
+      "id": "lb-blue-oat-grass",
+      "translation": [
+        0.884,
+        0.0,
+        1.206
+      ],
+      "rotation": [
+        0.0,
+        0.68835458,
+        0.0,
+        0.72537437
+      ],
+      "scale": [
+        0.783,
+        0.783,
+        0.783
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "dry",
+      "translation": [
+        -1.709,
+        0.0,
+        1.522
+      ],
+      "rotation": [
+        0.0,
+        0.06104854,
+        0.0,
+        0.9981348
+      ],
+      "scale": [
+        0.843,
+        0.843,
+        0.843
+      ]
+    },
+    {
+      "id": "lb-wild-barley",
+      "translation": [
+        -4.309,
+        0.0,
+        0.719
+      ],
+      "rotation": [
+        0.0,
+        0.71325045,
+        0.0,
+        0.70090926
+      ],
+      "scale": [
+        1.291,
+        1.291,
+        1.291
+      ]
+    }
+  ],
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Sun-bleached grasses below a windswept pine."
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "Snow rests on the lintel above a track of footprints.",
+      "parts": [
+        {
+          "id": "lb-trail-straight",
+          "state": "snowy"
+        },
+        {
+          "id": "lb-meadow-ground",
+          "state": "snowy",
+          "translation": [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-meadow-ground",
+          "state": "snowy",
+          "translation": [
+            4.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-red-rock-arch",
+          "state": "snowy",
+          "translation": [
+            0.104,
+            0.0,
+            -0.059
+          ]
+        },
+        {
+          "id": "lb-desert-hoodoo",
+          "state": "snowy",
+          "translation": [
+            -4.073,
+            0.0,
+            -0.467
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ],
+          "scale": [
+            1.095,
+            1.095,
+            1.095
+          ]
+        },
+        {
+          "id": "lb-clifftop-pine",
+          "state": "snowy",
+          "translation": [
+            3.866,
+            0.0,
+            -0.739
+          ],
+          "rotation": [
+            0.0,
+            0.18223553,
+            0.0,
+            0.98325491
+          ],
+          "scale": [
+            0.606,
+            0.606,
+            0.606
+          ]
+        },
+        {
+          "id": "lb-creeping-juniper",
+          "state": "snowy",
+          "translation": [
+            3.146,
+            0.0,
+            0.865
+          ],
+          "rotation": [
+            0.0,
+            -0.39874907,
+            0.0,
+            0.91706007
+          ],
+          "scale": [
+            0.802,
+            0.802,
+            0.802
+          ]
+        },
+        {
+          "id": "lb-limestone-seat",
+          "state": "snowy",
+          "translation": [
+            4.793,
+            0.0,
+            0.389
+          ],
+          "rotation": [
+            0.0,
+            -0.19936793,
+            0.0,
+            0.9799247
+          ],
+          "scale": [
+            0.942,
+            0.942,
+            0.942
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "lb-wild-blueberry",
+  "name": "Wild blueberry",
+  "category": "Nature",
+  "section": "Shrubs & ferns",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/understory.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A loose stand of upright canes with dusty blue berries. Autumn turns the oval leaves crimson.",
+  "tags": [
+    "shrub",
+    "shrubs",
+    "bush",
+    "undergrowth",
+    "understory",
+    "hedge",
+    "foliage",
+    "environment",
+    "berry",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 21
+  },
+  "defaultState": "fruiting",
+  "states": [
+    {
+      "id": "fruiting",
+      "name": "Berries",
+      "description": "A loose stand of upright canes with dusty blue berries. Autumn turns the oval leaves crimson."
+    },
+    {
+      "id": "flowering",
+      "name": "Flowering",
+      "description": "Fresh flowers open at the growing tips."
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "A full cover of leaves before flowering.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Warm leaves on the same branching frame."
+    },
+    {
+      "id": "bare",
+      "name": "Bare",
+      "description": "The woody stems after leaf fall."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Fresh snow settles along the branches."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter green silhouette for a distant hedgerow."
+    }
+  ]
+}

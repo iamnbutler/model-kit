@@ -1,0 +1,45 @@
+{
+  "id": "lb-river-shingle",
+  "name": "River shingle",
+  "category": "Nature",
+  "section": "Rocks",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fieldstone.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A fan of river pebbles in slate, chalk and warm jasper. Set the base at ground level.",
+  "tags": [
+    "rock",
+    "rocks",
+    "stone",
+    "formation",
+    "environment",
+    "river",
+    "cobbles",
+    "pebbles",
+    "gravel",
+    "beach",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 39
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "A fan of river pebbles in slate, chalk and warm jasper. Set the base at ground level."
+    },
+    {
+      "id": "wet",
+      "name": "Wet",
+      "description": "Darker, smoother surfaces fresh from the water."
+    }
+  ]
+}

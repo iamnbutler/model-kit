@@ -1,0 +1,738 @@
+{
+  "id": "lb-brook-walk",
+  "name": "Walk to the spring",
+  "category": "Nature",
+  "section": "Paths & trails",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/waterside.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "Four connected tiles. Follow the path across the stream, round a right-angle bend and up to the seat.",
+  "tags": [
+    "landscape",
+    "environment",
+    "paths",
+    "hiking",
+    "ford",
+    "crossing",
+    "brook",
+    "rowan",
+    "trail",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 34
+  },
+  "summary": "Four connected tiles. Follow the path across the stream, round a right-angle bend and up to the seat.",
+  "parts": [
+    {
+      "id": "lb-brook-crossing",
+      "state": "bridge",
+      "translation": [
+        -2.0,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "id": "lb-brook-spring",
+      "state": "flow",
+      "translation": [
+        -2.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "lb-trail-turn",
+      "state": "earth",
+      "translation": [
+        2.0,
+        0.0,
+        2.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-trail-end",
+      "state": "earth",
+      "translation": [
+        2.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "lb-mountain-rowan",
+      "state": "distant",
+      "translation": [
+        0.39,
+        0.0,
+        -2.96
+      ],
+      "rotation": [
+        0.0,
+        -0.35836795,
+        0.0,
+        0.93358043
+      ],
+      "scale": [
+        0.828,
+        0.828,
+        0.828
+      ]
+    },
+    {
+      "id": "lb-gneiss-cleft",
+      "state": "dry",
+      "translation": [
+        -3.035,
+        0.0,
+        -3.411
+      ],
+      "rotation": [
+        0.0,
+        -0.14780941,
+        0.0,
+        0.98901586
+      ],
+      "scale": [
+        0.584,
+        0.584,
+        0.584
+      ]
+    },
+    {
+      "id": "lb-fallen-birch",
+      "state": "dry",
+      "translation": [
+        3.267,
+        0.0,
+        -0.429
+      ],
+      "rotation": [
+        0.0,
+        0.68835458,
+        0.0,
+        0.72537437
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ]
+    },
+    {
+      "id": "lb-limestone-seat",
+      "state": "dry",
+      "translation": [
+        2.236,
+        0.0,
+        -3.351
+      ],
+      "rotation": [
+        0.0,
+        0.04361939,
+        0.0,
+        0.99904822
+      ],
+      "scale": [
+        0.699,
+        0.699,
+        0.699
+      ]
+    },
+    {
+      "id": "lb-glacial-erratic",
+      "state": "mossy",
+      "translation": [
+        0.014,
+        0.0,
+        0.038
+      ],
+      "rotation": [
+        0.0,
+        0.80901699,
+        0.0,
+        0.58778525
+      ],
+      "scale": [
+        0.576,
+        0.576,
+        0.576
+      ]
+    },
+    {
+      "id": "lb-creeping-juniper",
+      "state": "distant",
+      "translation": [
+        3.274,
+        0.0,
+        1.763
+      ],
+      "rotation": [
+        0.0,
+        -0.58070296,
+        0.0,
+        0.81411552
+      ],
+      "scale": [
+        0.643,
+        0.643,
+        0.643
+      ]
+    },
+    {
+      "id": "lb-cotton-grass",
+      "translation": [
+        -3.317,
+        0.0,
+        0.661
+      ],
+      "rotation": [
+        0.0,
+        0.60181502,
+        0.0,
+        0.79863551
+      ],
+      "scale": [
+        1.093,
+        1.093,
+        1.093
+      ]
+    },
+    {
+      "id": "lb-river-sedge",
+      "state": "green",
+      "translation": [
+        -0.764,
+        0.0,
+        3.216
+      ],
+      "rotation": [
+        0.0,
+        0.14780941,
+        0.0,
+        0.98901586
+      ],
+      "scale": [
+        0.67,
+        0.67,
+        0.67
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        0.803,
+        0.0,
+        2.973
+      ],
+      "rotation": [
+        0.0,
+        0.14780941,
+        0.0,
+        0.98901586
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "lb-field-poppy",
+      "translation": [
+        1.074,
+        0.0,
+        -1.176
+      ],
+      "rotation": [
+        0.0,
+        0.190809,
+        0.0,
+        0.98162718
+      ],
+      "scale": [
+        1.13,
+        1.13,
+        1.13
+      ]
+    },
+    {
+      "id": "lb-field-poppy",
+      "state": "apricot",
+      "translation": [
+        0.829,
+        0.0,
+        -1.017
+      ],
+      "rotation": [
+        0.0,
+        -0.54463904,
+        0.0,
+        0.83867057
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    }
+  ],
+  "defaultState": "bridge",
+  "states": [
+    {
+      "id": "bridge",
+      "name": "Footbridge",
+      "description": "A dirt trail and a wooden bridge below a fruiting rowan."
+    },
+    {
+      "id": "paved",
+      "name": "Stone path",
+      "description": "Flagstones lead to a crossing of five stepping stones.",
+      "parts": [
+        {
+          "id": "lb-brook-crossing",
+          "state": "ford",
+          "translation": [
+            -2.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "lb-brook-spring",
+          "state": "flow",
+          "translation": [
+            -2.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-trail-turn",
+          "state": "stone",
+          "translation": [
+            2.0,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-trail-end",
+          "state": "stone",
+          "translation": [
+            2.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-mountain-rowan",
+          "state": "distant",
+          "translation": [
+            0.39,
+            0.0,
+            -2.96
+          ],
+          "rotation": [
+            0.0,
+            -0.35836795,
+            0.0,
+            0.93358043
+          ],
+          "scale": [
+            0.828,
+            0.828,
+            0.828
+          ]
+        },
+        {
+          "id": "lb-gneiss-cleft",
+          "state": "dry",
+          "translation": [
+            -3.035,
+            0.0,
+            -3.411
+          ],
+          "rotation": [
+            0.0,
+            -0.14780941,
+            0.0,
+            0.98901586
+          ],
+          "scale": [
+            0.584,
+            0.584,
+            0.584
+          ]
+        },
+        {
+          "id": "lb-fallen-birch",
+          "state": "dry",
+          "translation": [
+            3.267,
+            0.0,
+            -0.429
+          ],
+          "rotation": [
+            0.0,
+            0.68835458,
+            0.0,
+            0.72537437
+          ],
+          "scale": [
+            0.74,
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "id": "lb-limestone-seat",
+          "state": "dry",
+          "translation": [
+            2.236,
+            0.0,
+            -3.351
+          ],
+          "rotation": [
+            0.0,
+            0.04361939,
+            0.0,
+            0.99904822
+          ],
+          "scale": [
+            0.699,
+            0.699,
+            0.699
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "mossy",
+          "translation": [
+            0.014,
+            0.0,
+            0.038
+          ],
+          "rotation": [
+            0.0,
+            0.80901699,
+            0.0,
+            0.58778525
+          ],
+          "scale": [
+            0.576,
+            0.576,
+            0.576
+          ]
+        },
+        {
+          "id": "lb-creeping-juniper",
+          "state": "distant",
+          "translation": [
+            3.274,
+            0.0,
+            1.763
+          ],
+          "rotation": [
+            0.0,
+            -0.58070296,
+            0.0,
+            0.81411552
+          ],
+          "scale": [
+            0.643,
+            0.643,
+            0.643
+          ]
+        },
+        {
+          "id": "lb-cotton-grass",
+          "translation": [
+            -3.317,
+            0.0,
+            0.661
+          ],
+          "rotation": [
+            0.0,
+            0.60181502,
+            0.0,
+            0.79863551
+          ],
+          "scale": [
+            1.093,
+            1.093,
+            1.093
+          ]
+        },
+        {
+          "id": "lb-river-sedge",
+          "state": "green",
+          "translation": [
+            -0.764,
+            0.0,
+            3.216
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ],
+          "scale": [
+            0.67,
+            0.67,
+            0.67
+          ]
+        },
+        {
+          "id": "lb-verge-grass",
+          "state": "distant",
+          "translation": [
+            0.803,
+            0.0,
+            2.973
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "lb-field-poppy",
+          "translation": [
+            1.074,
+            0.0,
+            -1.176
+          ],
+          "rotation": [
+            0.0,
+            0.190809,
+            0.0,
+            0.98162718
+          ],
+          "scale": [
+            1.13,
+            1.13,
+            1.13
+          ]
+        },
+        {
+          "id": "lb-field-poppy",
+          "state": "apricot",
+          "translation": [
+            0.829,
+            0.0,
+            -1.017
+          ],
+          "rotation": [
+            0.0,
+            -0.54463904,
+            0.0,
+            0.83867057
+          ],
+          "scale": [
+            0.79,
+            0.79,
+            0.79
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "The rowan and footbridge under snow. The stream has frozen over.",
+      "parts": [
+        {
+          "id": "lb-brook-crossing",
+          "state": "ice",
+          "translation": [
+            -2.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "lb-brook-spring",
+          "state": "ice",
+          "translation": [
+            -2.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-trail-turn",
+          "state": "snowy",
+          "translation": [
+            2.0,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-trail-end",
+          "state": "snowy",
+          "translation": [
+            2.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-mountain-rowan",
+          "state": "snowy",
+          "translation": [
+            0.39,
+            0.0,
+            -2.96
+          ],
+          "rotation": [
+            0.0,
+            -0.35836795,
+            0.0,
+            0.93358043
+          ],
+          "scale": [
+            0.828,
+            0.828,
+            0.828
+          ]
+        },
+        {
+          "id": "lb-gneiss-cleft",
+          "state": "snowy",
+          "translation": [
+            -3.035,
+            0.0,
+            -3.411
+          ],
+          "rotation": [
+            0.0,
+            -0.14780941,
+            0.0,
+            0.98901586
+          ],
+          "scale": [
+            0.584,
+            0.584,
+            0.584
+          ]
+        },
+        {
+          "id": "lb-fallen-birch",
+          "state": "snowy",
+          "translation": [
+            3.267,
+            0.0,
+            -0.429
+          ],
+          "rotation": [
+            0.0,
+            0.68835458,
+            0.0,
+            0.72537437
+          ],
+          "scale": [
+            0.74,
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "id": "lb-limestone-seat",
+          "state": "snowy",
+          "translation": [
+            2.236,
+            0.0,
+            -3.351
+          ],
+          "rotation": [
+            0.0,
+            0.04361939,
+            0.0,
+            0.99904822
+          ],
+          "scale": [
+            0.699,
+            0.699,
+            0.699
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "snowy",
+          "translation": [
+            0.014,
+            0.0,
+            0.038
+          ],
+          "rotation": [
+            0.0,
+            0.80901699,
+            0.0,
+            0.58778525
+          ],
+          "scale": [
+            0.576,
+            0.576,
+            0.576
+          ]
+        },
+        {
+          "id": "lb-creeping-juniper",
+          "state": "snowy",
+          "translation": [
+            3.274,
+            0.0,
+            1.763
+          ],
+          "rotation": [
+            0.0,
+            -0.58070296,
+            0.0,
+            0.81411552
+          ],
+          "scale": [
+            0.643,
+            0.643,
+            0.643
+          ]
+        }
+      ]
+    }
+  ]
+}

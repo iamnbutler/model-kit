@@ -1,0 +1,54 @@
+{
+  "id": "lb-meadow-ground",
+  "name": "Meadow ground",
+  "category": "Nature",
+  "section": "Grasses",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/trails.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A four-metre square of grass. Place at the centre of an empty cell beside a path or stream.",
+  "tags": [
+    "grass",
+    "meadow",
+    "field",
+    "base",
+    "terrain",
+    "tile",
+    "modular",
+    "earth",
+    "environment",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 27,
+    "elevation": 38
+  },
+  "defaultState": "green",
+  "states": [
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "A four-metre square of grass. Place at the centre of an empty cell beside a path or stream."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Small, folded leaves scattered through dry grass."
+    },
+    {
+      "id": "burnt",
+      "name": "After fire",
+      "description": "Small charred branches lie on a bed of ash."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "A thin cover of snow with traces of grass."
+    }
+  ]
+}

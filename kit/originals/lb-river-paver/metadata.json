@@ -1,0 +1,45 @@
+{
+  "id": "lb-river-paver",
+  "name": "Skipping stone",
+  "category": "Nature",
+  "section": "Rocks",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fieldstone.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A low blue-grey cobble with a flat crown for a shallow river crossing. Set the base at ground level.",
+  "tags": [
+    "rock",
+    "rocks",
+    "stone",
+    "formation",
+    "environment",
+    "river",
+    "cobble",
+    "stepping",
+    "flat",
+    "boulder",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 39
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "A low blue-grey cobble with a flat crown for a shallow river crossing. Set the base at ground level."
+    },
+    {
+      "id": "wet",
+      "name": "Wet",
+      "description": "Darker, smoother surfaces fresh from the water."
+    }
+  ]
+}

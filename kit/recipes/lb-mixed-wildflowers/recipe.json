@@ -1,0 +1,248 @@
+{
+  "id": "lb-mixed-wildflowers",
+  "name": "Mixed wildflowers",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/plantings.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "Three separate heads on the same leafed stems. Each flower can be swapped at its calyx.",
+  "tags": [
+    "landscape",
+    "environment",
+    "flowers",
+    "stem",
+    "petals",
+    "head",
+    "daisy",
+    "cosmos",
+    "chicory",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 17,
+    "elevation": 24
+  },
+  "summary": "Three separate heads on the same leafed stems. Each flower can be swapped at its calyx.",
+  "parts": [
+    {
+      "id": "lb-meadow-spray",
+      "state": "bare"
+    },
+    {
+      "id": "lb-wildflower-head",
+      "state": "daisy",
+      "translation": [
+        -0.108,
+        0.324,
+        0.023
+      ],
+      "scale": [
+        0.8363636,
+        0.8363636,
+        0.8363636
+      ],
+      "rotation": [
+        0.32426565,
+        -0.0,
+        0.24581428,
+        0.91346983
+      ]
+    },
+    {
+      "id": "lb-wildflower-head",
+      "state": "cosmos",
+      "translation": [
+        0.036,
+        0.438,
+        -0.042
+      ],
+      "scale": [
+        1.0181818,
+        1.0181818,
+        1.0181818
+      ],
+      "rotation": [
+        0.31448744,
+        0.0,
+        -0.15448506,
+        0.93660665
+      ]
+    },
+    {
+      "id": "lb-wildflower-head",
+      "state": "chicory",
+      "translation": [
+        0.122,
+        0.245,
+        0.076
+      ],
+      "scale": [
+        0.7272727,
+        0.7272727,
+        0.7272727
+      ],
+      "rotation": [
+        0.20146557,
+        0.0,
+        -0.30750008,
+        0.92997598
+      ]
+    }
+  ],
+  "defaultState": "meadow",
+  "states": [
+    {
+      "id": "meadow",
+      "name": "Meadow",
+      "description": "A daisy, a pink cosmos and blue chicory."
+    },
+    {
+      "id": "warm",
+      "name": "Warm colours",
+      "description": "Two golden flowers with a rose-coloured centre.",
+      "parts": [
+        {
+          "id": "lb-meadow-spray",
+          "state": "bare"
+        },
+        {
+          "id": "lb-wildflower-head",
+          "state": "susan",
+          "translation": [
+            -0.108,
+            0.324,
+            0.023
+          ],
+          "scale": [
+            0.8363636,
+            0.8363636,
+            0.8363636
+          ],
+          "rotation": [
+            0.32426565,
+            -0.0,
+            0.24581428,
+            0.91346983
+          ]
+        },
+        {
+          "id": "lb-wildflower-head",
+          "state": "cosmos",
+          "translation": [
+            0.036,
+            0.438,
+            -0.042
+          ],
+          "scale": [
+            1.0181818,
+            1.0181818,
+            1.0181818
+          ],
+          "rotation": [
+            0.31448744,
+            0.0,
+            -0.15448506,
+            0.93660665
+          ]
+        },
+        {
+          "id": "lb-wildflower-head",
+          "state": "susan",
+          "translation": [
+            0.122,
+            0.245,
+            0.076
+          ],
+          "scale": [
+            0.7272727,
+            0.7272727,
+            0.7272727
+          ],
+          "rotation": [
+            0.20146557,
+            0.0,
+            -0.30750008,
+            0.92997598
+          ]
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "name": "Late summer",
+      "description": "A seed head between two open flowers.",
+      "parts": [
+        {
+          "id": "lb-meadow-spray",
+          "state": "bare"
+        },
+        {
+          "id": "lb-wildflower-head",
+          "state": "chicory",
+          "translation": [
+            -0.108,
+            0.324,
+            0.023
+          ],
+          "scale": [
+            0.8363636,
+            0.8363636,
+            0.8363636
+          ],
+          "rotation": [
+            0.32426565,
+            -0.0,
+            0.24581428,
+            0.91346983
+          ]
+        },
+        {
+          "id": "lb-wildflower-head",
+          "state": "spent",
+          "translation": [
+            0.036,
+            0.438,
+            -0.042
+          ],
+          "scale": [
+            1.0181818,
+            1.0181818,
+            1.0181818
+          ],
+          "rotation": [
+            0.31448744,
+            0.0,
+            -0.15448506,
+            0.93660665
+          ]
+        },
+        {
+          "id": "lb-wildflower-head",
+          "state": "susan",
+          "translation": [
+            0.122,
+            0.245,
+            0.076
+          ],
+          "scale": [
+            0.7272727,
+            0.7272727,
+            0.7272727
+          ],
+          "rotation": [
+            0.20146557,
+            0.0,
+            -0.30750008,
+            0.92997598
+          ]
+        }
+      ]
+    }
+  ]
+}

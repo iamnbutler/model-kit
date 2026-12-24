@@ -5,6 +5,7 @@
   "scale": "Metres, Y up.",
   "name": "Weathered seat stone",
   "category": "Nature",
+  "section": "Rocks",
   "tags": [
     "weathered",
     "seat",

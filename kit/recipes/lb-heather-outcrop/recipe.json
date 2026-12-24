@@ -1,0 +1,304 @@
+{
+  "id": "lb-heather-outcrop",
+  "name": "Heather outcrop",
+  "category": "Nature",
+  "section": "Rocks",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/waterside.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A sheltered pocket of heather between a gneiss outcrop and a granite boulder.",
+  "tags": [
+    "landscape",
+    "environment",
+    "rock",
+    "moss",
+    "heather",
+    "alpine",
+    "juniper",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 22
+  },
+  "summary": "A sheltered pocket of heather between a gneiss outcrop and a granite boulder.",
+  "parts": [
+    {
+      "id": "lb-gneiss-cleft",
+      "state": "mossy",
+      "translation": [
+        -0.42,
+        0.0,
+        -0.341
+      ],
+      "rotation": [
+        0.0,
+        0.09584575,
+        0.0,
+        0.9953962
+      ],
+      "scale": [
+        0.897,
+        0.897,
+        0.897
+      ]
+    },
+    {
+      "id": "lb-glacial-erratic",
+      "state": "mossy",
+      "translation": [
+        0.962,
+        0.0,
+        0.073
+      ],
+      "rotation": [
+        0.0,
+        0.86162916,
+        0.0,
+        0.50753836
+      ],
+      "scale": [
+        0.662,
+        0.662,
+        0.662
+      ]
+    },
+    {
+      "id": "lb-creeping-juniper",
+      "state": "distant",
+      "translation": [
+        0.361,
+        0.0,
+        -1.045
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ],
+      "scale": [
+        0.812,
+        0.812,
+        0.812
+      ]
+    },
+    {
+      "id": "lb-moor-heather",
+      "state": "flowering",
+      "translation": [
+        -0.056,
+        0.0,
+        0.783
+      ],
+      "rotation": [
+        0.0,
+        0.65605903,
+        0.0,
+        0.75470958
+      ],
+      "scale": [
+        1.231,
+        1.231,
+        1.231
+      ]
+    },
+    {
+      "id": "lb-cushion-moss",
+      "state": "spores",
+      "translation": [
+        -0.741,
+        0.0,
+        0.891
+      ],
+      "rotation": [
+        0.0,
+        0.43837115,
+        0.0,
+        0.89879405
+      ],
+      "scale": [
+        1.029,
+        1.029,
+        1.029
+      ]
+    },
+    {
+      "id": "lb-maidenhair",
+      "translation": [
+        0.618,
+        0.0,
+        0.768
+      ],
+      "rotation": [
+        0.0,
+        0.33380686,
+        0.0,
+        0.94264149
+      ],
+      "scale": [
+        1.422,
+        1.422,
+        1.422
+      ]
+    },
+    {
+      "id": "lb-fine-fescue",
+      "translation": [
+        -1.332,
+        0.0,
+        0.267
+      ],
+      "rotation": [
+        0.0,
+        -0.0784591,
+        0.0,
+        0.99691733
+      ],
+      "scale": [
+        1.193,
+        1.193,
+        1.193
+      ]
+    },
+    {
+      "id": "lb-forget-me-not",
+      "translation": [
+        -0.923,
+        0.0,
+        0.716
+      ],
+      "rotation": [
+        0.0,
+        0.4305111,
+        0.0,
+        0.90258528
+      ],
+      "scale": [
+        1.392,
+        1.392,
+        1.392
+      ]
+    }
+  ],
+  "defaultState": "bloom",
+  "states": [
+    {
+      "id": "bloom",
+      "name": "In bloom",
+      "description": "Bell heather and fern fronds beside a mossy cleft."
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "Snow covers the rocks and evergreen shrubs.",
+      "parts": [
+        {
+          "id": "lb-gneiss-cleft",
+          "state": "snowy",
+          "translation": [
+            -0.42,
+            0.0,
+            -0.341
+          ],
+          "rotation": [
+            0.0,
+            0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            0.897,
+            0.897,
+            0.897
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "snowy",
+          "translation": [
+            0.962,
+            0.0,
+            0.073
+          ],
+          "rotation": [
+            0.0,
+            0.86162916,
+            0.0,
+            0.50753836
+          ],
+          "scale": [
+            0.662,
+            0.662,
+            0.662
+          ]
+        },
+        {
+          "id": "lb-creeping-juniper",
+          "state": "snowy",
+          "translation": [
+            0.361,
+            0.0,
+            -1.045
+          ],
+          "rotation": [
+            0.0,
+            0.1391731,
+            0.0,
+            0.99026807
+          ],
+          "scale": [
+            0.812,
+            0.812,
+            0.812
+          ]
+        },
+        {
+          "id": "lb-moor-heather",
+          "state": "snowy",
+          "translation": [
+            -0.056,
+            0.0,
+            0.783
+          ],
+          "rotation": [
+            0.0,
+            0.65605903,
+            0.0,
+            0.75470958
+          ],
+          "scale": [
+            1.231,
+            1.231,
+            1.231
+          ]
+        },
+        {
+          "id": "lb-cushion-moss",
+          "state": "snowy",
+          "translation": [
+            -0.741,
+            0.0,
+            0.891
+          ],
+          "rotation": [
+            0.0,
+            0.43837115,
+            0.0,
+            0.89879405
+          ],
+          "scale": [
+            1.029,
+            1.029,
+            1.029
+          ]
+        }
+      ]
+    }
+  ]
+}

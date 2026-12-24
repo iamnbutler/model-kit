@@ -27,11 +27,13 @@ def arguments():
         ("search", "search by words, prefixes or ID"),
         ("list", "list matching entries"),
         ("categories", "count matches per category"),
+        ("sections", "count matches per named section"),
     ]:
         q = commands.add_parser(name, help=help_text)
         q.add_argument("words", nargs="*")
         q.add_argument("--scope", choices=("models", *catalog.SCOPES, "all"), default="models")
         q.add_argument("-c", "--category")
+        q.add_argument("--section", help="match a section within a category, e.g. Trees")
         q.add_argument("-t", "--tag", action="append", default=[], help="repeat to match all tags")
         q.add_argument("--animated", action="store_true", help="select an animated version")
         q.add_argument("--stateful", action="store_true")
@@ -127,12 +129,13 @@ def main():
         row = catalog.lookup(rows, args.id, args.state)
         return output(info(row)) if args.action == "show" else save(rows, row, args)
 
-    matches = find(rows, " ".join(args.words), scope=args.scope, category=args.category, tags=args.tag,
+    matches = find(rows, " ".join(args.words), scope=args.scope, category=args.category, section=args.section, tags=args.tag,
                    animated=args.animated, state=args.state, stateful=args.stateful, cost=args.cost,
                    max_bytes=args.max_bytes, max_triangles=args.max_triangles,
                    limit=args.limit, offset=args.offset)
-    if args.action == "categories":
-        counts = dict(sorted(Counter(row["category"] for row in matches).items()))
+    if args.action in ("categories", "sections"):
+        field = "category" if args.action == "categories" else "section"
+        counts = dict(sorted(Counter(row[field] for row in matches if field in row).items()))
         if args.json:
             return output(counts)
         for name, count in counts.items():

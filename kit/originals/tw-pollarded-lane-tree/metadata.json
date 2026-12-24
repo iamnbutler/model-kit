@@ -5,6 +5,7 @@
   "scale": "Metres, Y up.",
   "name": "Pollarded lane tree",
   "category": "Nature",
+  "section": "Trees",
   "tags": [
     "pollarded",
     "lane",

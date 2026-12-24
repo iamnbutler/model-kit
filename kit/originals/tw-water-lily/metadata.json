@@ -5,6 +5,7 @@
   "scale": "Metres, Y up.",
   "name": "Water lily",
   "category": "Nature",
+  "section": "Flowers",
   "tags": [
     "water",
     "lily",

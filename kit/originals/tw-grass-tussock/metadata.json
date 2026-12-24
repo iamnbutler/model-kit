@@ -5,6 +5,7 @@
   "scale": "Metres, Y up.",
   "name": "Grass tussock",
   "category": "Nature",
+  "section": "Grasses",
   "tags": [
     "grass",
     "tussock",

@@ -1,0 +1,44 @@
+{
+  "id": "lb-limestone-seat",
+  "name": "Limestone table rock",
+  "category": "Nature",
+  "section": "Rocks",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fieldstone.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A flat cap with a recessed foot for a ledge or a seat. Set the base at ground level.",
+  "tags": [
+    "rock",
+    "rocks",
+    "stone",
+    "formation",
+    "environment",
+    "limestone",
+    "shelf",
+    "slab",
+    "flat",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "A flat cap with a recessed foot for a ledge or a seat. Set the base at ground level."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Wind-packed snow rests on the exposed ledges."
+    }
+  ]
+}

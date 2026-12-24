@@ -37,6 +37,18 @@ FEATURED = """
     writing-nook tiled-range
 """.split()
 RANK = {key: i for i, key in enumerate(FEATURED)}
+# In a category, introduce the different sections before the usual shelf picks.
+# Keep the library home page and the order of unrelated categories intact.
+CATEGORY_PICKS = """
+    lb-crabapple lb-brook-falls lb-meadow-spray lb-glacial-erratic
+    lb-trail-fork lb-cotton-grass lb-nurse-log lb-lady-fern lb-fly-agarics
+    lb-orchard-year lb-sulphur lb-brook-crossing lb-golden-larch lb-moor-heather
+    lb-red-rock-arch lb-foxglove lb-field-edge lb-brook-walk lb-waterfall-pool
+    lb-mixed-wildflowers lb-blue-spruce lb-wood-bluebell lb-cushion-moss lb-trail-bend
+    lb-organ-pipes lb-oak-stump lb-duck-pond lb-sugar-maple lb-dandelion lb-river-sedge
+    lb-pasture-oak lb-gneiss-cleft lb-meadow-pond lb-heather-outcrop
+""".split()
+CATEGORY_RANK = {key: i - len(CATEGORY_PICKS) for i, key in enumerate(CATEGORY_PICKS)}
 SYNONYMS = (
     "couch sofa".split(),
     "cup mug".split(),
@@ -84,7 +96,7 @@ def score(row, phrase, words):
         return -2
     if row["name"].casefold() == phrase:
         return -1
-    fields = [row["name"], row["id"], " ".join(row["tags"]), row["category"],
+    fields = [row["name"], row["id"], " ".join(row["tags"]), row["category"] + " " + row.get("section", ""),
               " ".join(aliases(row)), row["description"],
               *[s["name"] + " " + s["description"] for s in row.get("states", [])],
               row.get("source", ""), row.get("credit", "")]
@@ -100,7 +112,7 @@ def score(row, phrase, words):
     return total
 
 
-def find(rows, query="", *, scope="models", category=None, tags=(), state=None, stateful=False,
+def find(rows, query="", *, scope="models", category=None, section=None, tags=(), state=None, stateful=False,
          animated=False, max_triangles=None, max_bytes=None, cost=None, limit=24, offset=0):
     require(scope in ("models", "all", *SCOPES), "unknown scope")
     require(limit >= 0 and offset >= 0, "negative limit or offset")
@@ -147,6 +159,8 @@ def find(rows, query="", *, scope="models", category=None, tags=(), state=None, 
             continue
         if category and row["category"].casefold() != category.casefold():
             continue
+        if section and row.get("section", "").casefold() != section.casefold():
+            continue
         if origin and (origin == "sourced") != (row["origin"] != "original"):
             continue
         if not kinds.issubset(row.get("sourcedInputs", [])) or not tags.issubset(row["tags"]):
@@ -165,5 +179,8 @@ def find(rows, query="", *, scope="models", category=None, tags=(), state=None, 
                 continue
         rank = score(row, phrase, words)
         if rank is not None:
-            matches.append((rank, RANK.get(row["id"], 1000), row["name"].casefold(), row["id"], view))
+            featured = RANK.get(row["id"], 1000)
+            if (category or section) and not query:
+                featured = CATEGORY_RANK.get(row["id"], featured)
+            matches.append((rank, featured, row["name"].casefold(), row["id"], view))
     return [item[-1] for item in sorted(matches)[offset:offset + limit if limit else None]]

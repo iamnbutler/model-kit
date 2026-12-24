@@ -38,6 +38,26 @@ The CLI also works without a running server. Use `--help` on any command.
 
 `show ID` prints details and measurements. `get ID` and `search --paths` print paths. Alternate recipe paths point to the selected placements in `.cache/recipes/`. Edit the source in `kit/recipes/`. Use `-o` with a new filename to save a GLB or a single selection’s JSON. Animated searches pick a state with a clip that also meets any size limits.
 
+## Nature
+
+Choose **Nature** in the gallery, then narrow the results to **Trees**, **Paths & trails**, **Waterways** or another section. Switch to **Recipes** to see arrangements in the same section when available. Copy the address to share a filtered view or a particular state.
+
+<p>
+  <a href="kit/recipes/lb-orchard-year/"><img src="kit/recipes/lb-orchard-year/preview.webp" width="32%" alt="Flowering crabapple in spring"></a>
+  <a href="kit/recipes/lb-brook-walk/"><img src="kit/recipes/lb-brook-walk/preview.webp" width="32%" alt="A footpath meeting a brook at a wooden bridge"></a>
+  <a href="kit/recipes/lb-waterfall-pool/"><img src="kit/recipes/lb-waterfall-pool/states/winter.webp" width="32%" alt="Frozen waterfall and pool with snow-covered trees"></a>
+</p>
+
+```sh
+./bin/models sections --category Nature
+./bin/models search --category Nature --section Trees --state snowy
+./bin/models search --section "Paths & trails" --scope recipes
+./bin/models states lb-meadow-spray
+./bin/models pack lb-brook-walk --state paved -o crossing.zip
+```
+
+See the [Nature placement guide](kit/README.md#nature) for joining terrain, swapping flower heads and changing seasons.
+
 ## Add a model
 
 Put a GLB, a WebP still and a `metadata.json` like this together. A transparent 500 × 400 image works well in the grid.
@@ -60,6 +80,8 @@ Put a GLB, a WebP still and a `metadata.json` like this together. A transparent 
 ```
 
 Refresh the gallery to see the new entry. You can also edit the folders directly. Use a unique lower-case ID with hyphens. For outside inputs, include `sourcedInputs` (for example `["textures"]`) and any source URLs in `references`. Use `license` for the asset’s license when known.
+
+An optional `section` on the model or recipe groups it within its category. Use the same spelling as the other entries in that section. All states share the section.
 
 - **States** share a pivot and scale. The default uses `model.glb` and `preview.webp`. Give each alternate a `states/<id>.glb` and `states/<id>.webp`. See the [sewing box](kit/originals/tw-sewing-box/metadata.json) and [roof with two finishes and two detail levels](kit/originals/lb-oak-verge/metadata.json).
 - **Recipes** use `./bin/models recipe recipe.json --preview preview.webp`. Each part names a model and optionally its state, translation, rotation (quaternion XYZW) and scale. Alternate states supply their own `parts` and still. See [blue flax tableware](kit/recipes/lb-blue-flax-table/recipe.json).

@@ -39,6 +39,8 @@ def links(row):
 
 def card(row):
     result = dict(row, **links(row), aliases=search.aliases(row), featured=search.RANK.get(row["id"], 1000))
+    if row["id"] in search.CATEGORY_RANK:
+        result["categoryRank"] = search.CATEGORY_RANK[row["id"]]
     if "states" in row:
         result["states"] = [dict(s, **links(v)) for s, v in zip(row["states"], catalog.views(row))]
     return result
@@ -142,7 +144,7 @@ class Handler(BaseHTTPRequestHandler):
             return int(get(key)) if get(key) else None
 
         matches = search.find(rows, get("q", ""), scope=get("scope", "models"),
-                              category=get("category"), tags=args.get("tag", []),
+                              category=get("category"), section=get("section"), tags=args.get("tag", []),
                               animated=get("animated") == "1", stateful=get("stateful") == "1",
                               state=state, cost=get("cost"), max_bytes=number("max_bytes"),
                               max_triangles=number("max_triangles"), limit=int(get("limit", 24)),

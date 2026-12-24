@@ -1,0 +1,47 @@
+{
+  "id": "lb-lady-fern",
+  "name": "Lady fern",
+  "category": "Nature",
+  "section": "Shrubs & ferns",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/ferns.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A vase of curved, finely divided fronds. The newest leaves rise from the centre of the crown.",
+  "tags": [
+    "fern",
+    "frond",
+    "fiddlehead",
+    "forest",
+    "woodland",
+    "understory",
+    "environment",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 33,
+    "elevation": 25
+  },
+  "defaultState": "green",
+  "states": [
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "A vase of curved, finely divided fronds. The newest leaves rise from the centre of the crown."
+    },
+    {
+      "id": "curled",
+      "name": "Fiddleheads",
+      "description": "Young fronds curled around their own tips."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Lower, copper-coloured fronds late in the season."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "lb-verge-grass",
+  "name": "Grassy verge",
+  "category": "Nature",
+  "section": "Grasses",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/grasses.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "An uneven ribbon of grass along X, about two metres long. Set beside a path.",
+  "tags": [
+    "grass",
+    "grasses",
+    "meadow",
+    "tuft",
+    "groundcover",
+    "environment",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 27
+  },
+  "defaultState": "green",
+  "states": [
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "An uneven ribbon of grass along X, about two metres long. Set beside a path.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Broader blades cover the same ground with fewer faces."
+    },
+    {
+      "id": "mown",
+      "name": "Mown",
+      "description": "Short grass with pale, blunt tips where the blades were cut."
+    },
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Lower, straw-coloured grass after a dry spell."
+    }
+  ]
+}

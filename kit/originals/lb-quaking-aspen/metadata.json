@@ -1,0 +1,69 @@
+{
+  "id": "lb-quaking-aspen",
+  "name": "Quaking aspen",
+  "category": "Nature",
+  "section": "Trees",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/timberline.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A slim white trunk under a high, narrow crown. Dark horizontal marks break up the pale bark.",
+  "tags": [
+    "tree",
+    "trees",
+    "woodland",
+    "forest",
+    "environment",
+    "aspen",
+    "poplar",
+    "silver",
+    "pale",
+    "trunk",
+    "grove",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 19,
+    "elevation": 14
+  },
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "A slim white trunk under a high, narrow crown. Dark horizontal marks break up the pale bark.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Summer · distant",
+      "description": "A lighter canopy for distant trees. Same root, trunk and main limbs."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Warm autumn foliage on the same branches."
+    },
+    {
+      "id": "bare",
+      "name": "Bare",
+      "description": "The leaves have fallen, exposing the fine terminal forks."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Uneven snow rests along the tops of the exposed limbs."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Scorched bark and pale splinters on broken branches. The root remains in place."
+    }
+  ]
+}

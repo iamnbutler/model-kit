@@ -1,0 +1,341 @@
+{
+  "id": "lb-waterfall-pool",
+  "name": "Pool below the falls",
+  "category": "Nature",
+  "section": "Waterways",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/waterside.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A high bank, a two-metre drop and a deeper pool in two connected four-metre cells.",
+  "tags": [
+    "landscape",
+    "environment",
+    "brook",
+    "waterfall",
+    "larch",
+    "alpine",
+    "pool",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 34,
+    "elevation": 26
+  },
+  "summary": "A high bank, a two-metre drop and a deeper pool in two connected four-metre cells.",
+  "parts": [
+    {
+      "id": "lb-brook-falls",
+      "state": "flow",
+      "translation": [
+        0.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "lb-brook-pool",
+      "state": "flow",
+      "translation": [
+        0.0,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "id": "lb-golden-larch",
+      "state": "autumn",
+      "translation": [
+        -1.27,
+        2.0,
+        -3.24
+      ],
+      "rotation": [
+        0.0,
+        -0.23344536,
+        0.0,
+        0.97236992
+      ],
+      "scale": [
+        0.588,
+        0.588,
+        0.588
+      ]
+    },
+    {
+      "id": "lb-fir-sapling",
+      "state": "green",
+      "translation": [
+        1.256,
+        2.0,
+        -3.024
+      ],
+      "rotation": [
+        0.0,
+        0.39874907,
+        0.0,
+        0.91706007
+      ],
+      "scale": [
+        0.821,
+        0.821,
+        0.821
+      ]
+    },
+    {
+      "id": "lb-glacial-erratic",
+      "state": "mossy",
+      "translation": [
+        -1.372,
+        0.0,
+        -0.251
+      ],
+      "rotation": [
+        0.0,
+        -0.35836795,
+        0.0,
+        0.93358043
+      ],
+      "scale": [
+        0.464,
+        0.464,
+        0.464
+      ]
+    },
+    {
+      "id": "lb-river-paver",
+      "state": "wet",
+      "translation": [
+        -1.492,
+        0.0,
+        2.729
+      ],
+      "rotation": [
+        0.0,
+        0.35836795,
+        0.0,
+        0.93358043
+      ],
+      "scale": [
+        0.826,
+        0.826,
+        0.826
+      ]
+    },
+    {
+      "id": "lb-oak-stump",
+      "state": "cut",
+      "translation": [
+        1.511,
+        0.0,
+        0.324
+      ],
+      "rotation": [
+        0.0,
+        -0.36650123,
+        0.0,
+        0.93041757
+      ],
+      "scale": [
+        0.681,
+        0.681,
+        0.681
+      ]
+    },
+    {
+      "id": "lb-river-sedge",
+      "translation": [
+        1.593,
+        0.0,
+        1.291
+      ],
+      "rotation": [
+        0.0,
+        -0.06975647,
+        0.0,
+        0.99756405
+      ],
+      "scale": [
+        0.698,
+        0.698,
+        0.698
+      ]
+    },
+    {
+      "id": "lb-fine-fescue",
+      "translation": [
+        -1.551,
+        0.0,
+        2.179
+      ],
+      "rotation": [
+        0.0,
+        0.55193699,
+        0.0,
+        0.83388582
+      ],
+      "scale": [
+        0.978,
+        0.978,
+        0.978
+      ]
+    },
+    {
+      "id": "lb-fine-fescue",
+      "state": "dry",
+      "translation": [
+        -1.611,
+        0.0,
+        1.844
+      ],
+      "rotation": [
+        0.0,
+        -0.06975647,
+        0.0,
+        0.99756405
+      ],
+      "scale": [
+        0.837,
+        0.837,
+        0.837
+      ]
+    }
+  ],
+  "defaultState": "autumn",
+  "states": [
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "A golden larch catches the light above the water."
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "Two frozen cascades descend to a sheet of blue ice.",
+      "parts": [
+        {
+          "id": "lb-brook-falls",
+          "state": "ice",
+          "translation": [
+            0.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-brook-pool",
+          "state": "ice",
+          "translation": [
+            0.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "lb-golden-larch",
+          "state": "snowy",
+          "translation": [
+            -1.27,
+            2.0,
+            -3.24
+          ],
+          "rotation": [
+            0.0,
+            -0.23344536,
+            0.0,
+            0.97236992
+          ],
+          "scale": [
+            0.588,
+            0.588,
+            0.588
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "snowy",
+          "translation": [
+            1.256,
+            2.0,
+            -3.024
+          ],
+          "rotation": [
+            0.0,
+            0.39874907,
+            0.0,
+            0.91706007
+          ],
+          "scale": [
+            0.821,
+            0.821,
+            0.821
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "snowy",
+          "translation": [
+            -1.372,
+            0.0,
+            -0.251
+          ],
+          "rotation": [
+            0.0,
+            -0.35836795,
+            0.0,
+            0.93358043
+          ],
+          "scale": [
+            0.464,
+            0.464,
+            0.464
+          ]
+        },
+        {
+          "id": "lb-river-paver",
+          "state": "wet",
+          "translation": [
+            -1.492,
+            0.0,
+            2.729
+          ],
+          "rotation": [
+            0.0,
+            0.35836795,
+            0.0,
+            0.93358043
+          ],
+          "scale": [
+            0.826,
+            0.826,
+            0.826
+          ]
+        },
+        {
+          "id": "lb-oak-stump",
+          "state": "snowy",
+          "translation": [
+            1.511,
+            0.0,
+            0.324
+          ],
+          "rotation": [
+            0.0,
+            -0.36650123,
+            0.0,
+            0.93041757
+          ],
+          "scale": [
+            0.681,
+            0.681,
+            0.681
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lb-shale-shelf",
+  "name": "Shale shelf",
+  "category": "Nature",
+  "section": "Rocks",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fieldstone.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Thin sloping beds step out over a dark cleft. The lip projects towards +Z. Set the base at ground level.",
+  "tags": [
+    "rock",
+    "rocks",
+    "stone",
+    "formation",
+    "environment",
+    "shale",
+    "cliff",
+    "ledge",
+    "slate",
+    "stacked",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Thin sloping beds step out over a dark cleft. The lip projects towards +Z. Set the base at ground level."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Wind-packed snow rests on the exposed ledges."
+    }
+  ]
+}

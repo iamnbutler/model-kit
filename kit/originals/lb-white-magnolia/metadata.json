@@ -1,0 +1,82 @@
+{
+  "id": "lb-white-magnolia",
+  "name": "Star magnolia",
+  "category": "Nature",
+  "section": "Trees",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/timberline.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A small spreading tree with ivory stars on an open network of slender branches. Plant at the low fork.",
+  "tags": [
+    "tree",
+    "trees",
+    "woodland",
+    "forest",
+    "environment",
+    "magnolia",
+    "white",
+    "blossom",
+    "pale",
+    "park",
+    "garden",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 19,
+    "elevation": 14
+  },
+  "defaultState": "flowering",
+  "states": [
+    {
+      "id": "flowering",
+      "name": "Flowering",
+      "description": "A small spreading tree with ivory stars on an open network of slender branches. Plant at the low fork.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Flowering · distant",
+      "description": "A lighter canopy for distant trees. Same root, trunk and main limbs."
+    },
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Full summer foliage on the same trunk and forks.",
+      "lods": [
+        "summer-distant"
+      ]
+    },
+    {
+      "id": "summer-distant",
+      "name": "Summer · distant",
+      "description": "A lighter canopy for distant trees. Same root, trunk and main limbs."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Warm autumn foliage on the same branches."
+    },
+    {
+      "id": "bare",
+      "name": "Bare",
+      "description": "The leaves have fallen, exposing the fine terminal forks."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Uneven snow rests along the tops of the exposed limbs."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Scorched bark and pale splinters on broken branches. The root remains in place."
+    }
+  ]
+}

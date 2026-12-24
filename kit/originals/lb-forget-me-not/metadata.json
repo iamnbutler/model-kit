@@ -1,0 +1,47 @@
+{
+  "id": "lb-forget-me-not",
+  "name": "Forget-me-nots",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Golden eyes look out from sprays of small blue flowers with lilac buds.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "forget-me-not",
+    "blue",
+    "pink",
+    "yellow",
+    "spring",
+    "edging",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 32
+  },
+  "defaultState": "blue",
+  "states": [
+    {
+      "id": "blue",
+      "name": "Sky blue",
+      "description": "Golden eyes look out from sprays of small blue flowers with lilac buds."
+    },
+    {
+      "id": "pink",
+      "name": "Shell pink",
+      "description": "Pink faces on the same loose sprays, ready to edge a path."
+    }
+  ]
+}

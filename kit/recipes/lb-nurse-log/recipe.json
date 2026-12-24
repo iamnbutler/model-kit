@@ -1,0 +1,508 @@
+{
+  "id": "lb-nurse-log",
+  "name": "Life around a fallen birch",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/plantings.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "Moss, fungi and young plants around the shaded side of a fallen birch.",
+  "tags": [
+    "landscape",
+    "environment",
+    "fungi",
+    "moss",
+    "fern",
+    "sapling",
+    "log",
+    "mushrooms",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": -22,
+    "elevation": 24
+  },
+  "summary": "Moss, fungi and young plants around the shaded side of a fallen birch.",
+  "parts": [
+    {
+      "id": "lb-fallen-birch",
+      "state": "brackets",
+      "translation": [
+        0.071,
+        0.0,
+        -0.12
+      ],
+      "rotation": [
+        0.0,
+        0.09584575,
+        0.0,
+        0.9953962
+      ],
+      "scale": [
+        1.09,
+        1.09,
+        1.09
+      ]
+    },
+    {
+      "id": "lb-fir-sapling",
+      "state": "green",
+      "translation": [
+        0.432,
+        0.0,
+        -0.689
+      ],
+      "rotation": [
+        0.0,
+        0.88294759,
+        0.0,
+        0.46947156
+      ],
+      "scale": [
+        0.833,
+        0.833,
+        0.833
+      ]
+    },
+    {
+      "id": "lb-cushion-moss",
+      "state": "spores",
+      "translation": [
+        0.181,
+        0.0,
+        0.256
+      ],
+      "rotation": [
+        0.0,
+        0.55193699,
+        0.0,
+        0.83388582
+      ],
+      "scale": [
+        1.041,
+        1.041,
+        1.041
+      ]
+    },
+    {
+      "id": "lb-cushion-moss",
+      "state": "green",
+      "translation": [
+        -0.287,
+        0.0,
+        0.391
+      ],
+      "rotation": [
+        0.0,
+        0.05233596,
+        0.0,
+        0.99862953
+      ],
+      "scale": [
+        0.77,
+        0.77,
+        0.77
+      ]
+    },
+    {
+      "id": "lb-lady-fern",
+      "state": "green",
+      "translation": [
+        -0.619,
+        0.0,
+        -0.259
+      ],
+      "rotation": [
+        0.0,
+        0.49242356,
+        0.0,
+        0.8703557
+      ],
+      "scale": [
+        1.248,
+        1.248,
+        1.248
+      ]
+    },
+    {
+      "id": "lb-fly-agarics",
+      "state": "grown",
+      "translation": [
+        -0.428,
+        0.0,
+        0.636
+      ],
+      "rotation": [
+        0.0,
+        0.89493436,
+        0.0,
+        0.44619781
+      ],
+      "scale": [
+        1.43,
+        1.43,
+        1.43
+      ]
+    },
+    {
+      "id": "lb-fine-fescue",
+      "state": "distant",
+      "translation": [
+        -0.824,
+        0.0,
+        0.37
+      ],
+      "rotation": [
+        0.0,
+        0.15643447,
+        0.0,
+        0.98768834
+      ],
+      "scale": [
+        0.907,
+        0.907,
+        0.907
+      ]
+    },
+    {
+      "id": "lb-wood-rush",
+      "state": "seed",
+      "translation": [
+        0.904,
+        0.0,
+        0.163
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ],
+      "scale": [
+        0.894,
+        0.894,
+        0.894
+      ]
+    },
+    {
+      "id": "lb-oak-leaf-drift",
+      "translation": [
+        -0.606,
+        0.0,
+        0.641
+      ],
+      "rotation": [
+        0.0,
+        0.41469324,
+        0.0,
+        0.90996127
+      ],
+      "scale": [
+        0.93,
+        0.93,
+        0.93
+      ]
+    }
+  ],
+  "defaultState": "autumn",
+  "states": [
+    {
+      "id": "autumn",
+      "name": "Early autumn",
+      "description": "White-spotted caps and freshly fallen leaves."
+    },
+    {
+      "id": "spring",
+      "name": "Spring",
+      "description": "Uncurling fronds and bluebells.",
+      "parts": [
+        {
+          "id": "lb-fallen-birch",
+          "state": "brackets",
+          "translation": [
+            0.071,
+            0.0,
+            -0.12
+          ],
+          "rotation": [
+            0.0,
+            0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            1.09,
+            1.09,
+            1.09
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "green",
+          "translation": [
+            0.432,
+            0.0,
+            -0.689
+          ],
+          "rotation": [
+            0.0,
+            0.88294759,
+            0.0,
+            0.46947156
+          ],
+          "scale": [
+            0.833,
+            0.833,
+            0.833
+          ]
+        },
+        {
+          "id": "lb-cushion-moss",
+          "state": "spores",
+          "translation": [
+            0.181,
+            0.0,
+            0.256
+          ],
+          "rotation": [
+            0.0,
+            0.55193699,
+            0.0,
+            0.83388582
+          ],
+          "scale": [
+            1.041,
+            1.041,
+            1.041
+          ]
+        },
+        {
+          "id": "lb-cushion-moss",
+          "state": "green",
+          "translation": [
+            -0.287,
+            0.0,
+            0.391
+          ],
+          "rotation": [
+            0.0,
+            0.05233596,
+            0.0,
+            0.99862953
+          ],
+          "scale": [
+            0.77,
+            0.77,
+            0.77
+          ]
+        },
+        {
+          "id": "lb-lady-fern",
+          "state": "curled",
+          "translation": [
+            -0.619,
+            0.0,
+            -0.259
+          ],
+          "rotation": [
+            0.0,
+            0.49242356,
+            0.0,
+            0.8703557
+          ],
+          "scale": [
+            1.248,
+            1.248,
+            1.248
+          ]
+        },
+        {
+          "id": "lb-fly-agarics",
+          "state": "young",
+          "translation": [
+            -0.428,
+            0.0,
+            0.636
+          ],
+          "rotation": [
+            0.0,
+            0.89493436,
+            0.0,
+            0.44619781
+          ],
+          "scale": [
+            1.43,
+            1.43,
+            1.43
+          ]
+        },
+        {
+          "id": "lb-fine-fescue",
+          "state": "distant",
+          "translation": [
+            -0.824,
+            0.0,
+            0.37
+          ],
+          "rotation": [
+            0.0,
+            0.15643447,
+            0.0,
+            0.98768834
+          ],
+          "scale": [
+            0.907,
+            0.907,
+            0.907
+          ]
+        },
+        {
+          "id": "lb-wood-rush",
+          "state": "green",
+          "translation": [
+            0.904,
+            0.0,
+            0.163
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ],
+          "scale": [
+            0.894,
+            0.894,
+            0.894
+          ]
+        },
+        {
+          "id": "lb-wood-bluebell",
+          "translation": [
+            0.587,
+            0.0,
+            0.266
+          ],
+          "rotation": [
+            0.0,
+            0.26723838,
+            0.0,
+            0.96363045
+          ]
+        },
+        {
+          "id": "lb-wood-bluebell",
+          "state": "lilac",
+          "translation": [
+            0.681,
+            0.0,
+            0.417
+          ],
+          "rotation": [
+            0.0,
+            -0.37460659,
+            0.0,
+            0.92718385
+          ],
+          "scale": [
+            0.871,
+            0.871,
+            0.871
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "Snow alights on the birch and the young fir.",
+      "parts": [
+        {
+          "id": "lb-fallen-birch",
+          "state": "snowy",
+          "translation": [
+            0.071,
+            0.0,
+            -0.12
+          ],
+          "rotation": [
+            0.0,
+            0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            1.09,
+            1.09,
+            1.09
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "snowy",
+          "translation": [
+            0.432,
+            0.0,
+            -0.689
+          ],
+          "rotation": [
+            0.0,
+            0.88294759,
+            0.0,
+            0.46947156
+          ],
+          "scale": [
+            0.833,
+            0.833,
+            0.833
+          ]
+        },
+        {
+          "id": "lb-cushion-moss",
+          "state": "snowy",
+          "translation": [
+            0.181,
+            0.0,
+            0.256
+          ],
+          "rotation": [
+            0.0,
+            0.55193699,
+            0.0,
+            0.83388582
+          ],
+          "scale": [
+            1.041,
+            1.041,
+            1.041
+          ]
+        },
+        {
+          "id": "lb-cushion-moss",
+          "state": "snowy",
+          "translation": [
+            -0.287,
+            0.0,
+            0.391
+          ],
+          "rotation": [
+            0.0,
+            0.05233596,
+            0.0,
+            0.99862953
+          ],
+          "scale": [
+            0.77,
+            0.77,
+            0.77
+          ]
+        }
+      ]
+    }
+  ]
+}

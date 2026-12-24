@@ -1,0 +1,45 @@
+{
+  "id": "lb-slate-scree",
+  "name": "Slate scree",
+  "category": "Nature",
+  "section": "Rocks",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fieldstone.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Loose angular fragments for the toe of a cliff. Set the base at ground level.",
+  "tags": [
+    "rock",
+    "rocks",
+    "stone",
+    "formation",
+    "environment",
+    "scree",
+    "talus",
+    "flakes",
+    "gravel",
+    "slate",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 39
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Loose angular fragments for the toe of a cliff. Set the base at ground level."
+    },
+    {
+      "id": "wet",
+      "name": "Wet",
+      "description": "Darker, smoother surfaces fresh from the water."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "lb-dandelion",
+  "name": "Dandelions",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Golden heads above a rosette of notched leaves.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "meadow",
+    "dandelion",
+    "yellow",
+    "seed",
+    "clock",
+    "puffball",
+    "weeds",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 14,
+    "elevation": 24
+  },
+  "defaultState": "gold",
+  "states": [
+    {
+      "id": "gold",
+      "name": "Flowers",
+      "description": "Golden heads above a rosette of notched leaves."
+    },
+    {
+      "id": "clock",
+      "name": "Seed clocks",
+      "description": "Two round seed heads on the same bowed stalks."
+    },
+    {
+      "id": "drifting",
+      "name": "After a gust",
+      "description": "Wind has stripped the eastern side of both clocks, exposing the seed cores."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lb-lupine",
+  "name": "Wild lupines",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Two tapered spikes of violet pea flowers above fans of eight leaflets.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "lupin",
+    "lupine",
+    "pea",
+    "violet",
+    "pink",
+    "blue",
+    "meadow",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 8,
+    "elevation": 18
+  },
+  "defaultState": "violet",
+  "states": [
+    {
+      "id": "violet",
+      "name": "Violet",
+      "description": "Two tapered spikes of violet pea flowers above fans of eight leaflets."
+    },
+    {
+      "id": "blush",
+      "name": "Blush",
+      "description": "Pink flowers fade to cream at the tips of the spikes."
+    }
+  ]
+}

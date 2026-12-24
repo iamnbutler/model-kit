@@ -1,0 +1,49 @@
+{
+  "id": "lb-cushion-moss",
+  "name": "Cushion moss",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/forestfloor.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Small domes with raised tips at the edge of a deep green mat. Place level with the soil.",
+  "tags": [
+    "forest",
+    "floor",
+    "woodland",
+    "groundcover",
+    "environment",
+    "moss",
+    "mossy",
+    "shoots",
+    "capsules",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 34,
+    "elevation": 22
+  },
+  "defaultState": "green",
+  "states": [
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "Small domes with raised tips at the edge of a deep green mat. Place level with the soil."
+    },
+    {
+      "id": "spores",
+      "name": "Spore capsules",
+      "description": "Fine stalks hold amber capsules above the moss."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "A few cushions still visible between patches of snow."
+    }
+  ]
+}

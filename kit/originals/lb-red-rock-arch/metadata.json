@@ -1,0 +1,44 @@
+{
+  "id": "lb-red-rock-arch",
+  "name": "Red rock arch",
+  "category": "Nature",
+  "section": "Rocks",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fieldstone.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Walk through along Z. The opening is narrowest just under the lintel. Set the base at ground level.",
+  "tags": [
+    "rock",
+    "rocks",
+    "stone",
+    "formation",
+    "environment",
+    "sandstone",
+    "desert",
+    "arch",
+    "gateway",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Walk through along Z. The opening is narrowest just under the lintel. Set the base at ground level."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Wind-packed snow rests on the exposed ledges."
+    }
+  ]
+}

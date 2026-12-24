@@ -5,6 +5,7 @@
   "scale": "Metres, Y up.",
   "name": "River boulder",
   "category": "Nature",
+  "section": "Rocks",
   "tags": [
     "river",
     "boulder",

@@ -1,0 +1,44 @@
+{
+  "id": "lb-golden-chanterelles",
+  "name": "Golden chanterelles",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fungi.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Fluted apricot funnels with broad ridges running down the underside.",
+  "tags": [
+    "mushroom",
+    "mushrooms",
+    "fungi",
+    "fungus",
+    "forest",
+    "floor",
+    "woodland",
+    "environment",
+    "trumpet",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 31,
+    "elevation": 24
+  },
+  "defaultState": "grown",
+  "states": [
+    {
+      "id": "grown",
+      "name": "Mature",
+      "description": "Fluted apricot funnels with broad ridges running down the underside."
+    },
+    {
+      "id": "young",
+      "name": "Young",
+      "description": "Early growth from the same points."
+    }
+  ]
+}

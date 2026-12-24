@@ -5,6 +5,7 @@
   "scale": "Metres, Y up.",
   "name": "Red woodland mushroom",
   "category": "Nature",
+  "section": "Forest floor",
   "tags": [
     "red",
     "woodland",

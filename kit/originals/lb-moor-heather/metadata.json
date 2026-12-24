@@ -1,0 +1,67 @@
+{
+  "id": "lb-moor-heather",
+  "name": "Bell heather",
+  "category": "Nature",
+  "section": "Shrubs & ferns",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/understory.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A low hummock of tiny leaves under spires of purple bells. Combine at different angles on open ground.",
+  "tags": [
+    "shrub",
+    "shrubs",
+    "bush",
+    "undergrowth",
+    "understory",
+    "hedge",
+    "foliage",
+    "environment",
+    "heather",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 21
+  },
+  "defaultState": "flowering",
+  "states": [
+    {
+      "id": "flowering",
+      "name": "Flowering",
+      "description": "A low hummock of tiny leaves under spires of purple bells. Combine at different angles on open ground."
+    },
+    {
+      "id": "white",
+      "name": "White bells",
+      "description": "White and pale pink flowers."
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "A full cover of leaves before flowering.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "spent",
+      "name": "Spent",
+      "description": "Little russet seed capsules remain at the tips."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Fresh snow settles along the branches."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter green silhouette for a distant hedgerow."
+    }
+  ]
+}

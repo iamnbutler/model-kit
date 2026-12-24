@@ -1,0 +1,47 @@
+{
+  "id": "lb-foxglove",
+  "name": "Foxglove spire",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Spotted bells open at the foot of the spike below tight buds.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "foxgloves",
+    "pink",
+    "cream",
+    "woodland",
+    "bell",
+    "spotted",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 14
+  },
+  "defaultState": "raspberry",
+  "states": [
+    {
+      "id": "raspberry",
+      "name": "Raspberry",
+      "description": "Spotted bells open at the foot of the spike below tight buds."
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "description": "Pale apricot bells with darker speckles and yellow stamens."
+    }
+  ]
+}

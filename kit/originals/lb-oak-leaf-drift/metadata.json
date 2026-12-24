@@ -1,0 +1,46 @@
+{
+  "id": "lb-oak-leaf-drift",
+  "name": "Fallen oak leaves",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/forestfloor.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A low drift of lobed leaves in rust and gold, scattered in an oval around the origin.",
+  "tags": [
+    "forest",
+    "floor",
+    "woodland",
+    "groundcover",
+    "environment",
+    "oak",
+    "leaf",
+    "leaves",
+    "litter",
+    "autumn",
+    "fall",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 31,
+    "elevation": 39
+  },
+  "defaultState": "autumn",
+  "states": [
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "A low drift of lobed leaves in rust and gold, scattered in an oval around the origin."
+    },
+    {
+      "id": "windfall",
+      "name": "Windfall",
+      "description": "Green leaves and small twigs after a storm."
+    }
+  ]
+}

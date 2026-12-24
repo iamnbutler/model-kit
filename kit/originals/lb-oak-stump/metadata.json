@@ -1,0 +1,56 @@
+{
+  "id": "lb-oak-stump",
+  "name": "Oak stump",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/deadwood.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A sawn oak with a wide root flare and off-centre annual rings. Place at ground level under the middle of the cut.",
+  "tags": [
+    "woodland",
+    "forest",
+    "floor",
+    "bark",
+    "deadwood",
+    "trunk",
+    "environment",
+    "oak",
+    "stump",
+    "tree",
+    "roots",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 38,
+    "elevation": 26
+  },
+  "defaultState": "cut",
+  "states": [
+    {
+      "id": "cut",
+      "name": "Fresh cut",
+      "description": "A sawn oak with a wide root flare and off-centre annual rings. Place at ground level under the middle of the cut."
+    },
+    {
+      "id": "shoots",
+      "name": "New shoots",
+      "description": "Four leafy stems spring from a living edge."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Snow crowns the cut and gathers among the roots."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "A dark, splintered break after a fire."
+    }
+  ]
+}

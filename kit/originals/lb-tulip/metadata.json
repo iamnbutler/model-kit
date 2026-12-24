@@ -1,0 +1,60 @@
+{
+  "id": "lb-tulip",
+  "name": "Cupped tulip",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "An upright scarlet cup, with six overlapping petals on a bowed stem.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "tulips",
+    "bulb",
+    "spring",
+    "garden",
+    "coral",
+    "yellow",
+    "red",
+    "ivory",
+    "bud",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 18,
+    "elevation": 27
+  },
+  "defaultState": "coral",
+  "states": [
+    {
+      "id": "coral",
+      "name": "Coral",
+      "description": "An upright scarlet cup, with six overlapping petals on a bowed stem."
+    },
+    {
+      "id": "bud",
+      "name": "In bud",
+      "description": "A tight bud with the outer petals still closed around the stamens."
+    },
+    {
+      "id": "parrot",
+      "name": "Parrot tulip",
+      "description": "Broad golden tips turn out at the edge of the orange cup."
+    },
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "description": "Cream petals with a deep yellow throat and dark stamens."
+    }
+  ]
+}

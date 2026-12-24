@@ -1,0 +1,44 @@
+{
+  "id": "lb-shelf-fungus",
+  "name": "Shelf fungus",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fungi.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Three overlapping fans with red and ochre bands. Attach the flat back at the bark. Growth points along +Z.",
+  "tags": [
+    "mushroom",
+    "mushrooms",
+    "fungi",
+    "fungus",
+    "forest",
+    "floor",
+    "woodland",
+    "environment",
+    "shelf",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 31,
+    "elevation": 24
+  },
+  "defaultState": "grown",
+  "states": [
+    {
+      "id": "grown",
+      "name": "Mature",
+      "description": "Three overlapping fans with red and ochre bands. Attach the flat back at the bark. Growth points along +Z."
+    },
+    {
+      "id": "young",
+      "name": "Young",
+      "description": "Early growth from the same points."
+    }
+  ]
+}

@@ -10,7 +10,7 @@ const inputs = new Map([
 export function indexCatalog(rows) {
   const entries = rows.map((row) => {
     const fields = [
-      row.name, row.id, row.tags.join(' '), row.category, row.aliases.join(' '),
+      row.name, row.id, row.tags.join(' '), [row.category, row.section].join(' '), row.aliases.join(' '),
       row.description, ...(row.states || []).map((s) => s.name + ' ' + s.description),
       row.source || '', row.credit || '',
     ]

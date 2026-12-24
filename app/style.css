@@ -740,6 +740,38 @@ nav .label,
   overflow-y: auto;
   overscroll-behavior: contain;
 }
+#sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+#sections button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 9px;
+  min-height: 30px;
+  border-radius: 6px;
+  color: var(--body);
+  background: var(--rail);
+  font-weight: 500;
+}
+#sections button:hover {
+  background: var(--selected);
+}
+#sections button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--paper);
+}
+#sections button[aria-pressed='true'] .total {
+  color: inherit;
+}
+@media (pointer: coarse) {
+  #sections button {
+    min-height: 38px;
+  }
+}
 .list #recipe-hero {
   display: none;
 }

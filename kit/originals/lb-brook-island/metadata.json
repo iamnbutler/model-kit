@@ -1,0 +1,45 @@
+{
+  "id": "lb-brook-island",
+  "name": "Island in the brook",
+  "category": "Nature",
+  "section": "Waterways",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/brooks.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "The stream divides around a grassy island and rejoins on its way to +Z. Four-metre square centred at bank level. Water is 14 cm below the bank.",
+  "tags": [
+    "waterway",
+    "water",
+    "river",
+    "stream",
+    "brook",
+    "terrain",
+    "tile",
+    "modular",
+    "bank",
+    "environment",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 38
+  },
+  "defaultState": "flow",
+  "states": [
+    {
+      "id": "flow",
+      "name": "Flowing",
+      "description": "The stream divides around a grassy island and rejoins on its way to +Z. Four-metre square centred at bank level. Water is 14 cm below the bank."
+    },
+    {
+      "id": "ice",
+      "name": "Frozen",
+      "description": "Frost on the banks and thin cracks in the ice."
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "id": "lb-forest-return",
+  "name": "After the fire",
+  "category": "Nature",
+  "section": "Trees",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/plantings.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A pine and a silver fir above a small woodland clearing. One four-metre cell.",
+  "tags": [
+    "landscape",
+    "environment",
+    "burnt",
+    "forest",
+    "pine",
+    "fire",
+    "regrowth",
+    "charred",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 22,
+    "elevation": 22
+  },
+  "summary": "A pine and a silver fir above a small woodland clearing. One four-metre cell.",
+  "parts": [
+    {
+      "id": "lb-meadow-ground",
+      "state": "green"
+    },
+    {
+      "id": "lb-clifftop-pine",
+      "state": "burnt",
+      "translation": [
+        -0.946,
+        0.0,
+        -0.813
+      ],
+      "rotation": [
+        0.0,
+        0.94264149,
+        0.0,
+        0.33380686
+      ],
+      "scale": [
+        0.646,
+        0.646,
+        0.646
+      ]
+    },
+    {
+      "id": "lb-silver-fir",
+      "state": "burnt",
+      "translation": [
+        1.042,
+        0.0,
+        0.039
+      ],
+      "rotation": [
+        0.0,
+        0.18223553,
+        0.0,
+        0.98325491
+      ],
+      "scale": [
+        0.616,
+        0.616,
+        0.616
+      ]
+    },
+    {
+      "id": "lb-oak-stump",
+      "state": "shoots",
+      "translation": [
+        -0.928,
+        0.0,
+        0.584
+      ],
+      "rotation": [
+        0.0,
+        0.64944805,
+        0.0,
+        0.76040597
+      ],
+      "scale": [
+        0.912,
+        0.912,
+        0.912
+      ]
+    },
+    {
+      "id": "lb-gneiss-cleft",
+      "state": "dry",
+      "translation": [
+        1.252,
+        0.0,
+        -1.292
+      ],
+      "rotation": [
+        0.0,
+        0.5591929,
+        0.0,
+        0.82903757
+      ],
+      "scale": [
+        0.482,
+        0.482,
+        0.482
+      ]
+    },
+    {
+      "id": "lb-fir-sapling",
+      "translation": [
+        0.058,
+        0.0,
+        1.139
+      ],
+      "rotation": [
+        0.0,
+        0.32556815,
+        0.0,
+        0.94551858
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    {
+      "id": "lb-meadow-grass",
+      "state": "distant",
+      "translation": [
+        -0.47,
+        0.0,
+        0.924
+      ],
+      "rotation": [
+        0.0,
+        0.39073113,
+        0.0,
+        0.92050485
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    {
+      "id": "lb-foxglove",
+      "translation": [
+        -1.14,
+        0.0,
+        0.074
+      ],
+      "rotation": [
+        0.0,
+        -0.0784591,
+        0.0,
+        0.99691733
+      ],
+      "scale": [
+        0.768,
+        0.768,
+        0.768
+      ]
+    },
+    {
+      "id": "lb-foxglove",
+      "state": "peach",
+      "translation": [
+        -1.32,
+        0.0,
+        0.363
+      ],
+      "rotation": [
+        0.0,
+        0.47715876,
+        0.0,
+        0.87881711
+      ],
+      "scale": [
+        0.63,
+        0.63,
+        0.63
+      ]
+    },
+    {
+      "id": "lb-cushion-moss",
+      "translation": [
+        -0.636,
+        0.0,
+        1.107
+      ],
+      "rotation": [
+        0.0,
+        0.23344536,
+        0.0,
+        0.97236992
+      ],
+      "scale": [
+        1.27,
+        1.27,
+        1.27
+      ]
+    }
+  ],
+  "defaultState": "return",
+  "states": [
+    {
+      "id": "return",
+      "name": "New growth",
+      "description": "A young fir, new oak shoots and foxgloves under the burnt trunks."
+    },
+    {
+      "id": "green",
+      "name": "Before the fire",
+      "description": "A sheltered clearing under the pine and silver fir.",
+      "parts": [
+        {
+          "id": "lb-meadow-ground",
+          "state": "green"
+        },
+        {
+          "id": "lb-clifftop-pine",
+          "state": "green",
+          "translation": [
+            -0.946,
+            0.0,
+            -0.813
+          ],
+          "rotation": [
+            0.0,
+            0.94264149,
+            0.0,
+            0.33380686
+          ],
+          "scale": [
+            0.646,
+            0.646,
+            0.646
+          ]
+        },
+        {
+          "id": "lb-silver-fir",
+          "state": "distant",
+          "translation": [
+            1.042,
+            0.0,
+            0.039
+          ],
+          "rotation": [
+            0.0,
+            0.18223553,
+            0.0,
+            0.98325491
+          ],
+          "scale": [
+            0.616,
+            0.616,
+            0.616
+          ]
+        },
+        {
+          "id": "lb-oak-stump",
+          "state": "cut",
+          "translation": [
+            -0.928,
+            0.0,
+            0.584
+          ],
+          "rotation": [
+            0.0,
+            0.64944805,
+            0.0,
+            0.76040597
+          ],
+          "scale": [
+            0.912,
+            0.912,
+            0.912
+          ]
+        },
+        {
+          "id": "lb-gneiss-cleft",
+          "state": "dry",
+          "translation": [
+            1.252,
+            0.0,
+            -1.292
+          ],
+          "rotation": [
+            0.0,
+            0.5591929,
+            0.0,
+            0.82903757
+          ],
+          "scale": [
+            0.482,
+            0.482,
+            0.482
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "translation": [
+            0.058,
+            0.0,
+            1.139
+          ],
+          "rotation": [
+            0.0,
+            0.32556815,
+            0.0,
+            0.94551858
+          ],
+          "scale": [
+            0.92,
+            0.92,
+            0.92
+          ]
+        },
+        {
+          "id": "lb-meadow-grass",
+          "state": "distant",
+          "translation": [
+            -0.47,
+            0.0,
+            0.924
+          ],
+          "rotation": [
+            0.0,
+            0.39073113,
+            0.0,
+            0.92050485
+          ],
+          "scale": [
+            0.79,
+            0.79,
+            0.79
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burnt",
+      "name": "After the fire",
+      "description": "Blackened trunks and a broken stump remain.",
+      "parts": [
+        {
+          "id": "lb-meadow-ground",
+          "state": "burnt"
+        },
+        {
+          "id": "lb-clifftop-pine",
+          "state": "burnt",
+          "translation": [
+            -0.946,
+            0.0,
+            -0.813
+          ],
+          "rotation": [
+            0.0,
+            0.94264149,
+            0.0,
+            0.33380686
+          ],
+          "scale": [
+            0.646,
+            0.646,
+            0.646
+          ]
+        },
+        {
+          "id": "lb-silver-fir",
+          "state": "burnt",
+          "translation": [
+            1.042,
+            0.0,
+            0.039
+          ],
+          "rotation": [
+            0.0,
+            0.18223553,
+            0.0,
+            0.98325491
+          ],
+          "scale": [
+            0.616,
+            0.616,
+            0.616
+          ]
+        },
+        {
+          "id": "lb-oak-stump",
+          "state": "burnt",
+          "translation": [
+            -0.928,
+            0.0,
+            0.584
+          ],
+          "rotation": [
+            0.0,
+            0.64944805,
+            0.0,
+            0.76040597
+          ],
+          "scale": [
+            0.912,
+            0.912,
+            0.912
+          ]
+        },
+        {
+          "id": "lb-gneiss-cleft",
+          "state": "dry",
+          "translation": [
+            1.252,
+            0.0,
+            -1.292
+          ],
+          "rotation": [
+            0.0,
+            0.5591929,
+            0.0,
+            0.82903757
+          ],
+          "scale": [
+            0.482,
+            0.482,
+            0.482
+          ]
+        }
+      ]
+    }
+  ]
+}

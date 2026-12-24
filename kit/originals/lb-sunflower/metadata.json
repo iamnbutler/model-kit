@@ -1,0 +1,47 @@
+{
+  "id": "lb-sunflower",
+  "name": "Tall sunflower",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Spirals of seeds fill a broad golden face above heart-shaped leaves.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "sun",
+    "yellow",
+    "seeds",
+    "helianthus",
+    "field",
+    "summer",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 7,
+    "elevation": 16
+  },
+  "defaultState": "bloom",
+  "states": [
+    {
+      "id": "bloom",
+      "name": "In flower",
+      "description": "Spirals of seeds fill a broad golden face above heart-shaped leaves."
+    },
+    {
+      "id": "ripe",
+      "name": "Ripe",
+      "description": "The heavy head tips forward and the last few rays curl under the seeds."
+    }
+  ]
+}

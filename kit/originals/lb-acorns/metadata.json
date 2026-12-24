@@ -1,0 +1,46 @@
+{
+  "id": "lb-acorns",
+  "name": "Acorns and oak leaf",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/forestfloor.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A split twig holds two ripe acorns on a curled oak leaf.",
+  "tags": [
+    "forest",
+    "floor",
+    "woodland",
+    "groundcover",
+    "environment",
+    "seed",
+    "oak",
+    "leaf",
+    "nuts",
+    "acorn",
+    "autumn",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": -31,
+    "elevation": 43
+  },
+  "defaultState": "ripe",
+  "states": [
+    {
+      "id": "ripe",
+      "name": "Ripe",
+      "description": "A split twig holds two ripe acorns on a curled oak leaf."
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "Green acorns beside a freshly fallen leaf."
+    }
+  ]
+}

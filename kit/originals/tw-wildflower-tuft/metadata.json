@@ -5,6 +5,7 @@
   "scale": "Metres, Y up.",
   "name": "Wildflower tuft",
   "category": "Nature",
+  "section": "Flowers",
   "tags": [
     "wildflower",
     "tuft",

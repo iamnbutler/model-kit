@@ -1,0 +1,45 @@
+{
+  "id": "lb-pine-cone",
+  "name": "Pine cone",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/forestfloor.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A single upright cone with layered spirals of open scales. The pivot is at the flat end.",
+  "tags": [
+    "forest",
+    "floor",
+    "woodland",
+    "groundcover",
+    "environment",
+    "pine",
+    "cone",
+    "scales",
+    "seed",
+    "conifer",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 21
+  },
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "A single upright cone with layered spirals of open scales. The pivot is at the flat end."
+    },
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "The scales fold up against the cone."
+    }
+  ]
+}

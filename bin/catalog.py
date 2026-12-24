@@ -105,6 +105,8 @@ def metadata(raw, kind, scope=None):
     row.setdefault("origin", "adaptation" if scope == "sourced" or row.get("sourcedInputs") else "original")
     for field in ("name", "category"):
         require(isinstance(row.get(field), str) and row[field].strip(), f"missing {field}")
+    if "section" in row:
+        require(isinstance(row["section"], str) and row["section"].strip(), "expected a section name")
     for field in ("source", "credit", "license", "description", "origin", "provenance", "notes"):
         require(isinstance(row.get(field, ""), str), f"expected text for {field}")
     for field in ("tags", "sourcedInputs", "references"):
@@ -122,7 +124,8 @@ def metadata(raw, kind, scope=None):
         ids = set()
         for s in choices:
             require(isinstance(s, dict), "expected a state object")
-            require(not s.keys() & {"kind", "scope", "state", "states", "defaultState"}, "invalid state field")
+            require(not s.keys() & {"kind", "scope", "section", "state", "states", "defaultState"},
+                    "invalid state field")
             key = check_id(s.get("id"))
             require(key not in ids, f"duplicate state {key}")
             ids.add(key)

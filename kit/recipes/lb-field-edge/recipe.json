@@ -1,0 +1,680 @@
+{
+  "id": "lb-field-edge",
+  "name": "Field margin",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/plantings.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A small patch of changing wildflowers, centred on the planting area.",
+  "tags": [
+    "landscape",
+    "environment",
+    "wildflowers",
+    "poppies",
+    "grasses",
+    "meadow",
+    "blooms",
+    "seasons",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 17,
+    "elevation": 22
+  },
+  "summary": "A small patch of changing wildflowers, centred on the planting area.",
+  "parts": [
+    {
+      "id": "lb-meadow-grass",
+      "state": "green",
+      "translation": [
+        -0.014,
+        0.0,
+        0.035
+      ],
+      "rotation": [
+        0.0,
+        0.11320321,
+        0.0,
+        0.99357186
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ]
+    },
+    {
+      "id": "lb-fine-fescue",
+      "state": "green",
+      "translation": [
+        0.55,
+        0.0,
+        -0.31
+      ],
+      "rotation": [
+        0.0,
+        0.27563736,
+        0.0,
+        0.9612617
+      ],
+      "scale": [
+        0.83,
+        0.83,
+        0.83
+      ]
+    },
+    {
+      "id": "lb-field-poppy",
+      "state": "scarlet",
+      "translation": [
+        -0.39,
+        0.0,
+        -0.25
+      ],
+      "rotation": [
+        0.0,
+        0.31730466,
+        0.0,
+        0.94832366
+      ],
+      "scale": [
+        0.83,
+        0.83,
+        0.83
+      ]
+    },
+    {
+      "id": "lb-field-poppy",
+      "state": "scarlet",
+      "translation": [
+        0.082,
+        0.0,
+        -0.12
+      ],
+      "rotation": [
+        0.0,
+        -0.27563736,
+        0.0,
+        0.9612617
+      ],
+      "scale": [
+        0.9299999999999999,
+        0.9299999999999999,
+        0.9299999999999999
+      ]
+    },
+    {
+      "id": "lb-field-poppy",
+      "state": "scarlet",
+      "translation": [
+        0.43,
+        0.0,
+        -0.11
+      ],
+      "rotation": [
+        0.0,
+        0.43837115,
+        0.0,
+        0.89879405
+      ],
+      "scale": [
+        0.83,
+        0.83,
+        0.83
+      ]
+    },
+    {
+      "id": "lb-field-poppy",
+      "state": "scarlet",
+      "translation": [
+        -0.23,
+        0.0,
+        0.196
+      ],
+      "rotation": [
+        0.0,
+        -0.14780941,
+        0.0,
+        0.98901586
+      ],
+      "scale": [
+        0.9299999999999999,
+        0.9299999999999999,
+        0.9299999999999999
+      ]
+    },
+    {
+      "id": "lb-lupine",
+      "state": "violet",
+      "translation": [
+        -0.206,
+        0.0,
+        -0.21
+      ],
+      "rotation": [
+        0.0,
+        0.15643447,
+        0.0,
+        0.98768834
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "lb-lupine",
+      "state": "violet",
+      "translation": [
+        0.33,
+        0.0,
+        -0.297
+      ],
+      "rotation": [
+        0.0,
+        0.65605903,
+        0.0,
+        0.75470958
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "lb-meadow-spray",
+      "state": "daisy",
+      "translation": [
+        0.173,
+        0.0,
+        0.219
+      ],
+      "rotation": [
+        0.0,
+        -0.12186934,
+        0.0,
+        0.99254615
+      ],
+      "scale": [
+        0.93,
+        0.93,
+        0.93
+      ]
+    },
+    {
+      "id": "lb-dandelion",
+      "state": "gold",
+      "translation": [
+        -0.055,
+        0.0,
+        0.276
+      ],
+      "rotation": [
+        0.0,
+        0.23344536,
+        0.0,
+        0.97236992
+      ],
+      "scale": [
+        0.93,
+        0.93,
+        0.93
+      ]
+    }
+  ],
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Poppies, lupines and daisies above the grass."
+    },
+    {
+      "id": "spring",
+      "name": "Spring",
+      "description": "Daffodils, bluebells and the last snowdrops.",
+      "parts": [
+        {
+          "id": "lb-meadow-grass",
+          "state": "green",
+          "translation": [
+            -0.014,
+            0.0,
+            0.035
+          ],
+          "rotation": [
+            0.0,
+            0.11320321,
+            0.0,
+            0.99357186
+          ],
+          "scale": [
+            0.74,
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "id": "lb-fine-fescue",
+          "state": "green",
+          "translation": [
+            0.55,
+            0.0,
+            -0.31
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ],
+          "scale": [
+            0.83,
+            0.83,
+            0.83
+          ]
+        },
+        {
+          "id": "lb-hoop-daffodil",
+          "state": "gold",
+          "translation": [
+            -0.27,
+            0.0,
+            -0.13
+          ],
+          "rotation": [
+            0.0,
+            -0.39073113,
+            0.0,
+            0.92050485
+          ]
+        },
+        {
+          "id": "lb-hoop-daffodil",
+          "state": "pheasant",
+          "translation": [
+            -0.15,
+            0.0,
+            0.041
+          ],
+          "rotation": [
+            0.0,
+            -0.04361939,
+            0.0,
+            0.99904822
+          ],
+          "scale": [
+            0.944,
+            0.944,
+            0.944
+          ]
+        },
+        {
+          "id": "lb-hoop-daffodil",
+          "state": "gold",
+          "translation": [
+            0.04,
+            0.0,
+            -0.16
+          ],
+          "rotation": [
+            0.0,
+            0.30901699,
+            0.0,
+            0.95105652
+          ],
+          "scale": [
+            0.888,
+            0.888,
+            0.888
+          ]
+        },
+        {
+          "id": "lb-hoop-daffodil",
+          "state": "pheasant",
+          "translation": [
+            0.24,
+            0.0,
+            -0.32
+          ],
+          "rotation": [
+            0.0,
+            0.62251464,
+            0.0,
+            0.78260816
+          ],
+          "scale": [
+            0.832,
+            0.832,
+            0.832
+          ]
+        },
+        {
+          "id": "lb-hoop-daffodil",
+          "state": "gold",
+          "translation": [
+            0.31,
+            0.0,
+            -0.21
+          ],
+          "rotation": [
+            0.0,
+            0.8571673,
+            0.0,
+            0.51503807
+          ],
+          "scale": [
+            0.776,
+            0.776,
+            0.776
+          ]
+        },
+        {
+          "id": "lb-wood-bluebell",
+          "translation": [
+            0.24,
+            0.0,
+            0.13
+          ],
+          "rotation": [
+            0.0,
+            0.28401534,
+            0.0,
+            0.95881973
+          ]
+        },
+        {
+          "id": "lb-wood-bluebell",
+          "translation": [
+            0.39,
+            0.0,
+            0.023
+          ],
+          "rotation": [
+            0.0,
+            0.62251464,
+            0.0,
+            0.78260816
+          ],
+          "scale": [
+            0.83,
+            0.83,
+            0.83
+          ]
+        },
+        {
+          "id": "lb-wood-bluebell",
+          "translation": [
+            -0.36,
+            0.0,
+            0.089
+          ],
+          "rotation": [
+            0.0,
+            -0.38268343,
+            0.0,
+            0.92387953
+          ],
+          "scale": [
+            0.76,
+            0.76,
+            0.76
+          ]
+        },
+        {
+          "id": "lb-snowdrop",
+          "translation": [
+            -0.17,
+            0.0,
+            0.23
+          ],
+          "rotation": [
+            0.0,
+            0.12186934,
+            0.0,
+            0.99254615
+          ],
+          "scale": [
+            1.26,
+            1.26,
+            1.26
+          ]
+        },
+        {
+          "id": "lb-snowdrop",
+          "translation": [
+            -0.082,
+            0.0,
+            0.323
+          ],
+          "rotation": [
+            0.0,
+            0.18223553,
+            0.0,
+            0.98325491
+          ],
+          "scale": [
+            1.26,
+            1.26,
+            1.26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "name": "Late summer",
+      "description": "Grain, poppy pods and the round seed head of a dandelion.",
+      "parts": [
+        {
+          "id": "lb-meadow-grass",
+          "state": "dry",
+          "translation": [
+            -0.014,
+            0.0,
+            0.035
+          ],
+          "rotation": [
+            0.0,
+            0.11320321,
+            0.0,
+            0.99357186
+          ],
+          "scale": [
+            0.74,
+            0.74,
+            0.74
+          ]
+        },
+        {
+          "id": "lb-fine-fescue",
+          "state": "dry",
+          "translation": [
+            0.55,
+            0.0,
+            -0.31
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ],
+          "scale": [
+            0.83,
+            0.83,
+            0.83
+          ]
+        },
+        {
+          "id": "lb-field-poppy",
+          "state": "pod",
+          "translation": [
+            -0.39,
+            0.0,
+            -0.25
+          ],
+          "rotation": [
+            0.0,
+            0.31730466,
+            0.0,
+            0.94832366
+          ],
+          "scale": [
+            0.83,
+            0.83,
+            0.83
+          ]
+        },
+        {
+          "id": "lb-field-poppy",
+          "state": "pod",
+          "translation": [
+            0.082,
+            0.0,
+            -0.12
+          ],
+          "rotation": [
+            0.0,
+            -0.27563736,
+            0.0,
+            0.9612617
+          ],
+          "scale": [
+            0.9299999999999999,
+            0.9299999999999999,
+            0.9299999999999999
+          ]
+        },
+        {
+          "id": "lb-field-poppy",
+          "state": "pod",
+          "translation": [
+            0.43,
+            0.0,
+            -0.11
+          ],
+          "rotation": [
+            0.0,
+            0.43837115,
+            0.0,
+            0.89879405
+          ],
+          "scale": [
+            0.83,
+            0.83,
+            0.83
+          ]
+        },
+        {
+          "id": "lb-field-poppy",
+          "state": "pod",
+          "translation": [
+            -0.23,
+            0.0,
+            0.196
+          ],
+          "rotation": [
+            0.0,
+            -0.14780941,
+            0.0,
+            0.98901586
+          ],
+          "scale": [
+            0.9299999999999999,
+            0.9299999999999999,
+            0.9299999999999999
+          ]
+        },
+        {
+          "id": "lb-wild-barley",
+          "state": "dry",
+          "translation": [
+            -0.206,
+            0.0,
+            -0.21
+          ],
+          "rotation": [
+            0.0,
+            0.15643447,
+            0.0,
+            0.98768834
+          ],
+          "scale": [
+            0.89,
+            0.89,
+            0.89
+          ]
+        },
+        {
+          "id": "lb-wild-barley",
+          "state": "dry",
+          "translation": [
+            0.33,
+            0.0,
+            -0.297
+          ],
+          "rotation": [
+            0.0,
+            0.65605903,
+            0.0,
+            0.75470958
+          ],
+          "scale": [
+            0.89,
+            0.89,
+            0.89
+          ]
+        },
+        {
+          "id": "lb-meadow-spray",
+          "state": "spent",
+          "translation": [
+            0.173,
+            0.0,
+            0.219
+          ],
+          "rotation": [
+            0.0,
+            -0.12186934,
+            0.0,
+            0.99254615
+          ],
+          "scale": [
+            0.93,
+            0.93,
+            0.93
+          ]
+        },
+        {
+          "id": "lb-dandelion",
+          "state": "clock",
+          "translation": [
+            -0.055,
+            0.0,
+            0.276
+          ],
+          "rotation": [
+            0.0,
+            0.23344536,
+            0.0,
+            0.97236992
+          ],
+          "scale": [
+            0.93,
+            0.93,
+            0.93
+          ]
+        }
+      ]
+    }
+  ]
+}

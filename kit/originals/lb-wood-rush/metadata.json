@@ -1,0 +1,52 @@
+{
+  "id": "lb-wood-rush",
+  "name": "Wood rush",
+  "category": "Nature",
+  "section": "Grasses",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/grasses.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Glossy woodland leaves splay out from a low crown beneath forked brown flowers.",
+  "tags": [
+    "grass",
+    "grasses",
+    "meadow",
+    "tuft",
+    "groundcover",
+    "environment",
+    "rush",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 17
+  },
+  "defaultState": "seed",
+  "states": [
+    {
+      "id": "seed",
+      "name": "Seed heads",
+      "description": "Glossy woodland leaves splay out from a low crown beneath forked brown flowers."
+    },
+    {
+      "id": "green",
+      "name": "New leaves",
+      "description": "The leafy crown before the stalks rise."
+    },
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Lower, straw-coloured grass after a dry spell."
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze",
+      "description": "A four-second loop with the outer tufts bending in the wind."
+    }
+  ]
+}

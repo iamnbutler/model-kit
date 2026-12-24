@@ -1,0 +1,47 @@
+{
+  "id": "lb-anemone",
+  "name": "Windflowers",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A trio of open violet flowers with dark centres and divided leaves.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "anemone",
+    "violet",
+    "purple",
+    "pink",
+    "red",
+    "spring",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 23,
+    "elevation": 35
+  },
+  "defaultState": "purple",
+  "states": [
+    {
+      "id": "purple",
+      "name": "Violet",
+      "description": "A trio of open violet flowers with dark centres and divided leaves."
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "description": "Rose-red flowers with pale throats around the stamens."
+    }
+  ]
+}

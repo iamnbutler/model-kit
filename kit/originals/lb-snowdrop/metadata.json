@@ -1,0 +1,45 @@
+{
+  "id": "lb-snowdrop",
+  "name": "Snowdrop clump",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Pendulous white bells have a ring of green on the three shorter inner petals.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "snowdrops",
+    "white",
+    "spring",
+    "bulbs",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 17,
+    "elevation": 12
+  },
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Pendulous white bells have a ring of green on the three shorter inner petals."
+    },
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Five heads with the long outer petals drawn together."
+    }
+  ]
+}

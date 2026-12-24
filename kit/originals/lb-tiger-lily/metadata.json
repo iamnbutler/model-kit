@@ -1,0 +1,47 @@
+{
+  "id": "lb-tiger-lily",
+  "name": "Recurved lily",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Spotted orange petals turn back from six long rust-coloured anthers.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "lily",
+    "orange",
+    "cream",
+    "white",
+    "tiger",
+    "summer",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 23,
+    "elevation": 19
+  },
+  "defaultState": "tiger",
+  "states": [
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "description": "Spotted orange petals turn back from six long rust-coloured anthers."
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "description": "Pale trumpet-shaped flowers and a single unopened bud."
+    }
+  ]
+}

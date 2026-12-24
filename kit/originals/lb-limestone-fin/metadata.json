@@ -1,0 +1,43 @@
+{
+  "id": "lb-limestone-fin",
+  "name": "Limestone fin",
+  "category": "Nature",
+  "section": "Rocks",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fieldstone.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A narrow blade of pale rock with two short buttresses on its sunward face. Set the base at ground level.",
+  "tags": [
+    "rock",
+    "rocks",
+    "stone",
+    "formation",
+    "environment",
+    "limestone",
+    "chalk",
+    "pinnacle",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "A narrow blade of pale rock with two short buttresses on its sunward face. Set the base at ground level."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Wind-packed snow rests on the exposed ledges."
+    }
+  ]
+}

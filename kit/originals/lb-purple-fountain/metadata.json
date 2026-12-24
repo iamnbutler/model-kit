@@ -1,0 +1,52 @@
+{
+  "id": "lb-purple-fountain",
+  "name": "Purple fountain grass",
+  "category": "Nature",
+  "section": "Grasses",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/grasses.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Long, wine-coloured leaves bend under soft pink bottlebrush plumes.",
+  "tags": [
+    "grass",
+    "grasses",
+    "meadow",
+    "tuft",
+    "groundcover",
+    "environment",
+    "plume",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 17
+  },
+  "defaultState": "seed",
+  "states": [
+    {
+      "id": "seed",
+      "name": "Seed heads",
+      "description": "Long, wine-coloured leaves bend under soft pink bottlebrush plumes."
+    },
+    {
+      "id": "green",
+      "name": "New leaves",
+      "description": "The leafy crown before the stalks rise."
+    },
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Lower, straw-coloured grass after a dry spell."
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze",
+      "description": "A four-second loop with the outer tufts bending in the wind."
+    }
+  ]
+}

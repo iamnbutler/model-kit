@@ -39,7 +39,7 @@ def export(row, module):
         row.update(name=name, category=category, description=description.strip(),
                    tags=list(dict.fromkeys([*tags.split(), "low-poly"])),
                    preview=dict(azimuth=view[0], elevation=view[1]))
-        for field in ("family", "summary"):
+        for field in ("family", "summary", "section"):
             if field in notes:
                 row[field] = notes[field]
         recipe = row["kind"] == "recipe"

@@ -1,0 +1,67 @@
+{
+  "id": "lb-red-osier",
+  "name": "Red-osier dogwood",
+  "category": "Nature",
+  "section": "Shrubs & ferns",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/understory.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A wetland shrub with branching red stems. The clusters of small cream flowers open above the leaves.",
+  "tags": [
+    "shrub",
+    "shrubs",
+    "bush",
+    "undergrowth",
+    "understory",
+    "hedge",
+    "foliage",
+    "environment",
+    "osier",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 21
+  },
+  "defaultState": "flowering",
+  "states": [
+    {
+      "id": "flowering",
+      "name": "Flowering",
+      "description": "A wetland shrub with branching red stems. The clusters of small cream flowers open above the leaves."
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "A full cover of leaves before flowering.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Warm leaves on the same branching frame."
+    },
+    {
+      "id": "bare",
+      "name": "Bare",
+      "description": "The woody stems after leaf fall."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Fresh snow settles along the branches."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter green silhouette for a distant hedgerow."
+    }
+  ]
+}

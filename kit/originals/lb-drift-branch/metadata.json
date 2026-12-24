@@ -1,0 +1,47 @@
+{
+  "id": "lb-drift-branch",
+  "name": "Forked driftwood",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/deadwood.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A bleached branch with a broken foot. The long axis follows X.",
+  "tags": [
+    "woodland",
+    "forest",
+    "floor",
+    "bark",
+    "deadwood",
+    "trunk",
+    "environment",
+    "driftwood",
+    "branch",
+    "tide",
+    "beach",
+    "river",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 32,
+    "elevation": 24
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Bleached",
+      "description": "A bleached branch with a broken foot. The long axis follows X."
+    },
+    {
+      "id": "wet",
+      "name": "Tide line",
+      "description": "Darker wood and a colony of barnacles on one side."
+    }
+  ]
+}

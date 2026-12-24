@@ -1,0 +1,79 @@
+{
+  "id": "lb-wind-hawthorn",
+  "name": "Windblown hawthorn",
+  "category": "Nature",
+  "section": "Trees",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/timberline.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "The trunk bows into a low crown. Orient +X downwind along a ridge or a boundary.",
+  "tags": [
+    "tree",
+    "trees",
+    "woodland",
+    "forest",
+    "environment",
+    "windswept",
+    "hawthorn",
+    "hill",
+    "hedgerow",
+    "blossom",
+    "berries",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 18,
+    "elevation": 13
+  },
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "The trunk bows into a low crown. Orient +X downwind along a ridge or a boundary.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Summer · distant",
+      "description": "A lighter canopy for distant trees. Same root, trunk and main limbs."
+    },
+    {
+      "id": "flowering",
+      "name": "Flowering",
+      "description": "Open blossom clusters along the outer twigs."
+    },
+    {
+      "id": "fruiting",
+      "name": "Fruiting",
+      "description": "Ripening fruit hangs just below the summer leaves."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Warm autumn foliage on the same branches."
+    },
+    {
+      "id": "bare",
+      "name": "Bare",
+      "description": "The leaves have fallen, exposing the fine terminal forks."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Uneven snow rests along the tops of the exposed limbs."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Scorched bark and pale splinters on broken branches. The root remains in place."
+    }
+  ]
+}

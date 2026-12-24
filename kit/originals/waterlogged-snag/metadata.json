@@ -2,6 +2,7 @@
   "id": "waterlogged-snag",
   "kind": "model",
   "category": "Nature",
+  "section": "Waterways",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],

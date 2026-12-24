@@ -1,0 +1,51 @@
+{
+  "id": "lb-hollow-log",
+  "name": "Hollow log",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/deadwood.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A broken shell of bark with an open passage all the way through. The middle rests over the origin, length along X.",
+  "tags": [
+    "woodland",
+    "forest",
+    "floor",
+    "bark",
+    "deadwood",
+    "trunk",
+    "environment",
+    "log",
+    "fallen",
+    "snag",
+    "hollow",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": -59,
+    "elevation": 20
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "A broken shell of bark with an open passage all the way through. The middle rests over the origin, length along X."
+    },
+    {
+      "id": "brackets",
+      "name": "Shelf fungi",
+      "description": "Banded fungi growing along the outer bark."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Snow gathers along the upper side of the trunk."
+    }
+  ]
+}

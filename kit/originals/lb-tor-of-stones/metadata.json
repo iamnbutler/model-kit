@@ -1,0 +1,50 @@
+{
+  "id": "lb-tor-of-stones",
+  "name": "Granite tor",
+  "category": "Nature",
+  "section": "Rocks",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fieldstone.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Rounded blocks ride high on an uneven base. The top block leans to the left. Set the base at ground level.",
+  "tags": [
+    "rock",
+    "rocks",
+    "stone",
+    "formation",
+    "environment",
+    "granite",
+    "boulders",
+    "summit",
+    "weathered",
+    "pile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Rounded blocks ride high on an uneven base. The top block leans to the left. Set the base at ground level."
+    },
+    {
+      "id": "mossy",
+      "name": "Mossy",
+      "description": "Deep green cushions with short shoots and amber spore capsules grow across the shoulders."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Wind-packed snow rests on the exposed ledges."
+    }
+  ]
+}

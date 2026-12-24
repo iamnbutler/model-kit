@@ -1,0 +1,355 @@
+{
+  "id": "lb-duck-pond",
+  "name": "Duck pond",
+  "category": "Nature",
+  "section": "Waterways",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/waterside.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A sheltered pool framed by dogwood, reeds and a boulder. One four-metre cell.",
+  "tags": [
+    "landscape",
+    "environment",
+    "lily",
+    "water",
+    "ducks",
+    "mallard",
+    "reeds",
+    "bank",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 32
+  },
+  "summary": "A sheltered pool framed by dogwood, reeds and a boulder. One four-metre cell.",
+  "parts": [
+    {
+      "id": "lb-meadow-pond",
+      "state": "lilies"
+    },
+    {
+      "id": "lb-red-osier",
+      "state": "flowering",
+      "translation": [
+        -0.994,
+        0.0,
+        -1.488
+      ],
+      "rotation": [
+        0.0,
+        0.190809,
+        0.0,
+        0.98162718
+      ],
+      "scale": [
+        0.593,
+        0.593,
+        0.593
+      ]
+    },
+    {
+      "id": "lb-glacial-erratic",
+      "state": "mossy",
+      "translation": [
+        1.17,
+        0.0,
+        -1.276
+      ],
+      "rotation": [
+        0.0,
+        0.93667219,
+        0.0,
+        0.35020738
+      ],
+      "scale": [
+        0.571,
+        0.571,
+        0.571
+      ]
+    },
+    {
+      "id": "lb-cushion-moss",
+      "state": "green",
+      "translation": [
+        1.497,
+        0.0,
+        -0.63
+      ],
+      "rotation": [
+        0.0,
+        0.33380686,
+        0.0,
+        0.94264149
+      ],
+      "scale": [
+        0.872,
+        0.872,
+        0.872
+      ]
+    },
+    {
+      "id": "lb-river-paver",
+      "state": "wet",
+      "translation": [
+        -1.492,
+        0.0,
+        0.721
+      ],
+      "rotation": [
+        0.0,
+        -0.33380686,
+        0.0,
+        0.94264149
+      ],
+      "scale": [
+        0.97,
+        0.97,
+        0.97
+      ]
+    },
+    {
+      "id": "lb-bulrushes",
+      "translation": [
+        -0.655,
+        -0.14,
+        -0.684
+      ],
+      "rotation": [
+        0.0,
+        -0.1391731,
+        0.0,
+        0.99026807
+      ],
+      "scale": [
+        0.884,
+        0.884,
+        0.884
+      ]
+    },
+    {
+      "id": "lb-cotton-grass",
+      "translation": [
+        -1.496,
+        0.0,
+        0.887
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "lb-cotton-grass",
+      "translation": [
+        -1.352,
+        0.0,
+        1.136
+      ],
+      "rotation": [
+        0.0,
+        0.47715876,
+        0.0,
+        0.87881711
+      ],
+      "scale": [
+        0.885,
+        0.885,
+        0.885
+      ]
+    },
+    {
+      "id": "lb-river-sedge",
+      "state": "green",
+      "translation": [
+        1.38,
+        0.0,
+        0.814
+      ],
+      "rotation": [
+        0.0,
+        0.16504761,
+        0.0,
+        0.9862856
+      ],
+      "scale": [
+        0.751,
+        0.751,
+        0.751
+      ]
+    },
+    {
+      "id": "lb-mallard-hen",
+      "state": "watching",
+      "translation": [
+        -0.401,
+        -0.14,
+        -0.05
+      ],
+      "rotation": [
+        0.0,
+        0.94832366,
+        0.0,
+        0.31730466
+      ],
+      "scale": [
+        0.97,
+        0.97,
+        0.97
+      ]
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        -0.056,
+        -0.14,
+        0.248
+      ],
+      "rotation": [
+        0.0,
+        0.87881711,
+        0.0,
+        0.47715876
+      ]
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        0.043,
+        -0.14,
+        0.452
+      ],
+      "rotation": [
+        0.0,
+        0.9612617,
+        0.0,
+        0.27563736
+      ]
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        0.252,
+        -0.14,
+        0.423
+      ],
+      "rotation": [
+        0.0,
+        0.9953962,
+        0.0,
+        0.09584575
+      ]
+    }
+  ],
+  "defaultState": "brood",
+  "states": [
+    {
+      "id": "brood",
+      "name": "With ducklings",
+      "description": "Three ducklings follow the hen among the lily pads."
+    },
+    {
+      "id": "ice",
+      "name": "Frozen pond",
+      "description": "Only the red stems and snow-dusted banks remain above the ice.",
+      "parts": [
+        {
+          "id": "lb-meadow-pond",
+          "state": "ice"
+        },
+        {
+          "id": "lb-red-osier",
+          "state": "snowy",
+          "translation": [
+            -0.994,
+            0.0,
+            -1.488
+          ],
+          "rotation": [
+            0.0,
+            0.190809,
+            0.0,
+            0.98162718
+          ],
+          "scale": [
+            0.593,
+            0.593,
+            0.593
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "snowy",
+          "translation": [
+            1.17,
+            0.0,
+            -1.276
+          ],
+          "rotation": [
+            0.0,
+            0.93667219,
+            0.0,
+            0.35020738
+          ],
+          "scale": [
+            0.571,
+            0.571,
+            0.571
+          ]
+        },
+        {
+          "id": "lb-cushion-moss",
+          "state": "snowy",
+          "translation": [
+            1.497,
+            0.0,
+            -0.63
+          ],
+          "rotation": [
+            0.0,
+            0.33380686,
+            0.0,
+            0.94264149
+          ],
+          "scale": [
+            0.872,
+            0.872,
+            0.872
+          ]
+        },
+        {
+          "id": "lb-river-paver",
+          "state": "wet",
+          "translation": [
+            -1.492,
+            0.0,
+            0.721
+          ],
+          "rotation": [
+            0.0,
+            -0.33380686,
+            0.0,
+            0.94264149
+          ],
+          "scale": [
+            0.97,
+            0.97,
+            0.97
+          ]
+        }
+      ]
+    }
+  ]
+}

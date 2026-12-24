@@ -1,0 +1,64 @@
+{
+  "id": "lb-clifftop-pine",
+  "name": "Clifftop pine",
+  "category": "Nature",
+  "section": "Trees",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/needles.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A bent trunk under a high crown. Face +X away from the prevailing wind.",
+  "tags": [
+    "tree",
+    "trees",
+    "conifer",
+    "needles",
+    "forest",
+    "woodland",
+    "environment",
+    "pine",
+    "windswept",
+    "rock",
+    "coastal",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 22,
+    "elevation": 12
+  },
+  "defaultState": "green",
+  "states": [
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "A bent trunk under a high crown. Face +X away from the prevailing wind.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A single fan per branch at the same scale and origin."
+    },
+    {
+      "id": "cones",
+      "name": "With cones",
+      "description": "Brown cones hang below the outer boughs."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Pillows of fresh snow settle between the tips of the fans."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Only a blackened leader and short, snapped branches remain."
+    }
+  ]
+}

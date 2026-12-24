@@ -5,6 +5,7 @@
   "scale": "Metres, Y up.",
   "name": "Lily pad",
   "category": "Nature",
+  "section": "Waterways",
   "tags": [
     "lily",
     "pad",

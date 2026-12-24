@@ -5,6 +5,7 @@
   "scale": "Metres, Y up.",
   "name": "River cobble",
   "category": "Nature",
+  "section": "Rocks",
   "tags": [
     "river",
     "cobble",

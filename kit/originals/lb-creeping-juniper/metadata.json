@@ -1,0 +1,57 @@
+{
+  "id": "lb-creeping-juniper",
+  "name": "Creeping juniper",
+  "category": "Nature",
+  "section": "Shrubs & ferns",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/understory.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A low evergreen with uneven tiers of blue-green sprays. Place on a sunny ledge or at the edge of a stand.",
+  "tags": [
+    "shrub",
+    "shrubs",
+    "bush",
+    "undergrowth",
+    "understory",
+    "hedge",
+    "foliage",
+    "environment",
+    "juniper",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 21
+  },
+  "defaultState": "green",
+  "states": [
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "A low evergreen with uneven tiers of blue-green sprays. Place on a sunny ledge or at the edge of a stand.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "fruiting",
+      "name": "Berries",
+      "description": "Fruit replaces the flowers on the same branches."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Fresh snow settles along the branches."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter green silhouette for a distant hedgerow."
+    }
+  ]
+}

@@ -134,6 +134,7 @@ if (initial.has('state')) {
 }
 let scope = Object.hasOwn(shelves, initial.get('scope')) ? initial.get('scope') : 'models'
 let category = initial.get('category') || '',
+  section = initial.get('section') || '',
   ready = false
 search.value = initial.get('q') || ''
 const sorts = {
@@ -336,8 +337,40 @@ function sidebar() {
   names.forEach((name) => {
     facet($('#categories'), name, name, () => {
       category = category === name ? '' : name
+      section = ''
     })
   })
+}
+
+// Keep the complete set of sections available while searches and filters
+// narrow their counts. Reuse the controls so keyboard focus stays put.
+function showSections(filtered) {
+  const bar = $('#sections')
+  const names = new Set()
+  if (category) {
+    for (const item of records)
+      if (onShelf(item) && item.category === category && item.section) names.add(item.section)
+  }
+  if (!names.has(section)) section = ''
+  bar.hidden = !names.size
+  if (bar.hidden) return
+  const options = ['', ...[...names].sort(collator.compare)]
+  const buttons = bar.children
+  if (buttons.length !== options.length || options.some((name, i) => name !== buttons[i].dataset.value)) {
+    bar.replaceChildren()
+    for (const name of options) {
+      facet(bar, name, name || 'All', () => {
+        section = name
+      })
+    }
+  }
+  for (const button of buttons) {
+    const name = button.dataset.value
+    pressed(button, section === name)
+    button.querySelector('.total').textContent = filtered.filter(
+      item => item.category === category && (!name || item.section === name)
+    ).length
+  }
 }
 
 // Apply these rules to the same state views used for the cards and sorting.
@@ -488,6 +521,7 @@ function describeCard(model, link) {
     [
       model.name,
       model.category,
+      model.section,
       shelves[shelf(model)],
       sourceLabel(model),
       costSummary(model),
@@ -625,6 +659,9 @@ function showCards(progressive = false) {
         el = card(model)
         cardData.set(el, { model, state })
       }
+      // The category heading is already visible here. Keep the metadata
+      // line short enough to leave room for the state count on small cards.
+      if (model.section) el.querySelector('.category').textContent = category ? model.section : model.category
       if (model.family) {
         const count = families.get(model.family)
         familyButton(el, model, ready ? (count > 1 ? count : 0) : 1)
@@ -655,12 +692,14 @@ function render(resetScroll = true, progressive = false) {
   const active = Object.keys(rules).filter((key) => choices[key]).map((key) => [key, choices[key]])
   const selectedTags = [...tags]
   const tagged = queried.filter((m) => onShelf(m) && selectedTags.every((tag) => m.tags.includes(tag)))
-  const inCategory = (m) => !category || m.category === category
   const filtered = tagged.map((m) => matchingView(m, active)).filter(Boolean)
+  showSections(filtered)
+  const inCategory = (m) => (!category || m.category === category) && (!section || m.section === section)
   results = filtered.filter(inCategory)
   const filterCount = updateChoices(tagged.filter(inCategory), results, active)
+  const featuredRank = (m) => (category ? m.categoryRank ?? m.featured : m.featured)
   const compare = {
-    featured: (a, b) => (ranks ? ranks.get(a.id) - ranks.get(b.id) : a.featured - b.featured),
+    featured: (a, b) => (ranks ? ranks.get(a.id) - ranks.get(b.id) : featuredRank(a) - featuredRank(b)),
     name: () => 0,
     category: (a, b) => collator.compare(a.category, b.category),
     most: (a, b) => b.triangles - a.triangles,
@@ -676,8 +715,9 @@ function render(resetScroll = true, progressive = false) {
     ' ' +
     shelves[scope].toLowerCase() +
     (category ? ' in ' + category : '') +
+    (section ? ' · ' + section : '') +
     (tags.size ? ' tagged ' + selectedTags.join(', ') : '')
-  if (!selected) pageInfo([category || (scope !== 'models' ? shelves[scope] : ''), ...selectedTags].filter(Boolean).join(' · '))
+  if (!selected) pageInfo([category || (scope !== 'models' ? shelves[scope] : ''), section, ...selectedTags].filter(Boolean).join(' · '))
   sorts.featured = ranks ? 'Relevance' : 'Featured'
   order.title = 'Sort by · ' + sorts[order.value]
   order.setAttribute('aria-description', sorts[order.value])
@@ -695,6 +735,7 @@ function render(resetScroll = true, progressive = false) {
   for (const [key, val] of Object.entries({
     scope: scope === 'models' ? '' : scope,
     category,
+    section,
     q: search.value.trim(),
     sort: order.value === 'featured' ? '' : order.value,
   })) {
@@ -709,7 +750,7 @@ function render(resetScroll = true, progressive = false) {
   if (resetScroll && !selected) $('#results').scrollTop = 0
   families.clear()
   showHero(scope === 'models' && order.value === 'featured' && !category && !filterCount && !ranks)
-  if (order.value === 'featured' && !filterCount && !ranks && scope !== 'favorites') {
+  if (order.value === 'featured' && !section && !filterCount && !ranks && scope !== 'favorites') {
     // A search, filter or explicit sort requests individual results.
     results = results.filter((m) => {
       if (!m.family) return true
@@ -767,8 +808,11 @@ function clearFilters() {
 }
 function changeShelf(s) {
   const focused = $('#empty').contains(document.activeElement)
+  // Follow the same section from objects to their arrangements. The new
+  // shelf's sidebar and section list drop filters that no longer apply.
+  const keepSections = !$('#sections').hidden && s !== 'favorites' && scope !== 'favorites'
   scope = s
-  category = ''
+  if (!keepSections) category = ''
   resetChoices()
   drawer()
   if (ready) sidebar()
@@ -1122,11 +1166,12 @@ function details(model, switching) {
   pageInfo(title, title + '. ' + description)
   position()
   $('#name').textContent = model.name
-  $('#category span').textContent = model.category
+  $('#category span').textContent = [model.category, model.section].filter(Boolean).join(' · ')
   $('#category').onclick = () =>
     back(() => {
       scope = shelf(model)
       category = model.category
+      section = model.section || ''
       resetChoices()
       search.value = ''
       if (ready) sidebar()

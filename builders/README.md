@@ -29,3 +29,23 @@ Use a new directory outside `kit/` each time. Previews are separate.
 
 Simulated cloth also needs a C++17 compiler named `c++`. The builder
 compiles [drape.cpp](shared/drape.cpp) in a temporary directory.
+
+## Edit a planting or terrain tile
+
+[Wildflowers](models/wildflowers.py) defines three stem tips in `SOCKETS`.
+Each gives the position, outward direction and flower radius in metres.
+[Plantings](models/plantings.py) uses the same tips for `mixed_heads`.
+It turns each detached flower's +Y axis to the stem direction and scales
+its 55 mm radius to fit. When moving a tip, export both the stems and the
+arrangement.
+
+```sh
+python3 builders/export.py lb-meadow-spray -o _work/stems
+python3 builders/export.py lb-mixed-wildflowers -o _work/flowers
+```
+
+[Trails](models/trails.py) and [brooks](models/brooks.py) share the edge
+profiles in [wildground.py](shared/wildground.py). Use `Tile.surface(x, z)`
+for the actual mesh height under a placed object. See
+[waterside.py](models/waterside.py) for a crossing and waterfall, and the
+[placement guide](../kit/README.md#nature) for connection directions.

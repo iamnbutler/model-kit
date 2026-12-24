@@ -1,0 +1,44 @@
+{
+  "id": "lb-ink-caps",
+  "name": "Ink caps",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fungi.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Bell-shaped caps turn black and drip from the edges as they open.",
+  "tags": [
+    "mushroom",
+    "mushrooms",
+    "fungi",
+    "fungus",
+    "forest",
+    "floor",
+    "woodland",
+    "environment",
+    "ink",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 31,
+    "elevation": 14
+  },
+  "defaultState": "grown",
+  "states": [
+    {
+      "id": "grown",
+      "name": "Mature",
+      "description": "Bell-shaped caps turn black and drip from the edges as they open."
+    },
+    {
+      "id": "young",
+      "name": "Young",
+      "description": "Early growth from the same points."
+    }
+  ]
+}

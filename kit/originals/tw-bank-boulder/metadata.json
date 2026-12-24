@@ -5,6 +5,7 @@
   "scale": "Metres, Y up.",
   "name": "Bank boulder",
   "category": "Nature",
+  "section": "Rocks",
   "tags": [
     "bank",
     "boulder",

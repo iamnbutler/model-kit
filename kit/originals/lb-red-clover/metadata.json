@@ -1,0 +1,53 @@
+{
+  "id": "lb-red-clover",
+  "name": "Clover patch",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A carpet of trefoils with three rose-pink heads.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "groundcover",
+    "clover",
+    "pink",
+    "white",
+    "four",
+    "leaf",
+    "lawn",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 19,
+    "elevation": 36
+  },
+  "defaultState": "red",
+  "states": [
+    {
+      "id": "red",
+      "name": "Pink",
+      "description": "A carpet of trefoils with three rose-pink heads."
+    },
+    {
+      "id": "white",
+      "name": "Cream",
+      "description": "Pale heads and fresh green leaflets."
+    },
+    {
+      "id": "lucky",
+      "name": "Four-leaf",
+      "description": "No blooms. One stem among the others carries a fourth leaf."
+    }
+  ]
+}

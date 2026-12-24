@@ -1,0 +1,51 @@
+{
+  "id": "lb-trail-turn",
+  "name": "Footpath corner",
+  "category": "Nature",
+  "section": "Paths & trails",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/trails.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A quarter turn from −Z to +X. Four-metre square centred at grass level. Rotate in quarter turns.",
+  "tags": [
+    "path",
+    "trail",
+    "footpath",
+    "terrain",
+    "tile",
+    "road",
+    "paving",
+    "flagstone",
+    "modular",
+    "grass",
+    "environment",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 27,
+    "elevation": 40
+  },
+  "defaultState": "earth",
+  "states": [
+    {
+      "id": "earth",
+      "name": "Worn earth",
+      "description": "A quarter turn from −Z to +X. Four-metre square centred at grass level. Rotate in quarter turns."
+    },
+    {
+      "id": "stone",
+      "name": "Flagstone",
+      "description": "Hand-set slabs follow the grade of the path."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Boot prints cross packed snow between tufts of dry grass."
+    }
+  ]
+}

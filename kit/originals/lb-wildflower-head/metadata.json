@@ -1,0 +1,69 @@
+{
+  "id": "lb-wildflower-head",
+  "name": "Wildflower head",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Ivory rays around a yellow pollen button. Mount at the calyx with +Y along the stem.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "daisy",
+    "cosmos",
+    "chicory",
+    "susan",
+    "pink",
+    "white",
+    "blue",
+    "yellow",
+    "ray",
+    "petals",
+    "seed",
+    "calyx",
+    "bloom",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 21,
+    "elevation": 52
+  },
+  "defaultState": "daisy",
+  "states": [
+    {
+      "id": "daisy",
+      "name": "Oxeye daisy",
+      "description": "Ivory rays around a yellow pollen button. Mount at the calyx with +Y along the stem."
+    },
+    {
+      "id": "cosmos",
+      "name": "Rose cosmos",
+      "description": "Eight fluted pink petals with a crimson eye. Mount at the calyx with +Y along the stem."
+    },
+    {
+      "id": "chicory",
+      "name": "Blue chicory",
+      "description": "Split blue rays around a ring of pale forked stamens. Mount at the calyx with +Y along the stem."
+    },
+    {
+      "id": "susan",
+      "name": "Black-eyed Susan",
+      "description": "Recurved amber rays under a dark, raised cone. Mount at the calyx with +Y along the stem."
+    },
+    {
+      "id": "spent",
+      "name": "Seed heads",
+      "description": "The dry centre after the petals fall. Mount at the calyx with +Y along the stem."
+    }
+  ]
+}

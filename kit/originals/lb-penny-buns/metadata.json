@@ -1,0 +1,44 @@
+{
+  "id": "lb-penny-buns",
+  "name": "Penny buns",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fungi.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A broad chestnut cap and a young companion, with thick, swollen stems.",
+  "tags": [
+    "mushroom",
+    "mushrooms",
+    "fungi",
+    "fungus",
+    "forest",
+    "floor",
+    "woodland",
+    "environment",
+    "bolete",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 31,
+    "elevation": 14
+  },
+  "defaultState": "grown",
+  "states": [
+    {
+      "id": "grown",
+      "name": "Mature",
+      "description": "A broad chestnut cap and a young companion, with thick, swollen stems."
+    },
+    {
+      "id": "young",
+      "name": "Young",
+      "description": "Early growth from the same points."
+    }
+  ]
+}

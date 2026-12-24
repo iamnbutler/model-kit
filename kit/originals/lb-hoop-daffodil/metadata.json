@@ -1,0 +1,48 @@
+{
+  "id": "lb-hoop-daffodil",
+  "name": "Trumpet daffodils",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Two fluted trumpets nod above a tuft of narrow leaves.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "daffodil",
+    "narcissus",
+    "spring",
+    "bulb",
+    "yellow",
+    "orange",
+    "white",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 9,
+    "elevation": 21
+  },
+  "defaultState": "gold",
+  "states": [
+    {
+      "id": "gold",
+      "name": "Golden",
+      "description": "Two fluted trumpets nod above a tuft of narrow leaves."
+    },
+    {
+      "id": "pheasant",
+      "name": "Orange rim",
+      "description": "Ivory stars around tangerine trumpets with frilled rims."
+    }
+  ]
+}

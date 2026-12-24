@@ -1,0 +1,76 @@
+{
+  "id": "lb-meadow-spray",
+  "name": "Meadow wildflowers",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Eight fluted pink petals with a crimson eye. Three stems share a single planting point.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "daisy",
+    "cosmos",
+    "chicory",
+    "susan",
+    "pink",
+    "white",
+    "blue",
+    "yellow",
+    "ray",
+    "petals",
+    "seed",
+    "spray",
+    "stem",
+    "meadow",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 14,
+    "elevation": 23
+  },
+  "summary": "The three leafed stems keep their shape as the heads change. The separate Wildflower head fits each tip.",
+  "defaultState": "cosmos",
+  "states": [
+    {
+      "id": "cosmos",
+      "name": "Rose cosmos",
+      "description": "Eight fluted pink petals with a crimson eye. Three stems share a single planting point."
+    },
+    {
+      "id": "daisy",
+      "name": "Oxeye daisy",
+      "description": "Ivory rays around a yellow pollen button. Three stems share a single planting point."
+    },
+    {
+      "id": "chicory",
+      "name": "Blue chicory",
+      "description": "Split blue rays around a ring of pale forked stamens. Three stems share a single planting point."
+    },
+    {
+      "id": "susan",
+      "name": "Black-eyed Susan",
+      "description": "Recurved amber rays under a dark, raised cone. Three stems share a single planting point."
+    },
+    {
+      "id": "spent",
+      "name": "Seed heads",
+      "description": "The dry centre after the petals fall. Three stems share a single planting point."
+    },
+    {
+      "id": "bare",
+      "name": "Bare stems",
+      "description": "Three curved stems ready for new heads. The tallest tip is at (0.036, 0.438, −0.042) m."
+    }
+  ]
+}

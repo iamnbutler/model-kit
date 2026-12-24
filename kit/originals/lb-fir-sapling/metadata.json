@@ -1,0 +1,59 @@
+{
+  "id": "lb-fir-sapling",
+  "name": "Fir sapling",
+  "category": "Nature",
+  "section": "Trees",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/needles.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A young fir with widely spaced whorls and a soft, bright tip. Set between the roots of taller trees.",
+  "tags": [
+    "tree",
+    "trees",
+    "conifer",
+    "needles",
+    "forest",
+    "woodland",
+    "environment",
+    "fir",
+    "sapling",
+    "young",
+    "seedling",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 22,
+    "elevation": 12
+  },
+  "defaultState": "green",
+  "states": [
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "A young fir with widely spaced whorls and a soft, bright tip. Set between the roots of taller trees.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A single fan per branch at the same scale and origin."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Pillows of fresh snow settle between the tips of the fans."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Only a blackened leader and short, snapped branches remain."
+    }
+  ]
+}

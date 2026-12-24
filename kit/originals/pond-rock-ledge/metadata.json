@@ -2,6 +2,7 @@
   "id": "pond-rock-ledge",
   "kind": "model",
   "category": "Nature",
+  "section": "Rocks",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],

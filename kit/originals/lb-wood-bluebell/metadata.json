@@ -1,0 +1,48 @@
+{
+  "id": "lb-wood-bluebell",
+  "name": "Woodland bluebells",
+  "category": "Nature",
+  "section": "Flowers",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/wildflowers.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Three bowed stems, each tipped with a bud above six nodding bells.",
+  "tags": [
+    "flowers",
+    "flower",
+    "flora",
+    "wildflower",
+    "plant",
+    "environment",
+    "bluebells",
+    "blue",
+    "bell",
+    "purple",
+    "pink",
+    "woodland",
+    "spring",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 13,
+    "elevation": 23
+  },
+  "defaultState": "indigo",
+  "states": [
+    {
+      "id": "indigo",
+      "name": "Indigo",
+      "description": "Three bowed stems, each tipped with a bud above six nodding bells."
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac pink",
+      "description": "Soft pink bells with reflexed pale tips."
+    }
+  ]
+}

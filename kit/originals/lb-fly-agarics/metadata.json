@@ -1,0 +1,44 @@
+{
+  "id": "lb-fly-agarics",
+  "name": "Fly agarics",
+  "category": "Nature",
+  "section": "Forest floor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/fungi.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Three scarlet caps with raised white scales, cream gills and little skirts.",
+  "tags": [
+    "mushroom",
+    "mushrooms",
+    "fungi",
+    "fungus",
+    "forest",
+    "floor",
+    "woodland",
+    "environment",
+    "scarlet",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 31,
+    "elevation": 14
+  },
+  "defaultState": "grown",
+  "states": [
+    {
+      "id": "grown",
+      "name": "Mature",
+      "description": "Three scarlet caps with raised white scales, cream gills and little skirts."
+    },
+    {
+      "id": "young",
+      "name": "Young",
+      "description": "Early growth from the same points."
+    }
+  ]
+}
