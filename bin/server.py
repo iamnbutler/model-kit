@@ -5,6 +5,7 @@ import io
 import json
 import re
 import shutil
+import subprocess
 import tempfile
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs
@@ -24,6 +25,30 @@ TYPES = {
     ".glb": "model/gltf-binary",
     ".zip": "application/zip",
 }
+
+
+def gallery_rows(**options):
+    """Use the first appearance of each ID on main, even after edits or new states."""
+    rows = catalog.load(**options)
+    if not (ROOT / ".git").exists() or not shutil.which("git"):
+        return rows
+
+    # One history walk for the entire gallery. Newest first, so the oldest addition wins.
+    history = subprocess.run(
+        ["git", "log", "--first-parent", "--no-renames", "--diff-filter=A", "--format=%ct",
+         "--name-only", "--", "kit/originals/*/metadata.json", "kit/sourced/*/metadata.json",
+         "kit/recipes/*/recipe.json"],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    if history.returncode == 0:
+        for line in history.stdout.splitlines():
+            if line.isdecimal():
+                timestamp = int(line)
+            elif line.startswith("kit/"):
+                key = line.split("/")[2]
+                if key in rows:
+                    rows[key]["addedAt"] = timestamp
+    return rows
 
 
 def links(row):
@@ -105,7 +130,7 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/featured.json":
             return self.json(featured(rows))
         if path in ("/catalog.json", "/api/search"):
-            rows = self.server.rows = catalog.load()
+            rows = self.server.rows = gallery_rows()
             if path == "/catalog.json":
                 return self.json([card(row) for row in rows.values()])
             return self.search(rows, args, state)
@@ -179,6 +204,6 @@ def serve(port=None):
             raise
         server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
     with server:
-        server.rows = catalog.load()
+        server.rows = gallery_rows()
         print(f"Model Kit   http://127.0.0.1:{server.server_port}/\nPress Ctrl-C to stop.", flush=True)
         server.serve_forever()

@@ -103,6 +103,37 @@ class GalleryExport(unittest.TestCase):
                        check=True, capture_output=True)
         self.assertEqual(before, files(other))
 
+    @unittest.skipUnless(shutil.which("git"), "requires Git history")
+    def test_date_added_survives_edits_and_is_shared_by_a_batch(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for folder in ("bin", "app", "kit"):
+                shutil.copytree(self.root / folder, root / folder)
+
+            def git(*args, date=1000000000):
+                env = dict(os.environ, GIT_AUTHOR_DATE=f"{date} +0000", GIT_COMMITTER_DATE=f"{date} +0000")
+                subprocess.run(["git", "-c", "user.name=Test", "-c", "user.email=test@example.org",
+                                "-c", "commit.gpgsign=false", *args], cwd=root, env=env, check=True,
+                               capture_output=True)
+
+            git("init")
+            houseboat = root / "kit/originals/lb-canal-houseboat/metadata.json"
+            original = houseboat.read_bytes()
+            houseboat.write_bytes(original + b"\n")
+            git("add", "kit/originals")
+            git("commit", "-m", "Original models")
+            git("add", "kit/sourced", "kit/recipes")
+            git("commit", "-m", "Sourced model and recipe", date=1000000100)
+            houseboat.write_bytes(original)
+            git("commit", "-am", "Edit an older model", date=1000000200)
+            subprocess.run([*self.command, "site"], cwd=root, check=True, capture_output=True)
+            cards = json.loads((root / "site/catalog.json").read_bytes())
+            for row in cards:
+                self.assertEqual(row["addedAt"], 1000000000 if row["scope"] == "originals" else 1000000100)
+                self.assertNotIn("addedAt", self.cards[row["id"]])  # Export without Git metadata
+            self.assertEqual((root / "site/downloads/model-kit.zip").read_bytes(),
+                             (self.site / "downloads/model-kit.zip").read_bytes())
+
     def test_incremental_downloads_follow_changed_components(self):
         self.addCleanup(setattr, sys, "path", sys.path.copy())
         sys.path.insert(0, str(ROOT / "bin"))

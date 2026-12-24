@@ -63,7 +63,7 @@ def export(output, *, reuse=None, measurements=None):
         if not reuse or not reuse(url, [path]):
             shutil.copyfile(catalog.regular(path), target(url))
 
-    rows = catalog.load(validate=True, measurements=measurements)
+    rows = server.gallery_rows(validate=True, measurements=measurements)
     for name in APP_FILES:
         copy(catalog.ROOT / "app" / name, "/" + name)
     for path in downloads.kit_files(rows):
