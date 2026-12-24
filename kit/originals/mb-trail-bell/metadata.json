@@ -1,0 +1,24 @@
+{
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "id": "mb-trail-bell",
+  "name": "Trail bell",
+  "category": "Architecture",
+  "tags": [
+    "bell",
+    "bronze",
+    "oak",
+    "village"
+  ],
+  "description": "A patinated bronze bell in a pegged oak frame. Origin under the stone plinth.",
+  "license": "CC0-1.0",
+  "provenance": "Original hand-shaped procedural joinery with vertex pigments and local brushwork.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

@@ -1,0 +1,23 @@
+{
+  "preview": {
+    "azimuth": 32,
+    "elevation": 11
+  },
+  "id": "mb-fellside-pine",
+  "name": "Fellside pine",
+  "category": "Nature",
+  "tags": [
+    "conifer",
+    "pine",
+    "tree"
+  ],
+  "description": "Tiered sprays of needles on a tall tapered trunk. Pivot at soil level.",
+  "license": "CC0-1.0",
+  "provenance": "Original procedural growth with folded sprays and isolated brush-painted tiles.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

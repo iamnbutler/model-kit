@@ -1,0 +1,23 @@
+{
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "id": "mb-fluted-pumpkin",
+  "name": "Fluted pumpkin",
+  "category": "Food",
+  "tags": [
+    "pumpkin",
+    "harvest",
+    "garden"
+  ],
+  "description": "A ribbed orange squash with a crooked green stalk. Pivot at the ground.",
+  "license": "CC0-1.0",
+  "provenance": "Original fluted surface of revolution and carved stalk with vertex pigments.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

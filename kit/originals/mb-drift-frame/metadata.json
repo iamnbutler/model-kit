@@ -1,0 +1,24 @@
+{
+  "preview": {
+    "azimuth": 20,
+    "elevation": 15
+  },
+  "id": "mb-drift-frame",
+  "name": "Housed drift frame",
+  "category": "Architecture",
+  "tags": [
+    "mining",
+    "timber",
+    "shoring",
+    "oak"
+  ],
+  "description": "Two splayed posts bed into a notched cap. Ground pivot at midspan, passage along Z.",
+  "license": "CC0-1.0",
+  "provenance": "Original swept oak sections with chipped corners, grain, surface normals and vertex shading.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

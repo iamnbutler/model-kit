@@ -1,0 +1,37 @@
+{
+  "preview": {
+    "azimuth": 38,
+    "elevation": 30
+  },
+  "id": "mb-drift-post",
+  "name": "Hewn oak post",
+  "category": "Architecture",
+  "tags": [
+    "mining",
+    "timber",
+    "shoring",
+    "oak"
+  ],
+  "description": "A heavy support with paired checks. Both cuts rise along Y from the same foot.",
+  "license": "CC0-1.0",
+  "provenance": "Original swept oak sections with chipped corners, grain, surface normals and vertex shading.",
+  "defaultState": "square",
+  "states": [
+    {
+      "id": "square",
+      "name": "Square end",
+      "description": "Full post with a flat sawn end."
+    },
+    {
+      "id": "broken",
+      "name": "Broken end",
+      "description": "Splintered crown with pale exposed wood."
+    }
+  ],
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

@@ -1,0 +1,23 @@
+{
+  "preview": {
+    "azimuth": 30,
+    "elevation": 35
+  },
+  "id": "mb-greywacke-long-heel",
+  "name": "Long heel greywacke",
+  "category": "Terrain",
+  "tags": [
+    "rock",
+    "greywacke",
+    "slab"
+  ],
+  "description": "A weathered greywacke slab with a bevelled crown. Pivot at bottom centre, feature face toward +Z.",
+  "license": "CC0-1.0",
+  "provenance": "Original cut planes and bevels with baked three-axis brushwork, weathering and joint shading.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

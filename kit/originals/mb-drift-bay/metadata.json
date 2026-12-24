@@ -1,0 +1,24 @@
+{
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "id": "mb-drift-bay",
+  "name": "Braced drift bay",
+  "category": "Architecture",
+  "tags": [
+    "mining",
+    "timber",
+    "shoring",
+    "oak"
+  ],
+  "description": "Two frames joined by side rails, knee braces and split lower rails. Ground pivot halfway along the 4.25 m bay.",
+  "license": "CC0-1.0",
+  "provenance": "Original swept oak sections with chipped corners, grain, surface normals and vertex shading.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

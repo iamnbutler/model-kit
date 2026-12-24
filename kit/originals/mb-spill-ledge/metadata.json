@@ -1,0 +1,24 @@
+{
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "id": "mb-spill-ledge",
+  "name": "Wet spill ledge",
+  "category": "Terrain",
+  "tags": [
+    "rock",
+    "waterfall",
+    "gritstone",
+    "ledge"
+  ],
+  "description": "Dark water-worn ledges dip across a shelf. Front toward +Z. Sink the open base into the riverbed.",
+  "license": "CC0-1.0",
+  "provenance": "Original swept rock sections with baked brushwork, wet stone tints and chipped lips.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

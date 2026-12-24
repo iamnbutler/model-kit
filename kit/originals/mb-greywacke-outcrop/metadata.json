@@ -1,0 +1,23 @@
+{
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "id": "mb-greywacke-outcrop",
+  "name": "Outcrop greywacke",
+  "category": "Terrain",
+  "tags": [
+    "rock",
+    "greywacke",
+    "cliff"
+  ],
+  "description": "A weathered greywacke cliff with a layered scarp. Pivot at bottom centre, feature face toward +Z.",
+  "license": "CC0-1.0",
+  "provenance": "Original cut planes and bevels with baked three-axis brushwork, weathering and joint shading.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

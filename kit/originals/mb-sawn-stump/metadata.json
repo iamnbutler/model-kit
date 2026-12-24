@@ -1,0 +1,24 @@
+{
+  "preview": {
+    "azimuth": 27,
+    "elevation": 39
+  },
+  "id": "mb-sawn-stump",
+  "name": "Sawn stump",
+  "category": "Nature",
+  "tags": [
+    "tree",
+    "stump",
+    "moss",
+    "roots"
+  ],
+  "description": "Exposed heartwood, moss and a spreading root flare. Pivot at soil level.",
+  "license": "CC0-1.0",
+  "provenance": "Original procedural growth with folded sprays and isolated brush-painted tiles.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

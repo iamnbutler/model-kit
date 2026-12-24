@@ -1,0 +1,24 @@
+{
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "id": "mb-orchard-wall",
+  "name": "Orchard wall",
+  "category": "Architecture",
+  "tags": [
+    "garden",
+    "stone",
+    "wall",
+    "coping"
+  ],
+  "description": "Two courses of rubble and a pale coping. Nominal length 6 m along X, origin at ground centre.",
+  "license": "CC0-1.0",
+  "provenance": "Original cut stone geometry with vertex tints, painted colour and surface normals.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

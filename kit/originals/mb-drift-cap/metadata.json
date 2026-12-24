@@ -1,0 +1,24 @@
+{
+  "preview": {
+    "azimuth": 38,
+    "elevation": -28
+  },
+  "id": "mb-drift-cap",
+  "name": "Housed oak cap",
+  "category": "Architecture",
+  "tags": [
+    "mining",
+    "timber",
+    "shoring",
+    "oak"
+  ],
+  "description": "Twin seats in the lower edge of a 5.68 m beam. Pivot at the centre, length along X.",
+  "license": "CC0-1.0",
+  "provenance": "Original swept oak sections with chipped corners, grain, surface normals and vertex shading.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

@@ -1,0 +1,24 @@
+{
+  "preview": {
+    "azimuth": 21,
+    "elevation": 13
+  },
+  "id": "mb-washing-line",
+  "name": "Dyer’s washing line",
+  "category": "Garden",
+  "tags": [
+    "clothes",
+    "laundry",
+    "fence",
+    "cloth"
+  ],
+  "description": "Five pegged pieces of washing hang from a sagging line over three fence bays. Ground pivot at midspan.",
+  "license": "CC0-1.0",
+  "provenance": "Original timber and rope geometry with folded cloth, woven paint and vertex dyes.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

@@ -1,0 +1,24 @@
+{
+  "preview": {
+    "azimuth": 67,
+    "elevation": 9
+  },
+  "id": "mb-sheaf-sign",
+  "name": "Hanging sheaf sign",
+  "category": "Signs & decor",
+  "tags": [
+    "sign",
+    "wheat",
+    "bracket",
+    "timber"
+  ],
+  "description": "A golden sheaf on both sides of a teal board. The pivot is at the wall bracket, projecting along +Z.",
+  "license": "CC0-1.0",
+  "provenance": "Original hand-shaped procedural joinery with vertex pigments and local brushwork.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

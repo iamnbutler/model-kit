@@ -1,0 +1,23 @@
+{
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "id": "mb-trailing-fern",
+  "name": "Trailing fern",
+  "category": "Nature",
+  "tags": [
+    "fern",
+    "hanging",
+    "leaves"
+  ],
+  "description": "Long blades arch over a ledge toward +Z. Pivot where the roots meet the lip.",
+  "license": "CC0-1.0",
+  "provenance": "Original curved leaf strips with a painted gradient along each folded blade.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

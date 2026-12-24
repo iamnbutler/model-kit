@@ -1,0 +1,23 @@
+{
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "id": "mb-rail-fence",
+  "name": "Braced rail fence",
+  "category": "Garden",
+  "tags": [
+    "fence",
+    "rails",
+    "timber"
+  ],
+  "description": "Two bays with a diagonal end brace. Ground pivot between the outer posts, 2.86 m apart along X.",
+  "license": "CC0-1.0",
+  "provenance": "Original hand-shaped procedural joinery with vertex pigments and local brushwork.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

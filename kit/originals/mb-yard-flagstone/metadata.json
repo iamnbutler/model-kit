@@ -1,0 +1,23 @@
+{
+  "preview": {
+    "azimuth": 24,
+    "elevation": 48
+  },
+  "id": "mb-yard-flagstone",
+  "name": "Yard flagstone",
+  "category": "Terrain",
+  "tags": [
+    "stone",
+    "paving",
+    "path"
+  ],
+  "description": "A single worn paving stone. Set the origin on the path surface to bury the base.",
+  "license": "CC0-1.0",
+  "provenance": "Original cut stone geometry with vertex tints, painted colour and surface normals.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}

@@ -1,0 +1,24 @@
+{
+  "preview": {
+    "azimuth": 32,
+    "elevation": 22
+  },
+  "id": "mb-rail-stop",
+  "name": "Brass-banded rail stop",
+  "category": "Transport",
+  "tags": [
+    "mining",
+    "railway",
+    "buffer",
+    "oak"
+  ],
+  "description": "An oak end stop strapped across both rails. Place at rail height, centred across the track.",
+  "license": "CC0-1.0",
+  "provenance": "Original flat-faced timber and metal straps with vertex colours.",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Minebound",
+  "source": "Minebound · Valley",
+  "credit": "Minebound art team"
+}
