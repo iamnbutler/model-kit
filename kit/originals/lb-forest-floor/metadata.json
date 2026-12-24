@@ -1,0 +1,59 @@
+{
+  "id": "lb-forest-floor",
+  "name": "Forest floor",
+  "category": "Terrain",
+  "section": "Ground surfaces",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/habitats.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Last year’s leaves and small chestnut caps. A tangle of roots emerges through a layer of leaf mould. 4 m square, all edges level.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "ground",
+    "floor",
+    "surface",
+    "grass",
+    "tile",
+    "woodland",
+    "leaves",
+    "mulch",
+    "leaf",
+    "litter",
+    "tree",
+    "roots",
+    "mushrooms",
+    "fallen",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 27,
+    "elevation": 31
+  },
+  "summary": "A tangle of roots emerges through a layer of leaf mould. 4 m square, all edges level.",
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Last year’s leaves and small chestnut caps. A tangle of roots emerges through a layer of leaf mould. 4 m square, all edges level."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "A fresh layer of russet leaves. A tangle of roots emerges through a layer of leaf mould. 4 m square, all edges level."
+    },
+    {
+      "id": "snowy",
+      "name": "Winter",
+      "description": "Dry stalks in the snow. A tangle of roots emerges through a layer of leaf mould. 4 m square, all edges level."
+    }
+  ]
+}

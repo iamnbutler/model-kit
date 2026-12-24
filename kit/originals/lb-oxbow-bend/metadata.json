@@ -1,0 +1,59 @@
+{
+  "id": "lb-oxbow-bend",
+  "name": "Long meander",
+  "category": "Terrain",
+  "section": "Water features",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/headwaters.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "The surface current moves downstream. A winding river has cut away the outer bank of each bend. 8 m square. Both ends of the brook meet level banks at ±Z.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "stream",
+    "river",
+    "brook",
+    "water",
+    "rapids",
+    "alpine",
+    "tile",
+    "oxbow",
+    "bend",
+    "switchback",
+    "meander",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": -21,
+    "elevation": 34
+  },
+  "summary": "A winding river has cut away the outer bank of each bend. 8 m square. Both ends of the brook meet level banks at ±Z.",
+  "defaultState": "flow",
+  "states": [
+    {
+      "id": "flow",
+      "name": "Running water",
+      "description": "The surface current moves downstream. A winding river has cut away the outer bank of each bend. 8 m square. Both ends of the brook meet level banks at ±Z.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "ice",
+      "name": "Frozen",
+      "description": "Cracked ice winds between snow-covered rocks. A winding river has cut away the outer bank of each bend. 8 m square. Both ends of the brook meet level banks at ±Z."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter moving current for the far bank. A winding river has cut away the outer bank of each bend. 8 m square. Both ends of the brook meet level banks at ±Z."
+    }
+  ]
+}

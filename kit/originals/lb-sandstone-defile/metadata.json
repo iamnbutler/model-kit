@@ -1,0 +1,58 @@
+{
+  "id": "lb-sandstone-defile",
+  "name": "Red sandstone gorge",
+  "category": "Terrain",
+  "section": "Cliffs & caves",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/redlands.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Wind has worn away the soft layers under the ledges. An 8 m square. Join an earth trail to the middle of either Z edge. The path bends between the walls.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "canyon",
+    "stone",
+    "sandstone",
+    "cliff",
+    "desert",
+    "arid",
+    "rock",
+    "escarpment",
+    "erosion",
+    "mesa",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 14,
+    "elevation": 26
+  },
+  "summary": "An 8 m square. Join an earth trail to the middle of either Z edge. The path bends between the walls.",
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Wind has worn away the soft layers under the ledges. An 8 m square. Join an earth trail to the middle of either Z edge. The path bends between the walls.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "A thin ledge of snow sits on each exposed crown. An 8 m square. Join an earth trail to the middle of either Z edge. The path bends between the walls."
+    },
+    {
+      "id": "distant",
+      "name": "Dry, distant",
+      "description": "The dry profile simplified for distant bluffs. An 8 m square. Join an earth trail to the middle of either Z edge. The path bends between the walls."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "lb-bluff-recess",
+  "name": "Recess in the cliff",
+  "category": "Terrain",
+  "section": "Cliffs & caves",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/escarpments.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Exposed stone and small flowers. A 4 m square. Inside corner. Both negative edges stand 2 m high. The sheltered floor opens towards +X, +Z.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "cliff",
+    "crag",
+    "ledge",
+    "rock",
+    "bluff",
+    "wall",
+    "steep",
+    "shelf",
+    "geology",
+    "stone",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 45,
+    "elevation": 21
+  },
+  "summary": "A 4 m square. Inside corner. Both negative edges stand 2 m high. The sheltered floor opens towards +X, +Z.",
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Grass",
+      "description": "Exposed stone and small flowers. A 4 m square. Inside corner. Both negative edges stand 2 m high. The sheltered floor opens towards +X, +Z."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Snow holds to the upper faces and smaller ledges. A 4 m square. Inside corner. Both negative edges stand 2 m high. The sheltered floor opens towards +X, +Z."
+    }
+  ]
+}

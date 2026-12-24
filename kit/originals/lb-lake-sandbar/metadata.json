@@ -1,0 +1,53 @@
+{
+  "id": "lb-lake-sandbar",
+  "name": "Driftwood sandbar",
+  "category": "Terrain",
+  "section": "Shorelines",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/lakeshore.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Small wavelets catch the light. A sandbar in open water. All four edges meet lake water. 4 m square, origin at bank level.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "shore",
+    "lake",
+    "beach",
+    "water",
+    "edge",
+    "riverbank",
+    "coast",
+    "bank",
+    "tile",
+    "driftwood",
+    "island",
+    "shoal",
+    "sand",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 37,
+    "elevation": 38
+  },
+  "summary": "A sandbar in open water. All four edges meet lake water. 4 m square, origin at bank level.",
+  "defaultState": "flow",
+  "states": [
+    {
+      "id": "flow",
+      "name": "Open water",
+      "description": "Small wavelets catch the light. A sandbar in open water. All four edges meet lake water. 4 m square, origin at bank level."
+    },
+    {
+      "id": "ice",
+      "name": "Frozen",
+      "description": "Still ice with a network of fine fractures. A sandbar in open water. All four edges meet lake water. 4 m square, origin at bank level."
+    }
+  ]
+}

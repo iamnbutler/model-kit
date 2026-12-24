@@ -32,12 +32,12 @@ def positions(row):
     return (struct.unpack_from("<3f", data, start + i * stride) for i in range(attr["count"]))
 
 
-def edges(row):
+def edges(row, half=2):
     """Collect the upper surface at each joint, ignoring the soil underneath."""
     sides = [{}, {}, {}, {}]
     for x, y, z in positions(row):
         for side, (distance, along) in zip(sides, ((-z, x), (x, z), (z, x), (-x, z))):
-            if distance == 2:
+            if distance == half:
                 t = round(along, 5)
                 side[t] = max(y, side.get(t, -1))
     return sides
@@ -164,3 +164,104 @@ class Nature(unittest.TestCase):
                         rise = uphill.get(key, 0) if i == 0 else 0
                         actual = {t: round(y - rise, 5) for t, y in edge.items()}
                         self.assertEqual(actual, profiles[code], (key, view["state"], i))
+
+
+class Terrain(unittest.TestCase):
+    """Compare the actual upper edges of exported GLBs at the shared grid spacing."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.rows = catalog.load()
+
+    def test_joins_including_corners_and_lighter_states(self):
+        def profile(key, side=0):
+            return edges(self.rows["lb-" + key])[side]
+
+        level = profile("meadow-ground")
+        path = profile("trail-straight")
+        brook = profile("brook-straight")
+        slope = profile("brook-rapids", 1)
+        cliff = profile("brook-falls", 1)
+        lake = {t: -0.14 for t in level}
+        bank = profile("shell-beach", 1)
+        self.assertEqual(bank[-2], 0)
+        self.assertAlmostEqual(bank[2], -0.14)
+        self.assertGreater(bank[0], bank[2])
+        self.assertLess(bank[0], bank[-2])
+
+        def raised(side, height):
+            return {t: y + height for t, y in side.items()}
+
+        def check(names, sides, half=2):
+            for name in names.split():
+                for view in catalog.views(self.rows["lb-" + name]):
+                    for i, (actual, expected) in enumerate(zip(edges(view, half), sides)):
+                        with self.subTest(name=name, state=view["state"], edge=i):
+                            self.assertEqual(actual.keys(), expected.keys())
+                            self.assertLess(max(abs(actual[t] - y) for t, y in expected.items()), 1e-5)
+
+        # Order is −Z, +X, +Z, −X. The coordinate along each edge increases with X or Z.
+        check("hill-knoll forest-floor alpine-pasture peat-bog clay-pan lava-field mineral-spring",
+              [level] * 4)
+        for wall, spur, hollow, rise, side in [
+            ("moor-rise scree-fan", "hill-spur", "hill-hollow", 1, slope),
+            ("bluff-wall bluff-ledge basalt-steps", "bluff-turn", "bluff-recess", 2, cliff),
+        ]:
+            high = raised(level, rise)
+            check(wall, [high, side, level, side])
+            check(spur, [side, level, level, side])
+            check(hollow, [high, side, side, high])
+
+        check("open-water lake-skerry lake-sandbar beaver-lodge", [lake] * 4)
+        check("shell-beach shingle-bank mudflats willow-roots rock-pools", [level, bank, lake, bank])
+        check("brook-mouth", [brook, bank, lake, bank])
+        check("landing-beach", [path, bank, lake, bank])
+        check("shore-cove", [level, bank, bank, level])
+        check("shore-point", [bank, lake, lake, bank])
+
+        # The larger pieces still use 10 cm steps and centred 4 m openings.
+        def extend(side):
+            return {i / 10: side.get(i / 10, 0) for i in range(-40, 41)}
+
+        flat, road, stream = map(extend, [level, path, brook])
+        ridge = edges(self.rows["lb-wind-ridge"], 4)[1]
+        self.assertEqual(ridge.keys(), flat.keys())
+        self.assertAlmostEqual(ridge[0], 1.97)
+        check("rolling-downs terraced-hill dune-field", [flat] * 4, 4)
+        check("wind-ridge", [flat, ridge, flat, ridge], 4)
+        check("shepherd-pass", [road, ridge, road, ridge], 4)
+        check("ridge-end", [flat, flat, flat, ridge], 4)
+        check("sandstone-defile", [road, flat, road, flat], 4)
+        check("plunge-basin oxbow-bend", [stream, flat, stream, flat], 4)
+        for name, upper, lower in [
+            ("high-falls", cliff, cliff), ("stair-cascade", cliff, slope), ("boulder-run", slope, slope),
+        ]:
+            side = {round(t - 2, 1): y + lower[-2] for t, y in upper.items()}
+            side.update({round(t + 2, 1): y for t, y in lower.items()})
+            check(name, [raised(stream, side[-4]), side, stream, side], 4)
+
+    def test_larch_falls_keeps_its_trees_in_place(self):
+        row = self.rows["lb-larch-falls"]
+        self.assertEqual([s["id"] for s in row["states"]], ["spring", "summer", "autumn", "winter"])
+        for view in catalog.views(row):
+            self.assertEqual(view["animated"], view["state"] != "winter")
+            for tree in ("golden-larch", "fir-sapling", "mountain-rowan", "crabapple"):
+                original, = (p for p in row["parts"] if p["id"] == "lb-" + tree)
+                selected, = (p for p in view["parts"] if p["id"] == original["id"])
+                self.assertEqual(selected, dict(original, state=selected["state"]))
+
+    def test_open_water_moves_and_ice_stays_still(self):
+        for name in ("high-falls", "stair-cascade", "boulder-run", "plunge-basin", "oxbow-bend",
+                     "open-water", "beaver-lodge", "brook-mouth", "peat-bog"):
+            model = self.rows["lb-" + name]
+            self.assertTrue(catalog.select(model, "flow")["animated"], name)
+            self.assertFalse(catalog.select(model, "ice")["animated"], name)
+
+    def test_detail_changes_keep_the_same_playback_mode(self):
+        for name in ("high-falls", "stair-cascade", "boulder-run", "plunge-basin", "oxbow-bend",
+                     "open-water", "long-pass", "shepherd-pass", "dune-field"):
+            row = self.rows["lb-" + name]
+            self.assertIn("distant", row["states"][0]["lods"])
+            distant = catalog.select(row, "distant")
+            self.assertLess(distant["triangles"], row["triangles"], name)
+            self.assertEqual(distant["animated"], row["animated"], name)

@@ -1,0 +1,348 @@
+{
+  "id": "lb-crag-road",
+  "name": "Under the mountain",
+  "category": "Terrain",
+  "section": "Cliffs & caves",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/terrainplots.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A path runs through both openings of the limestone arch. The grass and path tiles form a 12 × 8 m rectangle.",
+  "tags": [
+    "terrain",
+    "landscape",
+    "nature",
+    "scene",
+    "environment",
+    "arrangement",
+    "cave",
+    "arch",
+    "stone",
+    "tunnel",
+    "passage",
+    "path",
+    "trail",
+    "mountain",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 13,
+    "elevation": 16
+  },
+  "summary": "A path runs through both openings of the limestone arch. The grass and path tiles form a 12 × 8 m rectangle.",
+  "parts": [
+    {
+      "id": "lb-karst-passage",
+      "state": "summer",
+      "translation": [
+        0.0,
+        -0.055,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-trail-straight",
+      "state": "earth",
+      "translation": [
+        0.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        -4.0,
+        0.0,
+        -2.0
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        4.0,
+        0.0,
+        -2.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-trail-straight",
+      "state": "earth",
+      "translation": [
+        0.0,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        -4.0,
+        0.0,
+        2.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        4.0,
+        0.0,
+        2.0
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-blue-spruce",
+      "state": "green",
+      "translation": [
+        -4.82,
+        -0.024,
+        1.36
+      ],
+      "rotation": [
+        0.0,
+        0.43837115,
+        0.0,
+        0.89879405
+      ],
+      "scale": [
+        0.77,
+        0.77,
+        0.77
+      ]
+    },
+    {
+      "id": "lb-fir-sapling",
+      "state": "green",
+      "translation": [
+        4.11,
+        -0.021,
+        2.14
+      ],
+      "rotation": [
+        0.0,
+        0.94832366,
+        0.0,
+        0.31730466
+      ],
+      "scale": [
+        1.27,
+        1.27,
+        1.27
+      ]
+    },
+    {
+      "id": "lb-glacial-erratic",
+      "state": "mossy",
+      "translation": [
+        4.72,
+        -0.078,
+        1.56
+      ],
+      "rotation": [
+        0.0,
+        -0.15643447,
+        0.0,
+        0.98768834
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    }
+  ],
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Climbing plants trail over the entrance."
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "Snow settles on the ground and branches.",
+      "parts": [
+        {
+          "id": "lb-karst-passage",
+          "state": "snowy",
+          "translation": [
+            0.0,
+            -0.055,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-trail-straight",
+          "state": "snowy",
+          "translation": [
+            0.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-meadow-ground",
+          "state": "snowy",
+          "translation": [
+            -4.0,
+            0.0,
+            -2.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-meadow-ground",
+          "state": "snowy",
+          "translation": [
+            4.0,
+            0.0,
+            -2.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-trail-straight",
+          "state": "snowy",
+          "translation": [
+            0.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "lb-meadow-ground",
+          "state": "snowy",
+          "translation": [
+            -4.0,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-meadow-ground",
+          "state": "snowy",
+          "translation": [
+            4.0,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-blue-spruce",
+          "state": "snowy",
+          "translation": [
+            -4.82,
+            -0.024,
+            1.36
+          ],
+          "rotation": [
+            0.0,
+            0.43837115,
+            0.0,
+            0.89879405
+          ],
+          "scale": [
+            0.77,
+            0.77,
+            0.77
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "snowy",
+          "translation": [
+            4.11,
+            -0.021,
+            2.14
+          ],
+          "rotation": [
+            0.0,
+            0.94832366,
+            0.0,
+            0.31730466
+          ],
+          "scale": [
+            1.27,
+            1.27,
+            1.27
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "snowy",
+          "translation": [
+            4.72,
+            -0.078,
+            1.56
+          ],
+          "rotation": [
+            0.0,
+            -0.15643447,
+            0.0,
+            0.98768834
+          ],
+          "scale": [
+            0.79,
+            0.79,
+            0.79
+          ]
+        }
+      ]
+    }
+  ]
+}

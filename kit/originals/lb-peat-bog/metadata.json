@@ -1,0 +1,52 @@
+{
+  "id": "lb-peat-bog",
+  "name": "Peat bog",
+  "category": "Terrain",
+  "section": "Ground surfaces",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/habitats.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "White tufts above moving reflections. Three dark pools among hummocks of cotton grass. Level banks on every side of a 4 m square.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "grass",
+    "ground",
+    "surface",
+    "wetland",
+    "peat",
+    "bog",
+    "moor",
+    "mire",
+    "marsh",
+    "moss",
+    "cotton",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 31,
+    "elevation": 36
+  },
+  "summary": "Three dark pools among hummocks of cotton grass. Level banks on every side of a 4 m square.",
+  "defaultState": "flow",
+  "states": [
+    {
+      "id": "flow",
+      "name": "Wet summer",
+      "description": "White tufts above moving reflections. Three dark pools among hummocks of cotton grass. Level banks on every side of a 4 m square."
+    },
+    {
+      "id": "ice",
+      "name": "Winter",
+      "description": "Brown sedges and frozen peat pools. Three dark pools among hummocks of cotton grass. Level banks on every side of a 4 m square."
+    }
+  ]
+}

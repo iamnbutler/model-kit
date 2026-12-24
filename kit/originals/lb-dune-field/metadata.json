@@ -1,0 +1,58 @@
+{
+  "id": "lb-dune-field",
+  "name": "Crescent dunes",
+  "category": "Terrain",
+  "section": "Ground surfaces",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/drifts.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Fine ripples cross a windward slope. Three overlapping ridges and sparse grass bent downwind. The 8 m square returns to grass level on all sides.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "windswept",
+    "dune",
+    "sand",
+    "desert",
+    "beach",
+    "ripple",
+    "drift",
+    "ground",
+    "arid",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": -29,
+    "elevation": 23
+  },
+  "summary": "Three overlapping ridges and sparse grass bent downwind. The 8 m square returns to grass level on all sides.",
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Sand",
+      "description": "Fine ripples cross a windward slope. Three overlapping ridges and sparse grass bent downwind. The 8 m square returns to grass level on all sides.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "snowy",
+      "name": "Snow",
+      "description": "Wind-packed snow covers the sand. Three overlapping ridges and sparse grass bent downwind. The 8 m square returns to grass level on all sides."
+    },
+    {
+      "id": "distant",
+      "name": "Sand, distant",
+      "description": "A lighter silhouette for a distant ridge. Three overlapping ridges and sparse grass bent downwind. The 8 m square returns to grass level on all sides."
+    }
+  ]
+}

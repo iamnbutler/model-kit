@@ -1,0 +1,62 @@
+{
+  "id": "lb-ridge-end",
+  "name": "Ridge end",
+  "category": "Terrain",
+  "section": "Hills & slopes",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/foothills.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Tufts of green grass and small flowers between the rocks. The ridge enters this 8 m square from −X and tapers towards +X. The other three edges meet grass.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "hill",
+    "height",
+    "grassland",
+    "slope",
+    "grassy",
+    "meadow",
+    "ridge",
+    "highland",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "summary": "The ridge enters this 8 m square from −X and tapers towards +X. The other three edges meet grass.",
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Tufts of green grass and small flowers between the rocks. The ridge enters this 8 m square from −X and tapers towards +X. The other three edges meet grass.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Copper grass on the dry slopes. The ridge enters this 8 m square from −X and tapers towards +X. The other three edges meet grass."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "The drifts collect against exposed stones. The ridge enters this 8 m square from −X and tapers towards +X. The other three edges meet grass."
+    },
+    {
+      "id": "distant",
+      "name": "Summer, distant",
+      "description": "A lighter summer silhouette without the foreground stems. The ridge enters this 8 m square from −X and tapers towards +X. The other three edges meet grass."
+    }
+  ]
+}

@@ -58,6 +58,16 @@ Choose **Nature** in the gallery, then narrow the results to **Trees**, **Paths 
 
 See the [Nature placement guide](kit/README.md#nature) for joining terrain, swapping flower heads and changing seasons.
 
+## Terrain
+
+Choose **Terrain** for hills, cliffs, caves, shorelines, water and ground surfaces. The 4 m and 8 m tiles connect to the trails and brooks in Nature. See the [placement guide](kit/README.md#terrain) for matching heights, corners and waterlines.
+
+<p>
+  <a href="kit/recipes/lb-larch-falls/"><img src="kit/recipes/lb-larch-falls/preview.webp" width="32%" alt="Blossoming crabapple below the four-metre Larch Falls"></a>
+  <a href="kit/recipes/lb-crag-road/"><img src="kit/recipes/lb-crag-road/preview.webp" width="32%" alt="Trail passing through a limestone arch"></a>
+  <a href="kit/recipes/lb-beaver-lake/"><img src="kit/recipes/lb-beaver-lake/preview.webp" width="32%" alt="Beaver lodge inside four joined shore corners"></a>
+</p>
+
 ## Add a model
 
 Put a GLB, a WebP still and a `metadata.json` like this together. A transparent 500 × 400 image works well in the grid.

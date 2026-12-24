@@ -1,0 +1,639 @@
+{
+  "id": "lb-beaver-lake",
+  "name": "Beaver lake",
+  "category": "Terrain",
+  "section": "Shorelines",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/terrainplots.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "Four inward corners and four banks enclose a lake. Each side has a different waterline.",
+  "tags": [
+    "terrain",
+    "landscape",
+    "nature",
+    "scene",
+    "environment",
+    "arrangement",
+    "lake",
+    "cove",
+    "closed",
+    "shore",
+    "beaver",
+    "lodge",
+    "wetland",
+    "island",
+    "pond",
+    "bank",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 25,
+    "elevation": 39
+  },
+  "summary": "Four inward corners and four banks enclose a lake. Each side has a different waterline.",
+  "parts": [
+    {
+      "id": "lb-shore-cove",
+      "state": "flow",
+      "translation": [
+        -4.0,
+        0.0,
+        -4.0
+      ]
+    },
+    {
+      "id": "lb-shore-cove",
+      "state": "flow",
+      "translation": [
+        4.0,
+        0.0,
+        -4.0
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-shore-cove",
+      "state": "flow",
+      "translation": [
+        -4.0,
+        0.0,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-shore-cove",
+      "state": "flow",
+      "translation": [
+        4.0,
+        0.0,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-willow-roots",
+      "state": "flow",
+      "translation": [
+        0.0,
+        0.0,
+        -4.0
+      ]
+    },
+    {
+      "id": "lb-mudflats",
+      "state": "flow",
+      "translation": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-shingle-bank",
+      "state": "flow",
+      "translation": [
+        -4.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-shell-beach",
+      "state": "flow",
+      "translation": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-beaver-lodge",
+      "state": "flow"
+    },
+    {
+      "id": "lb-mountain-rowan",
+      "state": "distant",
+      "translation": [
+        -4.61,
+        0.062734,
+        -4.38
+      ],
+      "rotation": [
+        0.0,
+        0.94264149,
+        0.0,
+        0.33380686
+      ],
+      "scale": [
+        0.97,
+        0.97,
+        0.97
+      ]
+    },
+    {
+      "id": "lb-glacial-erratic",
+      "state": "dry",
+      "translation": [
+        3.49,
+        -0.0109542,
+        -4.01
+      ],
+      "rotation": [
+        0.0,
+        0.50753836,
+        0.0,
+        0.86162916
+      ],
+      "scale": [
+        0.77,
+        0.77,
+        0.77
+      ]
+    },
+    {
+      "id": "lb-fallen-birch",
+      "state": "dry",
+      "translation": [
+        -4.36,
+        0.0582731,
+        4.15
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ],
+      "scale": [
+        0.76,
+        0.76,
+        0.76
+      ]
+    },
+    {
+      "id": "lb-wind-hawthorn",
+      "state": "distant",
+      "translation": [
+        4.74,
+        0.0045833,
+        -4.79
+      ],
+      "rotation": [
+        0.0,
+        -0.190809,
+        0.0,
+        0.98162718
+      ],
+      "scale": [
+        0.82,
+        0.82,
+        0.82
+      ]
+    }
+  ],
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "A beaver lodge sits among the reeds."
+    },
+    {
+      "id": "spring",
+      "name": "Before the lodge",
+      "description": "The middle of the lake is open water.",
+      "parts": [
+        {
+          "id": "lb-shore-cove",
+          "state": "flow",
+          "translation": [
+            -4.0,
+            0.0,
+            -4.0
+          ]
+        },
+        {
+          "id": "lb-shore-cove",
+          "state": "flow",
+          "translation": [
+            4.0,
+            0.0,
+            -4.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-shore-cove",
+          "state": "flow",
+          "translation": [
+            -4.0,
+            0.0,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-shore-cove",
+          "state": "flow",
+          "translation": [
+            4.0,
+            0.0,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-willow-roots",
+          "state": "flow",
+          "translation": [
+            0.0,
+            0.0,
+            -4.0
+          ]
+        },
+        {
+          "id": "lb-mudflats",
+          "state": "flow",
+          "translation": [
+            4.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-shingle-bank",
+          "state": "flow",
+          "translation": [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-shell-beach",
+          "state": "flow",
+          "translation": [
+            0.0,
+            0.0,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-open-water",
+          "state": "flow"
+        },
+        {
+          "id": "lb-mountain-rowan",
+          "state": "flowering",
+          "translation": [
+            -4.61,
+            0.062734,
+            -4.38
+          ],
+          "rotation": [
+            0.0,
+            0.94264149,
+            0.0,
+            0.33380686
+          ],
+          "scale": [
+            0.97,
+            0.97,
+            0.97
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "dry",
+          "translation": [
+            3.49,
+            -0.0109542,
+            -4.01
+          ],
+          "rotation": [
+            0.0,
+            0.50753836,
+            0.0,
+            0.86162916
+          ],
+          "scale": [
+            0.77,
+            0.77,
+            0.77
+          ]
+        },
+        {
+          "id": "lb-fallen-birch",
+          "state": "dry",
+          "translation": [
+            -4.36,
+            0.0582731,
+            4.15
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ],
+          "scale": [
+            0.76,
+            0.76,
+            0.76
+          ]
+        },
+        {
+          "id": "lb-wind-hawthorn",
+          "state": "distant",
+          "translation": [
+            4.74,
+            0.0045833,
+            -4.79
+          ],
+          "rotation": [
+            0.0,
+            -0.190809,
+            0.0,
+            0.98162718
+          ],
+          "scale": [
+            0.82,
+            0.82,
+            0.82
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "Ice closes around the sticks.",
+      "parts": [
+        {
+          "id": "lb-shore-cove",
+          "state": "ice",
+          "translation": [
+            -4.0,
+            0.0,
+            -4.0
+          ]
+        },
+        {
+          "id": "lb-shore-cove",
+          "state": "ice",
+          "translation": [
+            4.0,
+            0.0,
+            -4.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-shore-cove",
+          "state": "ice",
+          "translation": [
+            -4.0,
+            0.0,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-shore-cove",
+          "state": "ice",
+          "translation": [
+            4.0,
+            0.0,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-willow-roots",
+          "state": "ice",
+          "translation": [
+            0.0,
+            0.0,
+            -4.0
+          ]
+        },
+        {
+          "id": "lb-mudflats",
+          "state": "ice",
+          "translation": [
+            4.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-shingle-bank",
+          "state": "ice",
+          "translation": [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-shell-beach",
+          "state": "ice",
+          "translation": [
+            0.0,
+            0.0,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-beaver-lodge",
+          "state": "ice"
+        },
+        {
+          "id": "lb-mountain-rowan",
+          "state": "snowy",
+          "translation": [
+            -4.61,
+            0.062734,
+            -4.38
+          ],
+          "rotation": [
+            0.0,
+            0.94264149,
+            0.0,
+            0.33380686
+          ],
+          "scale": [
+            0.97,
+            0.97,
+            0.97
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "snowy",
+          "translation": [
+            3.49,
+            -0.0109542,
+            -4.01
+          ],
+          "rotation": [
+            0.0,
+            0.50753836,
+            0.0,
+            0.86162916
+          ],
+          "scale": [
+            0.77,
+            0.77,
+            0.77
+          ]
+        },
+        {
+          "id": "lb-fallen-birch",
+          "state": "snowy",
+          "translation": [
+            -4.36,
+            0.0582731,
+            4.15
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ],
+          "scale": [
+            0.76,
+            0.76,
+            0.76
+          ]
+        },
+        {
+          "id": "lb-wind-hawthorn",
+          "state": "bare",
+          "translation": [
+            4.74,
+            0.0045833,
+            -4.79
+          ],
+          "rotation": [
+            0.0,
+            -0.190809,
+            0.0,
+            0.98162718
+          ],
+          "scale": [
+            0.82,
+            0.82,
+            0.82
+          ]
+        }
+      ]
+    }
+  ]
+}

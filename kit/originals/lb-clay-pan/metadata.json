@@ -1,0 +1,58 @@
+{
+  "id": "lb-clay-pan",
+  "name": "Cracked clay",
+  "category": "Terrain",
+  "section": "Ground surfaces",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/earthworks.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "The plates curl upwards as the clay dries. Broken clay plates in two shallow hollows. 4 m square. All four sides meet level ground.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "drought",
+    "mud",
+    "parched",
+    "rain",
+    "earth",
+    "cracked",
+    "bare",
+    "soil",
+    "puddles",
+    "footprints",
+    "hare",
+    "ground",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 41
+  },
+  "summary": "Broken clay plates in two shallow hollows. 4 m square. All four sides meet level ground.",
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "The plates curl upwards as the clay dries. Broken clay plates in two shallow hollows. 4 m square. All four sides meet level ground."
+    },
+    {
+      "id": "rain",
+      "name": "After rain",
+      "description": "Two shallow pools fill with moving ripples. Broken clay plates in two shallow hollows. 4 m square. All four sides meet level ground."
+    },
+    {
+      "id": "snowy",
+      "name": "Hare tracks",
+      "description": "Hare prints cross fresh snow between the sedges. Broken clay plates in two shallow hollows. 4 m square. All four sides meet level ground."
+    }
+  ]
+}

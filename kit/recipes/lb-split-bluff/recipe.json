@@ -1,0 +1,297 @@
+{
+  "id": "lb-split-bluff",
+  "name": "Falls in the bluff",
+  "category": "Terrain",
+  "section": "Cliffs & caves",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/terrainplots.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A split rock face and a basalt staircase fit either side of Twin falls. The back edge rises two metres.",
+  "tags": [
+    "terrain",
+    "landscape",
+    "nature",
+    "scene",
+    "environment",
+    "arrangement",
+    "cliff",
+    "brook",
+    "falls",
+    "waterfall",
+    "rock",
+    "ledge",
+    "basalt",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 18,
+    "elevation": 19
+  },
+  "summary": "A split rock face and a basalt staircase fit either side of Twin falls. The back edge rises two metres.",
+  "parts": [
+    {
+      "id": "lb-bluff-wall",
+      "state": "summer",
+      "translation": [
+        -4.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-brook-falls",
+      "state": "flow"
+    },
+    {
+      "id": "lb-basalt-steps",
+      "state": "summer",
+      "translation": [
+        4.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-blue-spruce",
+      "state": "green",
+      "translation": [
+        -4.37,
+        2.0800748,
+        -1.41
+      ],
+      "rotation": [
+        0.0,
+        -0.59482279,
+        0.0,
+        0.80385686
+      ],
+      "scale": [
+        0.59,
+        0.59,
+        0.59
+      ]
+    },
+    {
+      "id": "lb-fir-sapling",
+      "state": "green",
+      "translation": [
+        -3.22,
+        1.9504823,
+        -1.23
+      ],
+      "rotation": [
+        0.0,
+        0.41469324,
+        0.0,
+        0.90996127
+      ],
+      "scale": [
+        1.19,
+        1.19,
+        1.19
+      ]
+    },
+    {
+      "id": "lb-mountain-rowan",
+      "state": "fruiting",
+      "translation": [
+        4.12,
+        2.0192293,
+        -1.49
+      ],
+      "rotation": [
+        0.0,
+        -0.58070296,
+        0.0,
+        0.81411552
+      ],
+      "scale": [
+        0.49,
+        0.49,
+        0.49
+      ]
+    },
+    {
+      "id": "lb-glacial-erratic",
+      "state": "mossy",
+      "translation": [
+        3.14,
+        -0.0397006,
+        1.43
+      ],
+      "rotation": [
+        0.0,
+        -0.30901699,
+        0.0,
+        0.95105652
+      ],
+      "scale": [
+        0.56,
+        0.56,
+        0.56
+      ]
+    },
+    {
+      "id": "lb-oak-stump",
+      "state": "shoots",
+      "translation": [
+        -3.57,
+        0.0118691,
+        1.24
+      ],
+      "rotation": [
+        0.0,
+        0.43837115,
+        0.0,
+        0.89879405
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    }
+  ],
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Rowan berries above running water."
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "Snow settles on the ground and branches.",
+      "parts": [
+        {
+          "id": "lb-bluff-wall",
+          "state": "snowy",
+          "translation": [
+            -4.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-brook-falls",
+          "state": "ice"
+        },
+        {
+          "id": "lb-basalt-steps",
+          "state": "snowy",
+          "translation": [
+            4.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-blue-spruce",
+          "state": "snowy",
+          "translation": [
+            -4.37,
+            2.0800748,
+            -1.41
+          ],
+          "rotation": [
+            0.0,
+            -0.59482279,
+            0.0,
+            0.80385686
+          ],
+          "scale": [
+            0.59,
+            0.59,
+            0.59
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "snowy",
+          "translation": [
+            -3.22,
+            1.9504823,
+            -1.23
+          ],
+          "rotation": [
+            0.0,
+            0.41469324,
+            0.0,
+            0.90996127
+          ],
+          "scale": [
+            1.19,
+            1.19,
+            1.19
+          ]
+        },
+        {
+          "id": "lb-mountain-rowan",
+          "state": "snowy",
+          "translation": [
+            4.12,
+            2.0192293,
+            -1.49
+          ],
+          "rotation": [
+            0.0,
+            -0.58070296,
+            0.0,
+            0.81411552
+          ],
+          "scale": [
+            0.49,
+            0.49,
+            0.49
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "snowy",
+          "translation": [
+            3.14,
+            -0.0397006,
+            1.43
+          ],
+          "rotation": [
+            0.0,
+            -0.30901699,
+            0.0,
+            0.95105652
+          ],
+          "scale": [
+            0.56,
+            0.56,
+            0.56
+          ]
+        },
+        {
+          "id": "lb-oak-stump",
+          "state": "snowy",
+          "translation": [
+            -3.57,
+            0.0118691,
+            1.24
+          ],
+          "rotation": [
+            0.0,
+            0.43837115,
+            0.0,
+            0.89879405
+          ],
+          "scale": [
+            0.79,
+            0.79,
+            0.79
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "lb-high-falls",
+  "name": "High falls",
+  "category": "Terrain",
+  "section": "Water features",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/headwaters.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Falling spray and ripples on a four-second loop. A high chute splits around a pinnacle and drops into a rocky bowl. 8 m square. Brook enters at −Z, 4 m up. Exit at +Z, bank level.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "stream",
+    "river",
+    "brook",
+    "water",
+    "rapids",
+    "alpine",
+    "tile",
+    "waterfall",
+    "large",
+    "split",
+    "curtain",
+    "plunge",
+    "gorge",
+    "slate",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 18,
+    "elevation": 21
+  },
+  "summary": "A high chute splits around a pinnacle and drops into a rocky bowl. 8 m square. Brook enters at −Z, 4 m up. Exit at +Z, bank level.",
+  "defaultState": "flow",
+  "states": [
+    {
+      "id": "flow",
+      "name": "Running water",
+      "description": "Falling spray and ripples on a four-second loop. A high chute splits around a pinnacle and drops into a rocky bowl. 8 m square. Brook enters at −Z, 4 m up. Exit at +Z, bank level.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "ice",
+      "name": "Frozen",
+      "description": "Ice hangs from the lip. The lower pool is frozen. A high chute splits around a pinnacle and drops into a rocky bowl. 8 m square. Brook enters at −Z, 4 m up. Exit at +Z, bank level."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter moving current for the far bank. A high chute splits around a pinnacle and drops into a rocky bowl. 8 m square. Brook enters at −Z, 4 m up. Exit at +Z, bank level."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "lb-boulder-run",
+  "name": "Boulder rapids",
+  "category": "Terrain",
+  "section": "Water features",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/headwaters.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "The surface current moves downstream. Fast, broken water zigzags around a line of boulders. 8 m square. Brook enters at −Z, 2 m up. Exit at +Z, bank level.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "stream",
+    "river",
+    "brook",
+    "water",
+    "rapids",
+    "alpine",
+    "tile",
+    "drop",
+    "whitewater",
+    "rocks",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 25,
+    "elevation": 31
+  },
+  "summary": "Fast, broken water zigzags around a line of boulders. 8 m square. Brook enters at −Z, 2 m up. Exit at +Z, bank level.",
+  "defaultState": "flow",
+  "states": [
+    {
+      "id": "flow",
+      "name": "Running water",
+      "description": "The surface current moves downstream. Fast, broken water zigzags around a line of boulders. 8 m square. Brook enters at −Z, 2 m up. Exit at +Z, bank level.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "ice",
+      "name": "Frozen",
+      "description": "Cracked ice winds between snow-covered rocks. Fast, broken water zigzags around a line of boulders. 8 m square. Brook enters at −Z, 2 m up. Exit at +Z, bank level."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter moving current for the far bank. Fast, broken water zigzags around a line of boulders. 8 m square. Brook enters at −Z, 2 m up. Exit at +Z, bank level."
+    }
+  ]
+}

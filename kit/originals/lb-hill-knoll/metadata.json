@@ -1,0 +1,54 @@
+{
+  "id": "lb-hill-knoll",
+  "name": "Buttercup knoll",
+  "category": "Terrain",
+  "section": "Hills & slopes",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/foothills.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Tufts of green grass and small flowers between the rocks. A small rounded hill on one 4 m square. All four edges meet flat ground.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "hill",
+    "height",
+    "grassland",
+    "slope",
+    "grassy",
+    "meadow",
+    "ridge",
+    "highland",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "summary": "A small rounded hill on one 4 m square. All four edges meet flat ground.",
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Tufts of green grass and small flowers between the rocks. A small rounded hill on one 4 m square. All four edges meet flat ground."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Copper grass on the dry slopes. A small rounded hill on one 4 m square. All four edges meet flat ground."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "The drifts collect against exposed stones. A small rounded hill on one 4 m square. All four edges meet flat ground."
+    }
+  ]
+}

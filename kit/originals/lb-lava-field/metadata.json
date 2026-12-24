@@ -1,0 +1,56 @@
+{
+  "id": "lb-lava-field",
+  "name": "Lava field",
+  "category": "Terrain",
+  "section": "Ground surfaces",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/earthworks.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Orange melt glows through a broken crust. A crooked seam between plates of dark basalt. 4 m square. All four sides meet level ground.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "basalt",
+    "volcanic",
+    "fissure",
+    "lava",
+    "hot",
+    "magma",
+    "eruption",
+    "ground",
+    "igneous",
+    "rock",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 36
+  },
+  "summary": "A crooked seam between plates of dark basalt. 4 m square. All four sides meet level ground.",
+  "defaultState": "hot",
+  "states": [
+    {
+      "id": "hot",
+      "name": "Hot fissure",
+      "description": "Orange melt glows through a broken crust. A crooked seam between plates of dark basalt. 4 m square. All four sides meet level ground."
+    },
+    {
+      "id": "cold",
+      "name": "Cooled",
+      "description": "Dark ash lies in the cracks. A crooked seam between plates of dark basalt. 4 m square. All four sides meet level ground."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "The rock edges poke through the snow. A crooked seam between plates of dark basalt. 4 m square. All four sides meet level ground."
+    }
+  ]
+}

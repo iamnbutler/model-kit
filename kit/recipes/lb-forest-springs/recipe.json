@@ -1,0 +1,315 @@
+{
+  "id": "lb-forest-springs",
+  "name": "Woodland springs",
+  "category": "Terrain",
+  "section": "Water features",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/terrainplots.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A larch, two young firs and a juniper stand around the warm mineral springs.",
+  "tags": [
+    "terrain",
+    "landscape",
+    "nature",
+    "scene",
+    "environment",
+    "arrangement",
+    "spa",
+    "hot",
+    "springs",
+    "forest",
+    "pool",
+    "water",
+    "winter",
+    "snow",
+    "thermal",
+    "limestone",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": -16,
+    "elevation": 28
+  },
+  "summary": "A larch, two young firs and a juniper stand around the warm mineral springs.",
+  "parts": [
+    {
+      "id": "lb-mineral-spring",
+      "state": "flow"
+    },
+    {
+      "id": "lb-golden-larch",
+      "state": "green",
+      "translation": [
+        -1.41,
+        0.0015396,
+        -1.56
+      ],
+      "rotation": [
+        0.0,
+        0.09584575,
+        0.0,
+        0.9953962
+      ],
+      "scale": [
+        0.56,
+        0.56,
+        0.56
+      ]
+    },
+    {
+      "id": "lb-fir-sapling",
+      "state": "green",
+      "translation": [
+        -1.75,
+        -0.018924,
+        -0.23
+      ],
+      "rotation": [
+        0.0,
+        -0.32556815,
+        0.0,
+        0.94551858
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "lb-fir-sapling",
+      "state": "green",
+      "translation": [
+        1.39,
+        -0.0215477,
+        -1.68
+      ],
+      "rotation": [
+        0.0,
+        0.58070296,
+        0.0,
+        0.81411552
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ]
+    },
+    {
+      "id": "lb-creeping-juniper",
+      "state": "green",
+      "translation": [
+        1.66,
+        -0.0235873,
+        0.33
+      ],
+      "rotation": [
+        0.0,
+        0.64944805,
+        0.0,
+        0.76040597
+      ],
+      "scale": [
+        0.43,
+        0.43,
+        0.43
+      ]
+    }
+  ],
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "High water",
+      "description": "The pools reach the rims."
+    },
+    {
+      "id": "autumn",
+      "name": "Low water",
+      "description": "Rusty streaks mark the old waterline.",
+      "parts": [
+        {
+          "id": "lb-mineral-spring",
+          "state": "dry"
+        },
+        {
+          "id": "lb-golden-larch",
+          "state": "autumn",
+          "translation": [
+            -1.41,
+            0.0015396,
+            -1.56
+          ],
+          "rotation": [
+            0.0,
+            0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            0.56,
+            0.56,
+            0.56
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "green",
+          "translation": [
+            -1.75,
+            -0.018924,
+            -0.23
+          ],
+          "rotation": [
+            0.0,
+            -0.32556815,
+            0.0,
+            0.94551858
+          ],
+          "scale": [
+            0.89,
+            0.89,
+            0.89
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "green",
+          "translation": [
+            1.39,
+            -0.0215477,
+            -1.68
+          ],
+          "rotation": [
+            0.0,
+            0.58070296,
+            0.0,
+            0.81411552
+          ],
+          "scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        },
+        {
+          "id": "lb-creeping-juniper",
+          "state": "fruiting",
+          "translation": [
+            1.66,
+            -0.0235873,
+            0.33
+          ],
+          "rotation": [
+            0.0,
+            0.64944805,
+            0.0,
+            0.76040597
+          ],
+          "scale": [
+            0.43,
+            0.43,
+            0.43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "The pools remain open under snow-laden firs.",
+      "parts": [
+        {
+          "id": "lb-mineral-spring",
+          "state": "snowy"
+        },
+        {
+          "id": "lb-golden-larch",
+          "state": "snowy",
+          "translation": [
+            -1.41,
+            0.0015396,
+            -1.56
+          ],
+          "rotation": [
+            0.0,
+            0.09584575,
+            0.0,
+            0.9953962
+          ],
+          "scale": [
+            0.56,
+            0.56,
+            0.56
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "snowy",
+          "translation": [
+            -1.75,
+            -0.018924,
+            -0.23
+          ],
+          "rotation": [
+            0.0,
+            -0.32556815,
+            0.0,
+            0.94551858
+          ],
+          "scale": [
+            0.89,
+            0.89,
+            0.89
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "snowy",
+          "translation": [
+            1.39,
+            -0.0215477,
+            -1.68
+          ],
+          "rotation": [
+            0.0,
+            0.58070296,
+            0.0,
+            0.81411552
+          ],
+          "scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        },
+        {
+          "id": "lb-creeping-juniper",
+          "state": "snowy",
+          "translation": [
+            1.66,
+            -0.0235873,
+            0.33
+          ],
+          "rotation": [
+            0.0,
+            0.64944805,
+            0.0,
+            0.76040597
+          ],
+          "scale": [
+            0.43,
+            0.43,
+            0.43
+          ]
+        }
+      ]
+    }
+  ]
+}

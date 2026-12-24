@@ -1,0 +1,53 @@
+{
+  "id": "lb-shingle-bank",
+  "name": "Shingle spit",
+  "category": "Terrain",
+  "section": "Shorelines",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/lakeshore.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Small wavelets catch the light. A low gravel tongue projects into the water. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "shore",
+    "lake",
+    "beach",
+    "water",
+    "edge",
+    "riverbank",
+    "coast",
+    "bank",
+    "tile",
+    "gravel",
+    "shingle",
+    "rock",
+    "spit",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 23,
+    "elevation": 35
+  },
+  "summary": "A low gravel tongue projects into the water. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet.",
+  "defaultState": "flow",
+  "states": [
+    {
+      "id": "flow",
+      "name": "Open water",
+      "description": "Small wavelets catch the light. A low gravel tongue projects into the water. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet."
+    },
+    {
+      "id": "ice",
+      "name": "Frozen",
+      "description": "Still ice with a network of fine fractures. A low gravel tongue projects into the water. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet."
+    }
+  ]
+}

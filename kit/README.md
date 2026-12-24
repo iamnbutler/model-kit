@@ -41,3 +41,38 @@ Keep each tree's transform when switching states. [Orchard year](recipes/lb-orch
 [Alpine pass](recipes/lb-alpine-pass/recipe.json) pairs a 360° [sky](originals/lb-alpine-sky/metadata.json) with [four mountain ridges](originals/lb-alpine-ranges/metadata.json). Switch both parts together using `spring`, `summer`, `autumn` or `winter`. The textures include the light and haze. Use the unlit materials and disable shadow casting on the sky.
 
 For the gallery view, place the camera at `[0, 5.68, 69.9]` and aim at `[0, 19.8, -10.1]` with a 26° vertical field of view. Set the far clip beyond 288 m. If the camera moves, keep the sky centred on it and leave the ridges fixed. Their pivot is at the foot of the nearest hill and the peaks extend towards −Z.
+
+## Terrain
+
+The five Terrain sections share the [Nature grid](#join-paths-and-waterways). For square tiles, the pivot is at the centre in plan, at the height of the lower bank. Place adjacent centres half the sum of their widths apart along X or Z. Use 4 m for two small tiles, 8 m for two large tiles, and 6 m for a small tile centred on a large opening. Turn pieces in 90° steps around Y. Grass is at Y = 0 and open water at Y = −0.14 m.
+
+### Run a brook downhill
+
+For a spring feeding a waterfall and a lake, place `lb-brook-spring` at `[0, 4, -6]`, `lb-high-falls` at `[0, 0, 0]`, `lb-brook-mouth` at `[0, 0, 6]` and `lb-open-water` at `[0, 0, 10]`. Change all four from `flow` to `ice` for winter. Keep their positions.
+
+All five large river tiles are 8 m squares. Water enters at −Z and leaves at +Z. You can place two 4 m slopes along either X edge. Use the heights in the last two columns for their pivots.
+
+| River | Raise the upstream brook by | Rear slope at Z = −2 m | Front slope at Z = +2 m |
+| --- | ---: | --- | --- |
+| `lb-high-falls` | 4 m | Bluff at Y = 2 | Bluff at Y = 0 |
+| `lb-stair-cascade` | 3 m | Bluff at Y = 1 | Moor at Y = 0 |
+| `lb-boulder-run` | 2 m | Moor at Y = 1 | Moor at Y = 0 |
+| `lb-plunge-basin`, `lb-oxbow-bend` | 0 m | Level at Y = 0 | Level at Y = 0 |
+
+Use `lb-moor-rise` or `lb-scree-fan` for a moor slope. Use `lb-bluff-wall`, `lb-bluff-ledge` or `lb-basalt-steps` for a bluff. [Valley crossing](recipes/lb-valley-crossing/recipe.json) joins the one-metre rise to a trail and brook. [Falls in the bluff](recipes/lb-split-bluff/recipe.json) does the same with the two-metre falls.
+
+### Turn a slope or follow a ridge
+
+The high corner of `lb-hill-spur` and `lb-bluff-turn` lies at −X, −Z. Their inside corners, `lb-hill-hollow` and `lb-bluff-recess`, have two high edges at −X and −Z. The one-metre and two-metre pieces form separate sets.
+
+Join `lb-wind-ridge` and `lb-shepherd-pass` along X, 8 m apart. The high end of `lb-ridge-end` faces −X. Turn it 180° to close the left end as in [Through the high pass](recipes/lb-long-pass/recipe.json). A 4 m trail meets the middle of either Z edge of the pass or `lb-sandstone-defile`.
+
+### Close a lake
+
+Straight shores face open water on +Z. Join their half-wet X edges side by side. On −Z, `lb-brook-mouth` accepts the brook and `lb-landing-beach` accepts the earth trail. [Trail to the lake](recipes/lb-brook-landing/recipe.json) shows both connections.
+
+Turn `lb-shore-cove` with its wet corner (+X, +Z) towards the lake. Turn `lb-shore-point` with its dry corner (−X, −Z) towards land. Use `lb-open-water`, `lb-lake-skerry`, `lb-lake-sandbar` or `lb-beaver-lodge` for a square surrounded by water. [Beaver lake](recipes/lb-beaver-lake/recipe.json) closes a 12 × 12 m basin.
+
+### Place a freestanding piece
+
+The two caves, painted butte, wind-carved shelter and snowbank have ground pivots and free outlines. Overlap their feet with the terrain. [Under the mountain](recipes/lb-crag-road/recipe.json) sinks the arch floor 55 mm below bank level so the trail continues through a clear 2 m wide, 2.3 m high lane.

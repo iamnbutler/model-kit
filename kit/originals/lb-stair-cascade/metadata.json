@@ -1,0 +1,59 @@
+{
+  "id": "lb-stair-cascade",
+  "name": "Three-step cascade",
+  "category": "Terrain",
+  "section": "Water features",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/headwaters.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Falling spray and ripples on a four-second loop. Three single-metre cascades spill over offset ledges. 8 m square. Brook enters at −Z, 3 m up. Exit at +Z, bank level.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "stream",
+    "river",
+    "brook",
+    "water",
+    "rapids",
+    "alpine",
+    "tile",
+    "waterfall",
+    "steps",
+    "staircase",
+    "cascade",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 21,
+    "elevation": 26
+  },
+  "summary": "Three single-metre cascades spill over offset ledges. 8 m square. Brook enters at −Z, 3 m up. Exit at +Z, bank level.",
+  "defaultState": "flow",
+  "states": [
+    {
+      "id": "flow",
+      "name": "Running water",
+      "description": "Falling spray and ripples on a four-second loop. Three single-metre cascades spill over offset ledges. 8 m square. Brook enters at −Z, 3 m up. Exit at +Z, bank level.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "ice",
+      "name": "Frozen",
+      "description": "Ice hangs from the lip. The lower pool is frozen. Three single-metre cascades spill over offset ledges. 8 m square. Brook enters at −Z, 3 m up. Exit at +Z, bank level."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter moving current for the far bank. Three single-metre cascades spill over offset ledges. 8 m square. Brook enters at −Z, 3 m up. Exit at +Z, bank level."
+    }
+  ]
+}

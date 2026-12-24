@@ -1,0 +1,55 @@
+{
+  "id": "lb-alpine-pasture",
+  "name": "Alpine pasture",
+  "category": "Terrain",
+  "section": "Ground surfaces",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/habitats.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "White daisies, buttercups and blue cups. Low hummocks dotted with stones and clumps of alpine flowers. 4 m square, all edges level.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "ground",
+    "floor",
+    "surface",
+    "grass",
+    "tile",
+    "meadow",
+    "hillside",
+    "pasture",
+    "wildflower",
+    "daisies",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 27,
+    "elevation": 31
+  },
+  "summary": "Low hummocks dotted with stones and clumps of alpine flowers. 4 m square, all edges level.",
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "White daisies, buttercups and blue cups. Low hummocks dotted with stones and clumps of alpine flowers. 4 m square, all edges level."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Ochre seed heads catch the light. Low hummocks dotted with stones and clumps of alpine flowers. 4 m square, all edges level."
+    },
+    {
+      "id": "snowy",
+      "name": "Winter",
+      "description": "Dry stalks in the snow. Low hummocks dotted with stones and clumps of alpine flowers. 4 m square, all edges level."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "lb-rolling-downs",
+  "name": "Rolling downs",
+  "category": "Terrain",
+  "section": "Hills & slopes",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/foothills.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Tufts of green grass and small flowers between the rocks. Two rounded hills flank a shallow swale on an 8 m square. All four edges meet flat ground.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "hill",
+    "height",
+    "grassland",
+    "slope",
+    "grassy",
+    "meadow",
+    "ridge",
+    "highland",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "summary": "Two rounded hills flank a shallow swale on an 8 m square. All four edges meet flat ground.",
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Tufts of green grass and small flowers between the rocks. Two rounded hills flank a shallow swale on an 8 m square. All four edges meet flat ground.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Copper grass on the dry slopes. Two rounded hills flank a shallow swale on an 8 m square. All four edges meet flat ground."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "The drifts collect against exposed stones. Two rounded hills flank a shallow swale on an 8 m square. All four edges meet flat ground."
+    },
+    {
+      "id": "distant",
+      "name": "Summer, distant",
+      "description": "A lighter summer silhouette without the foreground stems. Two rounded hills flank a shallow swale on an 8 m square. All four edges meet flat ground."
+    }
+  ]
+}

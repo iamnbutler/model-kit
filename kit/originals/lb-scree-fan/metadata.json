@@ -1,0 +1,51 @@
+{
+  "id": "lb-scree-fan",
+  "name": "Scree fan",
+  "category": "Terrain",
+  "section": "Ground surfaces",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/drifts.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Fragments spread out towards the foot of the slope. A tongue of loose slate below a broken ledge. 4 m square, raised by 1 m on −Z to meet the moor slope.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "rock",
+    "slate",
+    "shale",
+    "rubble",
+    "debris",
+    "hillside",
+    "talus",
+    "erosion",
+    "stony",
+    "ground",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 22,
+    "elevation": 32
+  },
+  "summary": "A tongue of loose slate below a broken ledge. 4 m square, raised by 1 m on −Z to meet the moor slope.",
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Exposed",
+      "description": "Fragments spread out towards the foot of the slope. A tongue of loose slate below a broken ledge. 4 m square, raised by 1 m on −Z to meet the moor slope."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Snow hides the smaller chips. A tongue of loose slate below a broken ledge. 4 m square, raised by 1 m on −Z to meet the moor slope."
+    }
+  ]
+}

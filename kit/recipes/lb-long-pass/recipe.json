@@ -1,0 +1,424 @@
+{
+  "id": "lb-long-pass",
+  "name": "Through the high pass",
+  "category": "Terrain",
+  "section": "Hills & slopes",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/terrainplots.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "Three ridge sections form a 24 m skyline. The central trail is level at both ends.",
+  "tags": [
+    "terrain",
+    "landscape",
+    "nature",
+    "scene",
+    "environment",
+    "arrangement",
+    "mountain",
+    "grassland",
+    "trail",
+    "pass",
+    "ridge",
+    "path",
+    "highland",
+    "hill",
+    "sheep",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": -42,
+    "elevation": 26
+  },
+  "summary": "Three ridge sections form a 24 m skyline. The central trail is level at both ends.",
+  "parts": [
+    {
+      "id": "lb-ridge-end",
+      "state": "summer",
+      "translation": [
+        -8.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-shepherd-pass",
+      "state": "summer"
+    },
+    {
+      "id": "lb-ridge-end",
+      "state": "summer",
+      "translation": [
+        8.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-golden-larch",
+      "state": "green",
+      "translation": [
+        7.62,
+        0.7456335,
+        1.58
+      ],
+      "rotation": [
+        0.0,
+        0.9981348,
+        0.0,
+        0.06104854
+      ],
+      "scale": [
+        0.71,
+        0.71,
+        0.71
+      ]
+    },
+    {
+      "id": "lb-glacial-erratic",
+      "state": "dry",
+      "translation": [
+        -7.69,
+        0.7555823,
+        1.47
+      ],
+      "rotation": [
+        0.39049311,
+        -0.01363632,
+        0.03212516,
+        0.91994411
+      ],
+      "scale": [
+        1.04,
+        1.04,
+        1.04
+      ]
+    },
+    {
+      "id": "lb-wind-hawthorn",
+      "state": "distant",
+      "translation": [
+        -10.48,
+        0.2205241,
+        -0.94
+      ],
+      "rotation": [
+        0.0,
+        0.27563736,
+        0.0,
+        0.9612617
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    }
+  ],
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Green hills above a worn trail.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Leaves turn to autumn colours.",
+      "parts": [
+        {
+          "id": "lb-ridge-end",
+          "state": "autumn",
+          "translation": [
+            -8.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-shepherd-pass",
+          "state": "autumn"
+        },
+        {
+          "id": "lb-ridge-end",
+          "state": "autumn",
+          "translation": [
+            8.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-golden-larch",
+          "state": "autumn",
+          "translation": [
+            7.62,
+            0.7456335,
+            1.58
+          ],
+          "rotation": [
+            0.0,
+            0.9981348,
+            0.0,
+            0.06104854
+          ],
+          "scale": [
+            0.71,
+            0.71,
+            0.71
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "dry",
+          "translation": [
+            -7.69,
+            0.7555823,
+            1.47
+          ],
+          "rotation": [
+            0.39049311,
+            -0.01363632,
+            0.03212516,
+            0.91994411
+          ],
+          "scale": [
+            1.04,
+            1.04,
+            1.04
+          ]
+        },
+        {
+          "id": "lb-wind-hawthorn",
+          "state": "autumn",
+          "translation": [
+            -10.48,
+            0.2205241,
+            -0.94
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ],
+          "scale": [
+            0.89,
+            0.89,
+            0.89
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "Snow settles on the ground and branches.",
+      "parts": [
+        {
+          "id": "lb-ridge-end",
+          "state": "snowy",
+          "translation": [
+            -8.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-shepherd-pass",
+          "state": "snowy"
+        },
+        {
+          "id": "lb-ridge-end",
+          "state": "snowy",
+          "translation": [
+            8.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-golden-larch",
+          "state": "snowy",
+          "translation": [
+            7.62,
+            0.7456335,
+            1.58
+          ],
+          "rotation": [
+            0.0,
+            0.9981348,
+            0.0,
+            0.06104854
+          ],
+          "scale": [
+            0.71,
+            0.71,
+            0.71
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "snowy",
+          "translation": [
+            -7.69,
+            0.7555823,
+            1.47
+          ],
+          "rotation": [
+            0.39049311,
+            -0.01363632,
+            0.03212516,
+            0.91994411
+          ],
+          "scale": [
+            1.04,
+            1.04,
+            1.04
+          ]
+        },
+        {
+          "id": "lb-wind-hawthorn",
+          "state": "bare",
+          "translation": [
+            -10.48,
+            0.2205241,
+            -0.94
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ],
+          "scale": [
+            0.89,
+            0.89,
+            0.89
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Summer, distant",
+      "description": "Simplified summer slopes and trees.",
+      "parts": [
+        {
+          "id": "lb-ridge-end",
+          "state": "distant",
+          "translation": [
+            -8.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-shepherd-pass",
+          "state": "distant"
+        },
+        {
+          "id": "lb-ridge-end",
+          "state": "distant",
+          "translation": [
+            8.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-golden-larch",
+          "state": "distant",
+          "translation": [
+            7.62,
+            0.7481288,
+            1.58
+          ],
+          "rotation": [
+            0.0,
+            0.9981348,
+            0.0,
+            0.06104854
+          ],
+          "scale": [
+            0.71,
+            0.71,
+            0.71
+          ]
+        },
+        {
+          "id": "lb-glacial-erratic",
+          "state": "dry",
+          "translation": [
+            -7.69,
+            0.756421,
+            1.47
+          ],
+          "rotation": [
+            0.39049311,
+            -0.01363632,
+            0.03212516,
+            0.91994411
+          ],
+          "scale": [
+            1.04,
+            1.04,
+            1.04
+          ]
+        },
+        {
+          "id": "lb-wind-hawthorn",
+          "state": "distant",
+          "translation": [
+            -10.48,
+            0.2264283,
+            -0.94
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ],
+          "scale": [
+            0.89,
+            0.89,
+            0.89
+          ]
+        }
+      ]
+    }
+  ]
+}

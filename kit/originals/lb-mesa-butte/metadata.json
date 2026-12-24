@@ -1,0 +1,58 @@
+{
+  "id": "lb-mesa-butte",
+  "name": "Painted butte",
+  "category": "Terrain",
+  "section": "Cliffs & caves",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/redlands.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Wind has worn away the soft layers under the ledges. A free-standing group of weathered towers with a broken talus apron. Set the foot at ground level.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "canyon",
+    "stone",
+    "sandstone",
+    "cliff",
+    "desert",
+    "arid",
+    "rock",
+    "escarpment",
+    "erosion",
+    "mesa",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 31,
+    "elevation": 16
+  },
+  "summary": "A free-standing group of weathered towers with a broken talus apron. Set the foot at ground level.",
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Wind has worn away the soft layers under the ledges. A free-standing group of weathered towers with a broken talus apron. Set the foot at ground level.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "A thin ledge of snow sits on each exposed crown. A free-standing group of weathered towers with a broken talus apron. Set the foot at ground level."
+    },
+    {
+      "id": "distant",
+      "name": "Dry, distant",
+      "description": "The dry profile simplified for distant bluffs. A free-standing group of weathered towers with a broken talus apron. Set the foot at ground level."
+    }
+  ]
+}

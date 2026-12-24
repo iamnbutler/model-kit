@@ -1,0 +1,54 @@
+{
+  "id": "lb-hill-spur",
+  "name": "Grassy spur",
+  "category": "Terrain",
+  "section": "Hills & slopes",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/foothills.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Tufts of green grass and small flowers between the rocks. An outside corner. The corner at −X, −Z rises 1 m. Both adjacent edges match the moorland slope.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "hill",
+    "height",
+    "grassland",
+    "slope",
+    "grassy",
+    "meadow",
+    "ridge",
+    "highland",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": -27,
+    "elevation": 23
+  },
+  "summary": "An outside corner. The corner at −X, −Z rises 1 m. Both adjacent edges match the moorland slope.",
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Tufts of green grass and small flowers between the rocks. An outside corner. The corner at −X, −Z rises 1 m. Both adjacent edges match the moorland slope."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Copper grass on the dry slopes. An outside corner. The corner at −X, −Z rises 1 m. Both adjacent edges match the moorland slope."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "The drifts collect against exposed stones. An outside corner. The corner at −X, −Z rises 1 m. Both adjacent edges match the moorland slope."
+    }
+  ]
+}

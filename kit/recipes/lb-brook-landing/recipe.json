@@ -1,0 +1,283 @@
+{
+  "id": "lb-brook-landing",
+  "name": "Trail to the lake",
+  "category": "Terrain",
+  "section": "Shorelines",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/terrainplots.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A brook and a trail reach the same beach. The three shore tiles share a continuous open-water edge.",
+  "tags": [
+    "terrain",
+    "landscape",
+    "nature",
+    "scene",
+    "environment",
+    "arrangement",
+    "beach",
+    "river",
+    "inlet",
+    "estuary",
+    "shore",
+    "creek",
+    "path",
+    "landing",
+    "riverbank",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 25,
+    "elevation": 34
+  },
+  "summary": "A brook and a trail reach the same beach. The three shore tiles share a continuous open-water edge.",
+  "parts": [
+    {
+      "id": "lb-forest-floor",
+      "state": "summer",
+      "translation": [
+        -4.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "lb-brook-bend",
+      "state": "flow",
+      "translation": [
+        0.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "lb-trail-straight",
+      "state": "earth",
+      "translation": [
+        4.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "lb-rock-pools",
+      "state": "flow",
+      "translation": [
+        -4.0,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "id": "lb-brook-mouth",
+      "state": "flow",
+      "translation": [
+        0.0,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "id": "lb-landing-beach",
+      "state": "flow",
+      "translation": [
+        4.0,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "id": "lb-mountain-rowan",
+      "state": "summer",
+      "translation": [
+        -4.77,
+        0.3403383,
+        -2.52
+      ],
+      "rotation": [
+        0.0,
+        -0.10452846,
+        0.0,
+        0.9945219
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ]
+    },
+    {
+      "id": "lb-fir-sapling",
+      "state": "green",
+      "translation": [
+        2.91,
+        -0.021,
+        -1.48
+      ],
+      "rotation": [
+        0.0,
+        0.71325045,
+        0.0,
+        0.70090926
+      ],
+      "scale": [
+        1.28,
+        1.28,
+        1.28
+      ]
+    },
+    {
+      "id": "lb-oak-stump",
+      "state": "cut",
+      "translation": [
+        5.18,
+        -0.016,
+        -0.73
+      ],
+      "rotation": [
+        0.0,
+        -0.22495105,
+        0.0,
+        0.97437006
+      ],
+      "scale": [
+        0.69,
+        0.69,
+        0.69
+      ]
+    }
+  ],
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "The brook spills out between rock pools and sand."
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "The mouth of the stream is frozen.",
+      "parts": [
+        {
+          "id": "lb-forest-floor",
+          "state": "snowy",
+          "translation": [
+            -4.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-brook-bend",
+          "state": "ice",
+          "translation": [
+            0.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-trail-straight",
+          "state": "snowy",
+          "translation": [
+            4.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-rock-pools",
+          "state": "ice",
+          "translation": [
+            -4.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "lb-brook-mouth",
+          "state": "ice",
+          "translation": [
+            0.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "lb-landing-beach",
+          "state": "ice",
+          "translation": [
+            4.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "lb-mountain-rowan",
+          "state": "snowy",
+          "translation": [
+            -4.77,
+            0.3403383,
+            -2.52
+          ],
+          "rotation": [
+            0.0,
+            -0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            0.86,
+            0.86,
+            0.86
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "snowy",
+          "translation": [
+            2.91,
+            -0.021,
+            -1.48
+          ],
+          "rotation": [
+            0.0,
+            0.71325045,
+            0.0,
+            0.70090926
+          ],
+          "scale": [
+            1.28,
+            1.28,
+            1.28
+          ]
+        },
+        {
+          "id": "lb-oak-stump",
+          "state": "snowy",
+          "translation": [
+            5.18,
+            -0.016,
+            -0.73
+          ],
+          "rotation": [
+            0.0,
+            -0.22495105,
+            0.0,
+            0.97437006
+          ],
+          "scale": [
+            0.69,
+            0.69,
+            0.69
+          ]
+        }
+      ]
+    }
+  ]
+}

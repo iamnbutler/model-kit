@@ -1,0 +1,268 @@
+{
+  "id": "lb-valley-crossing",
+  "name": "Valley crossing",
+  "category": "Terrain",
+  "section": "Hills & slopes",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/terrainplots.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A trail comes down the one-metre slope beside the rapids. At the foot of the hill it doubles back across the water.",
+  "tags": [
+    "terrain",
+    "landscape",
+    "nature",
+    "scene",
+    "environment",
+    "arrangement",
+    "path",
+    "trail",
+    "ford",
+    "crossing",
+    "bridge",
+    "woodland",
+    "brook",
+    "slope",
+    "hill",
+    "walk",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 31
+  },
+  "summary": "A trail comes down the one-metre slope beside the rapids. At the foot of the hill it doubles back across the water.",
+  "parts": [
+    {
+      "id": "lb-moor-rise",
+      "state": "summer",
+      "translation": [
+        -4.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "lb-brook-rapids",
+      "state": "flow",
+      "translation": [
+        0.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "lb-trail-rise",
+      "state": "earth",
+      "translation": [
+        4.0,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "lb-trail-end",
+      "state": "earth",
+      "translation": [
+        -4.0,
+        0.0,
+        2.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-brook-crossing",
+      "state": "bridge",
+      "translation": [
+        0.0,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "id": "lb-trail-turn",
+      "state": "earth",
+      "translation": [
+        4.0,
+        0.0,
+        2.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "lb-crabapple",
+      "state": "distant",
+      "translation": [
+        -4.68,
+        1.0291095,
+        -2.69
+      ],
+      "rotation": [
+        0.0,
+        0.39874907,
+        0.0,
+        0.91706007
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    {
+      "id": "lb-oak-stump",
+      "state": "cut",
+      "translation": [
+        5.04,
+        -0.018,
+        2.49
+      ],
+      "rotation": [
+        0.0,
+        0.59482279,
+        0.0,
+        0.80385686
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    }
+  ],
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "A footbridge spans the brook."
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "The bridge spans a frozen stream.",
+      "parts": [
+        {
+          "id": "lb-moor-rise",
+          "state": "snowy",
+          "translation": [
+            -4.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-brook-rapids",
+          "state": "ice",
+          "translation": [
+            0.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-trail-rise",
+          "state": "snowy",
+          "translation": [
+            4.0,
+            0.0,
+            -2.0
+          ]
+        },
+        {
+          "id": "lb-trail-end",
+          "state": "snowy",
+          "translation": [
+            -4.0,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-brook-crossing",
+          "state": "ice",
+          "translation": [
+            0.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "lb-trail-turn",
+          "state": "snowy",
+          "translation": [
+            4.0,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "lb-crabapple",
+          "state": "snowy",
+          "translation": [
+            -4.68,
+            1.0291095,
+            -2.69
+          ],
+          "rotation": [
+            0.0,
+            0.39874907,
+            0.0,
+            0.91706007
+          ],
+          "scale": [
+            0.79,
+            0.79,
+            0.79
+          ]
+        },
+        {
+          "id": "lb-oak-stump",
+          "state": "snowy",
+          "translation": [
+            5.04,
+            -0.018,
+            2.49
+          ],
+          "rotation": [
+            0.0,
+            0.59482279,
+            0.0,
+            0.80385686
+          ],
+          "scale": [
+            0.79,
+            0.79,
+            0.79
+          ]
+        }
+      ]
+    }
+  ]
+}

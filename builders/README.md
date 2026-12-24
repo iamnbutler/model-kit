@@ -49,3 +49,14 @@ profiles in [wildground.py](shared/wildground.py). Use `Tile.surface(x, z)`
 for the actual mesh height under a placed object. See
 [waterside.py](models/waterside.py) for a crossing and waterfall, and the
 [placement guide](../kit/README.md#nature) for connection directions.
+
+[Terrain](../kit/README.md#terrain) uses the same 10 cm spacing at the
+edges of 4 m and 8 m squares. [Land](shared/landform.py) triangulates
+the interior independently. Use `land.surface(x, z)` to place a root on
+the resulting triangles. The [example scenes](models/terrainplots.py)
+show how to keep the same placements across seasons.
+
+```sh
+python3 builders/export.py lb-high-falls -o _work/high-falls
+python3 builders/export.py lb-larch-falls -o _work/larch-falls
+```

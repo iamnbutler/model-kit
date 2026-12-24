@@ -1,0 +1,707 @@
+{
+  "id": "lb-larch-falls",
+  "name": "Larch falls",
+  "category": "Terrain",
+  "section": "Water features",
+  "kind": "recipe",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/terrainplots.py",
+  "provenance": "Original arrangement of Model Kit parts.",
+  "description": "A split waterfall framed by a larch, a rowan and a crabapple. All four seasons share one camera and the same tree placements.",
+  "tags": [
+    "terrain",
+    "landscape",
+    "nature",
+    "scene",
+    "environment",
+    "arrangement",
+    "tree",
+    "alpine",
+    "waterfall",
+    "cascade",
+    "orchard",
+    "larch",
+    "rowan",
+    "crabapple",
+    "seasons",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": -18,
+    "elevation": 19
+  },
+  "summary": "A split waterfall framed by a larch, a rowan and a crabapple. All four seasons share one camera and the same tree placements.",
+  "parts": [
+    {
+      "id": "lb-high-falls",
+      "state": "flow"
+    },
+    {
+      "id": "lb-golden-larch",
+      "state": "green",
+      "translation": [
+        -2.68,
+        4.3407737,
+        -2.76
+      ],
+      "rotation": [
+        0.0,
+        -0.36650123,
+        0.0,
+        0.93041757
+      ],
+      "scale": [
+        0.59,
+        0.59,
+        0.59
+      ]
+    },
+    {
+      "id": "lb-fir-sapling",
+      "state": "green",
+      "translation": [
+        -1.64,
+        4.1295106,
+        -2.89
+      ],
+      "rotation": [
+        0.0,
+        0.31730466,
+        0.0,
+        0.94832366
+      ],
+      "scale": [
+        1.17,
+        1.17,
+        1.17
+      ]
+    },
+    {
+      "id": "lb-mountain-rowan",
+      "state": "flowering",
+      "translation": [
+        2.59,
+        4.2811198,
+        -2.72
+      ],
+      "rotation": [
+        0.0,
+        0.58070296,
+        0.0,
+        0.81411552
+      ],
+      "scale": [
+        0.59,
+        0.59,
+        0.59
+      ]
+    },
+    {
+      "id": "lb-crabapple",
+      "state": "flowering",
+      "translation": [
+        -2.59,
+        0.0544372,
+        2.28
+      ],
+      "rotation": [
+        0.0,
+        -0.31730466,
+        0.0,
+        0.94832366
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ]
+    },
+    {
+      "id": "lb-fallen-birch",
+      "state": "dry",
+      "translation": [
+        2.24,
+        0.0553521,
+        2.92
+      ],
+      "rotation": [
+        0.0,
+        0.19936793,
+        0.0,
+        0.9799247
+      ],
+      "scale": [
+        0.77,
+        0.77,
+        0.77
+      ]
+    },
+    {
+      "id": "lb-moor-heather",
+      "state": "white",
+      "translation": [
+        1.74,
+        0.0949802,
+        2.57
+      ],
+      "rotation": [
+        0.0,
+        0.14780941,
+        0.0,
+        0.98901586
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "lb-fine-fescue",
+      "state": "green",
+      "translation": [
+        -1.61,
+        0.0938671,
+        2.74
+      ],
+      "scale": [
+        1.26,
+        1.26,
+        1.26
+      ]
+    },
+    {
+      "id": "lb-fine-fescue",
+      "state": "green",
+      "translation": [
+        -1.94,
+        0.1317345,
+        3.09
+      ],
+      "rotation": [
+        0.0,
+        0.39874907,
+        0.0,
+        0.91706007
+      ],
+      "scale": [
+        1.26,
+        1.26,
+        1.26
+      ]
+    },
+    {
+      "id": "lb-fine-fescue",
+      "state": "green",
+      "translation": [
+        1.28,
+        0.0857483,
+        3.26
+      ],
+      "rotation": [
+        0.0,
+        0.7313537,
+        0.0,
+        0.68199836
+      ],
+      "scale": [
+        1.26,
+        1.26,
+        1.26
+      ]
+    }
+  ],
+  "defaultState": "spring",
+  "states": [
+    {
+      "id": "spring",
+      "name": "Spring",
+      "description": "White and pink blossom on the banks."
+    },
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Full foliage in summer.",
+      "parts": [
+        {
+          "id": "lb-high-falls",
+          "state": "flow"
+        },
+        {
+          "id": "lb-golden-larch",
+          "state": "green",
+          "translation": [
+            -2.68,
+            4.3407737,
+            -2.76
+          ],
+          "rotation": [
+            0.0,
+            -0.36650123,
+            0.0,
+            0.93041757
+          ],
+          "scale": [
+            0.59,
+            0.59,
+            0.59
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "green",
+          "translation": [
+            -1.64,
+            4.1295106,
+            -2.89
+          ],
+          "rotation": [
+            0.0,
+            0.31730466,
+            0.0,
+            0.94832366
+          ],
+          "scale": [
+            1.17,
+            1.17,
+            1.17
+          ]
+        },
+        {
+          "id": "lb-mountain-rowan",
+          "state": "summer",
+          "translation": [
+            2.59,
+            4.2811198,
+            -2.72
+          ],
+          "rotation": [
+            0.0,
+            0.58070296,
+            0.0,
+            0.81411552
+          ],
+          "scale": [
+            0.59,
+            0.59,
+            0.59
+          ]
+        },
+        {
+          "id": "lb-crabapple",
+          "state": "summer",
+          "translation": [
+            -2.59,
+            0.0544372,
+            2.28
+          ],
+          "rotation": [
+            0.0,
+            -0.31730466,
+            0.0,
+            0.94832366
+          ],
+          "scale": [
+            0.57,
+            0.57,
+            0.57
+          ]
+        },
+        {
+          "id": "lb-fallen-birch",
+          "state": "dry",
+          "translation": [
+            2.24,
+            0.0553521,
+            2.92
+          ],
+          "rotation": [
+            0.0,
+            0.19936793,
+            0.0,
+            0.9799247
+          ],
+          "scale": [
+            0.77,
+            0.77,
+            0.77
+          ]
+        },
+        {
+          "id": "lb-moor-heather",
+          "state": "flowering",
+          "translation": [
+            1.74,
+            0.0949802,
+            2.57
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ],
+          "scale": [
+            0.94,
+            0.94,
+            0.94
+          ]
+        },
+        {
+          "id": "lb-fine-fescue",
+          "state": "green",
+          "translation": [
+            -1.61,
+            0.0938671,
+            2.74
+          ],
+          "scale": [
+            1.26,
+            1.26,
+            1.26
+          ]
+        },
+        {
+          "id": "lb-fine-fescue",
+          "state": "green",
+          "translation": [
+            -1.94,
+            0.1317345,
+            3.09
+          ],
+          "rotation": [
+            0.0,
+            0.39874907,
+            0.0,
+            0.91706007
+          ],
+          "scale": [
+            1.26,
+            1.26,
+            1.26
+          ]
+        },
+        {
+          "id": "lb-fine-fescue",
+          "state": "green",
+          "translation": [
+            1.28,
+            0.0857483,
+            3.26
+          ],
+          "rotation": [
+            0.0,
+            0.7313537,
+            0.0,
+            0.68199836
+          ],
+          "scale": [
+            1.26,
+            1.26,
+            1.26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Red fruit below a gold larch.",
+      "parts": [
+        {
+          "id": "lb-high-falls",
+          "state": "flow"
+        },
+        {
+          "id": "lb-golden-larch",
+          "state": "autumn",
+          "translation": [
+            -2.68,
+            4.3407737,
+            -2.76
+          ],
+          "rotation": [
+            0.0,
+            -0.36650123,
+            0.0,
+            0.93041757
+          ],
+          "scale": [
+            0.59,
+            0.59,
+            0.59
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "green",
+          "translation": [
+            -1.64,
+            4.1295106,
+            -2.89
+          ],
+          "rotation": [
+            0.0,
+            0.31730466,
+            0.0,
+            0.94832366
+          ],
+          "scale": [
+            1.17,
+            1.17,
+            1.17
+          ]
+        },
+        {
+          "id": "lb-mountain-rowan",
+          "state": "fruiting",
+          "translation": [
+            2.59,
+            4.2811198,
+            -2.72
+          ],
+          "rotation": [
+            0.0,
+            0.58070296,
+            0.0,
+            0.81411552
+          ],
+          "scale": [
+            0.59,
+            0.59,
+            0.59
+          ]
+        },
+        {
+          "id": "lb-crabapple",
+          "state": "autumn",
+          "translation": [
+            -2.59,
+            0.0544372,
+            2.28
+          ],
+          "rotation": [
+            0.0,
+            -0.31730466,
+            0.0,
+            0.94832366
+          ],
+          "scale": [
+            0.57,
+            0.57,
+            0.57
+          ]
+        },
+        {
+          "id": "lb-fallen-birch",
+          "state": "dry",
+          "translation": [
+            2.24,
+            0.0553521,
+            2.92
+          ],
+          "rotation": [
+            0.0,
+            0.19936793,
+            0.0,
+            0.9799247
+          ],
+          "scale": [
+            0.77,
+            0.77,
+            0.77
+          ]
+        },
+        {
+          "id": "lb-moor-heather",
+          "state": "spent",
+          "translation": [
+            1.74,
+            0.0949802,
+            2.57
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ],
+          "scale": [
+            0.94,
+            0.94,
+            0.94
+          ]
+        },
+        {
+          "id": "lb-fine-fescue",
+          "state": "dry",
+          "translation": [
+            -1.61,
+            0.0938671,
+            2.74
+          ],
+          "scale": [
+            1.26,
+            1.26,
+            1.26
+          ]
+        },
+        {
+          "id": "lb-fine-fescue",
+          "state": "dry",
+          "translation": [
+            -1.94,
+            0.1317345,
+            3.09
+          ],
+          "rotation": [
+            0.0,
+            0.39874907,
+            0.0,
+            0.91706007
+          ],
+          "scale": [
+            1.26,
+            1.26,
+            1.26
+          ]
+        },
+        {
+          "id": "lb-fine-fescue",
+          "state": "dry",
+          "translation": [
+            1.28,
+            0.0857483,
+            3.26
+          ],
+          "rotation": [
+            0.0,
+            0.7313537,
+            0.0,
+            0.68199836
+          ],
+          "scale": [
+            1.26,
+            1.26,
+            1.26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "description": "The falls freeze into curtains of ice.",
+      "parts": [
+        {
+          "id": "lb-high-falls",
+          "state": "ice"
+        },
+        {
+          "id": "lb-golden-larch",
+          "state": "snowy",
+          "translation": [
+            -2.68,
+            4.3407737,
+            -2.76
+          ],
+          "rotation": [
+            0.0,
+            -0.36650123,
+            0.0,
+            0.93041757
+          ],
+          "scale": [
+            0.59,
+            0.59,
+            0.59
+          ]
+        },
+        {
+          "id": "lb-fir-sapling",
+          "state": "snowy",
+          "translation": [
+            -1.64,
+            4.1295106,
+            -2.89
+          ],
+          "rotation": [
+            0.0,
+            0.31730466,
+            0.0,
+            0.94832366
+          ],
+          "scale": [
+            1.17,
+            1.17,
+            1.17
+          ]
+        },
+        {
+          "id": "lb-mountain-rowan",
+          "state": "snowy",
+          "translation": [
+            2.59,
+            4.2811198,
+            -2.72
+          ],
+          "rotation": [
+            0.0,
+            0.58070296,
+            0.0,
+            0.81411552
+          ],
+          "scale": [
+            0.59,
+            0.59,
+            0.59
+          ]
+        },
+        {
+          "id": "lb-crabapple",
+          "state": "snowy",
+          "translation": [
+            -2.59,
+            0.0544372,
+            2.28
+          ],
+          "rotation": [
+            0.0,
+            -0.31730466,
+            0.0,
+            0.94832366
+          ],
+          "scale": [
+            0.57,
+            0.57,
+            0.57
+          ]
+        },
+        {
+          "id": "lb-fallen-birch",
+          "state": "snowy",
+          "translation": [
+            2.24,
+            0.0553521,
+            2.92
+          ],
+          "rotation": [
+            0.0,
+            0.19936793,
+            0.0,
+            0.9799247
+          ],
+          "scale": [
+            0.77,
+            0.77,
+            0.77
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "lb-moor-rise",
+  "name": "Moorland slope",
+  "category": "Terrain",
+  "section": "Hills & slopes",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/foothills.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Tufts of green grass and small flowers between the rocks. The −Z edge stands 1 m above +Z. Its sides match the trail rise and brook rapids.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "hill",
+    "height",
+    "grassland",
+    "slope",
+    "grassy",
+    "meadow",
+    "ridge",
+    "highland",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "summary": "The −Z edge stands 1 m above +Z. Its sides match the trail rise and brook rapids.",
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Tufts of green grass and small flowers between the rocks. The −Z edge stands 1 m above +Z. Its sides match the trail rise and brook rapids."
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Copper grass on the dry slopes. The −Z edge stands 1 m above +Z. Its sides match the trail rise and brook rapids."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "The drifts collect against exposed stones. The −Z edge stands 1 m above +Z. Its sides match the trail rise and brook rapids."
+    }
+  ]
+}

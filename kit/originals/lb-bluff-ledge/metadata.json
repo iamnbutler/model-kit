@@ -1,0 +1,51 @@
+{
+  "id": "lb-bluff-ledge",
+  "name": "Overhanging ledge",
+  "category": "Terrain",
+  "section": "Cliffs & caves",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/escarpments.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Exposed stone and small flowers. A 4 m square. An upper shelf projects over the foot of the bluff. The −Z bank is 2 m above +Z.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "cliff",
+    "crag",
+    "ledge",
+    "rock",
+    "bluff",
+    "wall",
+    "steep",
+    "shelf",
+    "geology",
+    "stone",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": -32,
+    "elevation": 16
+  },
+  "summary": "A 4 m square. An upper shelf projects over the foot of the bluff. The −Z bank is 2 m above +Z.",
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Grass",
+      "description": "Exposed stone and small flowers. A 4 m square. An upper shelf projects over the foot of the bluff. The −Z bank is 2 m above +Z."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "Snow holds to the upper faces and smaller ledges. A 4 m square. An upper shelf projects over the foot of the bluff. The −Z bank is 2 m above +Z."
+    }
+  ]
+}

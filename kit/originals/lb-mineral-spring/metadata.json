@@ -1,0 +1,53 @@
+{
+  "id": "lb-mineral-spring",
+  "name": "Travertine spring",
+  "category": "Terrain",
+  "section": "Water features",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/lakes.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Moving rings trace the rising water. Six terraced pools with scalloped limestone rims. The four sides of this 4 m square meet level grass.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "turquoise",
+    "pool",
+    "hot",
+    "spring",
+    "thermal",
+    "limestone",
+    "terrace",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 22,
+    "elevation": 34
+  },
+  "summary": "Six terraced pools with scalloped limestone rims. The four sides of this 4 m square meet level grass.",
+  "defaultState": "flow",
+  "states": [
+    {
+      "id": "flow",
+      "name": "Full pools",
+      "description": "Moving rings trace the rising water. Six terraced pools with scalloped limestone rims. The four sides of this 4 m square meet level grass."
+    },
+    {
+      "id": "dry",
+      "name": "Low water",
+      "description": "A rust-coloured band appears as the pools empty. Six terraced pools with scalloped limestone rims. The four sides of this 4 m square meet level grass."
+    },
+    {
+      "id": "snowy",
+      "name": "Winter spring",
+      "description": "Warm water still moves inside the snow-covered rims. Six terraced pools with scalloped limestone rims. The four sides of this 4 m square meet level grass."
+    }
+  ]
+}

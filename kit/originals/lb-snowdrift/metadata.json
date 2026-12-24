@@ -1,0 +1,49 @@
+{
+  "id": "lb-snowdrift",
+  "name": "Wind-carved snowbank",
+  "category": "Terrain",
+  "section": "Ground surfaces",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/drifts.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "A curled rim overhangs the hollow. A freestanding snowdrift with a sheltered hollow on +Z. Plant the pivot at ground level against a wall or tree line.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "winter",
+    "snowbank",
+    "drift",
+    "cornice",
+    "wind",
+    "snow",
+    "ground",
+    "cover",
+    "loose",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 19
+  },
+  "summary": "A freestanding snowdrift with a sheltered hollow on +Z. Plant the pivot at ground level against a wall or tree line.",
+  "defaultState": "snowy",
+  "states": [
+    {
+      "id": "snowy",
+      "name": "Deep snow",
+      "description": "A curled rim overhangs the hollow. A freestanding snowdrift with a sheltered hollow on +Z. Plant the pivot at ground level against a wall or tree line."
+    },
+    {
+      "id": "thaw",
+      "name": "Thaw",
+      "description": "Shrinking banks reveal dry grass. A freestanding snowdrift with a sheltered hollow on +Z. Plant the pivot at ground level against a wall or tree line."
+    }
+  ]
+}

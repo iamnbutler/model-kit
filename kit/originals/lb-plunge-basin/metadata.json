@@ -1,0 +1,61 @@
+{
+  "id": "lb-plunge-basin",
+  "name": "Plunge pool",
+  "category": "Terrain",
+  "section": "Water features",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/headwaters.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "The surface current moves downstream. A deep round pool with an eddy at its centre. 8 m square. Both ends of the brook meet level banks at ±Z.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "stream",
+    "river",
+    "brook",
+    "water",
+    "rapids",
+    "alpine",
+    "tile",
+    "eddy",
+    "swimming",
+    "hole",
+    "pool",
+    "basin",
+    "whirlpool",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 22,
+    "elevation": 36
+  },
+  "summary": "A deep round pool with an eddy at its centre. 8 m square. Both ends of the brook meet level banks at ±Z.",
+  "defaultState": "flow",
+  "states": [
+    {
+      "id": "flow",
+      "name": "Running water",
+      "description": "The surface current moves downstream. A deep round pool with an eddy at its centre. 8 m square. Both ends of the brook meet level banks at ±Z.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "ice",
+      "name": "Frozen",
+      "description": "Cracked ice winds between snow-covered rocks. A deep round pool with an eddy at its centre. 8 m square. Both ends of the brook meet level banks at ±Z."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter moving current for the far bank. A deep round pool with an eddy at its centre. 8 m square. Both ends of the brook meet level banks at ±Z."
+    }
+  ]
+}

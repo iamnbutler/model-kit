@@ -1,0 +1,62 @@
+{
+  "id": "lb-terraced-hill",
+  "name": "Old grazing terraces",
+  "category": "Terrain",
+  "section": "Hills & slopes",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/foothills.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Tufts of green grass and small flowers between the rocks. Three curving pasture shelves on an 8 m square. All four sides return to grass level.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "hill",
+    "height",
+    "grassland",
+    "slope",
+    "grassy",
+    "meadow",
+    "ridge",
+    "highland",
+    "tile",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "summary": "Three curving pasture shelves on an 8 m square. All four sides return to grass level.",
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Summer",
+      "description": "Tufts of green grass and small flowers between the rocks. Three curving pasture shelves on an 8 m square. All four sides return to grass level.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "autumn",
+      "name": "Autumn",
+      "description": "Copper grass on the dry slopes. Three curving pasture shelves on an 8 m square. All four sides return to grass level."
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "description": "The drifts collect against exposed stones. Three curving pasture shelves on an 8 m square. All four sides return to grass level."
+    },
+    {
+      "id": "distant",
+      "name": "Summer, distant",
+      "description": "A lighter summer silhouette without the foreground stems. Three curving pasture shelves on an 8 m square. All four sides return to grass level."
+    }
+  ]
+}

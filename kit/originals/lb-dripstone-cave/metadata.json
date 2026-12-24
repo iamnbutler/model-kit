@@ -1,0 +1,48 @@
+{
+  "id": "lb-dripstone-cave",
+  "name": "Dripstone cave",
+  "category": "Terrain",
+  "section": "Cliffs & caves",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/karst.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Tapered mineral deposits flank a deep recess. A blind chamber entered from +Z. The floor is at Y = 0 and the back wall is solid.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "cavern",
+    "grotto",
+    "cave",
+    "stalactite",
+    "stalagmite",
+    "limestone",
+    "mouth",
+    "hollow",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": -17,
+    "elevation": 11
+  },
+  "summary": "A blind chamber entered from +Z. The floor is at Y = 0 and the back wall is solid.",
+  "defaultState": "summer",
+  "states": [
+    {
+      "id": "summer",
+      "name": "Limestone",
+      "description": "Tapered mineral deposits flank a deep recess. A blind chamber entered from +Z. The floor is at Y = 0 and the back wall is solid."
+    },
+    {
+      "id": "snowy",
+      "name": "Ice cave",
+      "description": "A fringe of ice inside the shelter of the lip. A blind chamber entered from +Z. The floor is at Y = 0 and the back wall is solid."
+    }
+  ]
+}

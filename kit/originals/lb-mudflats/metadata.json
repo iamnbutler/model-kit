@@ -1,0 +1,55 @@
+{
+  "id": "lb-mudflats",
+  "name": "Rush marsh",
+  "category": "Terrain",
+  "section": "Shorelines",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/lakeshore.py",
+  "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
+  "description": "Small wavelets catch the light. Brown rush heads above a soft, muddy inlet. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet.",
+  "tags": [
+    "nature",
+    "environment",
+    "landscape",
+    "terrain",
+    "shore",
+    "lake",
+    "beach",
+    "water",
+    "edge",
+    "riverbank",
+    "coast",
+    "bank",
+    "tile",
+    "wetland",
+    "rush",
+    "cattail",
+    "reed",
+    "mud",
+    "marsh",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 23,
+    "elevation": 35
+  },
+  "summary": "Brown rush heads above a soft, muddy inlet. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet.",
+  "defaultState": "flow",
+  "states": [
+    {
+      "id": "flow",
+      "name": "Open water",
+      "description": "Small wavelets catch the light. Brown rush heads above a soft, muddy inlet. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet."
+    },
+    {
+      "id": "ice",
+      "name": "Frozen",
+      "description": "Still ice with a network of fine fractures. Brown rush heads above a soft, muddy inlet. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet."
+    }
+  ]
+}

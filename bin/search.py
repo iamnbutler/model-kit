@@ -40,6 +40,14 @@ RANK = {key: i for i, key in enumerate(FEATURED)}
 # In a category, introduce the different sections before the usual shelf picks.
 # Keep the library home page and the order of unrelated categories intact.
 CATEGORY_PICKS = """
+    lb-high-falls lb-dripstone-cave lb-shell-beach lb-rolling-downs
+    lb-alpine-pasture lb-larch-falls lb-sandstone-defile lb-mineral-spring
+    lb-beaver-lake lb-shepherd-pass lb-karst-passage lb-stair-cascade
+    lb-willow-roots lb-forest-floor lb-terraced-hill lb-split-bluff
+    lb-peat-bog lb-brook-landing lb-rock-pools lb-wind-ridge
+    lb-lava-field lb-plunge-basin lb-crag-road lb-valley-crossing
+    lb-lake-skerry lb-mesa-butte lb-clay-pan lb-oxbow-bend
+    lb-oak-hollow lb-long-pass lb-forest-springs lb-brook-mouth
     lb-crabapple lb-brook-falls lb-meadow-spray lb-glacial-erratic
     lb-trail-fork lb-cotton-grass lb-nurse-log lb-lady-fern lb-fly-agarics
     lb-orchard-year lb-sulphur lb-brook-crossing lb-golden-larch lb-moor-heather
