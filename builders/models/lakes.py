@@ -16,6 +16,8 @@ from tarn import Basin, cycle, glints
 
 
 class Lake(Basin):
+    lake_edges = True
+
     def cloud(self):
         # The surface is planar. Preserve the 10 cm shoreline samples but
         # carry the middle with just a few extra vertices.

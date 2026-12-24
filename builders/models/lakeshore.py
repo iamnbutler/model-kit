@@ -18,6 +18,8 @@ SAND = ('shell-beach', 'landing-beach', 'shore-cove', 'lake-sandbar')
 
 
 class Shore(Basin):
+    lake_edges = True
+
     def water(self, x, z):
         edge = self.border(x, z, 0.58)
         drift = edge * (0.042 * np.cos(x * 4.93 + z * 7.71) + 0.031 * np.sin(z * 3.2 - x * 9.2))

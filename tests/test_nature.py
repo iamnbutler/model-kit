@@ -25,6 +25,10 @@ def positions(row):
     """These builders put the fixed mesh first, with local float32 vertices."""
     doc, data = geometry(row)
     index = doc["meshes"][0]["primitives"][0]["attributes"]["POSITION"]
+    return vectors(doc, data, index)
+
+
+def vectors(doc, data, index):
     attr = doc["accessors"][index]
     view = doc["bufferViews"][attr["bufferView"]]
     start = view.get("byteOffset", 0) + attr.get("byteOffset", 0)
@@ -256,6 +260,35 @@ class Terrain(unittest.TestCase):
             model = self.rows["lb-" + name]
             self.assertTrue(catalog.select(model, "flow")["animated"], name)
             self.assertFalse(catalog.select(model, "ice")["animated"], name)
+
+    def test_lake_ripples_stay_inside_each_tile(self):
+        # The reflections reach close to a joint, even on a rotated shore.
+        # Linear tracks have their extrema at the keyframes.
+        def check_track(doc, data, node, track):
+            self.assertEqual(track.get("interpolation", "LINEAR"), "LINEAR")
+            for primitive in doc["meshes"][node["mesh"]]["primitives"]:
+                box = doc["accessors"][primitive["attributes"]["POSITION"]]
+                for offset in vectors(doc, data, track["output"]):
+                    for axis in (0, 2):
+                        self.assertGreaterEqual(box["min"][axis] + offset[axis], -2)
+                        self.assertLessEqual(box["max"][axis] + offset[axis], 2)
+
+        for key, row in self.rows.items():
+            if row["kind"] != "model" or row["category"] != "Terrain":
+                continue
+            if row.get("section") != "Shorelines" and key not in ("lb-open-water", "lb-beaver-lodge"):
+                continue
+            for view in catalog.views(row):
+                if view["state"] == "ice":
+                    continue
+                doc, data = geometry(view)
+                for clip in doc["animations"]:
+                    for channel in clip["channels"]:
+                        track = clip["samplers"][channel["sampler"]]
+                        target = channel["target"]
+                        with self.subTest(model=key, state=view["state"], node=target["node"]):
+                            self.assertEqual(target["path"], "translation")
+                            check_track(doc, data, doc["nodes"][target["node"]], track)
 
     def test_detail_changes_keep_the_same_playback_mode(self):
         for name in ("high-falls", "stair-cascade", "boulder-run", "plunge-basin", "oxbow-bend",
