@@ -1,0 +1,1092 @@
+{
+  "id": "wk-smallholding",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Thatched smallholding",
+  "category": "Garden",
+  "description": "Stooks of barley stand next to flowering flax and climbing hops beside the longhouse. Woven hurdles protect the kitchen garden, with an open wicket at the foot of the beds.",
+  "tags": [
+    "farm",
+    "garden",
+    "farmer",
+    "harvest",
+    "threshing",
+    "kitchen",
+    "crops",
+    "barley",
+    "flax",
+    "hop",
+    "pumpkin",
+    "turnip",
+    "cabbage",
+    "cottage",
+    "cart",
+    "beehive",
+    "field",
+    "rural",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit. See the component credits in the parts ZIP.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/smallholding",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0. Kept the ten field and vegetable plots at their original growth stages, with paired furrows under two additional beds of cabbages. The flail rests on the threshing floor and the bee skeps stand outside the fence.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 36
+  },
+  "license": "CC0-1.0",
+  "parts": [
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        -6.25,
+        0.0,
+        -4.25
+      ],
+      "scale": [
+        3.125,
+        0.18,
+        2.125
+      ]
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        -6.25,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        2.125,
+        0.18,
+        3.125
+      ]
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        6.25,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        3.125,
+        0.18,
+        2.125
+      ]
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        6.25,
+        0.0,
+        -4.25
+      ],
+      "rotation": [
+        0,
+        -0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        2.125,
+        0.18,
+        3.125
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        1.25,
+        0.021,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "stony",
+      "translation": [
+        1.25,
+        0.021,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "stony",
+      "translation": [
+        3.75,
+        0.021,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        3.75,
+        0.021,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        6.25,
+        0.021,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        6.25,
+        0.021,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        8.75,
+        0.021,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "stony",
+      "translation": [
+        8.75,
+        0.021,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-barley-plot",
+      "state": "ripe",
+      "translation": [
+        1.25,
+        0.021,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-barley-plot",
+      "state": "ripe",
+      "translation": [
+        1.25,
+        0.021,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-barley-plot",
+      "state": "ripe",
+      "translation": [
+        3.75,
+        0.021,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-barley-plot",
+      "state": "ripe",
+      "translation": [
+        3.75,
+        0.021,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-hops-plot",
+      "state": "ripe",
+      "translation": [
+        6.25,
+        0.021,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-hops-plot",
+      "state": "ripe",
+      "translation": [
+        6.25,
+        0.021,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-flax-plot",
+      "state": "growing",
+      "translation": [
+        8.75,
+        0.021,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-flax-plot",
+      "state": "growing",
+      "translation": [
+        8.75,
+        0.021,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        -4.0,
+        0.021,
+        1.25
+      ]
+    },
+    {
+      "id": "wk-turnip-plot",
+      "state": "ripe",
+      "translation": [
+        -4.0,
+        0.021,
+        1.25
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "stony",
+      "translation": [
+        -4.0,
+        0.021,
+        3.75
+      ]
+    },
+    {
+      "id": "wk-pumpkin-plot",
+      "state": "ripe",
+      "translation": [
+        -4.0,
+        0.021,
+        3.75
+      ]
+    },
+    {
+      "id": "wk-longhouse",
+      "translation": [
+        -6.051,
+        0.0,
+        -4.603
+      ]
+    },
+    {
+      "id": "wk-threshing-floor",
+      "translation": [
+        3.022,
+        0.0,
+        2.683
+      ]
+    },
+    {
+      "id": "wk-threshing-flail",
+      "translation": [
+        3.159,
+        0.111,
+        2.022
+      ],
+      "rotation": [
+        0,
+        0.58778525,
+        0,
+        0.80901699
+      ]
+    },
+    {
+      "id": "wk-wheelbarrow",
+      "translation": [
+        -1.217,
+        0.0,
+        1.238
+      ],
+      "rotation": [
+        0,
+        0.95630476,
+        0,
+        -0.2923717
+      ]
+    },
+    {
+      "id": "wk-wattle-hurdle",
+      "translation": [
+        -9.236,
+        0.0,
+        1.25
+      ],
+      "rotation": [
+        0,
+        -0.70710678,
+        0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "wk-wattle-hurdle",
+      "translation": [
+        -9.236,
+        0.0,
+        3.75
+      ],
+      "rotation": [
+        0,
+        -0.70710678,
+        0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "wk-wattle-hurdle",
+      "translation": [
+        -7.86,
+        0.0,
+        -0.135
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1.039,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "wk-wattle-hurdle",
+      "translation": [
+        -3.894,
+        0.0,
+        -0.135
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1.039,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "wk-wicket",
+      "state": "closed",
+      "translation": [
+        -5.877,
+        0.0,
+        -0.134
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-wattle-hurdle",
+      "translation": [
+        -2.518,
+        0.0,
+        1.25
+      ],
+      "rotation": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "wk-wattle-hurdle",
+      "translation": [
+        -2.518,
+        0.0,
+        3.75
+      ],
+      "rotation": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "wk-wattle-hurdle",
+      "translation": [
+        -7.86,
+        0.0,
+        5.135
+      ],
+      "scale": [
+        1.039,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "wk-wattle-hurdle",
+      "translation": [
+        -3.894,
+        0.0,
+        5.135
+      ],
+      "scale": [
+        1.039,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "wk-wicket",
+      "state": "open",
+      "translation": [
+        -5.877,
+        0.0,
+        5.134
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "translation": [
+        -7.823,
+        0.021,
+        1.25
+      ]
+    },
+    {
+      "id": "wk-cabbage-plot",
+      "state": "growing",
+      "translation": [
+        -7.823,
+        0.021,
+        1.25
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "translation": [
+        -7.823,
+        0.021,
+        3.75
+      ]
+    },
+    {
+      "id": "wk-cabbage-plot",
+      "state": "ripe",
+      "translation": [
+        -7.823,
+        0.021,
+        3.75
+      ]
+    },
+    {
+      "id": "wk-stook",
+      "translation": [
+        6.298,
+        0.0,
+        3.739
+      ],
+      "rotation": [
+        0,
+        0.05233596,
+        0,
+        0.99862953
+      ]
+    },
+    {
+      "id": "wk-stook",
+      "translation": [
+        6.202,
+        0.0,
+        4.588
+      ],
+      "rotation": [
+        0,
+        0.14780941,
+        0,
+        0.98901586
+      ]
+    },
+    {
+      "id": "wk-stook",
+      "translation": [
+        6.902,
+        0.0,
+        4.195
+      ],
+      "rotation": [
+        0,
+        0.2419219,
+        0,
+        0.97029573
+      ]
+    },
+    {
+      "id": "wk-stook",
+      "translation": [
+        -0.141,
+        0.0,
+        4.79
+      ],
+      "rotation": [
+        0,
+        0.33380686,
+        0,
+        0.94264149
+      ]
+    },
+    {
+      "id": "wk-stook",
+      "translation": [
+        -0.551,
+        0.0,
+        4.136
+      ],
+      "rotation": [
+        0,
+        0.42261826,
+        0,
+        0.90630779
+      ]
+    },
+    {
+      "id": "wk-stook",
+      "translation": [
+        -0.803,
+        0.0,
+        4.906
+      ],
+      "rotation": [
+        0,
+        0.50753836,
+        0,
+        0.86162916
+      ]
+    },
+    {
+      "id": "tw-market-cart",
+      "translation": [
+        9.122,
+        0.0,
+        2.15
+      ],
+      "rotation": [
+        0,
+        0.73727734,
+        0,
+        0.67559021
+      ]
+    },
+    {
+      "id": "wk-hay-bales",
+      "translation": [
+        9.066342,
+        0.844,
+        1.743303
+      ],
+      "rotation": [
+        0,
+        0.73727734,
+        0,
+        0.67559021
+      ]
+    },
+    {
+      "id": "wk-bee-skep",
+      "state": "pair",
+      "translation": [
+        -10.741,
+        0.0,
+        0.852
+      ],
+      "rotation": [
+        0,
+        0.61566148,
+        0,
+        0.78801075
+      ]
+    },
+    {
+      "id": "tw-orchard-apple-tree",
+      "translation": [
+        -10.079,
+        0.0,
+        6.795
+      ],
+      "rotation": [
+        0,
+        0.11320321,
+        0,
+        0.99357186
+      ],
+      "scale": [
+        0.772,
+        0.772,
+        0.772
+      ]
+    },
+    {
+      "id": "tw-dented-watering-can",
+      "translation": [
+        -2.064,
+        0.0,
+        3.218
+      ],
+      "rotation": [
+        0,
+        -0.1391731,
+        0,
+        0.99026807
+      ],
+      "scale": [
+        0.798,
+        0.798,
+        0.798
+      ]
+    },
+    {
+      "id": "wk-chicken",
+      "state": "cream",
+      "translation": [
+        -1.059,
+        0.0,
+        -0.612
+      ],
+      "rotation": [
+        0,
+        -0.22495105,
+        0,
+        0.97437006
+      ]
+    },
+    {
+      "id": "wk-chicken",
+      "translation": [
+        -0.546,
+        0.0,
+        -0.282
+      ],
+      "rotation": [
+        0,
+        0.50753836,
+        0,
+        0.86162916
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -10.74,
+        0.0,
+        1.924
+      ],
+      "rotation": [
+        0,
+        0.05233596,
+        0,
+        0.99862953
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -8.279,
+        0.0,
+        5.66
+      ],
+      "rotation": [
+        0,
+        -0.0348995,
+        0,
+        0.99939083
+      ],
+      "scale": [
+        0.8878150333143977,
+        0.8878150333143977,
+        0.8878150333143977
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -10.044,
+        0.0,
+        4.923
+      ],
+      "rotation": [
+        0,
+        0.68199836,
+        0,
+        0.7313537
+      ],
+      "scale": [
+        0.9186302605431642,
+        0.9186302605431642,
+        0.9186302605431642
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -0.265,
+        0.0,
+        -2.53
+      ],
+      "rotation": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        0.9367415847655679,
+        0.9367415847655679,
+        0.9367415847655679
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -0.254,
+        0.0,
+        -4.713
+      ],
+      "rotation": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        0.9387964832836436,
+        0.9387964832836436,
+        0.9387964832836436
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -1.883,
+        0.0,
+        5.682
+      ],
+      "rotation": [
+        0,
+        0.60181502,
+        0,
+        0.79863551
+      ],
+      "scale": [
+        0.9244145811541093,
+        0.9244145811541093,
+        0.9244145811541093
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        5.96,
+        0.0,
+        0.52
+      ],
+      "rotation": [
+        0,
+        0.58070296,
+        0,
+        0.81411552
+      ],
+      "scale": [
+        0.8962580610388782,
+        0.8962580610388782,
+        0.8962580610388782
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        10.351,
+        0.0,
+        -2.395
+      ],
+      "rotation": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        0.859538876057604,
+        0.859538876057604,
+        0.859538876057604
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        10.973,
+        0.0,
+        -3.979
+      ],
+      "rotation": [
+        0,
+        0.43837115,
+        0,
+        0.89879405
+      ],
+      "scale": [
+        0.8210539837153722,
+        0.8210539837153722,
+        0.8210539837153722
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        8.118,
+        0.0,
+        4.7
+      ],
+      "rotation": [
+        0,
+        0.35020738,
+        0,
+        0.93667219
+      ],
+      "scale": [
+        0.787927185315815,
+        0.787927185315815,
+        0.787927185315815
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        3.929,
+        0.0,
+        6.052
+      ],
+      "rotation": [
+        0,
+        0.05233596,
+        0,
+        0.99862953
+      ],
+      "scale": [
+        0.7662904644831914,
+        0.7662904644831914,
+        0.7662904644831914
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        2.841,
+        0.0,
+        6.274
+      ],
+      "rotation": [
+        0,
+        -0.04361939,
+        0,
+        0.99904822
+      ],
+      "scale": [
+        0.7601489175213474,
+        0.7601489175213474,
+        0.7601489175213474
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        -10.782,
+        0.0,
+        2.103
+      ],
+      "rotation": [
+        0,
+        0.09584575,
+        0,
+        0.9953962
+      ],
+      "scale": [
+        0.63,
+        0.63,
+        0.63
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        -10.097,
+        0.0,
+        2.366
+      ],
+      "rotation": [
+        0,
+        0.48480962,
+        0,
+        0.87461971
+      ],
+      "scale": [
+        0.76,
+        0.76,
+        0.76
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        -10.12,
+        0.0,
+        1.602
+      ],
+      "rotation": [
+        0,
+        0.79335334,
+        0,
+        0.60876143
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        10.51,
+        0.0,
+        -2.754
+      ],
+      "rotation": [
+        0,
+        0.97029573,
+        0,
+        0.2419219
+      ],
+      "scale": [
+        0.63,
+        0.63,
+        0.63
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        -8.286,
+        0.0,
+        5.945
+      ],
+      "rotation": [
+        0,
+        0.9862856,
+        0,
+        -0.16504761
+      ],
+      "scale": [
+        0.76,
+        0.76,
+        0.76
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        3.381,
+        0.0,
+        6.078
+      ],
+      "rotation": [
+        0,
+        0.83867057,
+        0,
+        -0.54463904
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        -1.753,
+        0.0,
+        5.751
+      ],
+      "rotation": [
+        0,
+        0.55193699,
+        0,
+        -0.83388582
+      ],
+      "scale": [
+        0.63,
+        0.63,
+        0.63
+      ]
+    }
+  ]
+}

@@ -1,0 +1,693 @@
+{
+  "id": "wk-smithy",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Farrier’s yard",
+  "category": "Buildings",
+  "description": "A chestnut waits in the shoeing frame beside the stone cottage. Follow the anvil sign around the corner to the forge, quench trough and grindstone.",
+  "tags": [
+    "smithy",
+    "blacksmith",
+    "forge",
+    "farrier",
+    "horse",
+    "trade",
+    "sign",
+    "gable",
+    "anvil",
+    "wheelbarrow",
+    "tool",
+    "workshop",
+    "yard",
+    "village",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit. See the component credits in the parts ZIP.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/smithy",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0. Set the hood ledger against the reinforced right gable. The horse and shoeing frame share a ground pivot and turn. The separate forge includes the bellows, quench trough and anvil.",
+  "preview": {
+    "azimuth": 49,
+    "elevation": 24
+  },
+  "license": "CC0-1.0",
+  "parts": [
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        -4.75,
+        0.0,
+        -3.75
+      ],
+      "scale": [
+        2.375,
+        0.18,
+        1.875
+      ]
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        -4.75,
+        0.0,
+        3.75
+      ],
+      "rotation": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        1.875,
+        0.18,
+        2.375
+      ]
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        4.75,
+        0.0,
+        3.75
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        2.375,
+        0.18,
+        1.875
+      ]
+    },
+    {
+      "id": "lb-meadow-ground",
+      "state": "green",
+      "translation": [
+        4.75,
+        0.0,
+        -3.75
+      ],
+      "rotation": [
+        0,
+        -0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        1.875,
+        0.18,
+        2.375
+      ]
+    },
+    {
+      "id": "wk-smiths-house",
+      "translation": [
+        -4.065,
+        0.0,
+        -1.25
+      ]
+    },
+    {
+      "id": "wk-smiths-forge",
+      "translation": [
+        0.0,
+        0.0,
+        -1.25
+      ],
+      "rotation": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "wk-farrier-rack",
+      "translation": [
+        0.529,
+        0.0,
+        1.788
+      ],
+      "rotation": [
+        0,
+        0.58070296,
+        0,
+        0.81411552
+      ]
+    },
+    {
+      "id": "wk-grindstone",
+      "translation": [
+        1.636,
+        0.0,
+        3.067
+      ],
+      "rotation": [
+        0,
+        -0.190809,
+        0,
+        0.98162718
+      ]
+    },
+    {
+      "id": "wk-shoeing-frame",
+      "translation": [
+        5.866,
+        0.0,
+        2.989
+      ],
+      "rotation": [
+        0,
+        0.31730466,
+        0,
+        0.94832366
+      ]
+    },
+    {
+      "id": "wk-garrison-horse",
+      "translation": [
+        5.866,
+        0.0,
+        2.989
+      ],
+      "rotation": [
+        0,
+        0.31730466,
+        0,
+        0.94832366
+      ]
+    },
+    {
+      "id": "wk-garrison-arms",
+      "translation": [
+        -6.289,
+        0.0,
+        1.957
+      ],
+      "rotation": [
+        0,
+        0.04361939,
+        0,
+        0.99904822
+      ]
+    },
+    {
+      "id": "wk-wheelbarrow",
+      "translation": [
+        3.285,
+        0.0,
+        4.66
+      ],
+      "rotation": [
+        0,
+        0.99026807,
+        0,
+        0.1391731
+      ]
+    },
+    {
+      "id": "cross-braced-crate",
+      "translation": [
+        -0.61,
+        0.0,
+        2.223
+      ],
+      "rotation": [
+        0,
+        -0.1391731,
+        0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "iron-hoop-barrel",
+      "translation": [
+        -1.563,
+        0.0,
+        1.988
+      ]
+    },
+    {
+      "id": "iron-hoop-barrel",
+      "translation": [
+        3.896,
+        0.0,
+        0.123
+      ],
+      "rotation": [
+        0,
+        0.10452846,
+        0,
+        0.9945219
+      ],
+      "scale": [
+        0.841,
+        0.841,
+        0.841
+      ]
+    },
+    {
+      "id": "wk-flagstone-walk",
+      "translation": [
+        -2.725,
+        0.0,
+        3.043
+      ]
+    },
+    {
+      "id": "wk-flagstone-walk",
+      "translation": [
+        -2.725,
+        0.0,
+        5.543
+      ]
+    },
+    {
+      "id": "wk-log-store",
+      "translation": [
+        -3.045,
+        0.0,
+        -5.483
+      ]
+    },
+    {
+      "id": "wk-hitching-post",
+      "translation": [
+        5.767,
+        0.0,
+        -1.613
+      ],
+      "rotation": [
+        0,
+        0.01745241,
+        0,
+        0.9998477
+      ]
+    },
+    {
+      "id": "wk-horse-trough",
+      "translation": [
+        5.648,
+        0.0,
+        -2.34
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "tw-flowering-hedge",
+      "translation": [
+        -6.847,
+        0.0,
+        5.731
+      ],
+      "rotation": [
+        0,
+        0.06975647,
+        0,
+        0.99756405
+      ]
+    },
+    {
+      "id": "tw-orchard-apple-tree",
+      "translation": [
+        7.312,
+        0.0,
+        -4.811
+      ],
+      "rotation": [
+        0,
+        -0.17364818,
+        0,
+        0.98480775
+      ]
+    },
+    {
+      "id": "tw-orchard-apple-tree",
+      "translation": [
+        -7.579,
+        0.0,
+        -5.671
+      ],
+      "rotation": [
+        0,
+        0.12186934,
+        0,
+        0.99254615
+      ],
+      "scale": [
+        0.733,
+        0.733,
+        0.733
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -6.735,
+        0.0,
+        5.041
+      ],
+      "rotation": [
+        0,
+        0.08715574,
+        0,
+        0.9961947
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -5.719,
+        0.0,
+        5.139
+      ],
+      "rotation": [
+        0,
+        0.34202014,
+        0,
+        0.93969262
+      ],
+      "scale": [
+        0.8878150333143977,
+        0.8878150333143977,
+        0.8878150333143977
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -6.162,
+        0.0,
+        -4.782
+      ],
+      "rotation": [
+        0,
+        0.20791169,
+        0,
+        0.9781476
+      ],
+      "scale": [
+        0.9186302605431642,
+        0.9186302605431642,
+        0.9186302605431642
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -5.324,
+        0.0,
+        -5.792
+      ],
+      "rotation": [
+        0,
+        0.30901699,
+        0,
+        0.95105652
+      ],
+      "scale": [
+        0.9367415847655679,
+        0.9367415847655679,
+        0.9367415847655679
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        1.694,
+        0.0,
+        -4.392
+      ],
+      "rotation": [
+        0,
+        0.25881905,
+        0,
+        0.96592583
+      ],
+      "scale": [
+        0.9387964832836436,
+        0.9387964832836436,
+        0.9387964832836436
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        6.37,
+        0.0,
+        -3.494
+      ],
+      "scale": [
+        0.9244145811541093,
+        0.9244145811541093,
+        0.9244145811541093
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        7.71,
+        0.0,
+        -3.238
+      ],
+      "rotation": [
+        0,
+        0.06975647,
+        0,
+        0.99756405
+      ],
+      "scale": [
+        0.8962580610388782,
+        0.8962580610388782,
+        0.8962580610388782
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        7.827,
+        0.0,
+        2.15
+      ],
+      "rotation": [
+        0,
+        0.38268343,
+        0,
+        0.92387953
+      ],
+      "scale": [
+        0.859538876057604,
+        0.859538876057604,
+        0.859538876057604
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -4.64,
+        0.0,
+        1.89
+      ],
+      "rotation": [
+        0,
+        0.25881905,
+        0,
+        0.96592583
+      ],
+      "scale": [
+        0.8210539837153722,
+        0.8210539837153722,
+        0.8210539837153722
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -3.848,
+        0.0,
+        2.104
+      ],
+      "rotation": [
+        0,
+        -0.05233596,
+        0,
+        0.99862953
+      ],
+      "scale": [
+        0.787927185315815,
+        0.787927185315815,
+        0.787927185315815
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        2.24,
+        0.0,
+        5.721
+      ],
+      "rotation": [
+        0,
+        0.25881905,
+        0,
+        0.96592583
+      ],
+      "scale": [
+        0.7662904644831914,
+        0.7662904644831914,
+        0.7662904644831914
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        -4.641,
+        0.0,
+        1.79
+      ],
+      "rotation": [
+        0,
+        0.09584575,
+        0,
+        0.9953962
+      ],
+      "scale": [
+        0.63,
+        0.63,
+        0.63
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        -4.262,
+        0.0,
+        2.045
+      ],
+      "rotation": [
+        0,
+        0.48480962,
+        0,
+        0.87461971
+      ],
+      "scale": [
+        0.76,
+        0.76,
+        0.76
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        -6.993,
+        0.0,
+        5.089
+      ],
+      "rotation": [
+        0,
+        0.79335334,
+        0,
+        0.60876143
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        7.761,
+        0.0,
+        -3.098
+      ],
+      "rotation": [
+        0,
+        0.97029573,
+        0,
+        0.2419219
+      ],
+      "scale": [
+        0.63,
+        0.63,
+        0.63
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        7.551,
+        0.0,
+        2.399
+      ],
+      "rotation": [
+        0,
+        0.9862856,
+        0,
+        -0.16504761
+      ],
+      "scale": [
+        0.76,
+        0.76,
+        0.76
+      ]
+    },
+    {
+      "id": "tw-wildflower-tuft",
+      "translation": [
+        1.519,
+        0.0,
+        -4.165
+      ],
+      "rotation": [
+        0,
+        0.83867057,
+        0,
+        -0.54463904
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ]
+    }
+  ]
+}
