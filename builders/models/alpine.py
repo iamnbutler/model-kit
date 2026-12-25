@@ -165,7 +165,7 @@ def make(add):
     add(
         'alpine-sky',
         'Alpine sky',
-        'Skyboxes & backdrops',
+        'Backdrops',
         tags + 'sky skies skybox skydome clouds sunset equirectangular 360',
         sky[0],
         partial(Backdrop, 0, True),
@@ -176,7 +176,7 @@ def make(add):
     add(
         'alpine-ranges',
         'Alpine mountain ranges',
-        'Skyboxes & backdrops',
+        'Backdrops',
         tags + 'distant mountains peaks valley ridge ridges snow terrain horizon timberline forest',
         ranges[0],
         partial(Backdrop, 0, False),
@@ -187,7 +187,7 @@ def make(add):
     add(
         'alpine-pass',
         'Alpine pass',
-        'Skyboxes & backdrops',
+        'Backdrops',
         tags + 'skybox sky clouds mountains scenery snow horizon',
         views[0],
         pair('spring'),

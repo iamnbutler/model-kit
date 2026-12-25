@@ -138,7 +138,7 @@ let category = initial.get('category') || '',
   ready = false
 // Keep saved Nature → Backdrops views on the same two models.
 if (category === 'Nature' && section === 'Backdrops') {
-  category = 'Skyboxes & backdrops'
+  category = 'Backdrops'
   section = ''
 }
 search.value = initial.get('q') || ''

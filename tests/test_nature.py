@@ -80,7 +80,7 @@ class Nature(unittest.TestCase):
         self.assertEqual(json.loads(result), expected)
 
     def test_sky_and_ranges_share_their_own_category_with_the_pass(self):
-        results = search.find(self.rows, category="Skyboxes & backdrops", scope="all",
+        results = search.find(self.rows, category="Backdrops", scope="all",
                               state="winter", limit=0)
         winter = {r["id"]: r for r in results}
         for key in ("lb-alpine-sky", "lb-alpine-ranges", "lb-alpine-pass"):
