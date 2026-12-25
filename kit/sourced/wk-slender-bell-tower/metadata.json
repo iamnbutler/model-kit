@@ -1,0 +1,53 @@
+{
+  "id": "wk-slender-bell-tower",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Slender bell tower",
+  "category": "Buildings",
+  "tags": [
+    "bell",
+    "clock",
+    "tower",
+    "church",
+    "belfry",
+    "slate",
+    "masonry",
+    "vane",
+    "stylized"
+  ],
+  "description": "A bronze bell hangs in an open arcade under a saddleback roof. A gilt clock marks the west face in the clock version.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A bronze bell hangs in an open arcade under a saddleback roof. A gilt clock marks the west face in the clock version.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/tower_bell_slender_a",
+    "https://world-kit.iamnbutler.workers.dev/p/tower_bell_slender_b",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. tower_bell_slender_a, tower_bell_slender_b. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/watchtowers.py.",
+  "notes": "Ground centre. Door faces −Z, clock faces −X. To change the height, stack the separate Bell tower stages.",
+  "preview": {
+    "azimuth": -127,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "clock",
+  "states": [
+    {
+      "id": "clock",
+      "name": "Clock",
+      "description": "A bronze bell hangs in an open arcade under a saddleback roof. A gilt clock marks the west face in the clock version."
+    },
+    {
+      "id": "plain",
+      "name": "Plain",
+      "description": "A bronze bell hangs in an open arcade under a saddleback roof. A gilt clock marks the west face in the clock version."
+    }
+  ]
+}

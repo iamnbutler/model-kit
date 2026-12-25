@@ -1,0 +1,65 @@
+{
+  "id": "wk-bell-tower-stage",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Bell tower stages",
+  "category": "Architecture",
+  "tags": [
+    "bell",
+    "tower",
+    "stage",
+    "church",
+    "belfry",
+    "clock",
+    "shaft",
+    "slate",
+    "stylized"
+  ],
+  "description": "A stepped porch, two interchangeable shafts and an open bell chamber with a slate roof.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A stepped porch, two interchangeable shafts and an open bell chamber with a slate roof.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/tower_bell_slender_base_a",
+    "https://world-kit.iamnbutler.workers.dev/p/tower_bell_slender_shaft_a",
+    "https://world-kit.iamnbutler.workers.dev/p/tower_bell_slender_shaft_b",
+    "https://world-kit.iamnbutler.workers.dev/p/tower_bell_slender_top_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. tower_bell_slender_base_a, tower_bell_slender_shaft_a, tower_bell_slender_shaft_b, tower_bell_slender_top_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/watchtowers.py.",
+  "notes": "Stack from the same centre and heading. Start with the 7 m base, add one or more 6 m shafts, then the belfry. The door faces −Z. Place the clock shaft last for a high west dial.",
+  "preview": {
+    "azimuth": -127,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "base",
+  "states": [
+    {
+      "id": "base",
+      "name": "Door stage",
+      "description": "A stepped porch, two interchangeable shafts and an open bell chamber with a slate roof."
+    },
+    {
+      "id": "shaft",
+      "name": "Plain shaft",
+      "description": "A stepped porch, two interchangeable shafts and an open bell chamber with a slate roof."
+    },
+    {
+      "id": "clock",
+      "name": "Clock shaft",
+      "description": "A stepped porch, two interchangeable shafts and an open bell chamber with a slate roof."
+    },
+    {
+      "id": "belfry",
+      "name": "Open belfry",
+      "description": "A stepped porch, two interchangeable shafts and an open bell chamber with a slate roof."
+    }
+  ]
+}

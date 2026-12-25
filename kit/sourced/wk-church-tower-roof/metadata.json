@@ -1,0 +1,51 @@
+{
+  "id": "wk-church-tower-roof",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Church tower roof",
+  "category": "Architecture",
+  "tags": [
+    "roof",
+    "cap",
+    "church",
+    "slate",
+    "spire",
+    "vane",
+    "stylized"
+  ],
+  "description": "A tall octagonal spire with a gilt rooster or a low pyramid with raised hips.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A tall octagonal spire with a gilt rooster or a low pyramid with raised hips.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/spire_a",
+    "https://world-kit.iamnbutler.workers.dev/p/tower_cap_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. spire_a, tower_cap_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/watchtowers.py.",
+  "notes": "Centre the base on the battlements version of the church tower, 12.3 m above the foot.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "spire",
+  "states": [
+    {
+      "id": "spire",
+      "name": "Spire",
+      "description": "A tall octagonal spire with a gilt rooster or a low pyramid with raised hips."
+    },
+    {
+      "id": "pyramid",
+      "name": "Pyramid",
+      "description": "A tall octagonal spire with a gilt rooster or a low pyramid with raised hips."
+    }
+  ]
+}
