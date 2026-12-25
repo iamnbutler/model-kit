@@ -420,7 +420,7 @@ class Shop(Mesh):
         original = doc["animations"][0]
         doc["animations"] = [
             {
-                "name": original["name"],
+                "name": doc["nodes"][channel["target"]["node"]]["name"],
                 "channels": [dict(channel, sampler=0)],
                 "samplers": [original["samplers"][channel["sampler"]]],
             }
