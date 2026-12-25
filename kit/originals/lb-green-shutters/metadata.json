@@ -1,0 +1,60 @@
+{
+  "id": "lb-green-shutters",
+  "name": "Limewash and green shutters",
+  "category": "Buildings",
+  "tags": [
+    "town",
+    "house",
+    "terraced",
+    "building",
+    "limewash",
+    "stone",
+    "sash",
+    "classical",
+    "arch",
+    "parlour",
+    "street",
+    "shutters",
+    "dwelling",
+    "home",
+    "mid",
+    "terrace",
+    "low-poly",
+    "blue",
+    "residential",
+    "facade",
+    "lod",
+    "distant"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/lodgings.py#green-shutters",
+  "description": "A mid-terrace house with a blue door, lamp glow behind the sashes and green folding shutters. The 6.48 m street pitch keeps both party walls clear.",
+  "preview": {
+    "azimuth": -19,
+    "elevation": 14
+  },
+  "provenance": "Original placement of CC0 Model Kit parts. Original plan in builders/models/lodgings.py. Model Kit revision by Codex. Editable mesh in builders/models/stores.py.",
+  "summary": "Green shutters and planted window boxes front a limewashed house. A lantern marks the yard entrance under the slate roof.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A mid-terrace house with a blue door, lamp glow behind the sashes and green folding shutters. The 6.48 m street pitch keeps both party walls clear.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simplified exterior of the blue-doored terrace with green shutters. Drop onto the same plot."
+    }
+  ]
+}

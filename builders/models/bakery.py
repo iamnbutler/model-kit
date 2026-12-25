@@ -1,4 +1,6 @@
 """A corner bakehouse on the same plot as a stone shop."""
+from functools import partial
+import stores
 from garret import high
 from build import part
 
@@ -25,10 +27,11 @@ def make(add):
     add('bakery', 'Bakery with a side hatch', 'Buildings',
         'shop bakery bread street square service alley hatch building shopfront buns baker timber framing roof terrace town food animated door low-poly gable windows corner facade distance lod',
         'A narrow corner plot. Loaves in the front windows, a shutter serving the lane, and two rooms under the roof. Pivot at the foot of the street wall, clear party wall on the right.',
-        shop(), (-29, 12),
-        summary='Editable arrangement. Repeated parts share geometry.',
+        partial(stores.build, 'lb-bakery', 'near'), (-29, 12),
+        summary='The street door opens inward. Two canted bays display the loaves and a striped shutter shades the serving counter on the lane.',
         creatorModel='6.3 Astra',
+        base=('near', 'Near'),
         states=[
-            ('near', 'Near', 'A narrow corner plot. Loaves in the front windows, a shutter serving the lane, and two rooms under the roof. Pivot at the foot of the street wall, clear party wall on the right.'),
-            ('distant', 'Distant', 'Keep the canted windows, open counter and warm rooms in a lighter street exterior. Match to the full bakery at the street centre of the plot.', shop(True)),
+            ('distant', 'Distant', 'Keep the canted windows, open counter and warm rooms in a lighter street exterior. Match to the full bakery at the street centre of the plot.',
+             partial(stores.build, 'lb-bakery', 'distant')),
         ])

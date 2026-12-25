@@ -1,0 +1,61 @@
+{
+  "id": "lb-hip-cottage",
+  "name": "The shop on the turn",
+  "category": "Buildings",
+  "tags": [
+    "shop",
+    "cottage",
+    "small",
+    "market",
+    "stall",
+    "one",
+    "room",
+    "house",
+    "terracotta",
+    "hipped",
+    "roof",
+    "modular",
+    "street",
+    "limestone",
+    "glazing",
+    "pantile",
+    "low-poly"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "GPT-6",
+  "source": "builders/models/hipcot.py#hip-cottage",
+  "description": "One square room and three street steps. Set the centre at grade. The door opens to a floor at 474 mm. Keep the inside of the right wall clear for its handle. Leave 3.06 m clear from the centre towards +Z for the steps. The eaves reach 1.9 m to each side.",
+  "preview": {
+    "azimuth": -33,
+    "elevation": 28
+  },
+  "provenance": "Original placement of CC0 Model Kit parts. Original plan in builders/models/hipcot.py. Model Kit revision by Codex. Editable mesh in builders/models/shoproom.py.",
+  "summary": "A raised sash, an open oak door and a freestanding tiled roof. Remove the roof for a top view. The close floor has sixteen individually replaceable panels.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "One square room and three street steps. Set the centre at grade. The door opens to a floor at 474 mm. Keep the inside of the right wall clear for its handle. Leave 3.06 m clear from the centre towards +Z for the steps. The eaves reach 1.9 m to each side.",
+      "lods": [
+        "room",
+        "distant"
+      ]
+    },
+    {
+      "id": "room",
+      "name": "Room",
+      "description": "The same room and open joinery, with simpler floorboards and roof tiles."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Lightweight shell with the same entrance, roof and raised sash."
+    }
+  ]
+}

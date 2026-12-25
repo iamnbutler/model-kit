@@ -1,6 +1,8 @@
 """An end house facing a lane, and brick and stone neighbours. Clear party
 walls. Every piece shares the 6.48 m street pitch and the 240 mm floor.
 """
+from functools import partial
+import stores
 from build import part
 from garret import high
 from square import roofline as slate
@@ -63,30 +65,33 @@ def make(add):
     add('passage-house', 'Red gable beside the lane', 'Buildings',
         'gable house tiled roof stone arch slate side lane half timber terrace cottage residential front door corner passage low-poly clay red long plot lod end street distance',
         'An end house on the right-hand return. A pair of workroom panes and a side door face the lane. The opposite side can touch a neighbour.',
-        flight(), (32, 11),
-        summary='Editable arrangement. Repeated parts share geometry.',
+        partial(stores.build, 'lb-passage-house', 'near'), (32, 11),
+        summary='A projecting timber loft with leaded panes, a clay roof and two chimney pots. The service door and workroom face the lane.',
         creatorModel='6.3 Astra',
+        base=('near', 'Near'),
         states=[
-            ('near', 'Near', 'An end house on the right-hand return. A pair of workroom panes and a side door face the lane. The opposite side can touch a neighbour.'),
-            ('distant', 'Distant', 'The red gabled house with side windows at a lighter weight. The pavement and roof pitch meet at the same marks.', flight(True)),
+            ('distant', 'Distant', 'The red gabled house with side windows at a lighter weight. The pavement and roof pitch meet at the same marks.',
+             partial(stores.build, 'lb-passage-house', 'distant')),
         ])
     add('green-shutters', 'Limewash and green shutters', 'Buildings',
         'town house terraced building limewash stone sash classical arch parlour street shutters dwelling home mid terrace low-poly blue residential facade lod distant',
         'A mid-terrace house with a blue door, lamp glow behind the sashes and green folding shutters. The 6.48 m street pitch keeps both party walls clear.',
-        row(), (-19, 14),
-        summary='Editable arrangement. Repeated parts share geometry.',
+        partial(stores.build, 'lb-green-shutters', 'near'), (-19, 14),
+        summary='Green shutters and planted window boxes front a limewashed house. A lantern marks the yard entrance under the slate roof.',
         creatorModel='6.3 Astra',
+        base=('near', 'Near'),
         states=[
-            ('near', 'Near', 'A mid-terrace house with a blue door, lamp glow behind the sashes and green folding shutters. The 6.48 m street pitch keeps both party walls clear.'),
-            ('distant', 'Distant', 'Simplified exterior of the blue-doored terrace with green shutters. Drop onto the same plot.', row(False, True)),
+            ('distant', 'Distant', 'Simplified exterior of the blue-doored terrace with green shutters. Drop onto the same plot.',
+             partial(stores.build, 'lb-green-shutters', 'distant')),
         ])
     add('brick-lodging', 'Lodgings in red brick', 'Buildings',
         'terrace home house brick red door tiled roof residence building sash blue shutter street arch low-poly residential terraced exterior distant lod',
         'A narrow terrace in red brick and a blue folding shade. Its two neighbours can each meet it on the party wall.',
-        row(True), (20, 14),
-        summary='Editable arrangement. Repeated parts share geometry.',
+        partial(stores.build, 'lb-brick-lodging', 'near'), (20, 14),
+        summary='A fanlight and red door under a cut stone arch. Running bond wraps both gable walls, with a log rack beside the yard door.',
         creatorModel='6.3 Astra',
+        base=('near', 'Near'),
         states=[
-            ('near', 'Near', 'A narrow terrace in red brick and a blue folding shade. Its two neighbours can each meet it on the party wall.'),
-            ('distant', 'Distant', 'The brick lodging at street distance. Keep the running bond on the long upper storey and the arch in the doorway.', row(True, True)),
+            ('distant', 'Distant', 'The brick lodging at street distance. Keep the running bond on the long upper storey and the arch in the doorway.',
+             partial(stores.build, 'lb-brick-lodging', 'distant')),
         ])

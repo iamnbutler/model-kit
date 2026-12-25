@@ -117,7 +117,7 @@ def threshold(m, x, width, reach=0.441, height=0.148):
     panel(m, x, height * 0.8, reach - 0.039, width + 0.128, height * 0.4, reach + 0.019, "d6b996")
 
 
-def blind(m, x, w, h, reach, c, n=11, drop=0.27, far=False, second=LINEN, ends=BOTH, *, jamb=-0.032, inset=0.114):
+def blind(m, x, w, h, reach, c, n=11, drop=0.27, far=False, second=LINEN, ends=BOTH, *, jamb=-0.032, inset=0.114, brace_drop=0.403):
     """Canvas over a front roller, complete scallops and darker lining below."""
     # Tuck the upper fold into the head and seat each strut in the wall or window post.
     path = [(-0.017, h), (reach * 0.48, h - 0.61 * drop), (reach - 0.028, h - drop)]
@@ -154,7 +154,7 @@ def blind(m, x, w, h, reach, c, n=11, drop=0.27, far=False, second=LINEN, ends=B
     m.cylinder(*bar, 0.046, CUT, 7)
     for s in BOTH:
         p = at + s * X * (w / 2 - inset)
-        m.beam(V(p[0], h - drop - 0.403, jamb), p, 0.078, 0.08, OAK, X)
+        m.beam(V(p[0], h - drop - brace_drop, jamb), p, 0.078, 0.08, OAK, X)
         if not far and s in ends:
             q = at + s * X * (w / 2 + 0.043)
             m.cylinder(q, q + s * 0.041 * X, 0.051, GOLD, 7, caps=(False, True))

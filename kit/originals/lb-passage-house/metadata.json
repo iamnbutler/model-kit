@@ -1,0 +1,65 @@
+{
+  "id": "lb-passage-house",
+  "name": "Red gable beside the lane",
+  "category": "Buildings",
+  "tags": [
+    "gable",
+    "house",
+    "tiled",
+    "roof",
+    "stone",
+    "arch",
+    "slate",
+    "side",
+    "lane",
+    "half",
+    "timber",
+    "terrace",
+    "cottage",
+    "residential",
+    "front",
+    "door",
+    "corner",
+    "passage",
+    "low-poly",
+    "clay",
+    "red",
+    "long",
+    "plot",
+    "lod",
+    "end",
+    "street",
+    "distance"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/lodgings.py#passage-house",
+  "description": "An end house on the right-hand return. A pair of workroom panes and a side door face the lane. The opposite side can touch a neighbour.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 11
+  },
+  "provenance": "Original placement of CC0 Model Kit parts. Original plan in builders/models/lodgings.py. Model Kit revision by Codex. Editable mesh in builders/models/stores.py.",
+  "summary": "A projecting timber loft with leaded panes, a clay roof and two chimney pots. The service door and workroom face the lane.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "An end house on the right-hand return. A pair of workroom panes and a side door face the lane. The opposite side can touch a neighbour.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The red gabled house with side windows at a lighter weight. The pavement and roof pitch meet at the same marks."
+    }
+  ]
+}

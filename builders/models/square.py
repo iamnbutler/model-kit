@@ -1,4 +1,6 @@
 """Street recipes. No brands or lettering, a shop can change its trade."""
+from functools import partial
+import stores
 from mesh import *
 from colors import *
 from build import part
@@ -41,10 +43,11 @@ def make(add):
     add('corner-store', 'Corner shop on a passage', 'Buildings',
         'corner shop street pottery pitcher red awning door terrace potter shopfront store town animated low-poly distant lod',
         'A six by eight metre shop inside the walls. Two service doors, a folding street entrance and a side display looking up the passage. Use the front centre at street level.',
-        lower(front='swing') + high() + roofline() + mask(motion=True) + wares(), (-27, 11),
-        summary='Editable arrangement. Repeated parts share geometry.',
+        partial(stores.build, 'lb-corner-store', 'near'), (-27, 11),
+        summary='Eight pots sit below a scalloped awning. The street door folds back under the blind and the hanging jug swings on a separate pin.',
         creatorModel='6.3 Astra',
+        base=('near', 'Near'),
         states=[
-            ('near', 'Near', 'A six by eight metre shop inside the walls. Two service doors, a folding street entrance and a side display looking up the passage. Use the front centre at street level.'),
-            ('distant', 'Distant', 'Lightweight exterior at the same street pivot as the corner shop. The painted display and simple paper-thin trims use separate kit parts. Match either recipe by moving the front centre.', lower(far=True) + high(far=True) + roofline(True) + mask(far=True) + [part('lit-stock', centre, 1.097, -0.009, state='distant')]),
+            ('distant', 'Distant', 'The still shop keeps the red awning, eight pots, iron bracket and jug at the same street pivot.',
+             partial(stores.build, 'lb-corner-store', 'distant')),
         ])

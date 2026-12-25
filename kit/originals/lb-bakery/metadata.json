@@ -1,0 +1,62 @@
+{
+  "id": "lb-bakery",
+  "name": "Bakery with a side hatch",
+  "category": "Buildings",
+  "tags": [
+    "shop",
+    "bakery",
+    "bread",
+    "street",
+    "square",
+    "service",
+    "alley",
+    "hatch",
+    "building",
+    "shopfront",
+    "buns",
+    "baker",
+    "timber",
+    "framing",
+    "roof",
+    "terrace",
+    "town",
+    "food",
+    "animated",
+    "door",
+    "low-poly",
+    "gable",
+    "windows",
+    "corner",
+    "facade",
+    "distance",
+    "lod"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/bakery.py#bakery",
+  "description": "A narrow corner plot. Loaves in the front windows, a shutter serving the lane, and two rooms under the roof. Pivot at the foot of the street wall, clear party wall on the right.",
+  "preview": {
+    "azimuth": -29,
+    "elevation": 12
+  },
+  "provenance": "Original placement of CC0 Model Kit parts. Original plan in builders/models/bakery.py. Model Kit revision by Codex. Editable mesh in builders/models/stores.py.",
+  "summary": "The street door opens inward. Two canted bays display the loaves and a striped shutter shades the serving counter on the lane.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A narrow corner plot. Loaves in the front windows, a shutter serving the lane, and two rooms under the roof. Pivot at the foot of the street wall, clear party wall on the right."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Keep the canted windows, open counter and warm rooms in a lighter street exterior. Match to the full bakery at the street centre of the plot."
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 """A one-room shop with independent entrance, high sash, floor
 and pantiles. Pivots measure from the street under the room centre.
 The three plinth courses carry real returns at all four corners."""
+from functools import partial
+import stores
 from build import part
 from layout import cluster
 from highcourse import corner
@@ -52,12 +54,14 @@ def make(add):
         summary='The three stone courses continue around the corners of a room. One opaque draw.')
     add('hip-cottage', 'The shop on the turn', 'Buildings',
         'shop cottage small market stall one room house terracotta hipped roof modular street limestone glazing pantile low-poly',
-        'One square room and three street steps. Set the centre at grade. The door opens to a floor at 474 mm. Keep the right wall clear of trim for its handle. Leave 3.06 m clear from the centre towards +Z for the steps. The eaves reach 1.9 m to each side.',
-        shell(0, -90.0, True, True), (-33, 28),
+        'One square room and three street steps. Set the centre at grade. The door opens to a floor at 474 mm. Keep the inside of the right wall clear for its handle. Leave 3.06 m clear from the centre towards +Z for the steps. The eaves reach 1.9 m to each side.',
+        partial(stores.build, 'lb-hip-cottage', 'near'), (-33, 28),
         summary='A raised sash, an open oak door and a freestanding tiled roof. Remove the roof for a top view. The close floor has sixteen individually replaceable panels.',
         creatorModel='GPT-6',
+        base=('near', 'Near'),
         states=[
-            ('near', 'Near', 'One square room and three street steps. Set the centre at grade. The door opens to a floor at 474 mm. Keep the right wall clear of trim for its handle. Leave 3.06 m clear from the centre towards +Z for the steps. The eaves reach 1.9 m to each side.'),
-            ('room', 'Room', 'Lighter parts at the same placements, for the far side of a room.', shell(1, -90.0, True, True)),
-            ('distant', 'Distant', 'Distant parts at the same placements, for views across a street.', shell(2, -90.0, True, True)),
+            ('room', 'Room', 'The same room and open joinery, with simpler floorboards and roof tiles.',
+             partial(stores.build, 'lb-hip-cottage', 'room')),
+            ('distant', 'Distant', 'Lightweight shell with the same entrance, roof and raised sash.',
+             partial(stores.build, 'lb-hip-cottage', 'distant')),
         ])

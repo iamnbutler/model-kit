@@ -67,6 +67,22 @@ log racks to the Thimblewick parts above. A roof profile runs from eave
 to ridge. Pass it to `pitched`, `rake` and `flashing` so the plaster,
 bargeboards and chimney skirt follow the same roof.
 
+## Rebuild a shop or lodging
+
+[Stores](models/stores.py) sets the street wall at Z = 0 for the bakery,
+corner store and three lodgings on 6.48 m plots. [Shoproom](models/shoproom.py)
+builds the smaller shop with a removable roof. Each ID exports a single
+model with its original levels of detail. Use the standard exporter.
+
+```sh
+python3 builders/export.py lb-bakery -o _work/bakery
+```
+
+The original part placements are still available through
+[bakery.shop](models/bakery.py), [lodgings.row and flight](models/lodgings.py),
+[square.lower, high, roofline, mask and wares](models/square.py) and
+[hipcot.shell](models/hipcot.py).
+
 ## Rebuild the waterfront
 
 `coast-baths` is a single model. Its upper node uses the same lodging

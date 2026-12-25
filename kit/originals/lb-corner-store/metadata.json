@@ -1,0 +1,52 @@
+{
+  "id": "lb-corner-store",
+  "name": "Corner shop on a passage",
+  "category": "Buildings",
+  "tags": [
+    "corner",
+    "shop",
+    "street",
+    "pottery",
+    "pitcher",
+    "red",
+    "awning",
+    "door",
+    "terrace",
+    "potter",
+    "shopfront",
+    "store",
+    "town",
+    "animated",
+    "low-poly",
+    "distant",
+    "lod"
+  ],
+  "kind": "model",
+  "origin": "original",
+  "license": "CC0-1.0",
+  "scale": "Metres, Y up.",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "creatorModel": "6.3 Astra",
+  "source": "builders/models/square.py#corner-store",
+  "description": "A six by eight metre shop inside the walls. Two service doors, a folding street entrance and a side display looking up the passage. Use the front centre at street level.",
+  "preview": {
+    "azimuth": -27,
+    "elevation": 11
+  },
+  "provenance": "Original placement of CC0 Model Kit parts. Original plan in builders/models/square.py. Model Kit revision by Codex. Editable mesh in builders/models/stores.py.",
+  "summary": "Eight pots sit below a scalloped awning. The street door folds back under the blind and the hanging jug swings on a separate pin.",
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A six by eight metre shop inside the walls. Two service doors, a folding street entrance and a side display looking up the passage. Use the front centre at street level."
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The still shop keeps the red awning, eight pots, iron bracket and jug at the same street pivot."
+    }
+  ]
+}
