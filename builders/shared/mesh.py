@@ -295,8 +295,12 @@ class Mesh:
         if self.both:material['doubleSided']=True
         if self.cut:material['alphaMode']='MASK';material['alphaCutoff']=.5
         if self.glow:material['emissiveFactor']=list(self.glow)
-        attrs=dict(POSITION=attr(p,min=p.min(0).tolist(),max=p.max(0).tolist()),NORMAL=attr(n),
-                   COLOR_0=attr(c,'VEC4',normalized=True))
+        attrs=dict(POSITION=attr(p,min=p.min(0).tolist(),max=p.max(0).tolist()))
+        # In core glTF an omitted NORMAL asks for flat face normals. Preserve
+        # supplied normals on every smooth or custom-shaded object.
+        if not getattr(self.paint,'compact',False) or any(a is not None or b for _,_,_,a,_,b in self.faces):
+            attrs['NORMAL']=attr(n)
+        attrs['COLOR_0']=attr(c,'VEC4',normalized=True)
         prim=dict(attributes=attrs,indices=attr(f.flatten(),'SCALAR',34963),material=0)
         doc=dict(asset=dict(version='2.0',copyright='CC0-1.0',generator='Model Kit / Lower Brindle'),
                  scenes=[dict(nodes=[0])],scene=0,nodes=[dict(name=name,mesh=0)],
@@ -304,7 +308,13 @@ class Mesh:
                  accessors=accessors,bufferViews=views)
         if self.paint:
             pixels=self.paint.image()
-            attrs['TEXCOORD_0']=attr((uv/pixels.size).astype('<f'),'VEC2')
+            coords=uv/pixels.size
+            if getattr(self.paint,'compact',False):
+                if coords.min()<0 or coords.max()>1:
+                    raise ValueError("Packed UVs must stay inside the trim sheet")
+                attrs['TEXCOORD_0']=attr(np.rint(coords*65535).astype('<u2'),'VEC2',normalized=True)
+            else:
+                attrs['TEXCOORD_0']=attr(coords.astype('<f'),'VEC2')
             image=BytesIO()
             pixels.save(image,format='PNG',optimize=True)
             doc['images']=[dict(bufferView=addbuf(image.getvalue()),mimeType='image/png')]

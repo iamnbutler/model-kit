@@ -23,10 +23,50 @@
     "architecture",
     "low-poly",
     "stylized",
-    "town-life"
+    "town-life",
+    "weathered",
+    "neglected",
+    "derelict",
+    "ruined",
+    "ruins",
+    "abandoned",
+    "overgrown",
+    "ivy"
   ],
   "preview": {
     "azimuth": -34,
     "elevation": 15
-  }
+  },
+  "defaultState": "intact",
+  "states": [
+    {
+      "id": "intact",
+      "name": "Intact",
+      "description": "Three shelves of coloured bindings and an open book sign mark a narrow shop with a garret."
+    },
+    {
+      "id": "neglected",
+      "name": "Neglected",
+      "description": "The hanging book sign is askew. The shelves are bare and an upstairs shutter has pulled loose."
+    },
+    {
+      "id": "derelict",
+      "name": "Derelict",
+      "description": "The book sign hangs at an angle. The dark display window and a broken roof reveal the abandoned shop."
+    },
+    {
+      "id": "ruined",
+      "name": "Ruined",
+      "description": "The sign still hangs from its iron arm beside the open doorway. The empty shelves face a torn upper floor.",
+      "preview": {
+        "azimuth": -38,
+        "elevation": 21
+      }
+    },
+    {
+      "id": "overgrown",
+      "name": "Overgrown",
+      "description": "Violet blossoms trail from the gable, curl around the book sign and hang across the display."
+    }
+  ]
 }

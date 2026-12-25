@@ -23,10 +23,58 @@
     "architecture",
     "low-poly",
     "stylized",
-    "town-life"
+    "town-life",
+    "weathered",
+    "neglected",
+    "derelict",
+    "ruined",
+    "ruins",
+    "abandoned",
+    "overgrown",
+    "ivy"
   ],
   "preview": {
     "azimuth": -32,
     "elevation": 16
-  }
+  },
+  "defaultState": "intact",
+  "states": [
+    {
+      "id": "intact",
+      "name": "Intact",
+      "description": "A red semaphore arm rises from the landing outside a glazed control room."
+    },
+    {
+      "id": "neglected",
+      "name": "Neglected",
+      "description": "The semaphore droops over the landing. Missing tiles and a cracked pane interrupt the long upper room.",
+      "preview": {
+        "azimuth": -32,
+        "elevation": 23
+      }
+    },
+    {
+      "id": "derelict",
+      "name": "Derelict",
+      "description": "The signal arm has dropped further and the upper room is boarded shut under a broken roof.",
+      "preview": {
+        "azimuth": -32,
+        "elevation": 25
+      }
+    },
+    {
+      "id": "ruined",
+      "name": "Ruined",
+      "description": "The stairs lead to what remains of the operating floor. The arm hangs almost straight down over the railing.",
+      "preview": {
+        "azimuth": -33,
+        "elevation": 21
+      }
+    },
+    {
+      "id": "overgrown",
+      "name": "Overgrown",
+      "description": "Ivy climbs the signal pole, wraps the handrail and spills over the windows of the upper room."
+    }
+  ]
 }

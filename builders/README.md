@@ -183,8 +183,15 @@ python builders/models/shipwright.py -o _work/boats
 
 ## Build a town or village
 
-For the post office and other original buildings, use
-[town_life.py](models/town_life.py). The World Kit houses and halls use
+The post office and other [town buildings](models/town_life.py) share
+[woodwork and roof finishes](models/town_finish.py).
+Ten buildings also have [weathered states](models/town_weather.py).
+Building one of these writes the intact `model.glb` and the alternatives in
+`states/` at the same origin. In the gallery, search for `state:neglected`,
+`state:derelict`, `state:ruined` or `state:overgrown` to preview a condition.
+Use `python3 bin/models states town-post-office` to see an example.
+
+The World Kit houses and halls use
 [village.py](models/village.py). For a connected row, place the start,
 middle and end houses from left to right at 7.5 m intervals along X.
 The [terrace recipe](../kit/recipes/wk-terrace-row/recipe.json) shows

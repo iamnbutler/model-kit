@@ -24,10 +24,50 @@
     "architecture",
     "low-poly",
     "stylized",
-    "town-life"
+    "town-life",
+    "weathered",
+    "neglected",
+    "derelict",
+    "ruined",
+    "ruins",
+    "abandoned",
+    "overgrown",
+    "ivy"
   ],
   "preview": {
     "azimuth": -28,
     "elevation": 18
-  }
+  },
+  "defaultState": "intact",
+  "states": [
+    {
+      "id": "intact",
+      "name": "Intact",
+      "description": "A daisy medallion, a pink striped blind and stepped benches of blooms frame this little flower shop."
+    },
+    {
+      "id": "neglected",
+      "name": "Neglected",
+      "description": "A strip of pink canvas is missing. The plants on the front benches have gone to seed."
+    },
+    {
+      "id": "derelict",
+      "name": "Derelict",
+      "description": "The bench pots have dried out. The torn blind shades a boarded window below the exposed rafters."
+    },
+    {
+      "id": "ruined",
+      "name": "Ruined",
+      "description": "The daisy sign has come down beside the last pots. A piece of green roof still covers the side wall.",
+      "preview": {
+        "azimuth": -32,
+        "elevation": 24
+      }
+    },
+    {
+      "id": "overgrown",
+      "name": "Overgrown",
+      "description": "A pink flowering vine has climbed out over the striped blind and up the green roof."
+    }
+  ]
 }

@@ -24,10 +24,43 @@
     "architecture",
     "low-poly",
     "stylized",
-    "town-life"
+    "town-life",
+    "weathered",
+    "neglected",
+    "derelict",
+    "ruined",
+    "ruins",
+    "abandoned"
   ],
   "preview": {
     "azimuth": 28,
     "elevation": 17
-  }
+  },
+  "defaultState": "intact",
+  "states": [
+    {
+      "id": "intact",
+      "name": "Intact",
+      "description": "Bins of fruit sit under a striped blind below the apple emblem. A pair of delivery doors opens at the back."
+    },
+    {
+      "id": "neglected",
+      "name": "Neglected",
+      "description": "The fruit bins are gone. A striped awning with a torn hem hangs below the loose upstairs shutter."
+    },
+    {
+      "id": "derelict",
+      "name": "Derelict",
+      "description": "The display is boarded over and the rafters show through a wide break in the clay tiles."
+    },
+    {
+      "id": "ruined",
+      "name": "Ruined",
+      "description": "One end of the awning has fallen into the empty stall. The apple sign rests against the boards below an exposed upstairs floor.",
+      "preview": {
+        "azimuth": 40,
+        "elevation": 25
+      }
+    }
+  ]
 }

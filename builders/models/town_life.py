@@ -10,9 +10,40 @@ import sys
 from pathlib import Path
 
 
+def write_model(model, key, path):
+    triangles = sum(len(f[0]) - 2 for f in model.faces)
+    glb = model.glb(key)
+    if triangles >= 6000 or len(glb) >= 2_000_000:
+        raise ValueError(f"{key} exceeds the building budget")
+    print(key, path.stem, triangles, len(glb), flush=True)
+    path.write_bytes(glb)
+
+
+def write_conditions(target, slug, data):
+    import town_weather as weather
+
+    if slug not in weather.PLANS:
+        return
+    states = [{"id": "intact", "name": "Intact", "description": data["description"]}]
+    (target / "states").mkdir(exist_ok=True)
+    for state, description in zip(weather.states(slug), weather.DESCRIPTIONS[slug], strict=True):
+        model = weather.build(slug, state)
+        write_model(model, data["id"], target / "states" / (state + ".glb"))
+        info = {"id": state, "name": state.capitalize(), "description": description}
+        if view := weather.VIEWS.get(slug, {}).get(state):
+            info["preview"] = {"azimuth": view[0], "elevation": view[1]}
+        states.append(info)
+    data["defaultState"] = "intact"
+    data["states"] = states
+    data["tags"] += ["weathered", "neglected", "derelict", "ruined", "ruins", "abandoned"]
+    if weather.PLANS[slug].wild:
+        data["tags"].extend(["overgrown", "ivy"])
+
+
 def main():
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
     import town_civic
+    import town_finish
     import town_homes
     import town_shops
     import town_square
@@ -40,30 +71,30 @@ def main():
         module, func, name, tags, description, view = plans[key]
         target = args.o / key
         target.mkdir(parents=True, exist_ok=True)
-        model = func()
-        triangles = sum(len(f[0]) - 2 for f in model.faces)
-        glb = model.glb(key)
-        if triangles >= 6000 or len(glb) >= 2_000_000:
-            raise ValueError(f"{key} exceeds the building budget")
-        print(key, triangles, len(glb), flush=True)
-        data = dict(
-            id=key,
-            name=name,
-            category="Buildings",
-            kind="model",
-            origin="original",
-            scale="Metres, Y up.",
-            credit="Model Kit workshop",
-            license="CC0-1.0",
-            createdFor="Model Kit",
-            source="Model Kit workshop",
-            provenance=f"Original procedural building by Codex for Model Kit. Plan in builders/models/{module.__name__}.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
-            description=description,
-            tags=list(dict.fromkeys((tags + " building village town architecture low-poly stylized town-life").split())),
-            preview=dict(azimuth=view[0], elevation=view[1]),
-        )
+        slug = key.removeprefix("town-")
+        write_model(town_finish.finish(func()), key, target / "model.glb")
+        data = {
+            "id": key,
+            "name": name,
+            "category": "Buildings",
+            "kind": "model",
+            "origin": "original",
+            "scale": "Metres, Y up.",
+            "credit": "Model Kit workshop",
+            "license": "CC0-1.0",
+            "createdFor": "Model Kit",
+            "source": "Model Kit workshop",
+            "provenance": f"Original procedural building by Codex for Model Kit. Plan in builders/models/{module.__name__}.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+            "description": description,
+            "tags": list(
+                dict.fromkeys(
+                    (tags + " building village town architecture low-poly stylized town-life").split()
+                )
+            ),
+            "preview": {"azimuth": view[0], "elevation": view[1]},
+        }
+        write_conditions(target, slug, data)
         (target / "metadata.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
-        (target / "model.glb").write_bytes(glb)
 
 
 if __name__ == "__main__":

@@ -24,10 +24,54 @@
     "architecture",
     "low-poly",
     "stylized",
-    "town-life"
+    "town-life",
+    "weathered",
+    "neglected",
+    "derelict",
+    "ruined",
+    "ruins",
+    "abandoned",
+    "overgrown",
+    "ivy"
   ],
   "preview": {
     "azimuth": 28,
     "elevation": 16
-  }
+  },
+  "defaultState": "intact",
+  "states": [
+    {
+      "id": "intact",
+      "name": "Intact",
+      "description": "Two glazed bays and paired chimney pots frame the arched entrance to a tall family home."
+    },
+    {
+      "id": "neglected",
+      "name": "Neglected",
+      "description": "The loose upstairs shutter and missing tiles break the symmetry of the two bay windows."
+    },
+    {
+      "id": "derelict",
+      "name": "Derelict",
+      "description": "Planks cover the two bays and the red door. A torn hip roof exposes the timbers around the chimneys.",
+      "preview": {
+        "azimuth": 32,
+        "elevation": 21
+      }
+    },
+    {
+      "id": "ruined",
+      "name": "Ruined",
+      "description": "One bay and a tall brick flue remain beside the open rooms. A broken porch brace leans across the doorway.",
+      "preview": {
+        "azimuth": 35,
+        "elevation": 22
+      }
+    },
+    {
+      "id": "overgrown",
+      "name": "Overgrown",
+      "description": "Pale flowers spread around the bays. A thick vine runs from the garden corner to the roof ridge."
+    }
+  ]
 }

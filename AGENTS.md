@@ -11,4 +11,6 @@
 
 Use the [produce stall](kit/sourced/wk-produce-stall/preview.webp), [roadside toll gate](kit/sourced/wk-roadside-toll-gate/preview.webp) and [smith’s forge](kit/sourced/wk-smiths-forge/preview.webp) as the visual references for new models and imports. Compare them side by side in the viewer. Keep the source’s silhouette and function. Match the depth of the joinery, subtle variation across boards and stone, and sparing use of bright paint and brass. Reuse kit pieces and shared details such as [roofs, windows and planting](builders/models/thimblewick.py).
 
+For buildings, take the [timber watermill](kit/originals/tw-timber-watermill/preview.webp) as the colour reference. Use warm amber windows, muted timber, plaster and roofs, shaped braces, gently bowed eaves and varied shingle edges.
+
 Finish buildings on all four sides. For attached rows, include start and end variants with finished outer walls. Orbit close to the model to catch flicker, gaps and buried trim. Keep each building state below the yellow thresholds in [budgets.py](bin/budgets.py). A complete building belongs in Buildings. Use recipes for scenes assembled from reusable models.

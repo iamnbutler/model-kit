@@ -24,10 +24,54 @@
     "architecture",
     "low-poly",
     "stylized",
-    "town-life"
+    "town-life",
+    "weathered",
+    "neglected",
+    "derelict",
+    "ruined",
+    "ruins",
+    "abandoned",
+    "overgrown",
+    "ivy"
   ],
   "preview": {
     "azimuth": 32,
     "elevation": 17
-  }
+  },
+  "defaultState": "intact",
+  "states": [
+    {
+      "id": "intact",
+      "name": "Intact",
+      "description": "Short rails lead up to an arched engine bay beneath a long ridge ventilator."
+    },
+    {
+      "id": "neglected",
+      "name": "Neglected",
+      "description": "The big doors are streaked and the arched side windows have cracked. A bare patch interrupts the slate beside the roof vent."
+    },
+    {
+      "id": "derelict",
+      "name": "Derelict",
+      "description": "Cross braces bar the engine doors. Several roof courses and most of the glazing are gone.",
+      "preview": {
+        "azimuth": 37,
+        "elevation": 23
+      }
+    },
+    {
+      "id": "ruined",
+      "name": "Ruined",
+      "description": "One gate hangs open onto the tracks. A strip of roof and a row of tall brick arches remain over the shed floor.",
+      "preview": {
+        "azimuth": 42,
+        "elevation": 24
+      }
+    },
+    {
+      "id": "overgrown",
+      "name": "Overgrown",
+      "description": "Ivy spills through the eaves above the fanlight. Tall grass grows between the rails."
+    }
+  ]
 }

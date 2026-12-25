@@ -1,5 +1,7 @@
 """Workshop buildings and railway yard. Rebuild with town_life.py."""
 
+import itertools
+
 import numpy as np
 import streets as s
 import thimblewick as t
@@ -80,18 +82,19 @@ def bicycle(a):
         (-0.034, 0.339),
         (-0.294, 0.898),
     ]
-    for i, (p, q) in enumerate(zip(points, points[1:])):
+    for i, (p, q) in enumerate(itertools.pairwise(points)):
         if i != 4:
-            line(a, *p, *q, RED, 0.055, 0.09 + i * 0.004)
-    line(a, 0.573, 0.364, 0.247, 1.046, TEAL, 0.067, 0.093)
+            line(a, *p, *q, RED, 0.055, 0.098 + i * 0.006)
+    line(a, 0.573, 0.364, 0.247, 1.046, TEAL, 0.067, 0.067)
     line(a, 0.251, 1.011, 0.444, 1.118, IRON, 0.051, 0.089)
     a.box((0.444, 1.113, 0.074), (0.045, 0.053, 0.43), CUT)
-    a.box((-0.28, 0.912, 0.071), (0.246, 0.087, 0.165), CUT)
+    a.box((-0.28, 0.912, 0.059), (0.246, 0.087, 0.165), CUT)
     disc(a, -0.034, 0.333, 0.168, 0.118, IRON, 8, 0.106)
 
 
 def cycles():
     b = Block(5.874, 4.473, 3.366, 1.528, SLATE, SAND, "gable", sweep=-0.443)
+    b.knees(b.l, b.r, b.b, reach=0.735, rise=0.524)
     entry(b.f, 1.862, TEAL, "shop", 1.169)
     store(b.f, -0.894, 2.944, TEAL, 0.517, 1.972)
     s.blind(b.f, -0.895, 3.473, 2.816, 0.979, TEAL, 9)
@@ -100,17 +103,19 @@ def cycles():
     # Repair stand under the front blind, clamped to the seat tube.
     p = Mesh()
     bicycle(p)
-    b.f.put(p, V(-0.909, 0.313, 0.661))
+    b.f.put(p, V(-0.909, 0.313, 0.688))
     b.f.box((-1.137, 0.476, 0.478), (0.102, 0.891, 0.124), IRON)
     b.f.box((-1.137, 0.062, 0.521), (0.883, 0.124, 0.432), INK)
-    b.f.box((-1.137, 0.962, 0.621), (0.104, 0.119, 0.381), IRON)
+    b.f.box((-1.137, 0.962, 0.621), (0.13, 0.119, 0.402), IRON)
     service(b)
     b.attic([b.b], 0.278)
     return b.finish()
 
 
-def wheelwright():
+def wheelwright(*, plan=False):
     b = Block(6.754, 5.128, 3.664, 2.32, CLAY, LIME, "gable", sweep=0.609)
+    if not plan or plan == "neglected":
+        b.knees(b.f, b.b, reach=0.675, rise=0.46)
     a = b.f
     cart_gate(a, -1.323, 3.103, 2.81, CUT)
     entry(a, 1.946, GREEN, "service")
@@ -126,13 +131,13 @@ def wheelwright():
     row(b.b, (-2.27, 0, 2.27), 1.686, 1.269, 1.457)
     b.attic([b.b])
     b.stack(-1.865, -1.546, False)
-    return b.finish()
+    return b if plan else b.finish()
 
 
 def pressmark(a):
     # Serif A like a piece of movable type.
     for k in BOTH:
-        line(a, k * 0.426, -0.449, 0, 0.569, LINEN, 0.127, 0.177 + k * 0.006)
+        line(a, k * 0.426, -0.449, 0, 0.569, LINEN, 0.127, 0.16 + k * 0.014)
         panel(a, k * 0.431, -0.484, 0.254, 0.353, 0.11, 0.113, LINEN)
     panel(a, 0, -0.136, 0.251, 0.62, 0.078, 0.136, GOLD)
 
@@ -174,7 +179,7 @@ def printworks():
         for j in range(9):
             m.box(
                 (x + (j + 0.5) * 0.435, lo + 0.086 + (j + 0.5) * 0.143, 0),
-                (0.47, 0.148, 6.492 + j * 0.004),
+                (0.47, 0.148, 6.428 + j * 0.012),
                 tint(SLATE, 0.904 + j % 3 * 0.068),
                 R=rot(23, Z),
             )
@@ -253,11 +258,11 @@ def stair(a, x, y, z=1.087, reach=4.372, width=1.064):
             )
         for i in range(0, n + 1, 4):
             h = y * (1 - i / n)
-            a.box((x + i * pitch, h + 0.462, side), (0.091, 0.924 if i < n else 0.833, 0.089), INK)
+            a.box((x + i * pitch, h + 0.462, side), (0.091, 0.924 if i < n else 0.833, 0.104), INK)
         a.box((x + reach - 0.074, 0.103, side), (0.214, 0.206, 0.212), STONE)
 
 
-def signal_box():
+def signal_box(*, plan=False):
     b = Block(6.553, 3.331, 5.631, 1.153, COPPER, SAND, "hip", bands=(2.889, 3.419))
     for a in b.sides:
         row(a, (-0.722, 0.722), 1.549, 0.798, 0.928)
@@ -269,7 +274,7 @@ def signal_box():
     t.door(a, -2.247, 2.946, 1.032, 2.146, TEAL)
     t.light(a, 0.848, 4.47, 0.121, 4.373, 1.631, COOL, 7, 2)
     row(a, (-2.211, 0, 2.211), 1.648, 0.872, 1.042)
-    panel(a, -2.16, 2.835, 1.676, 2.306, 0.211, 1.706, CUT)
+    panel(a, -2.16, 2.824, 1.676, 2.306, 0.211, 1.706, CUT)
     stair(a, -1.015, 2.939)
     for x in (-3.131, -1.193):
         a.box((x, 1.452, 1.404), (0.157, 2.762, 0.163), OAK)
@@ -277,17 +282,17 @@ def signal_box():
     for j in range(9):
         a.box((-3.168 + j * 0.263, 3.378, 1.557), (0.079, 0.884, 0.079), INK)
     a.box((-2.158, 3.823, 1.557), (2.293, 0.113, 0.128), HONEY)
-    a.box((-3.181, 3.814, 0.76), (0.126, 0.109, 1.593), CUT)
+    a.box((-3.193, 3.814, 0.76), (0.126, 0.109, 1.593), CUT)
     # Track-facing semaphore, hung off the end of the landing.
     a.cylinder(V(-3.118, 2.914, 1.398), V(-3.118, 5.564, 1.398), 0.083, IRON)
     a.box((-3.658, 5.126, 1.518), (1.481, 0.267, 0.133), RED, R=rot(13, Z))
-    a.box((-4.047, 5.036, 1.52), (0.238, 0.282, 0.142), LINEN, R=rot(13, Z))
+    a.box((-4.047, 5.036, 1.52), (0.238, 0.282, 0.159), LINEN, R=rot(13, Z))
     disc(a, -3.118, 5.251, 1.674, 0.191, INK, 10, 0.242)
     disc(a, -3.118, 5.251, 1.701, 0.129, "96b93a", 10, 0.047)
-    return b.finish()
+    return b if plan else b.finish()
 
 
-def engine_shed():
+def engine_shed(*, plan=False):
     b = Block(6.866, 9.767, 4.793, 1.872, SLATE, BRICK, "gable")
     # Broad radius head and fanlight above the paired engine doors.
     s.arch(b.f, 0, 0.152, 2.545, 2.971, 0.122, 0.137, DARK)
@@ -317,11 +322,12 @@ def engine_shed():
     for k in BOTH:
         for j in range(4):
             b.m.box((k * 0.811, p + 0.019 + j * 0.138, 0), (0.136, 0.069, 7.612), HONEY)
-    return b.finish()
+    return b if plan else b.finish()
 
 
 def coach_house():
     b = Block(8.528, 5.889, 4.527, 2.094, "9d4836", SAND, "hip", bands=(3.201,))
+    b.knees(b.r, b.l, reach=0.62, rise=0.611)
     for a in b.ends:
         for k in BOTH:
             if a is b.f:
@@ -335,7 +341,9 @@ def coach_house():
         row(a, (-1.478, 1.478), 3.842, 1.072, 0.627)
     # Loft dormer with a projecting lifting beam and pulley.
     loft = Mesh()
-    s.pitched(loft, 2.032, 2.337, 2.643, s.curve(1.212, 4.987, 6.076, 4), s.palette(SLATE), LIME, bottom=3.297)
+    s.pitched(
+        loft, 2.032, 2.337, 2.643, s.curve(1.212, 4.987, 6.076, 4), s.palette(SLATE), LIME, bottom=3.297
+    )
     panel(b.f, 0, 3.339, 0.567, 2.134, 0.112, 0.618, OAK)
     b.f.put(loft, V(0, 0, -0.628))
     q = Mesh()
@@ -355,7 +363,7 @@ def cask(a, x, y, z, r):
     p = Mesh()
     p.lathe(
         V(0, 0, 0),
-        [(0.831, 0), (0.991, 0.727), (0.991, 1.118), (0.831, 1.845), (0.749, 1.845), (0.749, 1.769)],
+        [(0.831, 0), (0.991, 0.727), (0.991, 1.118), (0.831, 1.845), (0.749, 1.845), (0.749, 1.828)],
         12,
         HONEY,
     )
@@ -366,6 +374,7 @@ def cask(a, x, y, z, r):
 
 def cooperage():
     b = Block(5.926, 5.312, 3.423, 2.736, "8e4a38", LIME, "gable", sweep=0.86)
+    b.knees(b.f, b.b, reach=0.648, rise=0.474)
     a = b.f
     cart_gate(a, -1.267, 2.532, 2.728, CUT)
     sash(a, 1.487, 1.957, 1.616, 0.995)
@@ -379,7 +388,7 @@ def cooperage():
     for i in range(4):
         cask(b.r, -1.544 + 1.029 * i, 0, 0.704, 0.456)
     for i in (-1, 1):
-        cask(b.r, i * 0.519, 0.839, 0.698, 0.373)
+        cask(b.r, i * 0.519, 0.837, 0.698, 0.373)
     for i in (1, 2):
         cask(a, 0.127 + i * 0.995, 0, 0.657, 0.461)
     row(b.l, (-1.286, 1.286), 1.656, 1.287, 1.249, paint=TEAL)
@@ -415,14 +424,14 @@ def laundry():
             u = x + (i - 2) * 0.147
             a.box(
                 (u - 0.917, y(u) - h / 2, 1.333),
-                (0.148, h, 0.062 + 0.022 * (i % 2)),
+                (0.1465, h, 0.062 + 0.022 * (i % 2)),
                 tint(c, 0.924 + i % 2 * 0.076),
             )
         for k in BOTH:
             u = x + 0.269 * k
             a.box((u - 0.917, y(u), 1.33), (0.066, 0.173, 0.129), HONEY)
         for v in (0.082, 0.162):
-            panel(a, x - 0.917, y(x) - h + v, 1.392, 0.729, 0.041, 0.073, BLUE if j % 2 == 0 else LINEN)
+            panel(a, x - 0.917, y(x) - h + v, 1.392, 0.704, 0.041, 0.073, BLUE if j % 2 == 0 else LINEN)
     return b.finish()
 
 

@@ -38,6 +38,7 @@ from town_parts import (
     entry,
     line,
     row,
+    sash,
     service,
     store,
 )
@@ -58,30 +59,42 @@ def display(a, x, y, w, stock, z=0.27):
     panel(a, x, y, z + 0.076, w, 0.078, z + 0.094, CUT)
     dx = (w - 0.126) / len(stock)
     for i, c in enumerate(stock):
-        h = 0.307 + (i % 3) * 0.049
+        h = 0.307 + (i % 3) * 0.041
         u = x + dx * (i + 0.5 - len(stock) / 2)
         panel(a, u, y + 0.037 + h / 2, z, dx - 0.015, h, 0.116, c)
-        a.plane(V(u, y + 0.128, z + 0.003), dx - 0.02, 0.034, LIGHT)
+        a.plane(V(u, y + 0.128, z + 0.008), dx - 0.02, 0.034, LIGHT)
 
 
-def bookshop():
+def bookshop(*, plan=False):
     b = Block(4.316, 5.024, 5.636, 2.55, PLUM, SAND, "gable", bands=(3.044,), sweep=1.174)
+    if not plan or plan == "neglected":
+        b.knees(b.f, b.l, b.r, reach=0.591, rise=0.499, inset=0.144)
     a = b.f
     entry(a, -1.179, INK, "shop", 0.937)
     store(a, 0.805, 1.857, INK, 0.621, 1.919)
     books = [BERRY, HONEY, BLUE, GREEN, "693f2e", RED, COPPER, PLUM, TEAL, CUT]
     for i in range(3):
-        display(a, 0.806, 0.716 + i * 0.55, 1.822, books[i:] + books[:i])
+        if not plan:
+            display(a, 0.806, 0.716 + i * 0.563, 1.822, books[i:] + books[:i])
     blade(a, -1.879, 3.423, INK, volume)
-    row(a, (-0.938, 0.938), 4.357, 1.103, 1.394, paint=TEAL)
+    for x in (-0.938, 0.938):
+        sash(
+            a,
+            x,
+            4.357,
+            1.103,
+            1.394,
+            paint=TEAL,
+            loose=14 if plan in ("neglected", "derelict") and x > 0 else 0,
+        )
     flowerbox(a, 0.938, 3.446, 1.181, True)
     for side in b.sides:
         row(side, (-1.142, 1.142), 4.347)
     row(b.b, (-0.93, 0.93), 4.34)
-    service(b, xs=(-1.262, 1.262), side=(-1.175, 1.175))
+    service(b, xs=(-1.359, 1.359), side=(-1.175, 1.175))
     b.attic()
     b.stack(0.842, -1.507)
-    return b.finish()
+    return b if plan else b.finish()
 
 
 def cup(a):
@@ -99,6 +112,7 @@ def cup(a):
 
 def cafe():
     b = Block(7.818, 4.974, 3.718, 1.248, COPPER, LIME, "hip")
+    b.knees(b.f, b.b, *b.sides, reach=0.647, rise=0.589)
     a = b.f
     entry(a, 0, BERRY, "shop", 1.168)
     for k in BOTH:
@@ -107,7 +121,14 @@ def cafe():
         # Round pedestal tables and a pair of short bentwood stools
         a.lathe(
             V(k * 2.271, 0, 0.829),
-            [(0.347, 0), (0.347, 0.079), (0.088, 0.193), (0.084, 0.679), (0.501, 0.715, HONEY), (0.501, 0.811)],
+            [
+                (0.347, 0),
+                (0.347, 0.079),
+                (0.088, 0.193),
+                (0.084, 0.679),
+                (0.501, 0.715, HONEY),
+                (0.501, 0.811),
+            ],
             10,
             IRON,
         )
@@ -121,7 +142,14 @@ def cafe():
             )
             a.lathe(
                 V(k * 2.271 + j * 0.242, 0.81, 0.847),
-                [(0.116, 0), (0.116, 0.03), (0.075, 0.045), (0.096, 0.197), (0.078, 0.2), (0.078, 0.167, DARK)],
+                [
+                    (0.116, 0),
+                    (0.116, 0.03),
+                    (0.075, 0.045),
+                    (0.096, 0.197),
+                    (0.078, 0.2),
+                    (0.078, 0.167, DARK),
+                ],
                 9,
                 LINEN,
             )
@@ -138,7 +166,7 @@ def cafe():
 def fish(a):
     a.face(
         [
-            V(x, y, 0.186)
+            V(x, y, 0.122)
             for x, y in (
                 (-0.706, 0),
                 (-0.355, -0.296),
@@ -151,8 +179,8 @@ def fish(a):
         COOL,
         Z,
     )
-    a.face([V(x, y, 0.188) for x, y in ((0.328, 0), (0.677, -0.319), (0.677, 0.319))], LINEN, Z)
-    disc(a, -0.329, 0.087, 0.216, 0.081, INK, 7, 0.073)
+    a.face([V(x, y, 0.142) for x, y in ((0.328, 0), (0.677, -0.319), (0.677, 0.319))], LINEN, Z)
+    disc(a, -0.329, 0.087, 0.164, 0.081, INK, 7, 0.09)
 
 
 def fishmonger():
@@ -202,6 +230,7 @@ def scissors(a):
 
 def tailor():
     b = Block(5.825, 4.693, 5.777, 1.971, PLUM, LIME, "mansard", bands=(3.167,))
+    b.knees(b.f, b.b, *b.sides, reach=0.764, rise=0.712)
     a = b.f
     entry(a, 1.889, PLUM, "shop")
     store(a, -0.783, 3.157, PLUM, 0.576, 1.916)
@@ -224,14 +253,17 @@ def tailor():
 
 def cleaver(a):
     a.face(
-        [V(x, y, 0.177) for x, y in ((-0.589, 0.56), (0.237, 0.37), (0.089, -0.24), (-0.699, -0.079))], LINEN, Z
+        [V(x, y, 0.123) for x, y in ((-0.589, 0.56), (0.237, 0.37), (0.089, -0.24), (-0.699, -0.079))],
+        LINEN,
+        Z,
     )
-    line(a, 0.156, -0.141, 0.648, -0.273, HONEY, 0.197, 0.194)
-    disc(a, -0.437, 0.368, 0.188, 0.074, IRON, 7, 0.063)
+    line(a, 0.156, -0.141, 0.648, -0.273, HONEY, 0.197, 0.141)
+    disc(a, -0.437, 0.368, 0.16, 0.074, IRON, 7, 0.092)
 
 
 def butcher():
     b = Block(5.467, 5.227, 3.249, 2.101, CLAY, "efd9aa", "gable")
+    b.knees(b.f, *b.sides, reach=0.62, rise=0.553)
     a = b.f
     badge(a, 0, 3.913, 0.648, BERRY, cleaver)
     for x in (-1.689, 1.689):
@@ -279,6 +311,7 @@ def churn(a, x, y, z):
 
 def dairy():
     b = Block(7.081, 4.269, 3.302, 1.611, SLATE, SAND)
+    b.knees(b.b, *b.sides, reach=0.653, rise=0.637)
     a = b.f
     entry(a, -0.45, BLUE, "shop")
     # Churn return shelf under the low loading porch.
@@ -304,7 +337,7 @@ def dairy():
                 7,
                 "fff2cd",
             )
-    s.blind(a, 1.786, 2.982, 2.724, 0.86, BLUE, 7)
+    s.blind(a, 1.786, 3.021, 2.724, 0.86, BLUE, 7)
     service(b, c=BLUE, side=(-0.959, 0.959))
     b.attic()
     return b.finish()
@@ -319,6 +352,7 @@ def notes(a):
 
 def music():
     b = Block(5.028, 5.334, 6.072, 1.869, COPPER, BRICK, "gable", sweep=-1.46, bands=(3.444,))
+    b.knees(b.f, b.b, reach=0.536, rise=0.551)
     a = b.f
     entry(a, -1.485, INK, "shop")
     store(a, 0.691, 2.539, INK, 0.748, 1.862)

@@ -24,10 +24,50 @@
     "architecture",
     "low-poly",
     "stylized",
-    "town-life"
+    "town-life",
+    "weathered",
+    "neglected",
+    "derelict",
+    "ruined",
+    "ruins",
+    "abandoned",
+    "overgrown",
+    "ivy"
   ],
   "preview": {
     "azimuth": -31,
     "elevation": 19
-  }
+  },
+  "defaultState": "intact",
+  "states": [
+    {
+      "id": "intact",
+      "name": "Intact",
+      "description": "A low green hip roof extends out over a railed veranda with window boxes and clay pots."
+    },
+    {
+      "id": "neglected",
+      "name": "Neglected",
+      "description": "Tiles have slipped above the veranda and weeds are taking hold at the edge of the porch."
+    },
+    {
+      "id": "derelict",
+      "name": "Derelict",
+      "description": "Splintered battens cover the windows behind the porch rail. The roof has opened up on two sides."
+    },
+    {
+      "id": "ruined",
+      "name": "Ruined",
+      "description": "A brick chimney rises above the broken walls. Half the veranda stands beside a fallen beam and a row of weeds.",
+      "preview": {
+        "azimuth": -36,
+        "elevation": 23
+      }
+    },
+    {
+      "id": "overgrown",
+      "name": "Overgrown",
+      "description": "Climbing roses fill the veranda roof, hang between the posts and spread up the green tiles."
+    }
+  ]
 }

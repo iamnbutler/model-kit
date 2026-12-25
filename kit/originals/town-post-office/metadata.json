@@ -25,10 +25,50 @@
     "architecture",
     "low-poly",
     "stylized",
-    "town-life"
+    "town-life",
+    "weathered",
+    "neglected",
+    "derelict",
+    "ruined",
+    "ruins",
+    "abandoned",
+    "overgrown",
+    "ivy"
   ],
   "preview": {
     "azimuth": 26,
     "elevation": 17
-  }
+  },
+  "defaultState": "intact",
+  "states": [
+    {
+      "id": "intact",
+      "name": "Intact",
+      "description": "A brass-edged envelope crowns the sorting room. A red pillar box stands beside the arched public entrance."
+    },
+    {
+      "id": "neglected",
+      "name": "Neglected",
+      "description": "One crimson shutter hangs by its top hinge. A plank covers the other window and the pillar box leans towards the road."
+    },
+    {
+      "id": "derelict",
+      "name": "Derelict",
+      "description": "Broken rafters show through the slate roof. Crossed planks seal the door beneath the envelope sign."
+    },
+    {
+      "id": "ruined",
+      "name": "Ruined",
+      "description": "The envelope sign survives on half a gable. An open door and the tilted pillar box stand beside the exposed sorting room.",
+      "preview": {
+        "azimuth": 36,
+        "elevation": 22
+      }
+    },
+    {
+      "id": "overgrown",
+      "name": "Overgrown",
+      "description": "Red flowers frame the door. A vine crosses the slate ridge and reaches down towards the pillar box."
+    }
+  ]
 }

@@ -24,6 +24,7 @@ from thimblewick import (
     panel,
     porthole,
 )
+from town_finish import cap, cut_beam
 from town_parts import (
     BERRY,
     BLUE,
@@ -41,7 +42,6 @@ from town_parts import (
     Block,
     badge,
     canopy,
-    cap,
     entry,
     line,
     pilaster,
@@ -77,6 +77,11 @@ def school():
     entry(b.b, 0, GREEN, "service")
     for a in b.sides:
         row(a, (-1.15, 1.15), 1.879, 1.36, 1.957)
+    for k in BOTH:
+        pilaster(b.f, k * 3.13, 3.62)
+        cut_beam(b.f, k * 4.985, 2.789, 0.173, 0.821, 0.891, -k)
+        cut_beam(b.f, k * 3.139, 2.841, 0.166, 0.804, 0.799, k)
+        cut_beam(b.f, k * 3.139, 2.841, 0.166, 0.804, 0.799, -k)
     b.attic()
     b.stack(-4.14, 0.293, False)
     porch = Block(2.58, 2.44, 3.433, 1.43, SLATE, LIME, "gable", rows=4)
@@ -88,6 +93,8 @@ def school():
     for i, c in enumerate((RED, GOLD, "69b998", COOL, LINEN)):
         panel(porch.f, (i - 2) * 0.295, 2.89, 0.196, 0.194, 0.221, 0.067, c)
     porthole(porch.f, 0, 3.874, 0.099, 0.321, True)
+    for k in BOTH:
+        cut_beam(porch.f, k * 1.179, 2.648, 0.133, 0.674, 0.342, -k, CUT)
     m = b.finish()
     m.put(porch.finish(), V(0, 0.008, 3.301))
     # Open bell frame straddles the porch ridge
@@ -111,17 +118,21 @@ def school():
 def volume(a):
     for k in BOTH:
         a.face(
-            [V(k * x, y, 0.19) for x, y in ((0.032, -0.49), (0.623, -0.289), (0.623, 0.493), (0.032, 0.28))],
+            [
+                V(k * x, y, 0.111)
+                for x, y in ((0.032, -0.49), (0.623, -0.289), (0.623, 0.493), (0.032, 0.28))
+            ],
             LINEN,
             Z,
         )
-        line(a, k * 0.048, -0.561, k * 0.674, -0.332, GOLD, 0.061)
+        line(a, k * 0.048, -0.561, k * 0.674, -0.332, GOLD, 0.061, 0.126)
         for y in (-0.2, 0.025, 0.24):
-            line(a, k * 0.151, y - 0.105, k * 0.477, y, BRICK, 0.044, 0.208)
+            line(a, k * 0.151, y - 0.105, k * 0.477, y, BRICK, 0.044, 0.137)
 
 
 def library():
     b = Block(8.2, 6.09, 5.231, 2.12, COPPER, ROSE, "hip", bands=(3.718,))
+    b.knees(*b.sides, reach=0.421, rise=0.316)
     a = b.f
     for k in BOTH:
         archlight(a, 2.516 * k, 0.737, 0.871, 2.48)
@@ -137,7 +148,7 @@ def library():
                 0.123,
                 c,
             )
-            panel(a, k * 2.516 + (i - 3.5) * 0.185, 1.024, 0.231, 0.15, 0.041, 0.032, LIGHT)
+            panel(a, k * 2.516 + (i - 3.5) * 0.185, 1.024, 0.231, 0.129, 0.041, 0.032, LIGHT)
         row(a, [k * 2.549], 4.375, 1.41, 0.782)
     s.round_door(a, 0, 0.148, 1.453, 2.734, BERRY, stones=True)
     a.box((0, 0.074, 0.358), (1.91, 0.148, 0.584), STONE)
@@ -222,11 +233,12 @@ def cross(a):
 
 def surgery():
     b = Block(5.47, 4.748, 5.652, 1.689, PLUM, LIME, "hip", bands=(2.956,))
+    b.knees(b.f, b.l, b.b, reach=0.468, rise=0.415)
     service(b, c=GREEN, side=())
     row(b.l, (-1.091, 1.091), c=COOL)
     for a in b.walls:
         row(a, (-1.198, 1.198), 4.255, 1.105, 1.283, paint=GREEN)
-    b.stack(-1.18, -0.465)
+    b.stack(-1.18, -0.484)
     row(b.f, (-1.1, 1.1), 1.584, 1.394, 1.304, box=True)
     w = Block(3.972, 5.824, 3.026, 1.863, PLUM, SAGE, "gable")
     entry(w.f, 0, GREEN, w=1.293)
@@ -237,23 +249,24 @@ def surgery():
     w.attic([w.b], 0.262)
     m = b.finish()
 
-    m.put(w.finish(), V(4.597, 0.004, 0.06))
+    m.put(w.finish(), V(4.597, 0.007, 0.06))
     return m
 
 
 def star(a):
     for i in range(8):
         p = [
-            V(r * sin(j * pi / 8), r * cos(j * pi / 8), 0.205)
+            V(r * sin(j * pi / 8), r * cos(j * pi / 8), 0.115)
             for j, r in ((2 * i, 0.752), (2 * i + 1, 0.371), (2 * i + 2, 0.752))
         ]
-        a.face([V(0, 0, 0.205), *p[:2]], LIGHT, Z)
-        a.face([V(0, 0, 0.205), *p[1:]], GOLD, Z)
-    disc(a, 0, 0, 0.249, 0.246, BLUE, 10, 0.057)
+        a.face([V(0, 0, 0.115), *p[:2]], LIGHT, Z)
+        a.face([V(0, 0, 0.115), *p[1:]], GOLD, Z)
+    disc(a, 0, 0, 0.162, 0.246, BLUE, 10, 0.076)
 
 
 def police():
     b = Block(5.632, 5.18, 5.662, 1.8, SLATE, BRICK, "gable", bands=(2.955,))
+    b.knees(b.f, b.b, *b.sides, reach=0.551, rise=0.465)
     a = b.f
     entry(a, 0, BLUE)
     row(a, (-1.822, 1.822), 1.665, 0.935, 1.391)
@@ -285,13 +298,20 @@ def bandstand():
     # Half a facet forward places the stair square to the apron.
     m.lathe(
         V(0, 0, 0),
-        [(3.037, 0), (3.037, 0.278), (2.946, 0.335, CUT), (2.946, 0.502), (3.086, 0.55, HONEY), (3.086, 0.654)],
+        [
+            (3.037, 0),
+            (3.037, 0.278),
+            (2.946, 0.335, CUT),
+            (2.946, 0.502),
+            (3.086, 0.55, HONEY),
+            (3.086, 0.654),
+        ],
         8,
         STONE,
         phase=pi / 8,
     )
     for i in range(3):
-        m.box((0, 0.09 * (i + 1) + i * 0.001, 3.54 - i * 0.31), (2.178, 0.18 * (i + 1), 0.31), STONE)
+        m.box((0, 0.09 * (i + 1) + i * 0.004, 3.54 - i * 0.31), (2.178, 0.18 * (i + 1), 0.31), STONE)
     for i in range(8):
         a = Mesh()
         x = 1.05

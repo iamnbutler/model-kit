@@ -23,10 +23,47 @@
     "architecture",
     "low-poly",
     "stylized",
-    "town-life"
+    "town-life",
+    "weathered",
+    "neglected",
+    "derelict",
+    "ruined",
+    "ruins",
+    "abandoned"
   ],
   "preview": {
     "azimuth": 28,
     "elevation": 16
-  }
+  },
+  "defaultState": "intact",
+  "states": [
+    {
+      "id": "intact",
+      "name": "Intact",
+      "description": "Three floors of flats have iron balconies, paired chimney stacks and a blue mansard roof."
+    },
+    {
+      "id": "neglected",
+      "name": "Neglected",
+      "description": "A shutter has slipped below the balconies. Cracked panes and weeds mark the corner entrance."
+    },
+    {
+      "id": "derelict",
+      "name": "Derelict",
+      "description": "The windows are dark behind broken glass and nailed boards. Rafters show through the mansard.",
+      "preview": {
+        "azimuth": 30,
+        "elevation": 21
+      }
+    },
+    {
+      "id": "ruined",
+      "name": "Ruined",
+      "description": "Two balconies cling to the narrow front wall. Broken floorboards jut out above the rubble on the ground floor.",
+      "preview": {
+        "azimuth": 37,
+        "elevation": 21
+      }
+    }
+  ]
 }
