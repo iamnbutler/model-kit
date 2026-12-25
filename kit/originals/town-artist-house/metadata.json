@@ -1,6 +1,6 @@
 {
   "id": "town-artist-house",
-  "name": "Artist\u2019s house",
+  "name": "Artist’s house",
   "category": "Buildings",
   "kind": "model",
   "origin": "original",
@@ -23,7 +23,8 @@
     "town",
     "architecture",
     "low-poly",
-    "stylized"
+    "stylized",
+    "town-life"
   ],
   "preview": {
     "azimuth": -29,

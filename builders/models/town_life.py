@@ -59,10 +59,10 @@ def main():
             source="Model Kit workshop",
             provenance=f"Original procedural building by Codex for Model Kit. Plan in builders/models/{module.__name__}.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
             description=description,
-            tags=list(dict.fromkeys((tags + " building village town architecture low-poly stylized").split())),
+            tags=list(dict.fromkeys((tags + " building village town architecture low-poly stylized town-life").split())),
             preview=dict(azimuth=view[0], elevation=view[1]),
         )
-        (target / "metadata.json").write_text(json.dumps(data, indent=2) + "\n")
+        (target / "metadata.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
         (target / "model.glb").write_bytes(glb)
 
 
