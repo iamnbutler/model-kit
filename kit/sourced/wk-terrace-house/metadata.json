@@ -1,0 +1,103 @@
+{
+  "id": "wk-terrace-house",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Timber terrace house",
+  "category": "Buildings",
+  "tags": [
+    "terrace",
+    "house",
+    "attached",
+    "timber",
+    "row",
+    "street",
+    "residential",
+    "village",
+    "building",
+    "stylized"
+  ],
+  "description": "A cross gable faces the street. The left and right ends have finished outer gables, with one stack per party wall.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit on its 2.5 m bay grid. 7.5 × 7.5 m. Space centres 7.5 m apart along X.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/terrace-row",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Source pieces include wall_frame_post_a, roof_gable40_s75_firewall, roof_gable40_s50_end, chimney_stone_ridge_a. Rebuilt the arrangement as a fitted exterior with new geometry, vertex colours and shared Thimblewick joinery. Editable source in builders/models/village_timber.py.",
+  "notes": "Ground centre of the main block. Front faces +Z.",
+  "preview": {
+    "azimuth": 8,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground centre of the main block",
+    "Orientation": "Front faces +Z",
+    "Footprint": "7.5 × 7.5 m. Space centres 7.5 m apart along X"
+  },
+  "defaultState": "middle",
+  "states": [
+    {
+      "id": "middle",
+      "name": "Middle",
+      "description": "A cross gable faces the street. The left and right ends have finished outer gables, with one stack per party wall.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Lighter roof and fittings for views across the village."
+    },
+    {
+      "id": "start",
+      "name": "Start",
+      "description": "Finished left gable seen from the street.",
+      "preview": {
+        "azimuth": -24,
+        "elevation": 19
+      },
+      "lods": [
+        "start-distant"
+      ]
+    },
+    {
+      "id": "start-distant",
+      "name": "Start · Distant",
+      "description": "Lighter roof and fittings for views across the village.",
+      "preview": {
+        "azimuth": -24,
+        "elevation": 19
+      }
+    },
+    {
+      "id": "end",
+      "name": "End",
+      "description": "Finished right gable seen from the street.",
+      "preview": {
+        "azimuth": 26,
+        "elevation": 19
+      },
+      "lods": [
+        "end-distant"
+      ]
+    },
+    {
+      "id": "end-distant",
+      "name": "End · Distant",
+      "description": "Lighter roof and fittings for views across the village.",
+      "preview": {
+        "azimuth": 26,
+        "elevation": 19
+      }
+    }
+  ]
+}

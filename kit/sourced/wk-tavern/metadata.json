@@ -1,0 +1,60 @@
+{
+  "id": "wk-tavern",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Gallery tavern",
+  "category": "Buildings",
+  "tags": [
+    "tavern",
+    "gallery",
+    "inn",
+    "timber",
+    "oak",
+    "ale",
+    "village",
+    "building",
+    "stylized"
+  ],
+  "description": "A brass tankard hangs beside the door of this ochre inn. A sheltered oak gallery runs along the garden wall.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit on its 2.5 m bay grid. 7.5 × 5 m with a gallery on +X.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/tavern",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Source pieces include inn_gallery_a, sign_trade_tankard_a, wall_lantern_a, jetty_corner_a, roof_gable40_s84_end. Rebuilt the arrangement as a fitted exterior with new geometry, vertex colours and shared Thimblewick joinery. Editable source in builders/models/village_timber.py.",
+  "notes": "Ground centre of the main block. Front faces +Z.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground centre of the main block",
+    "Orientation": "Front faces +Z",
+    "Footprint": "7.5 × 5 m with a gallery on +X"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A brass tankard hangs beside the door of this ochre inn. A sheltered oak gallery runs along the garden wall.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Lighter roof and fittings for views across the village."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "wk-timber-house",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Jettied timber house",
+  "category": "Buildings",
+  "tags": [
+    "timber",
+    "house",
+    "oak",
+    "residential",
+    "plaster",
+    "limewash",
+    "village",
+    "building",
+    "stylized"
+  ],
+  "description": "Flower boxes and split braces dress an oak frame. A deep jetty carries the upper floor past all four walls.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit on its 2.5 m bay grid. 10 × 7.5 m with a 0.45 m jetty.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/timber-house",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Source pieces include wall_frame_post_b, infill_rubble_plaster__hole_window, jetty_joists_a, roof_gable40_s84_strip, window_box_flowers_a. Rebuilt the arrangement as a fitted exterior with new geometry, vertex colours and shared Thimblewick joinery. Editable source in builders/models/village_timber.py.",
+  "notes": "Ground centre of the main block. Front faces +Z.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground centre of the main block",
+    "Orientation": "Front faces +Z",
+    "Footprint": "10 × 7.5 m with a 0.45 m jetty"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Flower boxes and split braces dress an oak frame. A deep jetty carries the upper floor past all four walls.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Lighter roof and fittings for views across the village."
+    }
+  ]
+}

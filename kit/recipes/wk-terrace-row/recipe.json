@@ -1,0 +1,115 @@
+{
+  "id": "wk-terrace-row",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Three timber houses",
+  "category": "Buildings",
+  "tags": [
+    "terrace",
+    "row",
+    "house",
+    "timber",
+    "street",
+    "residential",
+    "village"
+  ],
+  "description": "Three limewashed homes share two chimney stacks. The middle house turns its gable to the street.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Three terrace houses on 7.5 m centres.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/terrace-row",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Adapted the terrace-row arrangement of wall_frame_post_a, roof_gable40_s75_firewall and chimney_stone_ridge_a as three adjustable terrace houses. Each part retains its own credits.",
+  "notes": "Start at the left end when viewed from the front. Use the middle house to extend the row.",
+  "preview": {
+    "azimuth": 17,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pitch": "7.5 m along X",
+    "Street": "Fronts face +Z"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Three limewashed homes share two chimney stacks. The middle house turns its gable to the street.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Lighter frames and tile courses.",
+      "parts": [
+        {
+          "id": "wk-terrace-house",
+          "state": "start-distant",
+          "translation": [
+            -7.5,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "wk-terrace-house",
+          "state": "distant",
+          "translation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "wk-terrace-house",
+          "state": "end-distant",
+          "translation": [
+            7.5,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "wk-terrace-house",
+      "state": "start",
+      "translation": [
+        -7.5,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "wk-terrace-house",
+      "state": "middle",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "wk-terrace-house",
+      "state": "end",
+      "translation": [
+        7.5,
+        0,
+        0
+      ]
+    }
+  ]
+}
