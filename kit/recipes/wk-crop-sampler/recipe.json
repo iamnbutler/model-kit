@@ -1,0 +1,306 @@
+{
+  "id": "wk-crop-sampler",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "From shoots to harvest",
+  "category": "Garden",
+  "description": "Five crops on ploughed earth. Follow each row along +X from young shoots through summer growth to harvest.",
+  "tags": [
+    "sampler",
+    "crops",
+    "barley",
+    "turnips",
+    "pumpkins",
+    "hops",
+    "flax",
+    "agriculture",
+    "fields",
+    "changes",
+    "growing",
+    "young",
+    "ripe",
+    "harvest",
+    "garden",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit. See the component credits in the parts ZIP.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/crop-sampler",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0. Preserves the World Kit planting chart and the fifteen soil tiles. Replace a crop or switch a single growing stage without moving the rows.",
+  "preview": {
+    "azimuth": -111,
+    "elevation": 39
+  },
+  "license": "CC0-1.0",
+  "parts": [
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        -2.5,
+        0.0,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "stony",
+      "translation": [
+        -2.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        -2.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        -2.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "stony",
+      "translation": [
+        -2.5,
+        0.0,
+        5.0
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "stony",
+      "translation": [
+        0.0,
+        0.0,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        0.0,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled"
+    },
+    {
+      "id": "wk-furrow",
+      "state": "stony",
+      "translation": [
+        0.0,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        0.0,
+        0.0,
+        5.0
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        2.5,
+        0.0,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        2.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "stony",
+      "translation": [
+        2.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        2.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "wk-furrow",
+      "state": "tilled",
+      "translation": [
+        2.5,
+        0.0,
+        5.0
+      ]
+    },
+    {
+      "id": "wk-barley-plot",
+      "state": "young",
+      "translation": [
+        -2.5,
+        0.0,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-turnip-plot",
+      "state": "young",
+      "translation": [
+        -2.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-pumpkin-plot",
+      "state": "young",
+      "translation": [
+        -2.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-hops-plot",
+      "state": "young",
+      "translation": [
+        -2.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "wk-flax-plot",
+      "state": "young",
+      "translation": [
+        -2.5,
+        0.0,
+        5.0
+      ]
+    },
+    {
+      "id": "wk-barley-plot",
+      "state": "growing",
+      "translation": [
+        0.0,
+        0.0,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-turnip-plot",
+      "state": "growing",
+      "translation": [
+        0.0,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-pumpkin-plot",
+      "state": "growing"
+    },
+    {
+      "id": "wk-hops-plot",
+      "state": "growing",
+      "translation": [
+        0.0,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "wk-flax-plot",
+      "state": "growing",
+      "translation": [
+        0.0,
+        0.0,
+        5.0
+      ]
+    },
+    {
+      "id": "wk-barley-plot",
+      "state": "ripe",
+      "translation": [
+        2.5,
+        0.0,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-turnip-plot",
+      "state": "ripe",
+      "translation": [
+        2.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "wk-pumpkin-plot",
+      "state": "ripe",
+      "translation": [
+        2.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-hops-plot",
+      "state": "ripe",
+      "translation": [
+        2.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "wk-flax-plot",
+      "state": "ripe",
+      "translation": [
+        2.5,
+        0.0,
+        5.0
+      ]
+    }
+  ]
+}

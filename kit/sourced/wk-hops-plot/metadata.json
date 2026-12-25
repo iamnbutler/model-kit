@@ -1,0 +1,72 @@
+{
+  "id": "wk-hops-plot",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Hop poles",
+  "category": "Garden",
+  "description": "Pale hop cones hang from pairs of bines spiralling up the tall poles.",
+  "tags": [
+    "hops",
+    "hop",
+    "bines",
+    "brewing",
+    "trellis",
+    "climbing",
+    "vine",
+    "plot",
+    "young",
+    "growing",
+    "ripe",
+    "crop",
+    "field",
+    "farm",
+    "agriculture",
+    "planting",
+    "harvest",
+    "modular",
+    "seasonal",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/fields",
+    "https://world-kit.iamnbutler.workers.dev/recipes/crop-sampler",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (crop_hops_1, crop_hops_2, crop_hops_3). Rebuilt the three growing stages on a common planting grid with folded leaves and individual stems. Editable source in builders/models/crops.py.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground at tile centre",
+    "Planting": "Place on wk-furrow at the same position and rotation.",
+    "Grid": "2.5 m square, rows along X."
+  },
+  "defaultState": "ripe",
+  "states": [
+    {
+      "id": "ripe",
+      "name": "Ripe",
+      "description": "Pale hop cones hang from pairs of bines spiralling up the tall poles."
+    },
+    {
+      "id": "young",
+      "name": "Young",
+      "description": "Fresh shoots wind round the bases of the stakes."
+    },
+    {
+      "id": "growing",
+      "name": "Growing",
+      "description": "The green bines climb two thirds of the poles."
+    }
+  ]
+}

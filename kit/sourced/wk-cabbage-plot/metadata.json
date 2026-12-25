@@ -1,0 +1,71 @@
+{
+  "id": "wk-cabbage-plot",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Cabbage rows",
+  "category": "Garden",
+  "description": "Five rows of pale cabbage hearts wrapped in broad, curling leaves.",
+  "tags": [
+    "cabbage",
+    "kale",
+    "lettuce",
+    "garden",
+    "leafy",
+    "vegetables",
+    "plot",
+    "young",
+    "growing",
+    "ripe",
+    "crop",
+    "field",
+    "farm",
+    "agriculture",
+    "planting",
+    "harvest",
+    "modular",
+    "seasonal",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/fields",
+    "https://world-kit.iamnbutler.workers.dev/recipes/field-plot",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (crop_cabbage_1, crop_cabbage_2, crop_cabbage_3). Rebuilt the three growing stages on a common planting grid with folded leaves and individual stems. Editable source in builders/models/crops.py.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 31
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground at tile centre",
+    "Planting": "Place on wk-furrow at the same position and rotation.",
+    "Grid": "2.5 m square, rows along X."
+  },
+  "defaultState": "ripe",
+  "states": [
+    {
+      "id": "ripe",
+      "name": "Ripe",
+      "description": "Five rows of pale cabbage hearts wrapped in broad, curling leaves."
+    },
+    {
+      "id": "young",
+      "name": "Young",
+      "description": "Small clusters of seed leaves in five rows."
+    },
+    {
+      "id": "growing",
+      "name": "Growing",
+      "description": "Open leaves begin to fold around each heart."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "wk-furrow",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Ploughed earth",
+  "category": "Garden",
+  "description": "Five ridges of turned soil with a sprinkle of stones in the troughs.",
+  "tags": [
+    "plough",
+    "plow",
+    "furrows",
+    "soil",
+    "earth",
+    "garden",
+    "farming",
+    "field",
+    "tile",
+    "terrain",
+    "ridge",
+    "seeds",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/fields",
+    "https://world-kit.iamnbutler.workers.dev/recipes/field-plot",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (field_furrow_a, field_furrow_b). Shaped the five ridges to receive a crop tile at the same origin. Added small stones and clumps between the rows. Editable source in builders/models/crops.py.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 29
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Tile centre at grade",
+    "Grid": "2.5 m along X and Z",
+    "Rows": "Five ridges along local X. The crests are 0.1 m above grade."
+  },
+  "defaultState": "tilled",
+  "states": [
+    {
+      "id": "tilled",
+      "name": "Tilled",
+      "description": "Five ridges of turned soil with a sprinkle of stones in the troughs."
+    },
+    {
+      "id": "stony",
+      "name": "Stony",
+      "description": "Pale flints and small weeds among the new furrows."
+    }
+  ]
+}
