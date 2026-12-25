@@ -1,0 +1,64 @@
+{
+  "id": "wk-wall-stair",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Wall stair",
+  "category": "Architecture",
+  "tags": [
+    "stair",
+    "steps",
+    "walk",
+    "access",
+    "wall",
+    "stone",
+    "castle",
+    "stylized"
+  ],
+  "description": "Straight flights for the lower walk and returning flights to the high wall.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Straight flights for the lower walk and returning flights to the high wall.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_stair_l",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_stair_r",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_tall_stair_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_tall_stair_b",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. townwall_stair_l, townwall_stair_r, townwall_tall_stair_a, townwall_tall_stair_b. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/curtains.py.",
+  "notes": "Centre on the wall line behind three spans. Left climbs toward +X on its first flight. Right climbs toward −X. Landings rise 20 cm above the walk.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "left",
+  "states": [
+    {
+      "id": "left",
+      "name": "Left",
+      "description": "Straight flights for the lower walk and returning flights to the high wall."
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "description": "Straight flights for the lower walk and returning flights to the high wall."
+    },
+    {
+      "id": "high-left",
+      "name": "High left",
+      "description": "Straight flights for the lower walk and returning flights to the high wall."
+    },
+    {
+      "id": "high-right",
+      "name": "High right",
+      "description": "Straight flights for the lower walk and returning flights to the high wall."
+    }
+  ]
+}

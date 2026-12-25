@@ -1,0 +1,53 @@
+{
+  "id": "wk-wall-end",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Town wall end",
+  "category": "Architecture",
+  "tags": [
+    "end",
+    "cap",
+    "pier",
+    "town",
+    "high",
+    "wall",
+    "stone",
+    "castle",
+    "stylized"
+  ],
+  "description": "A dressed pier to close an exposed walk, with a slate cap for the high wall.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A dressed pier to close an exposed walk, with a slate cap for the high wall.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_end_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_tall_end_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. townwall_end_a, townwall_tall_end_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/curtains.py.",
+  "notes": "Place at either end of the wall line. The closed end faces across the walk.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "standard",
+  "states": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "A dressed pier to close an exposed walk, with a slate cap for the high wall."
+    },
+    {
+      "id": "high",
+      "name": "High",
+      "description": "A dressed pier to close an exposed walk, with a slate cap for the high wall."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "wk-wall-fitting",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Wall corners and buttresses",
+  "category": "Architecture",
+  "tags": [
+    "corner",
+    "joint",
+    "buttress",
+    "bartizan",
+    "pier",
+    "wall",
+    "stone",
+    "castle",
+    "stylized"
+  ],
+  "description": "Buttresses, angled piers and inside returns for town walls, with a corbelled turret for an outside corner.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Buttresses, angled piers and inside returns for town walls, with a corbelled turret for an outside corner.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_post_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_tall_post_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_joint_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_joint_b",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_corner_out_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_corner_in_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_tall_corner_in_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. townwall_post_a, townwall_tall_post_a, townwall_joint_a, townwall_joint_b, townwall_corner_out_a, townwall_corner_in_a, townwall_tall_corner_in_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/curtains.py.",
+  "notes": "Place on a wall joint. Turn piers to bisect a bend of up to 15° or 30° for the wide joint. Place the outside corner where runs head toward −X and +Z.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "post",
+  "states": [
+    {
+      "id": "post",
+      "name": "Post",
+      "description": "Buttresses, angled piers and inside returns for town walls, with a corbelled turret for an outside corner."
+    },
+    {
+      "id": "high-post",
+      "name": "High post",
+      "description": "Buttresses, angled piers and inside returns for town walls, with a corbelled turret for an outside corner."
+    },
+    {
+      "id": "joint",
+      "name": "Joint",
+      "description": "Buttresses, angled piers and inside returns for town walls, with a corbelled turret for an outside corner."
+    },
+    {
+      "id": "wide-joint",
+      "name": "Wide joint",
+      "description": "Buttresses, angled piers and inside returns for town walls, with a corbelled turret for an outside corner."
+    },
+    {
+      "id": "outer",
+      "name": "Outside turret",
+      "description": "Buttresses, angled piers and inside returns for town walls, with a corbelled turret for an outside corner."
+    },
+    {
+      "id": "inner",
+      "name": "Inside return",
+      "description": "Buttresses, angled piers and inside returns for town walls, with a corbelled turret for an outside corner."
+    },
+    {
+      "id": "high-inner",
+      "name": "High inside return",
+      "description": "Buttresses, angled piers and inside returns for town walls, with a corbelled turret for an outside corner."
+    }
+  ]
+}

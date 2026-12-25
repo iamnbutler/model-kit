@@ -1,0 +1,101 @@
+{
+  "id": "wk-curtain-wall",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Castle curtain wall",
+  "category": "Architecture",
+  "tags": [
+    "curtain",
+    "talus",
+    "garderobe",
+    "buttress",
+    "span",
+    "wall",
+    "stone",
+    "castle",
+    "stylized"
+  ],
+  "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_curtain_mid_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_curtain_mid_slit",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_curtain_mid_b",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_curtain_key_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_curtain_l",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_curtain_r",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_curtain_step_up_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_curtain_step_down_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_curtain_house_end_l",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_curtain_house_end_r",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. townwall_curtain_mid_a, townwall_curtain_mid_slit, townwall_curtain_mid_b, townwall_curtain_key_a, townwall_curtain_l, townwall_curtain_r, townwall_curtain_step_up_a, townwall_curtain_step_down_a, townwall_curtain_house_end_l, townwall_curtain_house_end_r. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/curtains.py.",
+  "notes": "Centre on the outer wall line, town toward +Z. Use 2.5 m centres. The walk runs at 4.2 m. Step up toward +X and down toward −X from the lower datum. House left and right leave a return beside a house at −X and +X respectively.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "plain",
+  "states": [
+    {
+      "id": "plain",
+      "name": "Plain",
+      "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field."
+    },
+    {
+      "id": "slit",
+      "name": "Slit",
+      "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field."
+    },
+    {
+      "id": "worn",
+      "name": "Worn",
+      "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field."
+    },
+    {
+      "id": "garderobe",
+      "name": "Garderobe",
+      "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field."
+    },
+    {
+      "id": "left",
+      "name": "Left buttress",
+      "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field."
+    },
+    {
+      "id": "right",
+      "name": "Right buttress",
+      "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field."
+    },
+    {
+      "id": "step-up",
+      "name": "Step up",
+      "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field."
+    },
+    {
+      "id": "step-down",
+      "name": "Step down",
+      "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field."
+    },
+    {
+      "id": "house-left",
+      "name": "House left",
+      "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field."
+    },
+    {
+      "id": "house-right",
+      "name": "House right",
+      "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field."
+    }
+  ]
+}

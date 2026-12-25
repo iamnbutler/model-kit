@@ -1,0 +1,64 @@
+{
+  "id": "wk-ruined-wall",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Broken town wall",
+  "category": "Architecture",
+  "tags": [
+    "ruins",
+    "rubble",
+    "town",
+    "breach",
+    "wall",
+    "stone",
+    "castle",
+    "stylized"
+  ],
+  "description": "Toothed courses of stone step down toward an open breach.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Toothed courses of stone step down toward an open breach.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_span_ruin_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_span_ruin_b",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_span_ruin_c",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_end_ruin_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. townwall_span_ruin_a, townwall_span_ruin_b, townwall_span_ruin_c, townwall_end_ruin_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/curtains.py.",
+  "notes": "Centre on the outer wall line, town toward +Z. Use 2.5 m centres. Mix the heights to form a descending run. The broken end falls toward +X.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "high",
+  "states": [
+    {
+      "id": "high",
+      "name": "High",
+      "description": "Toothed courses of stone step down toward an open breach."
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "description": "Toothed courses of stone step down toward an open breach."
+    },
+    {
+      "id": "low",
+      "name": "Low",
+      "description": "Toothed courses of stone step down toward an open breach."
+    },
+    {
+      "id": "end",
+      "name": "End",
+      "description": "Toothed courses of stone step down toward an open breach."
+    }
+  ]
+}
