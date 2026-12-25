@@ -1,0 +1,38 @@
+{
+  "id": "wk-garrison-horse",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Garrison horse",
+  "category": "Transport",
+  "tags": [
+    "horse",
+    "saddle",
+    "chestnut",
+    "riding",
+    "stable",
+    "bridle",
+    "stirrup",
+    "stylized"
+  ],
+  "description": "A chestnut with a narrow blaze, brass stirrups and a red blanket under the saddle.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A chestnut with a narrow blaze, brass stirrups and a red blanket under the saddle.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/horse_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. horse_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/garrison.py.",
+  "notes": "The horse faces +X. The pivot is on the ground between its hooves. Fixed standing pose.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}

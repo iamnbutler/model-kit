@@ -1,0 +1,50 @@
+{
+  "id": "wk-hay-bales",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Bound hay bales",
+  "category": "Garden",
+  "tags": [
+    "hay",
+    "bale",
+    "stack",
+    "farm",
+    "stable",
+    "straw",
+    "stylized"
+  ],
+  "description": "Bands of dark cord hold the pressed hay in a single bale or a three-bale stack.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Bands of dark cord hold the pressed hay in a single bale or a three-bale stack.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/heap_hay_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. heap_hay_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/garrison.py.",
+  "notes": "Ground centre. The long edge follows X.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "stack",
+  "states": [
+    {
+      "id": "stack",
+      "name": "Stack",
+      "description": "Bands of dark cord hold the pressed hay in a single bale or a three-bale stack."
+    },
+    {
+      "id": "single",
+      "name": "Single",
+      "description": "Bands of dark cord hold the pressed hay in a single bale or a three-bale stack."
+    }
+  ]
+}

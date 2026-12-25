@@ -1,0 +1,61 @@
+{
+  "id": "wk-yard-paving",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Yard paving",
+  "category": "Terrain",
+  "tags": [
+    "street",
+    "tile",
+    "paving",
+    "path",
+    "cobble",
+    "stone",
+    "dirt",
+    "yard",
+    "stylized"
+  ],
+  "description": "Staggered cobbles, large flagstones and a patch of packed earth with scattered chips.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Staggered cobbles, large flagstones and a patch of packed earth with scattered chips.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/cobble_tile_a",
+    "https://world-kit.iamnbutler.workers.dev/p/cobble_tile_b",
+    "https://world-kit.iamnbutler.workers.dev/p/cobble_tile_c",
+    "https://world-kit.iamnbutler.workers.dev/p/ground_flag_tile_a",
+    "https://world-kit.iamnbutler.workers.dev/p/path_tile_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. cobble_tile_a, cobble_tile_b, cobble_tile_c, ground_flag_tile_a, path_tile_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/garrison.py.",
+  "notes": "Place on a 2.5 m square grid. The surface is at grade and the underside 6 cm below. Keep any underlying terrain below the joints.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "cobbles",
+  "states": [
+    {
+      "id": "cobbles",
+      "name": "Cobbles",
+      "description": "Staggered cobbles, large flagstones and a patch of packed earth with scattered chips."
+    },
+    {
+      "id": "flags",
+      "name": "Flags",
+      "description": "Staggered cobbles, large flagstones and a patch of packed earth with scattered chips."
+    },
+    {
+      "id": "earth",
+      "name": "Earth",
+      "description": "Staggered cobbles, large flagstones and a patch of packed earth with scattered chips."
+    }
+  ]
+}
