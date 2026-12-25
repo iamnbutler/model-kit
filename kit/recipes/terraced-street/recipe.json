@@ -19,6 +19,7 @@
   "parts": [
     {
       "id": "tw-corner-terrace-house",
+      "state": "start",
       "translation": [
         -9.289999802703857,
         0,
@@ -43,6 +44,7 @@
     },
     {
       "id": "tw-teal-shutter-terrace",
+      "state": "end",
       "translation": [
         9.655880197296142,
         0,

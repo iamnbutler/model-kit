@@ -325,8 +325,11 @@ def tall(far, bread=False):
                 shop_door(wall, -1.771, 0.205, TEAL, far, 0.993, 1.957)
                 threshold(wall, -1.771, 1.281, 1.217086, 0.205)
                 showcase(wall, 0.941, 0.209, 3.688, far, True)
+                panel(wall, 0.941, 3.127, 0.704, 3.801, 0.158, 0.74, CUT)
                 awning = Mesh()
-                blind(awning, 0.941, 3.746, 3.186, 0.878501 if far else 0.910172, "d87025", 9, 0.389, far)
+                blind(
+                    awning, 0.941, 3.746, 3.186, 0.878501 if far else 0.910172, "d87025", 9, 0.389, far, jamb=-0.11
+                )
                 wall.put(awning, Z * 0.68)
                 trade_sign(wall, 3.075, 2.771, 1.063, True, far)
             else:
@@ -337,6 +340,9 @@ def tall(far, bread=False):
                 threshold(wall, 1.701, 1.173, 1.493, 0.145)
                 showcase(wall, 1.928, 0.064, 3.157, far)
                 trade_sign(wall, -2.82, 2.291, 0.906, False, far)
+                # The two shorter blinds have independent inner brackets below the head.
+                for x, bottom in [(2.012, 2.111), (2.2575, 2.266)]:
+                    panel(wall, x, (bottom + 2.824) / 2, 0.641, 0.098, 2.824 - bottom, 0.128, TEAL)
                 for u, span, drop, proj in [(1.246, 1.76, 0.351, 1.344), (2.845, 1.403, 0.194, 1.094)]:
                     awning = Mesh()
                     blind(
@@ -351,6 +357,7 @@ def tall(far, bread=False):
                         far,
                         "ce342f",
                         ends=(-1,) if u < 2 else (1,),
+                        jamb=-0.11,
                     )
                     wall.put(awning, Z * 0.68)
                 panel(wall, 0, 3.115, 0.364, w + 0.03, 0.499, 0.41, TEAL)
@@ -722,7 +729,7 @@ def milliner(far):
             felt_hat(shop, V(x, y, 0.441), (s + 1) + (j == 1), far)
         panel(shop, 0, 2.811, 0.691, 1.748, 0.153, 0.734, CUT)
         cloth = Mesh()
-        blind(cloth, 0, 1.705, 2.841, 0.524, paint, 7, 0.327, far, ends=(1,) if s == -1 else BOTH)
+        blind(cloth, 0, 1.705, 2.841, 0.524, paint, 7, 0.327, far, ends=(1,) if s == -1 else BOTH, inset=0.058)
         shop.put(cloth, Z * 0.657)
         shell.put(shop, V(s * 1.674, 0, d / 2))
     result = MovingBuilding("Swing", ao=0.148, paint=None if far else shingles())

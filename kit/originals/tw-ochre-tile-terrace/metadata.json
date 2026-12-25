@@ -29,8 +29,8 @@
   "source": "Thimblewick",
   "createdFor": "Thimblewick",
   "credit": "Thimblewick workshop",
-  "summary": "Original procedural shape and colours.",
-  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Levelled the base, detached the exterior and extended the same joinery to the back. Replaced the individual shingles and any window stock with surface colours from the source meshes. No lettering or surrounding street props.",
+  "summary": "A low red roof, a rounded door and pots of herbs outside the kitchen window.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Levelled the base, detached the exterior and extended the same joinery to the back. Replaced the individual shingles and any window stock with surface colours from the source meshes. No lettering or surrounding street props. Model Kit revision by Codex. Rebuilt all four elevations. Editable source in builders/models/rows.py.",
   "preview": {
     "azimuth": 16,
     "elevation": 18
@@ -49,7 +49,49 @@
     {
       "id": "distant",
       "name": "Distant",
-      "description": "Solid roof and simplified fittings for distant views. Same origin and footprint as the near version."
+      "description": "Lighter roof courses and simpler shutters for views across the street."
+    },
+    {
+      "id": "start",
+      "name": "Start",
+      "description": "The left end as seen from the front. Shuttered windows and a lantern face the lane. Place the next house against the clear wall.",
+      "preview": {
+        "azimuth": -41,
+        "elevation": 17
+      },
+      "lods": [
+        "start-distant"
+      ]
+    },
+    {
+      "id": "start-distant",
+      "name": "Start · Distant",
+      "description": "Lighter version of the left end as seen from the front. Shuttered windows and a lantern face the lane. Place the next house against the clear wall.",
+      "preview": {
+        "azimuth": -41,
+        "elevation": 17
+      }
+    },
+    {
+      "id": "end",
+      "name": "End",
+      "description": "The right end as seen from the front. Shuttered windows and a lantern face the lane. Place the next house against the clear wall.",
+      "preview": {
+        "azimuth": 41,
+        "elevation": 17
+      },
+      "lods": [
+        "end-distant"
+      ]
+    },
+    {
+      "id": "end-distant",
+      "name": "End · Distant",
+      "description": "Lighter version of the right end as seen from the front. Shuttered windows and a lantern face the lane. Place the next house against the clear wall.",
+      "preview": {
+        "azimuth": 41,
+        "elevation": 17
+      }
     }
   ]
 }

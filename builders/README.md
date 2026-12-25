@@ -44,16 +44,21 @@ The GLBs appear under `_work/houses/tw-forest-cottage/`. The roofs,
 timber frames, windows and planting boxes are shared functions. Build a
 wall facing +Z, then use `elevation` to place it on another side.
 
-## Rebuild cottages and shops
+## Rebuild cottages, shops and terraces
 
 Use [exteriors.py](models/exteriors.py) for the eight cottages in
-[cottages.py](models/cottages.py), or the shops and town hall in
-[shops.py](models/shops.py). Pass one or more IDs. The command
+[cottages.py](models/cottages.py), the shops and town hall in
+[shops.py](models/shops.py), or the riverside terraces in
+[rows.py](models/rows.py). Pass one or more IDs. The command
 writes the GLBs under the selected directory, one folder per ID.
 
 ```sh
 python builders/models/exteriors.py -o _work/village tw-blue-gable-cottage tw-potters-cottage
 ```
+
+Terraces face +Z. Use `start` at the left end of a street and `end`
+at the right, as seen from the front. The lantern and paired shutters
+face the lane. Each end has its own distant version, at the same pivot.
 
 [Streets](models/streets.py) adds round doors, striped blinds, pottery and
 log racks to the Thimblewick parts above. A roof profile runs from eave

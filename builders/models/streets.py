@@ -27,7 +27,19 @@ def palette(c):
 
 
 def pitched(
-    m, w, d, length, profile, tiles, render, across=False, far=False, rolled=False, bottom=0.07, tile_uv=None
+    m,
+    w,
+    d,
+    length,
+    profile,
+    tiles,
+    render,
+    across=False,
+    far=False,
+    rolled=False,
+    bottom=0.07,
+    tile_uv=None,
+    offset=0,
 ):
     """Close the two gables to the actual underside of a straight or swept roof.
 
@@ -47,7 +59,10 @@ def pitched(
             wall.face([a + k, b + k, V(b[0], bottom, k[2]), V(a[0], bottom, k[2])], render, k)
         wall.plane(V(s * half, (foot + bottom) / 2, 0), run, foot - bottom, render, s * X)
     wall.plane(V(0, bottom, 0), span, run, DARK, -Y)
-    roof(wall, length, profile, tiles, far, rolled, tile_uv=tile_uv)
+    cover = Mesh() if offset else wall
+    roof(cover, length, profile, tiles, far, rolled, tile_uv=tile_uv)
+    if offset:
+        wall.put(cover, Z * offset)
     m.put(wall, R=rot(90) if across else None)
     return foot
 
@@ -102,9 +117,10 @@ def threshold(m, x, width, reach=0.441, height=0.148):
     panel(m, x, height * 0.8, reach - 0.039, width + 0.128, height * 0.4, reach + 0.019, "d6b996")
 
 
-def blind(m, x, w, h, reach, c, n=11, drop=0.27, far=False, second=LINEN, ends=BOTH):
+def blind(m, x, w, h, reach, c, n=11, drop=0.27, far=False, second=LINEN, ends=BOTH, *, jamb=-0.032, inset=0.114):
     """Canvas over a front roller, complete scallops and darker lining below."""
-    path = [(0.013, h), (reach * 0.48, h - 0.61 * drop), (reach - 0.028, h - drop)]
+    # Tuck the upper fold into the head and seat each strut in the wall or window post.
+    path = [(-0.017, h), (reach * 0.48, h - 0.61 * drop), (reach - 0.028, h - drop)]
     if far:
         path.pop(1)
     for j in range(n):
@@ -137,8 +153,8 @@ def blind(m, x, w, h, reach, c, n=11, drop=0.27, far=False, second=LINEN, ends=B
     bar = [at + s * X * (w / 2 + (0.047 if s in ends else -0.057)) for s in BOTH]
     m.cylinder(*bar, 0.046, CUT, 7)
     for s in BOTH:
-        p = at + s * X * (w / 2 - 0.114)
-        m.beam(V(p[0], h - drop - 0.403, 0.031), p, 0.078, 0.08, OAK, X)
+        p = at + s * X * (w / 2 - inset)
+        m.beam(V(p[0], h - drop - 0.403, jamb), p, 0.078, 0.08, OAK, X)
         if not far and s in ends:
             q = at + s * X * (w / 2 + 0.043)
             m.cylinder(q, q + s * 0.041 * X, 0.051, GOLD, 7, caps=(False, True))
