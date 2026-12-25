@@ -123,3 +123,23 @@ python builders/models/worldkit.py -o _work/parish wk-parish-chapel wk-lychgate
 python builders/models/watchtowers.py -o _work/towers wk-slender-bell-tower
 python builders/models/shipwright.py -o _work/boats
 ```
+
+## Build a town or village
+
+For the post office and other original buildings, use
+[town_life.py](models/town_life.py). The World Kit houses and halls use
+[village.py](models/village.py). For a connected row, place the start,
+middle and end houses from left to right at 7.5 m intervals along X.
+The [terrace recipe](../kit/recipes/wk-terrace-row/recipe.json) shows
+the full row and a lighter version.
+
+```sh
+python builders/models/town_life.py -o _work/town town-post-office town-train-station
+python builders/models/village.py -o _work/village wk-terrace-house wk-market-hall
+```
+
+For the tower stages and wall joints, see [towerworks.py](models/towerworks.py)
+and [walltowers.py](models/walltowers.py). The ship builder
+[maritime.py](models/maritime.py) takes the World Kit 1.7.0 export folder
+with the original [boat GLBs](https://world-kit.iamnbutler.workers.dev/c/boats)
+in their family subfolders.
