@@ -1,0 +1,290 @@
+{
+  "id": "wk-boatyard",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Boatyard under the quay",
+  "category": "Waterfront",
+  "tags": [
+    "boatyard",
+    "slipway",
+    "shipwright",
+    "cradle",
+    "ropewalk",
+    "timber",
+    "dock",
+    "capstan",
+    "harbour",
+    "granite",
+    "quay",
+    "stylized"
+  ],
+  "description": "Three timber slips cross the tidal mud below a granite quay. A cradle waits on the middle ways under the capstan and the ropewalk.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Three timber slips cross the tidal mud below a granite quay. A cradle waits on the middle ways under the capstan and the ropewalk.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/boatyard",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. edge_quay_h18_mid_a, edge_quay_h18_mid_b, ground_flag_tile_a, slipway_l, slipway_mid_a, slipway_mid_b, slipway_r, ropewalk_l, ropewalk_mid_a, ropewalk_mid_b, ropewalk_r, slipway_cradle_a, capstan_a, bollard_a, plank_stack_a, sawhorse_b, barrel_a, rope_coil_a. Fitted a tidal beach and full-depth paving to the quay. Reused Kit trestles, barrel and rope with the recovered ship timber.",
+  "notes": "Origin · Face of the granite quay. Paving · Y 1.50 m. Ways · Run along +Z on centres 2.50 m apart. Cradle · At the centre seam.",
+  "preview": {
+    "azimuth": -29,
+    "elevation": 27
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Face of the granite quay",
+    "Paving": "Y 1.50 m",
+    "Ways": "Run along +Z on centres 2.50 m apart",
+    "Cradle": "At the centre seam"
+  },
+  "parts": [
+    {
+      "id": "wk-granite-quay",
+      "translation": [
+        -7.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "state": "high",
+      "translation": [
+        -7.5,
+        1.5,
+        -4.25
+      ]
+    },
+    {
+      "id": "wk-granite-quay",
+      "translation": [
+        -5.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "state": "high",
+      "translation": [
+        -5.0,
+        1.5,
+        -4.25
+      ]
+    },
+    {
+      "id": "wk-granite-quay",
+      "state": "mooring",
+      "translation": [
+        -2.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "state": "high",
+      "translation": [
+        -2.5,
+        1.5,
+        -4.25
+      ]
+    },
+    {
+      "id": "wk-granite-quay"
+    },
+    {
+      "id": "wk-quay-paving",
+      "state": "high",
+      "translation": [
+        0.0,
+        1.5,
+        -4.25
+      ]
+    },
+    {
+      "id": "wk-granite-quay",
+      "translation": [
+        2.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "state": "high",
+      "translation": [
+        2.5,
+        1.5,
+        -4.25
+      ]
+    },
+    {
+      "id": "wk-granite-quay",
+      "state": "mooring",
+      "translation": [
+        5.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "state": "high",
+      "translation": [
+        5.0,
+        1.5,
+        -4.25
+      ]
+    },
+    {
+      "id": "wk-granite-quay",
+      "translation": [
+        7.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "state": "high",
+      "translation": [
+        7.5,
+        1.5,
+        -4.25
+      ]
+    },
+    {
+      "id": "wk-slipway-beach",
+      "translation": [
+        -4.375,
+        0.0,
+        3.75
+      ]
+    },
+    {
+      "id": "wk-slipway-beach",
+      "translation": [
+        4.375,
+        0.0,
+        3.75
+      ]
+    },
+    {
+      "id": "wk-slipway-end",
+      "translation": [
+        -3.125,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-slipway-bay",
+      "translation": [
+        -1.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-slipway-bay",
+      "state": "staging",
+      "translation": [
+        1.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-slipway-end",
+      "state": "right",
+      "translation": [
+        3.125,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-boat-cradle"
+    },
+    {
+      "id": "wk-ropewalk",
+      "translation": [
+        0.0,
+        1.5,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-harbour-capstan",
+      "translation": [
+        0.4,
+        1.5,
+        -2.0
+      ]
+    },
+    {
+      "id": "wk-quay-bollard",
+      "state": "roped",
+      "translation": [
+        -5.6,
+        1.5,
+        -1.28
+      ]
+    },
+    {
+      "id": "wk-salvaged-timber",
+      "state": "loose",
+      "translation": [
+        6.4,
+        0.0,
+        3.2
+      ],
+      "rotation": [
+        0.0,
+        0.64278761,
+        0.0,
+        0.76604444
+      ]
+    },
+    {
+      "id": "lb-trestle-pair",
+      "translation": [
+        5.8,
+        0.0,
+        5.1
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ]
+    },
+    {
+      "id": "iron-hoop-barrel",
+      "translation": [
+        -5.4,
+        0.0,
+        1.6
+      ]
+    },
+    {
+      "id": "lb-hawser",
+      "state": "distant",
+      "translation": [
+        -6.4,
+        0.0,
+        2.6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "wk-harbour-quay",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Fishing boats at the harbour quay",
+  "category": "Waterfront",
+  "tags": [
+    "quay",
+    "harbour",
+    "jetty",
+    "fishing",
+    "boat",
+    "crane",
+    "dock",
+    "pier",
+    "market",
+    "punt",
+    "dinghy",
+    "maritime",
+    "nets",
+    "stylized"
+  ],
+  "description": "A timber jetty runs out between a fishing boat and a small punt. Creels, drying nets and a dinghy line the stone quay.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A timber jetty runs out between a fishing boat and a small punt. Creels, drying nets and a dinghy line the stone quay.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/harbour-quay",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. edge_quay_a, edge_quay_b, ground_flag_tile_a, dock_span_a, dock_span_b, boat_fishing_a, dock_punt_a, dock_post_a, crane_quay_a, bollard_a, bollard_b, creels_a, net_heap_a, net_rack_a, crate_a, barrel_a, rope_coil_a, oars_a, boat_upturned_a. Capped the jetty, supported the oars on the packing crates and cleared the fishing boat from the crane load. Reused Kit crates, barrel and rope above a new painted water tile.",
+  "notes": "Origin · At quay height on the centreline. Quay · Edge at Z −1.25 m, water toward −Z. Waterline · Y −0.30 m. Jetty · Deck at Y 0.20 m.",
+  "preview": {
+    "azimuth": 150,
+    "elevation": 32
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "At quay height on the centreline",
+    "Quay": "Edge at Z −1.25 m, water toward −Z",
+    "Waterline": "Y −0.30 m",
+    "Jetty": "Deck at Y 0.20 m"
+  },
+  "parts": [
+    {
+      "id": "wk-low-quay",
+      "translation": [
+        -7.5,
+        0.0,
+        -1.25
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "translation": [
+        -7.5,
+        0.0,
+        2.7
+      ]
+    },
+    {
+      "id": "wk-low-quay",
+      "state": "mooring",
+      "translation": [
+        -5.0,
+        0.0,
+        -1.25
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "translation": [
+        -5.0,
+        0.0,
+        2.7
+      ]
+    },
+    {
+      "id": "wk-low-quay",
+      "translation": [
+        -2.5,
+        0.0,
+        -1.25
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "translation": [
+        -2.5,
+        0.0,
+        2.7
+      ]
+    },
+    {
+      "id": "wk-low-quay",
+      "translation": [
+        0.0,
+        0.0,
+        -1.25
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "translation": [
+        0.0,
+        0.0,
+        2.7
+      ]
+    },
+    {
+      "id": "wk-low-quay",
+      "state": "mooring",
+      "translation": [
+        2.5,
+        0.0,
+        -1.25
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "translation": [
+        2.5,
+        0.0,
+        2.7
+      ]
+    },
+    {
+      "id": "wk-low-quay",
+      "translation": [
+        5.0,
+        0.0,
+        -1.25
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "translation": [
+        5.0,
+        0.0,
+        2.7
+      ]
+    },
+    {
+      "id": "wk-low-quay",
+      "translation": [
+        7.5,
+        0.0,
+        -1.25
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-quay-paving",
+      "translation": [
+        7.5,
+        0.0,
+        2.7
+      ]
+    },
+    {
+      "id": "wk-harbour-water",
+      "translation": [
+        -4.375,
+        0.0,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-harbour-water",
+      "translation": [
+        4.375,
+        0.0,
+        -5.0
+      ]
+    },
+    {
+      "id": "wk-dock-span",
+      "translation": [
+        1.25,
+        0.0,
+        -2.5
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "wk-dock-span",
+      "state": "broken",
+      "translation": [
+        1.25,
+        0.0,
+        -5.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "wk-dock-end",
+      "translation": [
+        1.25,
+        0.0,
+        -6.875
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "wk-fishing-boat",
+      "translation": [
+        -3.4,
+        0.0,
+        -3.6
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-river-punt",
+      "translation": [
+        2.85,
+        0.0,
+        -3.8
+      ],
+      "rotation": [
+        0.0,
+        0.7193398,
+        0.0,
+        0.69465837
+      ]
+    },
+    {
+      "id": "wk-dock-post",
+      "translation": [
+        6.2,
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "wk-quay-crane",
+      "translation": [
+        -5.0,
+        0.0,
+        -0.39
+      ]
+    },
+    {
+      "id": "wk-quay-bollard",
+      "state": "roped",
+      "translation": [
+        4.6,
+        0.0,
+        -0.322
+      ]
+    },
+    {
+      "id": "wk-quay-bollard",
+      "translation": [
+        -2.4,
+        0.0,
+        -0.582
+      ]
+    },
+    {
+      "id": "wk-creels",
+      "translation": [
+        -3.4,
+        0.0,
+        1.2
+      ],
+      "rotation": [
+        0.0,
+        0.08715574,
+        0.0,
+        0.9961947
+      ]
+    },
+    {
+      "id": "wk-fishing-net",
+      "translation": [
+        3.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wk-net-rack",
+      "translation": [
+        5.6,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cross-braced-crate",
+      "translation": [
+        -6.6,
+        0.0,
+        2.0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "cross-braced-crate",
+      "translation": [
+        -6.6,
+        0.576,
+        2.0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "iron-hoop-barrel",
+      "translation": [
+        -5.6,
+        0.0,
+        2.6
+      ]
+    },
+    {
+      "id": "lb-hawser",
+      "state": "distant",
+      "translation": [
+        1.8,
+        0.0,
+        0.6
+      ]
+    },
+    {
+      "id": "wk-rowing-oars",
+      "translation": [
+        -6.6,
+        0.0,
+        1.735
+      ]
+    },
+    {
+      "id": "wk-upturned-dinghy",
+      "translation": [
+        -2.0,
+        0.0,
+        4.2
+      ],
+      "rotation": [
+        0.0,
+        0.08715574,
+        0.0,
+        0.9961947
+      ]
+    }
+  ]
+}
