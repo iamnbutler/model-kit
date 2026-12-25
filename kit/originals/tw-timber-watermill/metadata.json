@@ -29,8 +29,8 @@
   "credit": "Thimblewick workshop",
   "createdFor": "Thimblewick",
   "source": "Thimblewick",
-  "provenance": "Original procedural mesh and finishes from the original game. Looped mechanical movement.",
-  "summary": "Original procedural shape and colours.",
+  "provenance": "Original procedural mesh and finishes from the original game. Looped mechanical movement. Model Kit revision by Codex. Reduced the original meshes and baked the shingle faces into colour and normal maps. Editable source in builders/models/watermill.py.",
+  "summary": "A working mill with a swept shingle roof, flower boxes and a sixteen-paddle wheel. Its axle sits 1.47 m above the wheel datum.",
   "preview": {
     "azimuth": -22,
     "elevation": 17

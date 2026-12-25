@@ -18,8 +18,9 @@ import millwright
 import observatory
 import rows
 import shops
+import watermill
 
-FAMILIES = (coast, conservatory, cottages, crofts, millwright, observatory, rows, shops)
+FAMILIES = (coast, conservatory, cottages, crofts, millwright, observatory, rows, shops, watermill)
 
 
 def main():

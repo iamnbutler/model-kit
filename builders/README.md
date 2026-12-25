@@ -78,6 +78,20 @@ uses the same offset axis for the dome and the moving orrery.
 python3 builders/models/exteriors.py -o _work/towers canvas-sail-windmill tw-copper-dome-observatory
 ```
 
+## Rebuild the timber watermill
+
+[Watermill](models/watermill.py) reads the original Thimblewick meshes
+from commit `12861988` in the local Git history. Use a checkout that
+includes that commit. The two exported GLBs are self-contained.
+
+```sh
+python3 builders/models/exteriors.py -o _work/bank tw-timber-watermill
+```
+
+`sheet` projects the original grain, colours and bevel normals onto the
+four pitches. `cover` follows the curved eaves and steps each row of
+shingles on the near model. `rotor` keeps the paddles in shaft space.
+
 ## Rebuild a shop or lodging
 
 [Stores](models/stores.py) sets the street wall at Z = 0 for the bakery,
