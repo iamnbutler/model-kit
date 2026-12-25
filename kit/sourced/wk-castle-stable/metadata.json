@@ -1,0 +1,51 @@
+{
+  "id": "wk-castle-stable",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Castle stable",
+  "category": "Buildings",
+  "tags": [
+    "horse",
+    "stable",
+    "stall",
+    "hayloft",
+    "hoist",
+    "castle",
+    "building",
+    "stylized"
+  ],
+  "description": "A timber canopy shelters two stalls. A hoist projects over the east gable beneath the slate roof.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A timber canopy shelters two stalls. A hoist projects over the east gable beneath the slate roof.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/wall_corner_out_stone_a",
+    "https://world-kit.iamnbutler.workers.dev/p/wall_frame_plates_a",
+    "https://world-kit.iamnbutler.workers.dev/p/plinth_rubble_a",
+    "https://world-kit.iamnbutler.workers.dev/p/infill_rubble_plaster__hole_window",
+    "https://world-kit.iamnbutler.workers.dev/p/infill_rubble_plaster__solid",
+    "https://world-kit.iamnbutler.workers.dev/p/window_grid_a",
+    "https://world-kit.iamnbutler.workers.dev/p/roof_gable40_s50_end",
+    "https://world-kit.iamnbutler.workers.dev/p/roof_gable40_s50_strip",
+    "https://world-kit.iamnbutler.workers.dev/p/roof_gable40_s50_strip_b",
+    "https://world-kit.iamnbutler.workers.dev/p/roof_gable40_s50_strip_c",
+    "https://world-kit.iamnbutler.workers.dev/p/stable_door_a",
+    "https://world-kit.iamnbutler.workers.dev/p/hoist_hayloft_a",
+    "https://world-kit.iamnbutler.workers.dev/p/leanto_bay_door_a",
+    "https://world-kit.iamnbutler.workers.dev/p/leanto_end_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. wall_corner_out_stone_a, wall_frame_plates_a, plinth_rubble_a, infill_rubble_plaster__hole_window, infill_rubble_plaster__solid, window_grid_a, roof_gable40_s50_end, roof_gable40_s50_strip, roof_gable40_s50_strip_b, roof_gable40_s50_strip_c, stable_door_a, hoist_hayloft_a, leanto_bay_door_a, leanto_end_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/ward.py.",
+  "notes": "The stalls face +Z. The yard posts stand 4.14 m from centre. Allow room for the hoist on +X.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}

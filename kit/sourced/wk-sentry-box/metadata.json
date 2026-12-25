@@ -1,0 +1,37 @@
+{
+  "id": "wk-sentry-box",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Timber sentry box",
+  "category": "Buildings",
+  "tags": [
+    "guard",
+    "box",
+    "sentry",
+    "lantern",
+    "castle",
+    "building",
+    "stylized"
+  ],
+  "description": "A boarded guard post with three sight slots, a corner lantern and a shield in the gable.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A boarded guard post with three sight slots, a corner lantern and a shield in the gable.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/guardbox_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. guardbox_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/ward.py.",
+  "notes": "Opening toward −Z. The plank floor is 25 cm above grade.",
+  "preview": {
+    "azimuth": -153,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}

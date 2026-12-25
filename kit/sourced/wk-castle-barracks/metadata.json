@@ -1,0 +1,53 @@
+{
+  "id": "wk-castle-barracks",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Castle barracks",
+  "category": "Buildings",
+  "tags": [
+    "barracks",
+    "stone",
+    "guard",
+    "garrison",
+    "slate",
+    "house",
+    "castle",
+    "building",
+    "stylized"
+  ],
+  "description": "A round-headed red door with iron straps, flower boxes and shield emblems mark the quarters beside the yard.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A round-headed red door with iron straps, flower boxes and shield emblems mark the quarters beside the yard.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/wall_corner_out_stone_a",
+    "https://world-kit.iamnbutler.workers.dev/p/wall_frame_plates_a",
+    "https://world-kit.iamnbutler.workers.dev/p/plinth_rubble_a",
+    "https://world-kit.iamnbutler.workers.dev/p/infill_rubble_plaster__hole_window",
+    "https://world-kit.iamnbutler.workers.dev/p/infill_rubble_plaster__solid",
+    "https://world-kit.iamnbutler.workers.dev/p/window_grid_a",
+    "https://world-kit.iamnbutler.workers.dev/p/roof_gable40_s50_end",
+    "https://world-kit.iamnbutler.workers.dev/p/roof_gable40_s50_strip",
+    "https://world-kit.iamnbutler.workers.dev/p/roof_gable40_s50_strip_b",
+    "https://world-kit.iamnbutler.workers.dev/p/roof_gable40_s50_strip_c",
+    "https://world-kit.iamnbutler.workers.dev/p/shields_wall_a",
+    "https://world-kit.iamnbutler.workers.dev/p/chimney_stone_ridge_a",
+    "https://world-kit.iamnbutler.workers.dev/p/torch_sconce_a",
+    "https://world-kit.iamnbutler.workers.dev/p/door_plank_l",
+    "https://world-kit.iamnbutler.workers.dev/p/door_plank_r",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. wall_corner_out_stone_a, wall_frame_plates_a, plinth_rubble_a, infill_rubble_plaster__hole_window, infill_rubble_plaster__solid, window_grid_a, roof_gable40_s50_end, roof_gable40_s50_strip, roof_gable40_s50_strip_b, roof_gable40_s50_strip_c, shields_wall_a, chimney_stone_ridge_a, torch_sconce_a, door_plank_l, door_plank_r. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/ward.py.",
+  "notes": "The door faces +Z. The 7.5 m ridge runs along X. Allow 5 m across the walls before the eaves.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}

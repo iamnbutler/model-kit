@@ -1,0 +1,38 @@
+{
+  "id": "wk-sentry-turret",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Stone sentry turret",
+  "category": "Buildings",
+  "tags": [
+    "guard",
+    "sentry",
+    "turret",
+    "arch",
+    "tower",
+    "castle",
+    "building",
+    "stylized"
+  ],
+  "description": "A narrow guard chamber sits under a conical slate roof behind an open arch.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A narrow guard chamber sits under a conical slate roof behind an open arch.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/guardbox_b",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. guardbox_b. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/ward.py.",
+  "notes": "The step and opening face −Z. The floor is 31 cm above grade.",
+  "preview": {
+    "azimuth": -152,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}
