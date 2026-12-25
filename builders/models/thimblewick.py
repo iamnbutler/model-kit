@@ -254,7 +254,7 @@ def flowerbox(m, x, y, w, far=False, pots=False, blooms=None):
             disc(m, a[0], a[1] + 0.041, 0.312, 0.042, LIGHT, 5, 0.051)
 
 
-def roof(m, depth, profile, colors, far=False, barrel=False, rear_inset=0):
+def roof(m, depth, profile, colors, far=False, barrel=False, rear_inset=0, tile_uv=None):
     """Courses from eave to ridge. Each projects over the next, like the toll booth.
     The cross-section can sweep through different pitches on the same roof.
     """
@@ -306,7 +306,7 @@ def roof(m, depth, profile, colors, far=False, barrel=False, rear_inset=0):
                 l = q * (2 * i / count - 1)
                 r = q * (2 * (i + 1) / count - 1)
                 color = colors[(i * 5 + j * 3 + i // 3 + j // 3) % len(colors)]
-                m.face([low + l, low + r, high + r, high + l], [tint(color, 1.085)] * 2 + [tint(color, 0.932)] * 2, n)
+                m.face([low + l, low + r, high + r, high + l], [tint(color, 1.085)] * 2 + [tint(color, 0.932)] * 2, n, uv=tile_uv)
         if barrel:
             x, y = profile[0]
             xx, yy = profile[-1]

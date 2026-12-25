@@ -26,7 +26,9 @@ def palette(c):
     return [tint(c, k) for k in (0.89, 0.95, 1.064, 0.932, 1.02, 0.978)]
 
 
-def pitched(m, w, d, length, profile, tiles, render, across=False, far=False, rolled=False, bottom=0.07):
+def pitched(
+    m, w, d, length, profile, tiles, render, across=False, far=False, rolled=False, bottom=0.07, tile_uv=None
+):
     """Close the two gables to the actual underside of a straight or swept roof.
 
     The section is drawn from the right eave to the crown. The roof boards are
@@ -45,7 +47,7 @@ def pitched(m, w, d, length, profile, tiles, render, across=False, far=False, ro
             wall.face([a + k, b + k, V(b[0], bottom, k[2]), V(a[0], bottom, k[2])], render, k)
         wall.plane(V(s * half, (foot + bottom) / 2, 0), run, foot - bottom, render, s * X)
     wall.plane(V(0, bottom, 0), span, run, DARK, -Y)
-    roof(wall, length, profile, tiles, far, rolled)
+    roof(wall, length, profile, tiles, far, rolled, tile_uv=tile_uv)
     m.put(wall, R=rot(90) if across else None)
     return foot
 
@@ -100,7 +102,7 @@ def threshold(m, x, width, reach=0.441, height=0.148):
     panel(m, x, height * 0.8, reach - 0.039, width + 0.128, height * 0.4, reach + 0.019, "d6b996")
 
 
-def blind(m, x, w, h, reach, c, n=11, drop=0.27, far=False, second=LINEN):
+def blind(m, x, w, h, reach, c, n=11, drop=0.27, far=False, second=LINEN, ends=BOTH):
     """Canvas over a front roller, complete scallops and darker lining below."""
     path = [(0.013, h), (reach * 0.48, h - 0.61 * drop), (reach - 0.028, h - drop)]
     if far:
@@ -132,11 +134,12 @@ def blind(m, x, w, h, reach, c, n=11, drop=0.27, far=False, second=LINEN):
             a, b = (flap[0], flap[-1]) if not j else (flap[1], flap[2])
             m.face([a, b, b - Z * 0.023, a - Y * 0.025], color, X if j else -X)
     at = V(x, h - drop - 0.045, reach - 0.104)
-    m.cylinder(at - X * (w / 2 + 0.047), at + X * (w / 2 + 0.047), 0.046, CUT, 7)
+    bar = [at + s * X * (w / 2 + (0.047 if s in ends else -0.057)) for s in BOTH]
+    m.cylinder(*bar, 0.046, CUT, 7)
     for s in BOTH:
         p = at + s * X * (w / 2 - 0.114)
         m.beam(V(p[0], h - drop - 0.403, 0.031), p, 0.078, 0.08, OAK, X)
-        if not far:
+        if not far and s in ends:
             q = at + s * X * (w / 2 + 0.043)
             m.cylinder(q, q + s * 0.041 * X, 0.051, GOLD, 7, caps=(False, True))
 
@@ -224,3 +227,51 @@ def flashing(m, profile, x, z, w, across=False):
         skirt.face([u, v, v - 0.204 * Y, u - 0.204 * Y], "393338", u + v - Y * (u[1] + v[1]))
     m.put(skirt, V(x, 0, z), rot(90 if across else 0))
     return min(level(-reach), level(reach)) - 0.084
+
+
+def clock_face(m, at, r, hour, minute, paint, far=False):
+    """A porcelain dial with a brass bezel. Hands run clockwise from twelve."""
+    face = Mesh()
+    n = 20 if far else 32
+    from thimblewick import disc
+
+    disc(face, 0, 0, 0, 1, paint, n, 0.16)
+    disc(face, 0, 0, 0.045, 0.916, GOLD, n, 0.082)
+    disc(face, 0, 0, 0.079, 0.855, "ffeac4", n, 0.063)
+    for i in range(12):
+        strike = i % 3 == 0
+        a = i * pi / 6
+        center = V(sin(a) * 0.707, cos(a) * 0.707, 0.101)
+        face.box(
+            center,
+            (0.066 if strike else 0.051, 0.191 if strike else 0.102, 0.036),
+            DARK,
+            R=rot(-30 * i, Z),
+            skip="z",
+        )
+    for i, angle in enumerate(((hour + minute / 60) * 30, minute * 6)):
+        length = (0.444, 0.648)[i]
+        z = 0.147 + i * 0.043
+        face.box(
+            rot(-angle, Z) @ V(0, length / 2 - 0.047, z),
+            (0.086 - 0.024 * i, length + 0.11, 0.053),
+            "33222c",
+            R=rot(-angle, Z),
+        )
+    disc(face, 0, 0, 0.246, 0.096, GOLD, 10, 0.139)
+    m.put(face, at, scale=r)
+
+
+class MovingBuilding(Mesh):
+    """Use the kit joint builder, retaining the original animation title."""
+
+    def __init__(self, clip, **kw):
+        super().__init__(**kw)
+        self.clip = clip
+
+    def glb(self, name):
+        from revolving import join, split
+
+        doc, body = split(super().glb(name))
+        doc["animations"][0]["name"] = self.clip
+        return join(doc, body)

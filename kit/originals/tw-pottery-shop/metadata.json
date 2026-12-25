@@ -25,8 +25,8 @@
   "source": "Thimblewick",
   "createdFor": "Thimblewick",
   "credit": "Thimblewick workshop",
-  "summary": "Original procedural shape and colours.",
-  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Levelled the base, detached the exterior and extended the same joinery to the back. Replaced the individual shingles and any window stock with surface colours from the source meshes. No lettering or surrounding street props.",
+  "summary": "A recessed counter under a cup sign, glazed pots and stacks of crockery beneath two red blinds, with shuttered rooms above.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Levelled the base, detached the exterior and extended the same joinery to the back. Replaced the individual shingles and any window stock with surface colours from the source meshes. No lettering or surrounding street props. Model Kit revision by Codex. Rebuilt all four elevations. Editable source in builders/models/shops.py.",
   "preview": {
     "azimuth": -25,
     "elevation": 18

@@ -24,8 +24,8 @@
   "source": "Thimblewick",
   "createdFor": "Thimblewick",
   "credit": "Thimblewick workshop",
-  "summary": "Original procedural shape and colours.",
-  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Levelled the base, detached the exterior and extended the same joinery to the back. Replaced the individual shingles and any window stock with surface colours from the source meshes. No lettering or surrounding street props.",
+  "summary": "Scored loaves fill two timber bays. An ochre-striped blind shades the street window and a second door opens on the side lane.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Levelled the base, detached the exterior and extended the same joinery to the back. Replaced the individual shingles and any window stock with surface colours from the source meshes. No lettering or surrounding street props. Model Kit revision by Codex. Rebuilt all four elevations. Editable source in builders/models/shops.py.",
   "preview": {
     "azimuth": 32,
     "elevation": 18

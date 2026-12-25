@@ -44,10 +44,11 @@ The GLBs appear under `_work/houses/tw-forest-cottage/`. The roofs,
 timber frames, windows and planting boxes are shared functions. Build a
 wall facing +Z, then use `elevation` to place it on another side.
 
-## Rebuild a cottage
+## Rebuild cottages and shops
 
 Use [exteriors.py](models/exteriors.py) for the eight cottages in
-[cottages.py](models/cottages.py). Pass one or more IDs. The command
+[cottages.py](models/cottages.py), or the shops and town hall in
+[shops.py](models/shops.py). Pass one or more IDs. The command
 writes the GLBs under the selected directory, one folder per ID.
 
 ```sh
