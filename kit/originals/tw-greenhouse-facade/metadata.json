@@ -20,15 +20,15 @@
     "village",
     "stylized"
   ],
-  "description": "An open-backed greenhouse facade and pitched roof for a garden backdrop.",
+  "description": "A greenhouse with painted panes, double doors on the right gable and two raised vents at the back.",
   "credit": "Thimblewick workshop",
   "createdFor": "Thimblewick",
   "source": "Thimblewick",
-  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
-  "summary": "Original procedural shape and colours.",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose. Model Kit revision by Codex. Enclosed the original facade on its offset plinth. Added a pair of gable doors, rear vents, a sprouting leaf sign and planting boxes. Editable source in builders/models/thimblewick.py.",
+  "summary": "Thimblewick nursery with a brick base, painted glass and two open ventilation panels.",
   "preview": {
-    "azimuth": 15,
-    "elevation": 20
+    "azimuth": 29,
+    "elevation": 16
   },
   "license": "CC0-1.0"
 }

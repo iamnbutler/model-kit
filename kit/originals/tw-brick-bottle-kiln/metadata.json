@@ -27,8 +27,8 @@
   "credit": "Thimblewick workshop",
   "createdFor": "Thimblewick",
   "source": "Thimblewick",
-  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
-  "summary": "Original procedural shape and colours.",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose. Model Kit revision by Codex. Rebuilt the tapered brickwork, arch, grate and fire. Added a rear hatch and an open chimney throat. Editable source in builders/models/thimblewick.py.",
+  "summary": "Thimblewick kiln with a banded brick flue, two inspection ports and a cleanout hatch.",
   "preview": {
     "azimuth": 25,
     "elevation": 20

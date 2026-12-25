@@ -30,6 +30,20 @@ Use a new directory outside `kit/` each time. Previews are separate.
 Simulated cloth also needs a C++17 compiler named `c++`. The builder
 compiles [drape.cpp](shared/drape.cpp) in a temporary directory.
 
+## Edit a Thimblewick exterior
+
+The five buildings listed in [thimblewick.py](models/thimblewick.py)
+keep Thimblewick as their source. Use the file's own command to rebuild
+one building and its levels of detail in a new directory.
+
+```sh
+python builders/models/thimblewick.py -o _work/houses tw-forest-cottage
+```
+
+The GLBs appear under `_work/houses/tw-forest-cottage/`. The roofs,
+timber frames, windows and planting boxes are shared functions. Build a
+wall facing +Z, then use `elevation` to place it on another side.
+
 ## Edit a planting or terrain tile
 
 [Wildflowers](models/wildflowers.py) defines three stem tips in `SOCKETS`.

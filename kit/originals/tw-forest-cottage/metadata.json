@@ -27,8 +27,8 @@
   "credit": "Thimblewick workshop",
   "createdFor": "Thimblewick",
   "source": "Thimblewick",
-  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
-  "summary": "Original procedural shape and colours.",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose. Model Kit revision by Codex. Rebuilt the cottage in timber and ivory plaster. Continuous barrel tiles and overlapping courses share the same ridge line in both views. Editable source in builders/models/thimblewick.py.",
+  "summary": "Thimblewick cottage with an arched plank door, a lantern and a stack of firewood.",
   "preview": {
     "azimuth": 25,
     "elevation": 20

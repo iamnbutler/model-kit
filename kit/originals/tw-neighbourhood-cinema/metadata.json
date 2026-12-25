@@ -25,8 +25,8 @@
   "source": "Thimblewick",
   "createdFor": "Thimblewick",
   "credit": "Thimblewick workshop",
-  "summary": "Original procedural shape and colours.",
-  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Levelled the base, detached the exterior and extended the same joinery to the back. Replaced the individual shingles and any window stock with surface colours from the source meshes. No lettering or surrounding street props.",
+  "summary": "Thimblewick cinema with a film reel marquee and a pair of painted playbills.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Levelled the base, detached the exterior and extended the same joinery to the back. Replaced the individual shingles and any window stock with surface colours from the source meshes. No lettering or surrounding street props. Model Kit revision by Codex. Remade the ticket booth, entrance, poster cases, roof and all four elevations. Both marquees have a single teal roof and gold edge rails. Editable source in builders/models/thimblewick.py.",
   "preview": {
     "azimuth": -24,
     "elevation": 18
@@ -45,7 +45,7 @@
     {
       "id": "distant",
       "name": "Distant",
-      "description": "Solid roof and simplified fittings for distant views. Same origin and footprint as the near version."
+      "description": "Continuous slate courses, fewer marquee bulbs and simplified fittings. Same origin and footprint as the near version."
     }
   ]
 }

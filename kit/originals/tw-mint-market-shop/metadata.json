@@ -25,8 +25,8 @@
   "credit": "Thimblewick workshop",
   "createdFor": "Thimblewick",
   "source": "Thimblewick",
-  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
-  "summary": "Original procedural shape and colours.",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose. Model Kit revision by Codex. Rebuilt the swept roof, scalloped canopy, flower pots and climbing plants. Added two shuttered gables and a service entrance. Editable source in builders/models/thimblewick.py.",
+  "summary": "Thimblewick flower shop with a striped linen blind and a delivery counter at the back.",
   "preview": {
     "azimuth": 24,
     "elevation": 16
