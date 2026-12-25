@@ -20,7 +20,7 @@ python3 bin/models serve
 
 Open the printed address. The viewer, GLBs and previews are included. The first run measures the models and caches the results locally. Press Ctrl-C to stop.
 
-Sort by **Date added** to see the [newest models](https://model-kit.nate.rip/?sort=newest) or [newest recipes](https://model-kit.nate.rip/?scope=recipes&sort=newest). The gallery uses the first Git commit for each ID and sorts items added together by name. Later edits keep the original date.
+Sort by **Last updated** to see recently changed [models](https://model-kit.nate.rip/?sort=newest) or [recipes](https://model-kit.nate.rip/?scope=recipes&sort=newest). The gallery uses the latest commit that changed the entry’s geometry, metadata, recipe, previews or alternate states. Items updated together sort by name.
 
 Use `/` to search and `?` for shortcuts. Try `state:open` or `has:states`. The detail button switches levels of detail (LOD). Each selection has its own link and download, like the [open sewing box](https://model-kit.nate.rip/#tw-sewing-box/open). **Kit ZIP** downloads the collection. **Get parts ZIP** includes the selected recipe, its parts and credits.
 

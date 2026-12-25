@@ -28,26 +28,29 @@ TYPES = {
 
 
 def gallery_rows(**options):
-    """Use the first appearance of each ID on main, even after edits or new states."""
+    """Date each entry by its latest committed model, recipe, preview or state change."""
     rows = catalog.load(**options)
     if not (ROOT / ".git").exists() or not shutil.which("git"):
         return rows
 
-    # One history walk for the entire gallery. Newest first, so the oldest addition wins.
+    # One newest-first walk for the whole gallery, including files under states/.
     history = subprocess.run(
-        ["git", "log", "--first-parent", "--no-renames", "--diff-filter=A", "--format=%ct",
-         "--name-only", "--", "kit/originals/*/metadata.json", "kit/sourced/*/metadata.json",
-         "kit/recipes/*/recipe.json"],
+        ["git", "log", "--first-parent", "--no-renames", "--format=%ct", "--name-status", "--",
+         "kit/*/*/metadata.json", "kit/*/*/recipe.json", "kit/*/*/*.glb", "kit/*/*/*.webp"],
         cwd=ROOT, capture_output=True, text=True,
     )
     if history.returncode == 0:
         for line in history.stdout.splitlines():
             if line.isdecimal():
                 timestamp = int(line)
-            elif line.startswith("kit/"):
-                key = line.split("/")[2]
+            elif "\t" in line:
+                status, path = line.split("\t", 1)
+                _, _, key, name = path.split("/", 3)
                 if key in rows:
-                    rows[key]["addedAt"] = timestamp
+                    rows[key].setdefault("updatedAt", timestamp)
+                    # Keep the original publication date for existing catalog clients.
+                    if status == "A" and name in ("metadata.json", "recipe.json"):
+                        rows[key]["addedAt"] = timestamp
     return rows
 
 

@@ -104,7 +104,7 @@ class GalleryExport(unittest.TestCase):
         self.assertEqual(before, files(other))
 
     @unittest.skipUnless(shutil.which("git"), "requires Git history")
-    def test_date_added_survives_edits_and_is_shared_by_a_batch(self):
+    def test_last_update_tracks_the_entry_including_its_states(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             for folder in ("bin", "app", "kit"):
@@ -118,19 +118,40 @@ class GalleryExport(unittest.TestCase):
 
             git("init")
             houseboat = root / "kit/originals/lb-canal-houseboat/metadata.json"
-            original = houseboat.read_bytes()
-            houseboat.write_bytes(original + b"\n")
+            envelope = root / "kit/originals/lb-lined-envelope/states/unseal.glb"
+            stall = root / "kit/sourced/wk-produce-stall/model.glb"
+            recipe = root / "kit/recipes/lb-by-post/states/unseal.webp"
+            houseboat.write_bytes(houseboat.read_bytes() + b"\n")
+            shutil.copyfile(envelope.with_name("open.glb"), envelope)
+            shutil.copyfile(houseboat.with_name("model.glb"), stall)
+            shutil.copyfile(recipe.with_name("open.webp"), recipe)
             git("add", "kit/originals")
             git("commit", "-m", "Original models")
             git("add", "kit/sourced", "kit/recipes")
             git("commit", "-m", "Sourced model and recipe", date=1000000100)
-            houseboat.write_bytes(original)
-            git("commit", "-am", "Edit an older model", date=1000000200)
+            for path in (houseboat, stall):
+                shutil.copyfile(self.root / path.relative_to(root), path)
+            git("commit", "-am", "Edit metadata and a model in one batch", date=1000000200)
+            for path in (envelope, recipe):
+                shutil.copyfile(self.root / path.relative_to(root), path)
+            git("commit", "-am", "Change one state and a recipe preview", date=1000000300)
+            git("add", "app")
+            git("commit", "-m", "Update the viewer only", date=1000000400)
             subprocess.run([*self.command, "site"], cwd=root, check=True, capture_output=True)
             cards = json.loads((root / "site/catalog.json").read_bytes())
+            self.assertEqual({row["id"]: row["updatedAt"] for row in cards}, {
+                "lb-three-panel-letter": 1000000000,
+                "lb-canal-houseboat": 1000000200,
+                "wk-produce-stall": 1000000200,
+                "lb-lined-envelope": 1000000300,
+                "lb-by-post": 1000000300,
+            })
             for row in cards:
                 self.assertEqual(row["addedAt"], 1000000000 if row["scope"] == "originals" else 1000000100)
-                self.assertNotIn("addedAt", self.cards[row["id"]])  # Export without Git metadata
+                self.assertNotIn("updatedAt", self.cards[row["id"]])  # Export without Git metadata
+                self.assertNotIn("addedAt", self.cards[row["id"]])
+            featured = json.loads((root / "site/featured.json").read_bytes())
+            self.assertIn(next(row for row in cards if row["id"] == "lb-canal-houseboat"), featured["rows"])
             self.assertEqual((root / "site/downloads/model-kit.zip").read_bytes(),
                              (self.site / "downloads/model-kit.zip").read_bytes())
 

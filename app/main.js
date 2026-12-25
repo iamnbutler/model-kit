@@ -139,8 +139,8 @@ let category = initial.get('category') || '',
 search.value = initial.get('q') || ''
 const sorts = {
   featured: 'Featured',
-  newest: 'Date added (newest)',
-  oldest: 'Date added (oldest)',
+  newest: 'Last updated (newest)',
+  oldest: 'Last updated (oldest)',
   name: 'Name',
   category: 'Category',
   most: 'Most triangles',
@@ -708,12 +708,12 @@ function render(resetScroll = true, progressive = false) {
   results = filtered.filter(inCategory)
   const filterCount = updateChoices(tagged.filter(inCategory), results, active)
   const featuredRank = (m) => (category ? m.categoryRank ?? m.featured : m.featured)
-  // Local additions that haven't been committed yet follow the latest batch.
-  const added = (m) => m.addedAt ?? Number.MAX_SAFE_INTEGER
+  // Uncommitted additions sort ahead of the latest batch in newest-first order.
+  const updated = (m) => m.updatedAt ?? m.addedAt ?? Number.MAX_SAFE_INTEGER
   const compare = {
     featured: (a, b) => (ranks ? ranks.get(a.id) - ranks.get(b.id) : featuredRank(a) - featuredRank(b)),
-    newest: (a, b) => added(b) - added(a),
-    oldest: (a, b) => added(a) - added(b),
+    newest: (a, b) => updated(b) - updated(a),
+    oldest: (a, b) => updated(a) - updated(b),
     name: () => 0,
     category: (a, b) => collator.compare(a.category, b.category),
     most: (a, b) => b.triangles - a.triangles,
