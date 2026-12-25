@@ -15,11 +15,12 @@
   ],
   "description": "A little side wing under green tiles. The front door faces +Z. Ground pivot at the centre of the main floor.",
   "license": "CC0-1.0",
-  "provenance": "Original procedural building with painted lime, oak, stone and roof tiles. Vertex pigments and repeating normal maps.",
+  "provenance": "Original procedural building with painted lime, oak, stone and roof tiles. Vertex pigments and repeating normal maps. Model Kit revision by Codex. Rebuilt all four elevations. Editable source in builders/models/crofts.py.",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
   "createdFor": "Minebound",
   "source": "Minebound · Valley",
-  "credit": "Minebound art team"
+  "credit": "Minebound art team",
+  "summary": "A climbing apple tree and a crate of fruit by the double doors of a green-roofed store."
 }

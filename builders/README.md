@@ -48,7 +48,8 @@ wall facing +Z, then use `elevation` to place it on another side.
 
 Use [exteriors.py](models/exteriors.py) for the eight cottages in
 [cottages.py](models/cottages.py), the shops and town hall in
-[shops.py](models/shops.py), or the riverside terraces in
+[shops.py](models/shops.py), the Minebound houses in
+[crofts.py](models/crofts.py), or the riverside terraces in
 [rows.py](models/rows.py). Pass one or more IDs. The command
 writes the GLBs under the selected directory, one folder per ID.
 
