@@ -277,6 +277,35 @@ def paving(mode):
     return m
 
 
+def verge():
+    """Grass on the field side, worn earth on +Z. Both ends meet at the same depth."""
+    m = Mesh()
+    rng = Random(42)
+    m.box((0, -0.039, 0), (2.5, 0.042, 2.5), "87684f")
+    xs = [-1.25 + i * 0.25 for i in range(11)]
+    for i, (a, b) in enumerate(pairwise(xs)):
+        l, r = [0.966 + 0.103 * sin(j * pi * 0.6) + 0.058 * sin(j * pi) for j in (i, i + 1)]
+        for z1, z2, t, u, c in [(-1.25, -1.25, l, r, "899854"), (l, r, 1.25, 1.25, "b88d64")]:
+            p, q, w, e = V(a, -0.003, z1), V(b, -0.003, z2), V(b, -0.003, u), V(a, -0.003, t)
+            m.face([p, q, w, e], c, Y)
+            m.face([p, q, q - Y * 0.016, p - Y * 0.016], c, -Z)
+            m.face([e, w, w - Y * 0.016, e - Y * 0.016], c, Z)
+            if not i:
+                m.face([p, e, e - Y * 0.016, p - Y * 0.016], c, -X)
+            if i == 9:
+                m.face([q, w, w - Y * 0.016, q - Y * 0.016], c, X)
+    for i in range(51):
+        x, z = rng.uniform(-1.16, 1.16), rng.uniform(-1.17, 0.855)
+        col = rng.choice(["7b8945", "9ba959", "a4b05c", "84944a"])
+        p = V(x, 0, z)
+        m.face([p - 0.066 * X, p + V(0.033, 0, 0.039), p + 0.074 * X, p - 0.039 * Z], col, Y)
+        if i % 6 == 0:
+            for j in range(3):
+                a = p + V(0.04 * j - 0.037, 0, 0.025)
+                m.face([a - 0.021 * X, a + X * 0.014, a + V(0.029 * (j - 1), 0, 0.072)], "bac175", Y)
+    return m
+
+
 def models():
     yield "garrison-horse", {"chestnut": horse()}
     a = bale()
@@ -285,7 +314,15 @@ def models():
         pile.put(a, X * (s * 0.479) + 0.01 * Y)
     pile.put(a, Y * 0.429, R=rot(7))
     yield "hay-bales", {"stack": pile, "single": Mesh().put(a, Y * 0.01)}
-    yield "yard-paving", {k: paving(k) for k in ("cobbles", "flags", "earth")}
+    yield (
+        "yard-paving",
+        {
+            "cobbles": paving("cobbles"),
+            "flags": paving("flags"),
+            "earth": paving("earth"),
+            "verge": verge(),
+        },
+    )
 
 
 if __name__ == "__main__":

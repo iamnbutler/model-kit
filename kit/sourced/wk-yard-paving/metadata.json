@@ -28,13 +28,14 @@
     "https://world-kit.iamnbutler.workers.dev/p/cobble_tile_c",
     "https://world-kit.iamnbutler.workers.dev/p/ground_flag_tile_a",
     "https://world-kit.iamnbutler.workers.dev/p/path_tile_a",
+    "https://world-kit.iamnbutler.workers.dev/p/edge_path_grass_a",
     "https://creativecommons.org/publicdomain/zero/1.0/"
   ],
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. cobble_tile_a, cobble_tile_b, cobble_tile_c, ground_flag_tile_a, path_tile_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/garrison.py.",
-  "notes": "Place on a 2.5 m square grid. The surface is at grade and the underside 6 cm below. Keep any underlying terrain below the joints.",
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. cobble_tile_a, cobble_tile_b, cobble_tile_c, ground_flag_tile_a, path_tile_a, edge_path_grass_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/garrison.py.",
+  "notes": "Place on a 2.5 m square grid. The surface is at grade and the underside 6 cm below. Keep any underlying terrain below the joints. On the verge, face +Z toward the path.",
   "preview": {
     "azimuth": 33,
     "elevation": 17
@@ -56,6 +57,11 @@
       "id": "earth",
       "name": "Earth",
       "description": "Staggered cobbles, large flagstones and a patch of packed earth with scattered chips."
+    },
+    {
+      "id": "verge",
+      "name": "Grass verge",
+      "description": "A wandering edge of grass meets packed earth toward +Z."
     }
   ]
 }
