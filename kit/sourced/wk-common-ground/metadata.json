@@ -1,0 +1,44 @@
+{
+  "id": "wk-common-ground",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Grass plot with village track",
+  "category": "Terrain",
+  "tags": [
+    "village",
+    "track",
+    "grass",
+    "path",
+    "garden",
+    "rural",
+    "lane",
+    "landscape",
+    "stylized"
+  ],
+  "description": "A 2.4 m track circles an open green, with paths heading to four doorsteps.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "58 × 56 m of level ground. The surface is at Y 0 m.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/village-green",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Adapted the path and dirt regions of village-green using placement references from wall_board_door_l, wall_cob_door_l, porch_bench_a and well_base_a. New terrain, painted ground and verge geometry in builders/models/village_paths.py.",
+  "notes": "Pivot at the centre of the walking surface. The base extends down to Y −0.68 m.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 53
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Centre of the grass surface",
+    "Footprint": "58 × 56 m",
+    "Height": "Place other models at Y 0 m"
+  }
+}

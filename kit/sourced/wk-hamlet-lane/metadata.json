@@ -1,0 +1,44 @@
+{
+  "id": "wk-hamlet-lane",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Winding hamlet lane",
+  "category": "Terrain",
+  "tags": [
+    "village",
+    "track",
+    "grass",
+    "path",
+    "garden",
+    "rural",
+    "lane",
+    "landscape",
+    "stylized"
+  ],
+  "description": "Five flag paths meet a 3.4 m earth lane between gardens and worn farmyards.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "54 × 46 m of level ground. The surface is at Y 0 m.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/hamlet",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Adapted the path and dirt regions of hamlet using placement references from wall_cob_door_l, wall_low_cob_door_a, porch_bench_a and wall_rubble_door_l. New terrain, painted ground and verge geometry in builders/models/village_paths.py.",
+  "notes": "Pivot at the centre of the walking surface. The base extends down to Y −0.68 m.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 53
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Centre of the grass surface",
+    "Footprint": "54 × 46 m",
+    "Height": "Place other models at Y 0 m"
+  }
+}

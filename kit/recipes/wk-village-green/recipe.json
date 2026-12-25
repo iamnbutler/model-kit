@@ -1,0 +1,633 @@
+{
+  "id": "wk-village-green",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Village green",
+  "category": "Buildings",
+  "description": "Four households face a loop of earth track. A stone well, the stocks and a noticeboard share the green with a ring of seats and geese beside a reed-lined pond.",
+  "tags": [
+    "village",
+    "house",
+    "lane",
+    "rural",
+    "thatch",
+    "cottage",
+    "landscape",
+    "stylized",
+    "green"
+  ],
+  "parts": [
+    {
+      "id": "wk-common-ground",
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "wk-board-cottage",
+      "translation": [
+        0.44765,
+        0,
+        -18.05909
+      ],
+      "rotation": [
+        0,
+        0.01745241,
+        0,
+        0.9998477
+      ],
+      "state": "distant"
+    },
+    {
+      "id": "wk-cob-cottage",
+      "translation": [
+        -19.49909,
+        0,
+        0.55235
+      ],
+      "rotation": [
+        0,
+        0.7193398,
+        0,
+        0.69465837
+      ],
+      "state": "distant"
+    },
+    {
+      "id": "wk-crosswing-cottage",
+      "translation": [
+        18.5,
+        0,
+        -0.5
+      ],
+      "rotation": [
+        0,
+        -0.69465837,
+        0,
+        0.7193398
+      ],
+      "state": "distant"
+    },
+    {
+      "id": "wk-longhouse",
+      "translation": [
+        -0.97382,
+        0,
+        19.99977
+      ],
+      "rotation": [
+        0,
+        0.99996192,
+        0,
+        -0.00872654
+      ],
+      "state": "distant"
+    },
+    {
+      "id": "wk-green-well",
+      "translation": [
+        -5,
+        0,
+        -4
+      ],
+      "rotation": [
+        0,
+        0.13052619,
+        0,
+        0.99144486
+      ],
+      "state": "distant"
+    },
+    {
+      "id": "wk-goose-pond",
+      "translation": [
+        3.75,
+        0,
+        2.5
+      ],
+      "state": "distant"
+    },
+    {
+      "id": "wk-village-geese",
+      "translation": [
+        0.6,
+        0,
+        5.6
+      ],
+      "rotation": [
+        0,
+        0.34202014,
+        0,
+        0.93969262
+      ],
+      "state": "distant"
+    },
+    {
+      "id": "wk-village-geese",
+      "translation": [
+        7.6,
+        0,
+        -0.4
+      ],
+      "rotation": [
+        0,
+        0.98480775,
+        0,
+        -0.17364818
+      ],
+      "state": "distant"
+    },
+    {
+      "id": "wk-village-noticeboard",
+      "translation": [
+        -1.2,
+        0,
+        -6.62
+      ],
+      "rotation": [
+        0,
+        0.02617695,
+        0,
+        0.99965732
+      ]
+    },
+    {
+      "id": "wk-village-stocks",
+      "translation": [
+        7.4,
+        0,
+        -5.4
+      ],
+      "rotation": [
+        0,
+        -0.08715574,
+        0,
+        0.9961947
+      ]
+    },
+    {
+      "id": "lb-pasture-oak",
+      "translation": [
+        -4.6,
+        0,
+        4.2
+      ],
+      "state": "distant",
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ]
+    },
+    {
+      "id": "lb-garden-seat-wall",
+      "translation": [
+        -4.6,
+        0,
+        5.9
+      ],
+      "state": "distant",
+      "scale": [
+        0.57,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "lb-garden-seat-wall",
+      "translation": [
+        -3.12776,
+        0,
+        5.05
+      ],
+      "rotation": [
+        0,
+        0.5,
+        0,
+        0.8660254
+      ],
+      "state": "distant",
+      "scale": [
+        0.57,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "lb-garden-seat-wall",
+      "translation": [
+        -3.12776,
+        0,
+        3.35
+      ],
+      "rotation": [
+        0,
+        0.8660254,
+        0,
+        0.5
+      ],
+      "state": "distant",
+      "scale": [
+        0.57,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "lb-garden-seat-wall",
+      "translation": [
+        -4.6,
+        0,
+        2.5
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ],
+      "state": "distant",
+      "scale": [
+        0.57,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "lb-garden-seat-wall",
+      "translation": [
+        -6.07224,
+        0,
+        3.35
+      ],
+      "rotation": [
+        0,
+        0.8660254,
+        0,
+        -0.5
+      ],
+      "state": "distant",
+      "scale": [
+        0.57,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "lb-garden-seat-wall",
+      "translation": [
+        -6.07224,
+        0,
+        5.05
+      ],
+      "rotation": [
+        0,
+        0.5,
+        0,
+        -0.8660254
+      ],
+      "state": "distant",
+      "scale": [
+        0.57,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "lb-river-willow",
+      "translation": [
+        12.43,
+        0,
+        8.47
+      ],
+      "rotation": [
+        0,
+        -0.0784591,
+        0,
+        0.99691733
+      ],
+      "state": "distant",
+      "scale": [
+        0.91,
+        0.91,
+        0.91
+      ]
+    },
+    {
+      "id": "round-canopy-tree",
+      "translation": [
+        -11.97,
+        0,
+        11.1
+      ],
+      "rotation": [
+        0,
+        -0.9945219,
+        0,
+        -0.10452846
+      ],
+      "scale": [
+        1.82,
+        1.82,
+        1.82
+      ]
+    },
+    {
+      "id": "round-canopy-tree",
+      "translation": [
+        -14.5,
+        0,
+        9.63
+      ],
+      "rotation": [
+        0,
+        -0.89879405,
+        0,
+        -0.43837115
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ]
+    },
+    {
+      "id": "round-canopy-tree",
+      "translation": [
+        18.9,
+        0,
+        14.9
+      ],
+      "rotation": [
+        0,
+        0.48480962,
+        0,
+        -0.87461971
+      ],
+      "scale": [
+        2.12,
+        2.12,
+        2.12
+      ]
+    },
+    {
+      "id": "round-canopy-tree",
+      "translation": [
+        -20.87,
+        0,
+        -14.75
+      ],
+      "rotation": [
+        0,
+        -0.22495105,
+        0,
+        -0.97437006
+      ],
+      "scale": [
+        2.04,
+        2.04,
+        2.04
+      ]
+    },
+    {
+      "id": "round-canopy-tree",
+      "translation": [
+        11.49,
+        0,
+        -13.62
+      ],
+      "rotation": [
+        0,
+        0.99939083,
+        0,
+        -0.0348995
+      ],
+      "scale": [
+        1.72,
+        1.72,
+        1.72
+      ]
+    },
+    {
+      "id": "round-canopy-tree",
+      "translation": [
+        11.51,
+        0,
+        19.03
+      ],
+      "rotation": [
+        0,
+        0.99939083,
+        0,
+        -0.0348995
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "id": "round-canopy-tree",
+      "translation": [
+        -9.48,
+        0,
+        -14.4
+      ],
+      "rotation": [
+        0,
+        -0.97029573,
+        0,
+        0.2419219
+      ],
+      "scale": [
+        1.95,
+        1.95,
+        1.95
+      ]
+    },
+    {
+      "id": "round-canopy-tree",
+      "translation": [
+        13.12,
+        0,
+        -10
+      ],
+      "rotation": [
+        0,
+        0.96592583,
+        0,
+        -0.25881905
+      ],
+      "scale": [
+        1.9,
+        1.9,
+        1.9
+      ]
+    },
+    {
+      "id": "round-canopy-tree",
+      "translation": [
+        7,
+        0,
+        15.54
+      ],
+      "rotation": [
+        0,
+        0.82903757,
+        0,
+        0.5591929
+      ],
+      "scale": [
+        1.91,
+        1.91,
+        1.91
+      ]
+    },
+    {
+      "id": "two-rail-fence",
+      "translation": [
+        -14.08,
+        0,
+        3.78
+      ],
+      "rotation": [
+        0,
+        0.7193398,
+        0,
+        0.69465837
+      ],
+      "scale": [
+        3.33,
+        1.59,
+        1.44
+      ]
+    },
+    {
+      "id": "two-rail-fence",
+      "translation": [
+        -14.29,
+        0,
+        -3.04
+      ],
+      "rotation": [
+        0,
+        0.7193398,
+        0,
+        0.69465837
+      ],
+      "scale": [
+        3.33,
+        1.59,
+        1.44
+      ]
+    },
+    {
+      "id": "two-rail-fence",
+      "translation": [
+        11.89,
+        0,
+        -1.24
+      ],
+      "rotation": [
+        0,
+        0.7193398,
+        0,
+        0.69465837
+      ],
+      "scale": [
+        3.33,
+        1.59,
+        1.44
+      ]
+    },
+    {
+      "id": "two-rail-fence",
+      "translation": [
+        -2.36,
+        0,
+        -12.38
+      ],
+      "rotation": [
+        0,
+        0.01745241,
+        0,
+        0.9998477
+      ],
+      "scale": [
+        3.33,
+        1.59,
+        1.44
+      ]
+    },
+    {
+      "id": "two-rail-fence",
+      "translation": [
+        3.58,
+        0,
+        -12.63
+      ],
+      "rotation": [
+        0,
+        0.01745241,
+        0,
+        0.9998477
+      ],
+      "scale": [
+        3.33,
+        1.59,
+        1.44
+      ]
+    },
+    {
+      "id": "timber-trough",
+      "translation": [
+        -7.55,
+        0,
+        19.6
+      ],
+      "rotation": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "iron-hoop-barrel",
+      "translation": [
+        -5.36,
+        0,
+        -14.79
+      ],
+      "rotation": [
+        0,
+        0.14780941,
+        0,
+        0.98901586
+      ]
+    }
+  ],
+  "preview": {
+    "azimuth": 32,
+    "elevation": 40
+  },
+  "source": "World Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit. See the individual components for their credits.",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/village-green",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Adapted the source plot rotations and path layout, including pond_shape_a, well_base_a, well_frame_a, well_bucket_a, geese_a, bench_tree_ring_a, stocks_a and noticeboard_a. Houses use their distant states for an overview. Components retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "sourcedInputs": [
+    "model"
+  ],
+  "summary": "Each building, tree and street fitting can be moved separately. The paths share one grass plot.",
+  "notes": "Origin at the centre of the walking surface. The terrain extends 0.68 m below grade."
+}

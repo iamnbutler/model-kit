@@ -105,9 +105,10 @@ def main():
     import village_green
     import village_halls
     import village_houses
+    import village_paths
     import village_timber
 
-    families = (village_houses, village_timber, village_halls, village_green)
+    families = (village_houses, village_timber, village_halls, village_green, village_paths)
     registry = {k: f for f in families for k in f.MODELS}
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("-o", "--output", type=Path, required=True)
