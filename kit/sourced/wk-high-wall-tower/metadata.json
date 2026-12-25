@@ -1,0 +1,51 @@
+{
+  "id": "wk-high-wall-tower",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "High wall tower",
+  "category": "Buildings",
+  "tags": [
+    "tower",
+    "high",
+    "wall",
+    "town",
+    "castle",
+    "corner",
+    "stylized"
+  ],
+  "description": "A tall square tower with two tiers of arrow loops and a sheltered passage for the high walk.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A tall square tower with two tiers of arrow loops and a sheltered passage for the high walk.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_tall_tower_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_tall_corner_out_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. townwall_tall_tower_a, townwall_tall_corner_out_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/walltowers.py.",
+  "notes": "Place on the field face at a span joint. Walk height 9.35 m. The corner takes runs toward −X and +Z.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "straight",
+  "states": [
+    {
+      "id": "straight",
+      "name": "Straight",
+      "description": "A tall square tower with two tiers of arrow loops and a sheltered passage for the high walk."
+    },
+    {
+      "id": "corner",
+      "name": "Corner",
+      "description": "A tall square tower with two tiers of arrow loops and a sheltered passage for the high walk."
+    }
+  ]
+}

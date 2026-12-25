@@ -1,0 +1,52 @@
+{
+  "id": "wk-round-wall-tower",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Round wall tower",
+  "category": "Buildings",
+  "tags": [
+    "tower",
+    "drum",
+    "corner",
+    "castle",
+    "battlements",
+    "slate",
+    "wall",
+    "stylized"
+  ],
+  "description": "A round tower with a battered foot, arrow loops and a choice of bare merlons or a pennant over blue slate. A through passage carries the walk.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A round tower with a battered foot, arrow loops and a choice of bare merlons or a pennant over blue slate. A through passage carries the walk.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_tower_round_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_tower_round_cone_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. townwall_tower_round_a, townwall_tower_round_cone_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/walltowers.py.",
+  "notes": "Centre on the wall line at a span joint. The walk passes through at 4.2 m. The door faces the town on +Z.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "cone",
+  "states": [
+    {
+      "id": "cone",
+      "name": "Cone",
+      "description": "A round tower with a battered foot, arrow loops and a choice of bare merlons or a pennant over blue slate. A through passage carries the walk."
+    },
+    {
+      "id": "battlements",
+      "name": "Battlements",
+      "description": "A round tower with a battered foot, arrow loops and a choice of bare merlons or a pennant over blue slate. A through passage carries the walk."
+    }
+  ]
+}

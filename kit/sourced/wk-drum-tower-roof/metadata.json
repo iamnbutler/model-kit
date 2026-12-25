@@ -1,0 +1,53 @@
+{
+  "id": "wk-drum-tower-roof",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Drum tower roof",
+  "category": "Architecture",
+  "tags": [
+    "tower",
+    "roof",
+    "drum",
+    "corner",
+    "castle",
+    "slate",
+    "cone",
+    "pennant",
+    "stylized"
+  ],
+  "description": "A tall conical roof on a low drum with a gilt ball and a red pennant.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A tall conical roof on a low drum with a gilt ball and a red pennant.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_tower_round_cone_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_tower_corner_round_cone_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. townwall_tower_round_cone_a, townwall_tower_corner_round_cone_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/walltowers.py.",
+  "notes": "Use the ground pivot and turn of the matching bare round wall or corner tower. Both curbs seat at 7.526 m.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "straight",
+  "states": [
+    {
+      "id": "straight",
+      "name": "Straight",
+      "description": "A tall conical roof on a low drum with a gilt ball and a red pennant."
+    },
+    {
+      "id": "corner",
+      "name": "Corner",
+      "description": "A tall conical roof on a low drum with a gilt ball and a red pennant."
+    }
+  ]
+}
