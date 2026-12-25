@@ -6,7 +6,7 @@
   "credit": "Original miniature studies, Gemini 4 Neon",
   "createdFor": "Isometric world studies",
   "creatorModel": "Gemini 4 Neon",
-  "summary": "Original procedural shapes and colours.",
+  "summary": "A glazed growing bed with iron hoops, brass fanlights, four fruiting vines and flowerpots under a single curved skin.",
   "name": "Barrel-roof glasshouse",
   "category": "Buildings",
   "description": "A compact glasshouse with a clear barrel vault, iron hoop ribs and brass ridge on a stone plinth. Exterior model.",
@@ -25,7 +25,7 @@
     "horticulture"
   ],
   "source": "Isometric world studies",
-  "provenance": "Isolated the original shape and solid finishes. One miniature drawing unit is treated as one metre. Matched glass edges to the vault, removed interior panes and reduced rib sections. Preserved plain glass tint and opacity in place of real-time transmission. Omitted soil, pots, glow and procedural bump map.",
+  "provenance": "Isolated the original shape and solid finishes. One miniature drawing unit is treated as one metre. Matched glass edges to the vault, removed interior panes and reduced rib sections. Preserved plain glass tint and opacity in place of real-time transmission. Omitted soil, pots, glow and procedural bump map. The new interior contains original flowerpots, vines and blossoms. Model Kit revision by Codex. Rebuilt all four elevations. Editable source in builders/models/conservatory.py.",
   "preview": {
     "azimuth": 40,
     "elevation": 23

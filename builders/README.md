@@ -67,6 +67,17 @@ log racks to the Thimblewick parts above. A roof profile runs from eave
 to ridge. Pass it to `pitched`, `rake` and `flashing` so the plaster,
 bargeboards and chimney skirt follow the same roof.
 
+## Rebuild a glasshouse, windmill or observatory
+
+[Conservatory](models/conservatory.py) fits the panes to the iron ribs of
+the barrel roof. [Millwright](models/millwright.py) sets out a tapered
+tower and turning linen sails. [Observatory](models/observatory.py)
+uses the same offset axis for the dome and the moving orrery.
+
+```sh
+python3 builders/models/exteriors.py -o _work/towers canvas-sail-windmill tw-copper-dome-observatory
+```
+
 ## Rebuild a shop or lodging
 
 [Stores](models/stores.py) sets the street wall at Z = 0 for the bakery,

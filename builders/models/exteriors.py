@@ -11,12 +11,15 @@ if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
 
 import coast
+import conservatory
 import cottages
 import crofts
+import millwright
+import observatory
 import rows
 import shops
 
-FAMILIES = (coast, cottages, crofts, rows, shops)
+FAMILIES = (coast, conservatory, cottages, crofts, millwright, observatory, rows, shops)
 
 
 def main():
