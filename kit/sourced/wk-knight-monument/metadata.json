@@ -1,0 +1,37 @@
+{
+  "id": "wk-knight-monument",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Knight monument",
+  "category": "Garden",
+  "tags": [
+    "knight",
+    "statue",
+    "memorial",
+    "castle",
+    "stone",
+    "armour",
+    "stylized"
+  ],
+  "description": "A stone knight rests both hands on a sword above a brass plaque and a stepped plinth.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A stone knight rests both hands on a sword above a brass plaque and a stepped plinth.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/statue_knight_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. statue_knight_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/castle_yard.py.",
+  "notes": "Centre of the plinth at grade. The plaque faces −Z.",
+  "preview": {
+    "azimuth": -152,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}
