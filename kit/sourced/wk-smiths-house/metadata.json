@@ -1,0 +1,62 @@
+{
+  "id": "wk-smiths-house",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Smith’s cottage",
+  "category": "Buildings",
+  "description": "A slate roof over warm stone, a red arched door and a gilded anvil sign. The right gable has a broad masonry wall for the forge.",
+  "tags": [
+    "house",
+    "cottage",
+    "blacksmith",
+    "forge",
+    "smithy",
+    "slate",
+    "gable",
+    "workshop",
+    "village",
+    "farrier",
+    "anvil",
+    "sign",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/smithy",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (gable_rubble_s50_a, roof_gable40_s50_strip, window_grid_lit_a, sign_trade_anvil_a, chimney_stone_ridge_a). Set the World Kit smith’s house on three 2.5 m bays with shared village joinery. A thickened stone gable clears the separate hood and flue. Editable source in builders/models/smithy.py.",
+  "preview": {
+    "azimuth": -27,
+    "elevation": 16
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at the centre of the 7.5 × 5 m house",
+    "Front": "+Z",
+    "Forge": "Place wk-smiths-forge at [4.065, 0, 0] with a +90° turn about Y."
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A slate roof over warm stone, a red arched door and a gilded anvil sign. The right gable has a broad masonry wall for the forge.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Same gable and ground contact, with simpler windows, slate and stonework."
+    }
+  ]
+}
