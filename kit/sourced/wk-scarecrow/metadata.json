@@ -1,0 +1,57 @@
+{
+  "id": "wk-scarecrow",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Scarecrow",
+  "category": "Garden",
+  "description": "A button-eyed field guard in a patched green coat with straw cuffs, a red scarf and a carrot nose.",
+  "tags": [
+    "scarecrow",
+    "farm",
+    "crops",
+    "autumn",
+    "harvest",
+    "straw",
+    "hat",
+    "coat",
+    "bird",
+    "field",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/farm",
+    "https://world-kit.iamnbutler.workers.dev/recipes/field-plot",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (scarecrow_a, scarecrow_b). Kept the timber crosspiece and straw silhouette. The two outfits share their carved face, belt and coat pattern. Editable source in builders/models/harvest.py.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 12
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Foot of the stake",
+    "Face": "Towards +Z"
+  },
+  "defaultState": "straw",
+  "states": [
+    {
+      "id": "straw",
+      "name": "Straw hat",
+      "description": "A button-eyed field guard in a patched green coat with straw cuffs, a red scarf and a carrot nose."
+    },
+    {
+      "id": "blue",
+      "name": "Blue coat",
+      "description": "The same field guard with a blue smock and a rusty red hat."
+    }
+  ]
+}

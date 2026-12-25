@@ -1,0 +1,57 @@
+{
+  "id": "wk-bee-skep",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Straw beehive",
+  "category": "Garden",
+  "description": "A coiled skep on a small oak stand. A straw hood shelters the landing board.",
+  "tags": [
+    "bees",
+    "beehive",
+    "hive",
+    "honey",
+    "apiary",
+    "colony",
+    "garden",
+    "pollinator",
+    "skep",
+    "farm",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/farm",
+    "https://world-kit.iamnbutler.workers.dev/recipes/smallholding",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (beehive_a, beehive_b). Rebuilt the coils and weather hood with a four-legged stool and a twin-hive stand. Editable source in builders/models/harvest.py.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at centre of stand",
+    "Entrance": "Faces +Z"
+  },
+  "defaultState": "hood",
+  "states": [
+    {
+      "id": "hood",
+      "name": "Hooded",
+      "description": "A coiled skep on a small oak stand. A straw hood shelters the landing board."
+    },
+    {
+      "id": "pair",
+      "name": "Pair",
+      "description": "Two uncovered hives on a shared slatted bench."
+    }
+  ]
+}

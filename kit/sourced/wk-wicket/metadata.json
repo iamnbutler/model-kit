@@ -1,0 +1,67 @@
+{
+  "id": "wk-wicket",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Woven garden wicket",
+  "category": "Garden",
+  "description": "A split-ash frame with a woven hazel panel, iron hinges and a brass latch.",
+  "tags": [
+    "gate",
+    "wicket",
+    "swing",
+    "hinges",
+    "latch",
+    "entrance",
+    "farm",
+    "pasture",
+    "fence",
+    "garden",
+    "open",
+    "wooden",
+    "closed",
+    "modular",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/fences",
+    "https://world-kit.iamnbutler.workers.dev/recipes/smallholding",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (gate_hurdle_wicket_a). Rebuilt both posts and a separate gate leaf. The two positions share a hinge line. Editable source in builders/models/harvest.py.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at midspan",
+    "Pitch": "1.25 m along X",
+    "Front": "Faces +Z",
+    "Swing": "Opens 82° towards +Z, hinged at the −X post."
+  },
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A split-ash frame with a woven hazel panel, iron hinges and a brass latch."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The gate swings out from the left post towards +Z.",
+      "preview": {
+        "azimuth": -24,
+        "elevation": 22
+      }
+    }
+  ]
+}

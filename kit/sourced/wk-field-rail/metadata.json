@@ -1,0 +1,44 @@
+{
+  "id": "wk-field-rail",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Braced field fence",
+  "category": "Garden",
+  "description": "Three oak rails on pointed posts with a rear diagonal and six iron heads.",
+  "tags": [
+    "field",
+    "fence",
+    "rail",
+    "farm",
+    "pen",
+    "pasture",
+    "post",
+    "barrier",
+    "modular",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/fences",
+    "https://world-kit.iamnbutler.workers.dev/recipes/field-plot",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (fence_rail_span_a, fence_rail_span_b, fence_rail_span_c). Combined a full bay with its posts and added the rear brace and bolt heads. Editable source in builders/models/harvest.py.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at midspan",
+    "Pitch": "2.5 m along X",
+    "Front": "Faces +Z"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "wk-wattle-hurdle",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Hazel hurdle",
+  "category": "Garden",
+  "description": "Hazel strips pass in front of and behind eleven stakes, with a handhold in the top courses.",
+  "tags": [
+    "hedge",
+    "woven",
+    "hurdle",
+    "wattle",
+    "fence",
+    "basket",
+    "hazel",
+    "sheep",
+    "pen",
+    "panel",
+    "field",
+    "farming",
+    "modular",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/fences",
+    "https://world-kit.iamnbutler.workers.dev/recipes/smallholding",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (hurdle_span_a, hurdle_span_b, hurdle_span_c). Built a continuous over-and-under weave on a full bay of split uprights. Editable source in builders/models/harvest.py.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at midspan",
+    "Pitch": "2.5 m along X",
+    "Front": "Faces +Z"
+  }
+}

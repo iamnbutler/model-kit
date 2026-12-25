@@ -1,0 +1,45 @@
+{
+  "id": "wk-threshing-floor",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Threshing circle",
+  "category": "Garden",
+  "description": "A straw-strewn circle of fitted flagstones ringed with a raised kerb.",
+  "tags": [
+    "ground",
+    "farm",
+    "floor",
+    "stone",
+    "paving",
+    "threshing",
+    "grain",
+    "straw",
+    "harvest",
+    "yard",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/farm",
+    "https://world-kit.iamnbutler.workers.dev/recipes/smallholding",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (ground_threshing_floor_a). Set four concentric stone courses in mortar, with a lower central slab and loose straw. Editable source in builders/models/harvest.py.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 47
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Centre at ground level",
+    "Footprint": "5 × 5 m",
+    "Paving": "Y = 0.111 m, with a raised rim."
+  }
+}

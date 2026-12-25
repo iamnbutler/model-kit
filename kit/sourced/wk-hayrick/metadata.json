@@ -1,0 +1,57 @@
+{
+  "id": "wk-hayrick",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Hayrick",
+  "category": "Garden",
+  "description": "A round stack of hay with two pegs at the crown. Loose strands hang down from the courses.",
+  "tags": [
+    "hay",
+    "rick",
+    "farm",
+    "barn",
+    "dry",
+    "harvest",
+    "straw",
+    "stack",
+    "haystack",
+    "fodder",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/farm",
+    "https://world-kit.iamnbutler.workers.dev/recipes/field-plot",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (haystack_a, haystack_b). Laid the hay in overlapping courses with frayed skirts and a pair of binding pegs. Editable source in builders/models/harvest.py.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at centre",
+    "Long stack": "Length along X"
+  },
+  "defaultState": "round",
+  "states": [
+    {
+      "id": "round",
+      "name": "Round",
+      "description": "A round stack of hay with two pegs at the crown. Loose strands hang down from the courses."
+    },
+    {
+      "id": "long",
+      "name": "Long",
+      "description": "A lower oblong stack for the side of a barn."
+    }
+  ]
+}
