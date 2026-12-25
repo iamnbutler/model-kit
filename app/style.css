@@ -1209,7 +1209,16 @@ nav .label,
   inset: auto 0 24px;
   padding: 0;
 }
-.has-preview .stage-message p {
+/* Slow swaps can show progress without covering the model or its controls. */
+#viewport:not(:empty) + .stage-message {
+  inset: auto 14px 80px auto;
+  padding: 6px;
+  border-radius: 50%;
+  background: var(--panel);
+  pointer-events: none;
+}
+.has-preview .stage-message p,
+#viewport:not(:empty) + .stage-message p {
   display: none;
 }
 .stage-tools {
@@ -1219,7 +1228,7 @@ nav .label,
   position: absolute;
 }
 /* A file choice stays available while the renderer loads, even in still mode. */
-#stage-message:not([hidden]) ~ .stage-tools :is(#materials, #expand, #scale, .dock) {
+#viewport:empty ~ .stage-tools :is(#materials, #expand, #scale, .dock) {
   visibility: hidden;
 }
 #materials {

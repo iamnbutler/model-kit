@@ -221,7 +221,7 @@ function prepare(root, preview, bytes) {
   const direction = new T.Vector3().setFromSphericalCoords(1, rad(90 - clamp(el, -89.99, 89.99)), rad(az))
   const stats = { size, bytes, triangles: Math.round(triangles), meshes: meshes.length, materials: materials.size }
   // At unit span the grid fades by radius 1.45, up to half a unit below the centre.
-  const asset = { group, meshes, span, direction, stats, ground: (-0.5 * size.y) / span, radius: 1.6 }
+  const asset = { group, meshes, bounds, span, direction, stats, ground: (-0.5 * size.y) / span, radius: 1.6 }
   // Projection meshes may have wings hundreds of metres beyond the intended
   // camera. Their authored eye and target are given in the original metres.
   const xyz = (a) => Array.isArray(a) && a.length === 3 && a.every(Number.isFinite)
@@ -236,7 +236,9 @@ function prepare(root, preview, bytes) {
   return asset
 }
 
-async function read(model, signal) {
+export async function readModel(model, signal) {
+  await loadThree(signal)
+  studio() // Set up the shared environment before preparing materials.
   const gltf = await load(model, signal, release)
   const byteLength = model.sizeBytes
   const dispose = () => gltf.scenes.forEach(release)
@@ -258,6 +260,35 @@ async function read(model, signal) {
     dispose()
     throw error
   }
+}
+
+// States share a pivot, but some represent different parts (e.g. a gate and
+// its crest). Keep one camera when at least half of each extent overlaps.
+function aligned(a, b) {
+  const overlap = a.clone().intersect(b).getSize(new T.Vector3())
+  const size = a.getSize(new T.Vector3()).max(b.getSize(new T.Vector3()))
+  return overlap.x >= size.x / 2 && overlap.y >= size.y / 2 && overlap.z >= size.z / 2
+}
+
+// Allow for extra reach in other states, such as ivy around a building.
+// Use catalog bounds so only the selected file needs to be downloaded.
+function stateExtents(model, asset) {
+  if (!model.boundsMeters || !model.variants || model.variants.length < 2 || asset.projection) return []
+  const bounds = ({ min, max }) => new T.Box3(new T.Vector3(...min), new T.Vector3(...max))
+  const current = bounds(model.boundsMeters)
+  const points = []
+  for (const { id, boundsMeters: box } of model.states) {
+    if (id === model.state || !box) continue
+    const other = bounds(box)
+    if (current.containsBox(other) || !aligned(current, other)) continue
+    for (const x of [box.min[0], box.max[0]])
+      for (const y of [box.min[1], box.max[1]])
+        for (const z of [box.min[2], box.max[2]]) {
+          const corner = new T.Vector3(x, y, z).multiplyScalar(1 / asset.span).add(asset.group.position)
+          points.push(corner)
+        }
+  }
+  return points
 }
 
 // For each camera axis, find a pair of enclosing frustum planes. The depth
@@ -284,17 +315,21 @@ function frame(asset, camera, direction, fillX, fillY, authored = true) {
     right = -Infinity,
     top = -Infinity,
     bottom = Infinity
-  function include(point) {
+  function include(point, marginX = 0, marginY = 0) {
     const px = point.dot(x),
       py = point.dot(y),
       depth = point.dot(z)
-    left = Math.min(left, px - depth * tx)
-    right = Math.max(right, px + depth * tx)
-    bottom = Math.min(bottom, py - depth * ty)
-    top = Math.max(top, py + depth * ty)
+    left = Math.min(left, px - depth * tx + marginX)
+    right = Math.max(right, px + depth * tx - marginX)
+    bottom = Math.min(bottom, py - depth * ty + marginY)
+    top = Math.max(top, py + depth * ty - marginY)
   }
   vertices(asset.group, include)
-  asset.moving?.forEach(include)
+  for (const point of asset.moving || []) include(point)
+  // Boxes include empty corners. Let them use the margin around the mesh.
+  const marginX = (right - left) * (1 - fillX) / 2
+  const marginY = (top - bottom) * (1 - fillY) / 2
+  for (const corner of asset.extents || []) include(corner, marginX, marginY)
   const distance = Math.max(0.65, (right - left) / (2 * tx), (top - bottom) / (2 * ty))
   const target = x.multiplyScalar((left + right) / 2).addScaledVector(y, (top + bottom) / 2)
   camera.position.copy(target).addScaledVector(z, distance)
@@ -408,6 +443,10 @@ function makeGrid(asset) {
     })
   )
   plane.rotation.x = -Math.PI / 2
+  // Anchor grid lines to the source pivot even when a state's centre moves.
+  const spacing = step / asset.span
+  plane.position.x = asset.group.position.x % spacing
+  plane.position.z = asset.group.position.z % spacing
   plane.position.y = asset.ground - 0.0015
   plane.visible = false
   plane.renderOrder = -1
@@ -531,18 +570,13 @@ function animationPlayer(asset, animations, request) {
   }
 }
 
-export async function inspect(model, viewport, ruler, signal, previous) {
-  await loadThree(signal)
+export function inspect(model, file, viewport, ruler, signal, previous) {
   const gl = studio()
-  const file = await read(model, signal)
-  if (signal.aborted) {
-    file.dispose()
-    signal.throwIfAborted()
-  }
   let asset = file,
     index = file.index,
     materialMode = 'material',
     authored = true
+  asset.extents = stateExtents(model, asset)
   const scene = lights()
   const shadow = scene.children.find((light) => light.castShadow).shadow
   scene.add(asset.group)
@@ -559,7 +593,7 @@ export async function inspect(model, viewport, ruler, signal, previous) {
     'aria-label',
     model.name + '. Drag to orbit, scroll to zoom, Shift-drag to pan. Use Alt and arrows to orbit.'
   )
-  viewport.replaceChildren(canvas)
+  if (canvas.parentNode !== viewport) viewport.replaceChildren(canvas)
   const controls = new T.OrbitControls(camera, canvas)
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)')
   const updateMotion = () => {
@@ -667,14 +701,21 @@ export async function inspect(model, viewport, ruler, signal, previous) {
   function resize() {
     const w = viewport.clientWidth,
       h = viewport.clientHeight
-    if (!w || !h || (w === width && h === height)) return
+    if (signal.aborted || !w || !h || (w === width && h === height)) return
     const first = !width
     width = w
     height = h
     const ratio = Math.min(2, window.devicePixelRatio, 2400 / Math.max(w, h))
-    gl.setSize(Math.round(w * ratio), Math.round(h * ratio), false)
+    const pixelsX = Math.round(w * ratio),
+      pixelsY = Math.round(h * ratio)
+    if (canvas.width !== pixelsX || canvas.height !== pixelsY) gl.setSize(pixelsX, pixelsY, false)
     camera.aspect = w / h
     fit(first || Boolean(authored && asset.projection))
+    if (first && previous) restore()
+    // setSize clears the shared canvas. Draw before the browser can paint,
+    // including when a playback bar changes the available height.
+    cancelAnimationFrame(raf)
+    render(performance.now())
   }
   function zoom(factor, event) {
     const before = controls.getDistance()
@@ -743,16 +784,12 @@ export async function inspect(model, viewport, ruler, signal, previous) {
     if (controls.getDistance() < fitDistance * 0.9) fit(Boolean(asset.projection))
     else zoom(2, event)
   }
-  function sharesFrame() {
-    // Fitting the entire bounds of a sky would put the eye outside it.
-    return Boolean(asset.projection || model.levels?.length > 1)
-  }
-  resize()
-  if (previous && width) {
-    if (previous.frame && sharesFrame()) {
+  function restore() {
+    const sameLevels = model.levels?.length > 1 && previous.levels === model.levels
+    if (asset.projection || sameLevels || aligned(previous.bounds, asset.bounds)) {
       // Each GLB is normalized to its own bounds. Carry the camera across
       // in the shared source coordinates so less trim won't shift a pan.
-      const { target, span, fov } = previous.frame
+      const { target, span, fov } = previous
       const ratio = span / asset.span
       controls.target.copy(target).multiplyScalar(1 / asset.span).add(asset.group.position)
       camera.position.copy(controls.target).addScaledVector(previous.direction, ratio)
@@ -761,12 +798,6 @@ export async function inspect(model, viewport, ruler, signal, previous) {
       fitDistance = previous.zoom * controls.getDistance()
       controls.maxTargetRadius = Math.max(controls.maxTargetRadius, controls.target.length())
       controls.update()
-      const clip = previous.clip
-      if (player && clip && player.names[clip.index] === clip.name) {
-        player.stop(clip.index)
-        if (!clip.atRest) player.seek(clip.time * (player.duration / clip.duration))
-        if (clip.playing) player.play()
-      }
     } else {
       camera.position.copy(controls.target).add(previous.direction)
       fit(false)
@@ -775,6 +806,12 @@ export async function inspect(model, viewport, ruler, signal, previous) {
     mode(previous.mode)
     plane.visible = previous.grid
     controls.autoRotate = previous.spin
+  }
+  const clip = previous?.clip
+  if (player && clip && previous.levels === model.levels && player.names[clip.index] === clip.name) {
+    player.stop(clip.index)
+    if (!clip.atRest) player.seek(clip.time * (player.duration / clip.duration))
+    if (clip.playing) player.play()
   }
   const observer = new ResizeObserver(resize)
   observer.observe(viewport)
@@ -790,7 +827,6 @@ export async function inspect(model, viewport, ruler, signal, previous) {
       controls.dispose()
       player?.dispose()
       mode('material')
-      canvas.remove()
       clay.dispose()
       wire.dispose()
       release(plane)
@@ -802,7 +838,8 @@ export async function inspect(model, viewport, ruler, signal, previous) {
   )
 
   return {
-    request,
+    id: model.id,
+    resize,
     fit,
     zoom,
     orbit,
@@ -816,11 +853,11 @@ export async function inspect(model, viewport, ruler, signal, previous) {
         mode: materialMode,
         grid: plane.visible,
         spin: controls.autoRotate,
-        frame: sharesFrame() && {
-          target: controls.target.clone().sub(asset.group.position).multiplyScalar(asset.span),
-          span: asset.span,
-          fov: camera.fov,
-        },
+        levels: model.levels,
+        bounds: asset.bounds,
+        target: controls.target.clone().sub(asset.group.position).multiplyScalar(asset.span),
+        span: asset.span,
+        fov: camera.fov,
         clip: paired && player && {
           index: player.index,
           name: player.names[player.index],

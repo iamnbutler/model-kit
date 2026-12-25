@@ -1,4 +1,4 @@
-import { PreviewQueue, inspect, measure, stateVariants } from './viewer.js'
+import { PreviewQueue, inspect, measure, readModel, stateVariants } from './viewer.js'
 import { jsonFile } from './files.js'
 import { indexCatalog } from './search.js'
 import { modal } from './modal.js'
@@ -120,6 +120,7 @@ let records = [],
   selected,
   view,
   loading,
+  mounted,
   returning,
   scrollBefore = 0
 // Accept state query links as well as #id/state.
@@ -986,6 +987,16 @@ $('#refresh').onclick = refresh
 const inspector = $('#inspect')
 const message = $('#stage-message')
 const placeholder = $('#transition')
+const viewport = $('#viewport')
+
+function clearView() {
+  mounted?.abort()
+  mounted = view = undefined
+  viewport.replaceChildren()
+  $('.scene-switch').hidden = true
+  configurePlayback(null)
+}
+
 function route() {
   const key = location.hash.slice(1)
   const id = key.split('/')[0]
@@ -1016,8 +1027,8 @@ function route() {
   } else if (selected) {
     const current = selected.id
     loading?.abort()
-    view = selected = undefined
-    configurePlayback(null)
+    clearView()
+    selected = undefined
     expand(false)
     inspector.hidden = true
     $('#library').hidden = false
@@ -1294,29 +1305,24 @@ function details(model, switching) {
   $('#metadata').hidden = recipe
   $('#metadata').href = model.metadataUrl
   $('#metadata').download = filename + '.json'
-  $('#format').textContent = (recipe ? 'GLB parts · ' : 'GLB 2.0 · ') + bytes(model.sizeBytes)
+  if (!view) catalogStats(model)
+  if (!switching) $('#details').scrollTop = 0
+  if (!switching && !inspector.classList.contains('expanded')) $('#name').focus({ preventScroll: true })
+}
+
+function catalogStats(model) {
+  $('#format').textContent = (model.parts ? 'GLB parts · ' : 'GLB 2.0 · ') + bytes(model.sizeBytes)
   for (const [i, field] of ['width', 'height', 'depth'].entries()) {
     $('#' + field).textContent = model.dimensionsMeters ? measure(model.dimensionsMeters[i]) : '—'
   }
   $('#triangles').textContent = model.triangles.toLocaleString()
   $('#meshes').textContent = $('#surfaces').textContent = '—'
-  if (!switching) $('#details').scrollTop = 0
-  if (!switching && !inspector.classList.contains('expanded')) $('#name').focus({ preventScroll: true })
 }
 
 function resetTools(pose) {
-  $('.scene-switch').hidden = true
-  // Keep the same viewport height when swapping animated detail levels.
-  if (pose?.clip && selected.animated) $('#transport').inert = true
-  else configurePlayback(null)
   pressed($('#ground'), pose?.grid ?? false)
   pressed($('#spin'), pose?.spin ?? false)
   for (const el of $$('[data-mode]')) pressed(el, el.dataset.mode === (pose?.mode || 'material'))
-  message.classList.remove('failed', 'waiting')
-  message.hidden = false
-  message.querySelector('span').hidden = false
-  message.querySelector('p').textContent = 'Loading model…'
-  message.querySelector('button').hidden = true
 }
 
 const clip = $('#clip'),
@@ -1339,7 +1345,6 @@ function updatePlayback(player) {
 }
 function configurePlayback(player) {
   $('#transport').hidden = !player
-  $('#transport').inert = false
   $('#dimension-title').textContent = player ? 'Rest dimensions' : 'Dimensions'
   $('#space-action').textContent = player ? 'Play or pause animation' : 'Turntable'
   $('#spin').title = player ? 'Turntable' : 'Turntable (Space)'
@@ -1398,34 +1403,34 @@ scene.onchange = () => {
   scene.title = view.scenes[view.index]
 }
 
-let previousPose
 async function show(model, switching = false) {
-  previousPose = switching ? view?.pose() || previousPose : undefined
-  const pose = previousPose
+  // Cancel only the pending file. The mounted view stays interactive until
+  // its replacement is ready, even if several selections are skipped.
   loading?.abort()
-  view = undefined
-  loading = new AbortController()
-  const { signal } = loading
+  const attempt = new AbortController()
+  loading = attempt
+  const { signal } = attempt
   details(model, switching)
-  resetTools(pose)
-  $('#viewport').setAttribute('aria-busy', 'true')
+  viewport.setAttribute('aria-busy', 'true')
+  message.classList.remove('failed', 'waiting')
+  message.hidden = false
+  message.querySelector('span').hidden = false
+  message.querySelector('p').textContent = 'Loading model…'
+  message.querySelector('button').hidden = true
   let still = model.thumbnail
-  placeholder.onerror = () => {
-    if (signal.aborted) return
-    still = null
-    placeholder.hidden = true
-    $('#stage').classList.remove('has-preview')
-    if (message.classList.contains('failed')) message.querySelector('p').textContent = 'Preview unavailable.'
+  function showStill() {
+    placeholder.onerror = () => {
+      still = null
+      placeholder.hidden = true
+      $('#stage').classList.remove('has-preview')
+      if (message.classList.contains('failed')) message.querySelector('p').textContent = 'Preview unavailable.'
+    }
+    placeholder.hidden = !still
+    $('#stage').classList.toggle('has-preview', !!still)
+    if (still) placeholder.src = still
+    else placeholder.removeAttribute('src')
   }
-  placeholder.hidden = !still
-  $('#stage').classList.toggle('has-preview', !!still)
-  // A background tab may not get an animation frame. Keep the full-size
-  // baked preview visible until the canvas has drawn its first frame.
-  if (still) placeholder.src = still
-  else placeholder.removeAttribute('src')
-  // Let fast models go straight from still to canvas without flashing a
-  // spinner. Never leave a stalled GLB holding the tool strip indefinitely.
-  const attempt = loading
+  if (!view) showStill()
   const hint = setTimeout(() => message.classList.add('waiting'), 400)
   const timeout = setTimeout(() => {
     attempt.abort()
@@ -1437,10 +1442,10 @@ async function show(model, switching = false) {
   }
   signal.addEventListener('abort', clear, { once: true })
   function failed(reason) {
-    configurePlayback(null)
-    $('#viewport').setAttribute('aria-busy', 'false')
-    $('#stage').classList.toggle('has-preview', !!still)
-    placeholder.hidden = !still
+    clearView()
+    catalogStats(model)
+    showStill()
+    viewport.setAttribute('aria-busy', 'false')
     message.hidden = false
     message.classList.add('failed')
     message.querySelector('span').hidden = true
@@ -1448,30 +1453,40 @@ async function show(model, switching = false) {
       ? 'Showing a still. Interactive 3D unavailable.'
       : 'Preview unavailable. ' + reason
     message.querySelector('button').hidden = false
-    message.querySelector('button').onclick = () => show(model)
+    message.querySelector('button').onclick = () => show(model, true)
   }
   try {
-    $('#viewport').style.opacity = '0'
-    const current = await inspect(model, $('#viewport'), $('#scale'), signal, pose)
-    if (signal.aborted) return
-    view = current
+    const file = await readModel(model, signal)
+    if (signal.aborted) {
+      file.dispose()
+      return
+    }
+    // Take the camera at handoff, including any moves made during the fetch.
+    const pose = view?.id === model.id ? view.pose() : undefined
+    mounted?.abort()
+    mounted = attempt
+    resetTools(pose)
+    view = inspect(model, file, viewport, $('#scale'), signal, pose)
     updateStats()
     scene.replaceChildren(...view.scenes.map((name, i) => new Option(name, i)))
     scene.selectedIndex = view.index
     scene.title = view.scenes[view.index]
     $('.scene-switch').hidden = view.scenes.length < 2
-    if (still) message.hidden = true
-    await new Promise(requestAnimationFrame)
-    if (signal.aborted) return
-    $('#viewport').style.opacity = '1'
+    view.resize()
     placeholder.hidden = true
+    placeholder.onerror = null
+    placeholder.removeAttribute('src')
+    $('#stage').classList.remove('has-preview')
     message.hidden = true
   } catch (error) {
     if (signal.aborted) return
     failed(error.message)
   } finally {
     clear()
-    if (!signal.aborted) $('#viewport').setAttribute('aria-busy', 'false')
+    if (loading === attempt) {
+      loading = undefined
+      viewport.setAttribute('aria-busy', 'false')
+    }
   }
 }
 
