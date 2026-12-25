@@ -1,0 +1,47 @@
+{
+  "id": "wk-gannet",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Gannet",
+  "category": "Transport",
+  "tags": [
+    "ship",
+    "boat",
+    "beached",
+    "wreck",
+    "mast",
+    "gannet",
+    "salvage",
+    "dry",
+    "harbour",
+    "blue",
+    "stylized"
+  ],
+  "description": "A stranded blue fishing ship with a snapped mast, a red sail on deck and exposed frames at the bow.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A stranded blue fishing ship with a snapped mast, a red sail on deck and exposed frames at the bow.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. hull_beached_a. Kept the heel and torn bow, lined the bilge, split the deck into planks and edged the sheer in ash. New finishes and contact shading. Editable in builders/models/maritime.py.",
+  "notes": "Origin · Mud line at Y 0. Bow · +X. Heel · 30° toward +Z, damaged side −Z. Bilge · Set into the mud.",
+  "preview": {
+    "azimuth": -148,
+    "elevation": 31
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Mud line at Y 0",
+    "Bow": "+X",
+    "Heel": "30° toward +Z, damaged side −Z",
+    "Bilge": "Set into the mud"
+  }
+}

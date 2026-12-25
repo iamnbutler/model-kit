@@ -1,0 +1,43 @@
+{
+  "id": "wk-boat-wreck",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Rowboat ribs in the mud",
+  "category": "Waterfront",
+  "tags": [
+    "boat",
+    "rowboat",
+    "wreck",
+    "ribs",
+    "mud",
+    "beach",
+    "shore",
+    "salvage",
+    "stylized"
+  ],
+  "description": "Ten pairs of broken frames and a few faded green planks rise from a patch of wet silt.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Ten pairs of broken frames and a few faded green planks rise from a patch of wet silt.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. boat_wreck_a. Kept the irregular frames. Recessed the silt and added keelson bolts and a ring on the stem. New finishes and contact shading. Editable in builders/models/maritime.py.",
+  "notes": "Origin · Mud line at Y 0. Bow · +X.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Mud line at Y 0",
+    "Bow": "+X"
+  }
+}

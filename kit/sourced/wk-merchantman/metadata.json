@@ -1,0 +1,47 @@
+{
+  "id": "wk-merchantman",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Red-wale merchantman",
+  "category": "Transport",
+  "tags": [
+    "ship",
+    "merchant",
+    "cargo",
+    "boat",
+    "harbour",
+    "mast",
+    "merchantman",
+    "red",
+    "sailing",
+    "rigging",
+    "stylized"
+  ],
+  "description": "A moored two-master with red wales, a torn topsail, glazed stern cabin and an anchor at the cathead.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A moored two-master with red wales, a torn topsail, glazed stern cabin and an anchor at the cathead.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. ship_cargo_a. Reworked the hull lining, laid the decks and added stern lights, painted strakes, brass studs and pennants. New finishes and contact shading. Editable in builders/models/maritime.py.",
+  "notes": "Origin · Harbour datum, amidships. Waterline · Y −0.30 m. Bow · +X. Gangways · X −2.60 m, Y 2.40 m, Z ±3.36 m.",
+  "preview": {
+    "azimuth": -30,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Harbour datum, amidships",
+    "Waterline": "Y −0.30 m",
+    "Bow": "+X",
+    "Gangways": "X −2.60 m, Y 2.40 m, Z ±3.36 m"
+  }
+}

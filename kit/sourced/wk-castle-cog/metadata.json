@@ -1,0 +1,48 @@
+{
+  "id": "wk-castle-cog",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Single-masted cog",
+  "category": "Transport",
+  "tags": [
+    "ship",
+    "sailing",
+    "cog",
+    "boat",
+    "merchant",
+    "medieval",
+    "castle",
+    "rigging",
+    "harbour",
+    "teal",
+    "stylized"
+  ],
+  "description": "A broad clinker ship with high railed castles, a cocked yard and torn canvas over the waist.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A broad clinker ship with high railed castles, a cocked yard and torn canvas over the waist.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. ship_cog_a. Kept the lapped planking and rig. Closed the bottom, laid deck boards and added painted wales, aft badges and a pennant. New finishes and contact shading. Editable in builders/models/maritime.py.",
+  "notes": "Origin · Harbour datum, amidships. Waterline · Y −0.30 m. Bow · +X. Waist · Y 1.75 m. Castles · Aft 3.85 m, forward 3.70 m.",
+  "preview": {
+    "azimuth": -35,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Harbour datum, amidships",
+    "Waterline": "Y −0.30 m",
+    "Bow": "+X",
+    "Waist": "Y 1.75 m",
+    "Castles": "Aft 3.85 m, forward 3.70 m"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "wk-gannet-figurehead",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Gannet figurehead",
+  "category": "Waterfront",
+  "tags": [
+    "ship",
+    "boat",
+    "salvage",
+    "gannet",
+    "bird",
+    "figurehead",
+    "carved",
+    "statue",
+    "maritime",
+    "blue",
+    "stylized"
+  ],
+  "description": "A carved woman in blue and gilt with a seabird perched on her arm, salvaged from the bow of Gannet.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A carved woman in blue and gilt with a seabird perched on her arm, salvaged from the bow of Gannet.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. figurehead_a. Restored the carved surface, picked out the eyes and sash, and mounted the leaning stem on a painted plinth. New finishes and contact shading. Editable in builders/models/maritime.py.",
+  "notes": "Origin · Base of the plinth. Front · Faces −Z. Back · Set 0.42 m out from a wall on +Z.",
+  "preview": {
+    "azimuth": 156,
+    "elevation": 12
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Base of the plinth",
+    "Front": "Faces −Z",
+    "Back": "Set 0.42 m out from a wall on +Z"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "wk-kestrel",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Kestrel",
+  "category": "Transport",
+  "tags": [
+    "ship",
+    "merchant",
+    "kestrel",
+    "boat",
+    "sailing",
+    "rigging",
+    "livestock",
+    "cargo",
+    "mast",
+    "deck",
+    "harbour",
+    "blue",
+    "stylized"
+  ],
+  "description": "A blue-striped merchant ship with furled sails, netted freight and two oxen in the forward pen.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A blue-striped merchant ship with furled sails, netted freight and two oxen in the forward pen.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. ship_deck_a, ship_deck_hull_a, ship_deck_rig_a, ship_deck_cargo_a. Combined the original hull, rig and freight on their common origin. Laid deck planks and fitted the keel lining, glazed stern windows, brass deadlights and pennants. New finishes and contact shading. Editable in builders/models/maritime.py.",
+  "notes": "Origin · Harbour datum, amidships. Waterline · Y −0.30 m. Bow · +X. Entry port · X 0.40 m, Y 2.30 m, Z −3.36 m. Helm · X −9.45 m, Y 3.80 m. Main deck · Y 2.30 m. Quarterdeck · Y 3.80 m.",
+  "preview": {
+    "azimuth": -32,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Harbour datum, amidships",
+    "Waterline": "Y −0.30 m",
+    "Bow": "+X",
+    "Entry port": "X 0.40 m, Y 2.30 m, Z −3.36 m",
+    "Helm": "X −9.45 m, Y 3.80 m",
+    "Main deck": "Y 2.30 m",
+    "Quarterdeck": "Y 3.80 m"
+  },
+  "defaultState": "complete",
+  "states": [
+    {
+      "id": "complete",
+      "name": "Complete",
+      "description": "A blue-striped merchant ship with furled sails, netted freight and two oxen in the forward pen."
+    },
+    {
+      "id": "unladen",
+      "name": "Unladen",
+      "description": "Under bare poles with furled sails and an empty deck."
+    },
+    {
+      "id": "loaded",
+      "name": "Loaded",
+      "description": "Freight aboard with the rig removed for a clear view of the deck."
+    },
+    {
+      "id": "hull",
+      "name": "Hull",
+      "description": "The hull with the wheel, stair, hatch and fixed rails."
+    }
+  ]
+}

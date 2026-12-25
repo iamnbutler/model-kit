@@ -1,0 +1,48 @@
+{
+  "id": "wk-stripped-hulk",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Ship at the breakers",
+  "category": "Transport",
+  "tags": [
+    "ship",
+    "boat",
+    "wreck",
+    "damage",
+    "salvage",
+    "ribs",
+    "timber",
+    "shore",
+    "hulk",
+    "harbour",
+    "stylized"
+  ],
+  "description": "A partly dismantled merchant hull with sawn mast stumps, exposed ribs and a pile of rescued boards.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A partly dismantled merchant hull with sawn mast stumps, exposed ribs and a pile of rescued boards.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. ship_hull_stripped_a. Retained the salvage pile, missing planks and list. Closed the keel and returned remnants of red paint to both ends. New finishes and contact shading. Editable in builders/models/maritime.py.",
+  "notes": "Origin · Harbour datum, amidships. Waterline · Y −0.30 m. Bow · +X. Shore · Stripped side and salvaged boards face −Z. Heel · 5° toward +Z.",
+  "preview": {
+    "azimuth": -148,
+    "elevation": 26
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Harbour datum, amidships",
+    "Waterline": "Y −0.30 m",
+    "Bow": "+X",
+    "Shore": "Stripped side and salvaged boards face −Z",
+    "Heel": "5° toward +Z"
+  }
+}
