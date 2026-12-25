@@ -1,0 +1,79 @@
+{
+  "id": "wk-granite-quay",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "High granite quay",
+  "category": "Waterfront",
+  "tags": [
+    "granite",
+    "quay",
+    "stone",
+    "seawall",
+    "steps",
+    "culvert",
+    "retaining",
+    "wall",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "Five courses of granite with a heavy coping, tide-dark courses and patches of wrack.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Five courses of granite with a heavy coping, tide-dark courses and patches of wrack.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. edge_quay_h18_mid_a, edge_quay_h18_mid_b, edge_quay_h18_mid_culvert_a, step_quay_h18_a, edge_quay_h18_l, edge_quay_h18_r. The plain span also represents the identical geometry of edge_quay_h18_a. Reworked granite, water stains and weed. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Face line, spans of 2.50 m along X, water on +Z, paving Y 1.50 m. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Face line, spans of 2.50 m along X, water on +Z, paving Y 1.50 m",
+    "Waterline": "Y −0.30 m"
+  },
+  "defaultState": "plain",
+  "states": [
+    {
+      "id": "plain",
+      "name": "Plain",
+      "description": "An uninterrupted section of bonded granite."
+    },
+    {
+      "id": "mooring",
+      "name": "Mooring",
+      "description": "A granite bollard and iron ring on the water side."
+    },
+    {
+      "id": "culvert",
+      "name": "Culvert",
+      "description": "A barred arched culvert at the tide line."
+    },
+    {
+      "id": "steps",
+      "name": "Steps",
+      "description": "A recessed flight of steps down the wall."
+    },
+    {
+      "id": "left",
+      "name": "Left",
+      "description": "A grassy bank closes the −X end."
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "description": "A grassy bank closes the +X end."
+    }
+  ]
+}

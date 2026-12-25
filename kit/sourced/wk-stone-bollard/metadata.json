@@ -1,0 +1,60 @@
+{
+  "id": "wk-stone-bollard",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Quayside boundary post",
+  "category": "Waterfront",
+  "tags": [
+    "stone",
+    "bollard",
+    "chain",
+    "eye",
+    "barrier",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "Octagonal dressed stone with a domed cap and iron eyes for a chain.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Octagonal dressed stone with a domed cap and iron eyes for a chain.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. bollard_square_a, bollard_square_b, bollard_square_c. Shaded the stone and fitted chain eyes to the dressed and weathered posts. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Ground at the centre, repeat every 2.50 m along X.",
+  "preview": {
+    "azimuth": 37,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Ground at the centre, repeat every 2.50 m along X"
+  },
+  "defaultState": "dressed",
+  "states": [
+    {
+      "id": "dressed",
+      "name": "Dressed",
+      "description": "A dressed stone post with a rounded top."
+    },
+    {
+      "id": "weathered",
+      "name": "Weathered",
+      "description": "An older post with a worn pyramidal cap."
+    },
+    {
+      "id": "cannon",
+      "name": "Cannon",
+      "description": "An old cannon set muzzle up as a bollard."
+    }
+  ]
+}

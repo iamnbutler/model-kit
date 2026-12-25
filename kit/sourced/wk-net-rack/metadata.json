@@ -1,0 +1,42 @@
+{
+  "id": "wk-net-rack",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Net drying rack",
+  "category": "Waterfront",
+  "tags": [
+    "net",
+    "rack",
+    "fishing",
+    "drying",
+    "floats",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "Two lengths of open mesh with cork floats hang from a painted timber frame.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Two lengths of open mesh with cork floats hang from a painted timber frame.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/trades",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. net_rack_a. Rebuilt from the source measurements with new geometry and finishes. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Ground midway between posts, crossbar along X.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Ground midway between posts, crossbar along X"
+  }
+}

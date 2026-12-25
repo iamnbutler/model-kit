@@ -1,0 +1,43 @@
+{
+  "id": "wk-river-outfall",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "River outfall",
+  "category": "Waterfront",
+  "tags": [
+    "river",
+    "outfall",
+    "water",
+    "waterfall",
+    "quay",
+    "mouth",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A stone sill between two returns of quay wall where a river spills into the harbour.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A stone sill between two returns of quay wall where a river spills into the harbour.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. river_mouth_quay_a. Extended the river above and below the sill and seated the foam at the foot of the fall. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Quay face line, river from −Z, harbour toward +Z, river level Y −0.16 m.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 31
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Quay face line, river from −Z, harbour toward +Z, river level Y −0.16 m"
+  }
+}

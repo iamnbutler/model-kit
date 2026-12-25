@@ -1,0 +1,42 @@
+{
+  "id": "wk-harbour-capstan",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Harbour capstan",
+  "category": "Waterfront",
+  "tags": [
+    "harbour",
+    "capstan",
+    "winch",
+    "winding",
+    "rope",
+    "slipway",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "An iron-bound drum with three bars shipped, a loose fourth bar and a length of rope.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. An iron-bound drum with three bars shipped, a loose fourth bar and a length of rope.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. capstan_a. Painted the drum, capped the shaft and seated the drum and bars at ground level. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Spindle axis at ground level.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Spindle axis at ground level"
+  }
+}

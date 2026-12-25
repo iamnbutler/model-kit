@@ -1,0 +1,57 @@
+{
+  "id": "wk-stilt-deck",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Stilt deck",
+  "category": "Waterfront",
+  "tags": [
+    "stilt",
+    "deck",
+    "platform",
+    "boardwalk",
+    "jetty",
+    "ladder",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A square platform with cross-braced piles and a bolted timber deck.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A square platform with cross-braced piles and a bolted timber deck.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. dock_stilt_deck_a, dock_stilt_deck_edge_a. Added bands to the cross-braced piles and fittings at the ladder. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Tile at 2.50 m centres with the deck at Y 0. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Tile at 2.50 m centres with the deck at Y 0",
+    "Waterline": "Y −0.30 m"
+  },
+  "defaultState": "plain",
+  "states": [
+    {
+      "id": "plain",
+      "name": "Plain",
+      "description": "A flush landing on four short piles."
+    },
+    {
+      "id": "ladder",
+      "name": "Ladder",
+      "description": "Two mooring posts and a ladder at the +Z edge."
+    }
+  ]
+}

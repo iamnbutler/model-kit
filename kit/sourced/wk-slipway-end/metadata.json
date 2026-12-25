@@ -1,0 +1,56 @@
+{
+  "id": "wk-slipway-end",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Slipway end",
+  "category": "Waterfront",
+  "tags": [
+    "slipway",
+    "end",
+    "slip",
+    "launching",
+    "ramp",
+    "boatyard",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "One outer rail with a protective wale and three short piles.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. One outer rail with a protective wale and three short piles.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. slipway_l, slipway_r. Fitted the mud to the slope of the foreshore and shaded the oak sleepers and greased ways. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Quay face, 1.25 m bay along X, ways run along +Z.",
+  "preview": {
+    "azimuth": 54,
+    "elevation": 30
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Quay face, 1.25 m bay along X, ways run along +Z"
+  },
+  "defaultState": "left",
+  "states": [
+    {
+      "id": "left",
+      "name": "Left",
+      "description": "Left half of the outer slip, joining at +X."
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "description": "Right half, joining at −X."
+    }
+  ]
+}

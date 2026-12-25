@@ -1,0 +1,44 @@
+{
+  "id": "wk-unfinished-anchor",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Anchor on shores",
+  "category": "Waterfront",
+  "tags": [
+    "unfinished",
+    "anchor",
+    "smith",
+    "forge",
+    "stock",
+    "iron",
+    "fluke",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "An unfinished anchor braced upright with its loose palm beside the baulk.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. An unfinished anchor braced upright with its loose palm beside the baulk.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. anchor_b. Seated the loose fluke and timber supports on the ground and shaded the ironwork. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Ground beneath the crown, timber baulk along X.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Ground beneath the crown, timber baulk along X"
+  }
+}

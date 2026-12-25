@@ -1,0 +1,43 @@
+{
+  "id": "wk-anchor-chain",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Heap of anchor chain",
+  "category": "Waterfront",
+  "tags": [
+    "anchor",
+    "chain",
+    "ship",
+    "iron",
+    "salvage",
+    "links",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A short length of thick iron chain in a loose heap with the last links trailing out.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A short length of thick iron chain in a loose heap with the last links trailing out.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. chain_heap_a. Recoloured the forged links and set the heap on its lowest bearing point. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Ground beneath the heap, loose end toward +X.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 26
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Ground beneath the heap, loose end toward +X"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "wk-dock-junction",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Dock junction",
+  "category": "Waterfront",
+  "tags": [
+    "dock",
+    "junction",
+    "pier",
+    "corner",
+    "jetty",
+    "walkway",
+    "harbour",
+    "waterfront",
+    "stylized"
+  ],
+  "description": "Four corner piles protect the edges of a square timber crossing.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Four corner piles protect the edges of a square timber crossing.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. dock_junction_a. Reworked the board finish and pinned the junction along two joists. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Centre of the 2.50 m square, deck Y 0.20 m, connect on any side. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 35,
+    "elevation": 27
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Centre of the 2.50 m square, deck Y 0.20 m, connect on any side",
+    "Waterline": "Y −0.30 m"
+  }
+}

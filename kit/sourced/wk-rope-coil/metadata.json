@@ -1,0 +1,43 @@
+{
+  "id": "wk-rope-coil",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Bound rope coil",
+  "category": "Waterfront",
+  "tags": [
+    "rope",
+    "coil",
+    "hemp",
+    "coiled",
+    "line",
+    "hawser",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "Four turns of hemp tied off with two sets of teal lashings.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Four turns of hemp tied off with two sets of teal lashings.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. rope_coil_a. Rebuilt from the source measurements with new geometry and finishes. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Ground beneath the coil.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 30
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Ground beneath the coil"
+  }
+}

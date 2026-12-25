@@ -1,0 +1,56 @@
+{
+  "id": "wk-dock-rope-rail",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Dock rope rail",
+  "category": "Waterfront",
+  "tags": [
+    "dock",
+    "rope",
+    "rail",
+    "fence",
+    "hemp",
+    "post",
+    "boardwalk",
+    "harbour",
+    "waterfront",
+    "stylized"
+  ],
+  "description": "A teal-banded walking rail with a deep swag of hemp between posts.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A teal-banded walking rail with a deep swag of hemp between posts.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. dock_rail_rope_a, dock_rail_rope_end_a. Banded the posts and shaded the sagging rope. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · On the deck edge, span along X, deck on +Z.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "On the deck edge, span along X, deck on +Z"
+  },
+  "defaultState": "span",
+  "states": [
+    {
+      "id": "span",
+      "name": "Span",
+      "description": "Repeat this span every 2.50 m along X."
+    },
+    {
+      "id": "end",
+      "name": "End",
+      "description": "Close the rail 1.25 m beyond the last span centre on +X."
+    }
+  ]
+}

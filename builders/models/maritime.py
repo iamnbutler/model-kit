@@ -99,7 +99,7 @@ def plank(m, p, normal):
                     m.face(v, c, normal)
 
 
-def refit(src, name, *, palette=None, paint=None, radius=0.25, omit=()):
+def refit(src, name, *, palette=None, paint=None, radius=0.25, omit=(), fit=None):
     """Flat normals, independent washes per cut face and short-range contact shade.
     Weld matching colours at edges. Drop coincident triangles at board joints.
     """
@@ -109,6 +109,8 @@ def refit(src, name, *, palette=None, paint=None, radius=0.25, omit=()):
     for stock, pts in faces(next(src.glob("*/" + name + ".glb"))):
         if stock in omit:
             continue
+        if fit:
+            fit(name, stock, pts)
         c = colors.get(stock) or colors[stock.split(".")[0]]
         normals = np.cross(pts[:, 1] - pts[:, 0], pts[:, 2] - pts[:, 0])
         for p, n in zip(pts, normals):

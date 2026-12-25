@@ -1,0 +1,43 @@
+{
+  "id": "wk-hawser-fairlead",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Hawser and fairlead",
+  "category": "Waterfront",
+  "tags": [
+    "hawser",
+    "fairlead",
+    "ship",
+    "rope",
+    "line",
+    "mooring",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A pair of horns guides the hawser over the rail and down onto the deck.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A pair of horns guides the hawser over the rail and down onto the deck.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. rope_mooring_r. Rebuilt from the source measurements with new geometry and finishes. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Centre of the last 2.50 m at eye height, fairlead on −Z, rise 1.80 m.",
+  "preview": {
+    "azimuth": 63,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Centre of the last 2.50 m at eye height, fairlead on −Z, rise 1.80 m"
+  }
+}

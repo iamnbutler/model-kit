@@ -1,0 +1,66 @@
+{
+  "id": "wk-quay-fence",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Quay post and rope",
+  "category": "Waterfront",
+  "tags": [
+    "quay",
+    "fence",
+    "balustrade",
+    "railing",
+    "barrier",
+    "bollard",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "Square timber posts with painted collars carry a pale rope along the quay.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Square timber posts with painted collars carry a pale rope along the quay.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. fence_bollard_chain_a, fence_bollard_chain_short_a, fence_bollard_chain_corner_a, fence_bollard_chain_end_a. Fitted painted collars to the posts and picked out the line in hemp. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Origin on the outer edge, posts inside on +Z, spans along X.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 20
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Origin on the outer edge, posts inside on +Z, spans along X"
+  },
+  "defaultState": "span",
+  "states": [
+    {
+      "id": "span",
+      "name": "Span",
+      "description": "Full span of 2.50 m."
+    },
+    {
+      "id": "short",
+      "name": "Short",
+      "description": "Half span of 1.25 m."
+    },
+    {
+      "id": "corner",
+      "name": "Corner",
+      "description": "A corner post centred in the −X, +Z quadrant."
+    },
+    {
+      "id": "end",
+      "name": "End",
+      "description": "Finish at the last span’s +X end."
+    }
+  ]
+}

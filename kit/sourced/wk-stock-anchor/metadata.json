@@ -1,0 +1,43 @@
+{
+  "id": "wk-stock-anchor",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Wooden-stock anchor",
+  "category": "Waterfront",
+  "tags": [
+    "stock",
+    "anchor",
+    "ship",
+    "mooring",
+    "fluke",
+    "iron",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A heavy fluked anchor with an oak stock, iron straps and a length of chain.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A heavy fluked anchor with an oak stock, iron straps and a length of chain.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. anchor_a. Pinned the timber stock and grounded the ironwork. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Resting on the ground, shank along Z.",
+  "preview": {
+    "azimuth": 59,
+    "elevation": 28
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Resting on the ground, shank along Z"
+  }
+}

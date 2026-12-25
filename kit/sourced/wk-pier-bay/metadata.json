@@ -1,0 +1,57 @@
+{
+  "id": "wk-pier-bay",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Pier bay",
+  "category": "Waterfront",
+  "tags": [
+    "pier",
+    "bay",
+    "pile",
+    "jetty",
+    "landing",
+    "stage",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "An extendible length of high timber pier with a braced pair of piles.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. An extendible length of high timber pier with a braced pair of piles.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. pier_pile_mid_a, pier_pile_l. Shaded the decking, cappings, braces and wet timber. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Centre of a 2.50 m span along X, deck Y 1.20 m. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 37,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Centre of a 2.50 m span along X, deck Y 1.20 m",
+    "Waterline": "Y −0.30 m"
+  },
+  "defaultState": "span",
+  "states": [
+    {
+      "id": "span",
+      "name": "Span",
+      "description": "An intermediate span of high pier."
+    },
+    {
+      "id": "land",
+      "name": "Land",
+      "description": "The land end with two tall posts. Join to the abutment at −X."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "wk-salvaged-timber",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Salvaged ship timbers",
+  "category": "Waterfront",
+  "tags": [
+    "salvaged",
+    "timber",
+    "salvage",
+    "hull",
+    "lumber",
+    "planks",
+    "ship",
+    "boards",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "Frames and knees salvaged from a ship lie on a pile of old planks.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Frames and knees salvaged from a ship lie on a pile of old planks.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. timber_salvage_a, timber_salvage_b. Refinished the planks, levelled the bearers and packed under the shorter frame. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Ground beneath the stack, long axis X.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 24
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Ground beneath the stack, long axis X"
+  },
+  "defaultState": "stack",
+  "states": [
+    {
+      "id": "stack",
+      "name": "Stack",
+      "description": "A tall stack of boards, frames and knees."
+    },
+    {
+      "id": "loose",
+      "name": "Loose",
+      "description": "A loose pile of weathered strakes."
+    }
+  ]
+}

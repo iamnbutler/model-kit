@@ -1,0 +1,56 @@
+{
+  "id": "wk-ship-gangway",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Ship’s gangway",
+  "category": "Waterfront",
+  "tags": [
+    "ship",
+    "gangway",
+    "boarding",
+    "plank",
+    "cargo",
+    "ramp",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A sloping timber bridge with rope handrails, teal stringers and iron hooks.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A sloping timber bridge with rope handrails, teal stringers and iron hooks.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. gangway_a, gangway_b. Painted the stanchions and shaded the deck and rope rails. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Lower deck at origin, climb along +X to Y 1.55 m.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Lower deck at origin, climb along +X to Y 1.55 m"
+  },
+  "defaultState": "foot",
+  "states": [
+    {
+      "id": "foot",
+      "name": "Foot",
+      "description": "Narrow footway with iron hooks at 6 m."
+    },
+    {
+      "id": "freight",
+      "name": "Freight",
+      "description": "Wider 7 m cargo ramp with kerbs for carts and livestock."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "wk-low-quay-corner",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Low quay corner",
+  "category": "Waterfront",
+  "tags": [
+    "low",
+    "quay",
+    "corner",
+    "stone",
+    "seawall",
+    "retaining",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A small pier of dressed blocks with a single square coping stone.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A small pier of dressed blocks with a single square coping stone.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. edge_quay_corner_a. Rebuilt from the source measurements with new geometry and finishes. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Intersection of quay face lines, paving at Y 0. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 35,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Intersection of quay face lines, paving at Y 0",
+    "Waterline": "Y −0.30 m"
+  }
+}

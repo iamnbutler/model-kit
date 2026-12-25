@@ -1,0 +1,68 @@
+{
+  "id": "wk-low-quay",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Low harbour quay",
+  "category": "Waterfront",
+  "tags": [
+    "low",
+    "quay",
+    "stone",
+    "seawall",
+    "retaining",
+    "ladder",
+    "bollard",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "Stone blocks in shallow courses with a line of pale coping stones.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Stone blocks in shallow courses with a line of pale coping stones.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. edge_quay_a, edge_quay_b, step_quay_a, edge_quay_short_a. Rebuilt from the source measurements with new geometry and finishes. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Face line, water on +Z, paving Y 0, run along X. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 20
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Face line, water on +Z, paving Y 0, run along X",
+    "Waterline": "Y −0.30 m"
+  },
+  "defaultState": "plain",
+  "states": [
+    {
+      "id": "plain",
+      "name": "Plain",
+      "description": "A 2.50 m section with plain coping."
+    },
+    {
+      "id": "mooring",
+      "name": "Mooring",
+      "description": "A ladder and mooring bollard on a 2.50 m section."
+    },
+    {
+      "id": "steps",
+      "name": "Steps",
+      "description": "A 2.50 m section with four water steps."
+    },
+    {
+      "id": "short",
+      "name": "Short",
+      "description": "A half span of 1.25 m."
+    }
+  ]
+}

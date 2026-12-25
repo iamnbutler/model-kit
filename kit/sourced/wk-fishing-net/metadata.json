@@ -1,0 +1,43 @@
+{
+  "id": "wk-fishing-net",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Gathered fishing net",
+  "category": "Waterfront",
+  "tags": [
+    "fishing",
+    "net",
+    "fisher",
+    "netting",
+    "cork",
+    "floats",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A knotted heap of net with red and yellow floats and a teal binding.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A knotted heap of net with red and yellow floats and a teal binding.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/trades",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. net_heap_a. Rebuilt from the source measurements with new geometry and finishes. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Ground beneath the net.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 27
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Ground beneath the net"
+  }
+}

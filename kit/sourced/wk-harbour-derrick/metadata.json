@@ -1,0 +1,56 @@
+{
+  "id": "wk-harbour-derrick",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Harbour derrick",
+  "category": "Waterfront",
+  "tags": [
+    "harbour",
+    "derrick",
+    "crane",
+    "tower",
+    "hoist",
+    "cargo",
+    "winch",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A timber tower crane with a hanging cargo net, red ironwork and a rotating jib.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A timber tower crane with a hanging cargo net, red ironwork and a rotating jib.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. crane_derrick_a, crane_derrick_b. Painted the jib fittings and bound the hanging sling into a ferrule beneath the hook. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Centre of the plinth at ground level.",
+  "preview": {
+    "azimuth": -121,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Centre of the plinth at ground level"
+  },
+  "defaultState": "outboard",
+  "states": [
+    {
+      "id": "outboard",
+      "name": "Outboard",
+      "description": "The jib reaches out over the water toward −Z."
+    },
+    {
+      "id": "inboard",
+      "name": "Inboard",
+      "description": "The same jib swung in over the quay toward +X."
+    }
+  ]
+}

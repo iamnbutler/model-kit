@@ -1,0 +1,43 @@
+{
+  "id": "wk-dock-end",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Dock end with ladder",
+  "category": "Waterfront",
+  "tags": [
+    "dock",
+    "end",
+    "pier",
+    "jetty",
+    "ladder",
+    "posts",
+    "harbour",
+    "waterfront",
+    "stylized"
+  ],
+  "description": "A half span closes the dock with two capped posts and a ladder into the water.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A half span closes the dock with two capped posts and a ladder into the water.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. dock_end_a. Added posts, painted bands and iron fastenings around the ladder. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Join on −X, ladder at +X, length 1.25 m, deck Y 0.20 m. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 52,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Join on −X, ladder at +X, length 1.25 m, deck Y 0.20 m",
+    "Waterline": "Y −0.30 m"
+  }
+}

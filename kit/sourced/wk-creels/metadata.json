@@ -1,0 +1,43 @@
+{
+  "id": "wk-creels",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Lobster creels",
+  "category": "Waterfront",
+  "tags": [
+    "creels",
+    "lobster",
+    "fishing",
+    "pot",
+    "wicker",
+    "trap",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A pair of wicker pots with curved ribs, one resting on a small packing crate.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A pair of wicker pots with curved ribs, one resting on a small packing crate.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/trades",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. creels_a. Fitted new crossing ribs to the pots and darkened the wickerwork. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Ground at the lower pot, mouth toward +X.",
+  "preview": {
+    "azimuth": 47,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Ground at the lower pot, mouth toward +X"
+  }
+}

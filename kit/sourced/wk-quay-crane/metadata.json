@@ -1,0 +1,43 @@
+{
+  "id": "wk-quay-crane",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Timber quay crane",
+  "category": "Waterfront",
+  "tags": [
+    "quay",
+    "crane",
+    "hoist",
+    "cargo",
+    "winch",
+    "crate",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A hand winch hoists a strapped crate in a four-leg sling over the edge of the quay.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A hand winch hoists a strapped crate in a four-leg sling over the edge of the quay.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. crane_quay_a. Refitted the winch and lifted the crate into a new sling below the hook. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · On the stone foot, jib toward −Z, hook 1.68 m out.",
+  "preview": {
+    "azimuth": -128,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "On the stone foot, jib toward −Z, hook 1.68 m out"
+  }
+}

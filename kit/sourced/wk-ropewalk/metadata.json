@@ -1,0 +1,46 @@
+{
+  "id": "wk-ropewalk",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Covered ropewalk",
+  "category": "Buildings",
+  "tags": [
+    "ropewalk",
+    "rope",
+    "shed",
+    "tile",
+    "workshop",
+    "building",
+    "dock",
+    "harbour",
+    "hemp",
+    "shipwright",
+    "stylized"
+  ],
+  "description": "Four strands of hemp run between the winch and the twisting head under a long red tile roof.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Four strands of hemp run between the winch and the twisting head under a long red tile roof.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/boatyard",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. ropewalk_l, ropewalk_mid_a, ropewalk_mid_b, ropewalk_r. Assembled the rope-making gear under a continuous Thimblewick roof with painted eaves. Editable in builders/models/maritime_yard.py.",
+  "notes": "Origin · Ground at the middle bay. Run · Five bays of 2.50 m along X. Yarn · About 1 m above the floor.",
+  "preview": {
+    "azimuth": -27,
+    "elevation": 13
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground at the middle bay",
+    "Run": "Five bays of 2.50 m along X",
+    "Yarn": "About 1 m above the floor"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "wk-slipway-beach",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Boatyard foreshore",
+  "category": "Waterfront",
+  "tags": [
+    "beach",
+    "boatyard",
+    "shingle",
+    "sand",
+    "slipway",
+    "shore",
+    "mud",
+    "harbour",
+    "stylized"
+  ],
+  "description": "Packed sand and mud under the ways with a low bank of wet shingle at the far end.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Packed sand and mud under the ways with a low bank of wet shingle at the far end.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/boatyard",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. ground_sand_tile_a, ground_mud_a. Shaped the yard surface into a short beach beneath the rails, with pebbles at the tide line. Editable in builders/models/maritime_yard.py.",
+  "notes": "Origin · Centre of the flat at quay datum. Shore · Quay on −Z, shingle on +Z, 8.75 m across and 7.50 m deep.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Centre of the flat at quay datum",
+    "Shore": "Quay on −Z, shingle on +Z, 8.75 m across and 7.50 m deep"
+  }
+}

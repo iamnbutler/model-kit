@@ -1,0 +1,58 @@
+{
+  "id": "wk-hawser-span",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Hawser span",
+  "category": "Waterfront",
+  "tags": [
+    "hawser",
+    "span",
+    "ship",
+    "rope",
+    "line",
+    "mooring",
+    "rat",
+    "guard",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A shallow dip of rope between the eye and the rising end of a ship’s mooring line.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A shallow dip of rope between the eye and the rising end of a ship’s mooring line.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. rope_mooring_mid_a, rope_mooring_mid_b. Rebuilt from the source measurements with new geometry and finishes. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · At eye height, 2.50 m span along −Z.",
+  "preview": {
+    "azimuth": 55,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "At eye height, 2.50 m span along −Z"
+  },
+  "defaultState": "plain",
+  "states": [
+    {
+      "id": "plain",
+      "name": "Plain",
+      "description": "A plain length of slack rope."
+    },
+    {
+      "id": "guarded",
+      "name": "Guarded",
+      "description": "A cone with a brass lip keeps rats from crossing to the ship."
+    }
+  ]
+}

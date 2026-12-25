@@ -1,0 +1,44 @@
+{
+  "id": "wk-pier-abutment",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Granite pier abutment",
+  "category": "Waterfront",
+  "tags": [
+    "pier",
+    "abutment",
+    "quay",
+    "granite",
+    "steps",
+    "jetty",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "Two shallow steps from the high quay to a timber sill at the head of the pier.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Two shallow steps from the high quay to a timber sill at the head of the pier.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. dock_abutment_a. Picked out the coping and sleeper timbers and shaded the tide marks. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Replaces two 2.50 m spans, paving Y 1.50 m, pier extends +Z. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Replaces two 2.50 m spans, paving Y 1.50 m, pier extends +Z",
+    "Waterline": "Y −0.30 m"
+  }
+}

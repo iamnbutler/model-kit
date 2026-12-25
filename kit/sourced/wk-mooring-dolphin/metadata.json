@@ -1,0 +1,57 @@
+{
+  "id": "wk-mooring-dolphin",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Mooring dolphin",
+  "category": "Waterfront",
+  "tags": [
+    "mooring",
+    "dolphin",
+    "jetty",
+    "rope",
+    "pile",
+    "line",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "Four driven piles lashed together with a hawser falling from the tallest post.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Four driven piles lashed together with a hawser falling from the tallest post.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. dock_dolphin_a, dock_dolphin_b. Shaded the piles and lashings and darkened the wet timber. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Centre of the pile group at harbour datum. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 14
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Centre of the pile group at harbour datum",
+    "Waterline": "Y −0.30 m"
+  },
+  "defaultState": "lashed",
+  "states": [
+    {
+      "id": "lashed",
+      "name": "Lashed",
+      "description": "Four piles with the line running toward +X."
+    },
+    {
+      "id": "single",
+      "name": "Single",
+      "description": "A single leaning pile with a ring facing +Z."
+    }
+  ]
+}

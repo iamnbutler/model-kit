@@ -1,0 +1,42 @@
+{
+  "id": "wk-harbour-water",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Sheltered harbour water",
+  "category": "Waterfront",
+  "tags": [
+    "water",
+    "sea",
+    "harbour",
+    "waterfront",
+    "dock",
+    "river",
+    "stylized"
+  ],
+  "description": "A block of quiet green water with short ripples and a darker cut edge.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A block of quiet green water with short ripples and a darker cut edge.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/harbour-quay",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. edge_quay_a, dock_span_a. New painted water tile fitted to the harbour recipe using the quay and dock measurements. Editable in builders/models/maritime_yard.py.",
+  "notes": "Origin · Centre at harbour datum. Waterline · Y −0.30 m. Spacing · Repeat at 8.75 m along X, quay edge at Z 3.75 m.",
+  "preview": {
+    "azimuth": 39,
+    "elevation": 28
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Centre at harbour datum",
+    "Waterline": "Y −0.30 m",
+    "Spacing": "Repeat at 8.75 m along X, quay edge at Z 3.75 m"
+  }
+}

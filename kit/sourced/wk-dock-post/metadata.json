@@ -1,0 +1,43 @@
+{
+  "id": "wk-dock-post",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Dock post",
+  "category": "Waterfront",
+  "tags": [
+    "dock",
+    "post",
+    "mooring",
+    "pile",
+    "timber",
+    "bollard",
+    "harbour",
+    "waterfront",
+    "stylized"
+  ],
+  "description": "A single octagonal mooring pile with painted bands and an iron collar.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A single octagonal mooring pile with painted bands and an iron collar.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. dock_post_a. Built up the head with a painted cap and fitted a tarred foot. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · At the pile axis, cap at Y 1 m. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 33,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "At the pile axis, cap at Y 1 m",
+    "Waterline": "Y −0.30 m"
+  }
+}

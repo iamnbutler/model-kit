@@ -1,0 +1,57 @@
+{
+  "id": "wk-granite-quay-corner",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Granite quay corner",
+  "category": "Waterfront",
+  "tags": [
+    "granite",
+    "quay",
+    "corner",
+    "stone",
+    "retaining",
+    "seawall",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A dressed stone corner for a turn in a high quay wall.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A dressed stone corner for a turn in a high quay wall.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. edge_quay_h18_corner_in_a, edge_quay_h18_corner_out_a. Fitted stone returns to the inside turn and reworked the tide marks. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Intersection of the two face lines, paving Y 1.50 m. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 133,
+    "elevation": 25
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Intersection of the two face lines, paving Y 1.50 m",
+    "Waterline": "Y −0.30 m"
+  },
+  "defaultState": "inside",
+  "states": [
+    {
+      "id": "inside",
+      "name": "Inside",
+      "description": "Coping bridges the inside turn."
+    },
+    {
+      "id": "outside",
+      "name": "Outside",
+      "description": "A proud pilaster of interlocking stones turns the outer corner."
+    }
+  ]
+}

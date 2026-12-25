@@ -1,0 +1,56 @@
+{
+  "id": "wk-slipway-bay",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Slipway bay",
+  "category": "Waterfront",
+  "tags": [
+    "slipway",
+    "bay",
+    "slip",
+    "launching",
+    "ramp",
+    "boatyard",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "Two half slips flanking a raised walkway between the launching rails.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Two half slips flanking a raised walkway between the launching rails.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. slipway_mid_a, slipway_mid_b. Fitted the mud to the slope of the foreshore and shaded the oak sleepers and greased ways. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Quay face, 2.50 m run along X, slips project 7.50 m along +Z.",
+  "preview": {
+    "azimuth": 57,
+    "elevation": 28
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Quay face, 2.50 m run along X, slips project 7.50 m along +Z"
+  },
+  "defaultState": "plain",
+  "states": [
+    {
+      "id": "plain",
+      "name": "Plain",
+      "description": "A walkway between neighbouring slips."
+    },
+    {
+      "id": "staging",
+      "name": "Staging",
+      "description": "Staging with a plank work platform and a grease pot."
+    }
+  ]
+}

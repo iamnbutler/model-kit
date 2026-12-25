@@ -1,0 +1,42 @@
+{
+  "id": "wk-boat-cradle",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Launching cradle",
+  "category": "Waterfront",
+  "tags": [
+    "boat",
+    "cradle",
+    "slipway",
+    "supports",
+    "shipwright",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "Three crossbeams carry level keel blocks and two long rails on raking shores.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Three crossbeams carry level keel blocks and two long rails on raking shores.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. slipway_cradle_a. Seated the keel blocks, connected the chains and fitted padded rails and bronze pins. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Place at the slip centre on the quay face, ways along +Z, blocks Y 0.93 m.",
+  "preview": {
+    "azimuth": 48,
+    "elevation": 26
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Place at the slip centre on the quay face, ways along +Z, blocks Y 0.93 m"
+  }
+}

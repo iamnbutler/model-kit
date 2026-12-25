@@ -1,0 +1,62 @@
+{
+  "id": "wk-quay-bollard",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Quay bollard",
+  "category": "Waterfront",
+  "tags": [
+    "quay",
+    "bollard",
+    "cast",
+    "iron",
+    "pile",
+    "rope",
+    "mooring",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A flared iron bollard with a bronze cap and a bolted foot.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A flared iron bollard with a bronze cap and a bolted foot.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. bollard_b, bollard_a, bollard_c. Refinished the crowns and fitted bronze bolts around the feet. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Ground at the post axis.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Ground at the post axis"
+  },
+  "defaultState": "bare",
+  "states": [
+    {
+      "id": "bare",
+      "name": "Bare",
+      "description": "Bare iron bollard, 0.66 m tall."
+    },
+    {
+      "id": "roped",
+      "name": "Roped",
+      "description": "A loop around the neck trails 0.50 m along −Z."
+    },
+    {
+      "id": "timber",
+      "name": "Timber",
+      "description": "A timber post with an iron band set in a stone socket."
+    }
+  ]
+}

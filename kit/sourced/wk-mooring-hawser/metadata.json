@@ -1,0 +1,43 @@
+{
+  "id": "wk-mooring-hawser",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Spliced mooring hawser",
+  "category": "Waterfront",
+  "tags": [
+    "mooring",
+    "hawser",
+    "line",
+    "rope",
+    "ship",
+    "eye",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A heavy line from a served eye on the quay to a brass-capped fairlead aboard ship.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A heavy line from a served eye on the quay to a brass-capped fairlead aboard ship.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. rope_mooring_a. Rebuilt from the source measurements with new geometry and finishes. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Eye centre, fairlead 6.25 m along −Z and 1.80 m up.",
+  "preview": {
+    "azimuth": 57,
+    "elevation": 23
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Eye centre, fairlead 6.25 m along −Z and 1.80 m up"
+  }
+}

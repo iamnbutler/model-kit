@@ -1,0 +1,56 @@
+{
+  "id": "wk-quay-paving",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Flagged quay apron",
+  "category": "Waterfront",
+  "tags": [
+    "pavement",
+    "paving",
+    "stone",
+    "flagstone",
+    "masonry",
+    "quayside",
+    "harbour",
+    "dock",
+    "stylized"
+  ],
+  "description": "A deep bed of stone topped with pale flagstones for the landward side of a harbour wall.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A deep bed of stone topped with pale flagstones for the landward side of a harbour wall.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/harbour-quay",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. ground_flag_tile_a. Extended the paving to meet each wall, with a solid return beneath. Editable in builders/models/maritime_yard.py.",
+  "notes": "Origin · Centre of the top surface. Spacing · Repeat every 2.50 m along X.",
+  "preview": {
+    "azimuth": 43,
+    "elevation": 31
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Centre of the top surface",
+    "Spacing": "Repeat every 2.50 m along X"
+  },
+  "defaultState": "low",
+  "states": [
+    {
+      "id": "low",
+      "name": "Low",
+      "description": "7.10 m deep behind the low quay. Place 3.95 m inland at Y 0."
+    },
+    {
+      "id": "high",
+      "name": "High",
+      "description": "6.50 m deep with a 0.45 m lip toward +Z behind the high quay. Place 4.25 m inland at Y 1.50 m."
+    }
+  ]
+}

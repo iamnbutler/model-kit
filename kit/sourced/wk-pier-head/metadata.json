@@ -1,0 +1,44 @@
+{
+  "id": "wk-pier-head",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Pier head",
+  "category": "Waterfront",
+  "tags": [
+    "pier",
+    "head",
+    "pile",
+    "landing",
+    "jetty",
+    "ladder",
+    "harbour",
+    "waterfront",
+    "dock",
+    "stylized"
+  ],
+  "description": "A broad planked landing with a ladder and capped piles around the perimeter.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A broad planked landing with a ladder and capped piles around the perimeter.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. pier_pile_r. Shaded the timber landing and darkened the piles. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Centre of a 5 m landing, approach from −X, deck Y 1.20 m. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 24
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Centre of a 5 m landing, approach from −X, deck Y 1.20 m",
+    "Waterline": "Y −0.30 m"
+  }
+}

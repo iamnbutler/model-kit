@@ -1,0 +1,56 @@
+{
+  "id": "wk-dock-span",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Timber dock span",
+  "category": "Waterfront",
+  "tags": [
+    "dock",
+    "span",
+    "jetty",
+    "pier",
+    "planks",
+    "walkway",
+    "harbour",
+    "waterfront",
+    "stylized"
+  ],
+  "description": "Twelve bolted planks across three joists on a pair of banded piles.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Twelve bolted planks across three joists on a pair of banded piles.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/docks",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. dock_span_a, dock_span_b. Refinished each run of planks and fitted iron fastenings and pile bands. Editable in builders/models/maritime_yard.py.",
+  "notes": "Placement · Run along +X at 2.50 m intervals, boards Y 0.20 m. Waterline · Y −0.30 m.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 26
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Placement": "Run along +X at 2.50 m intervals, boards Y 0.20 m",
+    "Waterline": "Y −0.30 m"
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A complete span with two rows of iron fastenings."
+    },
+    {
+      "id": "broken",
+      "name": "Broken",
+      "description": "One board is broken and the joists show through."
+    }
+  ]
+}
