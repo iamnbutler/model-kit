@@ -12,6 +12,7 @@ from pathlib import Path
 
 def main():
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
+    import town_civic
     import town_square
 
     parser = argparse.ArgumentParser(description=__doc__)
@@ -20,7 +21,10 @@ def main():
     args = parser.parse_args()
     plans = {
         "town-" + key: (module, func, name, tags, description, view)
-        for module in (town_square,)
+        for module in (
+            town_square,
+            town_civic,
+        )
         for key, func, name, tags, description, view in module.PLANS
     }
     for key in args.ids or plans:

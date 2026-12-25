@@ -1,0 +1,30 @@
+{
+  "id": "town-police-station",
+  "name": "Police station",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_civic.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "Blue lanterns flank the charge office. Barred cell windows face the back and side lanes.",
+  "tags": [
+    "police",
+    "station",
+    "constable",
+    "jail",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 31,
+    "elevation": 14
+  }
+}

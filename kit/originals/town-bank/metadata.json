@@ -1,0 +1,30 @@
+{
+  "id": "town-bank",
+  "name": "Savings bank",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_civic.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "A columned stone portico carries a gilded balance over the vault doors.",
+  "tags": [
+    "bank",
+    "money",
+    "finance",
+    "columns",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 27,
+    "elevation": 15
+  }
+}
