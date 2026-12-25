@@ -218,7 +218,7 @@ def chimney(m, x, z, bottom, height, w, far=False, twin=False):
             )
 
 
-def flowerbox(m, x, y, w, far=False, pots=False):
+def flowerbox(m, x, y, w, far=False, pots=False, blooms=None):
     panel(m, x, y, 0.354, w + 0.09, 0.098 if pots else 0.232, 0.395, CUT)
     if not pots:
         panel(m, x, y + 0.128, 0.38, w + 0.14, 0.064, 0.408, HONEY)
@@ -246,7 +246,8 @@ def flowerbox(m, x, y, w, far=False, pots=False):
                 m.face([center, mid + k * e, end], ["67872f", "87aa3c", "456b31", "719736"][(i + j) % 4], Y)
         r = 0.102 if far else 0.094
         a = V(u + 0.033 * sin(2 * i), v + 0.181 + 0.027 * cos(i * 4), 0.203)
-        c = [RED, "ffb828", "e65244", "fff0ba"][i if not pots else (i + 2) % 4]
+        palette = blooms or [RED, "ffb828", "e65244", "fff0ba"]
+        c = palette[(i + 2 * pots) % len(palette)]
         m.cylinder(center - Y * 0.047, a, 0.023, GREEN, 4, caps=False)
         m.lathe(a, [(0, -r), (0.99 * r, 0), (0.76 * r, r)], 5, c)
         if not far:

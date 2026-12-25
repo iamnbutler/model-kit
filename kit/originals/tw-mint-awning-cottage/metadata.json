@@ -30,8 +30,8 @@
   "credit": "Thimblewick workshop",
   "createdFor": "Thimblewick",
   "source": "Thimblewick",
-  "provenance": "Original procedural mesh and finishes from the original game. Static pose.",
-  "summary": "Original procedural shape and colours.",
+  "provenance": "Original procedural mesh and finishes from the original game. Static pose. Model Kit revision by Codex. Rebuilt all four elevations. Editable source in builders/models/cottages.py.",
+  "summary": "Mint plaster, terracotta barrel tiles, striped linen and a kitchen garden on trellises.",
   "preview": {
     "azimuth": -26,
     "elevation": 17

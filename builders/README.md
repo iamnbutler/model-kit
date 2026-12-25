@@ -44,6 +44,21 @@ The GLBs appear under `_work/houses/tw-forest-cottage/`. The roofs,
 timber frames, windows and planting boxes are shared functions. Build a
 wall facing +Z, then use `elevation` to place it on another side.
 
+## Rebuild a cottage
+
+Use [exteriors.py](models/exteriors.py) for the eight cottages in
+[cottages.py](models/cottages.py). Pass one or more IDs. The command
+writes the GLBs under the selected directory, one folder per ID.
+
+```sh
+python builders/models/exteriors.py -o _work/village tw-blue-gable-cottage tw-potters-cottage
+```
+
+[Streets](models/streets.py) adds round doors, striped blinds, pottery and
+log racks to the Thimblewick parts above. A roof profile runs from eave
+to ridge. Pass it to `pitched`, `rake` and `flashing` so the plaster,
+bargeboards and chimney skirt follow the same roof.
+
 ## Edit a planting or terrain tile
 
 [Wildflowers](models/wildflowers.py) defines three stem tips in `SOCKETS`.
