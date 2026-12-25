@@ -38,7 +38,7 @@
     "Datum": "Shared with mill-race-bank",
     "Loft floor": "Y = 3.650 m",
     "Wheel axis": "X = 0.930 m, Y = 1.470 m along Z",
-    "Roof": "Place mill-gable at (−0.460, 1.811, −2.180) m",
+    "Roof": "Cutaway only. Place mill-gable at (−0.460, 1.811, −2.180) m",
     "Spindle": "X = −0.51206 m, Z = −1.460 m"
   },
   "summary": "The open mill floor and a finished exterior share the same bank, shaft and spindle positions.",
