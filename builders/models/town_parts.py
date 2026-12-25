@@ -282,7 +282,7 @@ def fruit(a, x, z, w, colors):
 
 def cart_gate(a, x, w, h, c, base=0.035):
     """Double coach doors with glazed top lights, diagonal braces and ironwork."""
-    panel(a, x, base + h / 2, 0.094, w + 0.27, h + 0.095, 0.131, DARK)
+    panel(a, x, base + h / 2, 0.094, w + 0.27, h + min(0.095, 2 * base - 0.004), 0.131, DARK)
     panel(a, x, base + h + 0.113, 0.175, w + 0.44, 0.176, 0.207, CUT)
     for k in BOTH:
         u = x + k * w / 4
