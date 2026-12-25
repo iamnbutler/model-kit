@@ -137,7 +137,7 @@ def panel(i, w, l, shade, door=0):
             for q in arch[1:-1:2]:
                 axis = loc(q, -0.102) - loc((80, 69), -0.102)
                 m.beam(center + Z * 0.023 + axis * 0.163, center + Z * 0.023 + axis, 0.032, 0.059, t.CUT, Z)
-            t.disc(m, 0, center[1], -0.054, 0.099, t.GOLD, 10, 0.093)
+            t.disc(m, 0, center[1], -0.014, 0.099, t.GOLD, 10, 0.131)
             t.panel(m, 0, center[1], -0.042, 52 * sx, 0.062, 0.097, t.OAK)
         tile(points(54.0, 69.0, 106.0, 160.0), 0.91, -0.126)
     elif l == 0 and i in (SEA, LOFT, SAGE):
