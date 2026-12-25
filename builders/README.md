@@ -96,3 +96,17 @@ show how to keep the same placements across seasons.
 python3 builders/export.py lb-high-falls -o _work/high-falls
 python3 builders/export.py lb-larch-falls -o _work/larch-falls
 ```
+
+## Edit World Kit models
+
+The [chapel plot](../kit/recipes/wk-chapel-yard/recipe.json) uses pieces
+from [parish.py](models/parish.py) with the kit's yews, turf and flowers.
+The wall and paving snap to 2.5 m centres. The bell tower uses a 7 m base,
+6 m intermediate stages and a separate belfry. The small boats float at
+Y = −0.30 m.
+
+```sh
+python builders/models/worldkit.py -o _work/parish wk-parish-chapel wk-lychgate
+python builders/models/watchtowers.py -o _work/towers wk-slender-bell-tower
+python builders/models/shipwright.py -o _work/boats
+```
