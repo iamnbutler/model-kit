@@ -1,0 +1,60 @@
+{
+  "id": "wk-granary",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Staddle stone granary",
+  "category": "Buildings",
+  "tags": [
+    "granary",
+    "grain",
+    "raised",
+    "staddle",
+    "storage",
+    "farm",
+    "village",
+    "building",
+    "stylized"
+  ],
+  "description": "A boarded grain store stands on nine mushroom stones with free-standing wooden steps, barred lights and louvred gables.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit on its 2.5 m bay grid. 5 × 5 m. Steps reach Z 4.97 m.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/granary",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Source pieces include granary_staddles_a, granary_steps_a, door_plank_l, roof_gable40_s50_strip_c. Rebuilt the arrangement as a fitted exterior with new geometry, vertex colours and shared Thimblewick joinery. Editable source in builders/models/village_halls.py.",
+  "notes": "Ground centre of the main block. Front faces +Z.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground centre of the main block",
+    "Orientation": "Front faces +Z",
+    "Footprint": "5 × 5 m. Steps reach Z 4.97 m"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A boarded grain store stands on nine mushroom stones with free-standing wooden steps, barred lights and louvred gables.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Lighter roof and fittings for views across the village."
+    }
+  ]
+}

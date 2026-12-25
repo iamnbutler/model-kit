@@ -102,10 +102,11 @@ def entry(m, x, paint, low=False, bottom=0):
 
 
 def main():
+    import village_halls
     import village_houses
     import village_timber
 
-    families = (village_houses, village_timber)
+    families = (village_houses, village_timber, village_halls)
     registry = {k: f for f in families for k in f.MODELS}
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("-o", "--output", type=Path, required=True)
