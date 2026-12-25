@@ -1,0 +1,44 @@
+{
+  "id": "wk-grindstone",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Cranked grindstone",
+  "category": "Tools",
+  "description": "A pale sharpening wheel dips into an oak water trough. A brass pin secures the painted hand crank.",
+  "tags": [
+    "sharpen",
+    "grind",
+    "whetstone",
+    "crank",
+    "smithy",
+    "tools",
+    "forge",
+    "workshop",
+    "tool",
+    "blacksmith",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/trades",
+    "https://world-kit.iamnbutler.workers.dev/recipes/smithy",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (grindstone_a). Built a bevelled stone with a timber cradle, water bath and offset handle. Editable source in builders/models/farmyard.py.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground midway between the feet",
+    "Crank": "+Z"
+  }
+}

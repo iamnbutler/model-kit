@@ -1,0 +1,45 @@
+{
+  "id": "wk-farrier-rack",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Farrier’s tool rack",
+  "category": "Equipment",
+  "description": "A freestanding peg rack holding two hammers, long pincers and a hearth rake.",
+  "tags": [
+    "farrier",
+    "hammer",
+    "tongs",
+    "pincers",
+    "rake",
+    "rack",
+    "forge",
+    "blacksmith",
+    "tools",
+    "smithy",
+    "workshop",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/trades",
+    "https://world-kit.iamnbutler.workers.dev/recipes/smithy",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (tool_rack_a). Mounted the four tools on paired pegs between braced uprights. Editable source in builders/models/farmyard.py.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 14
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground between the feet",
+    "Tool faces": "+Z"
+  }
+}

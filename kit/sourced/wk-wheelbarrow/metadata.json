@@ -1,0 +1,57 @@
+{
+  "id": "wk-wheelbarrow",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Farm wheelbarrow",
+  "category": "Transport",
+  "description": "An oak barrow with painted grips, iron straps and a single spoked wheel.",
+  "tags": [
+    "garden",
+    "farm",
+    "cart",
+    "barrow",
+    "handcart",
+    "wheel",
+    "transport",
+    "firewood",
+    "farmyard",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/carts",
+    "https://world-kit.iamnbutler.workers.dev/recipes/farmyard",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (cart_barrow_a, heap_logs_a). Fitted the axle to two long handles and sloped the side boards outwards. The firewood uses the same cuts as the woodshed. Editable source in builders/models/farmyard.py.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 26
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground under the tray",
+    "Wheel": "+X",
+    "Handles": "−X"
+  },
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "An oak barrow with painted grips, iron straps and a single spoked wheel."
+    },
+    {
+      "id": "firewood",
+      "name": "Firewood",
+      "description": "Twelve short logs stacked across the tray."
+    }
+  ]
+}

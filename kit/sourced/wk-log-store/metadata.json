@@ -1,0 +1,59 @@
+{
+  "id": "wk-log-store",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Woodshed",
+  "category": "Buildings",
+  "description": "An open-fronted lean-to stacked with cut logs under a sloping clay roof.",
+  "tags": [
+    "farm",
+    "woodshed",
+    "shed",
+    "lean-to",
+    "woodpile",
+    "logs",
+    "firewood",
+    "stacked",
+    "timber",
+    "shelter",
+    "farmyard",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/farm",
+    "https://world-kit.iamnbutler.workers.dev/recipes/farmyard",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (woodshed_a, heap_logs_a). Built a board back, slatted sides and a raised floor. The sawn faces show bands of sapwood. Editable source in builders/models/farmyard.py.",
+  "preview": {
+    "azimuth": -153,
+    "elevation": 16
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground between the posts",
+    "Open side": "−Z",
+    "Floor": "0.223 m above ground"
+  },
+  "defaultState": "stacked",
+  "states": [
+    {
+      "id": "stacked",
+      "name": "Stacked",
+      "description": "An open-fronted lean-to stacked with cut logs under a sloping clay roof."
+    },
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "The same open shed with a bare plank floor for other stores."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "wk-henhouse",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Henhouse",
+  "category": "Garden",
+  "description": "A raised coop with a clay roof, teal shutters and a cleated ramp.",
+  "tags": [
+    "coop",
+    "chicken",
+    "hen",
+    "poultry",
+    "garden",
+    "farm",
+    "farmyard",
+    "shed",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/farm",
+    "https://world-kit.iamnbutler.workers.dev/recipes/farmyard",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (coop_a). Fitted the ramp to a timber sill and left the birds separate for placement. Editable source in builders/models/farmyard.py.",
+  "preview": {
+    "azimuth": -148,
+    "elevation": 20
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground between the four posts",
+    "Ramp": "Descends towards −Z"
+  }
+}

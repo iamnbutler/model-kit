@@ -1,0 +1,60 @@
+{
+  "id": "wk-chicken",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Barnyard chicken",
+  "category": "Nature",
+  "description": "A russet hen with a red comb, dark tail feathers and three splayed toes on each foot.",
+  "tags": [
+    "farm",
+    "hen",
+    "rooster",
+    "cockerel",
+    "poultry",
+    "bird",
+    "flock",
+    "farmyard",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/animals",
+    "https://world-kit.iamnbutler.workers.dev/recipes/farmyard",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (chickens_a, coop_a). Separated the chickens into single birds with crests, wattles, layered wings and swept tails. Editable source in builders/models/farmyard.py.",
+  "preview": {
+    "azimuth": 53,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground between the feet",
+    "Head": "+X"
+  },
+  "defaultState": "russet",
+  "states": [
+    {
+      "id": "russet",
+      "name": "Russet hen",
+      "description": "A russet hen with a red comb, dark tail feathers and three splayed toes on each foot."
+    },
+    {
+      "id": "cream",
+      "name": "Cream hen",
+      "description": "A pale hen with dark-tipped tail feathers."
+    },
+    {
+      "id": "rooster",
+      "name": "Rooster",
+      "description": "An upright cockerel with a copper bib and curved green tail feathers."
+    }
+  ]
+}

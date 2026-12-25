@@ -1,0 +1,46 @@
+{
+  "id": "wk-shoeing-frame",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Shoeing frame",
+  "category": "Equipment",
+  "description": "Four banded oak posts carry a windlass with loose leather slings. A low, padded hoof rest stands on the other side.",
+  "tags": [
+    "farrier",
+    "forge",
+    "blacksmith",
+    "travis",
+    "horse",
+    "stable",
+    "sling",
+    "hoof",
+    "yard",
+    "smithy",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/trades",
+    "https://world-kit.iamnbutler.workers.dev/recipes/smithy",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (shoeing_frame_a). Sized the opening and yokes around the garrison horse and hung the slings outside the side rail. Editable source in builders/models/farmyard.py.",
+  "preview": {
+    "azimuth": 148,
+    "elevation": 22
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground in the middle of the frame",
+    "Fit": "Place wk-garrison-horse at the same origin and turn",
+    "Head": "+X",
+    "Windlass": "−Z"
+  }
+}
