@@ -1,0 +1,33 @@
+{
+  "id": "town-train-station",
+  "name": "Passenger train station",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_square.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "A clock above the booking hall overlooks two sheltered waiting areas on a raised platform.",
+  "tags": [
+    "passenger",
+    "train",
+    "station",
+    "railway",
+    "platform",
+    "depot",
+    "clock",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": -25,
+    "elevation": 16
+  }
+}

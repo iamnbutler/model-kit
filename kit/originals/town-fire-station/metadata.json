@@ -1,0 +1,32 @@
+{
+  "id": "town-fire-station",
+  "name": "Fire station",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_square.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "A brick firehouse with red engine doors and a tall louvred hose drying room.",
+  "tags": [
+    "fire",
+    "station",
+    "brigade",
+    "engine",
+    "garage",
+    "emergency",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 16
+  }
+}

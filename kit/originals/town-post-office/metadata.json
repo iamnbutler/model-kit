@@ -1,0 +1,33 @@
+{
+  "id": "town-post-office",
+  "name": "Post office",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_square.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "A brass-edged envelope crowns the sorting room. A red pillar box stands beside the arched public entrance.",
+  "tags": [
+    "post",
+    "office",
+    "mail",
+    "postal",
+    "envelope",
+    "letterbox",
+    "service",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 17
+  }
+}

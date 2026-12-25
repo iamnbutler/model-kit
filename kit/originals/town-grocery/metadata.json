@@ -1,0 +1,32 @@
+{
+  "id": "town-grocery",
+  "name": "Village grocery",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_square.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "Bins of fruit sit under a striped blind below the apple emblem. A pair of delivery doors opens at the back.",
+  "tags": [
+    "grocery",
+    "store",
+    "shop",
+    "fruit",
+    "vegetable",
+    "greengrocer",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 17
+  }
+}
