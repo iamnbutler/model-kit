@@ -1,6 +1,7 @@
 // Browsing saved WebPs needs no WebGL. Both callers share the same module
 // and re-check cancellation before touching the one rendering context.
 let T, rad, clamp
+const MIN_NEAR = 0.0035
 async function loadThree(signal) {
   T ??= await import('./vendor/three.js')
   signal.throwIfAborted()
@@ -219,7 +220,8 @@ function prepare(root, preview, bytes) {
         : 25
   const direction = new T.Vector3().setFromSphericalCoords(1, rad(90 - clamp(el, -89.99, 89.99)), rad(az))
   const stats = { size, bytes, triangles: Math.round(triangles), meshes: meshes.length, materials: materials.size }
-  const asset = { group, meshes, span, direction, stats, ground: (-0.5 * size.y) / span }
+  // At unit span the grid fades by radius 1.45, up to half a unit below the centre.
+  const asset = { group, meshes, span, direction, stats, ground: (-0.5 * size.y) / span, radius: 1.6 }
   // Projection meshes may have wings hundreds of metres beyond the intended
   // camera. Their authored eye and target are given in the original metres.
   const xyz = (a) => Array.isArray(a) && a.length === 3 && a.every(Number.isFinite)
@@ -265,13 +267,13 @@ function frame(asset, camera, direction, fillX, fillY, authored = true) {
     const { eye, target, fov, distance } = asset.projection
     camera.position.copy(eye)
     camera.fov = fov
-    camera.near = Math.min(0.0035, 0.015 * distance)
+    camera.near = Math.min(MIN_NEAR, 0.015 * distance)
     camera.far = Math.max(60, eye.length() + 2)
     camera.lookAt(target)
     camera.updateProjectionMatrix()
     return target
   }
-  camera.near = 0.0035
+  camera.near = MIN_NEAR
   camera.far = 60
   const tx = Math.tan(rad(camera.fov / 2)) * camera.aspect * fillX
   const ty = Math.tan(rad(camera.fov / 2)) * fillY
@@ -452,6 +454,7 @@ function animationPlayer(asset, animations, request) {
   if (!clips.length) return null
 
   asset.moving = movingExtents(asset.group, clips)
+  for (const point of asset.moving) asset.radius = Math.max(asset.radius, point.length())
   const mixer = new T.AnimationMixer(root)
   let index = 0,
     action = null,
@@ -549,7 +552,7 @@ export async function inspect(model, viewport, ruler, signal, previous) {
   const clay = new T.MeshStandardMaterial({ color: 0xcabfb1, roughness: 0.82, side: T.DoubleSide })
   const wire = new T.MeshBasicMaterial({ color: 0x2c3337, wireframe: true, toneMapped: false, side: T.DoubleSide })
   plane.material.uniforms.tint.value = 0.18
-  const camera = new T.PerspectiveCamera(28, 1, 0.0035, 60)
+  const camera = new T.PerspectiveCamera(28, 1, MIN_NEAR, 60)
   const canvas = gl.domElement
   canvas.tabIndex = 0
   canvas.setAttribute(
@@ -621,8 +624,18 @@ export async function inspect(model, viewport, ruler, signal, previous) {
       shadowRest = player.atRest
       shadow.needsUpdate = true
     }
+    const distance = controls.getDistance()
+    // A fixed close-up near plane wastes depth precision on distant trim.
+    // Use half the empty space in front of the model, accounting for panning.
+    if (!asset.projection) {
+      const near = Math.max(MIN_NEAR, (distance - controls.target.length() - asset.radius) / 2)
+      if (camera.near !== near) {
+        camera.near = near
+        camera.updateProjectionMatrix()
+      }
+    }
     gl.render(scene, camera)
-    const perPixel = (2 * controls.getDistance() * asset.span * Math.tan(rad(camera.fov / 2))) / height
+    const perPixel = (2 * distance * asset.span * Math.tan(rad(camera.fov / 2))) / height
     const length = nice(perPixel * (width < 540 ? 26 : 41))
     if (scaleLabel !== length) {
       scaleLabel = length
