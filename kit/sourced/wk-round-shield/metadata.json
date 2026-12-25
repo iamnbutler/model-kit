@@ -1,0 +1,61 @@
+{
+  "id": "wk-round-shield",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Round camp shield",
+  "category": "Equipment",
+  "description": "A crimson shield edged in iron, with a raised brass boss, rim studs and a grip on the back.",
+  "tags": [
+    "shield",
+    "round",
+    "painted",
+    "soldier",
+    "camp",
+    "armour",
+    "armor",
+    "boss",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (camp_kit_c). Separated the shields for individual placement and fitted a grip behind each boss. The three colours share the same rim. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": -156,
+    "elevation": 16
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Bottom of the upright rim",
+    "Face": "−Z",
+    "Diameter": "0.614 m"
+  },
+  "defaultState": "red",
+  "states": [
+    {
+      "id": "red",
+      "name": "Red",
+      "description": "A crimson shield edged in iron, with a raised brass boss, rim studs and a grip on the back."
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "description": "A deep blue shield with a brass boss and dark iron rim."
+    },
+    {
+      "id": "linen",
+      "name": "Linen",
+      "description": "A pale linen field inside the studded iron rim."
+    }
+  ]
+}

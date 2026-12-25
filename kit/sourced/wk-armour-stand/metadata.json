@@ -1,0 +1,43 @@
+{
+  "id": "wk-armour-stand",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Camp armour stand",
+  "category": "Equipment",
+  "description": "A belted coat of armour and a brass-banded iron helm rest on a cross-footed wooden stand.",
+  "tags": [
+    "armour",
+    "armor",
+    "helmet",
+    "soldier",
+    "guard",
+    "camp",
+    "military",
+    "stand",
+    "mail",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (camp_kit_e). Fitted the sleeves, shoulder guards, belt and raised brass fittings to a single freestanding rack. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": -151,
+    "elevation": 11
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground under the post",
+    "Buckle": "−Z"
+  }
+}

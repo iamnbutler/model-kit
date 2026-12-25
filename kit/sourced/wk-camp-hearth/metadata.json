@@ -1,0 +1,57 @@
+{
+  "id": "wk-camp-hearth",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Camp cooking fire",
+  "category": "Kitchen",
+  "description": "A black iron pot hangs on a chain over a ring of stones and burning logs.",
+  "tags": [
+    "campfire",
+    "camp",
+    "cooking",
+    "hearth",
+    "soup",
+    "pot",
+    "cauldron",
+    "tripod",
+    "fire",
+    "embers",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (camp_hearth_a). Shaped each fieldstone, hung a full pot from an iron tripod and gave the flame tips and coals a separate emissive material. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": -152,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at the centre of the stone ring",
+    "Clearance": "Leave a 1.5 m clearing around the stones"
+  },
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "A black iron pot hangs on a chain over a ring of stones and burning logs."
+    },
+    {
+      "id": "cold",
+      "name": "Cold",
+      "description": "The fire has gone out. The cooking pot still hangs over the dark logs."
+    }
+  ]
+}

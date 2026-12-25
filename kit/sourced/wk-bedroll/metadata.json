@@ -1,0 +1,55 @@
+{
+  "id": "wk-bedroll",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Striped bedroll",
+  "category": "Textiles",
+  "description": "A red wool blanket lies open on a groundsheet with a cream pillow and a rolled edge.",
+  "tags": [
+    "bedroll",
+    "sleeping",
+    "bed",
+    "blanket",
+    "linen",
+    "camp",
+    "wool",
+    "pillow",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (camp_kit_a). Separated one bed from the group and added a folded hem, three woven stripes and two colours. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 32
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground under the middle of the bed",
+    "Pillow": "−Z"
+  },
+  "defaultState": "red",
+  "states": [
+    {
+      "id": "red",
+      "name": "Red",
+      "description": "A red wool blanket lies open on a groundsheet with a cream pillow and a rolled edge."
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "A deep green wool blanket with pale bands at the foot of the bed."
+    }
+  ]
+}

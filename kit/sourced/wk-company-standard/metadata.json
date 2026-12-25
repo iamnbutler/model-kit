@@ -1,0 +1,42 @@
+{
+  "id": "wk-company-standard",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Company standard",
+  "category": "Signs & decor",
+  "description": "A red swallowtail hangs from a crossbar with two tassels. Strapped stones hold the staff upright.",
+  "tags": [
+    "camp",
+    "banner",
+    "flag",
+    "sign",
+    "standard",
+    "garrison",
+    "soldier",
+    "swallowtail",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (camp_kit_h). Hung the two-sided cloth from loops on the crossbar and strapped four stone weights to the timber foot. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": -158,
+    "elevation": 10
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground beneath the staff",
+    "Banner": "−Z"
+  }
+}

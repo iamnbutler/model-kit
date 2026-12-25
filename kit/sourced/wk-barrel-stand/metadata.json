@@ -1,0 +1,44 @@
+{
+  "id": "wk-barrel-stand",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Water barrel stand",
+  "category": "Furniture",
+  "description": "Four planks form a low platform over stout legs and two cross rails.",
+  "tags": [
+    "barrel",
+    "stand",
+    "trestle",
+    "table",
+    "platform",
+    "camp",
+    "timber",
+    "water",
+    "butt",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (camp_kit_g). Made the barrel support a separate four-board stand for the kit’s oak water butt. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground between the legs",
+    "Top": "Y = 0.42 m",
+    "Planks": "Along X"
+  }
+}

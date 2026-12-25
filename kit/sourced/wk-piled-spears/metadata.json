@@ -1,0 +1,39 @@
+{
+  "id": "wk-piled-spears",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Piled spears",
+  "category": "Equipment",
+  "description": "Five wooden shafts lean together under a binding of rope, their iron points splayed above the knot.",
+  "tags": [
+    "camp",
+    "spears",
+    "pike",
+    "soldier",
+    "garrison",
+    "tripod",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (camp_kit_d). Lashed five individually turned shafts together. The matching shield is a separate prop. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": -147,
+    "elevation": 12
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground between the five iron feet"
+  }
+}

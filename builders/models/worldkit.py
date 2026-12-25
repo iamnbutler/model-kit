@@ -11,6 +11,7 @@ if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
 
 import crops
+import encampment
 import farmyard
 import harvest
 import parish
@@ -30,7 +31,14 @@ def main():
         or any(p.exists() and p.samefile(kit) for p in dest.parents)
     ):
         parser.error("Specify a new folder outside kit/")
-    models = {**parish.MODELS, **crops.MODELS, **harvest.MODELS, **farmyard.MODELS, **smithy.MODELS}
+    models = {
+        **parish.MODELS,
+        **crops.MODELS,
+        **harvest.MODELS,
+        **farmyard.MODELS,
+        **smithy.MODELS,
+        **encampment.MODELS,
+    }
     if not set(args.ids) <= models.keys():
         parser.error("Choose from " + ", ".join(sorted(models)))
     for key in dict.fromkeys(args.ids):

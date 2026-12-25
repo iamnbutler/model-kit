@@ -1,0 +1,57 @@
+{
+  "id": "wk-ridge-tent",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Ridge tent",
+  "category": "Equipment",
+  "description": "A canvas shelter with crossed poles, red bindings and an open door showing a striped bedroll.",
+  "tags": [
+    "tent",
+    "shelter",
+    "canvas",
+    "camp",
+    "soldier",
+    "bedroll",
+    "bivouac",
+    "guy",
+    "ropes",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (tent_a, tent_b). Curved the canvas between the poles and gave the two door treatments the same pegs, ties and floor. The open tent contains the red bedroll. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": -148,
+    "elevation": 15
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground below the centre of the ridge",
+    "Door": "−Z",
+    "Guy lines": "Allow 2.60 × 3.10 m including pegs"
+  },
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "A canvas shelter with crossed poles, red bindings and an open door showing a striped bedroll."
+    },
+    {
+      "id": "laced",
+      "name": "Laced",
+      "description": "A laced seam closes the front of the tent between the two ridge poles."
+    }
+  ]
+}

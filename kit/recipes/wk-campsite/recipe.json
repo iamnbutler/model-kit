@@ -1,0 +1,1007 @@
+{
+  "id": "wk-campsite",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Camp in the pines",
+  "category": "Equipment",
+  "description": "A company has stopped for breakfast in a grassy clearing. The tents face the cooking fire, with a water stand and bread oven beside the cook’s table.",
+  "tags": [
+    "camp",
+    "breakfast",
+    "campsite",
+    "tent",
+    "fire",
+    "forest",
+    "company",
+    "standard",
+    "bedroll",
+    "cook",
+    "shield",
+    "oven",
+    "outdoors",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit. See the component credits in the parts ZIP.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0. Kept the cooking fire at the centre and turned the tent doors towards it. Leaned three shields against a fallen log and split the beds, packs, table service and water stand into movable pieces. The table and cookware come from the Model Kit collection.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 32
+  },
+  "license": "CC0-1.0",
+  "parts": [
+    {
+      "id": "wk-camp-clearing"
+    },
+    {
+      "id": "wk-camp-hearth",
+      "state": "lit",
+      "translation": [
+        0.0,
+        0.0,
+        0.4
+      ]
+    },
+    {
+      "id": "wk-wall-tent",
+      "translation": [
+        0.0,
+        0.0,
+        -4.0
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "wk-ridge-tent",
+      "state": "open",
+      "translation": [
+        -4.4,
+        0.0,
+        0.6
+      ],
+      "rotation": [
+        0,
+        -0.79335334,
+        0,
+        0.60876143
+      ]
+    },
+    {
+      "id": "wk-ridge-tent",
+      "state": "laced",
+      "translation": [
+        4.4,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0,
+        0.76604444,
+        0,
+        0.64278761
+      ]
+    },
+    {
+      "id": "wk-bedroll",
+      "state": "green",
+      "translation": [
+        -2.14,
+        0.0,
+        3.0
+      ],
+      "rotation": [
+        0,
+        -0.64944805,
+        0,
+        0.76040597
+      ]
+    },
+    {
+      "id": "wk-bedroll",
+      "state": "red",
+      "translation": [
+        -2.47,
+        0.0,
+        4.01
+      ],
+      "rotation": [
+        0,
+        0.74895572,
+        0,
+        0.66262005
+      ]
+    },
+    {
+      "id": "wk-marching-pack",
+      "translation": [
+        2.6,
+        0.0,
+        -1.8
+      ],
+      "rotation": [
+        0,
+        -0.98480775,
+        0,
+        -0.17364818
+      ]
+    },
+    {
+      "id": "lb-mill-sack",
+      "state": "tied",
+      "translation": [
+        3.18,
+        0.0,
+        -1.946
+      ],
+      "rotation": [
+        0,
+        0.15643447,
+        0,
+        0.98768834
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "wk-piled-spears",
+      "translation": [
+        -2.6,
+        0.0,
+        -2.17
+      ]
+    },
+    {
+      "id": "wk-armour-stand",
+      "translation": [
+        3.2,
+        0.0,
+        -4.24
+      ],
+      "rotation": [
+        0,
+        -0.98480775,
+        0,
+        0.17364818
+      ]
+    },
+    {
+      "id": "wk-company-standard",
+      "translation": [
+        2.2,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        -0.99144486,
+        0,
+        0.13052619
+      ]
+    },
+    {
+      "id": "wk-bread-oven",
+      "state": "lit",
+      "translation": [
+        -5.6,
+        0.0,
+        -5.2
+      ],
+      "rotation": [
+        0,
+        -0.96592583,
+        0,
+        0.25881905
+      ]
+    },
+    {
+      "id": "wk-round-shield",
+      "state": "red",
+      "translation": [
+        2.234739,
+        0.009365,
+        3.502797
+      ],
+      "rotation": [
+        -0.008322972,
+        -0.980692892,
+        0.190627387,
+        -0.042817979
+      ]
+    },
+    {
+      "id": "wk-round-shield",
+      "state": "blue",
+      "translation": [
+        1.568579,
+        0.00647,
+        3.387847
+      ],
+      "rotation": [
+        -0.014775984,
+        -0.985071711,
+        0.129687151,
+        -0.11223474
+      ]
+    },
+    {
+      "id": "wk-round-shield",
+      "state": "linen",
+      "translation": [
+        0.87787,
+        0.010959,
+        3.389085
+      ],
+      "rotation": [
+        -0.033249883,
+        -0.963667451,
+        0.222480161,
+        -0.144021065
+      ]
+    },
+    {
+      "id": "lb-hollow-log",
+      "translation": [
+        1.666535,
+        0.0,
+        2.849584
+      ],
+      "rotation": [
+        0,
+        -0.99939083,
+        0,
+        -0.0348995
+      ]
+    },
+    {
+      "id": "tw-market-trestle-table",
+      "translation": [
+        -3.4,
+        0.0,
+        -4.6
+      ],
+      "rotation": [
+        0,
+        -0.99904822,
+        0,
+        0.04361939
+      ]
+    },
+    {
+      "id": "tw-oak-cutting-board",
+      "translation": [
+        -3.452773,
+        0.835,
+        -4.629513
+      ],
+      "rotation": [
+        0,
+        -0.99862953,
+        0,
+        -0.05233596
+      ]
+    },
+    {
+      "id": "tw-scored-loaf",
+      "translation": [
+        -3.452773,
+        0.87304,
+        -4.629513
+      ],
+      "rotation": [
+        0,
+        -0.9945219,
+        0,
+        0.10452846
+      ]
+    },
+    {
+      "id": "tw-tin-camping-mug",
+      "translation": [
+        -4.000305,
+        0.835,
+        -4.69203
+      ],
+      "rotation": [
+        0,
+        -0.95371695,
+        0,
+        0.3007058
+      ]
+    },
+    {
+      "id": "tw-copper-kettle",
+      "translation": [
+        -4.375288,
+        0.835,
+        -4.457456
+      ],
+      "rotation": [
+        0,
+        -0.67559021,
+        0,
+        0.73727734
+      ]
+    },
+    {
+      "id": "tw-red-apple",
+      "translation": [
+        -2.964512,
+        0.835,
+        -4.762574
+      ],
+      "rotation": [
+        0,
+        -0.98162718,
+        0,
+        0.190809
+      ]
+    },
+    {
+      "id": "tw-pear",
+      "translation": [
+        -2.871843,
+        0.835,
+        -4.563894
+      ],
+      "rotation": [
+        0,
+        -0.99904822,
+        0,
+        0.04361939
+      ]
+    },
+    {
+      "id": "tw-tin-camping-mug",
+      "translation": [
+        -2.440292,
+        0.835,
+        -4.553467
+      ],
+      "rotation": [
+        0,
+        -0.95105652,
+        0,
+        -0.30901699
+      ]
+    },
+    {
+      "id": "wk-wooden-pail",
+      "translation": [
+        -3.557946,
+        0.0,
+        -4.63838
+      ],
+      "rotation": [
+        0,
+        -0.9612617,
+        0,
+        -0.27563736
+      ]
+    },
+    {
+      "id": "wk-barrel-stand",
+      "translation": [
+        -4.662,
+        0.0,
+        -3.019
+      ],
+      "rotation": [
+        0,
+        0.5,
+        0,
+        0.8660254
+      ]
+    },
+    {
+      "id": "lb-oak-rain-butt",
+      "state": "room",
+      "translation": [
+        -4.662,
+        0.42,
+        -3.019
+      ],
+      "rotation": [
+        0,
+        0.5,
+        0,
+        0.8660254
+      ]
+    },
+    {
+      "id": "wk-wooden-pail",
+      "translation": [
+        -4.229853,
+        0.0,
+        -2.7695
+      ],
+      "rotation": [
+        0,
+        0.64278761,
+        0,
+        0.76604444
+      ]
+    },
+    {
+      "id": "tw-mountain-spruce",
+      "translation": [
+        -5.2,
+        0.0,
+        4.48
+      ],
+      "rotation": [
+        0,
+        0.0348995,
+        0,
+        0.99939083
+      ],
+      "scale": [
+        0.94,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "tw-mountain-spruce",
+      "translation": [
+        5.2,
+        0.0,
+        -4.8
+      ],
+      "rotation": [
+        0,
+        0.4305111,
+        0,
+        0.90258528
+      ],
+      "scale": [
+        1.08,
+        1.08,
+        1.08
+      ]
+    },
+    {
+      "id": "lb-hollow-log",
+      "state": "brackets",
+      "translation": [
+        4.6,
+        0.0,
+        5.0
+      ],
+      "rotation": [
+        0,
+        -0.17364818,
+        0,
+        0.98480775
+      ]
+    },
+    {
+      "id": "lb-glacial-erratic",
+      "translation": [
+        -6.63,
+        0.0,
+        1.8
+      ],
+      "rotation": [
+        0,
+        0.32556815,
+        0,
+        0.94551858
+      ],
+      "scale": [
+        0.73,
+        0.73,
+        0.73
+      ]
+    },
+    {
+      "id": "lb-sword-fern",
+      "state": "room",
+      "translation": [
+        6.6,
+        0.0,
+        2.6
+      ],
+      "rotation": [
+        0,
+        0.01745241,
+        0,
+        0.9998477
+      ]
+    },
+    {
+      "id": "lb-sword-fern",
+      "state": "room",
+      "translation": [
+        -1.03,
+        0.0,
+        5.75
+      ],
+      "rotation": [
+        0,
+        -0.06975647,
+        0,
+        0.99756405
+      ]
+    },
+    {
+      "id": "tw-red-woodland-mushroom",
+      "translation": [
+        5.6,
+        0.0,
+        3.8
+      ]
+    },
+    {
+      "id": "tw-red-woodland-mushroom",
+      "translation": [
+        5.29,
+        0.0,
+        3.9
+      ],
+      "rotation": [
+        0,
+        0.23344536,
+        0,
+        0.97236992
+      ],
+      "scale": [
+        0.63,
+        0.63,
+        0.63
+      ]
+    },
+    {
+      "id": "tw-red-woodland-mushroom",
+      "translation": [
+        5.44,
+        0.0,
+        3.64
+      ],
+      "rotation": [
+        0,
+        -0.52249856,
+        0,
+        0.85264016
+      ],
+      "scale": [
+        0.71,
+        0.71,
+        0.71
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        1.473,
+        0.0,
+        6.87
+      ],
+      "rotation": [
+        0,
+        0.5591929,
+        0,
+        0.82903757
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        5.99,
+        0.0,
+        5.79
+      ],
+      "rotation": [
+        0,
+        0.64278761,
+        0,
+        0.76604444
+      ],
+      "scale": [
+        0.8878150333143977,
+        0.8878150333143977,
+        0.8878150333143977
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -6.28,
+        0.0,
+        2.62
+      ],
+      "rotation": [
+        0,
+        0.25881905,
+        0,
+        0.96592583
+      ],
+      "scale": [
+        0.9186302605431642,
+        0.9186302605431642,
+        0.9186302605431642
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        5.5,
+        0.0,
+        -4.16
+      ],
+      "scale": [
+        0.9367415847655679,
+        0.9367415847655679,
+        0.9367415847655679
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -5.16,
+        0.0,
+        3.78
+      ],
+      "rotation": [
+        0,
+        0.25881905,
+        0,
+        0.96592583
+      ],
+      "scale": [
+        0.9387964832836436,
+        0.9387964832836436,
+        0.9387964832836436
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        5.97,
+        0.0,
+        -1.33
+      ],
+      "rotation": [
+        0,
+        0.60876143,
+        0,
+        0.79335334
+      ],
+      "scale": [
+        0.9244145811541093,
+        0.9244145811541093,
+        0.9244145811541093
+      ]
+    },
+    {
+      "id": "lb-verge-grass",
+      "state": "distant",
+      "translation": [
+        -2.64,
+        0.0,
+        -7.03
+      ],
+      "rotation": [
+        0,
+        0.9862856,
+        0,
+        0.16504761
+      ],
+      "scale": [
+        0.8962580610388782,
+        0.8962580610388782,
+        0.8962580610388782
+      ]
+    },
+    {
+      "id": "lb-berry-yew",
+      "state": "yard",
+      "translation": [
+        6.86,
+        0.0,
+        -3.23
+      ],
+      "rotation": [
+        0,
+        0.80385686,
+        0,
+        0.59482279
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "lb-berry-yew",
+      "state": "yard",
+      "translation": [
+        -6.61,
+        0.0,
+        5.67
+      ],
+      "rotation": [
+        0,
+        0.11320321,
+        0,
+        0.99357186
+      ],
+      "scale": [
+        0.66,
+        0.66,
+        0.66
+      ]
+    },
+    {
+      "id": "lb-creeping-juniper",
+      "state": "distant",
+      "translation": [
+        -5.02,
+        0.0,
+        6.22
+      ],
+      "rotation": [
+        0,
+        0.62932039,
+        0,
+        0.77714596
+      ],
+      "scale": [
+        0.61,
+        0.61,
+        0.61
+      ]
+    },
+    {
+      "id": "lb-creeping-juniper",
+      "state": "distant",
+      "translation": [
+        6.53,
+        0.0,
+        -5.22
+      ],
+      "rotation": [
+        0,
+        -0.40673664,
+        0,
+        0.91354546
+      ],
+      "scale": [
+        0.71,
+        0.71,
+        0.71
+      ]
+    },
+    {
+      "id": "mb-fellside-shrub",
+      "translation": [
+        5.33,
+        0.0,
+        -6.42
+      ],
+      "rotation": [
+        0,
+        0.31730466,
+        0,
+        0.94832366
+      ],
+      "scale": [
+        1.32,
+        1.32,
+        1.32
+      ]
+    },
+    {
+      "id": "lb-oak-stump",
+      "state": "cut",
+      "translation": [
+        -4.7,
+        0.0,
+        -6.52
+      ],
+      "rotation": [
+        0,
+        0.89493436,
+        0,
+        0.44619781
+      ],
+      "scale": [
+        1.03,
+        1.03,
+        1.03
+      ]
+    },
+    {
+      "id": "lb-sword-fern",
+      "state": "room",
+      "translation": [
+        -5.82,
+        0.0,
+        -6.42
+      ],
+      "rotation": [
+        0,
+        0.59482279,
+        0,
+        0.80385686
+      ],
+      "scale": [
+        0.809,
+        0.809,
+        0.809
+      ]
+    },
+    {
+      "id": "lb-sword-fern",
+      "state": "room",
+      "translation": [
+        -5.92,
+        0.0,
+        3.37
+      ],
+      "rotation": [
+        0,
+        0.57357644,
+        0,
+        0.81915204
+      ],
+      "scale": [
+        0.793,
+        0.793,
+        0.793
+      ]
+    },
+    {
+      "id": "lb-sword-fern",
+      "state": "room",
+      "translation": [
+        6.94,
+        0.0,
+        -6.73
+      ],
+      "rotation": [
+        0,
+        0.06104854,
+        0,
+        0.9981348
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "id": "mb-fellside-shrub",
+      "translation": [
+        -7.1,
+        0.0,
+        0.764
+      ],
+      "rotation": [
+        0,
+        0.25038,
+        0,
+        0.96814764
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ]
+    },
+    {
+      "id": "mb-fellside-shrub",
+      "translation": [
+        -7.53,
+        0.0,
+        2.469
+      ],
+      "rotation": [
+        0,
+        0.19936793,
+        0,
+        0.9799247
+      ],
+      "scale": [
+        0.84,
+        0.84,
+        0.84
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        -3.165,
+        0.0,
+        -6.24
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        -2.816,
+        0.0,
+        -6.24
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        -2.468,
+        0.0,
+        -6.24
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        -2.9905,
+        0.274435,
+        -6.24
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "tw-split-firewood-log",
+      "translation": [
+        -2.642,
+        0.274435,
+        -6.24
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    }
+  ]
+}

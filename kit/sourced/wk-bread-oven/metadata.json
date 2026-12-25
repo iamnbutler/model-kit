@@ -1,0 +1,57 @@
+{
+  "id": "wk-bread-oven",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Camp bread oven",
+  "category": "Kitchen",
+  "description": "A small brick chimney rises from a clay dome. A stepped stone arch frames the fire.",
+  "tags": [
+    "camp",
+    "kitchen",
+    "bread",
+    "bakery",
+    "clay",
+    "oven",
+    "chimney",
+    "wood",
+    "fire",
+    "embers",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (camp_oven_a). Built a round hearth, a cut stone mouth and a capped chimney. The ember material appears only in the lit state. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": -142,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground under the oven",
+    "Mouth": "−Z"
+  },
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "A small brick chimney rises from a clay dome. A stepped stone arch frames the fire."
+    },
+    {
+      "id": "cold",
+      "name": "Cold",
+      "description": "Stacked wood rests on the hearth under the cold arch."
+    }
+  ]
+}

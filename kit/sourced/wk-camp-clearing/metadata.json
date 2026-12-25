@@ -1,0 +1,47 @@
+{
+  "id": "wk-camp-clearing",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Woodland clearing",
+  "category": "Terrain",
+  "description": "A narrow footpath leads to a circle of worn ground in a meadow of scattered clover.",
+  "tags": [
+    "camp",
+    "campsite",
+    "clearing",
+    "path",
+    "trail",
+    "yard",
+    "woodland",
+    "dirt",
+    "meadow",
+    "ground",
+    "grass",
+    "terrain",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted the earth circle and footpath from the World Kit 1.7.0 campsite recipe. Extended the approach half a metre to the edge of a sixteen-metre square. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 45
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Centre of the grass surface",
+    "Footprint": "16 × 16 m, four 4 m tiles per side",
+    "Clearing": "3.2 m radius around X = 0 m, Z = 0.40 m",
+    "Entrance": "One metre wide at X = 0.60 m, Z = 8 m"
+  }
+}

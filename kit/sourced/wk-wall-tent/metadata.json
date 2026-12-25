@@ -1,0 +1,44 @@
+{
+  "id": "wk-wall-tent",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Officer’s wall tent",
+  "category": "Equipment",
+  "description": "Gold finials and a teal valance mark a furnished canvas tent. Inside are a map desk, cot, chest and iron stove.",
+  "tags": [
+    "tent",
+    "canvas",
+    "officer",
+    "soldier",
+    "camp",
+    "map",
+    "desk",
+    "command",
+    "shelter",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (tent_large_a). Drew a shallow sweep in the roof, fitted a collar around the stove pipe and built the cot, folding desk, rolled chart and compass inside the walls. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": 154,
+    "elevation": 12
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground below the centre of the ridge",
+    "Door": "−Z",
+    "Guy lines": "Allow 3.65 × 5.10 m including pegs"
+  }
+}

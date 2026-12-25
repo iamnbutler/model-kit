@@ -1,0 +1,43 @@
+{
+  "id": "wk-marching-pack",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Marching pack",
+  "category": "Containers",
+  "description": "A crimson blanket is strapped across a buckled leather pack with a small canvas pocket.",
+  "tags": [
+    "backpack",
+    "pack",
+    "camp",
+    "rucksack",
+    "leather",
+    "blanket",
+    "bag",
+    "luggage",
+    "soldier",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (camp_kit_b). Separated the pack and blanket roll from the pile of bags and modelled the straps, catches and pocket. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": -151,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground under the pack",
+    "Pocket": "−Z"
+  }
+}

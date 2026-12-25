@@ -175,7 +175,13 @@ The wall and paving snap to 2.5 m centres. The bell tower uses a 7 m base,
 6 m intermediate stages and a separate belfry. The small boats float at
 Y = −0.30 m.
 
+[Camp in the pines](../kit/recipes/wk-campsite/recipe.json) uses
+[encampment.py](models/encampment.py) for its tents, provisions and clearing.
+The tents face −Z. The hearth and oven have lit and cold states.
+The clearing spans four 4 m tiles per side with the path on the +Z edge.
+
 ```sh
+python builders/models/worldkit.py -o _work/camp wk-ridge-tent wk-camp-hearth
 python builders/models/worldkit.py -o _work/parish wk-parish-chapel wk-lychgate
 python builders/models/watchtowers.py -o _work/towers wk-slender-bell-tower
 python builders/models/shipwright.py -o _work/boats

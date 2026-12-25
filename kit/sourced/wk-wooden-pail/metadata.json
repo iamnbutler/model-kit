@@ -1,0 +1,41 @@
+{
+  "id": "wk-wooden-pail",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Iron-hooped pail",
+  "category": "Containers",
+  "description": "An open wooden bucket with two dark hoops and an arched handle with a wooden grip.",
+  "tags": [
+    "bucket",
+    "pail",
+    "water",
+    "camp",
+    "well",
+    "wooden",
+    "iron",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/camp",
+    "https://world-kit.iamnbutler.workers.dev/recipes/campsite",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (camp_kit_g). Separated the pail from the stand and shaped the interior, tapered staves, two pivots and carrying handle. Editable source in builders/models/encampment.py.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Centre of the base",
+    "Handle": "Spans X"
+  }
+}
