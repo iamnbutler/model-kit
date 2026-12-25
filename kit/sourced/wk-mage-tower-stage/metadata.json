@@ -1,0 +1,58 @@
+{
+  "id": "wk-mage-tower-stage",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Mage tower stages",
+  "category": "Architecture",
+  "tags": [
+    "mage",
+    "tower",
+    "stage",
+    "wizard",
+    "shaft",
+    "parapet",
+    "roof",
+    "stylized"
+  ],
+  "description": "An octagonal door stage, a repeatable shaft and a roofed gallery with a gilt orb.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. An octagonal door stage, a repeatable shaft and a roofed gallery with a gilt orb.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/tower_mage_base_a",
+    "https://world-kit.iamnbutler.workers.dev/p/tower_mage_shaft_a",
+    "https://world-kit.iamnbutler.workers.dev/p/tower_mage_top_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. tower_mage_base_a, tower_mage_shaft_a, tower_mage_top_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/towerworks.py.",
+  "notes": "Stack at the same centre. Start with the 6 m base and add 8 m per shaft before capping with the 9 m gallery. Rotate alternate shafts by 45° to stagger the lancets.",
+  "preview": {
+    "azimuth": -148,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "base",
+  "states": [
+    {
+      "id": "base",
+      "name": "Base",
+      "description": "An octagonal door stage, a repeatable shaft and a roofed gallery with a gilt orb."
+    },
+    {
+      "id": "shaft",
+      "name": "Shaft",
+      "description": "An octagonal door stage, a repeatable shaft and a roofed gallery with a gilt orb."
+    },
+    {
+      "id": "gallery",
+      "name": "Gallery",
+      "description": "An octagonal door stage, a repeatable shaft and a roofed gallery with a gilt orb."
+    }
+  ]
+}

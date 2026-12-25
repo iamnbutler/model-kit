@@ -1,0 +1,69 @@
+{
+  "id": "wk-corner-turret",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Corbelled corner turret",
+  "category": "Architecture",
+  "tags": [
+    "turret",
+    "corner",
+    "tower",
+    "roof",
+    "drum",
+    "pennant",
+    "timber",
+    "oriel",
+    "stylized"
+  ],
+  "description": "One or two tiers of casements above a stepped corbel. A pennant flies from the clay cone.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. One or two tiers of casements above a stepped corbel. A pennant flies from the clay cone.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/wall_turret_corner_u_a",
+    "https://world-kit.iamnbutler.workers.dev/p/wall_turret_corner_u_tall_a",
+    "https://world-kit.iamnbutler.workers.dev/p/wall_turret_corner_cap_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. wall_turret_corner_u_a, wall_turret_corner_u_tall_a, wall_turret_corner_cap_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/towerworks.py.",
+  "notes": "Place at the upper floor corner, outside toward +X and −Z. Allow 1.4 m below the floor. Seat the separate cap 2.8 m above the short drum pivot or 5.6 m above the tall one.",
+  "preview": {
+    "azimuth": 133,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "single",
+  "states": [
+    {
+      "id": "single",
+      "name": "One storey",
+      "description": "One or two tiers of casements above a stepped corbel. A pennant flies from the clay cone."
+    },
+    {
+      "id": "double",
+      "name": "Two storeys",
+      "description": "One or two tiers of casements above a stepped corbel. A pennant flies from the clay cone."
+    },
+    {
+      "id": "drum",
+      "name": "Short drum",
+      "description": "One or two tiers of casements above a stepped corbel. A pennant flies from the clay cone."
+    },
+    {
+      "id": "tall-drum",
+      "name": "Tall drum",
+      "description": "One or two tiers of casements above a stepped corbel. A pennant flies from the clay cone."
+    },
+    {
+      "id": "cap",
+      "name": "Tile cap",
+      "description": "One or two tiers of casements above a stepped corbel. A pennant flies from the clay cone."
+    }
+  ]
+}

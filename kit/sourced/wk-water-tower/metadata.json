@@ -1,0 +1,39 @@
+{
+  "id": "wk-water-tower",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Trestle water tower",
+  "category": "Buildings",
+  "tags": [
+    "water",
+    "tower",
+    "tank",
+    "trestle",
+    "timber",
+    "ladder",
+    "trough",
+    "valve",
+    "stylized"
+  ],
+  "description": "Three riveted hoops hold a staved tank on a cross-braced stand. A red handwheel controls the pipe above the trough.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Three riveted hoops hold a staved tank on a cross-braced stand. A red handwheel controls the pipe above the trough.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/water_tower_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. water_tower_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/towerworks.py.",
+  "notes": "Centre of the four footings at ground level. Leave the −Z side clear for the trough and +X for the ladder. Fixed fittings.",
+  "preview": {
+    "azimuth": 141,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}
