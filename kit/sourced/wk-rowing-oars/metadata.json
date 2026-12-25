@@ -1,0 +1,42 @@
+{
+  "id": "wk-rowing-oars",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Blue-bladed rowing oars",
+  "category": "Waterfront",
+  "tags": [
+    "boat",
+    "rowing",
+    "oars",
+    "paddles",
+    "harbour",
+    "ash",
+    "blue",
+    "stylized"
+  ],
+  "description": "A pair of ash oars with leather collars, cream bands across the blades and turned grips.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A pair of ash oars with leather collars, cream bands across the blades and turned grips.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. oars_a. Rebuilt from the source proportions with new joinery, fittings and finishes. Editable in builders/models/shipwright.py.",
+  "notes": "Origin · Ground between the oars. Wall · Lean against +Z, 0.30 m from origin.",
+  "preview": {
+    "azimuth": -135,
+    "elevation": 12
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground between the oars",
+    "Wall": "Lean against +Z, 0.30 m from origin"
+  }
+}

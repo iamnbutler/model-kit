@@ -1,0 +1,46 @@
+{
+  "id": "wk-harbour-rowboat",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Harbour rowboat",
+  "category": "Transport",
+  "tags": [
+    "boat",
+    "rowboat",
+    "skiff",
+    "dinghy",
+    "oars",
+    "rowing",
+    "harbour",
+    "clinker",
+    "teal",
+    "stylized"
+  ],
+  "description": "A little double-ended rowing boat with a teal sheer, iron rowlocks and two red blades shipped across the seats.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A little double-ended rowing boat with a teal sheer, iron rowlocks and two red blades shipped across the seats.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. dock_boat_row_a. Rebuilt from the source proportions with new joinery, fittings and finishes. Editable in builders/models/shipwright.py.",
+  "notes": "Origin · Harbour datum, amidships. Waterline · Y −0.30 m. Bow · +X. Mooring · At −X.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 32
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Harbour datum, amidships",
+    "Waterline": "Y −0.30 m",
+    "Bow": "+X",
+    "Mooring": "At −X"
+  }
+}

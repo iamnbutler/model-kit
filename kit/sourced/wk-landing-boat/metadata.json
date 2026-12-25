@@ -1,0 +1,47 @@
+{
+  "id": "wk-landing-boat",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Lantern landing boat",
+  "category": "Transport",
+  "tags": [
+    "boat",
+    "rowboat",
+    "landing",
+    "rowing",
+    "harbour",
+    "lantern",
+    "night",
+    "light",
+    "oars",
+    "blue",
+    "stylized"
+  ],
+  "description": "A clinker rowing boat with a brass storm lantern on the bow post and two green-bladed oars.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A clinker rowing boat with a brass storm lantern on the bow post and two green-bladed oars.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. boat_landing_a. Lofted a new hull on the original stations. Fitted new floorboards, oars and the Model Kit storm lantern. Editable in builders/models/shipwright.py.",
+  "notes": "Origin · Harbour datum, amidships. Waterline · Y −0.30 m. Bow · +X. Lantern · X 1.70 m, Y 0.88 m.",
+  "preview": {
+    "azimuth": 27,
+    "elevation": 27
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Harbour datum, amidships",
+    "Waterline": "Y −0.30 m",
+    "Bow": "+X",
+    "Lantern": "X 1.70 m, Y 0.88 m"
+  }
+}

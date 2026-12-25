@@ -1,0 +1,67 @@
+{
+  "id": "wk-canopy-trader",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Canopy trading boat",
+  "category": "Transport",
+  "tags": [
+    "boat",
+    "trader",
+    "trading",
+    "market",
+    "barge",
+    "harbour",
+    "canopy",
+    "canvas",
+    "striped",
+    "fruit",
+    "cargo",
+    "clinker",
+    "stylized"
+  ],
+  "description": "Striped canvas shelters four baskets of fruit, two chests, a cask and a sack in a green trading boat.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Striped canvas shelters four baskets of fruit, two chests, a cask and a sack in a green trading boat.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. boat_canopy_a, boat_canopy_cloth_a. Rebuilt from the source proportions with new joinery, fittings and finishes. Editable in builders/models/shipwright.py.",
+  "notes": "Origin · Harbour datum, amidships. Waterline · Y −0.30 m. Bow · +X. Quay · Along −Z, lines reach Z −1.11 m.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Harbour datum, amidships",
+    "Waterline": "Y −0.30 m",
+    "Bow": "+X",
+    "Quay": "Along −Z, lines reach Z −1.11 m"
+  },
+  "defaultState": "covered",
+  "states": [
+    {
+      "id": "covered",
+      "name": "Covered",
+      "description": "Striped canvas shelters four baskets of fruit, two chests, a cask and a sack in a green trading boat."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Cargo aboard with the striped canvas lifted from the three hoops."
+    },
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "Empty hold with the hoops still in place."
+    }
+  ]
+}

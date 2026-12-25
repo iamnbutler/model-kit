@@ -1,0 +1,45 @@
+{
+  "id": "wk-upturned-dinghy",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Upturned dinghy",
+  "category": "Transport",
+  "tags": [
+    "boat",
+    "rowboat",
+    "dinghy",
+    "beach",
+    "upturned",
+    "keel",
+    "harbour",
+    "shore",
+    "blue",
+    "stylized"
+  ],
+  "description": "A blue clinker dinghy airing on the quay with its stern propped on a strapped timber block.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A blue clinker dinghy airing on the quay with its stern propped on a strapped timber block.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. boat_upturned_a. Rebuilt from the source proportions with new joinery, fittings and finishes. Editable in builders/models/shipwright.py.",
+  "notes": "Origin · Ground beneath the hull. Bow · +X. Stern · Raised at −X.",
+  "preview": {
+    "azimuth": -31,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground beneath the hull",
+    "Bow": "+X",
+    "Stern": "Raised at −X"
+  }
+}

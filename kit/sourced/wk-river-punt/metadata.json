@@ -1,0 +1,44 @@
+{
+  "id": "wk-river-punt",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "River punt",
+  "category": "Transport",
+  "tags": [
+    "boat",
+    "punt",
+    "pole",
+    "flat-bottom",
+    "red",
+    "river",
+    "harbour",
+    "stylized"
+  ],
+  "description": "A shallow red punt with a broad flat bottom, two thwarts and an iron-shod pole.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A shallow red punt with a broad flat bottom, two thwarts and an iron-shod pole.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/boats",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. dock_punt_a. Rebuilt from the source proportions with new joinery, fittings and finishes. Editable in builders/models/shipwright.py.",
+  "notes": "Origin · Harbour datum, amidships. Waterline · Y −0.30 m. Bow · +X. Mooring · Square end at −X.",
+  "preview": {
+    "azimuth": 38,
+    "elevation": 32
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Harbour datum, amidships",
+    "Waterline": "Y −0.30 m",
+    "Bow": "+X",
+    "Mooring": "Square end at −X"
+  }
+}
