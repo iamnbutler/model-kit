@@ -1,0 +1,32 @@
+{
+  "id": "town-garden-bungalow",
+  "name": "Garden bungalow",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_homes.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "A low green hip roof extends out over a railed veranda with window boxes and clay pots.",
+  "tags": [
+    "bungalow",
+    "veranda",
+    "house",
+    "garden",
+    "porch",
+    "residential",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": -31,
+    "elevation": 19
+  }
+}

@@ -13,6 +13,7 @@ from pathlib import Path
 def main():
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
     import town_civic
+    import town_homes
     import town_shops
     import town_square
     import town_trades
@@ -25,12 +26,16 @@ def main():
         "town-" + key: (module, func, name, tags, description, view)
         for module in (
             town_square,
+            town_homes,
             town_trades,
             town_shops,
             town_civic,
         )
         for key, func, name, tags, description, view in module.PLANS
     }
+    unknown = set(args.ids) - plans.keys()
+    if unknown:
+        parser.error("Unknown building " + ", ".join(sorted(unknown)))
     for key in args.ids or plans:
         module, func, name, tags, description, view = plans[key]
         target = args.o / key
@@ -38,6 +43,8 @@ def main():
         model = func()
         triangles = sum(len(f[0]) - 2 for f in model.faces)
         glb = model.glb(key)
+        if triangles >= 6000 or len(glb) >= 2_000_000:
+            raise ValueError(f"{key} exceeds the building budget")
         print(key, triangles, len(glb), flush=True)
         data = dict(
             id=key,

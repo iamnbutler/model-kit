@@ -1,0 +1,31 @@
+{
+  "id": "town-courtyard-flats",
+  "name": "Courtyard flats",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_homes.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "Low wings enclose a shared entrance court in front of a three-storey block of flats.",
+  "tags": [
+    "courtyard",
+    "apartments",
+    "housing",
+    "flats",
+    "residential",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 20,
+    "elevation": 23
+  }
+}

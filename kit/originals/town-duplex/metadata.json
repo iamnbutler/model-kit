@@ -1,0 +1,32 @@
+{
+  "id": "town-duplex",
+  "name": "Dormer duplex",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_homes.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "Two separate front doors and twin dormer windows share a sweeping clay roof.",
+  "tags": [
+    "duplex",
+    "two",
+    "family",
+    "house",
+    "residential",
+    "semidetached",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": -25,
+    "elevation": 18
+  }
+}

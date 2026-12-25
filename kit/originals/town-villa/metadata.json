@@ -1,0 +1,32 @@
+{
+  "id": "town-villa",
+  "name": "Double-fronted villa",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_homes.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "Two glazed bays and paired chimney pots frame the arched entrance to a tall family home.",
+  "tags": [
+    "villa",
+    "house",
+    "residential",
+    "bay",
+    "windows",
+    "shutters",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 16
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "town-stair-house",
+  "name": "Side stair house",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_homes.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "An outside stair leads from the lane to a sheltered landing for the upper flat.",
+  "tags": [
+    "house",
+    "stair",
+    "flats",
+    "residential",
+    "housing",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 58,
+    "elevation": 16
+  }
+}
