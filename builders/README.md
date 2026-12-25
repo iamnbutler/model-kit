@@ -49,7 +49,8 @@ wall facing +Z, then use `elevation` to place it on another side.
 Use [exteriors.py](models/exteriors.py) for the eight cottages in
 [cottages.py](models/cottages.py), the shops and town hall in
 [shops.py](models/shops.py), the Minebound houses in
-[crofts.py](models/crofts.py), or the riverside terraces in
+[crofts.py](models/crofts.py), the harbour buildings in
+[coast.py](models/coast.py) or the riverside terraces in
 [rows.py](models/rows.py). Pass one or more IDs. The command
 writes the GLBs under the selected directory, one folder per ID.
 
@@ -65,6 +66,18 @@ face the lane. Each end has its own distant version, at the same pivot.
 log racks to the Thimblewick parts above. A roof profile runs from eave
 to ridge. Pass it to `pitched`, `rake` and `flashing` so the plaster,
 bargeboards and chimney skirt follow the same roof.
+
+## Rebuild the waterfront
+
+`coast-baths` is a single model. Its upper node uses the same lodging
+as `coast-pensione`, with lighter joinery to leave room for the arcade.
+The promenade is at Y = 0 and the rooms start at Y = 3.66 m.
+The [original plan](plans/coast-baths.json) keeps the individual part
+IDs and their placements for anyone assembling the quay by hand.
+
+```sh
+python builders/models/exteriors.py -o _work/waterfront coast-baths coast-belfry
+```
 
 ## Edit a planting or terrain tile
 

@@ -24,7 +24,7 @@
   "createdFor": "Thimblewick",
   "scale": "Metres, Y up.",
   "license": "CC0-1.0",
-  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets. Model Kit revision by Codex. Rebuilt all four elevations. Editable source in builders/models/coast.py.",
   "preview": {
     "azimuth": 35,
     "elevation": 10
@@ -44,5 +44,6 @@
       "name": "Distant",
       "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
     }
-  ]
+  ],
+  "summary": "A bronze bell hangs between four open arches above the harbour clocks. All four dials show 6.52."
 }

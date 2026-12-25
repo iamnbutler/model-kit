@@ -27,7 +27,7 @@
   "createdFor": "Thimblewick",
   "scale": "Metres, Y up.",
   "license": "CC0-1.0",
-  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets. Model Kit revision by Codex. Rebuilt all four elevations. Editable source in builders/models/coast.py.",
   "preview": {
     "azimuth": 33,
     "elevation": 19
@@ -57,5 +57,6 @@
       "name": "Distant",
       "description": "Simpler silhouette for repetition at a distance. Same pivot and axes."
     }
-  ]
+  ],
+  "summary": "A wrought iron balcony, flower boxes and louvred shutters under a terracotta hip roof. Choose cream, rose or ochre plaster."
 }

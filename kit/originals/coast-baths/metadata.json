@@ -1,0 +1,38 @@
+{
+  "id": "coast-baths",
+  "kind": "model",
+  "name": "Lodgings above the baths",
+  "category": "Buildings",
+  "tags": [
+    "bathing",
+    "sea",
+    "baths",
+    "arcade",
+    "lodging",
+    "waterfront",
+    "loggia",
+    "hotel",
+    "terrace",
+    "mosaic",
+    "seaside",
+    "coast-express",
+    "low-poly"
+  ],
+  "description": "Three open arches across a tiled promenade, a fanlight door and two arched lights beneath a shuttered lodging.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "license": "CC0-1.0",
+  "provenance": "Thimblewick. Original arrangement of CC0 parts. Original parts by Thimblewick and Thimblewick workshop. The component plan is in builders/plans/coast-baths.json. Model Kit revision by Codex. Rebuilt all four elevations. Editable source in builders/models/coast.py.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 11
+  },
+  "placement": {
+    "Front": "Arcade runs along X at Z zero",
+    "Upper floors": "The lodging has a separate pivot 3.66 m above the arcade"
+  },
+  "summary": "A three-bay loggia on a stone quay, with a fan mosaic, bathing ring and shuttered rooms above."
+}
