@@ -1,0 +1,44 @@
+{
+  "id": "wk-flagstone-walk",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Flagstone walk",
+  "category": "Architecture",
+  "description": "A 2.5 m stretch of footpath in staggered rows of warm stone with clipped corners.",
+  "tags": [
+    "flagstone",
+    "path",
+    "garden",
+    "pavement",
+    "walking",
+    "paving",
+    "stone",
+    "village",
+    "churchyard",
+    "modular",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/harbour-quay",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (ground_flag_tile_a). Re-cut the quay paving into a narrow garden path with varied slab widths. Editable source in builders/models/parish.py.",
+  "preview": {
+    "azimuth": 34,
+    "elevation": 46
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at midspan",
+    "Run": "Snap centres 2.5 m apart along Z",
+    "Width": "1.44 m"
+  }
+}

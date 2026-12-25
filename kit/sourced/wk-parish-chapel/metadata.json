@@ -1,0 +1,65 @@
+{
+  "id": "wk-parish-chapel",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Parish chapel",
+  "category": "Buildings",
+  "description": "A limestone chapel with nine leaded windows, two rose windows and a bronze bell under a green tiled roof.",
+  "tags": [
+    "chapel",
+    "church",
+    "parish",
+    "country",
+    "stained-glass",
+    "bell",
+    "tower",
+    "stone",
+    "nave",
+    "vaulted",
+    "roof",
+    "village",
+    "chapel-yard",
+    "sacred",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/chapel",
+    "https://world-kit.iamnbutler.workers.dev/c/church",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (wall_lancet_a, window_lancet_a, chapel_door_a, bellcote_a, cross_ridge_a). Rebuilt the four-bay plan as one building with individually laid tiles, jewel-coloured glass, fitted quoins, lanterns and a bellcote. Editable source in builders/models/parish.py.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 15
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at the centre of the 10 × 7.5 m nave",
+    "Entry": "Faces +Z between two lanterns",
+    "Ridge": "Along X, 7.01 m above the floor"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A limestone chapel with nine leaded windows, two rose windows and a bronze bell under a green tiled roof.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The same building with broader roof courses, simpler stonework and fewer window fittings."
+    }
+  ]
+}

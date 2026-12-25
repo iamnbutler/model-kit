@@ -1,0 +1,61 @@
+{
+  "id": "wk-churchyard-wall",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Coped garden wall",
+  "category": "Architecture",
+  "description": "A 2.5 m run of coursed stone with alternating joints and a projecting coping on both sides.",
+  "tags": [
+    "wall",
+    "masonry",
+    "garden",
+    "boundary",
+    "churchyard",
+    "stone",
+    "coping",
+    "village",
+    "modular",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/chapel",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (lowwall_span_a, lowwall_span_b, lowwall_span_c). Laid four courses in running bond with a fitted coping. The planted version uses the same vine as the market buildings. Editable source in builders/models/parish.py.",
+  "preview": {
+    "azimuth": -27,
+    "elevation": 21
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at midspan",
+    "Run": "Snap centres 2.5 m apart along X",
+    "Vine": "On the +Z face"
+  },
+  "defaultState": "coping",
+  "states": [
+    {
+      "id": "coping",
+      "name": "Sandstone",
+      "description": "A 2.5 m run of coursed stone with alternating joints and a projecting coping on both sides."
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "description": "The same wall in darker grey stone."
+    },
+    {
+      "id": "ivy",
+      "name": "Ivy",
+      "description": "A flowering vine trails down the sandstone face."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "wk-lychgate",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Churchyard lychgate",
+  "category": "Buildings",
+  "description": "A tiled oak shelter with braced posts, a brass boss on each gable and two painted gate leaves.",
+  "tags": [
+    "lychgate",
+    "gate",
+    "entrance",
+    "porch",
+    "roof",
+    "church",
+    "churchyard",
+    "path",
+    "fence",
+    "timber",
+    "covered",
+    "village",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/church",
+    "https://world-kit.iamnbutler.workers.dev/recipes/chapel",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (lychgate_a). Rebuilt the posts, braces, stone feet and clay courses. Both views keep the same hinges. Editable source in builders/models/parish.py.",
+  "preview": {
+    "azimuth": -29,
+    "elevation": 16
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground between the posts",
+    "Path": "Along Z",
+    "Leaves": "Open towards +Z"
+  },
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "A clear passage between two open leaves."
+    },
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Painted oak leaves close the passage."
+    }
+  ]
+}

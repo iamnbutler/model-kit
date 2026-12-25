@@ -1,0 +1,59 @@
+{
+  "id": "wk-chapel-gable",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Chapel gable",
+  "category": "Architecture",
+  "description": "The entrance end of a 7.5 m stone chapel, with a rose window, bell, tiled verge and two-sided oak framing.",
+  "tags": [
+    "gable",
+    "end",
+    "wall",
+    "church",
+    "chapel",
+    "bell",
+    "facade",
+    "lancet",
+    "stone",
+    "architecture",
+    "masonry",
+    "tile",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/church",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (chapel_gable_front_rubble_a, chapel_gable_back_rubble_a). Rebuilt both end walls with leaded glass, a tiled verge and timber-framed inner faces. Editable source in builders/models/parish.py.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 13
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Base of the outside wall at Z zero",
+    "Outside": "Faces +Z",
+    "Span": "7.5 m between the outer corners"
+  },
+  "defaultState": "entrance",
+  "states": [
+    {
+      "id": "entrance",
+      "name": "Entrance",
+      "description": "The entrance end of a 7.5 m stone chapel, with a rose window, bell, tiled verge and two-sided oak framing."
+    },
+    {
+      "id": "east",
+      "name": "East end",
+      "description": "Three tall lancets beneath the rose window close the other end of the nave."
+    }
+  ]
+}

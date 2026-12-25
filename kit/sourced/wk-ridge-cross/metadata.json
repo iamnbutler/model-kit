@@ -1,0 +1,42 @@
+{
+  "id": "wk-ridge-cross",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Ridge cross",
+  "category": "Architecture",
+  "description": "An iron cross with brass inlay and capped arms on a stepped stone foot.",
+  "tags": [
+    "church",
+    "chapel",
+    "ridge",
+    "cross",
+    "brass",
+    "roof",
+    "finial",
+    "stone",
+    "decoration",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/church",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (cross_ridge_a). Rebuilt with a brass strip and central boss on both faces. Editable source in builders/models/parish.py.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 14
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Centre of the stone foot at its base",
+    "Arms": "Along X"
+  }
+}

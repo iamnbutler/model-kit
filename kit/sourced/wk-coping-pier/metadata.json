@@ -1,0 +1,43 @@
+{
+  "id": "wk-coping-pier",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Garden wall pier",
+  "category": "Architecture",
+  "description": "A square stone post with a stepped plinth and a low pyramidal cap for garden walls.",
+  "tags": [
+    "gate",
+    "pier",
+    "post",
+    "stone",
+    "pillar",
+    "wall",
+    "garden",
+    "churchyard",
+    "boundary",
+    "modular",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/chapel",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (lowwall_post_a, lowwall_corner_a, lowwall_end_a). Rebuilt the caps and plinth for use at a gate, a turn or the end of a wall. Editable source in builders/models/parish.py.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at the centre of the post",
+    "Spacing": "Set on the joint between two 2.5 m spans"
+  }
+}

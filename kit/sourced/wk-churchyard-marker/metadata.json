@@ -1,0 +1,74 @@
+{
+  "id": "wk-churchyard-marker",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Churchyard stone",
+  "category": "Architecture",
+  "description": "A round-headed stone with a carved six-petal rosette above three short lines.",
+  "tags": [
+    "headstone",
+    "stone",
+    "grave",
+    "churchyard",
+    "marker",
+    "tomb",
+    "memorial",
+    "slab",
+    "cross",
+    "chapel",
+    "cemetery",
+    "graveyard",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/churchyard",
+    "https://world-kit.iamnbutler.workers.dev/recipes/chapel",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (headstone_a, headstone_b, headstone_c, grave_variety_a). Rebuilt the markers and plinths with recessed borders, carved petals and a raised cross. Editable source in builders/models/parish.py.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 18
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Ground at the centre of the plinth",
+    "Face": "Looks towards +Z",
+    "Slab": "Long axis along Z"
+  },
+  "defaultState": "round",
+  "states": [
+    {
+      "id": "round",
+      "name": "Round",
+      "description": "A round-headed stone with a carved six-petal rosette above three short lines."
+    },
+    {
+      "id": "cross",
+      "name": "Cross",
+      "description": "A carved stone cross with a bronze-coloured roundel."
+    },
+    {
+      "id": "slab",
+      "name": "Slab",
+      "description": "A low horizontal monument with a raised stone cross.",
+      "preview": {
+        "azimuth": 32,
+        "elevation": 31
+      }
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "description": "A taller dark marker with a cream rosette."
+    }
+  ]
+}

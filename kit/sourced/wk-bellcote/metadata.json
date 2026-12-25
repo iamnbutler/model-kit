@@ -1,0 +1,42 @@
+{
+  "id": "wk-bellcote",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Chapel bellcote",
+  "category": "Architecture",
+  "description": "A flared bronze bell with a hanging clapper in a little stone frame under a tiled canopy.",
+  "tags": [
+    "bellcote",
+    "bell",
+    "belfry",
+    "church",
+    "chapel",
+    "ridge",
+    "roof",
+    "bronze",
+    "clapper",
+    "world-kit",
+    "stylized"
+  ],
+  "createdFor": "Model Kit",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/c/church",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Adapted from World Kit 1.7.0 (bellcote_a). Turned the bell with a hollow lip and rebuilt the roof in three green courses. Editable source in builders/models/parish.py.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 13
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Pivot": "Underside of the stone base",
+    "Opening": "Faces along Z"
+  }
+}
