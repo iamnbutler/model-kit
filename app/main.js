@@ -136,6 +136,11 @@ let scope = Object.hasOwn(shelves, initial.get('scope')) ? initial.get('scope') 
 let category = initial.get('category') || '',
   section = initial.get('section') || '',
   ready = false
+// Keep saved Nature → Backdrops views on the same two models.
+if (category === 'Nature' && section === 'Backdrops') {
+  category = 'Skyboxes & backdrops'
+  section = ''
+}
 search.value = initial.get('q') || ''
 const sorts = {
   featured: 'Featured',

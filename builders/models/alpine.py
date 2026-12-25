@@ -165,35 +165,32 @@ def make(add):
     add(
         'alpine-sky',
         'Alpine sky',
-        'Nature',
+        'Skyboxes & backdrops',
         tags + 'sky skies skybox skydome clouds sunset equirectangular 360',
         sky[0],
         partial(Backdrop, 0, True),
         CLOUD_VIEW,
-        section='Backdrops',
         base=('spring', 'Spring'),
         states=variants(sky, True),
     )
     add(
         'alpine-ranges',
         'Alpine mountain ranges',
-        'Nature',
+        'Skyboxes & backdrops',
         tags + 'distant mountains peaks valley ridge ridges snow terrain horizon timberline forest',
         ranges[0],
         partial(Backdrop, 0, False),
         LOOKOUT,
-        section='Backdrops',
         base=('spring', 'Spring'),
         states=variants(ranges, False),
     )
     add(
         'alpine-pass',
         'Alpine pass',
-        'Nature',
+        'Skyboxes & backdrops',
         tags + 'skybox sky clouds mountains scenery snow horizon',
         views[0],
         pair('spring'),
         LOOKOUT,
-        section='Backdrops',
         states=[(s, s.title(), views[i], *([pair(s)] if i else [])) for i, s in enumerate(SEASONS)],
     )

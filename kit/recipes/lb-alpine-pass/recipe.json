@@ -1,8 +1,7 @@
 {
   "id": "lb-alpine-pass",
   "name": "Alpine pass",
-  "category": "Nature",
-  "section": "Backdrops",
+  "category": "Skyboxes & backdrops",
   "kind": "recipe",
   "origin": "original",
   "scale": "Metres, Y up.",

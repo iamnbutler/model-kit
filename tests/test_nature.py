@@ -79,6 +79,14 @@ class Nature(unittest.TestCase):
                            if r["category"] == "Nature" and "section" in r)
         self.assertEqual(json.loads(result), expected)
 
+    def test_sky_and_ranges_share_their_own_category_with_the_pass(self):
+        results = search.find(self.rows, category="Skyboxes & backdrops", scope="all",
+                              state="winter", limit=0)
+        winter = {r["id"]: r for r in results}
+        for key in ("lb-alpine-sky", "lb-alpine-ranges", "lb-alpine-pass"):
+            self.assertEqual(winter[key]["state"], "winter")
+            self.assertFalse(winter[key].get("section"))
+
     def test_alpine_pass_centres_the_matching_sky_on_the_camera(self):
         recipe = self.rows["lb-alpine-pass"]
         self.assertEqual(recipe["preview"], self.rows["lb-alpine-ranges"]["preview"])

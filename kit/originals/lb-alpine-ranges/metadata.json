@@ -1,8 +1,7 @@
 {
   "id": "lb-alpine-ranges",
   "name": "Alpine mountain ranges",
-  "category": "Nature",
-  "section": "Backdrops",
+  "category": "Skyboxes & backdrops",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",

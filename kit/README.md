@@ -36,7 +36,7 @@ For a three-tile cascade, put a spring at `[0, 2, -4]`, the falls at `[0, 0, 0]`
 
 Keep each tree's transform when switching states. [Orchard year](recipes/lb-orchard-year/recipe.json) follows one crabapple from blossom to fruit and winter snow. [Forest return](recipes/lb-forest-return/recipe.json) keeps the same mature trunks through fire and regrowth. Where a state lists `lods`, take the lighter version from that list to keep the same foliage.
 
-### Frame a mountain backdrop
+## Skyboxes & backdrops
 
 [Alpine pass](recipes/lb-alpine-pass/recipe.json) pairs a 360° [sky](originals/lb-alpine-sky/metadata.json) with [four mountain ridges](originals/lb-alpine-ranges/metadata.json). Switch both parts together using `spring`, `summer`, `autumn` or `winter`. The textures include the light and haze. Use the unlit materials and disable shadow casting on the sky.
 
