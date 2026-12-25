@@ -1,0 +1,58 @@
+{
+  "id": "wk-goose-pond",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Goose pond",
+  "category": "Nature",
+  "tags": [
+    "goose",
+    "pond",
+    "water",
+    "island",
+    "reeds",
+    "lilies",
+    "village",
+    "stylized"
+  ],
+  "description": "A reed-fringed pool wraps around a small grassy island. The shallow bank rests on level ground.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from the World Kit village green. Fits a 7.5 × 5 m plot.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/village-green",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Source pieces include pond_shape_a. Rebuilt with fitted geometry and vertex colours in builders/models/village_green.py.",
+  "notes": "Ground centre of the bank. The water surface is at Y 0.119 m.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 38
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground centre of the bank. The water surface is at Y 0.119 m.",
+    "Footprint": "Fits a 7.5 × 5 m plot"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A reed-fringed pool wraps around a small grassy island. The shallow bank rests on level ground.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simplified detail for views across the village green."
+    }
+  ]
+}

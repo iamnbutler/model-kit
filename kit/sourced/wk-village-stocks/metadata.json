@@ -1,0 +1,40 @@
+{
+  "id": "wk-village-stocks",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Village stocks",
+  "category": "Objects",
+  "tags": [
+    "village",
+    "stocks",
+    "wood",
+    "oak",
+    "iron",
+    "stylized"
+  ],
+  "description": "A low pair of ankle stocks with iron straps and square timber feet.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from the World Kit village green. 1.63 × 0.69 m.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/village-green",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Source pieces include stocks_a. Rebuilt with fitted geometry and vertex colours in builders/models/village_green.py.",
+  "notes": "Ground between the feet. The boards run along X.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground between the feet. The boards run along X.",
+    "Footprint": "1.63 × 0.69 m"
+  }
+}

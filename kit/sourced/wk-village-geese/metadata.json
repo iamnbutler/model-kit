@@ -1,0 +1,58 @@
+{
+  "id": "wk-village-geese",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Three village geese",
+  "category": "Nature",
+  "tags": [
+    "village",
+    "geese",
+    "bird",
+    "goose",
+    "farm",
+    "animal",
+    "flock",
+    "stylized"
+  ],
+  "description": "Three white geese look in different directions on the bank.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from the World Kit village green. Allow 1.1 × 0.8 m.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/village-green",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Source pieces include geese_a. Rebuilt with fitted geometry and vertex colours in builders/models/village_green.py.",
+  "notes": "Ground between the three birds.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground between the three birds.",
+    "Footprint": "Allow 1.1 × 0.8 m"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Three white geese look in different directions on the bank.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simplified detail for views across the village green."
+    }
+  ]
+}

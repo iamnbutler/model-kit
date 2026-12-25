@@ -1,0 +1,41 @@
+{
+  "id": "wk-village-noticeboard",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Village noticeboard",
+  "category": "Signs & decor",
+  "tags": [
+    "village",
+    "noticeboard",
+    "sign",
+    "message",
+    "paper",
+    "seal",
+    "stylized"
+  ],
+  "description": "Two wax-sealed notices hang under a small tiled roof.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from the World Kit village green. 1.84 × 0.68 m including eaves.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/village-green",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Source pieces include noticeboard_a. Rebuilt with fitted geometry and vertex colours in builders/models/village_green.py.",
+  "notes": "Ground between posts. Notices face +Z.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground between posts. Notices face +Z.",
+    "Footprint": "1.84 × 0.68 m including eaves"
+  }
+}

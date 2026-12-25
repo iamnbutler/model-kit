@@ -1,0 +1,59 @@
+{
+  "id": "wk-green-well",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Village well",
+  "category": "Architecture",
+  "tags": [
+    "green",
+    "well",
+    "water",
+    "windlass",
+    "winch",
+    "bucket",
+    "stone",
+    "village",
+    "stylized"
+  ],
+  "description": "A stone well with a tiled canopy, hand crank and bucket hanging from the windlass.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from the World Kit village green. 1.7 m coping, 2.36 m canopy and crank reaching X 1.32 m.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/village-green",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Source pieces include well_base_a, well_frame_a, well_bucket_a. Rebuilt with fitted geometry and vertex colours in builders/models/village_green.py.",
+  "notes": "Ground centre of the shaft. The winch runs along X.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 19
+  },
+  "license": "CC0-1.0",
+  "placement": {
+    "Origin": "Ground centre of the shaft. The winch runs along X.",
+    "Footprint": "1.7 m coping, 2.36 m canopy and crank reaching X 1.32 m"
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A stone well with a tiled canopy, hand crank and bucket hanging from the windlass.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "Simplified detail for views across the village green."
+    }
+  ]
+}
