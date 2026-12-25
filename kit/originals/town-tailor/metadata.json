@@ -1,0 +1,32 @@
+{
+  "id": "town-tailor",
+  "name": "Tailor’s shop",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_shops.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "A gilded pair of shears hangs over bolts of cloth and a plum striped valance.",
+  "tags": [
+    "tailor",
+    "shop",
+    "fabric",
+    "sewing",
+    "scissors",
+    "cloth",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": -27,
+    "elevation": 16
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "town-butcher",
+  "name": "Butcher’s shop",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_shops.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "Strings of sausages hang in the two windows below a cleaver sign.",
+  "tags": [
+    "butcher",
+    "meat",
+    "sausage",
+    "shop",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 17
+  }
+}

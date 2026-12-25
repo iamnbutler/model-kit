@@ -231,10 +231,10 @@ def canopy(a, x, w, y, reach, c, posts=(), fall=0.42, rows=4, base=0.02):
             a.beam((u, y - 0.68, 0), (u, y - 0.168, z), 0.11, 0.117, OAK, X)
 
 
-def badge(a, x, y, r, color, icon, z=0.175):
+def badge(a, x, y, r, color, icon, z=0.175, *, hanging=False):
     """Enamel disc, with a relief motif drawn in a unit circle."""
     p = Mesh()
-    disc(p, 0, 0, 0, 1, DARK, 20, max(0.45, z / r + 0.02))
+    disc(p, 0, 0, 0, 1, DARK, 20, z / r if hanging else max(0.45, z / r + 0.02))
     disc(p, 0, 0, 0.054, 0.93, GOLD, 20, 0.096)
     disc(p, 0, 0, 0.09, 0.85, color, 20, 0.064)
     icon(p)
