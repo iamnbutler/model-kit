@@ -1,0 +1,51 @@
+{
+  "id": "wk-portcullis",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Portcullis",
+  "category": "Architecture",
+  "tags": [
+    "town",
+    "grid",
+    "portcullis",
+    "grille",
+    "gate",
+    "castle",
+    "stylized"
+  ],
+  "description": "Iron points tip a studded oak grid that closes the outer throat of the gate.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Iron points tip a studded oak grid that closes the outer throat of the gate.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/gate_townwall_portcullis_a",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_townwall_portcullis_up_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. gate_townwall_portcullis_a, gate_townwall_portcullis_up_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/gateworks.py.",
+  "notes": "Match the ground pivot and heading of the town gatehouse. The raised points leave 2.18 m clear.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "raised",
+  "states": [
+    {
+      "id": "raised",
+      "name": "Raised",
+      "description": "Iron points tip a studded oak grid that closes the outer throat of the gate."
+    },
+    {
+      "id": "lowered",
+      "name": "Lowered",
+      "description": "Iron points tip a studded oak grid that closes the outer throat of the gate."
+    }
+  ]
+}

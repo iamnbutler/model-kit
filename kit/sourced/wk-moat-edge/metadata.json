@@ -1,0 +1,57 @@
+{
+  "id": "wk-moat-edge",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Moat revetment",
+  "category": "Architecture",
+  "tags": [
+    "revetment",
+    "river",
+    "moat",
+    "bank",
+    "gate",
+    "castle",
+    "stylized"
+  ],
+  "description": "Dressed stone banks with pale coping for a moat.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Dressed stone banks with pale coping for a moat.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_moat_edge_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_moat_edge_short_a",
+    "https://world-kit.iamnbutler.workers.dev/p/townwall_moat_edge_corner_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. townwall_moat_edge_a, townwall_moat_edge_short_a, townwall_moat_edge_corner_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/gateworks.py.",
+  "notes": "Water toward +Z. Set the full bank on a 2.5 m pitch or the short one on a 1.25 m pitch. The pivot is at grade.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "standard",
+  "states": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Dressed stone banks with pale coping for a moat."
+    },
+    {
+      "id": "short",
+      "name": "Short",
+      "description": "Dressed stone banks with pale coping for a moat."
+    },
+    {
+      "id": "corner",
+      "name": "Corner",
+      "description": "Dressed stone banks with pale coping for a moat."
+    }
+  ]
+}

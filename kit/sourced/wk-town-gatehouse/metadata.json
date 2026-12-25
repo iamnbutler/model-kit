@@ -1,0 +1,52 @@
+{
+  "id": "wk-town-gatehouse",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Town gatehouse",
+  "category": "Buildings",
+  "tags": [
+    "town",
+    "wall",
+    "arch",
+    "gatehouse",
+    "tower",
+    "gate",
+    "castle",
+    "stylized"
+  ],
+  "description": "An arched passage below a covered walk with a pair of lanterns at each end. The sealed version fills the opening with rough stone.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. An arched passage below a covered walk with a pair of lanterns at each end. The sealed version fills the opening with rough stone.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/gate_townwall_a",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_bricked_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. gate_townwall_a, gate_bricked_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/gateworks.py.",
+  "notes": "Replace two spans. The 2.6 m passage runs along Z. Fit the leaves, portcullis and either a drawbridge or barbican at this same pivot. Exterior toward −Z.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "passage",
+  "states": [
+    {
+      "id": "passage",
+      "name": "Passage",
+      "description": "An arched passage below a covered walk with a pair of lanterns at each end. The sealed version fills the opening with rough stone."
+    },
+    {
+      "id": "sealed",
+      "name": "Sealed",
+      "description": "An arched passage below a covered walk with a pair of lanterns at each end. The sealed version fills the opening with rough stone."
+    }
+  ]
+}

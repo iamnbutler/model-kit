@@ -1,0 +1,51 @@
+{
+  "id": "wk-gate-leaves",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Oak gate leaves",
+  "category": "Architecture",
+  "tags": [
+    "town",
+    "door",
+    "double",
+    "planks",
+    "gate",
+    "castle",
+    "stylized"
+  ],
+  "description": "Two oak leaves with diagonal braces, brass bosses and iron straps.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Two oak leaves with diagonal braces, brass bosses and iron straps.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/gate_townwall_doors_a",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_townwall_doors_open_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. gate_townwall_doors_a, gate_townwall_doors_open_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/gateworks.py.",
+  "notes": "Match the ground pivot and heading of the town gatehouse. The open leaves fold against the passage walls toward +Z.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Two oak leaves with diagonal braces, brass bosses and iron straps."
+    },
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Two oak leaves with diagonal braces, brass bosses and iron straps."
+    }
+  ]
+}

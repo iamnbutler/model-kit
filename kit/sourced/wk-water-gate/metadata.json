@@ -1,0 +1,36 @@
+{
+  "id": "wk-water-gate",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Water gate",
+  "category": "Architecture",
+  "tags": [
+    "river",
+    "water",
+    "grille",
+    "gate",
+    "castle",
+    "stylized"
+  ],
+  "description": "A stepped arch with a partial grille above a river channel.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A stepped arch with a partial grille above a river channel.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/gate_townwall_water_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. gate_townwall_water_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/gateworks.py.",
+  "notes": "Replace three wall spans. Centre on a 5 m channel running along Z. The piers extend 59 cm below ground.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}

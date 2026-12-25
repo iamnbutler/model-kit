@@ -1,0 +1,62 @@
+{
+  "id": "wk-narrow-arch-section",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Narrow arch sections",
+  "category": "Architecture",
+  "tags": [
+    "lane",
+    "arch",
+    "street",
+    "gate",
+    "castle",
+    "stylized"
+  ],
+  "description": "Quarter arches, straight crown and a crest for a narrow stair or alley.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Quarter arches, straight crown and a crest for a narrow stair or alley.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_narrow_l",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_narrow_r",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_narrow_mid_a",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_narrow_key_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. gate_arch_lane_narrow_l, gate_arch_lane_narrow_r, gate_arch_lane_narrow_mid_a, gate_arch_lane_narrow_key_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/gateworks.py.",
+  "notes": "Place on a 1.25 m pitch. Use left at −X and right at +X with zero or more middle sections.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "left",
+  "states": [
+    {
+      "id": "left",
+      "name": "Left",
+      "description": "Quarter arches, straight crown and a crest for a narrow stair or alley."
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "description": "Quarter arches, straight crown and a crest for a narrow stair or alley."
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "description": "Quarter arches, straight crown and a crest for a narrow stair or alley."
+    },
+    {
+      "id": "keystone",
+      "name": "Keystone",
+      "description": "Quarter arches, straight crown and a crest for a narrow stair or alley."
+    }
+  ]
+}

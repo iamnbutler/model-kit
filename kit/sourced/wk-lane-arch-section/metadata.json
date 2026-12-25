@@ -1,0 +1,81 @@
+{
+  "id": "wk-lane-arch-section",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Lane arch sections",
+  "category": "Architecture",
+  "tags": [
+    "lane",
+    "arch",
+    "stair",
+    "pier",
+    "gate",
+    "castle",
+    "stylized"
+  ],
+  "description": "Quarter arches and flat crown extensions for a lane mouth.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Quarter arches and flat crown extensions for a lane mouth.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_l",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_r",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_mid_a",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_mid_b",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_key_a",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_piers_l",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_piers_r",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. gate_arch_lane_l, gate_arch_lane_r, gate_arch_lane_mid_a, gate_arch_lane_mid_b, gate_arch_lane_key_a, gate_arch_lane_piers_l, gate_arch_lane_piers_r. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/gateworks.py.",
+  "notes": "Place on a 2.5 m pitch. Join the two halves directly or add middle sections. Use the pier ends for a freestanding arch.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "left",
+  "states": [
+    {
+      "id": "left",
+      "name": "Left",
+      "description": "Quarter arches and flat crown extensions for a lane mouth."
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "description": "Quarter arches and flat crown extensions for a lane mouth."
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "description": "Quarter arches and flat crown extensions for a lane mouth."
+    },
+    {
+      "id": "worn",
+      "name": "Worn",
+      "description": "Quarter arches and flat crown extensions for a lane mouth."
+    },
+    {
+      "id": "keystone",
+      "name": "Keystone",
+      "description": "Quarter arches and flat crown extensions for a lane mouth."
+    },
+    {
+      "id": "pier-left",
+      "name": "Pier left",
+      "description": "Quarter arches and flat crown extensions for a lane mouth."
+    },
+    {
+      "id": "pier-right",
+      "name": "Pier right",
+      "description": "Quarter arches and flat crown extensions for a lane mouth."
+    }
+  ]
+}

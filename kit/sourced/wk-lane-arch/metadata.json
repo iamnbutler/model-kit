@@ -1,0 +1,57 @@
+{
+  "id": "wk-lane-arch",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Lane arch",
+  "category": "Architecture",
+  "tags": [
+    "lane",
+    "arch",
+    "stair",
+    "terrace",
+    "gate",
+    "castle",
+    "stylized"
+  ],
+  "description": "A round arch for lanes or stair heads, with freestanding ball-capped piers on the third version.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. A round arch for lanes or stair heads, with freestanding ball-capped piers on the third version.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_a",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_narrow_a",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_arch_lane_piers_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. gate_arch_lane_a, gate_arch_lane_narrow_a, gate_arch_lane_piers_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/gateworks.py.",
+  "notes": "Set the front on the wall line. The wide and pier versions span 5 m overall, the narrow one 2.5 m.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "wide",
+  "states": [
+    {
+      "id": "wide",
+      "name": "Wide",
+      "description": "A round arch for lanes or stair heads, with freestanding ball-capped piers on the third version."
+    },
+    {
+      "id": "narrow",
+      "name": "Narrow",
+      "description": "A round arch for lanes or stair heads, with freestanding ball-capped piers on the third version."
+    },
+    {
+      "id": "piers",
+      "name": "Piers",
+      "description": "A round arch for lanes or stair heads, with freestanding ball-capped piers on the third version."
+    }
+  ]
+}

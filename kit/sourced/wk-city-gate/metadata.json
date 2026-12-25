@@ -1,0 +1,38 @@
+{
+  "id": "wk-city-gate",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Twin tower city gate",
+  "category": "Buildings",
+  "tags": [
+    "city",
+    "gatehouse",
+    "arch",
+    "drum",
+    "tower",
+    "gate",
+    "castle",
+    "stylized"
+  ],
+  "description": "Twin drums guard a broad roadway. A crest hangs below the shuttered guardroom.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Twin drums guard a broad roadway. A crest hangs below the shuttered guardroom.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/gate_city_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. gate_city_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/gateworks.py.",
+  "notes": "Replace six 2.5 m spans of high wall. Keep the 6 m street centred and the drums toward −Z.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}

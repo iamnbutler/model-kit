@@ -1,0 +1,70 @@
+{
+  "id": "wk-city-gate-section",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "City gate sections",
+  "category": "Architecture",
+  "tags": [
+    "city",
+    "gatehouse",
+    "span",
+    "arch",
+    "drum",
+    "gate",
+    "castle",
+    "stylized"
+  ],
+  "description": "Two arched halves, straight extensions and a crest to widen the twin tower gate.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Two arched halves, straight extensions and a crest to widen the twin tower gate.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/gate_city_l",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_city_r",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_city_mid_a",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_city_key_a",
+    "https://world-kit.iamnbutler.workers.dev/p/gate_city_crest_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. gate_city_l, gate_city_r, gate_city_mid_a, gate_city_key_a, gate_city_crest_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/gateworks.py.",
+  "notes": "Place the left and right halves at X −3.75 and +3.75 m with the crest at centre. For each 2.5 m extension move the halves out 1.25 m. A keystone extension includes the crest.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0",
+  "defaultState": "left",
+  "states": [
+    {
+      "id": "left",
+      "name": "Left",
+      "description": "Two arched halves, straight extensions and a crest to widen the twin tower gate."
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "description": "Two arched halves, straight extensions and a crest to widen the twin tower gate."
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "description": "Two arched halves, straight extensions and a crest to widen the twin tower gate."
+    },
+    {
+      "id": "keystone",
+      "name": "Keystone",
+      "description": "Two arched halves, straight extensions and a crest to widen the twin tower gate."
+    },
+    {
+      "id": "crest",
+      "name": "Crest",
+      "description": "Two arched halves, straight extensions and a crest to widen the twin tower gate."
+    }
+  ]
+}

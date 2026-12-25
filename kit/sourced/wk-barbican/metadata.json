@@ -1,0 +1,36 @@
+{
+  "id": "wk-barbican",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Castle barbican",
+  "category": "Buildings",
+  "tags": [
+    "barbican",
+    "forecourt",
+    "tower",
+    "gate",
+    "castle",
+    "stylized"
+  ],
+  "description": "Two round towers flank an outer arch. Parallel walls enclose the approach to the inner gate.",
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Adapted from World Kit. Two round towers flank an outer arch. Parallel walls enclose the approach to the inner gate.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/p/gate_barbican_a",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. gate_barbican_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/gateworks.py.",
+  "notes": "Match the ground pivot and heading of the town gatehouse. Reserve 8.6 m toward −Z. The short flanking walls meet the face of the gate.",
+  "preview": {
+    "azimuth": -145,
+    "elevation": 17
+  },
+  "license": "CC0-1.0"
+}
