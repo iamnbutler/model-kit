@@ -1,0 +1,30 @@
+{
+  "id": "town-cooperage",
+  "name": "Cooperage",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_trades.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "Hooped wooden casks line a sheltered loading bay beside a steep gabled cooper\u2019s shop.",
+  "tags": [
+    "barrel",
+    "cask",
+    "cooper",
+    "workshop",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 38,
+    "elevation": 17
+  }
+}

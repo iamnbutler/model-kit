@@ -1,0 +1,31 @@
+{
+  "id": "town-wheelwright",
+  "name": "Wheelwright",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_trades.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "A wheel hangs above double doors. Two more rest against the racks under the side roof.",
+  "tags": [
+    "wheelwright",
+    "wagon",
+    "wheels",
+    "cart",
+    "workshop",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 41,
+    "elevation": 16
+  }
+}

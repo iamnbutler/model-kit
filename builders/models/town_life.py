@@ -15,6 +15,7 @@ def main():
     import town_civic
     import town_shops
     import town_square
+    import town_trades
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("-o", type=Path, required=True)
@@ -24,6 +25,7 @@ def main():
         "town-" + key: (module, func, name, tags, description, view)
         for module in (
             town_square,
+            town_trades,
             town_shops,
             town_civic,
         )

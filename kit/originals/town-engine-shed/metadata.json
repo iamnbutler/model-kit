@@ -1,0 +1,32 @@
+{
+  "id": "town-engine-shed",
+  "name": "Railway engine shed",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_trades.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
+  "description": "Short rails lead up to an arched engine bay beneath a long ridge ventilator.",
+  "tags": [
+    "railway",
+    "train",
+    "locomotive",
+    "engine",
+    "depot",
+    "shed",
+    "building",
+    "village",
+    "town",
+    "architecture",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 32,
+    "elevation": 17
+  }
+}
