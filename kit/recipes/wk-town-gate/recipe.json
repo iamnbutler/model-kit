@@ -1,0 +1,1125 @@
+{
+  "id": "wk-town-gate",
+  "kind": "recipe",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "name": "Gate in the town wall",
+  "category": "Buildings",
+  "tags": [
+    "town",
+    "wall",
+    "gate",
+    "tower",
+    "guard",
+    "fortification",
+    "village",
+    "stylized"
+  ],
+  "description": "Two square towers flank an open gate. A hay cart waits by the signpost on the road to town.",
+  "parts": [
+    {
+      "id": "wk-yard-paving",
+      "state": "verge",
+      "translation": [
+        -6.66,
+        0,
+        -4.125
+      ],
+      "rotation": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        2.3,
+        1,
+        3.872
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "earth",
+      "translation": [
+        -5.225,
+        0.008,
+        2.875
+      ],
+      "scale": [
+        2.724,
+        2,
+        3.3
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "verge",
+      "translation": [
+        -10.065,
+        0,
+        2.875
+      ],
+      "rotation": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        3.3,
+        1,
+        1.148
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "verge",
+      "translation": [
+        6.66,
+        0,
+        -4.125
+      ],
+      "rotation": [
+        0,
+        -0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        2.3,
+        1,
+        3.872
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "earth",
+      "translation": [
+        5.225,
+        0.008,
+        2.875
+      ],
+      "scale": [
+        2.724,
+        2,
+        3.3
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "verge",
+      "translation": [
+        10.065,
+        0,
+        2.875
+      ],
+      "rotation": [
+        0,
+        -0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        3.3,
+        1,
+        1.148
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "earth",
+      "translation": [
+        0,
+        0.008,
+        0
+      ],
+      "scale": [
+        1.456,
+        2,
+        5.6
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "cobbles",
+      "translation": [
+        0,
+        0.021,
+        -0.07
+      ],
+      "scale": [
+        1.5108,
+        1,
+        0.944
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "cobbles",
+      "translation": [
+        0,
+        0.021,
+        2.29
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1.5108,
+        1,
+        0.944
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "cobbles",
+      "translation": [
+        0,
+        0.021,
+        4.65
+      ],
+      "scale": [
+        1.5108,
+        1,
+        0.944
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "cobbles",
+      "translation": [
+        0,
+        0.021,
+        6.415
+      ],
+      "scale": [
+        1.5108,
+        1,
+        0.468
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "flags",
+      "translation": [
+        0,
+        0.021,
+        -5.5625
+      ],
+      "scale": [
+        1.3,
+        1,
+        1.15
+      ]
+    },
+    {
+      "id": "wk-yard-paving",
+      "state": "flags",
+      "translation": [
+        0,
+        0.021,
+        -2.6875
+      ],
+      "scale": [
+        1.3,
+        1,
+        1.15
+      ]
+    },
+    {
+      "id": "wk-town-gatehouse",
+      "translation": [
+        0,
+        0,
+        -1.25
+      ]
+    },
+    {
+      "id": "wk-gate-leaves",
+      "state": "open",
+      "translation": [
+        0,
+        0,
+        -1.25
+      ]
+    },
+    {
+      "id": "wk-wall-end",
+      "translation": [
+        -10,
+        0,
+        -1.25
+      ]
+    },
+    {
+      "id": "wk-square-wall-tower",
+      "state": "battlements",
+      "translation": [
+        -5,
+        0,
+        -1.25
+      ]
+    },
+    {
+      "id": "wk-town-wall",
+      "state": "half",
+      "translation": [
+        -2.891,
+        0,
+        -1.25
+      ],
+      "scale": [
+        0.633,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "wk-town-wall",
+      "state": "half",
+      "translation": [
+        -7.173,
+        0,
+        -1.25
+      ],
+      "scale": [
+        0.672,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "wk-town-wall",
+      "state": "slit",
+      "translation": [
+        -8.75,
+        0,
+        -1.25
+      ]
+    },
+    {
+      "id": "low-bush",
+      "translation": [
+        -8.956,
+        0,
+        -2.15
+      ],
+      "rotation": [
+        0,
+        -0.27563736,
+        0,
+        0.9612617
+      ],
+      "scale": [
+        2.211,
+        2.211,
+        2.211
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -7.248,
+        0,
+        -2.155
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -7.75706,
+        0,
+        -1.93075
+      ],
+      "rotation": [
+        0,
+        0.91706007,
+        0,
+        0.39874907
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -7.51536,
+        0,
+        -2.48573
+      ],
+      "rotation": [
+        0,
+        0.7313537,
+        0,
+        -0.68199836
+      ],
+      "scale": [
+        0.73,
+        0.73,
+        0.73
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -1.686,
+        0,
+        -2.58
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -2.19506,
+        0,
+        -2.35575
+      ],
+      "rotation": [
+        0,
+        0.91706007,
+        0,
+        0.39874907
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "tw-bridge-lantern-post",
+      "translation": [
+        -2.886,
+        0,
+        -2.775
+      ],
+      "scale": [
+        1.19,
+        1.19,
+        1.19
+      ]
+    },
+    {
+      "id": "wk-wall-end",
+      "translation": [
+        10,
+        0,
+        -1.25
+      ]
+    },
+    {
+      "id": "wk-square-wall-tower",
+      "state": "battlements",
+      "translation": [
+        5,
+        0,
+        -1.25
+      ]
+    },
+    {
+      "id": "wk-town-wall",
+      "state": "half",
+      "translation": [
+        2.891,
+        0,
+        -1.25
+      ],
+      "scale": [
+        0.633,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "wk-town-wall",
+      "state": "half",
+      "translation": [
+        7.173,
+        0,
+        -1.25
+      ],
+      "scale": [
+        0.672,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "wk-town-wall",
+      "state": "drain",
+      "translation": [
+        8.75,
+        0,
+        -1.25
+      ]
+    },
+    {
+      "id": "low-bush",
+      "translation": [
+        8.956,
+        0,
+        -2.15
+      ],
+      "rotation": [
+        0,
+        0.27563736,
+        0,
+        0.9612617
+      ],
+      "scale": [
+        2.211,
+        2.211,
+        2.211
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        7.834,
+        0,
+        -2.155
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        7.32494,
+        0,
+        -1.93075
+      ],
+      "rotation": [
+        0,
+        0.91706007,
+        0,
+        0.39874907
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        7.56664,
+        0,
+        -2.48573
+      ],
+      "rotation": [
+        0,
+        0.7313537,
+        0,
+        -0.68199836
+      ],
+      "scale": [
+        0.73,
+        0.73,
+        0.73
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        2.272,
+        0,
+        -2.58
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        1.76294,
+        0,
+        -2.35575
+      ],
+      "rotation": [
+        0,
+        0.91706007,
+        0,
+        0.39874907
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "tw-bridge-lantern-post",
+      "translation": [
+        2.886,
+        0,
+        -2.775
+      ],
+      "scale": [
+        1.19,
+        1.19,
+        1.19
+      ]
+    },
+    {
+      "id": "wk-garrison-arms",
+      "state": "swords",
+      "translation": [
+        -8.09,
+        0,
+        0.895
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "iron-hoop-barrel",
+      "translation": [
+        8.087,
+        0,
+        0.939
+      ],
+      "rotation": [
+        0,
+        0.10452846,
+        0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "iron-hoop-barrel",
+      "translation": [
+        -7.517,
+        0,
+        1.974
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "cross-braced-crate",
+      "translation": [
+        9,
+        0,
+        1.423
+      ],
+      "rotation": [
+        0,
+        0.05233596,
+        0,
+        0.99862953
+      ],
+      "scale": [
+        1.35,
+        1.35,
+        1.35
+      ]
+    },
+    {
+      "id": "tw-lotus-brazier",
+      "state": "lit",
+      "translation": [
+        2.957,
+        0,
+        2.17
+      ],
+      "scale": [
+        0.755,
+        0.755,
+        0.755
+      ]
+    },
+    {
+      "id": "tw-bridge-lantern-post",
+      "translation": [
+        -2.657,
+        0,
+        2.97
+      ],
+      "scale": [
+        1.294,
+        1.294,
+        1.294
+      ]
+    },
+    {
+      "id": "wk-hitching-post",
+      "translation": [
+        3.2,
+        0,
+        4.4
+      ]
+    },
+    {
+      "id": "tw-market-cart",
+      "translation": [
+        2.46,
+        -0.007,
+        -5.207
+      ],
+      "rotation": [
+        0,
+        0.56640624,
+        0,
+        0.82412619
+      ],
+      "scale": [
+        0.834,
+        0.834,
+        0.834
+      ]
+    },
+    {
+      "id": "wk-hay-bales",
+      "translation": [
+        2.56849,
+        0.69673,
+        -5.48963
+      ],
+      "rotation": [
+        0,
+        0.56640624,
+        0,
+        0.82412619
+      ],
+      "scale": [
+        0.834,
+        0.834,
+        0.834
+      ]
+    },
+    {
+      "id": "tw-fingerpost",
+      "translation": [
+        -2.896,
+        0,
+        -4.369
+      ],
+      "rotation": [
+        0,
+        0.99026807,
+        0,
+        0.1391731
+      ]
+    },
+    {
+      "id": "low-bush",
+      "translation": [
+        -8.4,
+        0,
+        -5
+      ],
+      "rotation": [
+        0,
+        0.10452846,
+        0,
+        0.9945219
+      ],
+      "scale": [
+        2.41,
+        2.41,
+        2.41
+      ]
+    },
+    {
+      "id": "tw-flowering-hedge",
+      "translation": [
+        -6.103,
+        0,
+        -3.663
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1.266,
+        1.266,
+        1.266
+      ]
+    },
+    {
+      "id": "tw-flowering-hedge",
+      "translation": [
+        -8.626,
+        0,
+        5.042
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1.08,
+        1.08,
+        1.08
+      ]
+    },
+    {
+      "id": "tw-flowering-hedge",
+      "translation": [
+        6.103,
+        0,
+        -3.663
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1.266,
+        1.266,
+        1.266
+      ]
+    },
+    {
+      "id": "tw-flowering-hedge",
+      "translation": [
+        8.626,
+        0,
+        5.042
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1.08,
+        1.08,
+        1.08
+      ]
+    },
+    {
+      "id": "low-bush",
+      "translation": [
+        10.368,
+        0,
+        4.048
+      ],
+      "rotation": [
+        0,
+        0.35836795,
+        0,
+        0.93358043
+      ],
+      "scale": [
+        2.11,
+        2.11,
+        2.11
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        7.893,
+        0,
+        -4.4
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        7.38394,
+        0,
+        -4.17575
+      ],
+      "rotation": [
+        0,
+        0.91706007,
+        0,
+        0.39874907
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        7.62564,
+        0,
+        -4.73073
+      ],
+      "rotation": [
+        0,
+        0.7313537,
+        0,
+        -0.68199836
+      ],
+      "scale": [
+        0.73,
+        0.73,
+        0.73
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -8.507,
+        0,
+        4.8
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -9.01606,
+        0,
+        5.02425
+      ],
+      "rotation": [
+        0,
+        0.91706007,
+        0,
+        0.39874907
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -8.77436,
+        0,
+        4.46927
+      ],
+      "rotation": [
+        0,
+        0.7313537,
+        0,
+        -0.68199836
+      ],
+      "scale": [
+        0.73,
+        0.73,
+        0.73
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -7.207,
+        0,
+        -4.57
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -7.71606,
+        0,
+        -4.34575
+      ],
+      "rotation": [
+        0,
+        0.91706007,
+        0,
+        0.39874907
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -7.47436,
+        0,
+        -4.90073
+      ],
+      "rotation": [
+        0,
+        0.7313537,
+        0,
+        -0.68199836
+      ],
+      "scale": [
+        0.73,
+        0.73,
+        0.73
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        9.209,
+        0,
+        3.884
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        8.69994,
+        0,
+        4.10825
+      ],
+      "rotation": [
+        0,
+        0.91706007,
+        0,
+        0.39874907
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        8.94164,
+        0,
+        3.55327
+      ],
+      "rotation": [
+        0,
+        0.7313537,
+        0,
+        -0.68199836
+      ],
+      "scale": [
+        0.73,
+        0.73,
+        0.73
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -2.222,
+        0,
+        -4.327
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -2.73106,
+        0,
+        -4.10275
+      ],
+      "rotation": [
+        0,
+        0.91706007,
+        0,
+        0.39874907
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ]
+    },
+    {
+      "id": "tw-grass-tussock",
+      "translation": [
+        -2.48936,
+        0,
+        -4.65773
+      ],
+      "rotation": [
+        0,
+        0.7313537,
+        0,
+        -0.68199836
+      ],
+      "scale": [
+        0.73,
+        0.73,
+        0.73
+      ]
+    }
+  ],
+  "createdFor": "Model Kit",
+  "creatorModel": "Codex (GPT-6)",
+  "summary": "Two square towers flank an open gate. A hay cart waits by the signpost on the road to town.",
+  "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit. Additional pieces by Thimblewick workshop and Original miniature studies.",
+  "source": "World Kit",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/recipes/town-gate",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "recipe",
+    "model"
+  ],
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. town-gate arrangement adapted around gate_townwall_a, gate_townwall_doors_open_a, townwall_tower_a and townwall_span_a, townwall_span_b, townwall_span_c and townwall_end_a. Refitted the approaches, wall joints and furniture for Model Kit. See the individual parts for source pieces and credits.",
+  "notes": "Gatehouse at Z −1.25 m. The town is toward +Z. To bar the passage switch the leaves to Closed.",
+  "preview": {
+    "azimuth": 157,
+    "elevation": 26
+  },
+  "license": "CC0-1.0"
+}
