@@ -14,13 +14,14 @@ import coast
 import conservatory
 import cottages
 import crofts
+import gearhouse
 import millwright
 import observatory
 import rows
 import shops
 import watermill
 
-FAMILIES = (coast, conservatory, cottages, crofts, millwright, observatory, rows, shops, watermill)
+FAMILIES = (coast, conservatory, cottages, crofts, gearhouse, millwright, observatory, rows, shops, watermill)
 
 
 def main():

@@ -92,6 +92,22 @@ python3 builders/models/exteriors.py -o _work/bank tw-timber-watermill
 four pitches. `cover` follows the curved eaves and steps each row of
 shingles on the near model. `rotor` keeps the paddles in shaft space.
 
+## Fit the open or enclosed mill to the race
+
+[Gearhouse](models/gearhouse.py) uses the same local history through
+[millstock](shared/millstock.py). Both states share the origin of
+`mill-race-bank` and `mill-race-water`. The wheel turns about Z at
+X = 0.930 m, Y = 1.470 m. The loft floor sits at Y = 3.650 m.
+
+```sh
+python3 builders/models/exteriors.py -o _work/race stone-loft-frame
+```
+
+The default `cutaway` leaves room to inspect the shafts. Set `mill-gable`
+at (−0.460, 1.811, −2.180) m to cover its trusses. The `exterior` state
+already has a roof. [Milltiles](models/milltiles.py) samples the matching
+gable's shingles and extends the right pitch over the running stone.
+
 ## Rebuild a shop or lodging
 
 [Stores](models/stores.py) sets the street wall at Z = 0 for the bakery,
