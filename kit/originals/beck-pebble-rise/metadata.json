@@ -1,0 +1,102 @@
+{
+  "id": "beck-pebble-rise",
+  "name": "River pebble lane",
+  "kind": "model",
+  "category": "Architecture",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_close.py.",
+  "description": "Round flints and twin rows of dark setts wind uphill between narrow flagstone walks. Cast covers mark the ends.",
+  "tags": [
+    "beckford",
+    "road",
+    "lane",
+    "pebbles",
+    "cobblestones",
+    "cobbles",
+    "flint",
+    "paving",
+    "curb",
+    "kerb",
+    "path",
+    "footway",
+    "hill",
+    "street",
+    "slope",
+    "curve",
+    "bend",
+    "pavement",
+    "elevation",
+    "stylized",
+    "low-poly"
+  ],
+  "placement": {
+    "Origin": "Centre in plan at the lower road height",
+    "Run": "6.25 m towards +X and 0.3125 m up per section",
+    "Width": "6.25 m including both footways",
+    "Order": "First through fourth. Begin at Y 0 for a common base at −0.20 m."
+  },
+  "preview": {
+    "azimuth": -28,
+    "elevation": 44
+  },
+  "defaultState": "first",
+  "states": [
+    {
+      "id": "first",
+      "name": "Lower bend",
+      "description": "Place at Y 0 m. The road centre shifts from Z 0 to 0.525 m.",
+      "lods": [
+        "first-distant"
+      ]
+    },
+    {
+      "id": "first-distant",
+      "name": "Lower bend · distant",
+      "description": "Place at Y 0 m. The road centre shifts from Z 0 to 0.525 m."
+    },
+    {
+      "id": "second",
+      "name": "Lower return",
+      "description": "Place at Y 0.3125 m. The road centre shifts from Z 0.525 to 0 m.",
+      "lods": [
+        "second-distant"
+      ]
+    },
+    {
+      "id": "second-distant",
+      "name": "Lower return · distant",
+      "description": "Place at Y 0.3125 m. The road centre shifts from Z 0.525 to 0 m."
+    },
+    {
+      "id": "third",
+      "name": "Upper bend",
+      "description": "Place at Y 0.625 m. The road centre shifts from Z 0 to -0.525 m.",
+      "lods": [
+        "third-distant"
+      ]
+    },
+    {
+      "id": "third-distant",
+      "name": "Upper bend · distant",
+      "description": "Place at Y 0.625 m. The road centre shifts from Z 0 to -0.525 m."
+    },
+    {
+      "id": "fourth",
+      "name": "Upper return",
+      "description": "Place at Y 0.9375 m. The road centre shifts from Z -0.525 to 0 m.",
+      "lods": [
+        "fourth-distant"
+      ]
+    },
+    {
+      "id": "fourth-distant",
+      "name": "Upper return · distant",
+      "description": "Place at Y 0.9375 m. The road centre shifts from Z -0.525 to 0 m."
+    }
+  ]
+}

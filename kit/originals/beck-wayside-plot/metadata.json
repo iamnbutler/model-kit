@@ -1,0 +1,74 @@
+{
+  "id": "beck-wayside-plot",
+  "name": "Hillside doorstep",
+  "kind": "model",
+  "category": "Architecture",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_close.py.",
+  "description": "A level sandstone footing beside the curving pebble lane. The four bases keep door sills level with the middle of each pavement.",
+  "tags": [
+    "beckford",
+    "foundation",
+    "terrace",
+    "plot",
+    "pavement",
+    "footway",
+    "flags",
+    "shop",
+    "doorstep",
+    "building",
+    "slope",
+    "plinth",
+    "hill",
+    "courtyard",
+    "stylized",
+    "low-poly"
+  ],
+  "placement": {
+    "Origin": "Centre of the level top",
+    "Plots": "6.25 × 7.5 m. Centre the long axis at Z ±6.875 m.",
+    "Layout": "Place the plots 6.25 m apart along X beside the corresponding sections of the pebble lane."
+  },
+  "preview": {
+    "azimuth": -25,
+    "elevation": 32
+  },
+  "defaultState": "first",
+  "states": [
+    {
+      "id": "first",
+      "name": "Plot 1",
+      "description": "Meet the lower bend on either side of the street at Y 0.25625 m."
+    },
+    {
+      "id": "second",
+      "name": "Plot 2",
+      "description": "Meet the lower return on either side of the street at Y 0.56875 m."
+    },
+    {
+      "id": "third",
+      "name": "Plot 3",
+      "description": "Meet the upper bend on either side of the street at Y 0.88125 m."
+    },
+    {
+      "id": "fourth",
+      "name": "Plot 4",
+      "description": "Meet the upper return on either side of the street at Y 1.19375 m."
+    },
+    {
+      "id": "court",
+      "name": "Tree court",
+      "description": "Lay the root grille at the upper bend at Y 0.88125 m."
+    },
+    {
+      "id": "gate",
+      "name": "Gate apron",
+      "description": "A 7.5 m square level with the road at Y 1.25 m for the coaching house."
+    }
+  ]
+}
