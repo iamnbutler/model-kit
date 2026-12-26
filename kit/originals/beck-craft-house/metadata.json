@@ -1,0 +1,53 @@
+{
+  "id": "beck-craft-house",
+  "name": "Green pitcher pottery",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
+  "description": "A golden pitcher marks a pottery with sage green joinery, twin gabled dormers and a side window of glazed vessels.",
+  "tags": [
+    "pottery",
+    "studio",
+    "crafts",
+    "workshop",
+    "ceramic",
+    "shop",
+    "jug",
+    "pitcher",
+    "sign",
+    "dormers",
+    "beckford",
+    "building",
+    "town",
+    "village",
+    "architecture",
+    "stylized",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 29,
+    "elevation": 16
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A golden pitcher marks a pottery with sage green joinery, twin gabled dormers and a side window of glazed vessels.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter view with painted glazing bars and simplified joinery on the same footprint."
+    }
+  ]
+}

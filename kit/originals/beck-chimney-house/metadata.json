@@ -1,0 +1,51 @@
+{
+  "id": "beck-chimney-house",
+  "name": "Twin stack townhouse",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
+  "description": "Paired chimney stacks rise above a slate roof. The brick parlour has a canted bay, a lantern by the plum front door and a climbing vine on the side.",
+  "tags": [
+    "home",
+    "brick",
+    "residential",
+    "chimney",
+    "bay",
+    "house",
+    "townhouse",
+    "parlour",
+    "beckford",
+    "building",
+    "town",
+    "village",
+    "architecture",
+    "stylized",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 26,
+    "elevation": 16
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Paired chimney stacks rise above a slate roof. The brick parlour has a canted bay, a lantern by the plum front door and a climbing vine on the side.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter view with painted glazing bars and simplified joinery on the same footprint."
+    }
+  ]
+}

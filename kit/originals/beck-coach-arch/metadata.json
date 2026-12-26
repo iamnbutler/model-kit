@@ -1,0 +1,52 @@
+{
+  "id": "beck-coach-arch",
+  "name": "Saffron coaching house",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
+  "description": "A saffron lodging house straddles a vaulted coach passage with a dormer above each wing. The arch runs along Z with 2.52 m between the stone wheel guards.",
+  "tags": [
+    "coaching",
+    "house",
+    "passage",
+    "arch",
+    "carriage",
+    "gateway",
+    "dormers",
+    "sash",
+    "plaster",
+    "beckford",
+    "building",
+    "town",
+    "village",
+    "architecture",
+    "stylized",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 22,
+    "elevation": 16
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A saffron lodging house straddles a vaulted coach passage with a dormer above each wing. The arch runs along Z with 2.52 m between the stone wheel guards.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter view with painted glazing bars and simplified joinery on the same footprint."
+    }
+  ]
+}
