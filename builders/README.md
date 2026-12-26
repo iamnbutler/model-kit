@@ -208,6 +208,29 @@ python builders/models/town_life.py -o _work/town town-post-office town-train-st
 python builders/models/village.py -o _work/village wk-terrace-house wk-market-hall
 ```
 
+## Build a street in Beckford
+
+[Beckford old town](../kit/recipes/beck-old-town/recipe.json) joins a
+sloping street to a bridge and a market. The [placement guide](../kit/README.md#beckford)
+gives the heights and the directions the pieces face. Each command takes a
+new output folder and an optional list of IDs.
+
+```sh
+python builders/models/beck_houses.py -o _work/shops beck-lattice-shop beck-river-inn
+python builders/models/beck_streets.py -o _work/paving beck-cobble-lane beck-flag-pavement
+python builders/models/beck_river.py -o _work/crossing beck-twin-arches beck-bridge-bay beck-cutwater
+python builders/models/beck_plots.py -o _work/plots beck-hill-plot beck-square-elm
+python builders/models/beck_furniture.py -o _work/street-furniture beck-kingfisher-fountain
+python builders/models/beck_scenes.py -o _work/district beck-old-town
+```
+
+Change the coordinates in [beck_scenes.py](models/beck_scenes.py) to
+rearrange a block. It reads each model’s `lods` in the local kit and
+writes two plans using the same placements. The distant plan keeps the
+original part wherever the selected state has no lighter version.
+
+## Build towers and ships
+
 For the tower stages and wall joints, see [towerworks.py](models/towerworks.py)
 and [walltowers.py](models/walltowers.py). The ship builder
 [maritime.py](models/maritime.py) takes the World Kit 1.7.0 export folder

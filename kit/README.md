@@ -76,3 +76,20 @@ Turn `lb-shore-cove` with its wet corner (+X, +Z) towards the lake. Turn `lb-sho
 ### Place a freestanding piece
 
 The two caves, painted butte, wind-carved shelter and snowbank have ground pivots and free outlines. Overlap their feet with the terrain. [Under the mountain](recipes/lb-crag-road/recipe.json) sinks the arch floor 55 mm below bank level so the trail continues through a clear 2 m wide, 2.3 m high lane.
+
+## Beckford
+
+In [Beckford old town](recipes/beck-old-town/recipe.json), +X runs uphill across the bridge. Y = 0 is the waterline. A building sits on the centre of its plot with the front facing +Z. To turn a house towards +X, use the quaternion `[0, 0.70710678, 0, 0.70710678]`.
+
+### Follow a street
+
+- [Lantern Hill](recipes/beck-lantern-hill/recipe.json) climbs 2.5 m in four sections. Place the first `beck-cobble-lane/rise` at the height of the lower end. Advance 5 m along X and 0.625 m along Y for each repeat. Put a `beck-street-bank` at each lane origin, in order from `first` to `fourth`.
+- Centre the matching `beck-flag-pavement` on Z +3.125 m and its `-far` counterpart on Z −3.125 m. Both are 10 cm above the road. The `-distant` suffix selects a lighter mesh on the same side.
+- [Mercers’ Bend](recipes/beck-mercers-bend/recipe.json) uses `beck-dogleg/right` followed by `left`. Offset both centres by +0.625 m in Z to meet a straight lane on either end. Add `beck-shop-flags` on Z ±4.375 m to keep the shopfronts straight.
+- [Rose Steps](recipes/beck-rose-steps/recipe.json) climbs from the garden to the quay on two flights. Place the second flight 2.5 m along X and 1.25 m higher. Each `beck-iron-railing/stair` shares the flight’s X and Y.
+
+### Cross the river
+
+- [Bridge End](recipes/beck-bridge-end/recipe.json) uses 15 m wide `beck-river` tiles on 5 m centres along Z. Use `bridge-shadow` beneath the crossing. At Y = 0, centre the two `beck-bridge-bay` pieces at X ±3.75 m, then place `beck-cutwater` between them. The deck ends meet the tops of the quay walls at Y = 2.5 m.
+- Point the +Z face of each `beck-quay-wall` towards the water, 7.5 m to either side of the channel centre. The [boat hire landing](recipes/beck-boat-hire/recipe.json) fits at the same origin as the quay steps. Put the skiff’s origin on the waterline.
+- [Maltings Walk](recipes/beck-maltings-walk/recipe.json) uses a 5 m `reach` and a timber footbridge. Centre the bridge on the water, set the two `beck-towpath-bank/abutment` faces at X ±2.5 m and turn +Z towards the river. The paths and bridge ends meet at Y = 0.625 m.
