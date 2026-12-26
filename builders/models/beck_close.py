@@ -470,7 +470,8 @@ def main():
                 state["lods"] = lods
             meta["states"].append(state)
             mesh = make()
-            data = mesh.glb(name + " · " + label, clip_name="Open the wicket")
+            title = name + " · " + label
+            data = mesh.glb(title, clip_name="Open the wicket") if key == "beck-yard-wicket" else mesh.glb(title)
             file = directory / ("states/" + s + ".glb" if i else "model.glb")
             file.write_bytes(data)
             print(key, s, sum(len(p) - 2 for p, *_ in mesh.faces), len(data))

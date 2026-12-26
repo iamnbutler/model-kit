@@ -156,6 +156,52 @@ def bend():
     return scene.parts
 
 
+def sparrow_hill():
+    """Four flint sections on a 1 in 20 grade, with a level plot either side."""
+    scene = Scene()
+    add = scene.add
+    north = ("lattice-shop", "craft-house", "chimney-house", "physic-house")
+    south = ("flint-shop", "clockmaker", None, "parget-house")
+    for i, key in enumerate(("first", "second", "third", "fourth")):
+        x = (i - 1.5) * 6.25
+        y = i * 0.3125
+        level = y + 0.25625
+        add("beck-pebble-rise", x, y, 0, state=key)
+        add("beck-wayside-plot", x, level, -6.875, state=key)
+        add("beck-wayside-plot", x, level, 6.875, state=key if south[i] else "court")
+        add("beck-" + north[i], x, level, (-7.196, -6.456, -6.435, -6.355)[i], state="near")
+        if south[i]:
+            add("beck-" + south[i], x, level, (6.49, 7.14, None, 6.72)[i], 180, "near")
+        else:
+            add("beck-tree-seat", x, level, 6.875, state="ring")
+            add("beck-square-elm", x, level + 0.027, 6.875, 15, "near")
+            scene.parts[-1]["scale"] = [0.69] * 3
+    add("beck-wayside-plot", 16.25, 1.25, 0, -90, "gate")
+    add("beck-coach-arch", 16.25, 1.25, 0, -90, "near")
+    add("beck-slate-board", -8.33, 0.25625, -3.634, -58, "tailor")
+    add("beck-slate-board", -4.987, 0.56875, 3.636, -116, "clock")
+    add("beck-flower-urn", -7.356, 0.25625, -3.608, 11, "planted")
+    add("beck-flower-urn", -1.04, 0.56875, 3.713, 113, "planted")
+    add("beck-flower-urn", 6.785, 1.19375, 3.681, 150, "planted")
+    add("beck-acorn-post", -9.753, 0.25625, 3.432)
+    add("beck-acorn-post", -4.617, 0.56875, -3.292)
+    add("beck-acorn-post", -3.124, 0.56875, -3.292)
+    add("beck-acorn-post", 1.195, 0.88125, 3.388)
+    add("beck-acorn-post", 4.426, 0.88125, 3.388)
+    add("beck-acorn-post", 7.16, 1.19375, -3.288)
+    add("beck-gas-standard", 5.511, 0.88125, 4.102, 90, "lit")
+    # Two flint screens and a swinging wicket span the rear of the elm court.
+    for x, bed in ((1.25, "flowers"), (5, "empty")):
+        add("beck-flint-screen", x, 0.88125, 10.38, 180, "high")
+        add("beck-raised-bed", x, 0.88125, 9.389, 180, bed)
+    add("beck-yard-wicket", 3.125, 0.88125, 10.38, 180, "swing")
+    add("beck-dog-rose", 5, 1.19625, 9.389, 180, "blossom")
+    scene.parts[-1]["scale"] = [0.6] * 3
+    add("beck-yard-wicket", -6.25, 0.56875, -4.57, 0, "step")
+    scene.parts[-1]["scale"] = [0.902, 1, 1]
+    return scene.parts
+
+
 def hill():
     scene = Scene()
     add = scene.add
@@ -383,6 +429,20 @@ def distant(parts):
 
 
 def scenes():
+    yield (
+        "sparrow-hill",
+        "Sparrow Hill",
+        "Buildings",
+        sparrow_hill,
+        (-105, 22),
+        "A double bend climbs past a clockmaker’s bow window and a potter’s shop. Follow the pebble road up to the coach arch or slip through the green wicket into the elm court.",
+        "street elm timber historic hill apothecary coach arch brick flint cobbles pebble shops pavement slope town clockmaker garden hinged gate",
+        {
+            "Origin": "Height of the lower road beneath the middle of the block",
+            "Rise": "1.25 m towards +X over a run of 25 m",
+            "Shop plots": "Set each floor 0.25625 m above the start of its road section.",
+        },
+    )
     yield (
         "old-town",
         "Beckford old town",

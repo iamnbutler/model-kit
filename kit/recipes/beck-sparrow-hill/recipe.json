@@ -1,0 +1,1058 @@
+{
+  "id": "beck-sparrow-hill",
+  "name": "Sparrow Hill",
+  "kind": "recipe",
+  "category": "Buildings",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "description": "A double bend climbs past a clockmaker’s bow window and a potter’s shop. Follow the pebble road up to the coach arch or slip through the green wicket into the elm court.",
+  "tags": [
+    "beckford",
+    "street",
+    "elm",
+    "timber",
+    "historic",
+    "hill",
+    "apothecary",
+    "coach",
+    "arch",
+    "brick",
+    "flint",
+    "cobbles",
+    "pebble",
+    "shops",
+    "pavement",
+    "slope",
+    "town",
+    "clockmaker",
+    "garden",
+    "hinged",
+    "gate",
+    "stylized",
+    "low-poly"
+  ],
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "provenance": "Original arrangement for Model Kit. Editable in builders/models/beck_scenes.py.",
+  "placement": {
+    "Origin": "Height of the lower road beneath the middle of the block",
+    "Rise": "1.25 m towards +X over a run of 25 m",
+    "Shop plots": "Set each floor 0.25625 m above the start of its road section."
+  },
+  "preview": {
+    "azimuth": -105,
+    "elevation": 22
+  },
+  "parts": [
+    {
+      "id": "beck-pebble-rise",
+      "translation": [
+        -9.375,
+        0.0,
+        0
+      ],
+      "state": "first"
+    },
+    {
+      "id": "beck-wayside-plot",
+      "translation": [
+        -9.375,
+        0.25625,
+        -6.875
+      ],
+      "state": "first"
+    },
+    {
+      "id": "beck-wayside-plot",
+      "translation": [
+        -9.375,
+        0.25625,
+        6.875
+      ],
+      "state": "first"
+    },
+    {
+      "id": "beck-lattice-shop",
+      "translation": [
+        -9.375,
+        0.25625,
+        -7.196
+      ],
+      "state": "near"
+    },
+    {
+      "id": "beck-flint-shop",
+      "translation": [
+        -9.375,
+        0.25625,
+        6.49
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-pebble-rise",
+      "translation": [
+        -3.125,
+        0.3125,
+        0
+      ],
+      "state": "second"
+    },
+    {
+      "id": "beck-wayside-plot",
+      "translation": [
+        -3.125,
+        0.56875,
+        -6.875
+      ],
+      "state": "second"
+    },
+    {
+      "id": "beck-wayside-plot",
+      "translation": [
+        -3.125,
+        0.56875,
+        6.875
+      ],
+      "state": "second"
+    },
+    {
+      "id": "beck-craft-house",
+      "translation": [
+        -3.125,
+        0.56875,
+        -6.456
+      ],
+      "state": "near"
+    },
+    {
+      "id": "beck-clockmaker",
+      "translation": [
+        -3.125,
+        0.56875,
+        7.14
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-pebble-rise",
+      "translation": [
+        3.125,
+        0.625,
+        0
+      ],
+      "state": "third"
+    },
+    {
+      "id": "beck-wayside-plot",
+      "translation": [
+        3.125,
+        0.88125,
+        -6.875
+      ],
+      "state": "third"
+    },
+    {
+      "id": "beck-wayside-plot",
+      "translation": [
+        3.125,
+        0.88125,
+        6.875
+      ],
+      "state": "court"
+    },
+    {
+      "id": "beck-chimney-house",
+      "translation": [
+        3.125,
+        0.88125,
+        -6.435
+      ],
+      "state": "near"
+    },
+    {
+      "id": "beck-tree-seat",
+      "translation": [
+        3.125,
+        0.88125,
+        6.875
+      ],
+      "state": "ring"
+    },
+    {
+      "id": "beck-square-elm",
+      "translation": [
+        3.125,
+        0.90825,
+        6.875
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        0.1305261922,
+        0,
+        0.9914448614
+      ],
+      "scale": [
+        0.69,
+        0.69,
+        0.69
+      ]
+    },
+    {
+      "id": "beck-pebble-rise",
+      "translation": [
+        9.375,
+        0.9375,
+        0
+      ],
+      "state": "fourth"
+    },
+    {
+      "id": "beck-wayside-plot",
+      "translation": [
+        9.375,
+        1.19375,
+        -6.875
+      ],
+      "state": "fourth"
+    },
+    {
+      "id": "beck-wayside-plot",
+      "translation": [
+        9.375,
+        1.19375,
+        6.875
+      ],
+      "state": "fourth"
+    },
+    {
+      "id": "beck-physic-house",
+      "translation": [
+        9.375,
+        1.19375,
+        -6.355
+      ],
+      "state": "near"
+    },
+    {
+      "id": "beck-parget-house",
+      "translation": [
+        9.375,
+        1.19375,
+        6.72
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-wayside-plot",
+      "translation": [
+        16.25,
+        1.25,
+        0
+      ],
+      "state": "gate",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-coach-arch",
+      "translation": [
+        16.25,
+        1.25,
+        0
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-slate-board",
+      "translation": [
+        -8.33,
+        0.25625,
+        -3.634
+      ],
+      "state": "tailor",
+      "rotation": [
+        0,
+        -0.4848096202,
+        0,
+        0.8746197071
+      ]
+    },
+    {
+      "id": "beck-slate-board",
+      "translation": [
+        -4.987,
+        0.56875,
+        3.636
+      ],
+      "state": "clock",
+      "rotation": [
+        0,
+        -0.8480480962,
+        0,
+        0.5299192642
+      ]
+    },
+    {
+      "id": "beck-flower-urn",
+      "translation": [
+        -7.356,
+        0.25625,
+        -3.608
+      ],
+      "state": "planted",
+      "rotation": [
+        0,
+        0.0958457525,
+        0,
+        0.9953961984
+      ]
+    },
+    {
+      "id": "beck-flower-urn",
+      "translation": [
+        -1.04,
+        0.56875,
+        3.713
+      ],
+      "state": "planted",
+      "rotation": [
+        0,
+        0.8338858221,
+        0,
+        0.5519369853
+      ]
+    },
+    {
+      "id": "beck-flower-urn",
+      "translation": [
+        6.785,
+        1.19375,
+        3.681
+      ],
+      "state": "planted",
+      "rotation": [
+        0,
+        0.9659258263,
+        0,
+        0.2588190451
+      ]
+    },
+    {
+      "id": "beck-acorn-post",
+      "translation": [
+        -9.753,
+        0.25625,
+        3.432
+      ]
+    },
+    {
+      "id": "beck-acorn-post",
+      "translation": [
+        -4.617,
+        0.56875,
+        -3.292
+      ]
+    },
+    {
+      "id": "beck-acorn-post",
+      "translation": [
+        -3.124,
+        0.56875,
+        -3.292
+      ]
+    },
+    {
+      "id": "beck-acorn-post",
+      "translation": [
+        1.195,
+        0.88125,
+        3.388
+      ]
+    },
+    {
+      "id": "beck-acorn-post",
+      "translation": [
+        4.426,
+        0.88125,
+        3.388
+      ]
+    },
+    {
+      "id": "beck-acorn-post",
+      "translation": [
+        7.16,
+        1.19375,
+        -3.288
+      ]
+    },
+    {
+      "id": "beck-gas-standard",
+      "translation": [
+        5.511,
+        0.88125,
+        4.102
+      ],
+      "state": "lit",
+      "rotation": [
+        0,
+        0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-flint-screen",
+      "translation": [
+        1.25,
+        0.88125,
+        10.38
+      ],
+      "state": "high",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-raised-bed",
+      "translation": [
+        1.25,
+        0.88125,
+        9.389
+      ],
+      "state": "flowers",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-flint-screen",
+      "translation": [
+        5,
+        0.88125,
+        10.38
+      ],
+      "state": "high",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-raised-bed",
+      "translation": [
+        5,
+        0.88125,
+        9.389
+      ],
+      "state": "empty",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-yard-wicket",
+      "translation": [
+        3.125,
+        0.88125,
+        10.38
+      ],
+      "state": "swing",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-dog-rose",
+      "translation": [
+        5,
+        1.19625,
+        9.389
+      ],
+      "state": "blossom",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "id": "beck-yard-wicket",
+      "translation": [
+        -6.25,
+        0.56875,
+        -4.57
+      ],
+      "state": "step",
+      "scale": [
+        0.902,
+        1,
+        1
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A double bend climbs past a clockmaker’s bow window and a potter’s shop. Follow the pebble road up to the coach arch or slip through the green wicket into the elm court.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A double bend climbs past a clockmaker’s bow window and a potter’s shop. Follow the pebble road up to the coach arch or slip through the green wicket into the elm court. The same arrangement uses lighter parts for a wider view.",
+      "parts": [
+        {
+          "id": "beck-pebble-rise",
+          "translation": [
+            -9.375,
+            0.0,
+            0
+          ],
+          "state": "first-distant"
+        },
+        {
+          "id": "beck-wayside-plot",
+          "translation": [
+            -9.375,
+            0.25625,
+            -6.875
+          ],
+          "state": "first"
+        },
+        {
+          "id": "beck-wayside-plot",
+          "translation": [
+            -9.375,
+            0.25625,
+            6.875
+          ],
+          "state": "first"
+        },
+        {
+          "id": "beck-lattice-shop",
+          "translation": [
+            -9.375,
+            0.25625,
+            -7.196
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "beck-flint-shop",
+          "translation": [
+            -9.375,
+            0.25625,
+            6.49
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-pebble-rise",
+          "translation": [
+            -3.125,
+            0.3125,
+            0
+          ],
+          "state": "second-distant"
+        },
+        {
+          "id": "beck-wayside-plot",
+          "translation": [
+            -3.125,
+            0.56875,
+            -6.875
+          ],
+          "state": "second"
+        },
+        {
+          "id": "beck-wayside-plot",
+          "translation": [
+            -3.125,
+            0.56875,
+            6.875
+          ],
+          "state": "second"
+        },
+        {
+          "id": "beck-craft-house",
+          "translation": [
+            -3.125,
+            0.56875,
+            -6.456
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "beck-clockmaker",
+          "translation": [
+            -3.125,
+            0.56875,
+            7.14
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-pebble-rise",
+          "translation": [
+            3.125,
+            0.625,
+            0
+          ],
+          "state": "third-distant"
+        },
+        {
+          "id": "beck-wayside-plot",
+          "translation": [
+            3.125,
+            0.88125,
+            -6.875
+          ],
+          "state": "third"
+        },
+        {
+          "id": "beck-wayside-plot",
+          "translation": [
+            3.125,
+            0.88125,
+            6.875
+          ],
+          "state": "court"
+        },
+        {
+          "id": "beck-chimney-house",
+          "translation": [
+            3.125,
+            0.88125,
+            -6.435
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "beck-tree-seat",
+          "translation": [
+            3.125,
+            0.88125,
+            6.875
+          ],
+          "state": "ring"
+        },
+        {
+          "id": "beck-square-elm",
+          "translation": [
+            3.125,
+            0.90825,
+            6.875
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            0.1305261922,
+            0,
+            0.9914448614
+          ],
+          "scale": [
+            0.69,
+            0.69,
+            0.69
+          ]
+        },
+        {
+          "id": "beck-pebble-rise",
+          "translation": [
+            9.375,
+            0.9375,
+            0
+          ],
+          "state": "fourth-distant"
+        },
+        {
+          "id": "beck-wayside-plot",
+          "translation": [
+            9.375,
+            1.19375,
+            -6.875
+          ],
+          "state": "fourth"
+        },
+        {
+          "id": "beck-wayside-plot",
+          "translation": [
+            9.375,
+            1.19375,
+            6.875
+          ],
+          "state": "fourth"
+        },
+        {
+          "id": "beck-physic-house",
+          "translation": [
+            9.375,
+            1.19375,
+            -6.355
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "beck-parget-house",
+          "translation": [
+            9.375,
+            1.19375,
+            6.72
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-wayside-plot",
+          "translation": [
+            16.25,
+            1.25,
+            0
+          ],
+          "state": "gate",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-coach-arch",
+          "translation": [
+            16.25,
+            1.25,
+            0
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-slate-board",
+          "translation": [
+            -8.33,
+            0.25625,
+            -3.634
+          ],
+          "state": "tailor",
+          "rotation": [
+            0,
+            -0.4848096202,
+            0,
+            0.8746197071
+          ]
+        },
+        {
+          "id": "beck-slate-board",
+          "translation": [
+            -4.987,
+            0.56875,
+            3.636
+          ],
+          "state": "clock",
+          "rotation": [
+            0,
+            -0.8480480962,
+            0,
+            0.5299192642
+          ]
+        },
+        {
+          "id": "beck-flower-urn",
+          "translation": [
+            -7.356,
+            0.25625,
+            -3.608
+          ],
+          "state": "planted-distant",
+          "rotation": [
+            0,
+            0.0958457525,
+            0,
+            0.9953961984
+          ]
+        },
+        {
+          "id": "beck-flower-urn",
+          "translation": [
+            -1.04,
+            0.56875,
+            3.713
+          ],
+          "state": "planted-distant",
+          "rotation": [
+            0,
+            0.8338858221,
+            0,
+            0.5519369853
+          ]
+        },
+        {
+          "id": "beck-flower-urn",
+          "translation": [
+            6.785,
+            1.19375,
+            3.681
+          ],
+          "state": "planted-distant",
+          "rotation": [
+            0,
+            0.9659258263,
+            0,
+            0.2588190451
+          ]
+        },
+        {
+          "id": "beck-acorn-post",
+          "translation": [
+            -9.753,
+            0.25625,
+            3.432
+          ]
+        },
+        {
+          "id": "beck-acorn-post",
+          "translation": [
+            -4.617,
+            0.56875,
+            -3.292
+          ]
+        },
+        {
+          "id": "beck-acorn-post",
+          "translation": [
+            -3.124,
+            0.56875,
+            -3.292
+          ]
+        },
+        {
+          "id": "beck-acorn-post",
+          "translation": [
+            1.195,
+            0.88125,
+            3.388
+          ]
+        },
+        {
+          "id": "beck-acorn-post",
+          "translation": [
+            4.426,
+            0.88125,
+            3.388
+          ]
+        },
+        {
+          "id": "beck-acorn-post",
+          "translation": [
+            7.16,
+            1.19375,
+            -3.288
+          ]
+        },
+        {
+          "id": "beck-gas-standard",
+          "translation": [
+            5.511,
+            0.88125,
+            4.102
+          ],
+          "state": "lit",
+          "rotation": [
+            0,
+            0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-flint-screen",
+          "translation": [
+            1.25,
+            0.88125,
+            10.38
+          ],
+          "state": "high-distant",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-raised-bed",
+          "translation": [
+            1.25,
+            0.88125,
+            9.389
+          ],
+          "state": "flowers-distant",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-flint-screen",
+          "translation": [
+            5,
+            0.88125,
+            10.38
+          ],
+          "state": "high-distant",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-raised-bed",
+          "translation": [
+            5,
+            0.88125,
+            9.389
+          ],
+          "state": "empty-distant",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-yard-wicket",
+          "translation": [
+            3.125,
+            0.88125,
+            10.38
+          ],
+          "state": "swing-distant",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-dog-rose",
+          "translation": [
+            5,
+            1.19625,
+            9.389
+          ],
+          "state": "blossom-distant",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        {
+          "id": "beck-yard-wicket",
+          "translation": [
+            -6.25,
+            0.56875,
+            -4.57
+          ],
+          "state": "step-distant",
+          "scale": [
+            0.902,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

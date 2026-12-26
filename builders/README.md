@@ -221,13 +221,20 @@ python builders/models/beck_streets.py -o _work/paving beck-cobble-lane beck-fla
 python builders/models/beck_river.py -o _work/crossing beck-twin-arches beck-bridge-bay beck-cutwater
 python builders/models/beck_plots.py -o _work/plots beck-hill-plot beck-square-elm
 python builders/models/beck_furniture.py -o _work/street-furniture beck-kingfisher-fountain
-python builders/models/beck_scenes.py -o _work/district beck-old-town
+python builders/models/beck_close.py -o _work/garden beck-pebble-rise beck-yard-wicket beck-raised-bed
+python builders/models/beck_scenes.py -o _work/district beck-old-town beck-sparrow-hill
 ```
 
 Change the coordinates in [beck_scenes.py](models/beck_scenes.py) to
 rearrange a block. It reads each model’s `lods` in the local kit and
 writes two plans using the same placements. The distant plan keeps the
 original part wherever the selected state has no lighter version.
+
+The [hillside shops](models/beck_houses_close.py) share the house builder.
+To edit the moving gate or the flowers, see [beck_court.py](models/beck_court.py).
+The four sections of [Sparrow Hill](../kit/recipes/beck-sparrow-hill/recipe.json)
+share a pebble pattern. If you change its layout in [beck_close.py](models/beck_close.py),
+export all four sections together.
 
 ## Build towers and ships
 

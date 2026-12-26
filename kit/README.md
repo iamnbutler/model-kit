@@ -86,6 +86,8 @@ In [Beckford old town](recipes/beck-old-town/recipe.json), +X runs uphill across
 - [Lantern Hill](recipes/beck-lantern-hill/recipe.json) climbs 2.5 m in four sections. Place the first `beck-cobble-lane/rise` at the height of the lower end. Advance 5 m along X and 0.625 m along Y for each repeat. Put a `beck-street-bank` at each lane origin, in order from `first` to `fourth`.
 - Centre the matching `beck-flag-pavement` on Z +3.125 m and its `-far` counterpart on Z −3.125 m. Both are 10 cm above the road. The `-distant` suffix selects a lighter mesh on the same side.
 - [Mercers’ Bend](recipes/beck-mercers-bend/recipe.json) uses `beck-dogleg/right` followed by `left`. Offset both centres by +0.625 m in Z to meet a straight lane on either end. Add `beck-shop-flags` on Z ±4.375 m to keep the shopfronts straight.
+- [Sparrow Hill](recipes/beck-sparrow-hill/recipe.json) climbs 1.25 m over 25 m. Set `beck-pebble-rise` sections `first` to `fourth` in order, advancing 6.25 m in X and 0.3125 m in Y. The flints and gutters follow the bends. Centre the matching `beck-wayside-plot` on Z ±6.875 m, with its top 0.25625 m above the low end of that section. Put each shop at the height of the plot.
+- In the elm court, two `beck-flint-screen` walls and a `beck-yard-wicket` gate fill a 6.25 m frontage. Leave 1 m clear on the +Z side of the moving gate. For an alley between plots, use `step` at the higher level with the lower plot on the −X side.
 - [Rose Steps](recipes/beck-rose-steps/recipe.json) climbs from the garden to the quay on two flights. Place the second flight 2.5 m along X and 1.25 m higher. Each `beck-iron-railing/stair` shares the flight’s X and Y.
 
 ### Cross the river
