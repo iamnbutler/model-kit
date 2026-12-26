@@ -562,10 +562,14 @@ def bollard(m, x, z, h):
     m.lathe(V(x, 0, z), profile, 9, GUNMETAL)
 
 
-def rail(iron=False):
+def rail(iron=False, far=False):
     m = Mesh(ao=0.16, rough=0.62, metal=0.25)
     for x in (-2.37, 0, 2.37):
-        bollard(m, x, 0, 1.039)
+        if far:
+            m.lathe(V(x, 0, 0), [(0.121, 0), (0.071, 0.147), (0.069, 0.91),
+                                   (0.093, 0.979, BRASS), (0.04, 1.043)], 6, GUNMETAL)
+        else:
+            bollard(m, x, 0, 1.039)
     for a in (-2.37, 0):
         if iron:
             # Cast fish-bladder motifs between pairings of forged bars.
@@ -573,12 +577,21 @@ def rail(iron=False):
                 m.box((a + 1.185, y, 0), (2.307, 0.052, 0.056 if y < 0.9 else 0.086), IRON)
             for i in range(1, 14):
                 x = a + i * 2.37 / 14
-                m.box((x, 0.563, 0), (0.026, 0.755, 0.026), GUNMETAL, R=rot(45))
+                m.box((x, 0.563, 0), (0.026, 0.755, 0.026), GUNMETAL, R=rot(45),
+                      skip="Yy" if far else "")
+                if far:
+                    continue
                 if i % 2:
                     m.box((x, 0.839, 0), (0.095, 0.095, 0.029), BRASS, R=rot(45, Z))
                 else:
                     m.pipe([(x + 0.15 * cos(t), 0.477 + 0.245 * sin(t), 0) for t in np.arange(12) * tau / 12],
                            0.013, IRON, n=4, closed=True, smooth=False)
+            continue
+        if far:
+            # Replace the individual links with the same sag and a mottled outline.
+            pts = [V(a + u * 2.37, 0.892 - 1.112 * u * (1 - u), 0) for u in np.linspace(0, 1, 19)]
+            m.pipe(pts, [0.037 if i % 2 else 0.032 for i in range(19)],
+                   ["746057" if i % 2 else "4d4542" for i in range(19)], n=4, caps=False, ref=Z)
             continue
         # Forty-degree alternating link tilt gives a readable chain from above.
         for i in range(18):
@@ -925,8 +938,11 @@ def entries():
         if len(states) > 1:
             data["defaultState"] = states[0][0]
             data["states"] = [{"id": s, "name": label, "description": text} for s, label, text, _ in states]
-            if states[1][0] == "distant":
-                data["states"][0]["lods"] = ["distant"]
+            names = {s[0] for s in states}
+            for row in data["states"]:
+                lod = "distant" if row["id"] == "near" else row["id"] + "-distant"
+                if lod in names:
+                    row["lods"] = [lod]
         return data, states
 
     yield item("bridge-bay", "Pale arch bridge bay",
@@ -977,7 +993,10 @@ def entries():
                {"Origin": "Centre post at paving level", "Pitch": "5 m along X",
                 "Wall": "Place at Y 2.5 m and Z −0.25 m on the ivy quay wall"},
                ("chain", "Chain", "Hanging lengths of interlocked iron chain.", rail),
-               ("iron", "Railing", "Oval ironwork with brass lozenges beneath a continuous rail.", lambda: rail(True)))
+               ("iron", "Railing", "Oval ironwork with brass lozenges beneath a continuous rail.", lambda: rail(True)),
+               ("chain-distant", "Chain · distant", "Twin spans following the same hanging curve.", lambda: rail(far=True)),
+               ("iron-distant", "Railing · distant", "The same spacing of posts and bars without the inlaid ovals.",
+                lambda: rail(True, far=True)))
     yield item("footbridge", "Diamond rail footbridge",
                "A gently crowned oak deck crosses a narrow channel. Forged shoes and diamond braces secure the rails.",
                "footbridge river bridge timber wood crossing railing iron pedestrian", (22, 19),

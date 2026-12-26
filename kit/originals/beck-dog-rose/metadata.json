@@ -39,12 +39,28 @@
     {
       "id": "blossom",
       "name": "Blossom",
-      "description": "Pale pink flowers among new green leaflets."
+      "description": "Pale pink flowers among new green leaflets.",
+      "lods": [
+        "blossom-distant"
+      ]
     },
     {
       "id": "hips",
       "name": "Rose hips",
-      "description": "Bright red hips on stems turning to ochre."
+      "description": "Bright red hips on stems turning to ochre.",
+      "lods": [
+        "hips-distant"
+      ]
+    },
+    {
+      "id": "blossom-distant",
+      "name": "Blossom · distant",
+      "description": "Simpler petals and leaves on the same arching canes."
+    },
+    {
+      "id": "hips-distant",
+      "name": "Rose hips · distant",
+      "description": "Small scarlet hips on the same ochre foliage."
     }
   ],
   "section": "Shrubs & ferns"

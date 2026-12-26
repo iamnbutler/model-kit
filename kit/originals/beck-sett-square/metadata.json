@@ -34,16 +34,40 @@
     {
       "id": "decor",
       "name": "Lily cover",
+      "description": "Bands of flint radiate from a brass-bound cover with eight cast petals. Small plain inserts fill gaps. Five metres square with a decorative iron drain cover.",
+      "lods": [
+        "decor-distant"
+      ]
+    },
+    {
+      "id": "decor-distant",
+      "name": "Lily cover · distant",
       "description": "Bands of flint radiate from a brass-bound cover with eight cast petals. Small plain inserts fill gaps. Five metres square with a decorative iron drain cover."
     },
     {
       "id": "plain",
       "name": "Plain square",
+      "description": "Bands of flint radiate from a brass-bound cover with eight cast petals. Small plain inserts fill gaps. A plain 2.5 m square of flint.",
+      "lods": [
+        "plain-distant"
+      ]
+    },
+    {
+      "id": "plain-distant",
+      "name": "Plain square · distant",
       "description": "Bands of flint radiate from a brass-bound cover with eight cast petals. Small plain inserts fill gaps. A plain 2.5 m square of flint."
     },
     {
       "id": "small",
       "name": "Small insert",
+      "description": "Bands of flint radiate from a brass-bound cover with eight cast petals. Small plain inserts fill gaps. A plain 1.25 m square for narrow gaps.",
+      "lods": [
+        "small-distant"
+      ]
+    },
+    {
+      "id": "small-distant",
+      "name": "Small insert · distant",
       "description": "Bands of flint radiate from a brass-bound cover with eight cast petals. Small plain inserts fill gaps. A plain 1.25 m square for narrow gaps."
     }
   ]

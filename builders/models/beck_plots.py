@@ -484,6 +484,18 @@ def entries():
         [
             ("blossom", "Blossom", "Pale pink flowers among new green leaflets.", briar),
             ("hips", "Rose hips", "Bright red hips on stems turning to ochre.", lambda: briar(True)),
+            (
+                "blossom-distant",
+                "Blossom · distant",
+                "Simpler petals and leaves on the same arching canes.",
+                lambda: briar(far=True),
+            ),
+            (
+                "hips-distant",
+                "Rose hips · distant",
+                "Small scarlet hips on the same ochre foliage.",
+                lambda: briar(True, far=True),
+            ),
         ],
     )
     yield (
@@ -547,6 +559,8 @@ def main():
             row["states"][0]["lods"] = ["distant"]
         if key == "beck-dog-rose":
             row["section"] = "Shrubs & ferns"
+            for state in row["states"][:2]:
+                state["lods"] = [state["id"] + "-distant"]
             row["preview"] = {"azimuth": 21, "elevation": 24}
         if key == "beck-coal-vault":
             row["preview"] = {"azimuth": 27, "elevation": 21}

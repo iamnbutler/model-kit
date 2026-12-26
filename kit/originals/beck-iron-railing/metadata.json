@@ -35,31 +35,79 @@
     {
       "id": "flat",
       "name": "Level",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Five metres along a level footway.",
+      "lods": [
+        "flat-distant"
+      ]
+    },
+    {
+      "id": "flat-distant",
+      "name": "Level · distant",
       "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Five metres along a level footway."
     },
     {
       "id": "rise",
       "name": "Uphill",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Follows the 0.625 m rise of a 5 m pavement.",
+      "lods": [
+        "rise-distant"
+      ]
+    },
+    {
+      "id": "rise-distant",
+      "name": "Uphill · distant",
       "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Follows the 0.625 m rise of a 5 m pavement."
     },
     {
       "id": "half",
       "name": "Short",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. For a level 2.5 m landing.",
+      "lods": [
+        "half-distant"
+      ]
+    },
+    {
+      "id": "half-distant",
+      "name": "Short · distant",
       "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. For a level 2.5 m landing."
     },
     {
       "id": "quarter",
       "name": "Return",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. For the end of a 1.25 m walkway.",
+      "lods": [
+        "quarter-distant"
+      ]
+    },
+    {
+      "id": "quarter-distant",
+      "name": "Return · distant",
       "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. For the end of a 1.25 m walkway."
     },
     {
       "id": "stair",
       "name": "Full flight",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Centred on eight treads. Matches a 1.25 m rise.",
+      "lods": [
+        "stair-distant"
+      ]
+    },
+    {
+      "id": "stair-distant",
+      "name": "Full flight · distant",
       "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Centred on eight treads. Matches a 1.25 m rise."
     },
     {
       "id": "stoop",
       "name": "Half flight",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Centred on four treads. Matches a 0.625 m rise.",
+      "lods": [
+        "stoop-distant"
+      ]
+    },
+    {
+      "id": "stoop-distant",
+      "name": "Half flight · distant",
       "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Centred on four treads. Matches a 0.625 m rise."
     }
   ]

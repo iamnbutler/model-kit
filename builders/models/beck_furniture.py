@@ -649,9 +649,11 @@ def skiff(trim="hire"):
     return m
 
 
-def urn(bloom=True):
+def urn(state="planted"):
     """Ribbed salt-glaze jardinière, zonal geraniums and trailing ivy."""
-    m = Mesh(ao=0.09)
+    far = state.endswith("-distant")
+    bloom = state.startswith("planted")
+    m = Mesh(ao=0.09, both=far)
     blue, glint, foot = "25777a", "62af9f", "194358"
     rim = [
         (0.188, 0, foot),
@@ -672,8 +674,10 @@ def urn(bloom=True):
         (0.255, 0.47, blue),
     ]
     inner = [(0.25, 0.382, foot), (0.222, 0.254, blue), (0.141, 0.133, foot)]
-    m.lathe(O, rim + ([] if bloom else inner), 20, blue, caps=(True, not bloom))
-    for i in range(20):
+    if far:
+        rim = [rim[i] for i in (0, 1, 3, 5, 7, 11, 13, 15)]
+    m.lathe(O, rim + ([] if bloom else inner), 10 if far else 20, blue, caps=(True, not bloom))
+    for i in range(0 if far else 20):
         a = (i + 0.5) * tau / 20
         d = V(cos(a), 0, sin(a))
         # Raised, drop-shaped flutes follow the curve of the throwing.
@@ -697,6 +701,10 @@ def urn(bloom=True):
         across = unit(np.cross(tip - base, d))
         normal = unit(np.cross(across, tip - base))
         center = mix(base, tip, 0.53) + normal * w * 0.37
+        if far:
+            for s in BOTH:
+                m.face((base, center + s * across * w, tip), tint(c, 1 + s * 0.09), normal)
+            return
         for s in BOTH:
             outside = [base]
             if ivy:
@@ -752,6 +760,17 @@ def urn(bloom=True):
         b = 0.083 * d + 0.474 * Y
         head = (0.204 + 0.048 * cos(a * 2)) * d + Y * (0.791 + 0.072 * cos(a * 3))
         m.pipe([b, 0.112 * d + Y * 0.651, head], (0.014, 0.011, 0.007), "4d702f", 5)
+        if far:
+            # Keep all seven heads in silhouette, one folded cup per umbel.
+            m.lathe(
+                head,
+                [(0, -0.021), (0.101, 0.034), (0.08, 0.075, CORAL), (0, 0.054, "ec6e4c")],
+                6,
+                RED,
+                axis=unit(Y + d * 0.405),
+                caps=False,
+            )
+            continue
         # Each umbel has five florets tilted out from the top of the stem.
         for l in range(5):
             b = a + l * tau / 5
@@ -1016,8 +1035,20 @@ def entries():
         {"Origin": "Centre of the foot at ground level"},
         (34, 22),
         [
-            ("planted", "In bloom", "Red geraniums and three ivy trails.", True),
-            ("empty", "Empty", "A glazed vessel ready to plant.", False),
+            ("planted", "In bloom", "Red geraniums and three ivy trails.", "planted"),
+            ("empty", "Empty", "A glazed vessel ready to plant.", "empty"),
+            (
+                "planted-distant",
+                "In bloom · distant",
+                "The same geraniums with simple flower heads.",
+                "planted-distant",
+            ),
+            (
+                "empty-distant",
+                "Empty · distant",
+                "A simple glazed bowl without the fluting.",
+                "empty-distant",
+            ),
         ],
     )
     yield (
@@ -1072,6 +1103,9 @@ def main():
                 defaultState=states[0][0],
                 states=[{"id": s, "name": n, "description": d} for s, n, d, _ in states],
             )
+        if build is urn:
+            for source in row["states"][:2]:
+                source["lods"] = [source["id"] + "-distant"]
         for i, (state, _, _, arg) in enumerate(states or [(None, None, None, None)]):
             mesh = build() if arg is None else build(arg)
             target = dest / ("states/" + state + ".glb" if i else "model.glb")

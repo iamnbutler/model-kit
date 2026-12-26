@@ -95,7 +95,7 @@ def garden(atlas, base, height):
     return m
 
 
-def leaf(m, foot, tip, width, hue):
+def leaf(m, foot, tip, width, hue, far=False):
     """A creased leaf, with unequal notches and a vein along the fold."""
     d = unit(tip - foot)
     v = unit(np.cross(d, Y if abs(d[1]) < 0.91 else Z))
@@ -106,14 +106,26 @@ def leaf(m, foot, tip, width, hue):
         b = mid + k * v * width - n * width * 0.51
         c = foot * 0.24 + tip * 0.76 + k * width * 0.68 * v - n * width * 0.28
         shade = tint(hue, 1 + 0.086 * k)
+        if far:
+            m.face([foot, b + 0.46 * n * width, tip], [tint(hue, 0.87), shade, tint(shade, 1.085)], n)
+            continue
         for p, q in ((foot, a), (a, b), (b, c), (c, tip)):
             m.face([p, q, mid], [shade, tint(shade, 1.085), tint(hue, 0.87)], n)
 
 
-def blossom(m, p, n, phase, fruit):
+def blossom(m, p, n, phase, fruit, far=False):
     n = unit(n)
     u = unit(np.cross(n, X if abs(n[0]) < 0.9 else Z))
     v = np.cross(n, u)
+    if far:
+        if fruit:
+            profile = [(0, -0.01), (0.04, 0.033), (0.012, 0.083, "eb533a")]
+            m.lathe(p, profile, 4, "ad3821", axis=n)
+        else:
+            m.lathe(
+                p, [(0.108, 0.035), (0.03, 0.003), (0, 0.022, "ffc03a")], 6, "ffbea9", axis=n, caps=False
+            )
+        return
     if fruit:
         m.lathe(
             p,
@@ -144,7 +156,7 @@ def blossom(m, p, n, phase, fruit):
     m.lathe(p, [(0.017, -0.012), (0.029, 0.018), (0.018, 0.032, "ffde57")], 7, "e18d15", axis=n)
 
 
-def briar(fruit=False):
+def briar(fruit=False, far=False):
     """Arching green stems with folded leaflets, field roses or hips."""
     m = Mesh(ao=0.151, both=True)
     rng = Random(394)
@@ -173,17 +185,17 @@ def briar(fruit=False):
             for k in range(4):
                 a = angle + k * pi / 2
                 tip = pt + V(0.192 * cos(a), rng.uniform(-0.07, 0.18), 0.185 * sin(a))
-                leaf(m, pt, tip, rng.uniform(0.068, 0.102), color)
+                leaf(m, pt, tip, rng.uniform(0.068, 0.102), color, far)
             if i == 8 or i == 5 and j % 2:
                 n = unit(d + Y * rng.uniform(0.26, 1.5) + c * float(i == 5))
                 head = pt + 0.163 * n
-                m.cylinder(pt, head, 0.008, "508335", 4, caps=False)
-                blossom(m, head, n, j + i, fruit)
+                m.cylinder(pt, head + 0.019 * n if far else head, 0.008, "508335", 4, caps=False)
+                blossom(m, head, n, j + i, fruit, far)
         m.pipe(
             path,
             np.linspace(0.023, 0.009, len(path)),
             [blend("66492c", "788739", t) for t in np.linspace(0, 1, len(path))],
-            5,
+            3 if far else 5,
             ref=X,
         )
     # Secondary suckers break up the bare silhouette below the arching canes.
@@ -198,7 +210,7 @@ def briar(fruit=False):
             [p, p + 0.076 * Y, (p + q) / 2 + Y * 0.094, q, last],
             [0.017, 0.018, 0.013, 0.012, 0.007],
             "67572a",
-            4,
+            3 if far else 4,
             ref=X,
         )
         for branch in ((p + q) / 2 + Y * 0.094, q, last):
@@ -208,5 +220,5 @@ def briar(fruit=False):
                 hue = rng.choice(("35632b", "486f32", "739338", "626e2c"))
                 if fruit:
                     hue = blend(hue, "aa752e", tint_rng.uniform(0.1, 0.44))
-                leaf(m, branch, tip, rng.uniform(0.062, 0.10), hue)
+                leaf(m, branch, tip, rng.uniform(0.062, 0.10), hue, far)
     return m

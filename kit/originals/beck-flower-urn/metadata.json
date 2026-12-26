@@ -39,12 +39,28 @@
     {
       "id": "planted",
       "name": "In bloom",
-      "description": "Red geraniums and three ivy trails."
+      "description": "Red geraniums and three ivy trails.",
+      "lods": [
+        "planted-distant"
+      ]
     },
     {
       "id": "empty",
       "name": "Empty",
-      "description": "A glazed vessel ready to plant."
+      "description": "A glazed vessel ready to plant.",
+      "lods": [
+        "empty-distant"
+      ]
+    },
+    {
+      "id": "planted-distant",
+      "name": "In bloom · distant",
+      "description": "The same geraniums with simple flower heads."
+    },
+    {
+      "id": "empty-distant",
+      "name": "Empty · distant",
+      "description": "A simple glazed bowl without the fluting."
     }
   ]
 }

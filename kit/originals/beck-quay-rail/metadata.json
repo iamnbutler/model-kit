@@ -40,12 +40,28 @@
     {
       "id": "chain",
       "name": "Chain",
-      "description": "Hanging lengths of interlocked iron chain."
+      "description": "Hanging lengths of interlocked iron chain.",
+      "lods": [
+        "chain-distant"
+      ]
     },
     {
       "id": "iron",
       "name": "Railing",
-      "description": "Oval ironwork with brass lozenges beneath a continuous rail."
+      "description": "Oval ironwork with brass lozenges beneath a continuous rail.",
+      "lods": [
+        "iron-distant"
+      ]
+    },
+    {
+      "id": "chain-distant",
+      "name": "Chain · distant",
+      "description": "Twin spans following the same hanging curve."
+    },
+    {
+      "id": "iron-distant",
+      "name": "Railing · distant",
+      "description": "The same spacing of posts and bars without the inlaid ovals."
     }
   ]
 }

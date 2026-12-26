@@ -85,15 +85,15 @@ def slab(m, depth, top, bottom=-DECK, width=LENGTH, colour=TAR, bends=False):
               colour, skip=hidden)
 
 
-def bake(m, depth, top, lo):
+def bake(m, depth, top, lo, *, width=LENGTH, segments=8):
     """Paint the distant pavement from the same cut stones before bending it."""
-    h, w, ss = int(320 * depth / LENGTH), 320, 3
+    h, w, ss = int(320 * depth / LENGTH), int(320 * width / LENGTH), 3
     sheet = Image.new("RGB", (w * ss, h * ss), "#605249")
     brush = ImageDraw.Draw(sheet)
     for p, c, _, _, n, _ in m.faces:
         if n[1] <= 0:
             continue
-        poly = [((x + HALF) * w * ss / LENGTH, (z / depth + 0.5) * h * ss) for x, _, z in p]
+        poly = [((x + width / 2) * w * ss / width, (z / depth + 0.5) * h * ss) for x, _, z in p]
         light = np.clip(0.7 + 0.3 * n[1] - 0.095 * n[0] + 0.09 * n[2], 0.5, 1.2)
         brush.polygon(poly, fill=tuple(np.rint(tint(c.mean(axis=0), light)).astype(int)))
     image = sheet.resize((w, h), Image.Resampling.LANCZOS)
@@ -101,9 +101,10 @@ def bake(m, depth, top, lo):
     pad[:12, :12] = 255  # A white swatch at the default UV leaves side colours intact.
     image = Image.fromarray(pad).quantize(192, dither=0)
     simple = Mesh(paint=Pixels(image))
-    for i, (a, b) in enumerate(pairwise(STATIONS)):
-        x0, x1 = 14 + w * i / 8, 14 + w * (i + 1) / 8
-        hidden = ("x" if i else "") + ("X" if i < 7 else "")
+    stations = np.linspace(-width / 2, width / 2, segments + 1)
+    for i, (a, b) in enumerate(pairwise(stations)):
+        x0, x1 = 14 + w * i / segments, 14 + w * (i + 1) / segments
+        hidden = ("x" if i else "") + ("X" if i < segments - 1 else "")
         simple.box(((a + b) / 2, (top + lo) / 2, 0), (b - a, top - lo, depth), "82705e" if top else "695948",
                    skip=hidden, tones={"Y": "ffffff"},
                    uvs={"Y": [(x0, h + 14), (x1, h + 14), (x1, 14), (x0, 14)]})
@@ -258,7 +259,7 @@ def shop_flags(bend=0, side=1):
     return finish(m)
 
 
-def square(size=5):
+def square(size=5, far=False):
     """Setts fan out from a bronze-bound iron cover in the full square."""
     m, rng = Mesh(), Random(982 + int(8 * size))
     slab(m, size, -SET, colour="6b5b50", width=size)
@@ -299,8 +300,9 @@ def square(size=5):
             for u, v in pairwise(cuts(rng, -size / 2, size / 2, int(size / 0.3125))):
                 paver(m, rng, corners(a + 0.005, b - 0.005, u + 0.005, v - 0.005),
                       -SET, rng.choice((0, -0.004)), rng.choice(FLINT), 0.044, 0.136)
-    return finish(m)
-
+    if far:
+        m = bake(m, size, 0, -DECK, width=size, segments=1)
+    return finish(m, far=far)
 
 
 def ashlar(m, left, right, bottom, top, depth, colour, projection=0.021):
@@ -418,7 +420,7 @@ def steps(count=8, width=HALF):
     return finish(m)
 
 
-def rail(span=LENGTH, climb=False, stair=False):
+def rail(span=LENGTH, climb=False, stair=False, far=False):
     """A double handrail, picked out with brass collars and forged ogees."""
     m = Mesh()
     half = span / 2
@@ -446,6 +448,11 @@ def rail(span=LENGTH, climb=False, stair=False):
         if i in posts:
             # On stone flights, land in the middle of a tread.
             y = BAY / 16 if stair else 0
+            if far:
+                # Keep every foot, gilded cap and handrail at the same height.
+                m.lathe(line(x, 0), [(0.073, y), (0.044, y + 0.093), (0.044, 1.033),
+                                      (0.064, 1.074), (0, 1.206, GILT)], 4, IRON)
+                continue
             profile = [(0.073, y), (0.073, y + 0.042), (0.056, y + 0.064), (0.044, y + 0.105),
                        (0.044, 0.829), (0.053, 0.849), (0.053, 0.907), (0.046, 0.923),
                        (0.046, 1.032), (0.065, 1.052), (0.065, 1.076), (0.037, 1.113)]
@@ -454,7 +461,7 @@ def rail(span=LENGTH, climb=False, stair=False):
             m.cylinder(line(x, 0.925), line(x, 0.942), 0.051, GILT)
             continue
         m.box(line(x, 0.535), (0.027, 0.706, 0.027), "354244", skip="Yy")
-        if not stair and i % 6 not in (2, 4):
+        if far or (not stair and i % 6 not in (2, 4)):
             continue
         for sign in BOTH:
             path = [line(x + sign * dx, y) for dx, y in [
@@ -562,6 +569,14 @@ def shop_views():
         yield key, name, placement + detail, partial(shop_flags, bend, side), []
 
 
+def detail_levels(states):
+    """Keep the placement of every square and railing at either distance."""
+    for key, title, detail, build, _ in states:
+        distant = key + "-distant"
+        yield key, title, detail, build, [distant]
+        yield distant, title + " · distant", detail, partial(build, far=True), []
+
+
 def collection():
     road_notes = "Run along X. Ends at X ±2.5 m, gutters 2.373 m either side of centre and bed 0.10 m below road level."
     yield ("cobble-lane", "Hand-set flint lane", "cobbles cobblestone road paving gutter grate ramp slope",
@@ -642,6 +657,8 @@ def main():
         folder = args.output / key
         (folder / "states").mkdir(exist_ok=True, parents=True)
         rows = []
+        if slug in ("sett-square", "iron-railing"):
+            states = detail_levels(states)
         for state, title, detail, make, lods in states:
             path = folder / ("states/" + state + ".glb" if rows else "model.glb")
             row = {"id": state, "name": title, "description": description + " " + detail}
