@@ -18,6 +18,7 @@ if __name__ == "__main__":
 
 import itertools
 
+from beck_fountain import fountain
 from mesh import Mesh, O, Paint, V, X, Y, Z, blend, mix, rot, tint, unit, uvbox
 from smalltype import caps
 from thimblewick import BOTH
@@ -918,6 +919,23 @@ def entries():
     # Alternate states share the same origin. Each tuple contains key, caption,
     # detail for the picker and the argument to the corresponding mesh function.
     yield (
+        "kingfisher-fountain",
+        "Kingfisher fountain",
+        "Garden",
+        fountain,
+        "An enamel kingfisher perches above two brass taps. The lower trough gives dogs a drink.",
+        "fountain drinking water kingfisher basin dog trough bird iron town garden",
+        {
+            "Origin": "Centre of the stone base at pavement level",
+            "Bowls": "Main basin on +Z, low trough on −Z",
+        },
+        (32, 19),
+        [
+            ("running", "Running", "Water falls into both bowls, sending out rings.", True),
+            ("dry", "Dry", "Two empty bowls with bronze drains.", False),
+        ],
+    )
+    yield (
         "acorn-post",
         "Acorn street bollard",
         "Hardware",
@@ -1058,7 +1076,7 @@ def main():
             mesh = build() if arg is None else build(arg)
             target = dest / ("states/" + state + ".glb" if i else "model.glb")
             target.parent.mkdir(exist_ok=True)
-            data = mesh.glb(name)
+            data = mesh.glb(name, clip_name="Water rings") if build is fountain else mesh.glb(name)
             target.write_bytes(data)
             span = np.vstack([f[0] for f in mesh.faces])
             print(

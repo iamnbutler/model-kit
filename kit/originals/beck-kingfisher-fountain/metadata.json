@@ -1,0 +1,51 @@
+{
+  "id": "beck-kingfisher-fountain",
+  "name": "Kingfisher fountain",
+  "category": "Garden",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
+  "description": "An enamel kingfisher perches above two brass taps. The lower trough gives dogs a drink.",
+  "tags": [
+    "beckford",
+    "fountain",
+    "drinking",
+    "water",
+    "kingfisher",
+    "basin",
+    "dog",
+    "trough",
+    "bird",
+    "iron",
+    "town",
+    "garden",
+    "low-poly",
+    "stylized"
+  ],
+  "placement": {
+    "Origin": "Centre of the stone base at pavement level",
+    "Bowls": "Main basin on +Z, low trough on −Z"
+  },
+  "preview": {
+    "azimuth": 32,
+    "elevation": 19
+  },
+  "defaultState": "running",
+  "states": [
+    {
+      "id": "running",
+      "name": "Running",
+      "description": "Water falls into both bowls, sending out rings."
+    },
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "Two empty bowls with bronze drains."
+    }
+  ]
+}

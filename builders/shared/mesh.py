@@ -274,7 +274,7 @@ class Mesh:
         """Key a rigid part using parent-local xyz displacement in metres."""
         self.joints.append((index,label,np.array(pivot),{'translation':keys}))
 
-    def glb(self,name):
+    def glb(self,name,*,clip_name='Movement'):
         p,n,c,uv,f=self.arrays()
         raw=bytearray()
         views=[];accessors=[]
@@ -335,7 +335,7 @@ class Mesh:
             raw.clear()
             doc['meshes'].clear()
             doc['nodes']=[dict(name=name,children=[])]
-            clip=dict(name='Movement',samplers=[],channels=[])
+            clip=dict(name=clip_name,samplers=[],channels=[])
             blocks=[(0,'Fixed',O,[]),*self.joints]
             for i,(first,label,pivot,keys) in enumerate(blocks):
                 last=len(self.faces) if i+1==len(blocks) else blocks[i+1][0]
@@ -362,6 +362,12 @@ class Mesh:
                             kind='VEC4'
                         elif path=='translation':
                             q=(np.array(values)+pivot).astype('<f')
+                            kind='VEC3'
+                        elif path=='scale':
+                            # Mesh points are already relative to the joint pivot.
+                            q=np.asarray(values,dtype='<f')
+                            if q.shape!=(len(t),3) or not np.isfinite(q).all():
+                                raise ValueError('Scale keys need three finite values')
                             kind='VEC3'
                         else:raise ValueError(path)
                         clip['channels'].append(dict(sampler=len(clip['samplers']),target=dict(node=idx,path=path)))
