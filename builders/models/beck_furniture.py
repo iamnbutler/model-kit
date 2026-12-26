@@ -350,7 +350,60 @@ def chalk_art(design):
         for dx in (-63, 0, 63):
             p.line([(198 + dx + t, y + 4.5 * cos(t * pi / 31)) for t in range(-31, 32, 2)], aqua, 3)
 
-    if design == "supper":
+    if design == "clock":
+        label("CLOCK", 109, 52, 218, CREAM, serif=True, bold=1.26)
+        # A watch with a winding crown and the time from the shop clock.
+        p.oval((183, 157, 213, 186), peach)
+        p.oval((188, 162, 208, 181), IRON)
+        p.line([(198, 178), (198, 197)], peach, 9)
+        for r, colour in ((75, peach), (68, DARK), (63, CREAM), (60, IRON)):
+            p.oval((198 - r, 252 - r, 198 + r, 252 + r), colour)
+        for i in range(12):
+            t = i * tau / 12
+            p.line(
+                [(198 + k * sin(t), 252 - k * cos(t)) for k in (54, 39 if i % 3 == 0 else 46)], PALE, 4
+            )
+        p.line([(171, 233), (198, 252), (233, 232)], PALE, 6)
+        p.oval((191, 245, 205, 259), peach)
+        for side in BOTH:
+            for j in range(3):
+                x = 198 + side * (87 + j)
+                y = 226 + j * 24
+                p.line([(x, y), (x + side * (35 - j * 7), y - 8)], aqua, 4)
+        label("REPAIRS", 372, 46, 244, aqua, serif=True, bold=1.32)
+        label("WATCHES TOO", 416, 20, 183, PALE)
+    elif design == "tailor":
+        label("FINE", 87, 29, 137, peach, tracking=2.7)
+        label("TAILORING", 146, 43, 264, CREAM, serif=True, bold=1.28)
+        # A fitted waistcoat with lapels, pearl buttons and gilt welt pockets.
+        outline = [
+            (0, 309),
+            (36, 334),
+            (82, 318),
+            (70, 275),
+            (76, 248),
+            (61, 236),
+            (57, 196),
+            (32, 186),
+            (0, 248),
+        ]
+        for s in BOTH:
+
+            def half(points, side=s):
+                return [(198 + side * x, y) for x, y in points]
+
+            p.poly(half(outline), aqua)
+            p.line(half(outline), PALE, 3)
+            p.poly(half([(0, 246), (33, 186), (42, 211), (32, 214), (39, 222), (0, 263)]), CREAM)
+            p.line(half([(27, 285), (54, 280)]), DARK, 7)
+            p.line(half([(27, 283), (54, 278)]), CREAM, 3)
+        p.line([(198, 255), (198, 309)], IRON, 3)
+        for y in (261, 281, 301):
+            p.oval((189, y - 5, 199, y + 5), DARK)
+            p.oval((190, y - 4, 197, y + 3), CREAM)
+        label("ALTERATIONS", 381, 31, 259, PALE)
+        label("AND REPAIRS", 416, 22, 187, peach)
+    elif design == "supper":
         label("RIVER", 89, 31, 152, aqua, tracking=3.4)
         label("SUPPER", 155, 62, 258, CREAM, serif=True, bold=1.38)
         # A curled trout with a copper belly, little adipose fin and a forked tail.
@@ -1002,13 +1055,20 @@ def entries():
         "Signs & decor",
         board,
         "A hinged pair of oak frames with a chalk ledge, brass stays and hand lettering on both sides.",
-        "chalkboard sandwich board sign menu supper inn fish pub boat hire a-frame",
+        "chalkboard sandwich board sign menu supper inn fish pub boat hire a-frame clock repairs tailor shop",
         {"Origin": "On the ground between the feet", "Faces": "Readable from both +Z and −Z"},
         (24, 12),
         [
             ("supper", "River supper", "A hand-drawn trout above the inn’s menu.", "supper"),
             ("hire", "Boats for hire", "Crossed oars mark the boat hire stand.", "hire"),
             ("plain", "Blank", "Two clean slates for a new message.", "plain"),
+            ("clock", "Clock repairs", "A pocket watch set to ten past ten.", "clock"),
+            (
+                "tailor",
+                "Fine tailoring",
+                "A waistcoat above an offer of alterations and repairs.",
+                "tailor",
+            ),
         ],
     )
     yield (

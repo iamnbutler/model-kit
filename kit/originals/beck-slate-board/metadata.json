@@ -25,6 +25,10 @@
     "boat",
     "hire",
     "a-frame",
+    "clock",
+    "repairs",
+    "tailor",
+    "shop",
     "low-poly",
     "stylized"
   ],
@@ -52,6 +56,16 @@
       "id": "plain",
       "name": "Blank",
       "description": "Two clean slates for a new message."
+    },
+    {
+      "id": "clock",
+      "name": "Clock repairs",
+      "description": "A pocket watch set to ten past ten."
+    },
+    {
+      "id": "tailor",
+      "name": "Fine tailoring",
+      "description": "A waistcoat above an offer of alterations and repairs."
     }
   ]
 }
