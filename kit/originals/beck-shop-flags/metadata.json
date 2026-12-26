@@ -1,0 +1,61 @@
+{
+  "id": "beck-shop-flags",
+  "name": "Shopfront paving",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/beck_streets.py",
+  "provenance": "Original procedural geometry and finishes made for Model Kit.",
+  "tags": [
+    "beckford",
+    "street",
+    "low-poly",
+    "stylized",
+    "flagstone",
+    "pavement",
+    "sidewalk",
+    "curve",
+    "bend",
+    "infill",
+    "shop",
+    "sandstone"
+  ],
+  "description": "Sandstone flags fill the gap between a winding brick verge and a straight line of shops.",
+  "notes": "Place at Y 0, every 5 m along X. Keep the shop edge at Z ±5 m. The surface is at Y +0.10 m.",
+  "preview": {
+    "azimuth": -26,
+    "elevation": 39
+  },
+  "defaultState": "flat",
+  "states": [
+    {
+      "id": "flat",
+      "name": "Straight",
+      "description": "Sandstone flags fill the gap between a winding brick verge and a straight line of shops. A 5 × 1.25 m strip for either side. Centre at Z ±4.375 m."
+    },
+    {
+      "id": "right",
+      "name": "Right dogleg · +Z",
+      "description": "Sandstone flags fill the gap between a winding brick verge and a straight line of shops. Centre at Z +4.375 m for a bend centred at Z +0.625 m. Tapers to the shop line at the +X end."
+    },
+    {
+      "id": "left",
+      "name": "Left dogleg · +Z",
+      "description": "Sandstone flags fill the gap between a winding brick verge and a straight line of shops. Centre at Z +4.375 m for a bend centred at Z +0.625 m. Tapers to the shop line at the −X end."
+    },
+    {
+      "id": "right-far",
+      "name": "Right dogleg · −Z",
+      "description": "Sandstone flags fill the gap between a winding brick verge and a straight line of shops. Centre at Z −4.375 m for a bend centred at Z +0.625 m. Widens to 2.5 m at the +X end."
+    },
+    {
+      "id": "left-far",
+      "name": "Left dogleg · −Z",
+      "description": "Sandstone flags fill the gap between a winding brick verge and a straight line of shops. Centre at Z −4.375 m for a bend centred at Z +0.625 m. Widens to 2.5 m at the −X end."
+    }
+  ]
+}

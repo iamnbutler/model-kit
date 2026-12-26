@@ -111,11 +111,11 @@ def bake(m, depth, top, lo):
 
 
 def paver(m, rng, corners, bed, top, color, wear, bevel):
-    """Clip a rectangular or tapering stone at four individually worn corners."""
+    """Cut back the corners of a flag, sett or triangular closing piece."""
     centre = np.mean(corners, axis=0)
     border = []
     for i, p in enumerate(corners):
-        for j in (i - 1, (i + 1) % 4):
+        for j in (i - 1, (i + 1) % len(corners)):
             arm = corners[j] - p
             border.append(p + arm * min(0.31, rng.uniform(0.45, 1.5) * wear / np.linalg.norm(arm)))
     # Inset each bevel toward the crown. A dark foot gives shadow in the joints.
@@ -127,7 +127,7 @@ def paver(m, rng, corners, bed, top, color, wear, bevel):
     colours = [tint(color, rng.uniform(0.94, 1.06)) for _ in upper]
     m.face(upper, colours, Y)
     shade = tint(color, 0.64)
-    for i, j in pairwise([*range(8), 0]):
+    for i, j in pairwise([*range(len(border)), 0]):
         m.face([bottom[i], bottom[j], upper[j], upper[i]], [shade, shade, colours[j], colours[i]], Y)
 
 
@@ -211,6 +211,51 @@ def pavement(climb=False, bend=0, side=1, far=False):
     if far:
         m = bake(m, BAY, DECK, -DECK)
     return finish(m, climb=climb, bend=bend, far=far)
+
+
+def shop_flags(bend=0, side=1):
+    """Cut the wedge between a meandering brick verge and a straight shop line.
+
+    Both sides use the same nominal offset of 4.375 m from the street axis.
+    The dogleg itself has an additional 0.625 m offset towards +Z.
+    """
+    m, rng = Mesh(), Random(879 + side * 11 + bend)
+    shop = side * BAY / 2
+    displacement = RISE + bend * BEND if bend else np.zeros_like(BEND)
+    widths = BAY - side * displacement
+    bed = DECK - SET
+    for (a, b), (wa, wb) in zip(pairwise(STATIONS), pairwise(widths)):
+        if wa == wb == 0:
+            # At the inside apex the existing brick verge reaches the shop.
+            continue
+
+        def cell(t0, t1):
+            # Keep three distinct corners where the last cut closes to a point.
+            points = [(a, shop - side * wa * t0), (b, shop - side * wb * t0)]
+            if wb:
+                points.append((b, shop - side * wb * t1))
+            if wa:
+                points.append((a, shop - side * wa * t1))
+            return np.array(points)
+
+        footprint = cell(0, 1)
+        base = [V(x, -DECK, z) for x, z in footprint]
+        top = [V(x, bed, z) for x, z in footprint]
+        m.face(base, "74614e", -Y)
+        m.face(top, "80705e", Y)
+        for i, j in pairwise([*range(len(top)), 0]):
+            if base[i][0] == base[j][0] and abs(base[i][0]) != HALF:
+                continue
+            # Only the two exposed ends need closing. There are no internal walls.
+            outward = np.cross(base[j] - base[i], Y) * side
+            m.face([base[i], base[j], top[j], top[i]], "907c65", outward)
+        # At either end the same 625 mm pitch continues onto a straight module.
+        count = max(1, round((wa + wb) / BAY))
+        for j in range(count):
+            pts = cell(j / count, (j + 1) / count)
+            pts += (pts.mean(axis=0) - pts) * 0.014
+            paver(m, rng, pts, bed, DECK, rng.choice(FLAGS), 0.024, 0.042)
+    return finish(m)
 
 
 def square(size=5):
@@ -505,6 +550,18 @@ def street_views(kind):
             yield distant, title + suffix + " · distant", detail + side_note, partial(build, far=True), []
 
 
+def shop_views():
+    yield "flat", "Straight", "A 5 × 1.25 m strip for either side. Centre at Z ±4.375 m.", shop_flags, []
+    for key, name, z, detail, bend, side in [
+        ("right", "Right dogleg · +Z", "+4.375", "Tapers to the shop line at the +X end.", 1, 1),
+        ("left", "Left dogleg · +Z", "+4.375", "Tapers to the shop line at the −X end.", -1, 1),
+        ("right-far", "Right dogleg · −Z", "−4.375", "Widens to 2.5 m at the +X end.", 1, -1),
+        ("left-far", "Left dogleg · −Z", "−4.375", "Widens to 2.5 m at the −X end.", -1, -1),
+    ]:
+        placement = f"Centre at Z {z} m for a bend centred at Z +0.625 m. "
+        yield key, name, placement + detail, partial(shop_flags, bend, side), []
+
+
 def collection():
     road_notes = "Run along X. Ends at X ±2.5 m, gutters 2.373 m either side of centre and bed 0.10 m below road level."
     yield ("cobble-lane", "Hand-set flint lane", "cobbles cobblestone road paving gutter grate ramp slope",
@@ -518,6 +575,10 @@ def collection():
            "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick.",
            "Five metres long and 1.25 m wide. Match the road shape and choose the side facing its gutter.",
            (-28, 37), street_views("flag-pavement"))
+    yield ("shop-flags", "Shopfront paving", "flagstone pavement sidewalk curve bend infill shop sandstone",
+           "Sandstone flags fill the gap between a winding brick verge and a straight line of shops.",
+           "Place at Y 0, every 5 m along X. Keep the shop edge at Z ±5 m. The surface is at Y +0.10 m.",
+           (-26, 39), shop_views())
     yield ("sett-square", "Lily cover and flint setts", "paving cobbles square manhole cover iron path",
            "Bands of flint radiate from a brass-bound cover with eight cast petals. Small plain inserts fill gaps.",
            "Centre at the walking surface. The bed extends 0.10 m below grade.", (24, 56), [
