@@ -1,0 +1,50 @@
+{
+  "id": "beck-flower-urn",
+  "name": "Geranium street planter",
+  "category": "Garden",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
+  "description": "Scarlet geranium heads and trailing ivy spill over a fluted pot with a turquoise glaze.",
+  "tags": [
+    "beckford",
+    "planter",
+    "garden",
+    "pot",
+    "flower",
+    "geranium",
+    "red",
+    "street",
+    "ivy",
+    "doorstep",
+    "urn",
+    "ceramic",
+    "low-poly",
+    "stylized"
+  ],
+  "placement": {
+    "Origin": "Centre of the foot at ground level"
+  },
+  "preview": {
+    "azimuth": 34,
+    "elevation": 22
+  },
+  "defaultState": "planted",
+  "states": [
+    {
+      "id": "planted",
+      "name": "In bloom",
+      "description": "Red geraniums and three ivy trails."
+    },
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "A glazed vessel ready to plant."
+    }
+  ]
+}

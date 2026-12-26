@@ -1,0 +1,57 @@
+{
+  "id": "beck-slate-board",
+  "name": "Quayside chalkboard",
+  "category": "Signs & decor",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
+  "description": "A hinged pair of oak frames with a chalk ledge, brass stays and hand lettering on both sides.",
+  "tags": [
+    "beckford",
+    "chalkboard",
+    "sandwich",
+    "board",
+    "sign",
+    "menu",
+    "supper",
+    "inn",
+    "fish",
+    "pub",
+    "boat",
+    "hire",
+    "a-frame",
+    "low-poly",
+    "stylized"
+  ],
+  "placement": {
+    "Origin": "On the ground between the feet",
+    "Faces": "Readable from both +Z and −Z"
+  },
+  "preview": {
+    "azimuth": 24,
+    "elevation": 12
+  },
+  "defaultState": "supper",
+  "states": [
+    {
+      "id": "supper",
+      "name": "River supper",
+      "description": "A hand-drawn trout above the inn’s menu."
+    },
+    {
+      "id": "hire",
+      "name": "Boats for hire",
+      "description": "Crossed oars mark the boat hire stand."
+    },
+    {
+      "id": "plain",
+      "name": "Blank",
+      "description": "Two clean slates for a new message."
+    }
+  ]
+}

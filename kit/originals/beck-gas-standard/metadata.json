@@ -1,0 +1,50 @@
+{
+  "id": "beck-gas-standard",
+  "name": "Scrollwork street lamp",
+  "category": "Lighting",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
+  "description": "Four panes sit beneath a folded cap. Two iron scrolls brace the ladder bar.",
+  "tags": [
+    "beckford",
+    "gas",
+    "lamp",
+    "light",
+    "post",
+    "lantern",
+    "street",
+    "victorian",
+    "iron",
+    "amber",
+    "night",
+    "low-poly",
+    "stylized"
+  ],
+  "placement": {
+    "Origin": "Centre of the foot at pavement level",
+    "Bar": "Runs along X"
+  },
+  "preview": {
+    "azimuth": 32,
+    "elevation": 10
+  },
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Amber",
+      "description": "Warm amber glass with a pale centre."
+    },
+    {
+      "id": "unlit",
+      "name": "Unlit",
+      "description": "Cool blue panes for daylight."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "beck-skiff",
+  "name": "Kingfisher rowing skiff",
+  "category": "Transport",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
+  "description": "A clinker-built pleasure boat with blue strakes, a slim gold rubbing rail and varnished thwarts.",
+  "tags": [
+    "beckford",
+    "river",
+    "boat",
+    "rowing",
+    "skiff",
+    "oar",
+    "clinker",
+    "rowboat",
+    "blue",
+    "boatyard",
+    "punt",
+    "low-poly",
+    "stylized"
+  ],
+  "placement": {
+    "Origin": "Waterline at midships",
+    "Bow": "Toward +X",
+    "Berth": "Allow 4.6 m by 1.5 m"
+  },
+  "preview": {
+    "azimuth": 23,
+    "elevation": 25
+  },
+  "defaultState": "hire",
+  "states": [
+    {
+      "id": "hire",
+      "name": "With oars",
+      "description": "A pair of ash oars with blue tips rest across the thwarts."
+    },
+    {
+      "id": "bare",
+      "name": "Bare boat",
+      "description": "The same hull with the oars ashore."
+    }
+  ]
+}
