@@ -599,6 +599,289 @@ def landing():
     return triangulate_bends(m)
 
 
+LOW_BANK = 0.625
+SILL = "714329"
+WALNUT = "643a28"
+LARCH = "ab7346"
+BLUEIRON = "344444"
+
+
+def crown(x):
+    """The timber crossing rises a quarter metre above the low paths."""
+    return LOW_BANK + 0.25 * (1.0 - (x / 2.5) ** 2)
+
+
+def ribbon(m, z, width, bottom, top, c, ends, divisions):
+    """Laminate the rail and beams along a common arc with flush mitres."""
+    x0, x1 = ends
+    front, rear = z + width / 2, z - width / 2
+    for i, x in enumerate(np.linspace(x0, x1, divisions + 1)):
+        y0, y1 = crown(x) + bottom, crown(x) + top
+        p = [V(x, y0, rear), V(x, y0, front), V(x, y1, front), V(x, y1, rear)]
+        if i in (0, divisions):
+            face(m, p, tint(c, 0.84), X if i else -X)
+        if i:
+            for j, norm in enumerate((-Y, Z, Y, -Z)):
+                k = (j + 1) % 4
+                uv = uvbox(4 + 746 * (i - 1) / divisions, 633 + j * 4, 746 / divisions, 38)
+                face(m, [last[j], p[j], p[k], last[k]], tint(c, 1.13 if j == 2 else 1.0), norm, uv)
+        last = p
+
+
+def plank(m, x0, x1, z, c, rng):
+    """Sawn boards follow the crown. Clip the exposed corners by hand."""
+    a, b, d = rng.uniform(0.009, 0.024), rng.uniform(0.009, 0.023), 0.089
+    edge = [(x0, -z + a), (x0 + a, -z), (x1 - b, -z), (x1, -z + b),
+            (x1, z - a), (x1 - a, z), (x0 + b, z), (x0, z - b)]
+    lo, hi = crown(x0), crown(x1)
+    pts = [V(x, lo + (x - x0) * (hi - lo) / (x1 - x0), v) for x, v in edge]
+    base = [p - d * Y for p in pts]
+    t = rng.uniform(1, 364)
+    uv = [(t + (v + 0.9) * 212, 634 + (x - x0) * 223) for x, v in edge]
+    face(m, pts, c, Y, uv)
+    face(m, base, tint(c, 0.76), -Y, uv)
+    mid = (pts[0] + pts[4]) * 0.5
+    for i in range(8):
+        face(m, [pts[i - 1], pts[i], base[i], base[i - 1]], tint(c, 0.89),
+             (pts[i - 1] + pts[i]) * 0.5 - mid)
+
+
+def timber_span(detail=True):
+    m = mason()
+    rng = Random(274)
+    posts = np.linspace(-2.34, 2.34, 5)
+    for i in range(21):
+        x0 = -2.5 + i * 5 / 21 + (0.004 if i else 0)
+        x1 = -2.5 + (i + 1) * 5 / 21 - (0.004 if i < 20 else 0)
+        x = (x0 + x1) * 0.5
+        c = rng.choice(("ac7851", "ae7754", "bc8a5d", "996742", "b78156"))
+        plank(m, x0, x1, 0.798, c, rng)
+        if detail:
+            for z in (-0.659, 0.659):
+                m.cylinder((x, crown(x) - 0.015, z), (x, crown(x) + 0.009, z), 0.018, IRON, 5,
+                           caps=(False, True))
+    n = 16 if detail else 8
+    for z in (-0.659, 0, 0.659):
+        ribbon(m, z, 0.174, -0.278, -0.076, SILL, (-2.488, 2.488), n)
+    for x in posts:
+        y = crown(x)
+        m.box((x, y - 0.268, 0), (0.184, 0.145, 1.896), WALNUT, b=0.017)
+    for s in BOTH:
+        side = Mesh()
+        for x in posts:
+            y = crown(x)
+            # Posts pass outside the boarded floor, on the shoulders of the cross ties.
+            side.box((x, y + 0.393, 0.874), (0.139, 1.222, 0.144), SILL,
+                     uvs={"Z": [(31, 634), (31, 685), (361, 685), (361, 634)]})
+            side.box((x, y - 0.124, 0.955), (0.117, 0.350, 0.025), BLACK)
+            side.box((x, y + 0.076, 0.875), (0.162, 0.067, 0.169), BLUEIRON, b=0.023)
+            # Weather cap with a faceted crown and a narrow brass drip.
+            side.box((x, y + 0.979, 0.874), (0.177, 0.052, 0.17), BRASS, b=0.016)
+            side.lathe(V(x, y + 1.001, 0.874),
+                       [(0.139, 0), (0.139, 0.035), (0.052, 0.081), (0.027, 0.09)],
+                       4, BLUEIRON, phase=pi / 4, caps=(False, True))
+            for h in (-0.23, -0.067, 0.605):
+                if h > 0:
+                    side.box((x, y + h, 0.947), (0.092, 0.092, 0.02), BLACK, R=rot(45, Z))
+                side.cylinder((x, y + h, 0.942), (x, y + h, 0.987 if h < 0 else 0.972),
+                              0.023, BRASS, 6, caps=(False, True))
+        for x0, x1 in zip(posts, posts[1:]):
+            for lo, hi, w, c in ((0.843, 0.942, 0.125, LARCH), (0.248, 0.325, 0.09, SILL)):
+                ribbon(side, 0.874, w, lo, hi, c, (x0 + 0.046, x1 - 0.046), 4 if detail else 2)
+            for t in BOTH:
+                x = (x0 + x1) * 0.5
+                side.beam(V(x + t * 0.031, crown(x) + 0.291, 0.874),
+                          V(x + t * 0.54, crown(x + t * 0.54) + 0.836, 0.874),
+                          0.069, 0.066, "956044", ref=Z)
+            if detail:
+                x = (x0 + x1) * 0.5
+                h = crown(x) + 0.598
+                side.box((x, h, 0.874), (0.065, 0.609, 0.052), WALNUT)
+                side.box((x, h, 0.874), (0.153, 0.153, 0.095), LARCH, R=rot(45, Z))
+                side.box((x, h, 0.874), (0.097, 0.097, 0.112), BLUEIRON, R=rot(45, Z))
+                for sign in BOTH:
+                    side.cylinder((x, h, 0.874 + sign * 0.047), (x, h, 0.874 + sign * 0.067),
+                                  0.028, BRASS, 6, caps=(False, True))
+        m.put(side, R=rot(90 - 90 * s))
+    # Timber knees bear on the sill just beyond the chamfered plank ends.
+    for x in (-2.31, 2.31):
+        m.box((x, crown(x) - 0.322, 0), (0.38, 0.132, 1.557), WET)
+    return m
+
+
+def grass_clump(m, origin, rng, count=6, height=0.23):
+    """Folded, tapering blades on a radial clump."""
+    phase = rng.random() * tau
+    for j in range(count):
+        angle = phase + j * tau / count
+        r = V(cos(angle), 0, sin(angle))
+        s = V(-sin(angle), 0, cos(angle))
+        foot = origin + 0.025 * r
+        tip = foot + height * (Y * rng.uniform(0.48, 1.29) + r * rng.uniform(0.25, 0.94))
+        elbow = (foot + tip) * 0.5 + Y * 0.034
+        l, u = elbow - s * 0.041, elbow + s * 0.041
+        c = rng.choice(("779532", "75953a", "587532", "a6b94b"))
+        for a in BOTH:
+            face(m, [foot, l, tip], tint(c, 0.98 if a > 0 else 0.85), Y * a)
+            face(m, [foot, u, tip], tint(c, 1.11 if a > 0 else 0.77), Y * a)
+
+
+def bloom(m, origin, rng, color):
+    """A bright little cup, echoing the Thimblewick window boxes."""
+    end = origin + V(rng.uniform(-0.076, 0.076), rng.uniform(0.18, 0.36), rng.uniform(-0.052, 0.067))
+    m.cylinder(origin, end, 0.009, MOSS, 4, caps=False)
+    m.lathe(end, [(0.012, -0.031), (0.066, 0.006), (0.059, 0.033), (0.028, 0.029, "efb92b")],
+            6, color, axis=unit(end - origin), phase=rng.random(), caps=(False, True))
+
+
+
+class Meadow:
+    """Packed gravel, two worn tracks and a ragged line of grass."""
+    compact = True
+
+    @staticmethod
+    @lru_cache(maxsize=1)
+    def image():
+        rng = np.random.default_rng(225)
+        u, v = np.meshgrid(np.linspace(0, tau, 769), np.linspace(-2.5, 0, 385))
+        curve = 0.043 * np.sin(u) + 0.031 * np.cos(4 * u) + 0.012 * np.cos(11 * u)
+        spread = 0.763 + 0.021 * np.cos(5 * u) + 0.023 * np.sin(7 * u)
+        z = v + 1.25 - curve
+        regular = np.cos(5 * u + 10 * v) + np.sin(3 * u - 9 * v)
+        wisp = 0.4 * np.sin(18 * u + 24 * v) + 0.5 * np.cos(9 * u - 32 * v)
+        tracks = np.exp(-((abs(z) - 0.425) ** 2) * 28)
+        humus = np.clip((np.abs(z) - spread) * 20 + 0.5 + 0.28 * wisp, 0, 1)
+        dust = rgb("b79464") + tracks[:, :, None] * V(21, 22, 21)
+        soil = rgb("758533") + regular[:, :, None] * V(7, 7, 4)
+        paint = dust * (1 - humus[:, :, None]) + soil * humus[:, :, None]
+        paint += (3.2 * regular + 5.7 * wisp + rng.normal(size=z.shape) * 3.4)[:, :, None]
+        im = Image.fromarray(np.clip(paint, 0, 255).astype("uint8"))
+        brush = ImageDraw.Draw(im)
+        dots = Random(411)
+        for _ in range(3900):
+            x, y = dots.randrange(768), dots.randrange(385)
+            scale = dots.uniform(0.71, 1.24)
+            grass = humus[y, x] > 0.48
+            if grass:
+                c = tint(dots.choice(("717f35", "86963a", "a1ac4b", "617633")), scale)
+                dx, dy = dots.randint(1, 4), -dots.randint(3, 8)
+                for px in (x, x - 768):
+                    brush.polygon(((px, y), (px + 3, y - 1), (px + dx, y + dy)), fill=ink(c))
+            else:
+                w = dots.randint(1, 6)
+                color = im.getpixel((x, y))
+                for px in (x, x - 768):
+                    brush.ellipse((px, y, px + w, y + w * 0.6), fill=ink(tint(color, scale)))
+        atlas = Image.new("RGB", (769, 401), "white")
+        # Match the two terminal columns exactly, including the brush strokes.
+        im.paste(im.crop((0, 0, 1, 385)), (768, 0))
+        atlas.paste(im, (0, 16))
+        return atlas.quantize(96, dither=Image.Dither.NONE)
+
+
+def path_uv(p):
+    return [(0.5 + (x + 2.5) * 153.6, 16.5 + (z + 2.5) * 153.6) for x, _, z in p]
+
+
+
+def towpath(abutment=False):
+    """A bank with a level path and a grassed batter above the toe stones."""
+    m = Mesh(ao=0.09, rough=0.92, paint=Meadow)
+    rng = Random(998)
+    # Centre stones are proud of the bank only at the timber crossing.
+    xs = [-2.50, -2.07, -1.64, -1.33, -1.10, -0.53, 0, 0.53, 1.10, 1.33, 1.64, 2.07, 2.50]
+    mat = ("7a6046", "74634a", "655746", "6a7b3c", "829441", "c49d64", "829641")
+    for i, x in enumerate(xs):
+        seat = abutment and -1.1 <= x <= 1.1
+        dy = 0 if i == 0 or i == len(xs) - 1 else 0.04 * sin(i * 2.1)
+        lip = -0.41 if seat else -0.185 + dy
+        rows = [
+            (-2.5, -0.35), (0.065, -0.35), (0.022, 0.076),
+            (-0.045, 0.294 + dy), (lip, 0.625), (-0.5, 0.625),
+            (-2.0, 0.625), (-2.5, 0.625),
+        ]
+        p = [V(x, y, z) for z, y in rows]
+        if i in (0, len(xs) - 1):
+            for j in range(3):
+                a, b = p[j + 1], p[j + 2]
+                face(m, [(x, a[1], -2.5), a, b, (x, b[1], -2.5)],
+                     ("695745", "96714e", "907447")[j], -X if not i else X)
+        if i:
+            for j, normal in enumerate((-Y, Z, Z, Z, Y, Y, Y, -Z)):
+                k = (j + 1) % len(p)
+                c = tint(mat[j] if j < 7 else "8f7452", rng.uniform(0.955, 1.049))
+                if j in (1, 2):
+                    c = ["53533e", "53533e", "7c8152", "7c8152"] if j == 1 else "8f805d"
+                panel = [prior[j], p[j], p[k], prior[k]]
+                if j in (4, 5, 6):
+                    c = "ffffff"
+                    if j == 4 and abutment and xs[i - 1] >= -1.10 and x <= 1.10:
+                        c = "c7a271"
+                        face(m, panel, c, normal)
+                    else:
+                        face(m, panel, c, normal, path_uv(panel))
+                elif j == 3:
+                    face(m, panel, ["938160", "938160", "9ca14c", "9ca14c"], normal)
+                else:
+                    face(m, panel, c, normal)
+        prior = p
+    # An irregular band of wet, angled fieldstones, rooted in the sloped face.
+    for i in range(19):
+        x = -2.5 + (i + 0.5) * 5 / 19
+        if 0 < i < 18:
+            x += rng.uniform(-0.064, 0.048)
+        h = rng.uniform(0.14, 0.343)
+        c = rng.choice(("938470", "a09278", "a39678", "756d5f", "968970"))
+        if abutment and abs(x) < 1.21:
+            continue
+        r = 0.124 if i in (0, 18) else rng.uniform(0.132, min(0.259, 2.5 - abs(x)))
+        m.lathe(V(x, 0, -0.022), [(r * 0.75, -0.126, WET), (r, h * 0.25, "666b50"),
+                (r * 0.86, h * 0.76), (r * 0.35, h)], 5 + i % 3, c, phase=0.147 * i)
+    for x in (-2.18, -1.903, -1.68, -0.954, -0.42, -0.28, 0.46, 1.36, 1.499, 1.826, 2.01):
+        if abutment and abs(x) < 1.24:
+            continue
+        grass_clump(m, V(x, 0.29, -0.086), rng, 7, rng.uniform(0.24, 0.43))
+        grass_clump(m, V(x + 0.119, 0.19, -0.055), rng, 6, rng.uniform(0.16, 0.27))
+    if abutment:
+        # Granite spring seat under two courses of clipped coping stones.
+        m.box((0, 0.147, -0.227), (2.116, 0.667, 0.369), "847e66", b=0.026,
+              skip="z")
+        for j in range(2):
+            for i in range(5):
+                x = (i - 2) * 0.429
+                c = rng.choice(("908577", "b49d7f", "aa9478")) if j else WET
+                m.box((x, -0.042 + j * 0.309, -0.07), (0.426, 0.305, 0.14), c, b=0.032)
+        coping(m, -1.1, 1.1, LOW_BANK, -0.205, 0.41, 5, "c3b090", h=0.181)
+    # A scattering of pebbles makes the walk read at miniature scale.
+    for i in range(66):
+        x = rng.uniform(-2.38, 2.38)
+        z = rng.uniform(-1.98, -0.52)
+        if i % 3 == 0:
+            z = rng.choice((-1.925, -0.573)) + rng.uniform(-0.058, 0.058)
+        r = rng.uniform(0.013, 0.065)
+        c = rng.choice(("a57e51", "dfbc84", "d8b082", "b28b5c"))
+        angle = rng.random() * pi
+        center = V(x, 0.617, z)
+        rim = [center + rot(angle * 180 / pi) @ V(r * cos(a), 0, r * 0.589 * sin(a))
+               for a in np.arange(5) * tau / 5]
+        tip = center + V(r * 0.27, 0.015 + r * 0.12, r * 0.139)
+        for j in range(5):
+            face(m, [rim[j - 1], rim[j], tip], c, Y)
+    rng = Random(99)
+    for x in (-2.185, -1.62, -1.337, -0.834, -0.275, 0.21, 0.652, 1.45, 1.691, 2.08):
+        if abutment and abs(x) < 1.25:
+            continue
+        base = V(x, 0.598, -0.329)
+        grass_clump(m, base, rng, height=0.187)
+        grass_clump(m, base + V(0.106, 0, 0.048), rng, 4, 0.21)
+        hue = rng.choice(("d14a34", "f0be42", "fff1c7", "fff8dc", "b25469"))
+        for j in range(rng.randint(1, 3)):
+            bloom(m, base + V(0.14 * j - 0.1, 0, rng.uniform(-0.019, 0.028)), rng, hue)
+    for x in (-2.15, -1.704, -1.55, -0.48, 0.05, 0.56, 1.59, 2.075):
+        grass_clump(m, V(x, 0.603, rng.uniform(-2.32, -2.17)), rng, 5, 0.163)
+    return triangulate_bends(m)
+
+
 def entries():
     """Shared placement and selection data for the gallery and local exports."""
     def item(key, title, description, tags, view, placement, *states):
@@ -664,6 +947,20 @@ def entries():
                 "Wall": "Place at Y 2.5 m and Z −0.25 m on the ivy quay wall"},
                ("chain", "Chain", "Hanging lengths of interlocked iron chain.", rail),
                ("iron", "Railing", "Oval ironwork with brass lozenges beneath a continuous rail.", lambda: rail(True)))
+    yield item("footbridge", "Diamond rail footbridge",
+               "A gently crowned oak deck crosses a narrow channel. Forged shoes and diamond braces secure the rails.",
+               "footbridge river bridge timber wood crossing railing iron pedestrian", (22, 19),
+               {"Origin": "Centre of the crossing at water level", "Span": "5 m along X between low banks",
+                "Deck": "Ends at Y 0.625 m, crown at Y 0.875 m", "Width": "1.596 m clear between the rails"},
+               ("near", "Near", "Pegged boards, iron shoes and turned brass fittings.", timber_span),
+               ("distant", "Distant", "Keeps the crown and braced rails with fewer fittings.", lambda: timber_span(False)))
+    yield item("towpath-bank", "Wildflower towpath",
+               "A gravel path follows a low grass bank above a line of worn river stones.",
+               "bank canal gravel towpath grass flowers verge abutment river walkway", (27, 29),
+               {"Origin": "Waterline at the centre of the bank, water on +Z", "Span": "5 m along X, dry back at Z −2.5 m",
+                "Path": "Y 0.625 m, 1.5 m wide centred on Z −1.25 m", "Foot": "Y −0.35 m"},
+               ("flowering", "Flowering bank", "A grass verge dotted with cream and red flowers.", towpath),
+               ("abutment", "Bridge abutment", "A stone bearing seat centred at X 0 m for the footbridge.", lambda: towpath(True)))
     recipe, _ = item("twin-arches", "Beckford twin arches",
                      "Two brick bays meet above a pointed pier, carrying a cobbled road between the riverbanks.",
                      "river bridge crossing cobblestone brick stone cutwater arch", (22, 13),
