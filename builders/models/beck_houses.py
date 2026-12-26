@@ -262,14 +262,20 @@ def pavilion(house):
                 (x1 - house.w / 2 - 0.01, 0.058, dz - 0.012),
                 CUT,
             )
+    rail_top, rail_height, rail_depth = 2.746, 0.124, 0.163
+    rail_z = z1 - 0.117
     for x in (x0 + 0.084, x1 - 0.084):
-        m.box((x, 1.49, z1 - 0.117), (0.123, 2.47, 0.121), PITCH)
-        m.box((x, 2.574, z1 - 0.117), (0.155, 0.064, 0.157), BRASS)
-    m.box(((x0 + x1) * 0.5, 2.684, z1 - 0.117), (x1 - x0 + 0.074, 0.124, 0.163), OAK)
+        m.box((x, 1.49, rail_z), (0.123, 2.47, 0.121), PITCH)
+        m.box((x, 2.574, rail_z), (0.155, 0.064, 0.157), BRASS)
+    m.box(
+        ((x0 + x1) * 0.5, rail_top - rail_height / 2, rail_z),
+        (x1 - x0 + 0.074, rail_height, rail_depth),
+        OAK,
+    )
     for p, q, count in [
-        (V(x0 + 0.078, 0, z1 - 0.117), V(-1.88, 0, z1 - 0.117), 2),
-        (V(-0.541, 0, z1 - 0.117), V(x1 - 0.078, 0, z1 - 0.117), 14),
-        (V(x1 - 0.078, 0, z1 - 0.117), V(x1 - 0.078, 0, -0.39), 13),
+        (V(x0 + 0.078, 0, rail_z), V(-1.88, 0, rail_z), 2),
+        (V(-0.541, 0, rail_z), V(x1 - 0.078, 0, rail_z), 14),
+        (V(x1 - 0.078, 0, rail_z), V(x1 - 0.078, 0, -0.39), 13),
         (V(x1 - 0.078, 0, -0.39), V(house.w / 2 - 0.012, 0, -0.39), 4),
     ]:
         for i in range(count + 1):
@@ -298,12 +304,20 @@ def pavilion(house):
     # A pair of cantilevered knees bear the end away from the masonry.
     for x in (-1.617, 0.147):
         right.beam((x, 0.09, 0.066), (x, 0.237, 0.82), 0.128, 0.123, OAK, X)
-    # Amber-red panels sag gently across the span. End flaps and hem turn down.
+    # Tension the canvas over the straight outside edge of the rail. The
+    # crosswise sag belongs in the free span and the hem, away from the timber.
     n = 6 if far else 12
+    start_z = z0 + 0.093
+    fold_z = rail_z + rail_depth / 2
 
     def corner(i, t):
         x = x0 + (x1 - x0) * i / n
-        return V(x, 3.274 - 0.5 * t - 0.152 * sin(t * pi) - 0.042 * sin(i * pi / n), z0 + 0.093 + 1.289 * t)
+        start_y = 3.254 - 0.03 * sin(i * pi / n)
+        height = rail_top + (start_y - rail_top) * (1 - t) - 0.14 * sin(t * pi)
+        return V(x, height, start_z + (fold_z - start_z) * t)
+
+    def hem(i):
+        return corner(i, 1) + V(0, -0.012 - 0.014 * sin(i * pi / n), z1 - 0.003 - fold_z)
 
     def ribbon(pts, col):
         m.face(pts, col, Y)
@@ -313,7 +327,8 @@ def pavilion(house):
         col = (SCARLET, "b53c34", "c34b38")[i % 3]
         for j, k in pairwise(np.linspace(0, 1, 3 if far else 5)):
             ribbon([corner(i, j), corner(i + 1, j), corner(i + 1, k), corner(i, k)], col)
-        p, q = corner(i, 1), corner(i + 1, 1)
+        p, q = hem(i), hem(i + 1)
+        ribbon([corner(i, 1), corner(i + 1, 1), q, p], col)
         lip = [p, q, q - Y * 0.153, (p + q) * 0.5 - Y * 0.212, p - Y * 0.153]
         m.face(lip, col, Z)
         m.face(lip, tint(col, 0.76), -Z)

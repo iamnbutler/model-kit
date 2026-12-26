@@ -123,6 +123,22 @@ class Beckford(unittest.TestCase):
                     # Individual flagstones have lightly worn corners.
                     self.assertAlmostEqual(y1, y2, delta=0.004)
 
+    def test_inn_awning_wraps_the_front_rail_at_every_seam(self):
+        for view in catalog.views(self.rows["beck-river-inn"]):
+            with self.subTest(state=view["state"]):
+                awning = {(x, y, z) for x, y, z in points(view) if 2.5 < y < 3.2 and z > 2.7}
+                # The timber projects past the canvas at both ends. Read its
+                # top front edge and the panel seams from the exported mesh.
+                end_x = max(x for x, _, _ in awning)
+                top, front = max((y, z) for x, y, z in awning if x == end_x)
+                seams = {x for x, _, z in awning if z < 3.2}
+                folds = {x for x, y, z in awning if y == top and z == front}
+                self.assertGreater(len(seams), 2)
+                self.assertLessEqual(seams, folds)
+                for x in seams:
+                    self.assertTrue(all(y >= top for u, y, z in awning if u == x and z < front))
+                    self.assertTrue(any(y < top and z > front for u, y, z in awning if u == x))
+
     def test_wicket_pivots_clear_of_both_posts_even_in_the_assembled_street(self):
         for key, states in (("beck-yard-wicket", ("swing", "swing-distant")),
                             ("beck-sparrow-hill", ("near", "distant"))):
