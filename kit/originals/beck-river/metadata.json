@@ -1,0 +1,55 @@
+{
+  "id": "beck-river",
+  "name": "Willow reach",
+  "kind": "model",
+  "category": "Waterfront",
+  "origin": "original",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original procedural work by Codex for Model Kit. Editable in builders/models/beck_river.py.",
+  "scale": "Metres, Y up.",
+  "tags": [
+    "beckford",
+    "river",
+    "tile",
+    "water",
+    "willows",
+    "canal",
+    "ripples",
+    "channel",
+    "stream",
+    "waterfront",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Short ripples break up the blue of the sky and the deep green reflections of the bank.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 34
+  },
+  "placement": {
+    "Origin": "Centre of the water surface at Y 0 m",
+    "Flow": "Along Z on a 5 m pitch",
+    "Width": "5 m square or 15 m across X"
+  },
+  "defaultState": "reach",
+  "states": [
+    {
+      "id": "reach",
+      "name": "Reach",
+      "description": "A square five-metre tile."
+    },
+    {
+      "id": "wide",
+      "name": "Wide",
+      "description": "A continuous fifteen-metre reach to fit the twin arches."
+    },
+    {
+      "id": "bridge-shadow",
+      "name": "Bridge shadow",
+      "description": "A darker reach under the bridge with sunlit edges."
+    }
+  ]
+}

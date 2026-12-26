@@ -1,0 +1,36 @@
+{
+  "id": "beck-cutwater",
+  "name": "Twin niche cutwaters",
+  "kind": "model",
+  "category": "Waterfront",
+  "origin": "original",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original procedural work by Codex for Model Kit. Editable in builders/models/beck_river.py.",
+  "scale": "Metres, Y up.",
+  "tags": [
+    "beckford",
+    "bridge",
+    "river",
+    "pier",
+    "breakwater",
+    "buttress",
+    "arch",
+    "masonry",
+    "cutwater",
+    "waterfront",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Two pointed stone noses split the current around a bridge pier. A pair of blind arches crowns each one.",
+  "preview": {
+    "azimuth": 53,
+    "elevation": 19
+  },
+  "placement": {
+    "Origin": "Centre of a joint between bridge bays at water level",
+    "Fit": "Straddles the 5 m wide deck, noses at Z ±3.514 m"
+  }
+}
