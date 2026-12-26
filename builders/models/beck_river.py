@@ -474,43 +474,71 @@ class Riffles:
         self.bays, self.shade = bays, shade
 
     def image(self):
-        ox, oy = np.meshgrid(np.linspace(0, self.bays, 256 * self.bays + 1), np.linspace(0, 1, 257))
-        x, z = ox * tau, oy * tau
-        # The edge function and its first derivative match on every side.
-        mid = np.sin(z / 2) ** 2 * np.sin(x / self.bays / 2) ** 2
-        a = z + 0.021 * np.sin(x + 2 * z) + 0.016 * np.cos(3 * x - z)
-        a += 0.008 * np.sin(6 * x + z) + 0.004 * np.cos(10 * x - 2 * z)
-        a += 0.064 * mid * np.cos(7 * x / self.bays - 4 * z)
-        a += 0.016 * np.cos(13 * x + 2 * z) + 0.004 * np.sin(23 * x - 4 * z)
-        # Subtle, broader areas of reflected sky run between puddles of shade.
-        drift = np.cos(x / self.bays + 3.6 * np.sin(a)) * mid
-        bank = np.cos(2 * x / self.bays - 0.37 * np.cos(2 * z)) * mid
-        slow = (np.sin(x + 2 * a) + 0.6 * np.cos(2 * x - a) + np.cos(5 * x + 2 * a)) / 2.6
-        chop = (np.sin(17 * a + x) + 0.82 * np.cos(23 * a - 2 * x) + 0.41 * np.sin(31 * a + 3 * x))
-        chop += 0.42 * np.sin(11 * a + 8 * x) + 0.34 * np.cos(47 * a + x)
-        d = np.clip(0.37 + 0.28 * slow + 0.097 * chop + 0.23 * drift - 0.31 * bank, 0, 1)
-        deep, pale = rgb("183e3d"), rgb("6995a1")
-        c = deep + (pale - deep) * d[:, :, None]
-        c += ((1 - d) * (1 + np.sin(x - 2 * a)) * 0.5)[:, :, None] * V(8, 6, -8)
-        fleck = np.clip((chop + 1.1 * slow + 0.6 * drift - 1.91) * 2.5, 0, 1)
-        c += fleck[:, :, None] ** 2 * V(56, 55, 51)
-        c += np.clip(8 * (chop + 0.5 * slow - 2.67), 0, 1)[:, :, None] * V(45, 43, 34)
+        from scipy.ndimage import gaussian_filter, map_coordinates
+
+        # One pixel strip wraps each reach. A second, wider field fades in across
+        # the interior to break up the five-metre repeat behind the double bridge.
+        size = 256
+        z, x = np.mgrid[0:size, 0 : size * self.bays] / size
+        shore = np.minimum(x, self.bays - x)
+        seam = np.minimum(shore, np.minimum(z, 1 - z))
+        t = np.minimum(1, seam * 6)
+        blend_in = t * t * (3 - 2 * t)
+
+        def ripples(bays):
+            rng = np.random.default_rng(392 + 129 * bays)
+
+            def strokes(width, height):
+                pix = rng.standard_normal((size, size * bays))
+                values = gaussian_filter(pix, (height, width), mode="wrap")
+                return values / values.std()
+
+            # Short brush marks catch the light at the edge of longer reflections.
+            # Displace the marks a little so the short flecks follow their crests.
+            direction = strokes(17, 6.2)
+            coords = np.indices(direction.shape, dtype=float)
+            coords[0] += 1.9 * direction + 0.45 * strokes(4, 3)
+            tree = strokes(28, 42)
+            bend = strokes(18, 6.4)
+            long = map_coordinates(strokes(8.8, 1.14), coords, mode="grid-wrap")
+            short = map_coordinates(strokes(3.5, 0.71), coords, mode="grid-wrap")
+            d = 0.338 + 0.068 * tree + 0.068 * bend + 0.078 * long + 0.034 * short
+            flecks = 0.68 * long + 0.69 * short + 0.39 * bend
+            return d, flecks
+
+        d, fleck = [np.tile(band, (1, self.bays)) for band in ripples(1)]
+        if self.bays > 1:
+            sky, crest = ripples(self.bays)
+            d += blend_in * (sky - d)
+            fleck += blend_in * (crest - fleck)
+        deep, pale = rgb("193e3b"), rgb("7aa1ae")
+        c = deep + (pale - deep) * np.clip(d, 0, 1)[:, :, None]
+        # A little of the reflected bank, and flecks of sky on the broken surface.
+        c += np.clip(0.41 - d, 0, 1)[:, :, None] * V(18, 10, -16)
+        c += np.clip((fleck - 1.78) * 1.2, 0, 1)[:, :, None] ** 2 * V(60, 61, 55)
+        c += np.clip((fleck - 2.48) * 2.9, 0, 1)[:, :, None] * V(41, 42, 37)
         if self.shade:
-            bank = np.clip(18 * mid, 0, 1)
-            c *= 1 - (bank * 0.44)[:, :, None]
-        return Image.fromarray(np.round(c / 2).astype("uint8") * 2)
+            c *= 1 - (0.48 * blend_in)[:, :, None]
+        value = 2 * np.round(np.clip(c, 0, 254) / 2)
+        return Image.fromarray(np.pad(value.astype("uint8"), ((0, 1), (0, 1), (0, 0)), mode="wrap"))
 
 
 def water(bays=1, shade=False):
-    m = Mesh(rough=0.31, metal=0.16, paint=Riffles(bays, shade))
+    m = Mesh(rough=0.355, metal=0.16, paint=Riffles(bays, shade))
     # A level top keeps the punt datum exact. The relief is in the normals.
     n, k = 12 * bays, 24
 
     def vertex(i, j):
         a, b = i / n, j / k
         u, v = a * bays * tau, b * tau
-        return (V((a - 0.5) * 5 * bays, 0, (b - 0.5) * 5), (0.5 + a * bays * 256, 0.5 + b * 256),
-                unit(V(0.042 * sin(2 * u + 3 * v), 1, 0.063 * sin(11 * v + 2 * u) + 0.024 * cos(4 * u - 7 * v))))
+        twist = 0.63 * sin(u + 2 * v) + 0.43 * cos(3 * u - v)
+        across = 0.027 * sin(2 * u + 4 * v + twist) + 0.022 * sin(5 * v - 3 * u) + 0.01 * sin(7 * v - u)
+        along = 0.046 * sin(6 * v + u + twist) + 0.027 * cos(5 * v - 2 * u) + 0.013 * sin(11 * v + 2 * u)
+        return (
+            V((a - 0.5) * 5 * bays, 0, (b - 0.5) * 5),
+            (0.5 + a * bays * 256, 0.5 + b * 256),
+            unit(V(across, 1, along)),
+        )
 
     for i in range(n):
         for j in range(k):
