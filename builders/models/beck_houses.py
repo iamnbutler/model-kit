@@ -51,6 +51,7 @@ from beck_houses_detail import (
     sash,
     windowcase,
 )
+from beck_houses_river import maltings, sail_loft
 from mesh import Mesh, V, X, Y, Z, rot, tint
 from streets import round_door, threshold
 from thimblewick import BOTH, CUT, DARK, OAK, disc, flowerbox, panel, stud, vine
@@ -557,6 +558,20 @@ def hall(far):
 
 
 PLANS = {
+    "beck-maltings": (
+        maltings,
+        "Towpath maltings",
+        "maltings brewery warehouse brick pantile canal waterfront hoist pulley loading",
+        "A tarred sack hoist projects over three loading doors in a brick malt house. Leave space over the towpath for the hook, 4.48 m forward of the centre.",
+        29,
+    ),
+    "beck-sail-loft": (
+        sail_loft,
+        "Boathouse and sail loft",
+        "boathouse workshop sailmaker loft oars quay waterfront rope buoy vane cedar",
+        "Sage boards and a copper sailboat vane above wide double doors. Oars dry on one wall and coils of line hang from pegs on the other.",
+        32,
+    ),
     "beck-lattice-shop": (
         lattice,
         "Diamond pane tailor",
