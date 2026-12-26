@@ -1,0 +1,61 @@
+{
+  "id": "beck-dogleg",
+  "name": "Dogleg in the cobbles",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/beck_streets.py",
+  "provenance": "Original procedural geometry and finishes made for Model Kit.",
+  "tags": [
+    "beckford",
+    "street",
+    "low-poly",
+    "stylized",
+    "cobbles",
+    "road",
+    "curve",
+    "bend",
+    "alley",
+    "paving",
+    "gutter"
+  ],
+  "description": "A gentle jog in a narrow cobbled street. Both ends straighten to meet the next bay.",
+  "notes": "Five metres wide with both ends parallel to Z. Run along X. Ends at X ±2.5 m, gutters 2.373 m either side of centre and bed 0.10 m below road level.",
+  "preview": {
+    "azimuth": -18,
+    "elevation": 51
+  },
+  "defaultState": "right",
+  "states": [
+    {
+      "id": "right",
+      "name": "Right dogleg",
+      "description": "A gentle jog in a narrow cobbled street. Both ends straighten to meet the next bay. Level. The centreline shifts from Z −0.625 to +0.625 m.",
+      "lods": [
+        "right-distant"
+      ]
+    },
+    {
+      "id": "right-distant",
+      "name": "Right dogleg · distant",
+      "description": "A gentle jog in a narrow cobbled street. Both ends straighten to meet the next bay. Level. The centreline shifts from Z −0.625 to +0.625 m."
+    },
+    {
+      "id": "left",
+      "name": "Left dogleg",
+      "description": "A gentle jog in a narrow cobbled street. Both ends straighten to meet the next bay. Level. The centreline shifts from Z +0.625 to −0.625 m.",
+      "lods": [
+        "left-distant"
+      ]
+    },
+    {
+      "id": "left-distant",
+      "name": "Left dogleg · distant",
+      "description": "A gentle jog in a narrow cobbled street. Both ends straighten to meet the next bay. Level. The centreline shifts from Z +0.625 to −0.625 m."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "beck-flag-pavement",
+  "name": "Flags and a brick verge",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/beck_streets.py",
+  "provenance": "Original procedural geometry and finishes made for Model Kit.",
+  "tags": [
+    "beckford",
+    "street",
+    "low-poly",
+    "stylized",
+    "pavement",
+    "sidewalk",
+    "paving",
+    "footpath",
+    "kerb",
+    "curb",
+    "brick",
+    "ramp"
+  ],
+  "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick.",
+  "notes": "Five metres long and 1.25 m wide. Match the road shape and choose the side facing its gutter.",
+  "preview": {
+    "azimuth": -28,
+    "elevation": 37
+  },
+  "defaultState": "flat",
+  "states": [
+    {
+      "id": "flat",
+      "name": "Level · +Z side",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level from end to end. Centre on Z +3.125 m relative to the road. Walking surface 0.10 m above road level.",
+      "lods": [
+        "flat-distant"
+      ]
+    },
+    {
+      "id": "flat-distant",
+      "name": "Level · +Z side · distant",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level from end to end. Centre on Z +3.125 m relative to the road. Walking surface 0.10 m above road level."
+    },
+    {
+      "id": "flat-far",
+      "name": "Level · −Z side",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level from end to end. Centre on Z −3.125 m relative to the road. Walking surface 0.10 m above road level.",
+      "lods": [
+        "flat-far-distant"
+      ]
+    },
+    {
+      "id": "flat-far-distant",
+      "name": "Level · −Z side · distant",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level from end to end. Centre on Z −3.125 m relative to the road. Walking surface 0.10 m above road level."
+    },
+    {
+      "id": "rise",
+      "name": "Uphill · +Z side",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Rises 0.625 m along +X over a 5 m run. Centre on Z +3.125 m relative to the road. Walking surface 0.10 m above road level.",
+      "lods": [
+        "rise-distant"
+      ]
+    },
+    {
+      "id": "rise-distant",
+      "name": "Uphill · +Z side · distant",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Rises 0.625 m along +X over a 5 m run. Centre on Z +3.125 m relative to the road. Walking surface 0.10 m above road level."
+    },
+    {
+      "id": "rise-far",
+      "name": "Uphill · −Z side",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Rises 0.625 m along +X over a 5 m run. Centre on Z −3.125 m relative to the road. Walking surface 0.10 m above road level.",
+      "lods": [
+        "rise-far-distant"
+      ]
+    },
+    {
+      "id": "rise-far-distant",
+      "name": "Uphill · −Z side · distant",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Rises 0.625 m along +X over a 5 m run. Centre on Z −3.125 m relative to the road. Walking surface 0.10 m above road level."
+    },
+    {
+      "id": "right",
+      "name": "Right dogleg · +Z side",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level. The centreline shifts from Z −0.625 to +0.625 m. Centre on Z +3.125 m relative to the road. Walking surface 0.10 m above road level.",
+      "lods": [
+        "right-distant"
+      ]
+    },
+    {
+      "id": "right-distant",
+      "name": "Right dogleg · +Z side · distant",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level. The centreline shifts from Z −0.625 to +0.625 m. Centre on Z +3.125 m relative to the road. Walking surface 0.10 m above road level."
+    },
+    {
+      "id": "right-far",
+      "name": "Right dogleg · −Z side",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level. The centreline shifts from Z −0.625 to +0.625 m. Centre on Z −3.125 m relative to the road. Walking surface 0.10 m above road level.",
+      "lods": [
+        "right-far-distant"
+      ]
+    },
+    {
+      "id": "right-far-distant",
+      "name": "Right dogleg · −Z side · distant",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level. The centreline shifts from Z −0.625 to +0.625 m. Centre on Z −3.125 m relative to the road. Walking surface 0.10 m above road level."
+    },
+    {
+      "id": "left",
+      "name": "Left dogleg · +Z side",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level. The centreline shifts from Z +0.625 to −0.625 m. Centre on Z +3.125 m relative to the road. Walking surface 0.10 m above road level.",
+      "lods": [
+        "left-distant"
+      ]
+    },
+    {
+      "id": "left-distant",
+      "name": "Left dogleg · +Z side · distant",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level. The centreline shifts from Z +0.625 to −0.625 m. Centre on Z +3.125 m relative to the road. Walking surface 0.10 m above road level."
+    },
+    {
+      "id": "left-far",
+      "name": "Left dogleg · −Z side",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level. The centreline shifts from Z +0.625 to −0.625 m. Centre on Z −3.125 m relative to the road. Walking surface 0.10 m above road level.",
+      "lods": [
+        "left-far-distant"
+      ]
+    },
+    {
+      "id": "left-far-distant",
+      "name": "Left dogleg · −Z side · distant",
+      "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick. Level. The centreline shifts from Z +0.625 to −0.625 m. Centre on Z −3.125 m relative to the road. Walking surface 0.10 m above road level."
+    }
+  ]
+}

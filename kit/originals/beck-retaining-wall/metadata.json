@@ -1,0 +1,49 @@
+{
+  "id": "beck-retaining-wall",
+  "name": "Buttressed garden wall",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/beck_streets.py",
+  "provenance": "Original procedural geometry and finishes made for Model Kit.",
+  "tags": [
+    "beckford",
+    "street",
+    "low-poly",
+    "stylized",
+    "retaining",
+    "revetment",
+    "coping",
+    "masonry",
+    "brick",
+    "drain"
+  ],
+  "description": "Three buff stone piers support a run of old brick under limestone coping. The taller walls have iron drain grilles.",
+  "notes": "Centre on the wall core at ground level. Repeat every 5 m along X. Piers project towards +Z.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 19
+  },
+  "defaultState": "high",
+  "states": [
+    {
+      "id": "high",
+      "name": "High wall",
+      "description": "Three buff stone piers support a run of old brick under limestone coping. The taller walls have iron drain grilles. Coping at Y 2.5 m."
+    },
+    {
+      "id": "low",
+      "name": "Low wall",
+      "description": "Three buff stone piers support a run of old brick under limestone coping. The taller walls have iron drain grilles. Coping at Y 1.25 m."
+    },
+    {
+      "id": "step",
+      "name": "Garden edging",
+      "description": "Three buff stone piers support a run of old brick under limestone coping. The taller walls have iron drain grilles. Coping at Y 0.625 m."
+    }
+  ]
+}

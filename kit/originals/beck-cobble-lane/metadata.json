@@ -1,0 +1,62 @@
+{
+  "id": "beck-cobble-lane",
+  "name": "Hand-set flint lane",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/beck_streets.py",
+  "provenance": "Original procedural geometry and finishes made for Model Kit.",
+  "tags": [
+    "beckford",
+    "street",
+    "low-poly",
+    "stylized",
+    "cobbles",
+    "cobblestone",
+    "road",
+    "paving",
+    "gutter",
+    "grate",
+    "ramp",
+    "slope"
+  ],
+  "description": "Worn courses of river flint bow towards two sandstone gutters. Slotted iron grates sit at opposite ends.",
+  "notes": "Run along X. Ends at X ±2.5 m, gutters 2.373 m either side of centre and bed 0.10 m below road level.",
+  "preview": {
+    "azimuth": -24,
+    "elevation": 43
+  },
+  "defaultState": "flat",
+  "states": [
+    {
+      "id": "flat",
+      "name": "Level",
+      "description": "Worn courses of river flint bow towards two sandstone gutters. Slotted iron grates sit at opposite ends. Level from end to end.",
+      "lods": [
+        "flat-distant"
+      ]
+    },
+    {
+      "id": "flat-distant",
+      "name": "Level · distant",
+      "description": "Worn courses of river flint bow towards two sandstone gutters. Slotted iron grates sit at opposite ends. Level from end to end."
+    },
+    {
+      "id": "rise",
+      "name": "Uphill",
+      "description": "Worn courses of river flint bow towards two sandstone gutters. Slotted iron grates sit at opposite ends. Rises 0.625 m along +X over a 5 m run.",
+      "lods": [
+        "rise-distant"
+      ]
+    },
+    {
+      "id": "rise-distant",
+      "name": "Uphill · distant",
+      "description": "Worn courses of river flint bow towards two sandstone gutters. Slotted iron grates sit at opposite ends. Rises 0.625 m along +X over a 5 m run."
+    }
+  ]
+}

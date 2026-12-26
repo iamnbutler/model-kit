@@ -1,0 +1,50 @@
+{
+  "id": "beck-sett-square",
+  "name": "Lily cover and flint setts",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/beck_streets.py",
+  "provenance": "Original procedural geometry and finishes made for Model Kit.",
+  "tags": [
+    "beckford",
+    "street",
+    "low-poly",
+    "stylized",
+    "paving",
+    "cobbles",
+    "square",
+    "manhole",
+    "cover",
+    "iron",
+    "path"
+  ],
+  "description": "Bands of flint radiate from a brass-bound cover with eight cast petals. Small plain inserts fill gaps.",
+  "notes": "Centre at the walking surface. The bed extends 0.10 m below grade.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 56
+  },
+  "defaultState": "decor",
+  "states": [
+    {
+      "id": "decor",
+      "name": "Lily cover",
+      "description": "Bands of flint radiate from a brass-bound cover with eight cast petals. Small plain inserts fill gaps. Five metres square with a decorative iron drain cover."
+    },
+    {
+      "id": "plain",
+      "name": "Plain square",
+      "description": "Bands of flint radiate from a brass-bound cover with eight cast petals. Small plain inserts fill gaps. A plain 2.5 m square of flint."
+    },
+    {
+      "id": "small",
+      "name": "Small insert",
+      "description": "Bands of flint radiate from a brass-bound cover with eight cast petals. Small plain inserts fill gaps. A plain 1.25 m square for narrow gaps."
+    }
+  ]
+}

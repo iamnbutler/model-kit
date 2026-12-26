@@ -1,0 +1,55 @@
+{
+  "id": "beck-stone-steps",
+  "name": "Worn sandstone steps",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/beck_streets.py",
+  "provenance": "Original procedural geometry and finishes made for Model Kit.",
+  "tags": [
+    "beckford",
+    "street",
+    "low-poly",
+    "stylized",
+    "steps",
+    "stairs",
+    "stair",
+    "flight",
+    "landing",
+    "stairway",
+    "sandstone"
+  ],
+  "description": "Buff nosings pick out each tread. Staggered sandstone slabs sit above red brick cheeks.",
+  "notes": "Centre in plan at the foot level. Climb +X with a going of 0.3125 m and a rise of 0.15625 m per step.",
+  "preview": {
+    "azimuth": -34,
+    "elevation": 26
+  },
+  "defaultState": "flight",
+  "states": [
+    {
+      "id": "flight",
+      "name": "Full flight",
+      "description": "Buff nosings pick out each tread. Staggered sandstone slabs sit above red brick cheeks. 8 treads over 2.5 m. Width 2.5 m, rise 1.25 m."
+    },
+    {
+      "id": "short",
+      "name": "Half flight",
+      "description": "Buff nosings pick out each tread. Staggered sandstone slabs sit above red brick cheeks. 4 treads over 1.25 m. Width 2.5 m, rise 0.625 m."
+    },
+    {
+      "id": "narrow",
+      "name": "Narrow flight",
+      "description": "Buff nosings pick out each tread. Staggered sandstone slabs sit above red brick cheeks. 8 treads over 2.5 m. Width 1.25 m, rise 1.25 m."
+    },
+    {
+      "id": "stoop",
+      "name": "Narrow half flight",
+      "description": "Buff nosings pick out each tread. Staggered sandstone slabs sit above red brick cheeks. 4 treads over 1.25 m. Width 1.25 m, rise 0.625 m."
+    }
+  ]
+}

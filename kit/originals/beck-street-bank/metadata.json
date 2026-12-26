@@ -1,0 +1,54 @@
+{
+  "id": "beck-street-bank",
+  "name": "Brick bank for a rising street",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/beck_streets.py",
+  "provenance": "Original procedural geometry and finishes made for Model Kit.",
+  "tags": [
+    "beckford",
+    "street",
+    "low-poly",
+    "stylized",
+    "viaduct",
+    "ramp",
+    "incline",
+    "plinth",
+    "support",
+    "embankment"
+  ],
+  "description": "A brick embankment carries a flint lane and both footways over level ground. Dressed limestone follows the slope.",
+  "notes": "Place at the same origin as the uphill lane. Add 5 m in X and 0.625 m in Y per section. Width 7.5 m.",
+  "preview": {
+    "azimuth": -24,
+    "elevation": 21
+  },
+  "defaultState": "first",
+  "states": [
+    {
+      "id": "first",
+      "name": "Section 1",
+      "description": "A brick embankment carries a flint lane and both footways over level ground. Dressed limestone follows the slope. Start at Y 0 m for a common footing at Y −0.20 m."
+    },
+    {
+      "id": "second",
+      "name": "Section 2",
+      "description": "A brick embankment carries a flint lane and both footways over level ground. Dressed limestone follows the slope. Start at Y 0.625 m for a common footing at Y −0.20 m."
+    },
+    {
+      "id": "third",
+      "name": "Section 3",
+      "description": "A brick embankment carries a flint lane and both footways over level ground. Dressed limestone follows the slope. Start at Y 1.25 m for a common footing at Y −0.20 m."
+    },
+    {
+      "id": "fourth",
+      "name": "Section 4",
+      "description": "A brick embankment carries a flint lane and both footways over level ground. Dressed limestone follows the slope. Start at Y 1.875 m for a common footing at Y −0.20 m."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "beck-iron-railing",
+  "name": "Gilt-tipped iron railing",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/beck_streets.py",
+  "provenance": "Original procedural geometry and finishes made for Model Kit.",
+  "tags": [
+    "beckford",
+    "street",
+    "low-poly",
+    "stylized",
+    "railings",
+    "fence",
+    "rail",
+    "stair",
+    "guard",
+    "wrought",
+    "iron",
+    "balustrade"
+  ],
+  "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail.",
+  "notes": "Run along X. Set the pivot at the lower walking level. Allow 0.08 m either side of the centreline.",
+  "preview": {
+    "azimuth": -25,
+    "elevation": 17
+  },
+  "defaultState": "flat",
+  "states": [
+    {
+      "id": "flat",
+      "name": "Level",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Five metres along a level footway."
+    },
+    {
+      "id": "rise",
+      "name": "Uphill",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Follows the 0.625 m rise of a 5 m pavement."
+    },
+    {
+      "id": "half",
+      "name": "Short",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. For a level 2.5 m landing."
+    },
+    {
+      "id": "stair",
+      "name": "Full flight",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Centred on eight treads. Matches a 1.25 m rise."
+    },
+    {
+      "id": "stoop",
+      "name": "Half flight",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Centred on four treads. Matches a 0.625 m rise."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "beck-terrace",
+  "name": "Raised brick terrace",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/beck_streets.py",
+  "provenance": "Original procedural geometry and finishes made for Model Kit.",
+  "tags": [
+    "beckford",
+    "street",
+    "low-poly",
+    "stylized",
+    "stone",
+    "plinth",
+    "landing",
+    "brick",
+    "platform",
+    "foundation",
+    "wall"
+  ],
+  "description": "A level sandstone deck on four finished walls with limestone footings and warm stock brick.",
+  "notes": "Centre on the flat top at Y 0. Lower by 0.10 m when covering with flint paving.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 27
+  },
+  "defaultState": "high",
+  "states": [
+    {
+      "id": "high",
+      "name": "Full terrace",
+      "description": "A level sandstone deck on four finished walls with limestone footings and warm stock brick. Five metres along X and 5 m deep. The base sits at Y −2.5 m."
+    },
+    {
+      "id": "half",
+      "name": "Half depth",
+      "description": "A level sandstone deck on four finished walls with limestone footings and warm stock brick. Five metres along X and 2.5 m deep. The base sits at Y −2.5 m."
+    },
+    {
+      "id": "narrow",
+      "name": "Narrow landing",
+      "description": "A level sandstone deck on four finished walls with limestone footings and warm stock brick. Five metres along X and 1.25 m deep. The base sits at Y −2.5 m."
+    },
+    {
+      "id": "low",
+      "name": "Low terrace",
+      "description": "A level sandstone deck on four finished walls with limestone footings and warm stock brick. Five metres along X and 5 m deep. The base sits at Y −1.25 m."
+    },
+    {
+      "id": "step",
+      "name": "Single rise",
+      "description": "A level sandstone deck on four finished walls with limestone footings and warm stock brick. Five metres along X and 5 m deep. The base sits at Y −0.625 m."
+    }
+  ]
+}
