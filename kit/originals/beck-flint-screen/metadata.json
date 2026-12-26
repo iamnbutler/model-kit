@@ -1,0 +1,68 @@
+{
+  "id": "beck-flint-screen",
+  "name": "Knapped flint garden wall",
+  "kind": "model",
+  "category": "Architecture",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_close.py.",
+  "description": "Pale diamond inlays and dark flints between brick piers, with ivy trailing over the coping on both sides.",
+  "tags": [
+    "beckford",
+    "wall",
+    "garden",
+    "flint",
+    "limestone",
+    "panel",
+    "screen",
+    "boundary",
+    "fence",
+    "ivy",
+    "climbing",
+    "plant",
+    "brick",
+    "stylized",
+    "low-poly"
+  ],
+  "placement": {
+    "Origin": "Ground at the midpoint",
+    "Run": "Join along X on a 2.5 m pitch, either way round."
+  },
+  "preview": {
+    "azimuth": 27,
+    "elevation": 18
+  },
+  "defaultState": "high",
+  "states": [
+    {
+      "id": "high",
+      "name": "High",
+      "description": "Two courses of brick frame the inlaid flintwork.",
+      "lods": [
+        "high-distant"
+      ]
+    },
+    {
+      "id": "low",
+      "name": "Low",
+      "description": "Low coping leaves the garden in view.",
+      "lods": [
+        "low-distant"
+      ]
+    },
+    {
+      "id": "high-distant",
+      "name": "High · distant",
+      "description": "A single long coping with simpler insets."
+    },
+    {
+      "id": "low-distant",
+      "name": "Low · distant",
+      "description": "Short wall with a single coping."
+    }
+  ]
+}

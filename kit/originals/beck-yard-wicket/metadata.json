@@ -1,0 +1,87 @@
+{
+  "id": "beck-yard-wicket",
+  "name": "Green garden wicket",
+  "kind": "model",
+  "category": "Architecture",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_close.py.",
+  "description": "Seven teal boards curve between two brick posts. Iron straps turn on a pair of brass pintles.",
+  "tags": [
+    "beckford",
+    "gate",
+    "hinged",
+    "wooden",
+    "arch",
+    "door",
+    "pivot",
+    "swing",
+    "garden",
+    "fence",
+    "brass",
+    "shop",
+    "alley",
+    "threshold",
+    "yard",
+    "entry",
+    "wicket",
+    "steps",
+    "stylized",
+    "low-poly"
+  ],
+  "placement": {
+    "Origin": "Centre at ground level",
+    "Width": "1.25 m along X between joints",
+    "Swing": "The left hinge opens 87° towards +Z. Leave 1 m clear."
+  },
+  "preview": {
+    "azimuth": -32,
+    "elevation": 16
+  },
+  "defaultState": "swing",
+  "states": [
+    {
+      "id": "swing",
+      "name": "Hinged",
+      "description": "The wicket opens, waits, then closes.",
+      "lods": [
+        "swing-distant"
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The gate stands open at 87°.",
+      "lods": [
+        "open-distant"
+      ]
+    },
+    {
+      "id": "step",
+      "name": "Stepped sill",
+      "description": "Place on the high side of a joint. The −X half sits 0.3125 m below the +X half.",
+      "lods": [
+        "step-distant"
+      ]
+    },
+    {
+      "id": "swing-distant",
+      "name": "Hinged · distant",
+      "description": "Lighter hinges keep the same motion."
+    },
+    {
+      "id": "open-distant",
+      "name": "Open · distant",
+      "description": "Open with simpler ironwork."
+    },
+    {
+      "id": "step-distant",
+      "name": "Stepped sill · distant",
+      "description": "A lighter gate across a 0.3125 m change of level."
+    }
+  ]
+}

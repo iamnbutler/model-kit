@@ -1,0 +1,69 @@
+{
+  "id": "beck-raised-bed",
+  "name": "Hollyhock bed",
+  "kind": "model",
+  "category": "Architecture",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_close.py.",
+  "description": "Spires of pale yellow, pink and crimson hollyhocks flower above a brick bed. An empty version takes other plants.",
+  "tags": [
+    "beckford",
+    "architecture",
+    "garden",
+    "edging",
+    "raised",
+    "bed",
+    "bricks",
+    "herbs",
+    "hollyhock",
+    "flowers",
+    "planting",
+    "cottage",
+    "summer",
+    "stylized",
+    "low-poly"
+  ],
+  "placement": {
+    "Origin": "Ground at the centre",
+    "Footprint": "2.5 × 1.25 m",
+    "Soil": "Plant roots at Y 0.315 m."
+  },
+  "preview": {
+    "azimuth": 31,
+    "elevation": 24
+  },
+  "defaultState": "flowers",
+  "states": [
+    {
+      "id": "flowers",
+      "name": "Hollyhocks",
+      "description": "Full spires and a low border of flowers.",
+      "lods": [
+        "flowers-distant"
+      ]
+    },
+    {
+      "id": "empty",
+      "name": "Soil",
+      "description": "Leave the earth bare or plant other shrubs.",
+      "lods": [
+        "empty-distant"
+      ]
+    },
+    {
+      "id": "flowers-distant",
+      "name": "Hollyhocks · distant",
+      "description": "Simpler leaves and petals."
+    },
+    {
+      "id": "empty-distant",
+      "name": "Soil · distant",
+      "description": "Simple coping on a level bed."
+    }
+  ]
+}

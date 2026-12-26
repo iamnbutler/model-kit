@@ -21,6 +21,7 @@ from scipy.spatial import cKDTree
 if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
 
+from beck_court import entries as garden_entries
 from beck_plots import flat_plot
 from beck_streets import CAPS, FLAGS, IRON, mineral
 from finish import Pixels, Surface, normals
@@ -429,6 +430,7 @@ def entries():
         (-25, 32),
         plots,
     )
+    yield from garden_entries()
 
 
 def main():
@@ -468,7 +470,7 @@ def main():
                 state["lods"] = lods
             meta["states"].append(state)
             mesh = make()
-            data = mesh.glb(name + " · " + label)
+            data = mesh.glb(name + " · " + label, clip_name="Open the wicket")
             file = directory / ("states/" + s + ".glb" if i else "model.glb")
             file.write_bytes(data)
             print(key, s, sum(len(p) - 2 for p, *_ in mesh.faces), len(data))
