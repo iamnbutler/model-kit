@@ -1,0 +1,55 @@
+{
+  "id": "beck-parget-house",
+  "name": "Sparrow House",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
+  "description": "A little sparrow in relief looks out between leaded casements. Curved braces support the projecting storey above a plum door and a flower box.",
+  "tags": [
+    "house",
+    "jetty",
+    "historic",
+    "lime",
+    "plaster",
+    "pargeting",
+    "swallow",
+    "sparrow",
+    "carved",
+    "timber",
+    "home",
+    "casement",
+    "beckford",
+    "building",
+    "town",
+    "village",
+    "architecture",
+    "stylized",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 28,
+    "elevation": 16
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A little sparrow in relief looks out between leaded casements. Curved braces support the projecting storey above a plum door and a flower box.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter view with painted glazing bars and simplified joinery on the same footprint."
+    }
+  ]
+}

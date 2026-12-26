@@ -1,0 +1,54 @@
+{
+  "id": "beck-clockmaker",
+  "name": "Bow window clockmaker",
+  "category": "Buildings",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "Model Kit workshop",
+  "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
+  "description": "A two-faced clock tells the time uphill and down. Five mantel and pendulum clocks follow the curve of the blue shop window.",
+  "tags": [
+    "shop",
+    "clockmaker",
+    "bow",
+    "display",
+    "brick",
+    "pendulum",
+    "clock",
+    "gilded",
+    "iron",
+    "bracket",
+    "sash",
+    "beckford",
+    "building",
+    "town",
+    "village",
+    "architecture",
+    "stylized",
+    "low-poly"
+  ],
+  "preview": {
+    "azimuth": 34,
+    "elevation": 16
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A two-faced clock tells the time uphill and down. Five mantel and pendulum clocks follow the curve of the blue shop window.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A lighter view with painted glazing bars and simplified joinery on the same footprint."
+    }
+  ]
+}

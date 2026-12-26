@@ -17,6 +17,7 @@ if __name__ == "__main__":
 
 import numpy as np
 import town_finish as town
+from beck_houses_close import clockmaker, parget, physic
 from beck_houses_detail import (
     BLUE,
     BRASS,
@@ -558,6 +559,27 @@ def hall(far):
 
 
 PLANS = {
+    "beck-parget-house": (
+        parget,
+        "Sparrow House",
+        "house jetty historic lime plaster pargeting swallow sparrow carved timber home casement",
+        "A little sparrow in relief looks out between leaded casements. Curved braces support the projecting storey above a plum door and a flower box.",
+        28,
+    ),
+    "beck-physic-house": (
+        physic,
+        "Golden mortar apothecary",
+        "apothecary herbalist pharmacy chemist herbs bottle medicine shop mortar pestle stepped gable brick crowsteps",
+        "A brass mortar marks a herbalist’s door below a stepped brick gable. A dozen coloured bottles catch the light in the green shop window.",
+        25,
+    ),
+    "beck-clockmaker": (
+        clockmaker,
+        "Bow window clockmaker",
+        "shop clockmaker bow display brick pendulum clock gilded iron bracket sash",
+        "A two-faced clock tells the time uphill and down. Five mantel and pendulum clocks follow the curve of the blue shop window.",
+        34,
+    ),
     "beck-maltings": (
         maltings,
         "Towpath maltings",
