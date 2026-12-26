@@ -1530,7 +1530,10 @@ addEventListener('keydown', (event) => {
   if (filtersPanel.open || sortPanel.open || detail.open) return
   if (event.target === search) {
     if (key === 'Escape' && !search.value) search.blur()
-    if (key === 'Enter') focusResults()
+    if (key === 'Enter') {
+      event.preventDefault()
+      focusResults()
+    }
     return
   }
   if (filterDialog.open) {
