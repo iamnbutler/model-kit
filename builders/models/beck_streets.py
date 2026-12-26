@@ -229,7 +229,7 @@ def shop_flags(bend=0, side=1):
             # At the inside apex the existing brick verge reaches the shop.
             continue
 
-        def cell(t0, t1):
+        def cell(t0, t1, a=a, b=b, wa=wa, wb=wb):
             # Keep three distinct corners where the last cut closes to a point.
             points = [(a, shop - side * wa * t0), (b, shop - side * wb * t0)]
             if wb:
@@ -269,7 +269,7 @@ def square(size=5):
             for quarter in range(4):
                 n = 5 + 2 * ring
 
-                def point(i, r):
+                def point(i, r, n=n, quarter=quarter):
                     a = (i / n - 0.5) * pi / 2 + quarter * pi / 2
                     x, z = cos(a), sin(a)
                     extent = HALF / max(abs(x), abs(z))
@@ -643,22 +643,22 @@ def main():
         rows = []
         for state, title, detail, make, lods in states:
             path = folder / ("states/" + state + ".glb" if rows else "model.glb")
-            row = dict(id=state, name=title, description=description + " " + detail)
+            row = {"id": state, "name": title, "description": description + " " + detail}
             if lods:
                 row["lods"] = lods
             rows.append(row)
             mesh = make()
             path.write_bytes(mesh.glb(key))
             print(f"{key}/{state} {sum(len(p) - 2 for p, *_ in mesh.faces):5d} tris {path.stat().st_size:7d} bytes")
-        data = dict(
-            id=key, name=name, category="Architecture", kind="model", origin="original",
-            scale="Metres, Y up.", credit="Model Kit workshop", license="CC0-1.0",
-            createdFor="Model Kit", source="builders/models/beck_streets.py",
-            provenance="Original procedural geometry and finishes made for Model Kit.",
-            tags=["beckford", "street", "low-poly", "stylized", *tags.split()],
-            description=description, notes=notes, preview=dict(azimuth=az, elevation=el),
-            defaultState=rows[0]["id"], states=rows,
-        )
+        data = {
+            "id": key, "name": name, "category": "Architecture", "kind": "model", "origin": "original",
+            "scale": "Metres, Y up.", "credit": "Model Kit workshop", "license": "CC0-1.0",
+            "createdFor": "Model Kit", "source": "builders/models/beck_streets.py",
+            "provenance": "Original procedural geometry and finishes made for Model Kit.",
+            "tags": ["beckford", "street", "low-poly", "stylized", *tags.split()],
+            "description": description, "notes": notes, "preview": {"azimuth": az, "elevation": el},
+            "defaultState": rows[0]["id"], "states": rows,
+        }
         (folder / "metadata.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     if pending:
         parser.error(f"Unknown model IDs: {sorted(pending)}")

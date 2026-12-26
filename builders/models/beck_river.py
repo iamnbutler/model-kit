@@ -9,6 +9,7 @@ import argparse
 import json
 import sys
 from functools import lru_cache
+from itertools import pairwise
 from math import cos, pi, sin, tau
 from pathlib import Path
 from random import Random
@@ -200,10 +201,10 @@ def arch_front(m, detail):
     cuts = np.linspace(-3.13, 3.13, 22)
     # The outer line forms the bottom edge of the brick wall.
     section = [(-width, 0.92), (-3.13, 0.92)] + [ring(x) for x in cuts[1:-1]] + [(3.13, 0.92), (width, 0.92)]
-    for (a, ya), (b, yb) in zip(section, section[1:]):
+    for (a, ya), (b, yb) in pairwise(section):
         p = [(a, ya, 2.342), (b, yb, 2.342), (b, 2.43, 2.342), (a, 2.43, 2.342)]
         face(m, p, "ffffff", Z, wall_uv(p, -width, BAY, 0.92, 2.32))
-    for i, (a, b) in enumerate(zip(cuts, cuts[1:])):
+    for i, (a, b) in enumerate(pairwise(cuts)):
         p = [(a, arch(a)), (b, arch(b)), ring(b), ring(a)]
         for lo, hi in [(0, 1), (1, 2), (2, 3)]:
             if lo == 1:
@@ -255,7 +256,7 @@ def bridge(detail=True):
         arch_front(side, detail)
         m.put(side, R=rot(90 - 90 * s))
     cuts = np.linspace(-3.13, 3.13, 22)
-    for a, b in zip(cuts, cuts[1:]):
+    for a, b in pairwise(cuts):
         # The dark crown and lighter springings share the same brick bond.
         p = [(a, arch(a), -2.31), (b, arch(b), -2.31), (b, arch(b), 2.31), (a, arch(a), 2.31)]
         uv = [(1 + (x + 3.13) / 6.26 * 766, 104 + 17.8 * z) for x, _, z in p]
@@ -615,12 +616,13 @@ def ribbon(m, z, width, bottom, top, c, ends, divisions):
     """Laminate the rail and beams along a common arc with flush mitres."""
     x0, x1 = ends
     front, rear = z + width / 2, z - width / 2
+    last = None
     for i, x in enumerate(np.linspace(x0, x1, divisions + 1)):
         y0, y1 = crown(x) + bottom, crown(x) + top
         p = [V(x, y0, rear), V(x, y0, front), V(x, y1, front), V(x, y1, rear)]
         if i in (0, divisions):
             face(m, p, tint(c, 0.84), X if i else -X)
-        if i:
+        if last is not None:
             for j, norm in enumerate((-Y, Z, Y, -Z)):
                 k = (j + 1) % 4
                 uv = uvbox(4 + 746 * (i - 1) / divisions, 633 + j * 4, 746 / divisions, 38)
@@ -685,7 +687,7 @@ def timber_span(detail=True):
                     side.box((x, y + h, 0.947), (0.092, 0.092, 0.02), BLACK, R=rot(45, Z))
                 side.cylinder((x, y + h, 0.942), (x, y + h, 0.987 if h < 0 else 0.972),
                               0.023, BRASS, 6, caps=(False, True))
-        for x0, x1 in zip(posts, posts[1:]):
+        for x0, x1 in pairwise(posts):
             for lo, hi, w, c in ((0.843, 0.942, 0.125, LARCH), (0.248, 0.325, 0.09, SILL)):
                 ribbon(side, 0.874, w, lo, hi, c, (x0 + 0.046, x1 - 0.046), 4 if detail else 2)
             for t in BOTH:
@@ -791,6 +793,7 @@ def towpath(abutment=False):
     # Centre stones are proud of the bank only at the timber crossing.
     xs = [-2.50, -2.07, -1.64, -1.33, -1.10, -0.53, 0, 0.53, 1.10, 1.33, 1.64, 2.07, 2.50]
     mat = ("7a6046", "74634a", "655746", "6a7b3c", "829441", "c49d64", "829641")
+    prior = None
     for i, x in enumerate(xs):
         seat = abutment and -1.1 <= x <= 1.1
         dy = 0 if i == 0 or i == len(xs) - 1 else 0.04 * sin(i * 2.1)
@@ -806,7 +809,7 @@ def towpath(abutment=False):
                 a, b = p[j + 1], p[j + 2]
                 face(m, [(x, a[1], -2.5), a, b, (x, b[1], -2.5)],
                      ("695745", "96714e", "907447")[j], -X if not i else X)
-        if i:
+        if prior is not None:
             for j, normal in enumerate((-Y, Z, Z, Z, Y, Y, Y, -Z)):
                 k = (j + 1) % len(p)
                 c = tint(mat[j] if j < 7 else "8f7452", rng.uniform(0.955, 1.049))
@@ -885,15 +888,15 @@ def towpath(abutment=False):
 def entries():
     """Shared placement and selection data for the gallery and local exports."""
     def item(key, title, description, tags, view, placement, *states):
-        data = dict(id=f"beck-{key}", name=title, kind="model" if states else "recipe",
-                    category="Waterfront", origin="original", createdFor="Model Kit",
-                    credit="Model Kit workshop", source="Model Kit workshop", license="CC0-1.0",
-                    provenance="Original procedural work by Codex for Model Kit. Editable in builders/models/beck_river.py.",
-                    scale="Metres, Y up.", tags=["beckford", *tags.split(), "waterfront", "stylized", "low-poly"],
-                    description=description, preview=dict(azimuth=view[0], elevation=view[1]), placement=placement)
+        data = {"id": f"beck-{key}", "name": title, "kind": "model" if states else "recipe",
+                    "category": "Waterfront", "origin": "original", "createdFor": "Model Kit",
+                    "credit": "Model Kit workshop", "source": "Model Kit workshop", "license": "CC0-1.0",
+                    "provenance": "Original procedural work by Codex for Model Kit. Editable in builders/models/beck_river.py.",
+                    "scale": "Metres, Y up.", "tags": ["beckford", *tags.split(), "waterfront", "stylized", "low-poly"],
+                    "description": description, "preview": {"azimuth": view[0], "elevation": view[1]}, "placement": placement}
         if len(states) > 1:
             data["defaultState"] = states[0][0]
-            data["states"] = [dict(id=s, name=label, description=text) for s, label, text, _ in states]
+            data["states"] = [{"id": s, "name": label, "description": text} for s, label, text, _ in states]
             if states[1][0] == "distant":
                 data["states"][0]["lods"] = ["distant"]
         return data, states
@@ -966,8 +969,8 @@ def entries():
                      "river bridge crossing cobblestone brick stone cutwater arch", (22, 13),
                      {"Origin": "Central pier at water level", "Road": "Y 2.5 m at X ±7.5 m",
                       "River": "15 m wide, flowing along Z"})
-    recipe["parts"] = [dict(id="beck-bridge-bay", state="near", translation=[x, 0, 0]) for x in (-3.75, 3.75)]
-    recipe["parts"].append(dict(id="beck-cutwater"))
+    recipe["parts"] = [{"id": "beck-bridge-bay", "state": "near", "translation": [x, 0, 0]} for x in (-3.75, 3.75)]
+    recipe["parts"].append({"id": "beck-cutwater"})
     yield recipe, ()
 
 
