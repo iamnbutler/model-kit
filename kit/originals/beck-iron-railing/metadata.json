@@ -48,6 +48,11 @@
       "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. For a level 2.5 m landing."
     },
     {
+      "id": "quarter",
+      "name": "Return",
+      "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. For the end of a 1.25 m walkway."
+    },
+    {
       "id": "stair",
       "name": "Full flight",
       "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail. Centred on eight treads. Matches a 1.25 m rise."

@@ -616,6 +616,7 @@ def collection():
                ("flat", "Level", "Five metres along a level footway.", rail, []),
                ("rise", "Uphill", "Follows the 0.625 m rise of a 5 m pavement.", partial(rail, climb=True), []),
                ("half", "Short", "For a level 2.5 m landing.", partial(rail, HALF), []),
+               ("quarter", "Return", "For the end of a 1.25 m walkway.", partial(rail, BAY), []),
                ("stair", "Full flight", "Centred on eight treads. Matches a 1.25 m rise.", partial(rail, HALF, stair=True), []),
                ("stoop", "Half flight", "Centred on four treads. Matches a 0.625 m rise.", partial(rail, BAY, stair=True), []),
            ])

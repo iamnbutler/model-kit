@@ -165,9 +165,9 @@ def tree_ring(m):
             )
 
 
-def flat_plot(width=7.5, height=0.2, tree=False):
+def flat_plot(width=7.5, height=0.2, tree=False, depth=DEPTH):
     m = stonework()
-    base(m, width, DEPTH, height)
+    base(m, width, depth, height)
     if tree:
         tree_ring(m)
     return m
@@ -349,11 +349,11 @@ def entries():
     yield (
         "building-plot",
         "Sandstone building plot",
-        "A level foundation paved with worn sandstone. The two deep bases match the quay and low towpath.",
+        "A level foundation paved with worn sandstone. Deep brick bases meet the quay and the low towpath.",
         {
             "Origin": "Centre of the level top, aligned with a building pivot",
-            "Depth": "7.5 m along Z",
-            "Width": "7.5 m, or 6.25 m on the narrow plot",
+            "House plots": "7.5 m deep along Z, 7.5 m wide or 6.25 m on the narrow plot",
+            "Inserts": "Square bases for a raised street or a stair landing",
         },
         ["foundation", "terrace", "paving", "square", "courtyard", "quay", "tree", "grate", "yard"],
         [
@@ -386,6 +386,18 @@ def entries():
                 "Towpath",
                 "Seat at Y 0.625 m behind a low bank. The back and sides are finished brick.",
                 lambda: flat_plot(height=0.975),
+            ),
+            (
+                "plinth",
+                "Street support",
+                "A 5 m square support, 2.75 m deep. Set the top at Y 2.4 m under a street crossing the quay.",
+                lambda: flat_plot(width=5, height=2.75, depth=5),
+            ),
+            (
+                "landing",
+                "Top landing",
+                "A 2.5 m square landing at the head of two flights. Set the top at Y 2.5 m.",
+                lambda: flat_plot(width=2.5, height=2.5, depth=2.5),
             ),
         ],
     )

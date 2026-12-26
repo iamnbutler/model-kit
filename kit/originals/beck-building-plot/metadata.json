@@ -24,11 +24,11 @@
     "stylized",
     "low-poly"
   ],
-  "description": "A level foundation paved with worn sandstone. The two deep bases match the quay and low towpath.",
+  "description": "A level foundation paved with worn sandstone. Deep brick bases meet the quay and the low towpath.",
   "placement": {
     "Origin": "Centre of the level top, aligned with a building pivot",
-    "Depth": "7.5 m along Z",
-    "Width": "7.5 m, or 6.25 m on the narrow plot"
+    "House plots": "7.5 m deep along Z, 7.5 m wide or 6.25 m on the narrow plot",
+    "Inserts": "Square bases for a raised street or a stair landing"
   },
   "preview": {
     "azimuth": 26,
@@ -60,6 +60,16 @@
       "id": "towpath",
       "name": "Towpath",
       "description": "Seat at Y 0.625 m behind a low bank. The back and sides are finished brick."
+    },
+    {
+      "id": "plinth",
+      "name": "Street support",
+      "description": "A 5 m square support, 2.75 m deep. Set the top at Y 2.4 m under a street crossing the quay."
+    },
+    {
+      "id": "landing",
+      "name": "Top landing",
+      "description": "A 2.5 m square landing at the head of two flights. Set the top at Y 2.5 m."
     }
   ]
 }
