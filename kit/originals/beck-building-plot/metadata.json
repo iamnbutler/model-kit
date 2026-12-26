@@ -1,0 +1,65 @@
+{
+  "id": "beck-building-plot",
+  "name": "Sandstone building plot",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_plots.py.",
+  "tags": [
+    "beckford",
+    "foundation",
+    "terrace",
+    "paving",
+    "square",
+    "courtyard",
+    "quay",
+    "tree",
+    "grate",
+    "yard",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "A level foundation paved with worn sandstone. The two deep bases match the quay and low towpath.",
+  "placement": {
+    "Origin": "Centre of the level top, aligned with a building pivot",
+    "Depth": "7.5 m along Z",
+    "Width": "7.5 m, or 6.25 m on the narrow plot"
+  },
+  "preview": {
+    "azimuth": 26,
+    "elevation": 41
+  },
+  "defaultState": "street",
+  "states": [
+    {
+      "id": "street",
+      "name": "Pavement",
+      "description": "A 7.5 m square plot, 20 cm thick, flush with a shopfront walk."
+    },
+    {
+      "id": "narrow",
+      "name": "Narrow",
+      "description": "A 6.25 m frontage with the same level pavement and depth."
+    },
+    {
+      "id": "tree",
+      "name": "Tree court",
+      "description": "A full square with an iron root collar for a street tree and matching seat."
+    },
+    {
+      "id": "quay",
+      "name": "High quay",
+      "description": "Seat at Y 2.5 m beside the river. The brick base reaches 35 cm below water."
+    },
+    {
+      "id": "towpath",
+      "name": "Towpath",
+      "description": "Seat at Y 0.625 m behind a low bank. The back and sides are finished brick."
+    }
+  ]
+}

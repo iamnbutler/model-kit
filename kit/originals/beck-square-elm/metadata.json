@@ -1,0 +1,54 @@
+{
+  "id": "beck-square-elm",
+  "name": "Market square elm",
+  "category": "Nature",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_plots.py.",
+  "tags": [
+    "beckford",
+    "elm",
+    "tree",
+    "green",
+    "street",
+    "leaves",
+    "summer",
+    "park",
+    "town",
+    "shade",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "A broad-crowned elm with a fluted trunk, arching forks and curled sprays of sunlit leaves.",
+  "placement": {
+    "Origin": "Ground centre",
+    "Seat": "Use the ring bench and tree plot. Raise the elm 27 mm to soil height.",
+    "Street": "Longest bough faces −Z."
+  },
+  "preview": {
+    "azimuth": -24,
+    "elevation": 14
+  },
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "Ridged roots, painted bark and folded leaf sprays.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The same branching crown with simpler shoots."
+    }
+  ],
+  "section": "Trees"
+}

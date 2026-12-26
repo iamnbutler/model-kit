@@ -1,0 +1,56 @@
+{
+  "id": "beck-hill-plot",
+  "name": "Shop steps on the hill",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_plots.py.",
+  "tags": [
+    "beckford",
+    "stairs",
+    "hill",
+    "grade",
+    "ramp",
+    "railing",
+    "street",
+    "entrance",
+    "foundation",
+    "sloping",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "Level building plots climb beside a sloping pavement. Each has a short stone flight and an iron rail.",
+  "placement": {
+    "Origin": "Centre of the building at threshold level",
+    "Front": "Steps run along +X, 5 m forward on +Z",
+    "Row": "Place the three in order at X 3.125, 9.375 and 16.25 m from the start of the slope",
+    "Heights": "Y 0.88125, 1.6625 and 2.6 m above the start of the road"
+  },
+  "preview": {
+    "azimuth": -29,
+    "elevation": 34
+  },
+  "defaultState": "lower",
+  "states": [
+    {
+      "id": "lower",
+      "name": "Lower",
+      "description": "Five steps to a 6.25 m frontage, base 1.08125 m deep."
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "description": "Five steps to the next 6.25 m frontage, base 1.8625 m deep."
+    },
+    {
+      "id": "upper",
+      "name": "Upper",
+      "description": "Six steps to a 7.5 m frontage, base 2.8 m deep."
+    }
+  ]
+}

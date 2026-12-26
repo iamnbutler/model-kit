@@ -1,0 +1,51 @@
+{
+  "id": "beck-dog-rose",
+  "name": "Wild dog rose",
+  "category": "Nature",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_plots.py.",
+  "tags": [
+    "beckford",
+    "rose",
+    "briar",
+    "hedge",
+    "flower",
+    "hips",
+    "wild",
+    "bush",
+    "shrub",
+    "garden",
+    "bank",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "A tangle of arching briars with folded leaflets and pale five-petalled flowers.",
+  "placement": {
+    "Origin": "Between the stems at soil level",
+    "Spread": "Longer along X"
+  },
+  "preview": {
+    "azimuth": 21,
+    "elevation": 24
+  },
+  "defaultState": "blossom",
+  "states": [
+    {
+      "id": "blossom",
+      "name": "Blossom",
+      "description": "Pale pink flowers among new green leaflets."
+    },
+    {
+      "id": "hips",
+      "name": "Rose hips",
+      "description": "Bright red hips on stems turning to ochre."
+    }
+  ],
+  "section": "Shrubs & ferns"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "beck-garden-plot",
+  "name": "Riverside garden",
+  "category": "Garden",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_plots.py.",
+  "tags": [
+    "beckford",
+    "wildflowers",
+    "park",
+    "grass",
+    "meadow",
+    "garden",
+    "river",
+    "path",
+    "fork",
+    "gravel",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "A gravel path forks beneath a fringe of wildflowers. The centre is clear for a tree or a bench.",
+  "placement": {
+    "Origin": "Centre of turf at walking height",
+    "Size": "7.5 m square",
+    "Path": "Through from −X to +X with a spur to +Z"
+  },
+  "preview": {
+    "azimuth": 26,
+    "elevation": 41
+  },
+  "defaultState": "street",
+  "states": [
+    {
+      "id": "street",
+      "name": "Street",
+      "description": "A shallow park bed 20 cm deep, level with the pavement."
+    },
+    {
+      "id": "quay",
+      "name": "Quay",
+      "description": "Brick garden wall 2.85 m deep for the high quay."
+    },
+    {
+      "id": "towpath",
+      "name": "Towpath",
+      "description": "A 0.975 m wall beside the low towpath."
+    }
+  ]
+}

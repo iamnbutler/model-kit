@@ -1,0 +1,51 @@
+{
+  "id": "beck-coal-vault",
+  "name": "Coal cellar landing",
+  "category": "Architecture",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "createdFor": "Model Kit",
+  "credit": "Model Kit workshop",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_plots.py.",
+  "tags": [
+    "beckford",
+    "landing",
+    "cellar",
+    "store",
+    "brick",
+    "grate",
+    "hatch",
+    "coal",
+    "vault",
+    "steps",
+    "stairs",
+    "stylized",
+    "low-poly"
+  ],
+  "description": "A square stair landing on a brick coal store with a low stone arch.",
+  "placement": {
+    "Origin": "Centre of the landing",
+    "Seat": "2.5 m square, 1.25 m above the foot",
+    "Hatch": "On +Z, projects up to 12.1 cm"
+  },
+  "preview": {
+    "azimuth": 27,
+    "elevation": 21
+  },
+  "defaultState": "bars",
+  "states": [
+    {
+      "id": "bars",
+      "name": "Iron grille",
+      "description": "A barred opening with a slightly dropped keystone."
+    },
+    {
+      "id": "boards",
+      "name": "Boarded",
+      "description": "Oak hatch with paired straps and an iron pull."
+    }
+  ]
+}
