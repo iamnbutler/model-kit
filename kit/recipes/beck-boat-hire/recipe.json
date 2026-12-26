@@ -1,0 +1,785 @@
+{
+  "id": "beck-boat-hire",
+  "name": "Boats for hire",
+  "kind": "recipe",
+  "category": "Waterfront",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "description": "A boatman’s chalkboard stands between the sail loft and a flight down to a landing. A red punt and blue skiff lie alongside.",
+  "tags": [
+    "beckford",
+    "boat",
+    "hire",
+    "oar",
+    "rowing",
+    "skiff",
+    "landing",
+    "quay",
+    "stairs",
+    "sail",
+    "loft",
+    "river",
+    "stylized",
+    "low-poly"
+  ],
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "provenance": "Original arrangement for Model Kit. Editable in builders/models/beck_scenes.py.",
+  "placement": {
+    "Origin": "Waterline at the head of the steps",
+    "Levels": "Landing at 0.22 m and quay at 2.5 m"
+  },
+  "preview": {
+    "azimuth": 27,
+    "elevation": 25
+  },
+  "parts": [
+    {
+      "id": "beck-river",
+      "translation": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "state": "reach"
+    },
+    {
+      "id": "beck-quay-wall",
+      "translation": [
+        -2.5,
+        0,
+        0
+      ],
+      "state": "mooring"
+    },
+    {
+      "id": "beck-quay-rail",
+      "translation": [
+        -2.5,
+        2.5,
+        -0.25
+      ],
+      "state": "chain"
+    },
+    {
+      "id": "beck-terrace",
+      "translation": [
+        -2.5,
+        2.5,
+        -1.125
+      ],
+      "state": "narrow"
+    },
+    {
+      "id": "beck-river",
+      "translation": [
+        2.5,
+        0,
+        2.5
+      ],
+      "state": "reach"
+    },
+    {
+      "id": "beck-quay-steps",
+      "translation": [
+        2.5,
+        0,
+        0
+      ],
+      "state": "right"
+    },
+    {
+      "id": "beck-river-landing",
+      "translation": [
+        2.5,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "beck-quay-rail",
+      "translation": [
+        2.5,
+        2.5,
+        -1.55
+      ],
+      "state": "iron"
+    },
+    {
+      "id": "beck-building-plot",
+      "translation": [
+        -1.25,
+        2.5,
+        -5.5
+      ],
+      "state": "quay"
+    },
+    {
+      "id": "beck-terrace",
+      "translation": [
+        3.75,
+        2.5,
+        -4.25
+      ],
+      "state": "half",
+      "rotation": [
+        0,
+        0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-coal-vault",
+      "translation": [
+        3.75,
+        1.25,
+        -8
+      ],
+      "state": "boards",
+      "rotation": [
+        0,
+        0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-stone-steps",
+      "translation": [
+        3.75,
+        0,
+        -10.5
+      ],
+      "state": "flight",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-iron-railing",
+      "translation": [
+        2.65,
+        0,
+        -10.5
+      ],
+      "state": "stair",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-iron-railing",
+      "translation": [
+        4.85,
+        0,
+        -10.5
+      ],
+      "state": "stair",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-stone-steps",
+      "translation": [
+        3.75,
+        1.25,
+        -8
+      ],
+      "state": "flight",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-iron-railing",
+      "translation": [
+        2.65,
+        1.25,
+        -8
+      ],
+      "state": "stair",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-iron-railing",
+      "translation": [
+        4.85,
+        1.25,
+        -8
+      ],
+      "state": "stair",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-sail-loft",
+      "translation": [
+        -1.25,
+        2.5,
+        -5.5
+      ],
+      "state": "near"
+    },
+    {
+      "id": "beck-skiff",
+      "translation": [
+        2.44,
+        0,
+        2.45
+      ],
+      "state": "hire",
+      "rotation": [
+        0,
+        0.0174524064,
+        0,
+        0.9998476952
+      ]
+    },
+    {
+      "id": "wk-river-punt",
+      "translation": [
+        -2.67,
+        0.3,
+        0.88
+      ],
+      "rotation": [
+        0,
+        0.0348994967,
+        0,
+        0.999390827
+      ]
+    },
+    {
+      "id": "beck-slate-board",
+      "translation": [
+        -0.77,
+        2.5,
+        -1.15
+      ],
+      "state": "hire",
+      "rotation": [
+        0,
+        0.156434465,
+        0,
+        0.9876883406
+      ]
+    },
+    {
+      "id": "beck-gas-standard",
+      "translation": [
+        -4.62,
+        2.5,
+        -1.06
+      ],
+      "state": "lit"
+    },
+    {
+      "id": "lb-hawser",
+      "translation": [
+        2.76,
+        2.5,
+        -3.42
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        0.1736481777,
+        0,
+        0.984807753
+      ]
+    },
+    {
+      "id": "tw-market-packing-crate",
+      "translation": [
+        2.92,
+        2.5,
+        -5.43
+      ],
+      "rotation": [
+        0,
+        0.1822355255,
+        0,
+        0.9832549076
+      ]
+    },
+    {
+      "id": "tw-market-packing-crate",
+      "translation": [
+        2.74,
+        2.5,
+        -4.47
+      ],
+      "rotation": [
+        0,
+        0.0697564737,
+        0,
+        0.9975640503
+      ]
+    },
+    {
+      "id": "lb-mallard-hen",
+      "translation": [
+        -2.82,
+        0,
+        3.19
+      ],
+      "state": "still",
+      "rotation": [
+        0,
+        0.2164396139,
+        0,
+        0.9762960071
+      ]
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        -3.207643,
+        0,
+        3.525234
+      ],
+      "rotation": [
+        0,
+        0.3173046564,
+        0,
+        0.9483236552
+      ]
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        -3.476072,
+        0,
+        3.37787
+      ],
+      "rotation": [
+        0,
+        0.0871557427,
+        0,
+        0.9961946981
+      ]
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        -3.625971,
+        0,
+        3.64086
+      ],
+      "rotation": [
+        0,
+        0.2923717047,
+        0,
+        0.956304756
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A boatman’s chalkboard stands between the sail loft and a flight down to a landing. A red punt and blue skiff lie alongside.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A boatman’s chalkboard stands between the sail loft and a flight down to a landing. A red punt and blue skiff lie alongside. The same arrangement uses lighter parts for a wider view.",
+      "parts": [
+        {
+          "id": "beck-river",
+          "translation": [
+            -2.5,
+            0,
+            2.5
+          ],
+          "state": "reach"
+        },
+        {
+          "id": "beck-quay-wall",
+          "translation": [
+            -2.5,
+            0,
+            0
+          ],
+          "state": "mooring"
+        },
+        {
+          "id": "beck-quay-rail",
+          "translation": [
+            -2.5,
+            2.5,
+            -0.25
+          ],
+          "state": "chain-distant"
+        },
+        {
+          "id": "beck-terrace",
+          "translation": [
+            -2.5,
+            2.5,
+            -1.125
+          ],
+          "state": "narrow"
+        },
+        {
+          "id": "beck-river",
+          "translation": [
+            2.5,
+            0,
+            2.5
+          ],
+          "state": "reach"
+        },
+        {
+          "id": "beck-quay-steps",
+          "translation": [
+            2.5,
+            0,
+            0
+          ],
+          "state": "right"
+        },
+        {
+          "id": "beck-river-landing",
+          "translation": [
+            2.5,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "beck-quay-rail",
+          "translation": [
+            2.5,
+            2.5,
+            -1.55
+          ],
+          "state": "iron-distant"
+        },
+        {
+          "id": "beck-building-plot",
+          "translation": [
+            -1.25,
+            2.5,
+            -5.5
+          ],
+          "state": "quay"
+        },
+        {
+          "id": "beck-terrace",
+          "translation": [
+            3.75,
+            2.5,
+            -4.25
+          ],
+          "state": "half",
+          "rotation": [
+            0,
+            0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-coal-vault",
+          "translation": [
+            3.75,
+            1.25,
+            -8
+          ],
+          "state": "boards",
+          "rotation": [
+            0,
+            0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-stone-steps",
+          "translation": [
+            3.75,
+            0,
+            -10.5
+          ],
+          "state": "flight",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-iron-railing",
+          "translation": [
+            2.65,
+            0,
+            -10.5
+          ],
+          "state": "stair-distant",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-iron-railing",
+          "translation": [
+            4.85,
+            0,
+            -10.5
+          ],
+          "state": "stair-distant",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-stone-steps",
+          "translation": [
+            3.75,
+            1.25,
+            -8
+          ],
+          "state": "flight",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-iron-railing",
+          "translation": [
+            2.65,
+            1.25,
+            -8
+          ],
+          "state": "stair-distant",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-iron-railing",
+          "translation": [
+            4.85,
+            1.25,
+            -8
+          ],
+          "state": "stair-distant",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-sail-loft",
+          "translation": [
+            -1.25,
+            2.5,
+            -5.5
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "beck-skiff",
+          "translation": [
+            2.44,
+            0,
+            2.45
+          ],
+          "state": "hire",
+          "rotation": [
+            0,
+            0.0174524064,
+            0,
+            0.9998476952
+          ]
+        },
+        {
+          "id": "wk-river-punt",
+          "translation": [
+            -2.67,
+            0.3,
+            0.88
+          ],
+          "rotation": [
+            0,
+            0.0348994967,
+            0,
+            0.999390827
+          ]
+        },
+        {
+          "id": "beck-slate-board",
+          "translation": [
+            -0.77,
+            2.5,
+            -1.15
+          ],
+          "state": "hire",
+          "rotation": [
+            0,
+            0.156434465,
+            0,
+            0.9876883406
+          ]
+        },
+        {
+          "id": "beck-gas-standard",
+          "translation": [
+            -4.62,
+            2.5,
+            -1.06
+          ],
+          "state": "lit"
+        },
+        {
+          "id": "lb-hawser",
+          "translation": [
+            2.76,
+            2.5,
+            -3.42
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            0.1736481777,
+            0,
+            0.984807753
+          ]
+        },
+        {
+          "id": "tw-market-packing-crate",
+          "translation": [
+            2.92,
+            2.5,
+            -5.43
+          ],
+          "rotation": [
+            0,
+            0.1822355255,
+            0,
+            0.9832549076
+          ]
+        },
+        {
+          "id": "tw-market-packing-crate",
+          "translation": [
+            2.74,
+            2.5,
+            -4.47
+          ],
+          "rotation": [
+            0,
+            0.0697564737,
+            0,
+            0.9975640503
+          ]
+        },
+        {
+          "id": "lb-mallard-hen",
+          "translation": [
+            -2.82,
+            0,
+            3.19
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            0.2164396139,
+            0,
+            0.9762960071
+          ]
+        },
+        {
+          "id": "lb-mallard-chick",
+          "translation": [
+            -3.207643,
+            0,
+            3.525234
+          ],
+          "rotation": [
+            0,
+            0.3173046564,
+            0,
+            0.9483236552
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "lb-mallard-chick",
+          "translation": [
+            -3.476072,
+            0,
+            3.37787
+          ],
+          "rotation": [
+            0,
+            0.0871557427,
+            0,
+            0.9961946981
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "lb-mallard-chick",
+          "translation": [
+            -3.625971,
+            0,
+            3.64086
+          ],
+          "rotation": [
+            0,
+            0.2923717047,
+            0,
+            0.956304756
+          ],
+          "state": "distant"
+        }
+      ]
+    }
+  ]
+}

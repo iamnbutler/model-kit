@@ -1,0 +1,883 @@
+{
+  "id": "beck-mercers-bend",
+  "name": "Mercers’ Bend",
+  "kind": "recipe",
+  "category": "Buildings",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "description": "The flint street bends between a tailor, a potter and a stationer. A ring of seats faces the yellow coach arch.",
+  "tags": [
+    "beckford",
+    "cobbles",
+    "shop",
+    "lane",
+    "coach",
+    "arch",
+    "pottery",
+    "tree",
+    "bench",
+    "street",
+    "corner",
+    "town",
+    "stylized",
+    "low-poly"
+  ],
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "provenance": "Original arrangement for Model Kit. Editable in builders/models/beck_scenes.py.",
+  "placement": {
+    "Origin": "Road level between the bends",
+    "Street": "20 m along X, shop plots start at Z ±5 m"
+  },
+  "preview": {
+    "azimuth": -53,
+    "elevation": 29
+  },
+  "parts": [
+    {
+      "id": "beck-cobble-lane",
+      "translation": [
+        -7.5,
+        0,
+        0
+      ],
+      "state": "flat"
+    },
+    {
+      "id": "beck-flag-pavement",
+      "translation": [
+        -7.5,
+        0,
+        3.125
+      ],
+      "state": "flat"
+    },
+    {
+      "id": "beck-shop-flags",
+      "translation": [
+        -7.5,
+        0,
+        4.375
+      ],
+      "state": "flat"
+    },
+    {
+      "id": "beck-flag-pavement",
+      "translation": [
+        -7.5,
+        0,
+        -3.125
+      ],
+      "state": "flat-far"
+    },
+    {
+      "id": "beck-shop-flags",
+      "translation": [
+        -7.5,
+        0,
+        -4.375
+      ],
+      "state": "flat"
+    },
+    {
+      "id": "beck-dogleg",
+      "translation": [
+        -2.5,
+        0,
+        0.625
+      ],
+      "state": "right"
+    },
+    {
+      "id": "beck-flag-pavement",
+      "translation": [
+        -2.5,
+        0,
+        3.75
+      ],
+      "state": "right"
+    },
+    {
+      "id": "beck-shop-flags",
+      "translation": [
+        -2.5,
+        0,
+        4.375
+      ],
+      "state": "right"
+    },
+    {
+      "id": "beck-flag-pavement",
+      "translation": [
+        -2.5,
+        0,
+        -2.5
+      ],
+      "state": "right-far"
+    },
+    {
+      "id": "beck-shop-flags",
+      "translation": [
+        -2.5,
+        0,
+        -4.375
+      ],
+      "state": "right-far"
+    },
+    {
+      "id": "beck-dogleg",
+      "translation": [
+        2.5,
+        0,
+        0.625
+      ],
+      "state": "left"
+    },
+    {
+      "id": "beck-flag-pavement",
+      "translation": [
+        2.5,
+        0,
+        3.75
+      ],
+      "state": "left"
+    },
+    {
+      "id": "beck-shop-flags",
+      "translation": [
+        2.5,
+        0,
+        4.375
+      ],
+      "state": "left"
+    },
+    {
+      "id": "beck-flag-pavement",
+      "translation": [
+        2.5,
+        0,
+        -2.5
+      ],
+      "state": "left-far"
+    },
+    {
+      "id": "beck-shop-flags",
+      "translation": [
+        2.5,
+        0,
+        -4.375
+      ],
+      "state": "left-far"
+    },
+    {
+      "id": "beck-cobble-lane",
+      "translation": [
+        7.5,
+        0,
+        0
+      ],
+      "state": "flat"
+    },
+    {
+      "id": "beck-flag-pavement",
+      "translation": [
+        7.5,
+        0,
+        3.125
+      ],
+      "state": "flat"
+    },
+    {
+      "id": "beck-shop-flags",
+      "translation": [
+        7.5,
+        0,
+        4.375
+      ],
+      "state": "flat"
+    },
+    {
+      "id": "beck-flag-pavement",
+      "translation": [
+        7.5,
+        0,
+        -3.125
+      ],
+      "state": "flat-far"
+    },
+    {
+      "id": "beck-shop-flags",
+      "translation": [
+        7.5,
+        0,
+        -4.375
+      ],
+      "state": "flat"
+    },
+    {
+      "id": "beck-building-plot",
+      "translation": [
+        -6.875,
+        0.1,
+        -8.75
+      ],
+      "state": "narrow"
+    },
+    {
+      "id": "beck-craft-house",
+      "translation": [
+        -6.875,
+        0.1,
+        -8.75
+      ],
+      "state": "near"
+    },
+    {
+      "id": "beck-building-plot",
+      "translation": [
+        -0.625,
+        0.1,
+        -8.75
+      ],
+      "state": "narrow"
+    },
+    {
+      "id": "beck-flint-shop",
+      "translation": [
+        -0.625,
+        0.1,
+        -8.75
+      ],
+      "state": "near"
+    },
+    {
+      "id": "beck-building-plot",
+      "translation": [
+        6.25,
+        0.1,
+        -8.75
+      ],
+      "state": "street"
+    },
+    {
+      "id": "beck-coach-arch",
+      "translation": [
+        6.25,
+        0.1,
+        -8.75
+      ],
+      "state": "near"
+    },
+    {
+      "id": "beck-building-plot",
+      "translation": [
+        6.875,
+        0.1,
+        8.75
+      ],
+      "state": "narrow",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-lattice-shop",
+      "translation": [
+        6.875,
+        0.1,
+        8.75
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-building-plot",
+      "translation": [
+        0.625,
+        0.1,
+        8.75
+      ],
+      "state": "narrow",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-chimney-house",
+      "translation": [
+        0.625,
+        0.1,
+        8.75
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-building-plot",
+      "translation": [
+        -6.25,
+        0.1,
+        8.75
+      ],
+      "state": "tree",
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-tree-seat",
+      "translation": [
+        -6.25,
+        0.1,
+        8.75
+      ],
+      "state": "ring"
+    },
+    {
+      "id": "beck-square-elm",
+      "translation": [
+        -6.25,
+        0.127,
+        8.75
+      ],
+      "state": "near"
+    },
+    {
+      "id": "coast-park-bench",
+      "translation": [
+        -6.3,
+        0.1,
+        12
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "beck-gas-standard",
+      "translation": [
+        -3.17,
+        0.1,
+        5.43
+      ],
+      "state": "lit"
+    },
+    {
+      "id": "beck-acorn-post",
+      "translation": [
+        3.11,
+        0.1,
+        4.92
+      ]
+    },
+    {
+      "id": "beck-acorn-post",
+      "translation": [
+        5.87,
+        0.097,
+        3.03
+      ]
+    },
+    {
+      "id": "beck-flower-urn",
+      "translation": [
+        8.38,
+        0.1,
+        5.12
+      ],
+      "state": "planted",
+      "rotation": [
+        0,
+        0.2079116908,
+        0,
+        0.9781476007
+      ]
+    },
+    {
+      "id": "beck-acorn-post",
+      "translation": [
+        -2.67,
+        0.097,
+        -2.38
+      ]
+    },
+    {
+      "id": "beck-acorn-post",
+      "translation": [
+        -1.35,
+        0.097,
+        -1.83
+      ]
+    },
+    {
+      "id": "beck-flower-urn",
+      "translation": [
+        -3.84,
+        0.1,
+        -4.86
+      ],
+      "state": "planted",
+      "rotation": [
+        0,
+        -0.3090169944,
+        0,
+        0.9510565163
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "The flint street bends between a tailor, a potter and a stationer. A ring of seats faces the yellow coach arch.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "The flint street bends between a tailor, a potter and a stationer. A ring of seats faces the yellow coach arch. The same arrangement uses lighter parts for a wider view.",
+      "parts": [
+        {
+          "id": "beck-cobble-lane",
+          "translation": [
+            -7.5,
+            0,
+            0
+          ],
+          "state": "flat-distant"
+        },
+        {
+          "id": "beck-flag-pavement",
+          "translation": [
+            -7.5,
+            0,
+            3.125
+          ],
+          "state": "flat-distant"
+        },
+        {
+          "id": "beck-shop-flags",
+          "translation": [
+            -7.5,
+            0,
+            4.375
+          ],
+          "state": "flat"
+        },
+        {
+          "id": "beck-flag-pavement",
+          "translation": [
+            -7.5,
+            0,
+            -3.125
+          ],
+          "state": "flat-far-distant"
+        },
+        {
+          "id": "beck-shop-flags",
+          "translation": [
+            -7.5,
+            0,
+            -4.375
+          ],
+          "state": "flat"
+        },
+        {
+          "id": "beck-dogleg",
+          "translation": [
+            -2.5,
+            0,
+            0.625
+          ],
+          "state": "right-distant"
+        },
+        {
+          "id": "beck-flag-pavement",
+          "translation": [
+            -2.5,
+            0,
+            3.75
+          ],
+          "state": "right-distant"
+        },
+        {
+          "id": "beck-shop-flags",
+          "translation": [
+            -2.5,
+            0,
+            4.375
+          ],
+          "state": "right"
+        },
+        {
+          "id": "beck-flag-pavement",
+          "translation": [
+            -2.5,
+            0,
+            -2.5
+          ],
+          "state": "right-far-distant"
+        },
+        {
+          "id": "beck-shop-flags",
+          "translation": [
+            -2.5,
+            0,
+            -4.375
+          ],
+          "state": "right-far"
+        },
+        {
+          "id": "beck-dogleg",
+          "translation": [
+            2.5,
+            0,
+            0.625
+          ],
+          "state": "left-distant"
+        },
+        {
+          "id": "beck-flag-pavement",
+          "translation": [
+            2.5,
+            0,
+            3.75
+          ],
+          "state": "left-distant"
+        },
+        {
+          "id": "beck-shop-flags",
+          "translation": [
+            2.5,
+            0,
+            4.375
+          ],
+          "state": "left"
+        },
+        {
+          "id": "beck-flag-pavement",
+          "translation": [
+            2.5,
+            0,
+            -2.5
+          ],
+          "state": "left-far-distant"
+        },
+        {
+          "id": "beck-shop-flags",
+          "translation": [
+            2.5,
+            0,
+            -4.375
+          ],
+          "state": "left-far"
+        },
+        {
+          "id": "beck-cobble-lane",
+          "translation": [
+            7.5,
+            0,
+            0
+          ],
+          "state": "flat-distant"
+        },
+        {
+          "id": "beck-flag-pavement",
+          "translation": [
+            7.5,
+            0,
+            3.125
+          ],
+          "state": "flat-distant"
+        },
+        {
+          "id": "beck-shop-flags",
+          "translation": [
+            7.5,
+            0,
+            4.375
+          ],
+          "state": "flat"
+        },
+        {
+          "id": "beck-flag-pavement",
+          "translation": [
+            7.5,
+            0,
+            -3.125
+          ],
+          "state": "flat-far-distant"
+        },
+        {
+          "id": "beck-shop-flags",
+          "translation": [
+            7.5,
+            0,
+            -4.375
+          ],
+          "state": "flat"
+        },
+        {
+          "id": "beck-building-plot",
+          "translation": [
+            -6.875,
+            0.1,
+            -8.75
+          ],
+          "state": "narrow"
+        },
+        {
+          "id": "beck-craft-house",
+          "translation": [
+            -6.875,
+            0.1,
+            -8.75
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "beck-building-plot",
+          "translation": [
+            -0.625,
+            0.1,
+            -8.75
+          ],
+          "state": "narrow"
+        },
+        {
+          "id": "beck-flint-shop",
+          "translation": [
+            -0.625,
+            0.1,
+            -8.75
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "beck-building-plot",
+          "translation": [
+            6.25,
+            0.1,
+            -8.75
+          ],
+          "state": "street"
+        },
+        {
+          "id": "beck-coach-arch",
+          "translation": [
+            6.25,
+            0.1,
+            -8.75
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "beck-building-plot",
+          "translation": [
+            6.875,
+            0.1,
+            8.75
+          ],
+          "state": "narrow",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-lattice-shop",
+          "translation": [
+            6.875,
+            0.1,
+            8.75
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-building-plot",
+          "translation": [
+            0.625,
+            0.1,
+            8.75
+          ],
+          "state": "narrow",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-chimney-house",
+          "translation": [
+            0.625,
+            0.1,
+            8.75
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-building-plot",
+          "translation": [
+            -6.25,
+            0.1,
+            8.75
+          ],
+          "state": "tree",
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "beck-tree-seat",
+          "translation": [
+            -6.25,
+            0.1,
+            8.75
+          ],
+          "state": "ring"
+        },
+        {
+          "id": "beck-square-elm",
+          "translation": [
+            -6.25,
+            0.127,
+            8.75
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "coast-park-bench",
+          "translation": [
+            -6.3,
+            0.1,
+            12
+          ],
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "beck-gas-standard",
+          "translation": [
+            -3.17,
+            0.1,
+            5.43
+          ],
+          "state": "lit"
+        },
+        {
+          "id": "beck-acorn-post",
+          "translation": [
+            3.11,
+            0.1,
+            4.92
+          ]
+        },
+        {
+          "id": "beck-acorn-post",
+          "translation": [
+            5.87,
+            0.097,
+            3.03
+          ]
+        },
+        {
+          "id": "beck-flower-urn",
+          "translation": [
+            8.38,
+            0.1,
+            5.12
+          ],
+          "state": "planted-distant",
+          "rotation": [
+            0,
+            0.2079116908,
+            0,
+            0.9781476007
+          ]
+        },
+        {
+          "id": "beck-acorn-post",
+          "translation": [
+            -2.67,
+            0.097,
+            -2.38
+          ]
+        },
+        {
+          "id": "beck-acorn-post",
+          "translation": [
+            -1.35,
+            0.097,
+            -1.83
+          ]
+        },
+        {
+          "id": "beck-flower-urn",
+          "translation": [
+            -3.84,
+            0.1,
+            -4.86
+          ],
+          "state": "planted-distant",
+          "rotation": [
+            0,
+            -0.3090169944,
+            0,
+            0.9510565163
+          ]
+        }
+      ]
+    }
+  ]
+}

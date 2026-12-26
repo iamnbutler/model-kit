@@ -1,0 +1,1010 @@
+{
+  "id": "beck-maltings-walk",
+  "name": "Maltings Walk",
+  "kind": "recipe",
+  "category": "Waterfront",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "description": "A timber footbridge joins two flower-lined towpaths. Barrels stand beneath the maltings hoist across from the willow.",
+  "tags": [
+    "beckford",
+    "path",
+    "river",
+    "towpath",
+    "footbridge",
+    "warehouse",
+    "hoist",
+    "ducks",
+    "punt",
+    "willow",
+    "walking",
+    "stylized",
+    "low-poly"
+  ],
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "source": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "provenance": "Original arrangement for Model Kit. Editable in builders/models/beck_scenes.py.",
+  "placement": {
+    "Origin": "Under the footbridge at water level",
+    "Path": "Y 0.625 m at both ends of the crossing"
+  },
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  },
+  "parts": [
+    {
+      "id": "beck-river",
+      "translation": [
+        0,
+        0,
+        -5
+      ],
+      "state": "reach"
+    },
+    {
+      "id": "beck-towpath-bank",
+      "translation": [
+        -2.5,
+        0,
+        -5
+      ],
+      "state": "flowering",
+      "rotation": [
+        0,
+        0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-towpath-bank",
+      "translation": [
+        2.5,
+        0,
+        -5
+      ],
+      "state": "flowering",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-river",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "state": "reach"
+    },
+    {
+      "id": "beck-towpath-bank",
+      "translation": [
+        -2.5,
+        0,
+        0
+      ],
+      "state": "abutment",
+      "rotation": [
+        0,
+        0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-towpath-bank",
+      "translation": [
+        2.5,
+        0,
+        0
+      ],
+      "state": "abutment",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-river",
+      "translation": [
+        0,
+        0,
+        5
+      ],
+      "state": "reach"
+    },
+    {
+      "id": "beck-towpath-bank",
+      "translation": [
+        -2.5,
+        0,
+        5
+      ],
+      "state": "flowering",
+      "rotation": [
+        0,
+        0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-towpath-bank",
+      "translation": [
+        2.5,
+        0,
+        5
+      ],
+      "state": "flowering",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-footbridge",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "state": "near"
+    },
+    {
+      "id": "beck-garden-plot",
+      "translation": [
+        -8.75,
+        0.625,
+        -3.75
+      ],
+      "state": "towpath",
+      "rotation": [
+        0,
+        0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-garden-plot",
+      "translation": [
+        -8.75,
+        0.625,
+        3.75
+      ],
+      "state": "towpath",
+      "rotation": [
+        0,
+        0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-building-plot",
+      "translation": [
+        8.75,
+        0.625,
+        -3.75
+      ],
+      "state": "towpath",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-garden-plot",
+      "translation": [
+        8.75,
+        0.625,
+        3.75
+      ],
+      "state": "towpath",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "beck-maltings",
+      "translation": [
+        8.75,
+        0.625,
+        -3.75
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        -0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "lb-river-willow",
+      "translation": [
+        -8.32,
+        0.625,
+        -3.76
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        0.0523359562,
+        0,
+        0.9986295348
+      ]
+    },
+    {
+      "id": "lb-reed-tuft",
+      "translation": [
+        -2.08,
+        0,
+        5.12
+      ],
+      "rotation": [
+        0,
+        0.139173101,
+        0,
+        0.9902680687
+      ]
+    },
+    {
+      "id": "lb-river-sedge",
+      "translation": [
+        1.96,
+        0,
+        -4.53
+      ],
+      "rotation": [
+        0,
+        -0.8660254038,
+        0,
+        0.5
+      ]
+    },
+    {
+      "id": "lb-bulrushes",
+      "translation": [
+        2.11,
+        0,
+        3.12
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        0.2756373558,
+        0,
+        0.9612616959
+      ]
+    },
+    {
+      "id": "beck-dog-rose",
+      "translation": [
+        -11.55,
+        0.625,
+        -0.72
+      ],
+      "state": "blossom",
+      "rotation": [
+        0,
+        -0.0871557427,
+        0,
+        0.9961946981
+      ]
+    },
+    {
+      "id": "beck-dog-rose",
+      "translation": [
+        10.51,
+        0.625,
+        6.23
+      ],
+      "state": "blossom",
+      "rotation": [
+        0,
+        0.9723699204,
+        0,
+        -0.2334453639
+      ]
+    },
+    {
+      "id": "beck-dog-rose",
+      "translation": [
+        10.64,
+        0.625,
+        1.47
+      ],
+      "state": "hips",
+      "rotation": [
+        0,
+        0.8480480962,
+        0,
+        0.5299192642
+      ]
+    },
+    {
+      "id": "tw-pollarded-lane-tree",
+      "translation": [
+        9.21,
+        0.625,
+        3.68
+      ],
+      "rotation": [
+        0,
+        0.9636304532,
+        0,
+        -0.2672383761
+      ]
+    },
+    {
+      "id": "coast-park-bench",
+      "translation": [
+        -8.46,
+        0.625,
+        3.64
+      ],
+      "rotation": [
+        0,
+        0.7071067812,
+        0,
+        0.7071067812
+      ]
+    },
+    {
+      "id": "tw-summer-broadleaf",
+      "translation": [
+        -10.39,
+        0.625,
+        4.22
+      ],
+      "rotation": [
+        0,
+        -0.156434465,
+        0,
+        0.9876883406
+      ]
+    },
+    {
+      "id": "lb-hawser",
+      "translation": [
+        5.12,
+        0.625,
+        -1.77
+      ],
+      "state": "near",
+      "rotation": [
+        0,
+        0.139173101,
+        0,
+        0.9902680687
+      ]
+    },
+    {
+      "id": "iron-hoop-barrel",
+      "translation": [
+        5.18,
+        0.625,
+        -6.82
+      ],
+      "rotation": [
+        0,
+        0.2164396139,
+        0,
+        0.9762960071
+      ]
+    },
+    {
+      "id": "iron-hoop-barrel",
+      "translation": [
+        5.24,
+        0.625,
+        -6.03
+      ],
+      "rotation": [
+        0,
+        0.3502073813,
+        0,
+        0.9366721892
+      ]
+    },
+    {
+      "id": "tw-market-packing-crate",
+      "translation": [
+        5.19,
+        0.625,
+        -0.86
+      ],
+      "rotation": [
+        0,
+        0.0348994967,
+        0,
+        0.999390827
+      ]
+    },
+    {
+      "id": "wk-river-punt",
+      "translation": [
+        1.12,
+        0.3,
+        5.19
+      ],
+      "rotation": [
+        0,
+        -0.6946583705,
+        0,
+        0.7193398003
+      ]
+    },
+    {
+      "id": "lb-mallard-hen",
+      "translation": [
+        -0.88,
+        0,
+        3.48
+      ],
+      "state": "still",
+      "rotation": [
+        0,
+        -0.5299192642,
+        0,
+        0.8480480962
+      ]
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        -1.221948,
+        0,
+        3.098266
+      ],
+      "rotation": [
+        0,
+        -0.4383711468,
+        0,
+        0.8987940463
+      ]
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        -1.079291,
+        0,
+        2.827307
+      ],
+      "rotation": [
+        0,
+        -0.6360782203,
+        0,
+        0.7716245834
+      ]
+    },
+    {
+      "id": "lb-mallard-chick",
+      "translation": [
+        -1.344858,
+        0,
+        2.68202
+      ],
+      "rotation": [
+        0,
+        -0.4617486132,
+        0,
+        0.8870108332
+      ]
+    }
+  ],
+  "defaultState": "near",
+  "states": [
+    {
+      "id": "near",
+      "name": "Near",
+      "description": "A timber footbridge joins two flower-lined towpaths. Barrels stand beneath the maltings hoist across from the willow.",
+      "lods": [
+        "distant"
+      ]
+    },
+    {
+      "id": "distant",
+      "name": "Distant",
+      "description": "A timber footbridge joins two flower-lined towpaths. Barrels stand beneath the maltings hoist across from the willow. The same arrangement uses lighter parts for a wider view.",
+      "parts": [
+        {
+          "id": "beck-river",
+          "translation": [
+            0,
+            0,
+            -5
+          ],
+          "state": "reach"
+        },
+        {
+          "id": "beck-towpath-bank",
+          "translation": [
+            -2.5,
+            0,
+            -5
+          ],
+          "state": "flowering",
+          "rotation": [
+            0,
+            0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-towpath-bank",
+          "translation": [
+            2.5,
+            0,
+            -5
+          ],
+          "state": "flowering",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-river",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "state": "reach"
+        },
+        {
+          "id": "beck-towpath-bank",
+          "translation": [
+            -2.5,
+            0,
+            0
+          ],
+          "state": "abutment",
+          "rotation": [
+            0,
+            0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-towpath-bank",
+          "translation": [
+            2.5,
+            0,
+            0
+          ],
+          "state": "abutment",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-river",
+          "translation": [
+            0,
+            0,
+            5
+          ],
+          "state": "reach"
+        },
+        {
+          "id": "beck-towpath-bank",
+          "translation": [
+            -2.5,
+            0,
+            5
+          ],
+          "state": "flowering",
+          "rotation": [
+            0,
+            0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-towpath-bank",
+          "translation": [
+            2.5,
+            0,
+            5
+          ],
+          "state": "flowering",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-footbridge",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "beck-garden-plot",
+          "translation": [
+            -8.75,
+            0.625,
+            -3.75
+          ],
+          "state": "towpath",
+          "rotation": [
+            0,
+            0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-garden-plot",
+          "translation": [
+            -8.75,
+            0.625,
+            3.75
+          ],
+          "state": "towpath",
+          "rotation": [
+            0,
+            0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-building-plot",
+          "translation": [
+            8.75,
+            0.625,
+            -3.75
+          ],
+          "state": "towpath",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-garden-plot",
+          "translation": [
+            8.75,
+            0.625,
+            3.75
+          ],
+          "state": "towpath",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "beck-maltings",
+          "translation": [
+            8.75,
+            0.625,
+            -3.75
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            -0.7071067812,
+            0,
+            0.7071067812
+          ]
+        },
+        {
+          "id": "lb-river-willow",
+          "translation": [
+            -8.32,
+            0.625,
+            -3.76
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            0.0523359562,
+            0,
+            0.9986295348
+          ]
+        },
+        {
+          "id": "lb-reed-tuft",
+          "translation": [
+            -2.08,
+            0,
+            5.12
+          ],
+          "rotation": [
+            0,
+            0.139173101,
+            0,
+            0.9902680687
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "lb-river-sedge",
+          "translation": [
+            1.96,
+            0,
+            -4.53
+          ],
+          "rotation": [
+            0,
+            -0.8660254038,
+            0,
+            0.5
+          ]
+        },
+        {
+          "id": "lb-bulrushes",
+          "translation": [
+            2.11,
+            0,
+            3.12
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            0.2756373558,
+            0,
+            0.9612616959
+          ]
+        },
+        {
+          "id": "beck-dog-rose",
+          "translation": [
+            -11.55,
+            0.625,
+            -0.72
+          ],
+          "state": "blossom-distant",
+          "rotation": [
+            0,
+            -0.0871557427,
+            0,
+            0.9961946981
+          ]
+        },
+        {
+          "id": "beck-dog-rose",
+          "translation": [
+            10.51,
+            0.625,
+            6.23
+          ],
+          "state": "blossom-distant",
+          "rotation": [
+            0,
+            0.9723699204,
+            0,
+            -0.2334453639
+          ]
+        },
+        {
+          "id": "beck-dog-rose",
+          "translation": [
+            10.64,
+            0.625,
+            1.47
+          ],
+          "state": "hips-distant",
+          "rotation": [
+            0,
+            0.8480480962,
+            0,
+            0.5299192642
+          ]
+        },
+        {
+          "id": "tw-pollarded-lane-tree",
+          "translation": [
+            9.21,
+            0.625,
+            3.68
+          ],
+          "rotation": [
+            0,
+            0.9636304532,
+            0,
+            -0.2672383761
+          ]
+        },
+        {
+          "id": "coast-park-bench",
+          "translation": [
+            -8.46,
+            0.625,
+            3.64
+          ],
+          "rotation": [
+            0,
+            0.7071067812,
+            0,
+            0.7071067812
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "tw-summer-broadleaf",
+          "translation": [
+            -10.39,
+            0.625,
+            4.22
+          ],
+          "rotation": [
+            0,
+            -0.156434465,
+            0,
+            0.9876883406
+          ]
+        },
+        {
+          "id": "lb-hawser",
+          "translation": [
+            5.12,
+            0.625,
+            -1.77
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            0.139173101,
+            0,
+            0.9902680687
+          ]
+        },
+        {
+          "id": "iron-hoop-barrel",
+          "translation": [
+            5.18,
+            0.625,
+            -6.82
+          ],
+          "rotation": [
+            0,
+            0.2164396139,
+            0,
+            0.9762960071
+          ]
+        },
+        {
+          "id": "iron-hoop-barrel",
+          "translation": [
+            5.24,
+            0.625,
+            -6.03
+          ],
+          "rotation": [
+            0,
+            0.3502073813,
+            0,
+            0.9366721892
+          ]
+        },
+        {
+          "id": "tw-market-packing-crate",
+          "translation": [
+            5.19,
+            0.625,
+            -0.86
+          ],
+          "rotation": [
+            0,
+            0.0348994967,
+            0,
+            0.999390827
+          ]
+        },
+        {
+          "id": "wk-river-punt",
+          "translation": [
+            1.12,
+            0.3,
+            5.19
+          ],
+          "rotation": [
+            0,
+            -0.6946583705,
+            0,
+            0.7193398003
+          ]
+        },
+        {
+          "id": "lb-mallard-hen",
+          "translation": [
+            -0.88,
+            0,
+            3.48
+          ],
+          "state": "distant",
+          "rotation": [
+            0,
+            -0.5299192642,
+            0,
+            0.8480480962
+          ]
+        },
+        {
+          "id": "lb-mallard-chick",
+          "translation": [
+            -1.221948,
+            0,
+            3.098266
+          ],
+          "rotation": [
+            0,
+            -0.4383711468,
+            0,
+            0.8987940463
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "lb-mallard-chick",
+          "translation": [
+            -1.079291,
+            0,
+            2.827307
+          ],
+          "rotation": [
+            0,
+            -0.6360782203,
+            0,
+            0.7716245834
+          ],
+          "state": "distant"
+        },
+        {
+          "id": "lb-mallard-chick",
+          "translation": [
+            -1.344858,
+            0,
+            2.68202
+          ],
+          "rotation": [
+            0,
+            -0.4617486132,
+            0,
+            0.8870108332
+          ],
+          "state": "distant"
+        }
+      ]
+    }
+  ]
+}
