@@ -34,6 +34,7 @@ from thimblewick import (
     panel,
     stud,
 )
+from turned import Soft
 
 LIME, TRIM, SHADE, FOOT = "d2b798", "f0d6ad", "a38876", "876e65"
 SLATES = palette("38586a")
@@ -549,7 +550,7 @@ def models():
     )
 
 
-def export(build):
+def export(build, limit=6000):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("-o", "--output", type=Path, required=True)
     parser.add_argument("ids", nargs="*")
@@ -564,9 +565,11 @@ def export(build):
         for j, (state, m) in enumerate(states.items()):
             count = sum(len(p) - 2 for p, *_ in m.faces)
             print(key, state, count, flush=True)
-            if count >= 6000:
+            if count >= limit:
                 raise ValueError(key)
-            m.ao = 0.39
+            # Soft meshes set their own contact shading.
+            if not isinstance(m, Soft):
+                m.ao = 0.39
             data = m.glb(key + "-" + state)
             assert len(data) < 2000000
             path = root / key / (f"states/{state}.glb" if j else "model.glb")

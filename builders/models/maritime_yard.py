@@ -7,6 +7,7 @@ and the launching ways also expose the component pieces for changing length.
 
 import argparse
 import sys
+from functools import partial
 from math import cos, pi, sin
 from pathlib import Path
 
@@ -18,6 +19,7 @@ import itertools
 import numpy as np
 from maritime import refit, write
 from mesh import Mesh, O, Paint, V, X, Y, Z, rot, tint, uvbox
+from quayside import cannon, dressed, fishing_net, quay_bollard, timber_bollard, weathered
 from shipwright import ASH, RED, TAR
 from thimblewick import CLAY, CUT, DARK, GOLD, HONEY, IRON, OAK, TEAL, roof
 
@@ -96,6 +98,17 @@ STONE = {
     "grass.201": "69814d",
 }
 FIBRE = {"bone.209": "eab26b", "bone.105": "f2c486", "dirt.301": "d69b56", "wood.302": "c47d39"}
+
+# Modelled afresh in quayside.py, so these need no World Kit export.
+REMADE = {
+    "bollard_b": quay_bollard,
+    "bollard_a": partial(quay_bollard, True),
+    "bollard_c": timber_bollard,
+    "bollard_square_a": dressed,
+    "bollard_square_b": weathered,
+    "bollard_square_c": cannon,
+    "net_heap_a": fishing_net,
+}
 
 
 def rim(m, p, r, y, c=GOLD, h=0.045):
@@ -323,39 +336,6 @@ def water():
     return m
 
 
-def heap():
-    """A gathered net with a crossed cord lattice and cork floats."""
-    m = Mesh(ao=0.092)
-    m.lathe(O, [(0.514, 0.0), (0.553, 0.087), (0.38, 0.279), (0.127, 0.417)], 12, "98704e")
-    for i in range(14):
-        a = i * pi / 7
-
-        def point(r, h, v=0, a=a):
-            return V(r * cos(a + v), h, r * sin(a + v))
-
-        for q in (-1, 1):
-            m.pipe(
-                [
-                    point(0.545, 0.023),
-                    point(0.555, 0.104, 0.11 * q),
-                    point(0.389, 0.285, 0.354 * q),
-                    point(0.114, 0.429, 0.739 * q),
-                ],
-                0.013,
-                ASH,
-                4,
-            )
-        if i % 2:
-            m.lathe(
-                point(0.498, 0.173),
-                [(0.034, -0.078), (0.083, -0.031), (0.082, 0.034), (0.034, 0.078)],
-                7,
-                RED if i % 4 == 1 else GOLD,
-            )
-    rim(m, O, 0.122, 0.409, TEAL, 0.04)
-    return m
-
-
 def hawser(key):
     """Round the rope section and serve the splices. All seams lie at Y zero."""
     if key == "rope_mooring_a":
@@ -461,8 +441,8 @@ def furniture(src, key):
         return line_coil()
     if key.startswith("rope_mooring"):
         return hawser(key)
-    if key == "net_heap_a":
-        return heap()
+    if key in REMADE:
+        return REMADE[key]()
     if key == "net_rack_a":
         return netstand()
     if key in ("edge_quay_a", "edge_quay_b", "edge_quay_short_a"):
@@ -530,24 +510,6 @@ def furniture(src, key):
         x = 0.075 if "end" in key else -1.175
         for y, c in ((0.12, IRON), (0.86, TEAL), (0.97, GOLD)):
             m.box((x, y, 0.1), (0.168, 0.052, 0.17), c)
-    elif key in ("bollard_square_a", "bollard_square_b"):
-        for q in (-1, 1):
-            m.pipe(
-                [
-                    V(0.188 * q + 0.072 * cos(a), 0.601 + 0.084 * sin(a), 0)
-                    for a in np.linspace(0, 2 * pi, 10, endpoint=False)
-                ],
-                0.016,
-                IRON,
-                6,
-                closed=True,
-            )
-    elif key.startswith("bollard_") and "square" not in key:
-        for i in range(6):
-            a = i * pi / 3
-            rim(m, V(0.146 * cos(a), 0, 0.146 * sin(a)), 0.022, 0.04, GOLD, 0.047)
-        if key.endswith("_c"):
-            rim(m, O, 0.154, 0.565, TEAL, 0.059)
     elif key == "capstan_a":
         rim(m, O, 0.207, 1.062, TEAL, 0.055)
         rim(m, O, 0.081, 1.108, GOLD)

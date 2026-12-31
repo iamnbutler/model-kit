@@ -7,8 +7,10 @@ from itertools import pairwise
 from math import cos, pi, sin, tau
 from random import Random
 
-from castle_yard import STEEL, ball, helm
+from castle_yard import STEEL, ball
+from menagerie import armour_stand
 from mesh import Mesh, V, X, Y, Z, rot, tint, unit
+from quayside import hearth, pack, round_shield
 from revolving import join, split
 from thimblewick import (
     BOTH,
@@ -16,7 +18,6 @@ from thimblewick import (
     DARK,
     GOLD,
     HONEY,
-    INK,
     IRON,
     LIGHT,
     LINEN,
@@ -25,13 +26,11 @@ from thimblewick import (
     STONE,
     TEAL,
     disc,
-    panel,
     stud,
 )
 from watchtowers import arch
 
 BISCUIT = "deb47d"
-OCHRE = "c6782d"
 ROPE = "b27b48"
 RUSSET = "9c3b31"
 
@@ -355,93 +354,6 @@ def flame(m, base, height, r, lean):
                 m.face([a + e * w * r, b + f * r2 * r, b + e * r2 * r], [c, t, t], e + f)
 
 
-def hearth(lit=True):
-    m, fire = Mesh(), Mesh()
-    rng = Random(268)
-    for i in range(12):
-        a = i * tau / 12
-        x, z = cos(a) * 0.527, sin(a) * 0.527
-        stone = Mesh()
-        stone.lathe(
-            V(0, 0, 0),
-            [(0.125, 0), (0.14, 0.084), (0.122, 0.154), (0.081, 0.193)],
-            6,
-            ("7b6252", "996e56", "ae8971", "927965")[i % 4],
-        )
-        m.put(stone, V(x, 0, z), rot(-i * 30), scale=(1, rng.uniform(0.78, 1.14), 1.047))
-    m.lathe(V(0, 0, 0), [(0.437, 0.014), (0.45, 0.033), (0.378, 0.067)], 12, "48282a")
-    for i in range(9):
-        a = i * tau / 9
-        p = V(0.365 * cos(a), 0.096, 0.365 * sin(a))
-        m.cylinder(p, 0.279 * p + 0.156 * Y, (0.072, 0.056), DARK if not lit else "693024", 7)
-        m.cylinder(
-            p - 0.011 * unit(0.279 * p + 0.156 * Y - p),
-            p + 0.017 * unit(0.279 * p + 0.156 * Y - p),
-            0.057,
-            CUT,
-            7,
-        )
-        if lit:
-            flame(
-                fire,
-                V(0.19 * cos(a), 0.156, 0.19 * sin(a)),
-                (0.316 if i % 3 == 0 else rng.uniform(0.11, 0.244)),
-                0.075,
-                cos(a) * 0.39,
-            )
-            fire.cylinder(p * 0.878 + 0.029 * Y, p * 0.718 + 0.055 * Y, 0.063, "ff7924", 6)
-    if lit:
-        flame(fire, V(-0.048, 0.171, -0.054), 0.412, 0.139, 0.234)
-        flame(fire, V(0.046, 0.16, 0.067), 0.317, 0.123, -0.228)
-    for i in range(3):
-        offset = rot(i * 120 + 60) @ Z
-        root = 0.747 * offset
-        point = -0.072 * offset + Y * 1.63
-        m.cylinder(root + Y * 0.01541, point, (0.034, 0.023), IRON, 7)
-    m.lathe(V(0, 0, 0), [(0.064, 1.406), (0.05, 1.54)], 8, HONEY)
-    for i in range(3):
-        m.cylinder(Y * (1.415 + i * 0.045), Y * (1.442 + i * 0.045), 0.069 - 0.005 * i, GOLD, 8)
-    # A bail arcs up to a short length of chain.
-    for i in range(5):
-        ring = [V(0.031 * sin(j * pi / 4), 1.38 - 0.059 * i + 0.054 * cos(j * pi / 4), 0) for j in range(8)]
-        chain = Mesh()
-        chain.pipe(ring, 0.009, IRON, 5, closed=True)
-        m.put(chain, R=rot(i * 90))
-    m.pipe(
-        [V(0.238 * cos(i * pi / 12), 0.835 + 0.285 * sin(i * pi / 12), 0) for i in range(13)],
-        0.016,
-        IRON,
-        6,
-    )
-    m.lathe(
-        V(0, 0, 0),
-        [
-            (0.138, 0.573),
-            (0.211, 0.624),
-            (0.238, 0.743),
-            (0.211, 0.836),
-            (0.226, 0.865),
-            (0.218, 0.895),
-            (0.193, 0.894),
-            (0.194, 0.784),
-        ],
-        14,
-        "3f3640",
-    )
-    m.cylinder(Y * 0.788, Y * 0.827, 0.192, "aa4e25", 14)
-    for i in range(7):
-        a = i * tau / 7
-        m.box(
-            (0.128 * cos(a), 0.833, 0.128 * sin(a)),
-            (0.053, 0.024, 0.045),
-            [OCHRE, LIGHT, "52884b"][i % 3],
-            R=rot(46 * i),
-        )
-    for s in BOTH:
-        m.cylinder(X * 0.19 * s + Y * 0.834, X * 0.253 * s + Y * 0.834, 0.034, GOLD, 8)
-    return warm(m, fire, lit)
-
-
 def oven(lit=True):
     m, fire = Mesh(), Mesh()
     at = V(0, 0, -0.075)
@@ -497,84 +409,6 @@ def oven(lit=True):
     return warm(m, fire, lit)
 
 
-def armour():
-    """A borrowed guard helm above a belted jack and a scalloped hem."""
-    m = Mesh()
-    m.box((0, 0.051, 0), (0.833, 0.102, 0.14), OAK, b=0.016)
-    m.box((0, 0.113, 0), (0.154, 0.096, 0.676), CUT, b=0.016)
-    for end in BOTH:
-        m.box((0, 0.074, end * 0.263), (0.123, 0.148, 0.104), DARK, b=0.018)
-    m.box((0, 0.826, 0), (0.116, 1.507, 0.106), HONEY, b=0.019)
-    m.box((0, 1.304, 0), (0.857, 0.093, 0.115), CUT, b=0.013)
-    body = Mesh()
-    body.lathe(
-        V(0, 0, 0),
-        [
-            (0.306, 0.537, INK),
-            (0.319, 0.583, TEAL),
-            (0.266, 0.891, TEAL),
-            (0.254, 1.113, STEEL),
-            (0.331, 1.214, "98909a"),
-            (0.316, 1.297, STEEL),
-            (0.173, 1.397, IRON),
-            (0.162, 1.43, GOLD),
-        ],
-        12,
-        STEEL,
-    )
-    for y, r in [(0.646, 0.313), (0.718, 0.299), (0.799, 0.291), (0.877, 0.282)]:
-        body.lathe(Y * y, [(r, 0), (r + 0.015, 0.025), (r - 0.023, 0.073)], 12, "777683")
-    body.cylinder(0.927 * Y, 1.016 * Y, (0.281, 0.274), DARK, 12)
-    for d in BOTH:
-        body.cylinder((d * 0.271, 1.263, 0), (d * 0.438, 0.891, 0), (0.132, 0.11), STEEL, 9)
-        body.cylinder((d * 0.421, 0.929, 0), (d * 0.447, 0.861, 0), 0.117, GOLD, 9)
-        body.cylinder((d * 0.311, 1.221, 0), (d * 0.392, 1.096, 0), (0.174, 0.151), IRON, 9)
-    m.put(body, scale=(1, 1, 0.599))
-    panel(m, 0, 0.975, 0.187, 0.142, 0.107, 0.053, GOLD)
-    panel(m, 0, 0.975, 0.201, 0.089, 0.062, 0.024, DARK)
-    for d in BOTH:
-        m.box((d * 0.127, 1.212, 0.161), (0.093, 0.347, 0.052), CUT, R=rot(-d * 28, Z))
-        stud(m, d * 0.097, 1.172, 0.207, 0.029)
-    helm(m, 1.439, "7e7885")
-    return front(m)
-
-
-def round_shield(paint=RED):
-    """Set upright on its rim. The painted face looks towards -Z."""
-    m = Mesh()
-    m.lathe(
-        Y * 0.307,
-        [
-            (0.251, -0.044, OAK),
-            (0.291, -0.044, CUT),
-            (0.307, -0.025, IRON),
-            (0.307, 0.021, STEEL),
-            (0.292, 0.037, IRON),
-            (0.264, 0.037, GOLD),
-            (0.252, 0.041, paint),
-            (0.061, 0.068, paint),
-        ],
-        16,
-        paint,
-        axis=Z,
-    )
-    for i in range(8):
-        a = i * pi / 4
-        stud(m, 0.266 * cos(a), 0.307 + 0.266 * sin(a), 0.056, 0.014)
-    m.lathe(
-        V(0, 0.307, 0.049),
-        [(0.096, 0.009), (0.105, 0.023), (0.083, 0.037), (0.059, 0.074), (0, 0.094)],
-        12,
-        GOLD,
-        axis=Z,
-    )
-    for s in BOTH:
-        m.box((s * 0.113, 0.307, -0.055), (0.062, 0.326, 0.048), OAK, b=0.011)
-        m.cylinder((0, 0.307 + s * 0.108, -0.037), (0, 0.307 + s * 0.108, -0.116), 0.022, IRON, 7)
-    m.cylinder((0, 0.177, -0.111), (0, 0.437, -0.111), 0.026, CUT, 8)
-    return front(m)
-
-
 def spears():
     m = Mesh()
     for i in range(5):
@@ -607,49 +441,6 @@ def spears():
             10,
         )
     return seated(front(m))
-
-
-def baggage():
-    m = Mesh()
-    m.box((0, 0.201, 0), (0.438, 0.402, 0.291), "8e5538", b=0.047)
-    m.box((0, 0.253, -0.034), (0.454, 0.371, 0.295), HONEY, b=0.044)
-    m.box((0, 0.374, 0.056), (0.473, 0.136, 0.244), CUT, b=0.046)
-    m.box((0, 0.173, 0.158), (0.276, 0.258, 0.169), BISCUIT, b=0.041)
-    m.box((0, 0.23, 0.179), (0.304, 0.099, 0.176), HONEY, b=0.026)
-    disc(m, 0, 0.212, 0.281, 0.032, GOLD, 8, 0.023)
-    m.lathe(
-        V(0, 0.52, 0),
-        [
-            (0.083, -0.368),
-            (0.112, -0.334),
-            (0.108, -0.192),
-            (0.119, -0.143),
-            (0.111, 0.326),
-            (0.088, 0.371),
-        ],
-        10,
-        RED,
-        axis=X,
-    )
-    for s in BOTH:
-        x = 0.173 * s
-        m.cylinder((x - 0.033, 0.52, 0), (x + 0.033, 0.52, 0), 0.127, OAK, 10)
-        m.cylinder((0.278 * s, 0.52, 0), (0.308 * s, 0.52, 0), 0.119, LINEN, 10)
-        m.box((x, 0.308, 0.161), (0.049, 0.476, 0.068), OAK, b=0.011)
-        m.box((x, 0.305, 0.197), (0.068, 0.064, 0.023), GOLD)
-        m.pipe(
-            [
-                V(x, 0.406, -0.119),
-                V(x, 0.351, -0.241),
-                V(x, 0.206, -0.276),
-                V(x, 0.105, -0.248),
-                V(x, 0.078, -0.106),
-            ],
-            0.022,
-            DARK,
-            6,
-        )
-    return front(m)
 
 
 def barrel_stand():
@@ -829,14 +620,10 @@ MODELS = {
     "wk-bedroll": {"red": bedroll, "green": partial(bedroll, True)},
     "wk-camp-hearth": {"lit": hearth, "cold": partial(hearth, False)},
     "wk-bread-oven": {"lit": oven, "cold": partial(oven, False)},
-    "wk-armour-stand": {None: armour},
-    "wk-round-shield": {
-        "red": round_shield,
-        "blue": partial(round_shield, "315c86"),
-        "linen": partial(round_shield, "eadcb8"),
-    },
+    "wk-armour-stand": {None: armour_stand},
+    "wk-round-shield": {k: partial(round_shield, k) for k in ("red", "blue", "linen")},
     "wk-piled-spears": {None: spears},
-    "wk-marching-pack": {None: baggage},
+    "wk-marching-pack": {None: pack},
     "wk-barrel-stand": {None: barrel_stand},
     "wk-wooden-pail": {None: pail},
     "wk-company-standard": {None: company_standard},

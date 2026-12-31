@@ -5,12 +5,14 @@ separate birds can be placed on the ramp or scattered on the ground.
 """
 
 from functools import partial
-from itertools import pairwise
-from math import pi
+from math import cos, pi, sin, tau
 from random import Random
 
-from mesh import Mesh, V, X, Y, Z, rot, tint, unit
+import numpy as np
+from menagerie import HENS, fowl
+from mesh import Mesh, V, X, Y, Z, rgb, rot, tint, unit
 from numpy import column_stack, cross
+from softform import ball, blob, bone, catmull, shaded, strokes, tube
 from streets import curve, pitched
 from thimblewick import (
     BOTH,
@@ -30,156 +32,111 @@ from thimblewick import (
     stud,
     truss,
 )
+from turned import Soft, Turned, land, lay, mottle, ramp, skin, smooth
 
 
 def model():
     return Mesh(ao=0.136, rough=0.825)
 
 
-def seated(m):
-    low = min(p[:, 1].min() for p, *_ in m.faces)
-    return model().put(m, -Y * low)
+def ear(m, root, tip, width, face, outer, inner, *, curl=0.3):
+    """A cupped ear. face points out of its open side, and the tip nods that way."""
+    root, tip, face = V(*root), V(*tip), unit(V(*face))
+    d = tip - root
+    length = np.linalg.norm(d)
+    d = d / length
+    face = unit(face - d * (face @ d))
+    side = np.cross(d, face)
+    back, front = [], []
+    for t in np.linspace(0, 1, 7):
+        w = width / 2 * float(np.interp(t, [0, 0.2, 0.45, 0.75, 0.93, 1], [0.72, 0.95, 1, 0.68, 0.28, 0.06]))
+        mid = root + d * length * (t - 0.1 * t**3) + face * length * curl * t**2.2
+        row = [mid + side * w * k + face * w * 0.62 * k * k for k in np.linspace(-1, 1, 7)]
+        back.append(row)
+        front.append([p + face * 0.016 * (1 - abs(k) ** 3) * (1 - t**5) for p, k in zip(row, np.linspace(-1, 1, 7))])
+    t = np.linspace(0, 1, 7)[:, None]
+    k = np.abs(np.linspace(-1, 1, 7))[None]
+    skin(m, np.array(back)[:, ::-1], lay(np.broadcast_to(rgb(outer), (7, 7, 3)), tint(outer, 0.8), 0.7 * (1 - t) + 0 * k), wrap=False)
+    skin(m, front, lay(np.broadcast_to(rgb(inner), (7, 7, 3)), outer, smooth(0.55, 1, k + 0 * t)), wrap=False)
 
 
-def plump(m, where, span, colour, n=8, turn=None):
+def eye(m, at, out, r, *, iris="4a2f2c", lid="d98b7a", up=Y):
+    """A dark glossy eye under a soft lid, with two highlights."""
+    out = unit(out)
+    side = unit(np.cross(up, out))
+    R = column_stack((side, cross(out, side), out))
     part = Mesh()
-    part.lathe(
-        V(0, 0, 0),
-        [(0.39, -1), (0.84, -0.66), (1, -0.09), (0.925, 0.48), (0.635, 0.87), (0.253, 1)],
-        n,
-        colour,
-        phase=pi / n,
-    )
-    m.put(part, V(*where), R=turn, scale=span)
+    part.lathe(V(0, 0, 0), [(r, 0, "2a1a1d"), (r * 0.9, r * 0.36, "2a1a1d"), (r * 0.56, r * 0.62, iris), (0, r * 0.72, iris)], 14, iris, axis=Z, caps=False)
+    # The lid wraps the top of the eye and stands just proud of it.
+    q = np.linspace(-0.12 * pi, 1.12 * pi, 9)
+    rows = [[V(cos(a) * r * s, sin(a) * r * s, h * r) for a in q] for s, h in ((1.34, 0.02), (1.19, 0.34), (1.0, 0.44), (0.92, 0.36))]
+    skin(part, rows, np.stack([np.broadcast_to(tint(lid, k), (9, 3)) for k in (1.0, 1.06, 0.92, 0.7)]), wrap=False)
+    for x, y, s in ((0.3, 0.34, 0.24), (-0.3, -0.24, 0.11)):
+        z = r * 0.72 * (1 - 0.5 * (x * x + y * y)) + r * 0.05
+        part.face([V(r * (x + s * cos(a)), r * (y + s * sin(a)), z) for a in np.arange(7) * tau / 7], "fffaf0", Z, norm=Z)
+    m.put(part, at, R)
 
 
-def feather(m, start, end, w, c, axis=Z):
-    line = unit(V(*end) - V(*start))
-    length = sum((x - y) ** 2 for x, y in zip(end, start)) ** 0.5
-    p = Mesh()
-    p.lathe(V(0, 0, 0), [(0.25, 0), (0.87, 0.23), (1, 0.61), (0.59, 0.88), (0.12, 1)], 5, c)
-    # Long dimension in the direction of the quill.
-    side = unit(axis - line * (axis @ line))
-    m.put(p, V(*start), column_stack((side, line, cross(side, line))), [w, length, w * 0.43])
+def coat(base, lit, dark, patches):
+    """Pale along the back and deep underneath, with soft watercolour patches."""
+    ground = shaded(base, lit, dark)
 
+    def paint(p, n):
+        c = ground(p, n)
+        for at, size, tone in patches:
+            f = np.linalg.norm((p - V(*at)) / np.array(size), axis=1) + 0.12 * mottle(p, 7, 3)
+            c = lay(c, tint(tone, 1.0) * (0.86 + 0.2 * np.clip(n[:, 1:2] * 0.5 + 0.5, 0, 1)), smooth(1.24, 0.68, f))
+        return c
 
-def fowl(white=False, rooster=False):
-    m = model()
-    body = "fff3d4" if white else ("244947" if rooster else "b85129")
-    wing = "e4bb8a" if white else ("1f4548" if rooster else "8c3520")
-    bib = "ffe5af" if white else ("c44b22" if rooster else "de7c34")
-    height = 0.042 if rooster else 0
-    plump(m, (-0.018, 0.186 + height, 0), (0.151, 0.097, 0.107), body, 10, rot(-9, Z))
-    plump(m, (0.070, 0.242 + height, 0), (0.077, 0.095, 0.081), bib, 9, rot(-19, Z))
-    for i in BOTH:
-        plump(m, (-0.023, 0.184 + height, 0.072 * i), (0.111, 0.063, 0.047), wing, 8, rot(-11, Z))
-        for j in range(3):
-            feather(
-                m,
-                (-0.012 - j * 0.018, 0.174 + height, 0.106 * i),
-                (-0.088 - j * 0.022, 0.16 + j * 0.024 + height, 0.095 * i),
-                0.018,
-                tint(wing, 1.12 + j * 0.09),
-                axis=Y,
-            )
-        m.cylinder((0.0, 0.039, 0.044 * i), (-0.017, 0.145 + height, 0.044 * i), 0.0132, "d68729", 6)
-        for toe in (-1, 0, 1):
-            m.cylinder(
-                (0, 0.039, 0.044 * i),
-                (0.071 - 0.022 * abs(toe), 0.009, 0.044 * i + toe * 0.034),
-                (0.011, 0.008),
-                "e9952b",
-                5,
-            )
-        m.cylinder((0, 0.039, 0.044 * i), (-0.039, 0.009, 0.044 * i), (0.011, 0.006), "d68526", 5)
-    for i in (-2, -1, 0, 1, 2):
-        feather(
-            m,
-            (-0.088, 0.182 + height, i * 0.012),
-            (-0.219 + abs(i) * 0.018, 0.329 + height - abs(i) * 0.043, i * 0.039),
-            0.028,
-            ("143839" if rooster else "54433a") if i % 2 == 0 else wing,
-            axis=Y,
-        )
-    if rooster:
-        for i in BOTH:
-            feather(m, (-0.119, 0.251, i * 0.027), (-0.239, 0.429, i * 0.052), 0.044, "256669", axis=Y)
-            feather(m, (-0.22, 0.412, i * 0.055), (-0.313, 0.31, i * 0.069), 0.026, "173e44", axis=Y)
-    head = V(0.106, 0.324 + height, 0)
-    plump(m, head, (0.065, 0.071, 0.065), bib, 10)
-    for i in BOTH:
-        plump(m, head + V(0.025, 0.011, i * 0.057), (0.012, 0.014, 0.009), "302324", 7)
-        plump(m, head + V(0.028, 0.015, i * 0.064), (0.004, 0.004, 0.003), "fff9ea", 5)
-        plump(m, head + V(0.041, -0.049, i * 0.02), (0.017, 0.028, 0.014), RED, 6)
-    for i in (-1, 0, 1):
-        plump(
-            m,
-            head + V(i * 0.026, 0.071 - 0.009 * i * i, 0),
-            (0.021, 0.041 if rooster else 0.027, 0.018),
-            RED,
-            7,
-            rot(-13 * i, Z),
-        )
-    m.cylinder(head + X * 0.046, head + V(0.118, -0.013, 0), (0.027, 0.003), GOLD, 5)
-    return seated(m)
+    return paint
 
 
 def pig(spotted=False):
-    m = model()
-    rose = "ed9780" if not spotted else "f0ae87"
-    flank = "e48977" if not spotted else "473432"
-    plump(m, (-0.065, 0.413, 0), (0.534, 0.308, 0.32), rose, 12)
-    if spotted:
-        for points, tones, *_ in m.faces:
-            x, y, z = points.mean(axis=0)
-            if (
-                (x < -0.219 and y > 0.36)
-                or (0.012 < x < 0.247 and 0.335 < y < 0.616)
-                or (y > 0.647 and x > 0.106)
-            ):
-                tones[:] = tint(flank, 0.9 + 0.12 * y)
-    plump(m, (0.389, 0.428, 0), (0.304, 0.273, 0.281), rose, 10, rot(-9, Z))
-    for s in BOTH:
-        for i in BOTH:
-            x = 0.308 * i - 0.017
-            z = s * 0.173
-            m.lathe(
-                V(x, 0, z),
-                [
-                    (0.062, 0, "563834"),
-                    (0.078, 0.053, "623e3b"),
-                    (0.068, 0.075, "b66359"),
-                    (0.095, 0.223, rose),
-                    (0.109, 0.319, rose),
-                ],
-                8,
-                rose,
-                phase=0.27,
-            )
-        plump(m, (0.55, 0.496, s * 0.212), (0.034, 0.035, 0.032), "372428", 7)
-        plump(m, (0.564, 0.507, s * 0.237), (0.011, 0.011, 0.009), LINEN, 6)
-        m.cylinder(
-            (0.338, 0.552, s * 0.155),
-            (0.327, 0.789, s * 0.284),
-            (0.12, 0.032),
-            flank if s == 1 else "bd6251",
-            5,
-        )
-        m.cylinder((0.391, 0.61, s * 0.179), (0.361, 0.776, s * 0.264), (0.067, 0.011), "de7d6c", 5)
-    plump(m, (0.674, 0.38, 0), (0.101, 0.111, 0.152), "cd6e66", 10)
-    for s in BOTH:
-        m.cylinder((0.744, 0.39, s * 0.044), (0.771, 0.39, s * 0.044), (0.022, 0.019), "713c3c", 7)
-    curl = [
-        (-0.523, 0.49, 0),
-        (-0.641, 0.543, 0.01),
-        (-0.681, 0.625, 0.033),
-        (-0.64, 0.667, 0.044),
-        (-0.59, 0.621, 0.052),
-        (-0.658, 0.581, 0.059),
-        (-0.723, 0.628, 0.048),
+    """A plump sow. Looks along +X with her ears tipped forward."""
+    m = Soft(soft=70, ao=0.12, rough=0.84)
+    base, lit, dark = ("f0a590", "ffd0bf", "c96f5e") if not spotted else ("f3c4a2", "ffe4c9", "c58a69")
+    muzzle, blush = ("df8176", "f28a78") if not spotted else ("dc9080", "ee9e84")
+    form = [
+        ball((-0.06, 0.41, 0), (0.44, 0.262, 0.27)),
+        ball((-0.335, 0.43, 0), (0.24, 0.262, 0.256)),
+        ball((0.18, 0.435, 0), (0.25, 0.264, 0.255)),
+        ball((0.45, 0.465, 0), (0.215, 0.205, 0.208)),
+        bone((0.52, 0.42, 0), (0.655, 0.392, 0), 0.134, 0.094),
     ]
-    for a, b in pairwise(curl):
-        m.cylinder(a, b, 0.015, "bd6052", 6)
+    for s in BOTH:
+        form += [
+            ball((0.5, 0.375, s * 0.1), (0.125, 0.098, 0.088)),
+            bone((0.2, 0.31, s * 0.148), (0.212, 0.075, s * 0.168), 0.104, 0.058),
+            ball((-0.33, 0.32, s * 0.16), (0.155, 0.17, 0.095)),
+            bone((-0.33, 0.24, s * 0.165), (-0.318, 0.075, s * 0.172), 0.088, 0.056),
+        ]
+    patches = [((0.535, 0.4, s * 0.19), (0.085, 0.06, 0.07), blush) for s in BOTH]
+    if spotted:
+        brown = "5d3c36"
+        patches += [((-0.36, 0.62, 0.05), (0.2, 0.17, 0.2), brown), ((0.02, 0.6, 0.18), (0.15, 0.13, 0.13), brown), ((0.12, 0.63, -0.16), (0.17, 0.13, 0.15), brown), ((-0.2, 0.4, 0.28), (0.13, 0.1, 0.09), brown), ((-0.28, 0.36, -0.27), (0.17, 0.12, 0.09), brown), ((0.44, 0.56, 0.15), (0.12, 0.12, 0.1), brown)]
+    hide = blob(m, form, 0.0385, coat(base, lit, dark, patches), 0.028)
+    field = hide[0]
+    if not spotted:
+        strokes(m, hide, 26, lambda p: V(-1, -0.12, 0.2 * p[2]), tint(base, 1.09), (0.055, 0.0032), 5, lambda p, n: n[1] > 0.3 and p[0] < 0.3, 0.0022)
+    # Snout, nostrils and a small smile.
+    nose = Mesh()
+    nose.lathe(V(0, 0, 0), [(0.09, -0.035, base), (0.1, -0.012, muzzle), (0.1015, 0.006, tint(muzzle, 1.08)), (0.09, 0.02, tint(muzzle, 1.12)), (0.06, 0.0205, muzzle), (0, 0.019, muzzle)], 20, muzzle, axis=X, ref=Y, caps=False)
+    m.put(nose, V(0.736, 0.386, 0), scale=V(1, 0.92, 1.18))
+    for s in BOTH:
+        for r, tone, x in ((1.0, tint(muzzle, 0.74), 0.7583), (0.7, "5a2a2c", 0.7594)):
+            m.face([V(x, 0.392 + 0.026 * r * cos(a), s * 0.042 + 0.0165 * r * sin(a)) for a in np.arange(10) * tau / 10], tone, X, norm=X)
+        smile = [land(field, (0.9, y - 0.1, s * z), (x - 0.2, y, s * z * 0.6), 0.001) for x, y, z in ((0.69, 0.33, 0.06), (0.62, 0.318, 0.105), (0.575, 0.335, 0.15))]
+        m.pipe(catmull(smile, 2), [0.0035, 0.005, 0.0058, 0.005, 0.003], "9a4e47", 5)
+        at = land(field, (0.95, 0.56, s * 0.42), (0.45, 0.46, s * 0.06), -0.009)
+        eye(m, at, V(0.7, 0.17, s * 0.74), 0.034, lid="5d3c36" if spotted and s == 1 else tint(base, 0.95))
+        ear(m, (0.385, 0.612, s * 0.125), (0.425, 0.815, s * 0.27), 0.205, (0.85, 0.05, s * 0.32), "5d3c36" if spotted else tint(base, 0.98), blush, curl=0.36)
+        for x, z in ((0.214, 0.17), (-0.317, 0.174)):
+            hoof = Turned([(0.0, 0), (0.05, 0), (0.0655, 0.006), (0.066, 0.03), (0.0605, 0.066), (0.05, 0.078)], lambda a, r, y: (r * (1 - 0.34 * np.exp(-(((a - pi / 2) / 0.2) ** 2))), y))
+            part = Mesh()
+            hoof.draw(part, 18, lambda a, q, p, n: ramp(p[..., 1], [(0, "4f3432"), (0.03, "7a5450"), (0.078, "a87468")]))
+            m.put(part, V(x, 0, s * z))
+    curl = [(-0.545, 0.5, 0), (-0.6, 0.535, 0.004), (-0.65, 0.565, 0.018), (-0.682, 0.61, 0.004), (-0.66, 0.652, -0.022), (-0.615, 0.645, -0.012), (-0.606, 0.602, 0.018), (-0.645, 0.578, 0.04), (-0.695, 0.6, 0.036), (-0.72, 0.636, 0.02)]
+    tube(m, curl, [0.024, 0.02, 0.0175, 0.016, 0.015, 0.0145, 0.014, 0.013, 0.011, 0.007], [base, tint(base, 0.95), tint(lit, 0.98)], 8, 2)
     return m
 
 
@@ -515,7 +472,7 @@ def farrier_rack():
 
 
 MODELS = {
-    "wk-chicken": {"russet": fowl, "cream": partial(fowl, True), "rooster": partial(fowl, False, True)},
+    "wk-chicken": {kind: partial(fowl, kind) for kind in HENS},
     "wk-pig": {"pink": pig, "spotted": partial(pig, True)},
     "wk-henhouse": {None: henhouse},
     "wk-log-store": {"stacked": woodpile, "empty": partial(woodpile, False)},

@@ -170,6 +170,24 @@ python3 builders/export.py lb-high-falls -o _work/high-falls
 python3 builders/export.py lb-larch-falls -o _work/larch-falls
 ```
 
+## Rebuild food, hats, animals and other props
+
+[Props](models/props.py) rebuilds [food](models/larder.py),
+[baking](models/bakes.py), [crockery](models/crockery.py),
+[hats and thread](models/millinery.py), [animals and figures](models/menagerie.py),
+[trees and hedges](models/canopy.py), [garden plants](models/potting_bench.py),
+[lamps and brass](models/brassware.py), [woodwork and cloth](models/turnery.py)
+and [harbour and camp gear](models/quayside.py).
+
+[Turned](shared/turned.py) makes smooth round forms with painted bands and
+marks. `Soft(soft=48)` shades bends below 48° smoothly and keeps sharper
+edges crisp. [Boards](shared/boards.py) adds bevelled timber with the
+building sheet's grain.
+
+```sh
+python builders/models/props.py -o _work/pantry tw-berry-jam mb-fluted-pumpkin
+```
+
 ## Edit World Kit models
 
 The [chapel plot](../kit/recipes/wk-chapel-yard/recipe.json) uses pieces

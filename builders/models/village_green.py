@@ -6,6 +6,7 @@ The goose group stands on the grassy bank, separate from the water.
 from math import cos, pi, sin, tau
 
 import thimblewick as t
+from menagerie import geese
 from mesh import Mesh, V, X, Y, Z, rot, tint
 from thimblewick import BOTH, CUT, DARK, HONEY, IRON, OAK, STONE, TEAL, panel
 from village import ROCK
@@ -136,44 +137,6 @@ def pond(m, far):
                 m.lathe(p, [(0.033, 0), (0.093, 0.078), (0.039, 0.087)], 6, "fff0be")
 
 
-def geese(m, far):
-    white = "ffefd9"
-    for j, (x, z, angle) in enumerate([(-0.39, -0.179, 41), (0.013, 0.216, 78), (0.341, -0.184, -21)]):
-        bird = Mesh()
-        for s in BOTH:
-            bird.cylinder((s * 0.058, 0, 0), (s * 0.058, 0.174, 0), 0.013, "d7822b", 4, caps=False)
-            if not far:
-                bird.box((s * 0.058, 0.013, 0.027), (0.07, 0.026, 0.09), "df8323")
-        n = 5 if far else 7
-        bird.lathe(
-            V(0, 0.217, 0),
-            [(0.01, -0.265), (0.112, -0.092), (0.101, 0.106), (0.026, 0.173)],
-            n,
-            white,
-            axis=Z,
-        )
-        bird.pipe(
-            [V(0, 0.249, 0.101), V(0, 0.352, 0.149), V(0, 0.494, 0.148)],
-            [0.061, 0.043, 0.042],
-            white,
-            n,
-            ref=X,
-        )
-        bird.lathe(V(0, 0.481, 0.15), [(0.042, -0.053), (0.075, 0.009), (0.04, 0.068)], n, white)
-        bird.lathe(V(0, 0.479, 0.191), [(0.043, 0), (0.012, 0.101)], 5, "ee9319", axis=Z)
-        for s in BOTH:
-            bird.box((s * 0.056, 0.505, 0.173), (0.013, 0.023, 0.022), DARK)
-            if not far:
-                bird.lathe(
-                    V(s * 0.081, 0.225, 0),
-                    [(0.01, -0.178), (0.056, -0.02), (0.026, 0.08)],
-                    6,
-                    "e8d9c5",
-                    axis=Z,
-                )
-        m.put(bird, V(x, 0, z), rot(angle))
-
-
 def notice(m):
     for s in BOTH:
         m.box((s * 0.69, 1.079, 0), (0.149, 2.158, 0.166), CUT)
@@ -227,11 +190,13 @@ def stocks(m):
 
 
 def build(key, state):
+    if key == "wk-village-geese":
+        return geese(state == "distant")
     m = Mesh(ao=0.243)
     if key == "wk-village-noticeboard":
         notice(m)
     elif key == "wk-village-stocks":
         stocks(m)
     else:
-        {"wk-green-well": well, "wk-goose-pond": pond, "wk-village-geese": geese}[key](m, state == "distant")
+        {"wk-green-well": well, "wk-goose-pond": pond}[key](m, state == "distant")
     return m

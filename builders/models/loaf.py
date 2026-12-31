@@ -141,20 +141,8 @@ def shell(opened=False,far=False):
     return m
 
 def eggshell():
-    m=Mesh(rough=.62,ao=.003)
-    n=14
-    rng=random.Random(58)
-    cuts=[rng.uniform(-.0018,.0018) for i in range(n)]
-    rows=[]
-    for d,y,c,a in [(.005,0,'f8c997',0),(.011,.004,'e9ab79',0),(.017,.013,'d39866',1),(.016,.013,ivory,1),(.009,.004,'f9e8c2',0)]:
-        rows.append(([V(x*d,y+a*cuts[i],z*d) for i,(x,z) in enumerate(circle(n))],c))
-    for (a,c),(b,d) in zip(rows,rows[1:]):
-        for i in range(n):
-            j=(i+1)%n
-            m.face([a[i],b[i],b[j],a[j]],[c,d,d,c])
-    m.face(rows[0][0],rows[0][1],-Y)
-    m.face(rows[-1][0],rows[-1][1],Y)
-    return m
+    from crockery import shell_cap
+    return shell_cap()
 
 def crumbs():
     m=Mesh(rough=.967)

@@ -7,11 +7,16 @@ The display front is -Z. All feet stand on the ground plane.
 import sys
 from math import cos, pi, sin
 from pathlib import Path
+from random import Random
 
 if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
 
+from boards import Beside, TownSheet, nail, plain, plank
+from fieldstone import STRATA
+from menagerie import practice_stand
 from mesh import Mesh, V, X, Y, Z, rot, tint
+from quayside import Slabs, hew, hull, snug
 from thimblewick import (
     BOTH,
     CUT,
@@ -19,7 +24,6 @@ from thimblewick import (
     GOLD,
     HONEY,
     IRON,
-    LIGHT,
     OAK,
     RED,
     TEAL,
@@ -27,6 +31,8 @@ from thimblewick import (
     panel,
     stud,
 )
+from town_finish import exterior
+from turned import Soft, unit
 from watchtowers import FOOT, SHADE, TRIM, course, export, pennant
 
 STEEL = "727583"
@@ -92,41 +98,6 @@ def knight():
     helm(m, 3.208, FOOT)
     m.beam((-0.339, 2.711, 0.155), (-0.413, 2.186, 0.376), 0.104, 0.084, FOOT, X)
     shield(m, -0.414, 2.171, 0.431, 0.364)
-    return Mesh().put(m, R=rot(180))
-
-
-def practice(target):
-    m = Mesh()
-    m.box((0, 0.061, 0), (0.466, 0.122, 0.456), FOOT, b=0.032)
-    m.box((0, 0.893, 0), (0.147, 1.647, 0.148), CUT)
-    m.cylinder((-0.535, 1.297, 0), (0.535, 1.297, 0), 0.072, HONEY)
-    if target:
-        m.lathe(
-            Y * 0.689,
-            [(0.105, 0), (0.246, 0.211), (0.244, 0.567), (0.172, 0.713), (0.115, 0.738)],
-            12,
-            "d28f37",
-        )
-        for y in (0.913, 1.23):
-            course(m, y, 0.044, 0.244, OAK, 12)
-        for r, z, c in [(0.181, 0.274, RED), (0.114, 0.298, LIGHT), (0.067, 0.32, RED)]:
-            disc(m, 0, 1.102, z, r, c, 12, 0.077)
-        ball(m, Y * 1.557, 0.169, HONEY)
-        helm(m, 1.603, IRON)
-    else:
-        m.lathe(
-            Y * 0.624,
-            [(0.239, 0), (0.21, 0.267), (0.26, 0.62), (0.168, 0.804), (0.117, 0.835)],
-            10,
-            STEEL,
-        )
-        for s in BOTH:
-            m.cylinder((s * 0.209, 1.31, 0), (s * 0.389, 1.307, 0), 0.147, STEEL)
-            m.cylinder((s * 0.396, 1.31, 0), (s * 0.418, 1.307, 0), 0.148, GOLD)
-        course(m, 0.889, 0.093, 0.221, DARK, 10)
-        panel(m, 0, 0.937, 0.249, 0.092, 0.081, 0.054, GOLD)
-        helm(m, 1.454, STEEL)
-        shield(m, -0.158, 0.363, 0.303, 0.36)
     return Mesh().put(m, R=rot(180))
 
 
@@ -314,20 +285,46 @@ def trebuchet():
 
 
 def shot():
-    m = Mesh()
+    """Fourteen dressed stones on a planked deck with a raised edge."""
+    m = Soft(soft=44, ao=0.13, rough=0.88, paint=TownSheet())
+    wood = Random(6)
     for s in BOTH:
-        m.box((s * 0.369, 0.074, 0), (0.137, 0.148, 1.113), CUT)
-    m.box((0, 0.179, 0), (1.104, 0.101, 1.093), OAK)
+        plank(m, (s * 0.369, 0.066, 0), (0.137, 0.132, 1.113), tint(CUT, 0.96), bevel=0.012, density=210)
+        for z in (-0.33, 0.33):
+            # Skids are pegged up into the deck.
+            nail(m, (s * 0.4378, 0.082, z), X * s, 0.013, "5b3a2a")
+    for i in range(5):
+        plank(m, (0, 0.18, (i - 2) * 0.2192), (1.104 - 0.012 * (i % 2), 0.094, 0.2135), tint(OAK, wood.uniform(1.04, 1.26)), bevel=0.01, density=210)
+        for s in BOTH:
+            for k in BOTH:
+                nail(m, (s * 0.369, 0.2272, (i - 2) * 0.2192 + k * 0.066), Y, 0.0105, "46424c")
+    for s in BOTH:
+        plank(m, (0, 0.2445, s * 0.526), (1.092, 0.036, 0.042), tint(CUT, 1.05), bevel=0.008, density=210)
+        plank(m, (s * 0.526, 0.2445, 0), (0.042, 0.036, 1.004), tint(CUT, 0.98), bevel=0.008, density=210)
+    # Six dressed stones, rounded and painted like the kit's river stones, then turned about.
+    stones, sheet, waiting, ends = Mesh(), Slabs(768), [], [0]
+    golden = (1 + 5**0.5) / 2
+    faces = [unit(V(*q)) for a in BOTH for b in BOTH for q in ((0, a, b * golden), (a, b * golden, 0), (b * golden, 0, a))]
+    for k in range(6):
+        turn = rot(37 * k, V(1, 0.4, k - 2))
+        ball = snug(*hull([turn @ q for q in faces]), 6, (-0.176,) * 3, (0.176,) * 3)
+        waiting += hew(stones, sheet, *ball, STRATA["chalk" if k % 2 else "granite"], 11 + k, worn=6, fine=3, cracks=0.4, tone=1.06, flecks=20)
+        ends.append(len(stones.faces))
+    for i, key, q in waiting:
+        stones.faces[i][2][:] = sheet.uv(key, q)
+    m.paint = Beside(sheet, TownSheet())
+    m.paint.shift(plain(m))
+    count, turn = 0, Random(9)
     for i in range(3):
         for j in range(3 - i):
-            for k in range(3 - i):
-                ball(
-                    m,
-                    V((j - 1 + i * 0.5) * 0.348, 0.401 + 0.254 * i, (k - 1 + i * 0.5) * 0.348),
-                    0.173,
-                    SHADE if i % 2 else FOOT,
-                )
-    return m
+            for q in range(3 - i):
+                part, k = Mesh(), (count * 5 // 2 + i) % 6
+                part.faces = stones.faces[ends[k] : ends[k + 1]]
+                R = rot(turn.uniform(0, 360)) @ rot(turn.uniform(-90, 90), X)
+                at = V((j - 1 + i * 0.5) * 0.348, 0.401 + 0.254 * i, (q - 1 + i * 0.5) * 0.348)
+                m.put(part, at, R)
+                count += 1
+    return exterior(m)
 
 
 def models():
@@ -335,7 +332,7 @@ def models():
     yield "ballista", {"rest": ballista()}
     yield "garrison-arms", {"swords": rack(False), "pikes": rack(True)}
     yield "knight-monument", {"statue": knight()}
-    yield "practice-stand", {"armour": practice(False), "target": practice(True)}
+    yield "practice-stand", {"armour": practice_stand(), "target": practice_stand(True)}
     yield "castle-standard", {"flag": standard()}
     yield "horse-trough", {"water": trough()}
     yield "hitching-post", {"post": post()}
@@ -343,4 +340,4 @@ def models():
 
 
 if __name__ == "__main__":
-    export(models)
+    export(models, limit=8000)

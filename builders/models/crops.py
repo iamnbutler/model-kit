@@ -10,6 +10,7 @@ from math import cos, sin, tau
 from random import Random
 
 from mesh import Mesh, V, X, Y, Z, rot, tint, unit
+from potting_bench import pumpkin_plot
 from thimblewick import BOTH, CUT, HONEY, OAK
 
 MOSS = "5b843c"
@@ -324,73 +325,6 @@ def flax(stage):
     return m
 
 
-def vine_fruit(m, p, r, tone):
-    # Ribbed, continuous skin. The stalk enters the recessed crown.
-    ribs = 18
-    previous = None
-    for radius, height, t in (
-        (0.34, 0, 0.64),
-        (0.86, 0.18, 0.8),
-        (1, 0.75, 0.99),
-        (0.86, 1.21, 1.04),
-        (0.52, 1.39, 1.08),
-        (0.184, 1.27, 0.84),
-    ):
-        ring = [
-            p + r * ((1 - 0.116 * (k % 2)) * radius * (rot(k * 360 / ribs) @ X) + Y * height)
-            for k in range(ribs)
-        ]
-        if previous is None:
-            for k in range(ribs):
-                m.face([p, ring[k - 1], ring[k]], tint(tone, 0.64), -Y)
-        else:
-            for k in range(ribs):
-                q = 1 - 0.101 * (k % 2)
-                m.face(
-                    [previous[k - 1], previous[k], ring[k], ring[k - 1]],
-                    tint(tone, t * q),
-                    ring[k] - p - Y * r * height,
-                )
-        previous = ring
-    for k in range(ribs):
-        m.face([p + Y * r * 1.16, ring[k - 1], ring[k]], tint(tone, 0.75), Y)
-    m.cylinder(p + Y * 0.97 * r, p + Y * r * 1.55 + X * r * 0.21, (r * 0.19, r * 0.097), "698134", 6)
-
-
-def pumpkins(stage):
-    m = garden()
-    for i, x in enumerate((-0.82, 0, 0.82)):
-        for j, z in enumerate((-0.55, 0.55)):
-            s = 1 if (i + j) % 2 else -1
-            p = V(x, 0.079, z)
-            if stage:
-                runner = [p, p + V(0.113 * s, 0.068, 0.23), p + V(0.185 * s, 0.042, 0.33)]
-                for a, b in pairwise(runner):
-                    m.cylinder(a, b, 0.022, MOSS, 5)
-                vine_fruit(
-                    m,
-                    p + V(0.159 * s, 0.017, 0.29),
-                    (0.113 if stage == 1 else 0.236) * (1 - 0.061 * ((i + j) % 3)),
-                    "f37a28" if stage == 2 else "4a9a45",
-                )
-            for n in range(3 + stage * 4):
-                rad = (0.138, 0.235, 0.298)[stage]
-                angle = n * 2.4 + i + j
-                root = p + V(0.061 * cos(angle), 0.059, 0.064 * sin(angle)) * stage
-                if stage:
-                    m.cylinder(p, root, 0.014, MOSS, 5)
-                sprig(
-                    m,
-                    root,
-                    angle,
-                    rad,
-                    rad * (0.26 + 0.104 * (n % 3)),
-                    rad * 0.371,
-                    ("88a834", "66923a", "39773b", "457634")[(n + j) % 4],
-                )
-    return m
-
-
 def trellis(kind, stage):
     m = garden()
     hops = kind == "hops"
@@ -463,7 +397,7 @@ def plot(kind, stage):
     if kind in ("cabbage", "turnip"):
         return roots(kind, stage)
     if kind == "pumpkin":
-        return pumpkins(stage)
+        return pumpkin_plot(stage)
     if kind == "flax":
         return flax(stage)
     return trellis(kind, stage)

@@ -15,6 +15,7 @@ if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
 
 import numpy as np
+from menagerie import figurehead
 from mesh import Mesh, V, X, Y, Z, rot, tint, unit
 from shipwright import ASH, BLUE, LINEN, RED, TAR, pennant, write
 from thimblewick import CUT, DARK, GOLD, HONEY, IRON, LIGHT, OAK, TEAL
@@ -131,8 +132,6 @@ def refit(src, name, *, palette=None, paint=None, radius=0.25, omit=(), fit=None
                 # Keep the net between the garboards on the narrower sole.
                 p[:, 2] = p[:, 2] * 0.68 + 0.04
                 p[:, 1] += 0.019
-            if name == "figurehead_a" and stock == "stone.302" and low[2] < 0.17:
-                continue
             if name == "boat_wreck_a" and stock == "dirt.304":
                 p[p[:, 1] < 0.001, 1] -= 0.011
             if name == "ship_wreck_reef_a" and stock == "wood.601" and high[1] > 6.5:
@@ -438,33 +437,6 @@ def ribs(src):
     return m
 
 
-def carving(src):
-    # Renew the sash and gilded details before applying the original seven degree lean.
-    m = refit(
-        src,
-        "figurehead_a",
-        palette={"blue": "1e5991", "gold": "eba538", "bone": "ffe1b2", "stone.302": "795542"},
-        radius=0.108,
-    )
-    trim_mesh = Mesh()
-    for q in (-1, 1):
-        x = 0.039 + q * 0.047
-        trim_mesh.cylinder((x, 1.864, -0.279), (x, 1.864, -0.339), 0.012, DARK, 6)
-        trim_mesh.cylinder((0.3 + q * 0.025, 1.676, -0.585), (0.3 + q * 0.07, 1.676, -0.585), 0.011, TAR, 6)
-    trim_mesh.box((0, 1.128, -0.231), (0.092, 0.092, 0.036), GOLD, R=rot(45, Z))
-    trim_mesh.cylinder((0, 1.128, -0.241), (0, 1.128, -0.261), 0.032, TEAL)
-    for y in (1.235, 1.333, 1.424):
-        trim_mesh.cylinder((0, y, -0.191), (0, y, -0.29), 0.019, GOLD, 6)
-    R = rot(-7, X)
-    m.put(trim_mesh, 0.36 * Z - R @ (0.36 * Z), R)
-    # Plinth seats the leaning wood on dry ground.
-    m.box((0, -0.029, -0.006), (0.636, 0.087, 0.784), OAK, b=0.065)
-    m.box((0, -0.071, -0.006), (0.684, 0.044, 0.832), TEAL, b=0.081)
-    for p, *_ in m.faces:
-        p[:, 1] += 0.093
-    return m
-
-
 if __name__ == "__main__":
     cli = argparse.ArgumentParser()
     cli.add_argument("src", type=Path)
@@ -478,8 +450,9 @@ if __name__ == "__main__":
         ("stripped-hulk", stripped),
         ("reef-wreck", reef),
         ("boat-wreck", ribs),
-        ("gannet-figurehead", carving),
     ]:
         write(args.o, key, builder(args.src))
+    # Carved from scratch, without a source file.
+    write(args.o, "gannet-figurehead", figurehead())
     for key, model in kestrel(args.src):
         write(args.o, key, model)

@@ -9,7 +9,9 @@ from itertools import pairwise
 from math import cos, pi, sin, tau
 from random import Random
 
-from mesh import Mesh, V, X, Y, Z, rot, tint, unit
+from menagerie import scarecrow
+from mesh import Mesh, V, X, Y, Z, rot, tint
+from quayside import apiary
 from thimblewick import (
     BOTH,
     CUT,
@@ -17,10 +19,7 @@ from thimblewick import (
     GOLD,
     HONEY,
     IRON,
-    LINEN,
     OAK,
-    RED,
-    TEAL,
     disc,
     stud,
 )
@@ -29,8 +28,6 @@ STRAW = "d28731"
 GRAIN = "edb34e"
 BUTTER = "ffd677"
 ASH = "c6854e"
-SAGE = "486446"
-TWILL = "296381"
 
 
 def rough():
@@ -143,108 +140,6 @@ def gate(half=False, opened=False):
     return m
 
 
-def scarecrow(blue=False):
-    m = rough()
-    coat = TWILL if blue else SAGE
-    hat = "ad4632" if blue else STRAW
-    m.box((0, 0.844, 0), (0.099, 1.688, 0.102), CUT, b=0.011)
-    m.lathe(
-        V(0, 0, 0),
-        [(0.211, 0.698), (0.257, 0.754), (0.186, 1.012), (0.246, 1.322), (0.206, 1.442), (0.091, 1.506)],
-        10,
-        coat,
-        phase=pi / 10,
-    )
-    m.lathe(V(0, 0.972, 0), [(0.209, 0), (0.204, 0.069)], 10, DARK, phase=pi / 10)
-    m.box((0, 1.006, 0.191), (0.104, 0.091, 0.046), GOLD)
-    m.box((0, 1.007, 0.216), (0.061, 0.055, 0.023), OAK)
-    m.box((0, 1.342, 0), (1.429, 0.073, 0.074), OAK)
-    for s in BOTH:
-        a, b = V(s * 0.124, 1.352, 0), V(s * 0.599, 1.288, 0)
-        axis = unit(b - a)
-        m.lathe(
-            a,
-            [(0.152, 0), (0.119, 0.162), (0.107, 0.272), (0.133, 0.439), (0.115, 0.496)],
-            8,
-            coat,
-            axis=axis,
-        )
-        m.cylinder(a + axis * 0.397, a + axis * 0.457, 0.138, tint(coat, 1.44), 8)
-        for i in range(9):
-            off = V(0, cos(tau * i / 9), sin(tau * i / 9))
-            m.cylinder(
-                b + off * 0.058 - axis * 0.047,
-                b + off * 0.121 + axis * (0.13 + 0.046 * sin(i * 2.8)),
-                (0.019, 0.006),
-                GRAIN if i % 3 else BUTTER,
-                5,
-            )
-    for i in range(15):
-        d = rot(24 * i) @ Z
-        m.cylinder(
-            Y * 0.753 + d * 0.185,
-            Y * (0.624 + 0.049 * cos(i * 10)) + d * 0.251,
-            (0.023, 0.009),
-            GRAIN if i % 2 else BUTTER,
-            4,
-        )
-    for i, z in enumerate((0.207, 0.224, 0.245)):
-        disc(m, 0, 1.12 + i * 0.091, z, 0.026, LINEN, 7)
-    for i in range(3):
-        m.box(
-            (0.081 + i * 0.024, 0.85, 0.195 - i * 0.013),
-            (0.021, 0.103, 0.027),
-            ("c78a48", "884931", "da944c")[i],
-            R=rot(32),
-        )
-    m.lathe(
-        Y * 1.458, [(0.104, -0.054), (0.216, 0.043), (0.192, 0.111), (0.137, 0.137)], 10, RED, phase=0.32
-    )
-    for i in range(2):
-        m.beam(
-            (-0.056, 1.545, 0.16),
-            (-0.207 - i * 0.106, 1.164 + i * 0.107, 0.261),
-            0.093,
-            0.043,
-            RED if i == 0 else "d43931",
-            ref=X,
-        )
-    m.lathe(
-        Y * 1.553,
-        [
-            (0.104, 0.004, "ca8e51"),
-            (0.216, 0.103, "e4ac66"),
-            (0.226, 0.285, LINEN),
-            (0.169, 0.364, "e8b577"),
-        ],
-        12,
-        LINEN,
-        phase=pi / 12,
-    )
-    for s in BOTH:
-        disc(m, s * 0.088, 1.776, 0.213, 0.032, DARK, 8, 0.046)
-        disc(m, s * 0.088 - 0.009, 1.787, 0.224, 0.009, LINEN, 6, 0.016)
-    m.cylinder(V(0, 1.721, 0.192), V(-0.007, 1.682, 0.307), (0.048, 0.007), "e77429", 7)
-    for i in range(5):
-        x = (i - 2) * 0.033
-        m.box(
-            (x, 1.649 + 0.017 * (i - 2) ** 2 / 4, 0.214 - abs(x) * 0.28),
-            (0.026, 0.012, 0.033),
-            DARK,
-            R=rot((i - 2) * 12, Z),
-        )
-    hatmesh = Mesh()
-    hatmesh.lathe(
-        V(0, 0, 0),
-        [(0.366, -0.033), (0.392, 0.009), (0.228, 0.048), (0.191, 0.071), (0.148, 0.253), (0.101, 0.265)],
-        12,
-        hat,
-    )
-    hatmesh.lathe(V(0, 0, 0), [(0.201, 0.061), (0.19, 0.116)], 12, "2c3545" if blue else TEAL)
-    m.put(hatmesh, V(0, 1.88, 0), rot(7 if blue else -6, Z))
-    return m
-
-
 def hayrick(long=False):
     """A wind-combed stack. Faceted ledges break up the straw without a texture."""
     m = rough()
@@ -285,44 +180,6 @@ def hayrick(long=False):
     if long:
         return rough().put(m, scale=[1.505, 0.736, 0.864])
     return m
-
-
-def skep(m, x, y, cover):
-    pt = V(x, y, 0)
-    profile = [(0.205, 0, "a15b2d")]
-    for i in range(8):
-        r = 0.222 - 0.00204 * i * i
-        profile.extend(
-            [(r, 0.031 + i * 0.067, (GRAIN, "f4bc60")[i % 2]), (r - 0.015, 0.067 + i * 0.067, "bf7429")]
-        )
-    profile.append((0.043, 0.575, BUTTER))
-    m.lathe(pt, profile, 16, GRAIN, phase=pi / 16)
-    m.box((x, y + 0.074, 0.202), (0.106, 0.083, 0.045), DARK, b=0.01)
-    m.box((x, y + 0.034, 0.256), (0.182, 0.033, 0.12), CUT)
-    if cover:
-        m.lathe(
-            pt,
-            [(0.26, 0.392, CUT), (0.314, 0.409, GRAIN), (0.157, 0.603, "ffd276"), (0.07, 0.668, STRAW)],
-            14,
-            GRAIN,
-        )
-        m.cylinder(pt + 0.654 * Y, pt + 0.725 * Y, (0.069, 0.05), OAK, 8)
-
-
-def apiary(pair=False):
-    m = rough()
-    w = 1.67 if pair else 0.563
-    for i in BOTH:
-        for s in BOTH:
-            a = V(i * (w * 0.5 - 0.052), 0.014, s * 0.188)
-            b = V(i * (w * 0.5 - 0.094), 0.295, s * 0.139)
-            m.beam(a, b, 0.086, 0.089, CUT, ref=X)
-        m.box((0, 0.242, 0.142 * i), (w - 0.076, 0.069, 0.079), OAK)
-    for i in range(4):
-        m.box((0, 0.309, (i - 1.5) * 0.123), (w, 0.063, 0.116), HONEY if i % 2 else ASH, b=0.013)
-    for x in (-0.469, 0.469) if pair else (0,):
-        skep(m, x, 0.34, not pair)
-    return rough().put(m, -Y * min(p[:, 1].min() for p, *_ in m.faces))
 
 
 def threshing_floor():
