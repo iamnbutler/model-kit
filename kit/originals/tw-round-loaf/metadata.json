@@ -13,15 +13,16 @@
   "styles": [
     "stylized"
   ],
-  "description": "Round loaf with a bottom-centre pivot. 37 × 20.6 × 25.4 cm (width, height, depth).",
+  "description": "Round loaf with a bottom-centre pivot. 37 × 20.3 × 25.4 cm (width, height, depth).",
   "credit": "Thimblewick workshop",
   "source": "Thimblewick",
-  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting. Remodelled with rounded forms and painted detail. Editable source in builders/models/bakes.py.",
   "preview": {
     "azimuth": 26,
     "elevation": 21
   },
   "license": "CC0-1.0",
   "createdFor": "Thimblewick",
-  "summary": "Original procedural shape and colours."
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "5.6 Opus"
 }
