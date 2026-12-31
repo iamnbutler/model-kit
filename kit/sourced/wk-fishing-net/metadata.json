@@ -17,7 +17,7 @@
   ],
   "description": "A knotted heap of net with red and yellow floats and a teal binding.",
   "createdFor": "Model Kit",
-  "creatorModel": "Codex (GPT-6)",
+  "creatorModel": "5.6 Opus",
   "summary": "Adapted from World Kit. A knotted heap of net with red and yellow floats and a teal binding.",
   "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
   "source": "World Kit",
@@ -28,7 +28,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. net_heap_a. Rebuilt from the source measurements with new geometry and finishes. Editable in builders/models/maritime_yard.py.",
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. net_heap_a. Rebuilt from the source measurements with new geometry and finishes. Remodelled with rounded forms and painted detail. Editable source in builders/models/quayside.py.",
   "notes": "Placement · Ground beneath the net.",
   "preview": {
     "azimuth": 34,
