@@ -9,7 +9,7 @@
   "description": "A long, open trough on four legs. The interior is clear for feed, water or fish.",
   "credit": "Dawnmere workshop",
   "createdFor": "Dawnmere on Godot",
-  "summary": "Original Dawnmere geometry with new plain finishes.",
+  "summary": "Rebuilt from the original Dawnmere trough with a painted finish.",
   "tags": [
     "trough"
   ],
@@ -17,10 +17,14 @@
     "wood"
   ],
   "source": "Dawnmere on Godot",
-  "provenance": "Adapted the original geometry from the Godot project. New solid PBR colours replace the runtime drawing atlas and palette ramps. No external assets retained. Left out the contents and trimmed the end boards to meet the side boards.",
+  "provenance": "Reworked from the trough in the Godot project with new geometry and painted finishes. No external assets retained. Remodelled with rounded forms and painted detail. Editable source in builders/models/turnery.py.",
   "preview": {
     "azimuth": 29,
     "elevation": 31
   },
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "creatorModel": "5.6 Opus",
+  "styles": [
+    "stylized"
+  ]
 }
