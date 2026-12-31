@@ -11,13 +11,12 @@
     "marigold"
   ],
   "styles": [
-    "low-poly",
     "stylized"
   ],
-  "description": "Marigold patch with a bottom-centre pivot. 82.9 × 67.1 × 59.3 cm (width, height, depth).",
+  "description": "Marigold patch with a bottom-centre pivot. 83.8 × 65 × 60.7 cm (width, height, depth).",
   "source": "Isometric world studies",
   "credit": "Original miniature studies, astra-6-3",
-  "provenance": "Procedural geometry and colours. Static pose, with scene animation and light effects removed.",
+  "provenance": "Procedural geometry and colours. Static pose, with scene animation and light effects removed. Remodelled with rounded forms and painted detail. Editable source in builders/models/potting_bench.py.",
   "preview": {
     "azimuth": 26,
     "elevation": 21
@@ -25,5 +24,5 @@
   "license": "CC0-1.0",
   "createdFor": "Isometric world studies",
   "summary": "Original procedural shape and colours.",
-  "creatorModel": "6.3 Astra"
+  "creatorModel": "5.6 Opus"
 }
