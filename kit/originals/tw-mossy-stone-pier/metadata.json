@@ -16,15 +16,16 @@
   "styles": [
     "stylized"
   ],
-  "description": "A short ribbed column with a flat stone capital and moss.",
+  "description": "A short ribbed column with a flat stone capital, moss and trailing ivy.",
   "source": "Thimblewick",
   "createdFor": "Thimblewick",
   "credit": "Thimblewick workshop",
   "summary": "Original procedural shape and colours.",
-  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Remodelled with rounded forms and painted detail. Editable source in builders/models/potting_bench.py.",
   "preview": {
     "azimuth": 25,
     "elevation": 20
   },
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "creatorModel": "5.6 Opus"
 }
