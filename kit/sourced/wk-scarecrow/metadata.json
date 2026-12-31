@@ -29,7 +29,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "Adapted from World Kit 1.7.0 (scarecrow_a, scarecrow_b). Kept the timber crosspiece and straw silhouette. The two outfits share their carved face, belt and coat pattern. Editable source in builders/models/harvest.py.",
+  "provenance": "Adapted from World Kit 1.7.0 (scarecrow_a, scarecrow_b). Kept the timber crosspiece and straw silhouette. The two outfits share their sacking face, belt and coat pattern. Remodelled with rounded forms and painted detail. Editable source in builders/models/menagerie.py.",
   "preview": {
     "azimuth": 22,
     "elevation": 12
@@ -51,5 +51,6 @@
       "name": "Blue coat",
       "description": "The same field guard with a blue smock and a rusty red hat."
     }
-  ]
+  ],
+  "creatorModel": "5.6 Opus"
 }
