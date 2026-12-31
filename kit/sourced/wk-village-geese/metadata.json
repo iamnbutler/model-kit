@@ -14,7 +14,7 @@
   ],
   "description": "Three white geese look in different directions on the bank.",
   "createdFor": "Model Kit",
-  "creatorModel": "Codex (GPT-6)",
+  "creatorModel": "5.6 Opus",
   "summary": "Adapted from the World Kit village green. Allow 1.1 × 0.8 m.",
   "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
   "source": "World Kit",
@@ -25,7 +25,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Source pieces include geese_a. Rebuilt with fitted geometry and vertex colours in builders/models/village_green.py.",
+  "provenance": "World Kit 1.7.0 under CC0 1.0 per LICENSE-ASSETS. Source pieces include geese_a. Remodelled with rounded forms and painted detail. Editable source in builders/models/menagerie.py.",
   "notes": "Ground between the three birds.",
   "preview": {
     "azimuth": 26,
