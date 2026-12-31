@@ -16,10 +16,10 @@
   "styles": [
     "stylized"
   ],
-  "description": "Octagonal dressed stone with a domed cap and iron eyes for a chain.",
+  "description": "Turned dressed stone with a domed cap and iron eyes for a chain.",
   "createdFor": "Model Kit",
-  "creatorModel": "Codex (GPT-6)",
-  "summary": "Adapted from World Kit. Octagonal dressed stone with a domed cap and iron eyes for a chain.",
+  "creatorModel": "5.6 Opus",
+  "summary": "Adapted from World Kit. Turned dressed stone with a domed cap and iron eyes for a chain.",
   "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
   "source": "World Kit",
   "references": [
@@ -29,7 +29,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. bollard_square_a, bollard_square_b, bollard_square_c. Shaded the stone and fitted chain eyes to the dressed and weathered posts. Editable in builders/models/maritime_yard.py.",
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. bollard_square_a, bollard_square_b, bollard_square_c. Shaded the stone and fitted chain eyes to the dressed and weathered posts. Remodelled with rounded forms and painted detail. Editable source in builders/models/quayside.py.",
   "notes": "Placement · Ground at the centre, repeat every 2.50 m along X.",
   "preview": {
     "azimuth": 37,
