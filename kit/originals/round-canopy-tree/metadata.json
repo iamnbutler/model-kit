@@ -10,13 +10,12 @@
     "tree"
   ],
   "styles": [
-    "low-poly",
     "stylized"
   ],
-  "description": "Round canopy tree with a bottom-centre pivot. 177.8 × 267.5 × 152.8 cm (width, height, depth).",
+  "description": "Round canopy tree with a bottom-centre pivot. 189.5 × 268.5 × 161.7 cm (width, height, depth).",
   "source": "Isometric world studies",
   "credit": "Original miniature studies, opus-5-5",
-  "provenance": "Procedural geometry and colours. Static pose, with scene animation and light effects removed.",
+  "provenance": "Procedural geometry and colours. Static pose, with scene animation and light effects removed. Remodelled with rounded forms and painted detail. Editable source in builders/models/canopy.py.",
   "preview": {
     "azimuth": 26,
     "elevation": 21
@@ -24,5 +23,5 @@
   "license": "CC0-1.0",
   "createdFor": "Isometric world studies",
   "summary": "Original procedural shape and colours.",
-  "creatorModel": "5.5 Opus"
+  "creatorModel": "5.6 Opus"
 }
