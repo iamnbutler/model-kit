@@ -32,7 +32,7 @@
       "translation": [
         -2.5,
         0.0,
-        -1.58
+        -1.7
       ],
       "rotation": [
         0.0,
@@ -47,7 +47,7 @@
       "translation": [
         -1.5,
         0.0,
-        -1.32
+        -1.3
       ]
     },
     {
@@ -56,7 +56,7 @@
       "translation": [
         -0.5,
         0.0,
-        -1.6
+        -1.7
       ],
       "rotation": [
         0.0,
@@ -2340,16 +2340,16 @@
           "translation": [
             -1.5,
             0.0,
-            -1.32
+            -1.3
           ]
         },
         {
           "id": "cook-staff-at-work",
           "state": "stirring",
           "translation": [
-            0.5,
+            1.5,
             0.0,
-            -1.6
+            -1.7
           ],
           "rotation": [
             0.0,
@@ -2364,7 +2364,7 @@
           "translation": [
             2.5,
             0.0,
-            -1.58
+            -1.7
           ],
           "rotation": [
             0.0,
@@ -3944,16 +3944,16 @@
           "translation": [
             -1.55,
             0.0,
-            -1.32
+            -1.3
           ]
         },
         {
           "id": "cook-staff-at-work",
           "state": "stirring",
           "translation": [
-            -2.35,
+            -2.5,
             0.0,
-            -1.55
+            -1.7
           ],
           "rotation": [
             0.0,
@@ -4617,8 +4617,8 @@
           ]
         },
         {
-          "id": "cook-fryer",
-          "state": "frying",
+          "id": "cook-grill",
+          "state": "hot",
           "translation": [
             -2.5,
             0.0,
@@ -4626,8 +4626,8 @@
           ]
         },
         {
-          "id": "cook-grill",
-          "state": "hot",
+          "id": "cook-fryer",
+          "state": "frying",
           "translation": [
             -1.5,
             0.0,
@@ -4638,7 +4638,7 @@
           "id": "cook-patty",
           "state": "cooked",
           "translation": [
-            -1.73,
+            -2.73,
             0.905,
             -2.67
           ],
@@ -4652,7 +4652,7 @@
           "id": "cook-patty",
           "state": "raw",
           "translation": [
-            -1.3,
+            -2.3,
             0.905,
             -2.67
           ],
@@ -4666,7 +4666,7 @@
           "id": "cook-patty",
           "state": "cooked",
           "translation": [
-            -1.73,
+            -2.73,
             0.905,
             -2.32
           ],
@@ -4680,7 +4680,7 @@
           "id": "cook-egg",
           "state": "fried",
           "translation": [
-            -1.3,
+            -2.3,
             0.905,
             -2.33
           ],
@@ -6116,7 +6116,7 @@
           "translation": [
             -1.55,
             0.0,
-            -1.32
+            -1.3
           ]
         },
         {
@@ -6125,7 +6125,7 @@
           "translation": [
             -0.5,
             0.0,
-            -1.6
+            -1.7
           ],
           "rotation": [
             0.0,
@@ -6140,7 +6140,7 @@
           "translation": [
             2.5,
             0.0,
-            -1.58
+            -1.7
           ],
           "rotation": [
             0.0,
@@ -6823,7 +6823,7 @@
         {
           "id": "cook-wok",
           "translation": [
-            -1.5,
+            -0.5,
             0.925,
             -2.5
           ],
@@ -6838,7 +6838,7 @@
           "id": "cook-rice",
           "state": "fried",
           "translation": [
-            -1.5,
+            -0.5,
             0.945,
             -2.5
           ]
@@ -6855,7 +6855,7 @@
         {
           "id": "cook-stockpot",
           "translation": [
-            -0.5,
+            -1.5,
             0.925,
             -2.5
           ]
@@ -6864,7 +6864,7 @@
           "id": "cook-soup",
           "state": "broth",
           "translation": [
-            -0.5,
+            -1.5,
             1.135,
             -2.5
           ],
@@ -8457,7 +8457,7 @@
           "translation": [
             -1.5,
             0.0,
-            -1.32
+            -1.3
           ]
         },
         {
@@ -8466,7 +8466,7 @@
           "translation": [
             0.5,
             0.0,
-            -1.6
+            -1.7
           ],
           "rotation": [
             0.0,
@@ -8481,7 +8481,7 @@
           "translation": [
             1.5,
             0.0,
-            -1.58
+            -1.7
           ],
           "rotation": [
             0.0,

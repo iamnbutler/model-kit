@@ -32,8 +32,9 @@ from cook_shapes import (
     tau,
 )
 from handpaint import Art, Piece
+from scipy.spatial.transform import Rotation
 
-SIZE = 1.3
+SIZE, PAW = 1.3, 0.082
 HEAD = (0.55, 0.47, 0.49)  # width, height, depth
 HEAD_Y, SQUARE, PUFF = 0.70, 0.86, 0.84
 MID = HEAD_Y + HEAD[1] / 2
@@ -376,7 +377,7 @@ def hold(m, at, maker, turn, offset):
     for q in tool.patches:
         part.patches.append(q.moved(np.eye(3), V(0, 0, 0), 0, None))
     k = 1 / SIZE
-    m.place(part, at + V(*offset) - turn @ grip * k, turn, k)
+    m.place(part, at + (V(*offset) - turn @ grip) * k, turn, k)
 
 
 # Motion
@@ -407,6 +408,28 @@ def steps(period, n=12, stride=0.12, lift=0.055, bob=0.022):
     }
 
 
+def reach(period, n, lean, left, right, *, rise=lambda q: 0.0, wrist=lambda q: np.eye(3)):
+    """Body and hand tracks that put each paw at a point in the room, in metres, whatever the body does.
+
+    lean gives the body's yaw, pitch and roll and rise its lift. wrist turns the right hand.
+    """
+    waist, keys = V(0, 0.2, 0), {"Body": [], "Hand L": [], "Hand R": []}
+    turns = {"Hand L": [], "Hand R": []}
+    for i in range(n + 1):
+        t, q = period * i / n, tau * i / n
+        body = Rotation.from_euler("YXZ", lean(q), degrees=True).as_matrix()
+        keys["Body"].append((t, 0, rise(q), 0))
+        for name, side, target, grip in (("Hand L", 1, left, np.eye(3)), ("Hand R", -1, right, wrist(q))):
+            at = body.T @ (V(*target(q)) / SIZE - waist - V(0, rise(q), 0))
+            keys[name].append((t, *(at - V(side * 0.275, 0.2, 0.055))))
+            turns[name].append((t, *Rotation.from_matrix(body.T @ grip).as_euler("YXZ", degrees=True)))
+    return {
+        "Body": {"translation": keys["Body"], "rotation": loop(period, n, lean)},
+        "Hand L": {"translation": keys["Hand L"], "rotation": turns["Hand L"]},
+        "Hand R": {"translation": keys["Hand R"], "rotation": turns["Hand R"]},
+    }
+
+
 def clips(m, role):
     has_tail = any(j[0] == "Tail" for j in m.joints)
 
@@ -430,35 +453,36 @@ def clips(m, role):
     if role in ("chef", "waiter"):
         clip("Carry", {**steps(0.7, stride=0.10), **hand(0.7, 12, lambda q: (-0.075, 0.185 + 0.006 * sin(2 * q), 0.36), lambda q: (0.075, 0.185 + 0.006 * sin(2 * q), 0.36))})
     if role == "chef":
-        lean = {"rotation": loop(0.5, 8, lambda q: (0, 7 + 1.5 * cos(q), 0))}
+        # A paw reaches PAW below its middle. Worktops are at 0.9 m, a board adds 0.035
+        # and a pan's rim is at 1.0. Every station is centred 0.8 m ahead.
+        board = 0.935 + PAW
+        chop = lambda q: 0.5 + 0.5 * cos(q)  # noqa: E731
         clip(
             "Chop",
             {
-                "Body": lean,
-                "Head": {"rotation": loop(0.5, 8, lambda q: (0, 9 - 2 * cos(q), 0))},
-                "Hand L": {"translation": loop(0.5, 8, lambda q: (-0.19, 0.35, 0.42))},
-                "Hand R": {"translation": loop(0.5, 8, lambda q: (0.13, 0.415 + 0.055 * cos(q), 0.44)), "rotation": loop(0.5, 8, lambda q: (0, -13 - 13 * cos(q), 0))},
+                # The knife rocks on its tip: the higher the hand, the steeper the blade.
+                **reach(0.5, 10, lambda q: (0, 7 + 1.5 * cos(q), 0), lambda q: (0.045, board, 0.74), lambda q: (-0.13, board + 0.12 * chop(q), 0.60), wrist=lambda q: spin(pitch=32 * chop(q))),
+                "Head": {"rotation": loop(0.5, 10, lambda q: (0, 9 - 2 * cos(q), 0))},
             },
         )
         clip(
             "Stir",
             {
-                "Body": {"rotation": loop(1.2, 12, lambda q: (4 * sin(q), 6, 2 * cos(q)))},
+                # The left paw steadies the pan's handle.
+                **reach(1.2, 12, lambda q: (3 * sin(q), 6, 2 * cos(q)), lambda q: (0.02, 1.015, 0.37), lambda q: (-0.10 + 0.055 * cos(q), 1.205, 0.545 + 0.055 * sin(q))),
                 "Head": {"rotation": loop(1.2, 12, lambda q: (-4 * sin(q), 8, 0))},
-                "Hand L": {"translation": loop(1.2, 12, lambda q: (-0.13, 0.33, 0.30))},
-                "Hand R": {"translation": loop(1.2, 12, lambda q: (0.19 + 0.06 * cos(q), 0.47, 0.42 + 0.05 * sin(q)))},
             },
         )
         clip(
             "Wash",
             {
-                "Body": {"rotation": loop(0.8, 10, lambda q: (6 * sin(q), 9, 0))},
+                # Paws half under water, which sits at 0.8 m.
+                **reach(0.8, 10, lambda q: (6 * sin(q), 9, 0), lambda q: (0.11 + 0.05 * cos(q), 0.845 + 0.025 * sin(q), 0.67 + 0.05 * sin(q)), lambda q: (-0.11 - 0.05 * cos(q), 0.845 - 0.025 * sin(q), 0.67 - 0.05 * sin(q))),
                 "Head": {"rotation": loop(0.8, 10, lambda q: (-5 * sin(q), 8, 0))},
-                "Hand L": {"translation": loop(0.8, 10, lambda q: (-0.17 + 0.05 * cos(q), 0.27 + 0.03 * sin(q), 0.44 + 0.04 * sin(q)))},
-                "Hand R": {"translation": loop(0.8, 10, lambda q: (0.17 + 0.05 * cos(q + pi), 0.29 + 0.03 * sin(q + pi), 0.44 + 0.04 * sin(q + pi)))},
             },
         )
     if role == "guest":
+        table = 0.75 + PAW
         sit = lambda t: [(0, *t), (2.4, *t)]  # noqa: E731
         seat = {
             "Foot L": {"translation": sit((0, 0.165, 0.21)), "rotation": loop(2.4, 12, lambda q: (0, -16 + 7 * sin(q), 0))},
@@ -468,23 +492,21 @@ def clips(m, role):
             "Sit",
             {
                 **seat,
-                "Body": {"translation": loop(2.4, 12, lambda q: (0, 0.215 + 0.005 * sin(q), 0))},
+                **reach(2.4, 12, lambda q: (0, 0, 0), lambda q: (0.2, table, 0.37), lambda q: (-0.2, table, 0.37), rise=lambda q: 0.215 + 0.005 * sin(q)),
                 "Head": {"rotation": loop(2.4, 12, lambda q: (11 * sin(q), 2 * sin(2 * q), -2 * sin(q)))},
                 "Eyes": {"scale": blink(2.4, (0.7,))},
                 "Tail": {"rotation": loop(2.4, 12, lambda q: (10 * sin(q), 0, 0))},
-                **hand(2.4, 12, lambda q: (-0.07, 0.035, 0.22 + 0.006 * sin(q)), lambda q: (0.07, 0.035, 0.22 + 0.006 * sin(q))),
             },
         )
         quick = lambda t: [(0, *t), (1.2, *t)]  # noqa: E731
+        bite = lambda q: max(0, sin(q))  # noqa: E731
         clip(
             "Eat",
             {
                 "Foot L": {"translation": quick((0, 0.165, 0.21))},
                 "Foot R": {"translation": quick((0, 0.165, 0.21))},
-                "Body": {"translation": loop(1.2, 12, lambda q: (0, 0.215, 0)), "rotation": loop(1.2, 12, lambda q: (0, 5 + 3 * sin(q), 0))},
+                **reach(1.2, 12, lambda q: (0, 5 + 3 * sin(q), 0), lambda q: (0.2, table, 0.37), lambda q: (-0.21 + 0.11 * bite(q), table + 0.44 * bite(q), 0.38 + 0.05 * bite(q)), rise=lambda q: 0.215),
                 "Head": {"rotation": loop(1.2, 12, lambda q: (0, 7 + 5 * sin(q), 0))},
-                "Hand L": {"translation": loop(1.2, 12, lambda q: (-0.07, 0.035, 0.22))},
-                "Hand R": {"translation": loop(1.2, 12, lambda q: (0.11 + 0.07 * max(0, sin(q)), 0.055 + 0.25 * max(0, sin(q)), 0.27))},
             },
         )
         clip(
@@ -539,9 +561,9 @@ def guest(kind):
 
 
 AT_WORK = {
-    # Clip, species, role, tool in the right hand with its turn and offset, and the moment to show.
-    "chopping": ("Chop", "bear", "chef", ("chefs_knife", spin(yaw=90) @ spin(pitch=0), (0, -0.045, 0.02)), 0.0),
-    "stirring": ("Stir", "cat", "chef", ("wooden_spoon", spin(yaw=70) @ spin(roll=38), (0, -0.02, 0.02)), 0.2),
+    # Clip, species, role, tool in the right hand with its turn and offset in metres, and the moment to show.
+    "chopping": ("Chop", "bear", "chef", ("chefs_knife", spin(yaw=90) @ spin(pitch=90), (0, -0.036, 0.03)), 0.1),
+    "stirring": ("Stir", "cat", "chef", ("wooden_spoon", spin(yaw=110) @ spin(roll=40), (0, -0.02, 0.0)), 0.2),
     "washing": ("Wash", "pig", "chef", None, 0.1),
     "carrying": ("Carry", "rabbit", "chef", None, 0.1),
     "serving": ("Carry", "fox", "waiter", None, 0.1),

@@ -35,6 +35,43 @@ def sockets(row):
     return found
 
 
+def turned(q, v):
+    """v rotated by the quaternion q, x y z w."""
+    x, y, z, w = q
+    t = [2 * (y * v[2] - z * v[1]), 2 * (z * v[0] - x * v[2]), 2 * (x * v[1] - y * v[0])]
+    return (v[0] + w * t[0] + y * t[2] - z * t[1], v[1] + w * t[1] + z * t[0] - x * t[2], v[2] + w * t[2] + x * t[1] - y * t[0])
+
+
+def heights(doc, raw, clip, name):
+    """The lowest point of a part, tool included, at every key of a clip."""
+
+    def values(index):
+        attr = doc["accessors"][index]
+        size = {"SCALAR": 1, "VEC3": 3, "VEC4": 4}[attr["type"]]
+        start = doc["bufferViews"][attr["bufferView"]]["byteOffset"]
+        flat = struct.unpack_from(f"<{attr['count'] * size}f", raw, start)
+        return [flat[i:i + size] for i in range(0, len(flat), size)]
+
+    clip = next(c for c in doc["animations"] if c["name"] == clip)
+    moves = {}
+    for channel in clip["channels"]:
+        sampler = clip["samplers"][channel["sampler"]]
+        moves[channel["target"]["node"], channel["target"]["path"]] = values(sampler["output"])
+    index = next(i for i, n in enumerate(doc["nodes"]) if n["name"] == name)
+    parents = {child: i for i, n in enumerate(doc["nodes"]) for child in n.get("children", [])}
+    vertices = [v for p in doc["meshes"][doc["nodes"][index]["mesh"]]["primitives"]
+                for v in values(p["attributes"]["POSITION"])]
+    for k in range(max(len(v) for (n, _), v in moves.items() if n == index)):
+        points, node = vertices, index
+        while node is not None:
+            still = doc["nodes"][node]
+            rest = {"translation": still.get("translation", (0, 0, 0)), "rotation": still.get("rotation", (0, 0, 0, 1))}
+            at, turn = (moves[node, path][k] if (node, path) in moves else rest[path] for path in ("translation", "rotation"))
+            points = [tuple(a + b for a, b in zip(turned(turn, v), at)) for v in points]
+            node = parents.get(node)
+        yield k, min(p[1] for p in points)
+
+
 class Cooking(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -95,6 +132,25 @@ class Cooking(unittest.TestCase):
                     values = struct.unpack_from(f"<{attr['count'] * size}f", raw, view["byteOffset"])
                     for a, b in zip(values[:size], values[-size:]):
                         self.assertAlmostEqual(a, b, delta=1e-4, msg=f"{key} {clip['name']}")
+
+    def test_paws_and_tools_rest_on_the_surface_without_sinking_in(self):
+        # Surfaces with the station centred 0.8 m ahead, or a table in front of a seat.
+        board, rim, table = 0.935, 1.0, 0.75
+        for key, state, clip, limits in (
+            ("cook-chef", None, "Chop", {"Hand L": board, "Hand R": board}),
+            ("cook-chef", "rabbit", "Stir", {"Hand L": 0.9, "Hand R": rim}),
+            ("cook-guest", None, "Sit", {"Hand L": table, "Hand R": table}),
+            ("cook-guest", "fox", "Eat", {"Hand L": table, "Hand R": table}),
+            ("cook-staff-at-work", "chopping", "Chop", {"Hand L": board, "Hand R": board}),
+            ("cook-seated-guest", "bear", "Sit", {"Hand L": table, "Hand R": table}),
+        ):
+            doc, raw = document(self.pick(key, state))
+            for name, surface in limits.items():
+                lowest = min(low for _, low in heights(doc, raw, clip, name))
+                with self.subTest(model=key, state=state, clip=clip, part=name):
+                    self.assertGreaterEqual(lowest, surface - 0.006)
+                    if surface != rim and name == "Hand L" and clip != "Stir":
+                        self.assertLessEqual(lowest, surface + 0.01)
 
     def test_breakfast_follows_eight_steps(self):
         steps = self.rows["cook-breakfast-steps"]["states"]
