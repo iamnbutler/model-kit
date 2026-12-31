@@ -1,0 +1,44 @@
+{
+  "kind": "model",
+  "id": "witch-night",
+  "name": "Moonlit witch wood",
+  "category": "Backdrops",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_ground.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "A painted dome of violet sky, green afterglow, far hills and curling trees with a few watching eyes. It fits around a 17 m clearing. Faces look inwards, so the near side vanishes and you can orbit from outside. Keep the unlit material and turn off shadow casting.",
+  "tags": [
+    "witch",
+    "backdrop",
+    "sky",
+    "night",
+    "moon",
+    "forest",
+    "stars",
+    "dome",
+    "purple",
+    "green",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "section": "Landscapes",
+  "preview": {
+    "position": [
+      1.2,
+      1.2,
+      8
+    ],
+    "target": [
+      2.3,
+      4.7,
+      -11
+    ],
+    "fov": 40
+  }
+}

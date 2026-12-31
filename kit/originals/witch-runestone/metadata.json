@@ -1,0 +1,46 @@
+{
+  "kind": "model",
+  "id": "witch-runestone",
+  "name": "Leaning runestone",
+  "category": "Nature",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witchwood.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "A leaning violet slab cut with a glowing crescent and three points.",
+  "tags": [
+    "witch",
+    "stone",
+    "standing",
+    "menhir",
+    "rune",
+    "glowing",
+    "moon",
+    "marker",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "section": "Rocks",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 10
+  },
+  "defaultState": "moon",
+  "states": [
+    {
+      "id": "moon",
+      "name": "Moon",
+      "description": "A leaning violet slab cut with a glowing crescent and three points."
+    },
+    {
+      "id": "runes",
+      "name": "Runes",
+      "description": "Three glowing runes run down the same slab."
+    }
+  ]
+}

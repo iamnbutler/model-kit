@@ -1,0 +1,30 @@
+{
+  "kind": "model",
+  "id": "witch-hat",
+  "name": "Witch’s hat",
+  "category": "Textiles",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_workshop.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Slumped purple felt with a brass buckle, a stitched patch and a sprig under the ribbon. The brim sits on Y = 0 and clears a 0.24 m post top.",
+  "tags": [
+    "witch",
+    "hat",
+    "felt",
+    "buckle",
+    "costume",
+    "pointed",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 22,
+    "elevation": 16
+  }
+}

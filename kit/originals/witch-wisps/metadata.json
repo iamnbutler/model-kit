@@ -1,0 +1,32 @@
+{
+  "kind": "model",
+  "id": "witch-wisps",
+  "name": "Marsh wisps",
+  "category": "Lighting",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witchwood.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Five green lights drift above a tuft of grass in an eight second loop. Set the grass on turf or just below water.",
+  "tags": [
+    "witch",
+    "wisp",
+    "firefly",
+    "spirit",
+    "glowing",
+    "swamp",
+    "light",
+    "animated",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 20,
+    "elevation": 8
+  }
+}

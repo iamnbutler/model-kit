@@ -1,0 +1,31 @@
+{
+  "kind": "model",
+  "id": "witch-chimney-smoke",
+  "name": "Curling chimney smoke",
+  "category": "Objects",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_hut.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Six lilac puffs rise 2.7 m, swell and thin out in an eight second loop. Put the pivot at the mouth of a flue.",
+  "tags": [
+    "witch",
+    "smoke",
+    "chimney",
+    "puff",
+    "steam",
+    "effect",
+    "animated",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 22,
+    "elevation": 10
+  }
+}

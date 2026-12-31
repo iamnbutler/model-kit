@@ -1,0 +1,45 @@
+{
+  "kind": "model",
+  "id": "witch-cauldron",
+  "name": "Bubbling cauldron",
+  "category": "Kitchen",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_workshop.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "A pot-bellied cauldron froths over a log fire while its paddle stirs. The hearth is 1.9 m across.",
+  "tags": [
+    "witch",
+    "cauldron",
+    "potion",
+    "brew",
+    "pot",
+    "fire",
+    "alchemy",
+    "animated",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 18
+  },
+  "defaultState": "bubbling",
+  "states": [
+    {
+      "id": "bubbling",
+      "name": "Bubbling",
+      "description": "A pot-bellied cauldron froths over a log fire while its paddle stirs. The hearth is 1.9 m across."
+    },
+    {
+      "id": "still",
+      "name": "Still",
+      "description": "The fire is out and the brew has settled."
+    }
+  ]
+}

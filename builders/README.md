@@ -239,6 +239,24 @@ The four sections of [Sparrow Hill](../kit/recipes/beck-sparrow-hill/recipe.json
 share a pebble pattern. If you change its layout in [beck_close.py](models/beck_close.py),
 export all four sections together.
 
+## Build the witch’s hollow
+
+[witch_scenes.py](models/witch_scenes.py) exports the set, its metadata and both
+recipes. Pass IDs to rebuild only some of them. Previews are separate.
+
+```sh
+python builders/models/witch_scenes.py -o _work/witches witch-hut witch-black-cat
+```
+
+[witch_hut.py](models/witch_hut.py) sets out the walls square and leans the
+finished house with `warp`. The [quieter homes](models/witch_cottages.py) use the
+same steps. `height(x, z)` in [witch_ground.py](models/witch_ground.py) gives the
+turf under each prop. Change the placements in `garden` and `woods`.
+
+[softform.py](shared/softform.py) shapes the animals, felt and glass. `blob`
+blends balls and limbs into one skin, `tube` and `sheet` make tails and wings, and
+`soften` smooths a faceted mesh while keeping its sharp edges.
+
 ## Build towers and ships
 
 For the tower stages and wall joints, see [towerworks.py](models/towerworks.py)

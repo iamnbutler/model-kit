@@ -1,0 +1,30 @@
+{
+  "kind": "model",
+  "id": "witch-candles",
+  "name": "Melted candles",
+  "category": "Lighting",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_workshop.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Five candles have run together into one pool of wax. Each flame flickers separately.",
+  "tags": [
+    "witch",
+    "candle",
+    "wax",
+    "flame",
+    "cluster",
+    "animated",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 20,
+    "elevation": 14
+  }
+}

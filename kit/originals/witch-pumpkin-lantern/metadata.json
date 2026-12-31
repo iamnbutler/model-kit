@@ -1,0 +1,43 @@
+{
+  "kind": "model",
+  "id": "witch-pumpkin-lantern",
+  "name": "Carved pumpkin lantern",
+  "category": "Lighting",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_workshop.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "A hollow pumpkin with a crooked grin, cut right through its thick flesh. A green squash sits beside it. The face looks along +Z.",
+  "tags": [
+    "witch",
+    "pumpkin",
+    "jack-o-lantern",
+    "halloween",
+    "gourd",
+    "carved",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 12,
+    "elevation": 14
+  },
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "A hollow pumpkin with a crooked grin, cut right through its thick flesh. A green squash sits beside it. The face looks along +Z."
+    },
+    {
+      "id": "unlit",
+      "name": "Unlit",
+      "description": "The candle is out and the hollow is dark."
+    }
+  ]
+}

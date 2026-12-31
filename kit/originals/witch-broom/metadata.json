@@ -1,0 +1,44 @@
+{
+  "kind": "model",
+  "id": "witch-broom",
+  "name": "Birch besom",
+  "category": "Tools",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_workshop.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Birch twigs bound with ribbon to a crooked handle. Tip it about the foot to lean it on a wall.",
+  "tags": [
+    "witch",
+    "broom",
+    "besom",
+    "sweep",
+    "twig",
+    "handle",
+    "magic",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 18,
+    "elevation": 10
+  },
+  "defaultState": "standing",
+  "states": [
+    {
+      "id": "standing",
+      "name": "Standing",
+      "description": "Birch twigs bound with ribbon to a crooked handle. Tip it about the foot to lean it on a wall."
+    },
+    {
+      "id": "sweeping",
+      "name": "Sweeping",
+      "description": "The broom sweeps by itself in a four second loop."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "kind": "recipe",
+  "id": "witch-stillroom",
+  "name": "Alchemist’s bench",
+  "category": "Equipment",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_scenes.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "A copper still drips beside an open book of spells. Everything is a separate piece on the 0.82 m bench.",
+  "tags": [
+    "witch",
+    "alchemy",
+    "potion",
+    "laboratory",
+    "still",
+    "spellbook",
+    "desk",
+    "animated",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 20,
+    "elevation": 16
+  },
+  "parts": [
+    {
+      "id": "witch-workbench",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "witch-alembic",
+      "translation": [
+        -0.47,
+        0.822,
+        -0.06
+      ]
+    },
+    {
+      "id": "witch-potions",
+      "state": "bench",
+      "translation": [
+        0.19,
+        0.822,
+        -0.13
+      ],
+      "rotation": [
+        0.0,
+        0.06975647,
+        0.0,
+        0.99756405
+      ]
+    },
+    {
+      "id": "witch-spellbook",
+      "state": "open",
+      "translation": [
+        0.55,
+        0.822,
+        0.1
+      ],
+      "rotation": [
+        0.0,
+        -0.12186934,
+        0.0,
+        0.99254615
+      ]
+    },
+    {
+      "id": "witch-mortar",
+      "translation": [
+        0.13,
+        0.822,
+        0.17
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ]
+    },
+    {
+      "id": "witch-candles",
+      "translation": [
+        0.72,
+        0.822,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        0.25881905,
+        0.0,
+        0.96592583
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "witch-spellbook",
+      "state": "closed",
+      "translation": [
+        -0.42,
+        0.223,
+        0.02
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ]
+    },
+    {
+      "id": "witch-spellbook",
+      "state": "closed",
+      "translation": [
+        -0.4,
+        0.322,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.05233596,
+        0.0,
+        0.99862953
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "id": "witch-crystal-ball",
+      "translation": [
+        0.34,
+        0.223,
+        0.04
+      ]
+    }
+  ]
+}

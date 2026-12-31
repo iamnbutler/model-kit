@@ -1,0 +1,44 @@
+{
+  "kind": "model",
+  "id": "witch-potions",
+  "name": "Potion bottles",
+  "category": "Containers",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_workshop.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Eight corked bottles in a 1.35 m row. Turn it round for a second shelf with a different order.",
+  "tags": [
+    "witch",
+    "potion",
+    "bottle",
+    "flask",
+    "vial",
+    "alchemy",
+    "glass",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 18,
+    "elevation": 12
+  },
+  "defaultState": "shelf",
+  "states": [
+    {
+      "id": "shelf",
+      "name": "Shelf row",
+      "description": "Eight corked bottles in a 1.35 m row. Turn it round for a second shelf with a different order."
+    },
+    {
+      "id": "bench",
+      "name": "Bench group",
+      "description": "Five bottles gathered in a 0.4 m group."
+    }
+  ]
+}

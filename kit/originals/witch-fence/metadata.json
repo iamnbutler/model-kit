@@ -1,0 +1,42 @@
+{
+  "kind": "model",
+  "id": "witch-fence",
+  "name": "Crooked picket fence",
+  "category": "Garden",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_workshop.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Uneven pickets between two capped posts. Set panels 2 m apart along X so they share a post.",
+  "tags": [
+    "witch",
+    "fence",
+    "picket",
+    "boundary",
+    "garden",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 22,
+    "elevation": 16
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "Uneven pickets between two capped posts. Set panels 2 m apart along X so they share a post."
+    },
+    {
+      "id": "gappy",
+      "name": "Missing a picket",
+      "description": "One picket has gone and another has snapped off."
+    }
+  ]
+}

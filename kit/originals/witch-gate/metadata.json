@@ -1,0 +1,32 @@
+{
+  "kind": "model",
+  "id": "witch-gate",
+  "name": "Moonlit garden gate",
+  "category": "Garden",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_workshop.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Two bent trunks meet over a gate that creaks on its hinge. A brass moon and herbs hang in the arch. Keep 1.2 m clear on +Z.",
+  "tags": [
+    "witch",
+    "gate",
+    "arch",
+    "entrance",
+    "garden",
+    "moon",
+    "vine",
+    "animated",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 20,
+    "elevation": 10
+  }
+}

@@ -1,0 +1,2465 @@
+{
+  "kind": "recipe",
+  "id": "witch-hollow",
+  "name": "Witch’s hollow",
+  "category": "Buildings",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_scenes.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Smoke curls from the hat hut while the cauldron froths, the broom sweeps and the cat keeps watch by the step. Orbit from any side. The backdrop opens towards the camera.",
+  "tags": [
+    "witch",
+    "scene",
+    "house",
+    "cottage",
+    "forest",
+    "night",
+    "halloween",
+    "cat",
+    "cauldron",
+    "alchemy",
+    "animated",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "position": [
+      7.4,
+      7.0,
+      25.0
+    ],
+    "target": [
+      0.6,
+      3.3,
+      -0.6
+    ],
+    "fov": 28
+  },
+  "parts": [
+    {
+      "id": "witch-clearing"
+    },
+    {
+      "id": "witch-night"
+    },
+    {
+      "id": "witch-cauldron",
+      "state": "bubbling",
+      "translation": [
+        4.0,
+        -0.0297,
+        3.0
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        1.08,
+        1.08,
+        1.08
+      ]
+    },
+    {
+      "id": "witch-broom",
+      "state": "sweeping",
+      "translation": [
+        1.85,
+        0.0882,
+        2.2
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ]
+    },
+    {
+      "id": "witch-toadstools",
+      "state": "violet",
+      "translation": [
+        6.65,
+        -0.0018,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.93969262,
+        -0.0,
+        -0.34202014
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "id": "witch-runestone",
+      "state": "moon",
+      "translation": [
+        -5.35,
+        0.0551,
+        1.72
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    {
+      "id": "witch-toadstools",
+      "state": "violet",
+      "translation": [
+        -3.0,
+        0.0493,
+        1.95
+      ],
+      "rotation": [
+        0.0,
+        0.34202014,
+        0.0,
+        0.93969262
+      ],
+      "scale": [
+        1.45,
+        1.45,
+        1.45
+      ]
+    },
+    {
+      "id": "lb-sword-fern",
+      "translation": [
+        -7.1,
+        -0.0087,
+        5.15
+      ],
+      "rotation": [
+        0.0,
+        0.25881905,
+        0.0,
+        0.96592583
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "id": "witch-wisps",
+      "translation": [
+        -4.5,
+        -0.02,
+        3.5
+      ],
+      "rotation": [
+        0.0,
+        0.25881905,
+        0.0,
+        0.96592583
+      ]
+    },
+    {
+      "id": "witch-gate",
+      "translation": [
+        1.38,
+        -0.0322,
+        7.1
+      ],
+      "rotation": [
+        0.0,
+        -0.0348995,
+        0.0,
+        0.99939083
+      ]
+    },
+    {
+      "id": "witch-fence",
+      "state": "whole",
+      "translation": [
+        -0.62,
+        -0.0419,
+        7.28
+      ],
+      "rotation": [
+        0.0,
+        0.05233596,
+        0.0,
+        0.99862953
+      ]
+    },
+    {
+      "id": "witch-fence",
+      "state": "gappy",
+      "translation": [
+        3.32,
+        -0.0669,
+        6.74
+      ],
+      "rotation": [
+        0.0,
+        -0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "witch-brambles",
+      "translation": [
+        -1.95,
+        0.0405,
+        7.1
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "id": "witch-pumpkin-lantern",
+      "state": "lit",
+      "translation": [
+        0.55,
+        0.2248,
+        1.4
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ],
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    {
+      "id": "witch-black-cat",
+      "state": "sitting",
+      "translation": [
+        -2.05,
+        0.1836,
+        1.6
+      ],
+      "rotation": [
+        0.0,
+        0.22495105,
+        0.0,
+        0.97437006
+      ],
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    {
+      "id": "witch-hut",
+      "translation": [
+        -0.15,
+        0.24,
+        -1.75
+      ]
+    },
+    {
+      "id": "witch-chimney-smoke",
+      "translation": [
+        -2.9143,
+        6.4205,
+        -2.3386
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "id": "witch-workbench",
+      "translation": [
+        3.27,
+        0.422,
+        -2.79
+      ]
+    },
+    {
+      "id": "witch-alembic",
+      "translation": [
+        2.8,
+        1.244,
+        -2.85
+      ]
+    },
+    {
+      "id": "witch-potions",
+      "state": "bench",
+      "translation": [
+        3.46,
+        1.244,
+        -2.92
+      ],
+      "rotation": [
+        0.0,
+        0.06975647,
+        0.0,
+        0.99756405
+      ]
+    },
+    {
+      "id": "witch-spellbook",
+      "state": "open",
+      "translation": [
+        3.82,
+        1.244,
+        -2.69
+      ],
+      "rotation": [
+        0.0,
+        -0.12186934,
+        0.0,
+        0.99254615
+      ]
+    },
+    {
+      "id": "witch-mortar",
+      "translation": [
+        3.4,
+        1.244,
+        -2.62
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ]
+    },
+    {
+      "id": "witch-candles",
+      "translation": [
+        3.99,
+        1.244,
+        -2.99
+      ],
+      "rotation": [
+        0.0,
+        0.25881905,
+        0.0,
+        0.96592583
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "witch-spellbook",
+      "state": "closed",
+      "translation": [
+        2.85,
+        0.645,
+        -2.77
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ]
+    },
+    {
+      "id": "witch-spellbook",
+      "state": "closed",
+      "translation": [
+        2.87,
+        0.744,
+        -2.79
+      ],
+      "rotation": [
+        0.0,
+        0.05233596,
+        0.0,
+        0.99862953
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "id": "witch-crystal-ball",
+      "translation": [
+        3.61,
+        0.645,
+        -2.75
+      ]
+    },
+    {
+      "id": "witch-potions",
+      "state": "shelf",
+      "translation": [
+        3.4,
+        1.625,
+        -3.22
+      ]
+    },
+    {
+      "id": "witch-potions",
+      "state": "shelf",
+      "translation": [
+        3.37,
+        1.985,
+        -3.23
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lb-saddle-seat",
+      "translation": [
+        3.47,
+        0.422,
+        -1.85
+      ],
+      "rotation": [
+        0.0,
+        0.21643961,
+        0.0,
+        0.97629601
+      ]
+    },
+    {
+      "id": "witch-black-cat",
+      "state": "asleep",
+      "translation": [
+        3.97,
+        0.422,
+        -0.97
+      ],
+      "rotation": [
+        0.0,
+        -0.30901699,
+        0.0,
+        0.95105652
+      ]
+    },
+    {
+      "id": "wk-wooden-pail",
+      "translation": [
+        2.51,
+        0.422,
+        -0.65
+      ],
+      "rotation": [
+        0.0,
+        0.34202014,
+        0.0,
+        0.93969262
+      ]
+    },
+    {
+      "id": "witch-hollow-tree",
+      "state": "violet",
+      "translation": [
+        -5.5,
+        -0.0603,
+        -1.2
+      ],
+      "rotation": [
+        0.0,
+        0.34202014,
+        0.0,
+        0.93969262
+      ]
+    },
+    {
+      "id": "witch-gloam-tree",
+      "state": "moss",
+      "translation": [
+        -4.3,
+        0.3993,
+        -6.1
+      ],
+      "rotation": [
+        0.0,
+        0.34202014,
+        0.0,
+        0.93969262
+      ],
+      "scale": [
+        1.24,
+        1.24,
+        1.24
+      ]
+    },
+    {
+      "id": "witch-gloam-tree",
+      "state": "violet",
+      "translation": [
+        0.2,
+        0.4325,
+        -7.3
+      ],
+      "rotation": [
+        0.0,
+        0.96592583,
+        -0.0,
+        -0.25881905
+      ],
+      "scale": [
+        1.3,
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "id": "witch-gloam-tree",
+      "state": "moss",
+      "translation": [
+        7.0,
+        0.4788,
+        -3.6
+      ],
+      "rotation": [
+        0.0,
+        0.5,
+        -0.0,
+        -0.8660254
+      ]
+    },
+    {
+      "id": "lb-blue-spruce",
+      "translation": [
+        3.8,
+        0.4677,
+        -6.6
+      ],
+      "rotation": [
+        0.0,
+        0.25881905,
+        0.0,
+        0.96592583
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "id": "lb-blue-spruce",
+      "translation": [
+        7.4,
+        0.2441,
+        -0.7
+      ],
+      "rotation": [
+        0.0,
+        0.98480775,
+        -0.0,
+        -0.17364818
+      ],
+      "scale": [
+        0.56,
+        0.56,
+        0.56
+      ]
+    },
+    {
+      "id": "witch-crooked-tree",
+      "state": "mossy",
+      "translation": [
+        -7.0,
+        -0.0292,
+        3.3
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "id": "witch-lantern",
+      "translation": [
+        -5.965,
+        3.2779,
+        3.1344
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "witch-bats",
+      "translation": [
+        5.9,
+        7.9,
+        -5.2
+      ],
+      "rotation": [
+        0.0,
+        -0.05233596,
+        0.0,
+        0.99862953
+      ]
+    }
+  ],
+  "defaultState": "hat-hut",
+  "states": [
+    {
+      "id": "hat-hut",
+      "name": "Hat hut",
+      "description": "Smoke curls from the hat hut while the cauldron froths, the broom sweeps and the cat keeps watch by the step. Orbit from any side. The backdrop opens towards the camera.",
+      "preview": {
+        "position": [
+          7.4,
+          7.0,
+          25.0
+        ],
+        "target": [
+          0.6,
+          3.3,
+          -0.6
+        ],
+        "fov": 28
+      }
+    },
+    {
+      "id": "hedge-cottage",
+      "name": "Hedge cottage",
+      "description": "The same garden around a quiet slate-roofed cottage.",
+      "preview": {
+        "position": [
+          7.4,
+          7.0,
+          25.0
+        ],
+        "target": [
+          0.6,
+          3.3,
+          -0.6
+        ],
+        "fov": 28
+      },
+      "parts": [
+        {
+          "id": "witch-clearing"
+        },
+        {
+          "id": "witch-night"
+        },
+        {
+          "id": "witch-cauldron",
+          "state": "bubbling",
+          "translation": [
+            4.0,
+            -0.0297,
+            3.0
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ],
+          "scale": [
+            1.08,
+            1.08,
+            1.08
+          ]
+        },
+        {
+          "id": "witch-broom",
+          "state": "sweeping",
+          "translation": [
+            1.85,
+            0.0882,
+            2.2
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "witch-toadstools",
+          "state": "violet",
+          "translation": [
+            6.65,
+            -0.0018,
+            2.3
+          ],
+          "rotation": [
+            0.0,
+            0.93969262,
+            -0.0,
+            -0.34202014
+          ],
+          "scale": [
+            1.5,
+            1.5,
+            1.5
+          ]
+        },
+        {
+          "id": "witch-runestone",
+          "state": "moon",
+          "translation": [
+            -5.35,
+            0.0551,
+            1.72
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ],
+          "scale": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "id": "witch-toadstools",
+          "state": "violet",
+          "translation": [
+            -3.0,
+            0.0493,
+            1.95
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ],
+          "scale": [
+            1.45,
+            1.45,
+            1.45
+          ]
+        },
+        {
+          "id": "lb-sword-fern",
+          "translation": [
+            -7.1,
+            -0.0087,
+            5.15
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "witch-wisps",
+          "translation": [
+            -4.5,
+            -0.02,
+            3.5
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "witch-gate",
+          "translation": [
+            1.38,
+            -0.0322,
+            7.1
+          ],
+          "rotation": [
+            0.0,
+            -0.0348995,
+            0.0,
+            0.99939083
+          ]
+        },
+        {
+          "id": "witch-fence",
+          "state": "whole",
+          "translation": [
+            -0.62,
+            -0.0419,
+            7.28
+          ],
+          "rotation": [
+            0.0,
+            0.05233596,
+            0.0,
+            0.99862953
+          ]
+        },
+        {
+          "id": "witch-fence",
+          "state": "gappy",
+          "translation": [
+            3.32,
+            -0.0669,
+            6.74
+          ],
+          "rotation": [
+            0.0,
+            -0.1391731,
+            0.0,
+            0.99026807
+          ]
+        },
+        {
+          "id": "witch-brambles",
+          "translation": [
+            -1.95,
+            0.0405,
+            7.1
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ]
+        },
+        {
+          "id": "witch-pumpkin-lantern",
+          "state": "lit",
+          "translation": [
+            0.55,
+            0.2248,
+            1.4
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "id": "witch-black-cat",
+          "state": "sitting",
+          "translation": [
+            -2.05,
+            0.1836,
+            1.6
+          ],
+          "rotation": [
+            0.0,
+            0.22495105,
+            0.0,
+            0.97437006
+          ],
+          "scale": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "id": "witch-hedge-cottage",
+          "translation": [
+            -0.15,
+            0.24,
+            -1.75
+          ]
+        },
+        {
+          "id": "witch-chimney-smoke",
+          "translation": [
+            -2.8956,
+            6.7262,
+            -2.2908
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "id": "witch-workbench",
+          "translation": [
+            3.27,
+            0.422,
+            -2.79
+          ]
+        },
+        {
+          "id": "witch-alembic",
+          "translation": [
+            2.8,
+            1.244,
+            -2.85
+          ]
+        },
+        {
+          "id": "witch-potions",
+          "state": "bench",
+          "translation": [
+            3.46,
+            1.244,
+            -2.92
+          ],
+          "rotation": [
+            0.0,
+            0.06975647,
+            0.0,
+            0.99756405
+          ]
+        },
+        {
+          "id": "witch-spellbook",
+          "state": "open",
+          "translation": [
+            3.82,
+            1.244,
+            -2.69
+          ],
+          "rotation": [
+            0.0,
+            -0.12186934,
+            0.0,
+            0.99254615
+          ]
+        },
+        {
+          "id": "witch-mortar",
+          "translation": [
+            3.4,
+            1.244,
+            -2.62
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "witch-candles",
+          "translation": [
+            3.99,
+            1.244,
+            -2.99
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.72,
+            0.72,
+            0.72
+          ]
+        },
+        {
+          "id": "witch-spellbook",
+          "state": "closed",
+          "translation": [
+            2.85,
+            0.645,
+            -2.77
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "witch-spellbook",
+          "state": "closed",
+          "translation": [
+            2.87,
+            0.744,
+            -2.79
+          ],
+          "rotation": [
+            0.0,
+            0.05233596,
+            0.0,
+            0.99862953
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "witch-crystal-ball",
+          "translation": [
+            3.61,
+            0.645,
+            -2.75
+          ]
+        },
+        {
+          "id": "witch-potions",
+          "state": "shelf",
+          "translation": [
+            3.4,
+            1.625,
+            -3.22
+          ]
+        },
+        {
+          "id": "witch-potions",
+          "state": "shelf",
+          "translation": [
+            3.37,
+            1.985,
+            -3.23
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-saddle-seat",
+          "translation": [
+            3.47,
+            0.422,
+            -1.85
+          ],
+          "rotation": [
+            0.0,
+            0.21643961,
+            0.0,
+            0.97629601
+          ]
+        },
+        {
+          "id": "witch-black-cat",
+          "state": "asleep",
+          "translation": [
+            3.97,
+            0.422,
+            -0.97
+          ],
+          "rotation": [
+            0.0,
+            -0.30901699,
+            0.0,
+            0.95105652
+          ]
+        },
+        {
+          "id": "wk-wooden-pail",
+          "translation": [
+            2.51,
+            0.422,
+            -0.65
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ]
+        },
+        {
+          "id": "witch-hollow-tree",
+          "state": "violet",
+          "translation": [
+            -5.5,
+            -0.0603,
+            -1.2
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ]
+        },
+        {
+          "id": "witch-gloam-tree",
+          "state": "moss",
+          "translation": [
+            -4.3,
+            0.3993,
+            -6.1
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ],
+          "scale": [
+            1.24,
+            1.24,
+            1.24
+          ]
+        },
+        {
+          "id": "witch-gloam-tree",
+          "state": "violet",
+          "translation": [
+            0.2,
+            0.4325,
+            -7.3
+          ],
+          "rotation": [
+            0.0,
+            0.96592583,
+            -0.0,
+            -0.25881905
+          ],
+          "scale": [
+            1.3,
+            1.3,
+            1.3
+          ]
+        },
+        {
+          "id": "witch-gloam-tree",
+          "state": "moss",
+          "translation": [
+            7.0,
+            0.4788,
+            -3.6
+          ],
+          "rotation": [
+            0.0,
+            0.5,
+            -0.0,
+            -0.8660254
+          ]
+        },
+        {
+          "id": "lb-blue-spruce",
+          "translation": [
+            3.8,
+            0.4677,
+            -6.6
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "id": "lb-blue-spruce",
+          "translation": [
+            7.4,
+            0.2441,
+            -0.7
+          ],
+          "rotation": [
+            0.0,
+            0.98480775,
+            -0.0,
+            -0.17364818
+          ],
+          "scale": [
+            0.56,
+            0.56,
+            0.56
+          ]
+        },
+        {
+          "id": "witch-crooked-tree",
+          "state": "mossy",
+          "translation": [
+            -7.0,
+            -0.0292,
+            3.3
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ]
+        },
+        {
+          "id": "witch-lantern",
+          "translation": [
+            -5.965,
+            3.2779,
+            3.1344
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ]
+        },
+        {
+          "id": "witch-bats",
+          "translation": [
+            5.9,
+            7.9,
+            -5.2
+          ],
+          "rotation": [
+            0.0,
+            -0.05233596,
+            0.0,
+            0.99862953
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stilt-cabin",
+      "name": "Stilt cabin",
+      "description": "A cabin on stilts, with the workbench set up in the dry space below.",
+      "preview": {
+        "position": [
+          7.4,
+          7.0,
+          25.0
+        ],
+        "target": [
+          0.6,
+          3.3,
+          -0.6
+        ],
+        "fov": 28
+      },
+      "parts": [
+        {
+          "id": "witch-clearing"
+        },
+        {
+          "id": "witch-night"
+        },
+        {
+          "id": "witch-cauldron",
+          "state": "bubbling",
+          "translation": [
+            4.0,
+            -0.0297,
+            3.0
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ],
+          "scale": [
+            1.08,
+            1.08,
+            1.08
+          ]
+        },
+        {
+          "id": "witch-broom",
+          "state": "sweeping",
+          "translation": [
+            1.85,
+            0.0882,
+            2.2
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "witch-toadstools",
+          "state": "violet",
+          "translation": [
+            6.65,
+            -0.0018,
+            2.3
+          ],
+          "rotation": [
+            0.0,
+            0.93969262,
+            -0.0,
+            -0.34202014
+          ],
+          "scale": [
+            1.5,
+            1.5,
+            1.5
+          ]
+        },
+        {
+          "id": "witch-runestone",
+          "state": "moon",
+          "translation": [
+            -5.35,
+            0.0551,
+            1.72
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ],
+          "scale": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "id": "witch-toadstools",
+          "state": "violet",
+          "translation": [
+            -3.0,
+            0.0493,
+            1.95
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ],
+          "scale": [
+            1.45,
+            1.45,
+            1.45
+          ]
+        },
+        {
+          "id": "lb-sword-fern",
+          "translation": [
+            -7.1,
+            -0.0087,
+            5.15
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "witch-wisps",
+          "translation": [
+            -4.5,
+            -0.02,
+            3.5
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "witch-gate",
+          "translation": [
+            1.38,
+            -0.0322,
+            7.1
+          ],
+          "rotation": [
+            0.0,
+            -0.0348995,
+            0.0,
+            0.99939083
+          ]
+        },
+        {
+          "id": "witch-fence",
+          "state": "whole",
+          "translation": [
+            -0.62,
+            -0.0419,
+            7.28
+          ],
+          "rotation": [
+            0.0,
+            0.05233596,
+            0.0,
+            0.99862953
+          ]
+        },
+        {
+          "id": "witch-fence",
+          "state": "gappy",
+          "translation": [
+            3.32,
+            -0.0669,
+            6.74
+          ],
+          "rotation": [
+            0.0,
+            -0.1391731,
+            0.0,
+            0.99026807
+          ]
+        },
+        {
+          "id": "witch-brambles",
+          "translation": [
+            -1.95,
+            0.0405,
+            7.1
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ]
+        },
+        {
+          "id": "witch-pumpkin-lantern",
+          "state": "lit",
+          "translation": [
+            0.55,
+            0.2248,
+            1.4
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "id": "witch-black-cat",
+          "state": "sitting",
+          "translation": [
+            -2.05,
+            0.1836,
+            1.6
+          ],
+          "rotation": [
+            0.0,
+            0.22495105,
+            0.0,
+            0.97437006
+          ],
+          "scale": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "id": "witch-stilt-cabin",
+          "translation": [
+            0.15,
+            0.19,
+            -1.65
+          ]
+        },
+        {
+          "id": "witch-chimney-smoke",
+          "translation": [
+            1.15,
+            7.17,
+            -2.67
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "witch-workbench",
+          "translation": [
+            0.05,
+            0.26,
+            -2.85
+          ]
+        },
+        {
+          "id": "witch-alembic",
+          "translation": [
+            -0.42,
+            1.082,
+            -2.91
+          ]
+        },
+        {
+          "id": "witch-potions",
+          "state": "bench",
+          "translation": [
+            0.24,
+            1.082,
+            -2.98
+          ],
+          "rotation": [
+            0.0,
+            0.06975647,
+            0.0,
+            0.99756405
+          ]
+        },
+        {
+          "id": "witch-spellbook",
+          "state": "open",
+          "translation": [
+            0.6,
+            1.082,
+            -2.75
+          ],
+          "rotation": [
+            0.0,
+            -0.12186934,
+            0.0,
+            0.99254615
+          ]
+        },
+        {
+          "id": "witch-mortar",
+          "translation": [
+            0.18,
+            1.082,
+            -2.68
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "witch-candles",
+          "translation": [
+            0.77,
+            1.082,
+            -3.05
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.72,
+            0.72,
+            0.72
+          ]
+        },
+        {
+          "id": "witch-spellbook",
+          "state": "closed",
+          "translation": [
+            -0.37,
+            0.483,
+            -2.83
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "witch-spellbook",
+          "state": "closed",
+          "translation": [
+            -0.35,
+            0.582,
+            -2.85
+          ],
+          "rotation": [
+            0.0,
+            0.05233596,
+            0.0,
+            0.99862953
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "witch-crystal-ball",
+          "translation": [
+            0.39,
+            0.483,
+            -2.81
+          ]
+        },
+        {
+          "id": "lb-saddle-seat",
+          "translation": [
+            0.35,
+            0.26,
+            -1.95
+          ],
+          "rotation": [
+            0.0,
+            0.21643961,
+            0.0,
+            0.97629601
+          ]
+        },
+        {
+          "id": "witch-black-cat",
+          "state": "asleep",
+          "translation": [
+            -1.15,
+            0.26,
+            -1.15
+          ],
+          "rotation": [
+            0.0,
+            0.30901699,
+            0.0,
+            0.95105652
+          ]
+        },
+        {
+          "id": "wk-wooden-pail",
+          "translation": [
+            1.2,
+            0.26,
+            -1.05
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ]
+        },
+        {
+          "id": "witch-hollow-tree",
+          "state": "violet",
+          "translation": [
+            -5.5,
+            -0.0603,
+            -1.2
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ]
+        },
+        {
+          "id": "witch-gloam-tree",
+          "state": "moss",
+          "translation": [
+            -4.3,
+            0.3993,
+            -6.1
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ],
+          "scale": [
+            1.24,
+            1.24,
+            1.24
+          ]
+        },
+        {
+          "id": "witch-gloam-tree",
+          "state": "violet",
+          "translation": [
+            0.2,
+            0.4325,
+            -7.3
+          ],
+          "rotation": [
+            0.0,
+            0.96592583,
+            -0.0,
+            -0.25881905
+          ],
+          "scale": [
+            1.3,
+            1.3,
+            1.3
+          ]
+        },
+        {
+          "id": "witch-gloam-tree",
+          "state": "moss",
+          "translation": [
+            7.0,
+            0.4788,
+            -3.6
+          ],
+          "rotation": [
+            0.0,
+            0.5,
+            -0.0,
+            -0.8660254
+          ]
+        },
+        {
+          "id": "lb-blue-spruce",
+          "translation": [
+            3.8,
+            0.4677,
+            -6.6
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "id": "lb-blue-spruce",
+          "translation": [
+            7.4,
+            0.2441,
+            -0.7
+          ],
+          "rotation": [
+            0.0,
+            0.98480775,
+            -0.0,
+            -0.17364818
+          ],
+          "scale": [
+            0.56,
+            0.56,
+            0.56
+          ]
+        },
+        {
+          "id": "witch-crooked-tree",
+          "state": "mossy",
+          "translation": [
+            -7.0,
+            -0.0292,
+            3.3
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ]
+        },
+        {
+          "id": "witch-lantern",
+          "translation": [
+            -5.965,
+            3.2779,
+            3.1344
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ]
+        },
+        {
+          "id": "witch-bats",
+          "translation": [
+            5.9,
+            7.9,
+            -5.2
+          ],
+          "rotation": [
+            0.0,
+            -0.05233596,
+            0.0,
+            0.99862953
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "name": "Without backdrop",
+      "description": "The hat hut and its garden without the painted night, ready for another sky.",
+      "preview": {
+        "azimuth": 17,
+        "elevation": 20
+      },
+      "parts": [
+        {
+          "id": "witch-clearing"
+        },
+        {
+          "id": "witch-cauldron",
+          "state": "bubbling",
+          "translation": [
+            4.0,
+            -0.0297,
+            3.0
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ],
+          "scale": [
+            1.08,
+            1.08,
+            1.08
+          ]
+        },
+        {
+          "id": "witch-broom",
+          "state": "sweeping",
+          "translation": [
+            1.85,
+            0.0882,
+            2.2
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "witch-toadstools",
+          "state": "violet",
+          "translation": [
+            6.65,
+            -0.0018,
+            2.3
+          ],
+          "rotation": [
+            0.0,
+            0.93969262,
+            -0.0,
+            -0.34202014
+          ],
+          "scale": [
+            1.5,
+            1.5,
+            1.5
+          ]
+        },
+        {
+          "id": "witch-runestone",
+          "state": "moon",
+          "translation": [
+            -5.35,
+            0.0551,
+            1.72
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ],
+          "scale": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "id": "witch-toadstools",
+          "state": "violet",
+          "translation": [
+            -3.0,
+            0.0493,
+            1.95
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ],
+          "scale": [
+            1.45,
+            1.45,
+            1.45
+          ]
+        },
+        {
+          "id": "lb-sword-fern",
+          "translation": [
+            -7.1,
+            -0.0087,
+            5.15
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "witch-wisps",
+          "translation": [
+            -4.5,
+            -0.02,
+            3.5
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "witch-gate",
+          "translation": [
+            1.38,
+            -0.0322,
+            7.1
+          ],
+          "rotation": [
+            0.0,
+            -0.0348995,
+            0.0,
+            0.99939083
+          ]
+        },
+        {
+          "id": "witch-fence",
+          "state": "whole",
+          "translation": [
+            -0.62,
+            -0.0419,
+            7.28
+          ],
+          "rotation": [
+            0.0,
+            0.05233596,
+            0.0,
+            0.99862953
+          ]
+        },
+        {
+          "id": "witch-fence",
+          "state": "gappy",
+          "translation": [
+            3.32,
+            -0.0669,
+            6.74
+          ],
+          "rotation": [
+            0.0,
+            -0.1391731,
+            0.0,
+            0.99026807
+          ]
+        },
+        {
+          "id": "witch-brambles",
+          "translation": [
+            -1.95,
+            0.0405,
+            7.1
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ]
+        },
+        {
+          "id": "witch-pumpkin-lantern",
+          "state": "lit",
+          "translation": [
+            0.55,
+            0.2248,
+            1.4
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "id": "witch-black-cat",
+          "state": "sitting",
+          "translation": [
+            -2.05,
+            0.1836,
+            1.6
+          ],
+          "rotation": [
+            0.0,
+            0.22495105,
+            0.0,
+            0.97437006
+          ],
+          "scale": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        },
+        {
+          "id": "witch-hut",
+          "translation": [
+            -0.15,
+            0.24,
+            -1.75
+          ]
+        },
+        {
+          "id": "witch-chimney-smoke",
+          "translation": [
+            -2.9143,
+            6.4205,
+            -2.3386
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "id": "witch-workbench",
+          "translation": [
+            3.27,
+            0.422,
+            -2.79
+          ]
+        },
+        {
+          "id": "witch-alembic",
+          "translation": [
+            2.8,
+            1.244,
+            -2.85
+          ]
+        },
+        {
+          "id": "witch-potions",
+          "state": "bench",
+          "translation": [
+            3.46,
+            1.244,
+            -2.92
+          ],
+          "rotation": [
+            0.0,
+            0.06975647,
+            0.0,
+            0.99756405
+          ]
+        },
+        {
+          "id": "witch-spellbook",
+          "state": "open",
+          "translation": [
+            3.82,
+            1.244,
+            -2.69
+          ],
+          "rotation": [
+            0.0,
+            -0.12186934,
+            0.0,
+            0.99254615
+          ]
+        },
+        {
+          "id": "witch-mortar",
+          "translation": [
+            3.4,
+            1.244,
+            -2.62
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "witch-candles",
+          "translation": [
+            3.99,
+            1.244,
+            -2.99
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.72,
+            0.72,
+            0.72
+          ]
+        },
+        {
+          "id": "witch-spellbook",
+          "state": "closed",
+          "translation": [
+            2.85,
+            0.645,
+            -2.77
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "witch-spellbook",
+          "state": "closed",
+          "translation": [
+            2.87,
+            0.744,
+            -2.79
+          ],
+          "rotation": [
+            0.0,
+            0.05233596,
+            0.0,
+            0.99862953
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "witch-crystal-ball",
+          "translation": [
+            3.61,
+            0.645,
+            -2.75
+          ]
+        },
+        {
+          "id": "witch-potions",
+          "state": "shelf",
+          "translation": [
+            3.4,
+            1.625,
+            -3.22
+          ]
+        },
+        {
+          "id": "witch-potions",
+          "state": "shelf",
+          "translation": [
+            3.37,
+            1.985,
+            -3.23
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "lb-saddle-seat",
+          "translation": [
+            3.47,
+            0.422,
+            -1.85
+          ],
+          "rotation": [
+            0.0,
+            0.21643961,
+            0.0,
+            0.97629601
+          ]
+        },
+        {
+          "id": "witch-black-cat",
+          "state": "asleep",
+          "translation": [
+            3.97,
+            0.422,
+            -0.97
+          ],
+          "rotation": [
+            0.0,
+            -0.30901699,
+            0.0,
+            0.95105652
+          ]
+        },
+        {
+          "id": "wk-wooden-pail",
+          "translation": [
+            2.51,
+            0.422,
+            -0.65
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ]
+        },
+        {
+          "id": "witch-hollow-tree",
+          "state": "violet",
+          "translation": [
+            -5.5,
+            -0.0603,
+            -1.2
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ]
+        },
+        {
+          "id": "witch-gloam-tree",
+          "state": "moss",
+          "translation": [
+            -4.3,
+            0.3993,
+            -6.1
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ],
+          "scale": [
+            1.24,
+            1.24,
+            1.24
+          ]
+        },
+        {
+          "id": "witch-gloam-tree",
+          "state": "violet",
+          "translation": [
+            0.2,
+            0.4325,
+            -7.3
+          ],
+          "rotation": [
+            0.0,
+            0.96592583,
+            -0.0,
+            -0.25881905
+          ],
+          "scale": [
+            1.3,
+            1.3,
+            1.3
+          ]
+        },
+        {
+          "id": "witch-gloam-tree",
+          "state": "moss",
+          "translation": [
+            7.0,
+            0.4788,
+            -3.6
+          ],
+          "rotation": [
+            0.0,
+            0.5,
+            -0.0,
+            -0.8660254
+          ]
+        },
+        {
+          "id": "lb-blue-spruce",
+          "translation": [
+            3.8,
+            0.4677,
+            -6.6
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "id": "lb-blue-spruce",
+          "translation": [
+            7.4,
+            0.2441,
+            -0.7
+          ],
+          "rotation": [
+            0.0,
+            0.98480775,
+            -0.0,
+            -0.17364818
+          ],
+          "scale": [
+            0.56,
+            0.56,
+            0.56
+          ]
+        },
+        {
+          "id": "witch-crooked-tree",
+          "state": "mossy",
+          "translation": [
+            -7.0,
+            -0.0292,
+            3.3
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ]
+        },
+        {
+          "id": "witch-lantern",
+          "translation": [
+            -5.965,
+            3.2779,
+            3.1344
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ]
+        }
+      ]
+    }
+  ]
+}

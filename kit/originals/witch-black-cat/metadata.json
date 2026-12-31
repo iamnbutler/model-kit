@@ -1,0 +1,50 @@
+{
+  "kind": "model",
+  "id": "witch-black-cat",
+  "name": "Black cat",
+  "category": "Nature",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_familiars.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Upright with a moon on the collar. Looks about and flicks the tail in an eight second loop. Faces +Z.",
+  "tags": [
+    "witch",
+    "cat",
+    "kitten",
+    "familiar",
+    "pet",
+    "animal",
+    "animated",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "section": "Wildlife",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 12
+  },
+  "defaultState": "sitting",
+  "states": [
+    {
+      "id": "sitting",
+      "name": "Sitting",
+      "description": "Upright with a moon on the collar. Looks about and flicks the tail in an eight second loop. Faces +Z."
+    },
+    {
+      "id": "asleep",
+      "name": "Asleep",
+      "description": "Curled up with the tail over one paw. The back rises and falls."
+    },
+    {
+      "id": "arched",
+      "name": "Arched",
+      "description": "Back up and tail bristling. Blinks twice a loop."
+    }
+  ]
+}

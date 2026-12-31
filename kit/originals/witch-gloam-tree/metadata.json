@@ -1,0 +1,61 @@
+{
+  "kind": "model",
+  "id": "witch-gloam-tree",
+  "name": "Gloaming tree",
+  "category": "Nature",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witchwood.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "A bowed forest tree with uneven violet crowns and two curled lower limbs.",
+  "tags": [
+    "witch",
+    "tree",
+    "forest",
+    "purple",
+    "violet",
+    "broadleaf",
+    "twilight",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "section": "Trees",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 12
+  },
+  "defaultState": "violet",
+  "states": [
+    {
+      "id": "violet",
+      "name": "Violet",
+      "description": "A bowed forest tree with uneven violet crowns and two curled lower limbs.",
+      "lods": [
+        "distant-violet"
+      ]
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "description": "Deep green crowns on the same branches.",
+      "lods": [
+        "distant-moss"
+      ]
+    },
+    {
+      "id": "distant-violet",
+      "name": "Distant violet",
+      "description": "The violet tree with simpler limbs for the back of a wood."
+    },
+    {
+      "id": "distant-moss",
+      "name": "Distant moss",
+      "description": "The green tree with simpler limbs for the back of a wood."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "model",
+  "id": "witch-clearing",
+  "name": "Witch’s clearing",
+  "category": "Terrain",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_ground.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "A round clearing 17 m across, with a flagstone path, a glowing bog pool and a level plot for a house. The path enters on +Z. Place props with height(x, z) in builders/models/witch_ground.py.",
+  "tags": [
+    "witch",
+    "ground",
+    "clearing",
+    "forest",
+    "path",
+    "bog",
+    "pond",
+    "island",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "section": "Ground surfaces",
+  "preview": {
+    "azimuth": 15,
+    "elevation": 34
+  }
+}

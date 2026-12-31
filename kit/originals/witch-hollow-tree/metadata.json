@@ -1,0 +1,50 @@
+{
+  "kind": "model",
+  "id": "witch-hollow-tree",
+  "name": "Old hollow tree",
+  "category": "Nature",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witchwood.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "A stout old trunk that has opened in one tall hollow, under a violet crown. The hollow faces +Z.",
+  "tags": [
+    "witch",
+    "tree",
+    "hollow",
+    "gnarled",
+    "ancient",
+    "roots",
+    "curled",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "section": "Trees",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 12
+  },
+  "defaultState": "violet",
+  "states": [
+    {
+      "id": "violet",
+      "name": "Violet",
+      "description": "A stout old trunk that has opened in one tall hollow, under a violet crown. The hollow faces +Z."
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "description": "The same trunk under a deep green crown."
+    },
+    {
+      "id": "bare",
+      "name": "Bare",
+      "description": "Leafless, with every limb wound into a curl."
+    }
+  ]
+}

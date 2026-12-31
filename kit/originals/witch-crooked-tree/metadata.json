@@ -1,0 +1,45 @@
+{
+  "kind": "model",
+  "id": "witch-crooked-tree",
+  "name": "Crooked curl tree",
+  "category": "Nature",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witchwood.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "A thin trunk that bows over and winds up at the top, hung with moss. The big curl takes a lantern at (1.10, 3.48, 0.06) m.",
+  "tags": [
+    "witch",
+    "tree",
+    "spooky",
+    "bare",
+    "curl",
+    "spiral",
+    "gnarled",
+    "hook",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "section": "Trees",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 10
+  },
+  "defaultState": "mossy",
+  "states": [
+    {
+      "id": "mossy",
+      "name": "Mossy",
+      "description": "A thin trunk that bows over and winds up at the top, hung with moss. The big curl takes a lantern at (1.10, 3.48, 0.06) m."
+    },
+    {
+      "id": "bare",
+      "name": "Bare",
+      "description": "The same trunk without moss or brackets."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "model",
+  "id": "witch-crow",
+  "name": "Watchful crow",
+  "category": "Nature",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_familiars.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "A glossy violet-black crow that turns, tilts and bobs its head. The feet meet at the origin, ready for a post or branch.",
+  "tags": [
+    "witch",
+    "crow",
+    "raven",
+    "bird",
+    "familiar",
+    "perched",
+    "animated",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "section": "Wildlife",
+  "preview": {
+    "azimuth": -50,
+    "elevation": 12
+  }
+}

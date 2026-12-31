@@ -1,0 +1,31 @@
+{
+  "kind": "model",
+  "id": "witch-mortar",
+  "name": "Mortar and pestle",
+  "category": "Kitchen",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_workshop.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Violet stone with crushed leaves in the bowl and a few still to go.",
+  "tags": [
+    "witch",
+    "mortar",
+    "pestle",
+    "alchemy",
+    "herbs",
+    "stone",
+    "grinding",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 20
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "model",
+  "id": "witch-signpost",
+  "name": "Crooked signpost",
+  "category": "Signs & decor",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_workshop.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Three painted boards for the moon, the toadstools and the cat. Something small can perch at (0.03, 1.82, 0) m.",
+  "tags": [
+    "witch",
+    "sign",
+    "signpost",
+    "direction",
+    "arrow",
+    "moon",
+    "cat",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 14,
+    "elevation": 10
+  }
+}

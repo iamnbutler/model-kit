@@ -336,7 +336,8 @@ class Mesh:
             doc['meshes'].clear()
             doc['nodes']=[dict(name=name,children=[])]
             clip=dict(name=clip_name,samplers=[],channels=[])
-            blocks=[(0,'Fixed',O,[]),*self.joints]
+            # A flock or a plume of smoke may have no still part.
+            blocks=[*self.joints] if self.joints[0][0]==0 else [(0,'Fixed',O,[]),*self.joints]
             for i,(first,label,pivot,keys) in enumerate(blocks):
                 last=len(self.faces) if i+1==len(blocks) else blocks[i+1][0]
                 start=sum(len(rec[0])-2 for rec in self.faces[:first])

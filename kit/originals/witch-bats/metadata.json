@@ -1,0 +1,31 @@
+{
+  "kind": "model",
+  "id": "witch-bats",
+  "name": "Three small bats",
+  "category": "Nature",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_familiars.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Three round bats flap along separate looping paths. Set the pivot about 7 m up and keep 1.5 m clear on every side.",
+  "tags": [
+    "witch",
+    "bat",
+    "flying",
+    "night",
+    "wings",
+    "animated",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "section": "Wildlife",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 8
+  }
+}

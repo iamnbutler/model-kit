@@ -87,6 +87,15 @@ Turn `lb-shore-cove` with its wet corner (+X, +Z) towards the lake. Turn `lb-sho
 
 The two caves, painted butte, wind-carved shelter and snowbank have ground pivots and free outlines. Overlap their feet with the terrain. [Under the mountain](recipes/lb-crag-road/recipe.json) sinks the arch floor 55 mm below bank level so the trail continues through a clear 2 m wide, 2.3 m high lane.
 
+## Witch’s hollow
+
+[Witch’s hollow](recipes/witch-hollow/recipe.json) sets a house in a [round clearing](originals/witch-clearing/metadata.json) inside a [painted night](originals/witch-night/metadata.json). Choose the hat hut, hedge cottage or stilt cabin, or take the `open` state to use your own sky.
+
+- Centre the clearing and backdrop on the same origin. The backdrop faces inwards, so its near side disappears from outside. Leave it unlit and turn off its shadows.
+- Put `witch-hut` or `witch-hedge-cottage` at `[-0.15, 0.24, -1.75]`. Both doors meet the path and both workshop floors are 0.18 m above the pivot. `witch-stilt-cabin` goes at `[0.15, 0.19, -1.65]`, with the bench on the turf below.
+- Pieces for the [alchemist’s bench](recipes/witch-stillroom/recipe.json) sit at Y = 0.822 m on the bench, or 0.223 m on its low shelf.
+- Hang `witch-lantern` from the big curl of `witch-crooked-tree` at `[1.10, 3.48, 0.06]`. `witch-hat` fits over a fence post at Y = 1.03 m.
+
 ## Beckford
 
 In [Beckford old town](recipes/beck-old-town/recipe.json), +X runs uphill across the bridge. Y = 0 is the waterline. A building sits on the centre of its plot with the front facing +Z. To turn a house towards +X, use the quaternion `[0, 0.70710678, 0, 0.70710678]`.

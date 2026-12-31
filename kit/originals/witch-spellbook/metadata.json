@@ -1,0 +1,43 @@
+{
+  "kind": "model",
+  "id": "witch-spellbook",
+  "name": "Book of spells",
+  "category": "Stationery",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "source": "builders/models/witch_workshop.py",
+  "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
+  "description": "Open at a glowing star circle, with the method written opposite.",
+  "tags": [
+    "witch",
+    "book",
+    "grimoire",
+    "magic",
+    "spell",
+    "moon",
+    "spooky",
+    "fantasy",
+    "low-poly",
+    "stylized"
+  ],
+  "preview": {
+    "azimuth": 24,
+    "elevation": 34
+  },
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Open at a glowing star circle, with the method written opposite."
+    },
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "Shut with two straps. A brass moon marks the cover."
+    }
+  ]
+}
