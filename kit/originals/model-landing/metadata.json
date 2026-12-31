@@ -5,13 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Landing stage",
   "category": "Games",
+  "section": "Miniatures",
   "description": "A painted miniature for a harbour diorama.",
   "tags": [
-    "landing",
-    "stage",
-    "toy",
-    "shoreline",
-    "detailed"
+    "miniature",
+    "landing"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

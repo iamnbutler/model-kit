@@ -5,18 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Lime-washed balustrade",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "description": "Lime-washed rail and detachable piers. Repeat at 1.4 m intervals on X, omitting one pier at each joint.",
   "tags": [
-    "lime",
-    "washed",
-    "balustrade",
-    "garden",
-    "architecture",
-    "balcony",
-    "railing",
-    "pier",
-    "stone",
-    "detailed"
+    "balustrade"
+  ],
+  "materials": [
+    "stone"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Castle stable",
   "category": "Buildings",
+  "section": "Fortifications",
   "tags": [
-    "horse",
-    "stable",
-    "stall",
-    "hayloft",
-    "hoist",
-    "castle",
-    "building",
+    "stable"
+  ],
+  "materials": [
+    "wood",
+    "slate",
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A timber canopy shelters two stalls. A hoist projects over the east gable beneath the slate roof.",

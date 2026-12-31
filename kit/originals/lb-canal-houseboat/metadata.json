@@ -2,19 +2,17 @@
   "id": "lb-canal-houseboat",
   "name": "Green canal houseboat",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "boat",
-    "river",
-    "launch",
-    "narrowboat",
-    "cabin",
-    "barge",
-    "curtains",
+    "narrowboat"
+  ],
+  "materials": [
+    "wood",
     "brass",
-    "summer",
-    "porthole",
-    "timber",
-    "hire",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

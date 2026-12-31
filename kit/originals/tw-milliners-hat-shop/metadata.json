@@ -5,25 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Milliner’s hat shop",
   "category": "Buildings",
+  "section": "Shops",
   "tags": [
-    "milliner",
-    "hat",
     "shop",
-    "millinery",
-    "store",
-    "hats",
-    "boutique",
-    "awning",
-    "retail",
-    "red",
-    "roof",
-    "timber",
-    "building",
-    "architecture",
-    "exterior",
-    "village",
-    "stylized",
-    "animated"
+    "milliner"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Timber-framed shop with curved shingles, two hat displays and a swinging sign.",
   "credit": "Thimblewick workshop",

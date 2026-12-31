@@ -2,18 +2,20 @@
   "id": "vale-reading-chair",
   "name": "Chair with wool throw",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "reading",
-    "desk",
-    "wool",
-    "throw",
-    "cover",
     "chair",
-    "draped",
-    "back"
+    "throw"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "description": "Slate check wool over a bow-back chair. The body faces +Z and the fringe falls to the left.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

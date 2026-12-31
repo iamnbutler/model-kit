@@ -2,23 +2,19 @@
   "id": "overnight-clockwork-pike",
   "name": "Clockwork pike",
   "category": "Games",
+  "section": "Toys",
   "kind": "model",
   "origin": "original",
   "tags": [
-    "pike",
-    "fish",
-    "wind-up",
-    "clockwork",
-    "toy",
-    "mechanical",
-    "brass",
-    "key",
+    "wind-up-toy",
+    "fish"
+  ],
+  "materials": [
     "enamel",
-    "red",
-    "river",
-    "animation",
-    "low-poly",
-    "oxbow"
+    "brass"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "scale": "Metres, Y up.",
   "description": "A wind-up pike with a double-loop key, crimson enamel and a forked tail. The two rows of ivory teeth close like a pair of shears. Faces +X with the pivot at the waterline midway along the body.",

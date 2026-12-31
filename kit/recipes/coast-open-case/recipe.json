@@ -1,20 +1,19 @@
 {
   "id": "coast-open-case",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Packed dressing case",
   "category": "Containers",
+  "section": "Luggage",
   "tags": [
-    "case",
-    "comb",
-    "pearl",
-    "travel",
-    "ribbon",
-    "overnight",
-    "valise",
-    "open",
-    "suitcase",
-    "packed",
-    "coast-express",
+    "suitcase"
+  ],
+  "materials": [
+    "leather",
+    "fabric",
+    "brass",
+    "pearl"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Lift the tray and its contents together to reveal a black silk well.",

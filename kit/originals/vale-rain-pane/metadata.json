@@ -2,13 +2,13 @@
   "id": "vale-rain-pane",
   "name": "Running rain on glass",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "glass",
     "window",
-    "rain",
-    "pane",
-    "wet",
-    "droplets"
+    "rain"
+  ],
+  "materials": [
+    "glass"
   ],
   "description": "Translucent sheet with fine branching water tracks and raised beads. Mount at the centre of the lower edge.",
   "kind": "model",

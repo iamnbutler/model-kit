@@ -5,14 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Three village geese",
   "category": "Nature",
+  "section": "Wildlife",
   "tags": [
-    "village",
-    "geese",
-    "bird",
-    "goose",
-    "farm",
-    "animal",
-    "flock",
+    "goose"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Three white geese look in different directions on the bank.",

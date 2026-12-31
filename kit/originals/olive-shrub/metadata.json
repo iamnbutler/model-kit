@@ -4,14 +4,13 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Olive shrub",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Shrubs & ferns",
   "tags": [
-    "olive",
     "shrub",
-    "bush",
-    "green",
-    "foliage",
-    "hedge",
+    "olive"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

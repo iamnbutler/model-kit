@@ -5,13 +5,12 @@
   "scale": "Metres, Y up.",
   "name": "Sheltered harbour water",
   "category": "Waterfront",
+  "section": "Water",
   "tags": [
     "water",
-    "sea",
-    "harbour",
-    "waterfront",
-    "dock",
-    "river",
+    "harbour"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A block of quiet green water with short ripples and a darker cut edge.",

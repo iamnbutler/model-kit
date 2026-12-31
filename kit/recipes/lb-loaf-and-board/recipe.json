@@ -2,21 +2,20 @@
   "id": "lb-loaf-and-board",
   "name": "Bread for the table",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
     "bread",
-    "sandwich",
-    "tin",
-    "half",
-    "loaf",
-    "sliced",
-    "board",
-    "baker",
-    "tray",
-    "breakfast",
-    "crumbs",
+    "cutting-board"
+  ],
+  "materials": [
+    "wood",
+    "silver",
+    "bone"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

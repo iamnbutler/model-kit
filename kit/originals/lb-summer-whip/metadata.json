@@ -4,21 +4,10 @@
   "category": "Nature",
   "section": "Vines",
   "tags": [
-    "grapevine",
     "vine",
-    "tendril",
-    "fruit",
-    "shoot",
-    "grape",
-    "trellis",
-    "foliage",
-    "leaf",
-    "climbing",
-    "trailing",
-    "garden",
-    "hanging",
-    "arbour",
-    "summer",
+    "grapevine"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

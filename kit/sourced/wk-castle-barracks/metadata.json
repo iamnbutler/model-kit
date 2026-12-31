@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Castle barracks",
   "category": "Buildings",
+  "section": "Fortifications",
   "tags": [
-    "barracks",
+    "barracks"
+  ],
+  "materials": [
     "stone",
-    "guard",
-    "garrison",
-    "slate",
-    "house",
-    "castle",
-    "building",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A round-headed red door with iron straps, flower boxes and shield emblems mark the quarters beside the yard.",

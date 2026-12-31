@@ -1,21 +1,14 @@
 {
   "id": "coast-lemon-fork",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Double lemon branch",
   "category": "Nature",
   "section": "Trees",
   "tags": [
-    "tree",
-    "lemon",
     "branch",
-    "fork",
-    "citrus",
-    "fruit",
-    "bough",
-    "blossom",
-    "foliage",
-    "framing",
-    "coast-express",
+    "lemon"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Two offsets of the same fruiting spray, mounted at the tips of a fork. For framing a view from under a tree.",

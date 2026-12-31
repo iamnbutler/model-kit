@@ -13,21 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Fragments spread out towards the foot of the slope. A tongue of loose slate below a broken ledge. 4 m square, raised by 1 m on −Z to meet the moor slope.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "rock",
-    "slate",
-    "shale",
-    "rubble",
-    "debris",
-    "hillside",
-    "talus",
-    "erosion",
-    "stony",
-    "ground",
-    "tile",
+    "scree"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

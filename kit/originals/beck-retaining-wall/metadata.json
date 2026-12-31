@@ -2,6 +2,7 @@
   "id": "beck-retaining-wall",
   "name": "Buttressed garden wall",
   "category": "Architecture",
+  "section": "Walls",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -11,16 +12,15 @@
   "source": "builders/models/beck_streets.py",
   "provenance": "Original procedural geometry and finishes made for Model Kit.",
   "tags": [
-    "beckford",
-    "street",
+    "wall"
+  ],
+  "materials": [
+    "stone",
+    "brick"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "retaining",
-    "revetment",
-    "coping",
-    "masonry",
-    "brick",
-    "drain"
+    "stylized"
   ],
   "description": "Three buff stone piers support a run of old brick under limestone coping. The taller walls have iron drain grilles.",
   "notes": "Centre on the wall core at ground level. Repeat every 5 m along X. Piers project towards +Z.",

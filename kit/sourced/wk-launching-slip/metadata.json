@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Launching slip",
   "category": "Waterfront",
+  "section": "Slipways",
   "tags": [
-    "launching",
-    "slip",
-    "slipway",
-    "ramp",
-    "boat",
-    "harbour",
-    "waterfront",
-    "dock",
+    "slipway"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A pair of greased timber ways falls across the mud on transverse sleepers.",

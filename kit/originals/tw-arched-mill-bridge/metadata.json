@@ -4,17 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Arched mill bridge",
-  "category": "Waterfront",
+  "category": "Architecture",
+  "section": "Bridges",
   "tags": [
-    "arched",
-    "mill",
-    "bridge",
-    "river",
+    "bridge"
+  ],
+  "materials": [
     "wood",
-    "rope",
-    "plank",
-    "crossing",
-    "walkway",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Arched wooden planks between uneven rope rails.",

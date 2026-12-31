@@ -1,15 +1,15 @@
 {
   "id": "vale-rose-basin",
   "name": "Pink marble washstand",
-  "category": "Furniture",
+  "category": "Household",
+  "section": "Bath & washroom",
   "tags": [
-    "basin",
-    "bathroom",
-    "washstand",
-    "marble",
-    "rose",
-    "sink",
-    "walnut"
+    "washstand"
+  ],
+  "materials": [
+    "stone",
+    "wood",
+    "ceramic"
   ],
   "description": "Inset oval ceramic bowl in a veined slab over turned walnut legs. Back edge faces −Z.",
   "kind": "model",

@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Staddle stone granary",
   "category": "Buildings",
+  "section": "Farm buildings",
   "tags": [
-    "granary",
-    "grain",
-    "raised",
-    "staddle",
-    "storage",
-    "farm",
-    "village",
-    "building",
+    "granary"
+  ],
+  "materials": [
+    "wood",
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A boarded grain store stands on nine mushroom stones with free-standing wooden steps, barred lights and louvred gables.",

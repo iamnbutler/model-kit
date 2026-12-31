@@ -12,6 +12,8 @@ from functools import lru_cache, partial
 from itertools import pairwise
 from math import cos, pi, sin, tau
 from pathlib import Path
+
+from catalog_fields import classification
 from random import Random
 
 import numpy as np
@@ -669,11 +671,10 @@ def main():
             path.write_bytes(mesh.glb(key))
             print(f"{key}/{state} {sum(len(p) - 2 for p, *_ in mesh.faces):5d} tris {path.stat().st_size:7d} bytes")
         data = {
-            "id": key, "name": name, "category": "Architecture", "kind": "model", "origin": "original",
+            "id": key, "name": name, **classification(key), "origin": "original",
             "scale": "Metres, Y up.", "credit": "Model Kit workshop", "license": "CC0-1.0",
             "createdFor": "Model Kit", "source": "builders/models/beck_streets.py",
             "provenance": "Original procedural geometry and finishes made for Model Kit.",
-            "tags": ["beckford", "street", "low-poly", "stylized", *tags.split()],
             "description": description, "notes": notes, "preview": {"azimuth": az, "elevation": el},
             "defaultState": rows[0]["id"], "states": rows,
         }

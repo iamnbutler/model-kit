@@ -2,20 +2,14 @@
   "id": "lb-marigold-curtains",
   "name": "Marigold curtains",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "tags": [
-    "cloth",
-    "curtain",
-    "window",
-    "linen",
-    "pleats",
-    "cotton",
-    "woven",
-    "stripe",
-    "flower",
-    "breeze",
-    "wind",
-    "opening",
-    "morph",
+    "curtain"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

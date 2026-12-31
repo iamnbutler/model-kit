@@ -2,25 +2,15 @@
   "id": "lb-pickle-caddy",
   "name": "Stepped pickle caddy",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "caddy",
-    "socket",
-    "lid",
-    "pantry",
-    "roomy",
-    "grey",
-    "glazed",
-    "jar",
-    "storage",
-    "ginger",
-    "iron",
-    "glaze",
-    "stoneware",
-    "hearth",
-    "thrown",
-    "pottery",
-    "shop",
-    "ceramic",
+    "pickle-jar",
+    "jar"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

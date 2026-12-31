@@ -1,21 +1,15 @@
 {
   "id": "lb-summer-frock",
   "name": "Linen sundress",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "dress",
-    "frock",
-    "russet",
-    "brown",
-    "linen",
-    "clothing",
-    "fashion",
-    "hanging",
-    "garment",
-    "straps",
-    "sundress",
-    "wardrobe",
-    "sewing",
+    "dress"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

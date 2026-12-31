@@ -1,21 +1,24 @@
 {
   "id": "wk-village-green",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Village green",
   "category": "Buildings",
+  "section": "Streets & squares",
   "description": "Four households face a loop of earth track. A stone well, the stocks and a noticeboard share the green with a ring of seats and geese beside a reed-lined pond.",
   "tags": [
-    "village",
-    "house",
-    "lane",
-    "rural",
+    "village-green",
+    "village"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
     "thatch",
-    "cottage",
-    "landscape",
-    "stylized",
-    "green"
+    "stone"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

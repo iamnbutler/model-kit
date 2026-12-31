@@ -3,17 +3,11 @@
   "kind": "model",
   "name": "Aniseed ring biscuit",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "cookie",
-    "anise",
-    "ring",
-    "aniseed",
-    "biscuit",
-    "seed",
-    "baking",
-    "tea",
-    "food",
-    "coast-express",
+    "biscuit"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A small baked ring with toasted edges and scattered aniseeds. Place directly on a plate.",

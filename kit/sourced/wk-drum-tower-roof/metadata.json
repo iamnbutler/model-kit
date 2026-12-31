@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Drum tower roof",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "tower",
     "roof",
-    "drum",
-    "corner",
-    "castle",
+    "tower"
+  ],
+  "materials": [
     "slate",
-    "cone",
-    "pennant",
+    "gold"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A tall conical roof on a low drum with a gilt ball and a red pennant.",

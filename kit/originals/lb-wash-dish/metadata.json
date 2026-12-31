@@ -2,22 +2,14 @@
   "id": "lb-wash-dish",
   "name": "Blue in a mixing dish",
   "category": "Tools",
+  "section": "Painting",
   "tags": [
-    "pigment",
-    "cobalt",
-    "brush",
-    "paint",
-    "glaze",
-    "wash",
-    "mixing",
-    "dish",
-    "ceramic",
-    "pottery",
-    "workshop",
-    "watercolour",
-    "artist",
-    "bowl",
-    "porcelain",
+    "mixing-dish"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

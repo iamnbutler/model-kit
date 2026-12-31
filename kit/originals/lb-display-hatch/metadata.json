@@ -2,18 +2,16 @@
   "id": "lb-display-hatch",
   "name": "Oak delivery hatch",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "shop",
-    "display",
-    "serving",
-    "counter",
-    "hatch",
-    "opening",
-    "street",
-    "oak",
-    "mullion",
-    "transom",
-    "sidelight",
+    "hatch"
+  ],
+  "materials": [
+    "wood",
+    "glass",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

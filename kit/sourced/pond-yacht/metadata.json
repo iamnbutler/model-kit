@@ -5,19 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Wooden pond yacht",
   "category": "Games",
+  "section": "Toys",
   "description": "A flat-bottomed cutter with a painted hull, bowed flax sails, cabin and a single stay.",
   "tags": [
-    "wooden",
-    "pond",
-    "yacht",
-    "boat",
-    "sailboat",
-    "toy",
-    "cutter",
-    "oak",
-    "linen",
-    "miniature",
-    "detailed"
+    "toy-boat",
+    "yacht"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Rough Linen by colormass and Rico Cilliers.",

@@ -6,9 +6,8 @@
   "id": "mb-fellside-pine",
   "name": "Fellside pine",
   "category": "Nature",
+  "section": "Trees",
   "tags": [
-    "conifer",
-    "pine",
     "tree"
   ],
   "description": "Tiered sprays of needles on a tall tapered trunk. Pivot at soil level.",

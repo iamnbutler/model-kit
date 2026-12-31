@@ -1,18 +1,19 @@
 {
   "id": "coast-engine-pair",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Locomotive and tender",
   "category": "Transport",
+  "section": "Trains",
   "tags": [
-    "railway",
-    "engine",
-    "coal",
-    "train",
-    "steam",
     "locomotive",
-    "tender",
-    "rolling-stock",
-    "coast-express",
+    "tender"
+  ],
+  "materials": [
+    "enamel",
+    "brass",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "The pair facing +X. Move 5.278 m per coupling-rod cycle for slow departures.",

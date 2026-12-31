@@ -5,16 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Bulb marquee",
   "category": "Signs & decor",
+  "section": "Signs",
   "tags": [
-    "bulb",
-    "marquee",
-    "cinema",
-    "theatre",
-    "awning",
-    "canopy",
-    "lights",
-    "sign",
-    "blank",
+    "marquee"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two rows of bulbs frame a blank red canopy for a theatre entrance.",

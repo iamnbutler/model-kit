@@ -13,20 +13,14 @@
   },
   "name": "Stepped plate horse",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "plate",
     "rack",
-    "dresser",
-    "horse",
-    "shelf",
-    "plates",
-    "ceramics",
-    "oak",
-    "wares",
-    "display",
-    "freestanding",
-    "open",
-    "shelves"
+    "plate-rack"
+  ],
+  "materials": [
+    "wood",
+    "brass"
   ],
   "description": "A backless, pegged oak rack with a short top shelf. Two pairs of pegs hold plates facing opposite aisles. Brass pins and rubbed edges catch the light.",
   "placement": {

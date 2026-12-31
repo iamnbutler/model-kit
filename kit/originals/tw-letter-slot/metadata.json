@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Letter slot",
   "category": "Hardware",
+  "section": "Fittings",
   "tags": [
-    "letter",
-    "slot",
-    "cottage",
-    "stylized",
-    "mail",
-    "brass",
-    "door",
-    "post",
-    "opening"
+    "letter-slot"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Letter slot with a bottom-centre pivot. 39.1 × 9.4 × 6.1 cm (width, height, depth).",
   "source": "Thimblewick",

@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "High town wall",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "city",
-    "high",
-    "roof",
-    "span",
-    "covered",
     "wall",
+    "rampart"
+  ],
+  "materials": [
     "stone",
-    "castle",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A covered walk with a slate roof above a blind arch on the town side.",

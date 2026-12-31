@@ -2,6 +2,7 @@
   "id": "oak-gear-20",
   "kind": "model",
   "category": "Equipment",
+  "section": "Mill machinery",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,18 +19,12 @@
     "elevation": 16
   },
   "tags": [
-    "watermill",
-    "mill",
-    "gear",
-    "spur",
-    "oak",
+    "gear"
+  ],
+  "materials": [
+    "wood",
     "iron",
-    "brass",
-    "pinion",
-    "cog",
-    "wheel",
-    "mechanism",
-    "20-tooth"
+    "bronze"
   ],
   "placement": {
     "Origin": "Centre of shaft",

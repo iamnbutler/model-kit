@@ -1,21 +1,20 @@
 {
   "id": "coast-waiting",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Waiting by the lamp",
-  "category": "Furniture",
+  "category": "Buildings",
+  "section": "Streets & squares",
   "tags": [
-    "garden",
     "bench",
-    "light",
-    "station",
-    "seat",
-    "platform",
-    "lamp",
-    "geraniums",
-    "waiting",
-    "park",
-    "flowers",
-    "coast-express",
+    "streetlamp"
+  ],
+  "materials": [
+    "iron",
+    "brass",
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A pair of rolled arms between a lit streetlamp and an urn of scarlet flowers.",

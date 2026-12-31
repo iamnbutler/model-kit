@@ -2,17 +2,14 @@
   "id": "lb-run-kerb",
   "name": "Four granite kerbs",
   "category": "Architecture",
+  "section": "Roads & paving",
   "tags": [
-    "wet",
-    "modular",
-    "street",
-    "stone",
-    "paving",
-    "rain",
-    "curb",
-    "kerbstone",
-    "granite",
-    "gutter",
+    "kerb"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

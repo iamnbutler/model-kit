@@ -5,21 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Chapel gable",
   "category": "Architecture",
+  "section": "Roofs",
   "description": "The entrance end of a 7.5 m stone chapel, with a rose window, bell, tiled verge and two-sided oak framing.",
   "tags": [
-    "gable",
-    "end",
-    "wall",
-    "church",
-    "chapel",
-    "bell",
-    "facade",
-    "lancet",
-    "stone",
-    "architecture",
-    "masonry",
-    "tile",
-    "world-kit",
+    "roof",
+    "gable"
+  ],
+  "materials": [
+    "wood",
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

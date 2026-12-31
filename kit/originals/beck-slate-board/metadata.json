@@ -2,6 +2,7 @@
   "id": "beck-slate-board",
   "name": "Quayside chalkboard",
   "category": "Signs & decor",
+  "section": "Signs",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,23 +13,13 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
   "description": "A hinged pair of oak frames with a chalk ledge, brass stays and hand lettering on both sides.",
   "tags": [
-    "beckford",
-    "chalkboard",
-    "sandwich",
-    "board",
-    "sign",
-    "menu",
-    "supper",
-    "inn",
-    "fish",
-    "pub",
-    "boat",
-    "hire",
-    "a-frame",
-    "clock",
-    "repairs",
-    "tailor",
-    "shop",
+    "chalkboard"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

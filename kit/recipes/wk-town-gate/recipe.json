@@ -1,18 +1,21 @@
 {
   "id": "wk-town-gate",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Gate in the town wall",
   "category": "Buildings",
+  "section": "Fortifications",
   "tags": [
-    "town",
-    "wall",
-    "gate",
-    "tower",
-    "guard",
-    "fortification",
-    "village",
+    "gatehouse",
+    "town-wall"
+  ],
+  "materials": [
+    "wood",
+    "stone",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two square towers flank an open gate. A hay cart waits by the signpost on the road to town.",

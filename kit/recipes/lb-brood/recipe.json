@@ -4,19 +4,13 @@
   "category": "Nature",
   "section": "Wildlife",
   "tags": [
-    "ducks",
-    "ducklings",
     "mallard",
-    "animal",
-    "family",
-    "pond",
-    "swimming",
-    "flock",
-    "birds",
-    "wildlife",
+    "duckling"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -2,19 +2,16 @@
   "id": "coast-waistcoat",
   "kind": "model",
   "name": "Ivory linen waistcoat",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "suit",
-    "waistcoat",
-    "tailored",
-    "button",
-    "vest",
-    "ivory",
-    "linen",
-    "wardrobe",
-    "clothes",
-    "hanger",
-    "coast-express",
+    "waistcoat"
+  ],
+  "materials": [
+    "fabric",
+    "shell"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "An ivory V-neck waistcoat with two welt pockets, a pair of pointed fronts and five shell buttons. Rests on the notched beech hanger.",

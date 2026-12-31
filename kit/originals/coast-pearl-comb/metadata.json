@@ -2,16 +2,15 @@
   "id": "coast-pearl-comb",
   "kind": "model",
   "name": "Pearl dressing comb",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Grooming",
   "tags": [
-    "pearl",
-    "hair",
-    "comb",
-    "ivory",
-    "toiletries",
-    "dressing",
-    "accessory",
-    "coast-express",
+    "comb"
+  ],
+  "materials": [
+    "pearl"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Fifteen pearls set along the spine above 27 tapered teeth.",

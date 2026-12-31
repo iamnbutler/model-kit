@@ -5,13 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Wooden rowing oar",
   "category": "Waterfront",
+  "section": "Boat parts",
   "tags": [
-    "wooden",
-    "rowing",
-    "oar",
-    "paddle",
-    "skiff",
-    "boat",
+    "oar"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A long wooden oar with an ochre blade.",

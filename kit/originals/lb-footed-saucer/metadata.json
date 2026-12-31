@@ -2,20 +2,15 @@
   "id": "lb-footed-saucer",
   "name": "Gilt footed saucer",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "tea",
-    "coffee",
-    "bone",
-    "china",
-    "porcelain",
-    "gilding",
-    "gold",
-    "teacup",
-    "saucer",
-    "pottery",
-    "plate",
-    "well",
-    "blank",
+    "saucer"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

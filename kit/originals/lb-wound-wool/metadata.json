@@ -2,21 +2,14 @@
   "id": "lb-wound-wool",
   "name": "Wound worsted",
   "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "cream",
-    "indigo",
-    "blue",
-    "yarn",
-    "ball",
-    "thread",
-    "wool",
-    "knitting",
-    "sewing",
-    "basket",
-    "hank",
-    "skein",
-    "worsted",
-    "needlework",
+    "yarn-ball"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

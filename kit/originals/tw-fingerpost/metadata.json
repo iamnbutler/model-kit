@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Fingerpost",
   "category": "Signs & decor",
+  "section": "Signs",
   "tags": [
-    "fingerpost",
-    "sign",
-    "post",
-    "directions",
-    "road",
-    "stylized",
-    "low-poly"
+    "signpost"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Fingerpost with a bottom-centre pivot. 152.1 × 236.9 × 30.1 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

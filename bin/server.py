@@ -44,13 +44,10 @@ def gallery_rows(**options):
             if line.isdecimal():
                 timestamp = int(line)
             elif "\t" in line:
-                status, path = line.split("\t", 1)
-                _, _, key, name = path.split("/", 3)
+                _, path = line.split("\t", 1)
+                _, _, key, _ = path.split("/", 3)
                 if key in rows:
                     rows[key].setdefault("updatedAt", timestamp)
-                    # Keep the original publication date for existing catalog clients.
-                    if status == "A" and name in ("metadata.json", "recipe.json"):
-                        rows[key]["addedAt"] = timestamp
     return rows
 
 
@@ -60,7 +57,7 @@ def links(row):
 
     suffix = "?state=" + row["state"] if row.get("state") else ""
     metadata = url(sidecar(row)) + suffix
-    return dict(url=metadata if row["kind"] == "recipe" else url(glb_path(row)),
+    return dict(url=metadata if row["kind"] != "model" else url(glb_path(row)),
                 thumbnail=url(preview_path(row)), metadataUrl=metadata,
                 packUrl="/api/pack/" + row["id"] + ".zip" + suffix)
 
@@ -115,13 +112,11 @@ class Handler(BaseHTTPRequestHandler):
         ):
             return self.send_error(403)
         path, _, query = self.path.partition("?")
-        if path.startswith("/app/"):
-            path = path[4:]
-        if path in ("/", "/app"):
+        if path == "/":
             path = "/index.html"
         if re.fullmatch(r"/(index\.html|[a-z]+\.(js|css)|vendor/(three\.js|LICENSE\.txt)|hero/[a-z-]+\.webp)", path):
             return self.file(ROOT / "app" / path[1:])
-        if path in ("/kit/LICENSE-CC0.txt", "/license.txt"):
+        if path == "/kit/LICENSE-CC0.txt":
             return self.file(catalog.KIT / "LICENSE-CC0.txt")
 
         args = parse_qs(query, keep_blank_values=True)
@@ -154,7 +149,7 @@ class Handler(BaseHTTPRequestHandler):
         if item:
             scope, key, filename, named, ext = item.groups()
             row = lookup(rows, key, named or state)
-            if row["scope"] != scope or (named and (state or not catalog.alternate(row))):
+            if row["directory"] != scope or (named and (state or not catalog.alternate(row))):
                 return self.send_error(404)
             if filename == "preview.webp" or ext == "webp":
                 return self.file(preview_path(row))
@@ -178,7 +173,8 @@ class Handler(BaseHTTPRequestHandler):
 
         matches = search.find(rows, get("q", ""), scope=get("scope", "models"),
                               category=get("category"), section=get("section"), tags=args.get("tag", []),
-                              animated=get("animated") == "1", stateful=get("stateful") == "1",
+                              materials=args.get("material", []), styles=args.get("style", []),
+                              origin=get("origin"), animated=get("animated") == "1", stateful=get("stateful") == "1",
                               state=state, cost=get("cost"), max_bytes=number("max_bytes"),
                               max_triangles=number("max_triangles"), limit=int(get("limit", 24)),
                               offset=int(get("offset", 0)))

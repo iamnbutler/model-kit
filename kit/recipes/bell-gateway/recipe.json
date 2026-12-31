@@ -1,18 +1,24 @@
 {
   "id": "bell-gateway",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Garden bell gateway",
   "category": "Architecture",
+  "section": "Fences & gates",
   "description": "Two weathered piers supporting a swept roof and a hanging bell.",
   "tags": [
-    "garden",
-    "bell",
     "gateway",
-    "arch",
-    "temple",
-    "gate"
+    "bell"
+  ],
+  "materials": [
+    "brass",
+    "bronze",
+    "stone",
+    "clay"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

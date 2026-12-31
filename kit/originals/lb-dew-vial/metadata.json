@@ -2,27 +2,14 @@
   "id": "lb-dew-vial",
   "name": "Little dew vial",
   "category": "Containers",
+  "section": "Bottles",
   "tags": [
-    "bud",
-    "water",
-    "flower",
-    "bottle",
-    "accent",
-    "seed",
-    "diffuser",
-    "vase",
-    "brown",
-    "copper",
-    "red",
-    "oil",
-    "iron",
-    "glaze",
-    "stoneware",
-    "hearth",
-    "thrown",
-    "pottery",
-    "shop",
-    "ceramic",
+    "vial"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

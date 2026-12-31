@@ -13,17 +13,12 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "White bark with dark horizontal markings and a cracked end. The middle rests over the origin, length along X.",
   "tags": [
-    "woodland",
-    "forest",
-    "floor",
-    "bark",
-    "deadwood",
-    "trunk",
-    "environment",
-    "log",
-    "fallen",
-    "snag",
-    "birch",
+    "log"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

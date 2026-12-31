@@ -2,27 +2,15 @@
   "id": "lb-arched-door",
   "name": "Arch over six panels",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "front",
-    "door",
-    "fanlight",
-    "late",
-    "house",
-    "stoop",
-    "residential",
-    "home",
-    "blue",
-    "red",
-    "street",
-    "key",
-    "keystone",
-    "glazed",
-    "glass",
-    "letter",
-    "box",
-    "apartment",
-    "terrace",
-    "panelled",
+    "door"
+  ],
+  "materials": [
+    "wood",
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

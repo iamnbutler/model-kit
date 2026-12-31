@@ -2,22 +2,15 @@
   "id": "lb-jug-stand",
   "name": "Bracketed jug stand",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "oak",
-    "timber",
-    "bracket",
     "shelf",
-    "kitchen",
-    "workshop",
-    "jug",
-    "pots",
-    "display",
-    "wall",
-    "rack",
-    "ware",
-    "shop",
-    "counter",
-    "pottery",
+    "display-stand"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

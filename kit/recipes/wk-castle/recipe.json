@@ -1,18 +1,22 @@
 {
   "id": "wk-castle",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Castle yard",
   "category": "Buildings",
+  "section": "Fortifications",
   "tags": [
     "castle",
-    "wall",
-    "gate",
-    "tower",
-    "guard",
-    "fortification",
-    "village",
+    "courtyard"
+  ],
+  "materials": [
+    "stone",
+    "wood",
+    "slate",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A portcullis guards a cobbled approach to the barracks, stable and well. A ballista overlooks the yard from a drum tower.",

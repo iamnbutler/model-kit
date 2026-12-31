@@ -3,6 +3,7 @@
   "id": "witch-workbench",
   "name": "Alchemist’s workbench",
   "category": "Furniture",
+  "section": "Tables & desks",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,17 +13,16 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "A thick plank on turned legs with two green drawers and a low shelf. The stained top is 0.82 m high and 1.7 m long.",
   "tags": [
-    "witch",
-    "bench",
-    "table",
-    "desk",
-    "alchemy",
-    "drawers",
-    "workshop",
-    "spooky",
-    "fantasy",
+    "workbench"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 24,

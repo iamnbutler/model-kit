@@ -5,14 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Scored loaf",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "scored",
-    "loaf",
-    "cottage",
-    "stylized",
     "bread",
-    "baking",
-    "crust"
+    "loaf"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Scored loaf with a bottom-centre pivot. 27 × 18.7 × 20.7 cm (width, height, depth).",
   "source": "Thimblewick",

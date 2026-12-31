@@ -5,14 +5,9 @@
   "section": "Trees",
   "tags": [
     "tree",
-    "deciduous",
-    "willow",
-    "pollard",
-    "broadleaf",
-    "riverside",
-    "bank",
-    "pond",
-    "summer",
+    "willow"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

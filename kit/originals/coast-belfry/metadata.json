@@ -3,18 +3,16 @@
   "kind": "model",
   "name": "Harbour clock tower",
   "category": "Buildings",
+  "section": "Towers",
   "tags": [
-    "town",
-    "coast",
-    "clock",
-    "tower",
-    "bell",
-    "belfry",
-    "harbour",
-    "campanile",
-    "mediterranean",
-    "landmark",
-    "coast-express",
+    "clock-tower",
+    "tower"
+  ],
+  "materials": [
+    "plaster",
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Four clock faces showing 6.52, an open arched bell chamber and a hipped tile cap.",

@@ -3,6 +3,7 @@
   "id": "witch-potions",
   "name": "Potion bottles",
   "category": "Containers",
+  "section": "Bottles",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,17 +13,17 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "Eight corked bottles in a 1.35 m row. Turn it round for a second shelf with a different order.",
   "tags": [
-    "witch",
     "potion",
-    "bottle",
-    "flask",
-    "vial",
-    "alchemy",
-    "glass",
-    "spooky",
-    "fantasy",
+    "bottle"
+  ],
+  "materials": [
+    "glass"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 18,

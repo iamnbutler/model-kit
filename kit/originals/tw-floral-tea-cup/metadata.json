@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Floral tea cup",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "floral",
-    "tea",
-    "cup",
-    "cottage",
-    "stylized",
-    "mug",
-    "flowers",
-    "porcelain",
+    "teacup",
+    "cup"
+  ],
+  "materials": [
     "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Floral tea cup with a bottom-centre pivot. 16.9 × 11 × 12.5 cm (width, height, depth).",
   "source": "Thimblewick",

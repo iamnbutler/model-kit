@@ -4,16 +4,13 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Ivory perfume bottle",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Grooming",
   "tags": [
-    "ivory",
-    "perfume",
-    "bottle",
-    "cottage",
-    "stylized",
-    "scent",
-    "fragrance",
-    "vanity"
+    "perfume-bottle"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Ivory perfume bottle with a bottom-centre pivot. 11.2 × 23 × 11.2 cm (width, height, depth).",
   "source": "Thimblewick",

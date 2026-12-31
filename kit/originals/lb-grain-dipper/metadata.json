@@ -2,23 +2,16 @@
   "id": "lb-grain-dipper",
   "name": "Zinc grain scoop",
   "category": "Tools",
+  "section": "Hand tools",
   "tags": [
-    "kitchen",
-    "metal",
-    "grain",
-    "measure",
-    "scoop",
-    "flour",
-    "sugar",
-    "coffee",
-    "food",
-    "store",
-    "bakery",
-    "mill",
-    "provisions",
-    "dipper",
-    "wooden",
-    "handle",
+    "scoop"
+  ],
+  "materials": [
+    "zinc",
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,21 +5,12 @@
   "scale": "Metres, Y up.",
   "name": "Ploughed earth",
   "category": "Garden",
+  "section": "Crops",
   "description": "Five ridges of turned soil with a sprinkle of stones in the troughs.",
   "tags": [
-    "plough",
-    "plow",
-    "furrows",
-    "soil",
-    "earth",
-    "garden",
-    "farming",
-    "field",
-    "tile",
-    "terrain",
-    "ridge",
-    "seeds",
-    "world-kit",
+    "furrow"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

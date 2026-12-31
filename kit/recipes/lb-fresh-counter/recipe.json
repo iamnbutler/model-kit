@@ -2,23 +2,21 @@
   "id": "lb-fresh-counter",
   "name": "Serving hatch with fresh buns",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "bakery",
-    "buns",
-    "shelf",
-    "street",
-    "corner",
-    "oven",
-    "pass",
-    "counter",
-    "shutter",
-    "snacks",
-    "takeout",
-    "window",
-    "shop",
+    "hatch",
+    "bakery"
+  ],
+  "materials": [
+    "wood",
+    "stone",
+    "steel",
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

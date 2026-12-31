@@ -4,17 +4,15 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Bread peel",
-  "category": "Tools",
+  "category": "Kitchen",
+  "section": "Cutlery & utensils",
   "tags": [
-    "bread",
-    "peel",
-    "paddle",
-    "bakery",
-    "oven",
-    "pizza",
-    "wooden",
-    "baker",
-    "handle",
+    "bread-peel"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A long-handled oak paddle for a bread oven.",

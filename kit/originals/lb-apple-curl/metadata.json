@@ -2,16 +2,12 @@
   "id": "lb-apple-curl",
   "name": "Long apple paring",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "peel",
     "apple",
-    "fruit",
-    "spiral",
-    "paring",
-    "curl",
-    "skin",
-    "kitchen",
-    "scraps",
+    "peel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

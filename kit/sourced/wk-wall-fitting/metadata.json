@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Wall corners and buttresses",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "corner",
-    "joint",
-    "buttress",
-    "bartizan",
-    "pier",
-    "wall",
-    "stone",
-    "castle",
+    "buttress"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Buttresses, angled piers and inside returns for town walls, with a corbelled turret for an outside corner.",

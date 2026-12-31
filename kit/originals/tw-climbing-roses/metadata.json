@@ -4,16 +4,14 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Climbing roses",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Vines",
   "tags": [
-    "climbing",
-    "roses",
     "vine",
-    "garden",
-    "trellis",
-    "flowers",
-    "stylized",
-    "market"
+    "rose"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Climbing roses with a bottom-centre pivot. 275.7 × 340.4 × 50.6 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

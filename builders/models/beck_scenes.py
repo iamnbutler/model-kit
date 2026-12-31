@@ -10,6 +10,8 @@ import math
 from functools import cache
 from pathlib import Path
 
+from catalog_fields import classification
+
 
 class Scene:
     def __init__(self):
@@ -545,12 +547,10 @@ def main():
         row = {
             "id": key,
             "name": title,
-            "kind": "recipe",
-            "category": category,
+            **classification(key, recipe=True),
             "origin": "original",
             "scale": "Metres, Y up.",
             "description": desc,
-            "tags": ["beckford", *tags.split(), "stylized", "low-poly"],
             "credit": "Model Kit workshop. Individual models retain their credits.",
             "source": "Model Kit workshop",
             "license": "CC0-1.0",

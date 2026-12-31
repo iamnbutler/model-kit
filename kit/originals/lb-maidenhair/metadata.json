@@ -13,13 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Dark, fine stalks carry tiers of bright, scalloped fans. Plant below a ledge or along a damp wall.",
   "tags": [
-    "fern",
-    "frond",
-    "fiddlehead",
-    "forest",
-    "woodland",
-    "understory",
-    "environment",
+    "fern"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

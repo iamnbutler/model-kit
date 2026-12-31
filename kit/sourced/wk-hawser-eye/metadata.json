@@ -5,17 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Hawser eye",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "hawser",
-    "eye",
-    "ship",
-    "line",
-    "rope",
-    "mooring",
-    "splice",
-    "harbour",
-    "waterfront",
-    "dock",
+    "hawser"
+  ],
+  "materials": [
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A round loop of hemp with a bound splice and a short length of slack line.",

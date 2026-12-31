@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Octagonal carry lantern",
   "category": "Lighting",
+  "section": "Lanterns",
   "tags": [
-    "octagonal",
-    "carry",
-    "lantern",
-    "lamp",
-    "light",
-    "ring",
-    "handle",
-    "hand",
+    "lantern"
+  ],
+  "materials": [
+    "wood",
     "brass",
+    "glass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A timber-framed lamp with a ring handle and brass bands.",

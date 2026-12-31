@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Church tower roof",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
     "roof",
-    "cap",
-    "church",
+    "tower"
+  ],
+  "materials": [
     "slate",
-    "spire",
-    "vane",
+    "gold"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A tall octagonal spire with a gilt rooster or a low pyramid with raised hips.",

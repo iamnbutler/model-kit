@@ -12,17 +12,8 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "A stout old trunk that has opened in one tall hollow, under a violet crown. The hollow faces +Z.",
   "tags": [
-    "witch",
     "tree",
-    "hollow",
-    "gnarled",
-    "ancient",
-    "roots",
-    "curled",
-    "spooky",
-    "fantasy",
-    "low-poly",
-    "stylized"
+    "hollow-tree"
   ],
   "section": "Trees",
   "preview": {
@@ -46,5 +37,11 @@
       "name": "Bare",
       "description": "Leafless, with every limb wound into a curl."
     }
+  ],
+  "styles": [
+    "low-poly",
+    "stylized",
+    "fantasy",
+    "spooky"
   ]
 }

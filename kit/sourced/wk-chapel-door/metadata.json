@@ -5,20 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Chapel door",
   "category": "Architecture",
+  "section": "Doors",
   "description": "A teal plank door in a cut stone arch, with iron strap hinges, a warm round light and an oak back.",
   "tags": [
-    "door",
-    "entrance",
-    "chapel",
-    "church",
-    "arch",
-    "doorframe",
-    "timber",
-    "hardware",
-    "doorway",
-    "arched",
-    "brass",
-    "world-kit",
+    "door"
+  ],
+  "materials": [
+    "wood",
+    "stone",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

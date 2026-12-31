@@ -41,14 +41,7 @@ PATTERNS = {
             "B": "sparkles",
             "A": "height",
         },
-        "tags": [
-            "embroidery",
-            "stars",
-            "constellation",
-            "night sky",
-            "metallic thread",
-            "all-over",
-        ],
+        "tags": ["embroidery", "constellation"],
         "description": "Branching beaded constellations, eight-point stars and scattered sparkles. The layout is irregular, with no visible grid.",
         "direction": "Stars stand upright, long arm along v. Use one way up.",
         "colours": {
@@ -79,15 +72,7 @@ PATTERNS = {
         "repeat": "u",
         "relief": 0.5,
         "channels": BAND,
-        "tags": [
-            "trim",
-            "border",
-            "stars",
-            "moon",
-            "metallic thread",
-            "embroidery",
-            "edging",
-        ],
+        "tags": ["border", "star"],
         "description": "Two crossing cords form pointed cells holding stars, crescents and a small four-petal flower, on a laid metallic ground with piped edges.",
         "direction": "Runs along u. The frame mirrors top to bottom; the crescents do not.",
         "colours": {
@@ -103,15 +88,7 @@ PATTERNS = {
         "repeat": "u",
         "relief": 0.5,
         "channels": BAND,
-        "tags": [
-            "trim",
-            "brocade",
-            "band",
-            "ribbon",
-            "stars",
-            "metallic thread",
-            "scrolls",
-        ],
+        "tags": ["border", "brocade"],
         "description": "Open metallic frames and eight-point stars linked by curling scrolls along plain cloth, with a row of small studs inside each piped edge.",
         "direction": "Runs along u and mirrors top to bottom.",
         "colours": {
@@ -127,7 +104,7 @@ PATTERNS = {
         "repeat": "both",
         "relief": 0.35,
         "channels": THREAD,
-        "tags": ["lace", "floral", "net", "corded", "vines", "sheer", "all-over"],
+        "tags": ["lace", "floral"],
         "description": "Ruffled blossoms, corded leaves and curling vines on fine six-sided net. Petals thin towards the middle.",
         "direction": "No strict way up. Keep the two axes at the same scale so the net stays regular.",
         "colours": {
@@ -143,7 +120,7 @@ PATTERNS = {
         "repeat": "both",
         "relief": 0.35,
         "channels": THREAD,
-        "tags": ["lace", "floral", "net", "scroll", "corded", "sheer", "all-over"],
+        "tags": ["lace", "floral"],
         "description": "Broad scalloped scrolls and open-petalled flowers with heavy cords. A larger net fills the windows inside the motifs.",
         "direction": "No strict way up. Keep the two axes at the same scale so the net stays regular.",
         "colours": {
@@ -160,7 +137,7 @@ PATTERNS = {
         "relief": 0.35,
         "channels": THREAD,
         "edging": True,
-        "tags": ["trim", "lace", "edging", "scallop", "floral", "picot", "net"],
+        "tags": ["edging", "floral"],
         "description": "Six scallops to the repeat, each holding a five-petal flower and open leaves on net. Small picot loops follow the edge.",
         "direction": "Runs along u. v=0 is the straight sewn edge; the scallops point towards +v.",
         "colours": {
@@ -177,7 +154,7 @@ PATTERNS = {
         "relief": 0.35,
         "channels": THREAD,
         "edging": True,
-        "tags": ["trim", "lace", "edging", "scallop", "floral", "garland", "picot"],
+        "tags": ["edging", "scallop"],
         "description": "Five broad scallops to the repeat, with six-petal flowers, solid leaves and a heavy corded garland on net.",
         "direction": "Runs along u. v=0 is the straight sewn edge; the scallops point towards +v.",
         "colours": {
@@ -194,7 +171,7 @@ PATTERNS = {
         "relief": 0.35,
         "channels": THREAD,
         "edging": True,
-        "tags": ["trim", "edging", "eyelet", "broderie", "cotton", "scallop"],
+        "tags": ["edging", "scallop"],
         "description": "Ten small scallops to the repeat in plain cotton, with stitched round and leaf-shaped eyelets.",
         "direction": "Runs along u. v=0 is the straight sewn edge; the scallops point towards +v.",
         "colours": {
@@ -210,7 +187,7 @@ PATTERNS = {
         "repeat": "both",
         "relief": 0.15,
         "channels": THREAD,
-        "tags": ["sheer", "knit", "stripe", "lace", "hosiery", "all-over"],
+        "tags": ["sheer", "stripe"],
         "description": "Lengthwise lace bands of crossing cords and small sprigs, separated by plain sheer knit with fine stitched lines.",
         "direction": "Bands run along v, the lengthwise grain.",
         "colours": {
@@ -226,15 +203,7 @@ PATTERNS = {
         "repeat": "both",
         "relief": 0.15,
         "channels": THREAD,
-        "tags": [
-            "sheer",
-            "knit",
-            "diamond",
-            "lattice",
-            "floral",
-            "hosiery",
-            "all-over",
-        ],
+        "tags": ["sheer", "floral"],
         "description": "A fine stitched lattice on sheer knit, with a small flower where the lines cross.",
         "direction": "Flowers stand upright, petals towards the top of the picture.",
         "colours": {
@@ -250,7 +219,7 @@ PATTERNS = {
         "repeat": "both",
         "relief": 0.5,
         "channels": {"R": "light-yarn", "G": "height", "B": "flecks", "A": "tone"},
-        "tags": ["wool", "tweed", "herringbone", "weave", "flecked", "all-over"],
+        "tags": ["herringbone"],
         "description": "Plump two-tone yarn in 6 mm herringbone wales, with uneven tone and a few pale flecks.",
         "direction": "Wales run along v, the lengthwise grain.",
         "colours": {
@@ -266,15 +235,7 @@ PATTERNS = {
         "repeat": "both",
         "relief": None,
         "channels": None,
-        "tags": [
-            "print",
-            "floral",
-            "cherry blossom",
-            "watercolour",
-            "spring",
-            "petals",
-            "all-over",
-        ],
+        "tags": ["print", "blossom"],
         "description": "Clusters of pale five-petal blossoms and loose petals over a watercolour wash.",
         "direction": "Tossed layout with no way up.",
         "colours": {
@@ -314,6 +275,7 @@ def metadata(info):
         "alsoIn": ["Textiles"],
         "section": "Fabric patterns",
         "tags": p["tags"],
+        "materials": ["fabric"],
         "description": p["description"]
         + (
             f" Repeats every {mm[0]:g} × {mm[1]:g} mm."

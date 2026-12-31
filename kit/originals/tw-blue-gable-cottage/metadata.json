@@ -5,24 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Blue gable cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "blue",
-    "gable",
-    "cottage",
-    "home",
     "house",
-    "village",
-    "chimney",
-    "tiled",
-    "roof",
-    "navy",
-    "attic",
-    "planter",
-    "building",
-    "architecture",
-    "exterior",
-    "stylized",
-    "gable-cottages"
+    "cottage"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "gable-cottages",
   "description": "A tall blue gable over cream plaster and two window boxes.",

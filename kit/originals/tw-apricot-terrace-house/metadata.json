@@ -5,24 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Apricot terrace house",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "apricot",
-    "terrace",
     "house",
-    "townhouse",
-    "home",
-    "row",
-    "residential",
-    "shutters",
-    "chimney",
-    "red",
-    "slate",
-    "building",
-    "architecture",
-    "exterior",
-    "town",
-    "stylized",
-    "riverside-terraces"
+    "terraced-house"
+  ],
+  "materials": [
+    "plaster",
+    "wood",
+    "slate"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "riverside-terraces",
   "description": "Apricot plaster, red shutters and a slate roof.",

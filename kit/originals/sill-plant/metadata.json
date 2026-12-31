@@ -5,18 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Potted sill plant",
   "category": "Garden",
+  "section": "Potted plants",
   "description": "Eleven arching leaves with folded ribs and pale undersides rise from a fluted terracotta pot and saucer.",
   "tags": [
-    "potted",
-    "sill",
-    "plant",
-    "leaves",
-    "parcel",
-    "foliage",
-    "terracotta",
-    "pot",
-    "interior",
-    "detailed"
+    "potted-plant",
+    "houseplant"
+  ],
+  "materials": [
+    "clay"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

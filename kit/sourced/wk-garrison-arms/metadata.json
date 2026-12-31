@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Garrison arms rack",
   "category": "Equipment",
+  "section": "Arms & armour",
   "tags": [
-    "castle",
-    "rack",
-    "practice",
-    "swords",
-    "pikes",
-    "shield",
+    "weapon-rack"
+  ],
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A pair of trestles carries practice swords and a round shield or a row of long pikes.",

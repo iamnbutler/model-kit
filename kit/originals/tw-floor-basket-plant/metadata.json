@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Floor basket plant",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "floor",
-    "basket",
-    "plant",
-    "cottage",
-    "stylized",
-    "wicker",
-    "pot"
+    "potted-plant",
+    "houseplant"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Floor basket plant with a bottom-centre pivot. 109.4 × 102.8 × 109.3 cm (width, height, depth).",
   "source": "Thimblewick",

@@ -2,22 +2,14 @@
   "id": "lb-rung-stool",
   "name": "High stool with a footrest",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "tall",
-    "high",
-    "stool",
-    "painter",
-    "turned",
-    "wood",
-    "rung",
-    "footrest",
-    "dowel",
-    "seat",
-    "potter",
-    "studio",
-    "chair",
-    "bar",
-    "wooden",
+    "stool"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

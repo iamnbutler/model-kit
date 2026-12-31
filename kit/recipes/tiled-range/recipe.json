@@ -1,19 +1,24 @@
 {
   "id": "tiled-range",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Tiled kitchen range",
   "category": "Kitchen",
+  "section": "Cooking",
   "description": "An iron range with a tiled surround, a copper kettle and hanging pans.",
   "tags": [
-    "tiled",
-    "kitchen",
-    "range",
-    "oven",
     "stove",
-    "fireplace",
-    "cooker"
+    "hearth"
+  ],
+  "materials": [
+    "copper",
+    "ceramic",
+    "iron",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

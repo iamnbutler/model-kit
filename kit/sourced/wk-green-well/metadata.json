@@ -4,16 +4,15 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Village well",
-  "category": "Architecture",
+  "category": "Garden",
+  "section": "Garden structures",
   "tags": [
-    "green",
-    "well",
-    "water",
-    "windlass",
-    "winch",
-    "bucket",
-    "stone",
-    "village",
+    "well"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A stone well with a tiled canopy, hand crank and bucket hanging from the windlass.",

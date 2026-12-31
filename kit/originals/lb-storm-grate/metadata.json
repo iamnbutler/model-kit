@@ -2,18 +2,16 @@
   "id": "lb-storm-grate",
   "name": "Ten-bar storm grate",
   "category": "Architecture",
+  "section": "Roads & paving",
   "tags": [
-    "rainstorm",
-    "sewer",
-    "gutter",
-    "runoff",
     "drain",
-    "grate",
-    "street",
-    "cast",
-    "iron",
-    "pavement",
-    "ground",
+    "grate"
+  ],
+  "materials": [
+    "stone",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

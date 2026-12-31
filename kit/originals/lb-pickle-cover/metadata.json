@@ -2,25 +2,15 @@
   "id": "lb-pickle-cover",
   "name": "Button lid for a pickle caddy",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "cover",
-    "lidded",
-    "jar",
-    "ginger",
-    "pantry",
-    "ash",
-    "pilot",
-    "grey",
-    "knob",
-    "button",
-    "iron",
-    "glaze",
-    "stoneware",
-    "hearth",
-    "thrown",
-    "pottery",
-    "shop",
-    "ceramic",
+    "jar-lid",
+    "lid"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

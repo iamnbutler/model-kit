@@ -1,20 +1,22 @@
 {
   "id": "lb-wedging-bench",
   "name": "Preparing clay",
-  "category": "Equipment",
+  "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "pottery",
-    "workshop",
-    "wire",
-    "wedging",
-    "brush",
-    "bench",
-    "artisan",
+    "workbench",
+    "wedging-table"
+  ],
+  "materials": [
+    "wood",
     "clay",
-    "ceramic",
+    "metal",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

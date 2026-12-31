@@ -2,17 +2,15 @@
   "id": "lb-wash-brush",
   "name": "Slip wash brush",
   "category": "Tools",
+  "section": "Painting",
   "tags": [
-    "art",
-    "ceramics",
-    "slip",
-    "wash",
-    "glaze",
-    "paint",
-    "flat",
-    "hake",
-    "brush",
-    "bristles",
+    "paintbrush"
+  ],
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

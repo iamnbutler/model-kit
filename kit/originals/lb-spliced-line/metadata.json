@@ -2,17 +2,14 @@
   "id": "lb-spliced-line",
   "name": "Mooring line",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "rope",
-    "mooring",
-    "line",
-    "dock",
-    "boat",
-    "yacht",
-    "hawser",
-    "hemp",
-    "spliced",
-    "loop",
+    "mooring-line"
+  ],
+  "materials": [
+    "rope"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

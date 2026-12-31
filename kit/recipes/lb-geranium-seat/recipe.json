@@ -1,28 +1,20 @@
 {
   "id": "lb-geranium-seat",
   "name": "Geranium seat",
-  "category": "Architecture",
+  "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "garden",
-    "limestone",
     "bench",
-    "seat",
-    "outdoor",
-    "square",
-    "geranium",
-    "flowers",
-    "pot",
-    "stone",
-    "street",
-    "terrace",
-    "planter",
-    "red",
-    "plant",
-    "low-poly",
-    "room",
-    "distant"
+    "planter"
   ],
-  "kind": "recipe",
+  "materials": [
+    "stone",
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

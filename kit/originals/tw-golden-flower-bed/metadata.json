@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Golden flower bed",
   "category": "Garden",
+  "section": "Beds & borders",
   "tags": [
-    "golden",
-    "flower",
-    "bed",
-    "flowers",
-    "planter",
-    "raised",
-    "timber",
-    "daisies",
+    "flower-bed"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Yellow flowers in a wooden raised bed.",

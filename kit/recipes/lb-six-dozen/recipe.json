@@ -2,21 +2,19 @@
   "id": "lb-six-dozen",
   "name": "Six dozen milk jugs",
   "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "order",
-    "batch",
-    "drying",
-    "table",
-    "pottery",
-    "jugs",
-    "kiln",
-    "warehouse",
-    "rack",
-    "cart",
-    "ceramics",
+    "trolley",
+    "jug"
+  ],
+  "materials": [
+    "wood",
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -2,18 +2,11 @@
   "id": "lb-gold-pear",
   "name": "Russet-cheek pear",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "fruit",
-    "pear",
-    "gold",
-    "freckle",
-    "russet",
-    "pantry",
-    "summer",
-    "orchard",
-    "market",
-    "bough",
-    "basket",
+    "pear"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

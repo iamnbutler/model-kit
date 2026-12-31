@@ -2,20 +2,15 @@
   "id": "lb-scallop-steamer",
   "name": "Low cane steamer chair",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "steamer",
     "chair",
-    "wicker",
-    "recliner",
-    "rattan",
-    "low",
-    "cane",
-    "chaise",
-    "compact",
-    "veranda",
-    "lounge",
-    "seat",
-    "scroll",
+    "steamer-chair"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

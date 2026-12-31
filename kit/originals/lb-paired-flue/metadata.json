@@ -2,15 +2,15 @@
   "id": "lb-paired-flue",
   "name": "Pair of chimney pots",
   "category": "Architecture",
+  "section": "Chimneys",
   "tags": [
-    "terracotta",
+    "chimney"
+  ],
+  "materials": [
     "brick",
-    "chimney",
-    "pot",
-    "fireplace",
-    "flue",
-    "stack",
-    "roof",
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

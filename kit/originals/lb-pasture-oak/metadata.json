@@ -14,15 +14,9 @@
   "description": "A broad old oak with a low left limb, gnarled forks and seven exposed roots. Plant at the root flare.",
   "tags": [
     "tree",
-    "trees",
-    "woodland",
-    "forest",
-    "environment",
-    "oak",
-    "broadleaf",
-    "ancient",
-    "spreading",
-    "meadow",
+    "broadleaf"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

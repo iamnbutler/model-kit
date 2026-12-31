@@ -2,18 +2,15 @@
   "id": "lb-bridge-plate",
   "name": "River crossing plate",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "plate",
-    "blue",
-    "bridge",
-    "china",
-    "pottery",
-    "willow",
-    "river",
+    "plate"
+  ],
+  "materials": [
     "ceramic",
-    "cobalt",
-    "landscape",
-    "dinner",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

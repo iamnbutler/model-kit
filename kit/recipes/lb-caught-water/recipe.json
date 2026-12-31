@@ -2,20 +2,20 @@
   "id": "lb-caught-water",
   "name": "Rain in a copper pan",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "pan",
-    "saucepan",
-    "kitchen",
-    "tool",
-    "water",
+    "saucepan"
+  ],
+  "materials": [
     "copper",
-    "rain",
-    "drop",
-    "ripple",
-    "animation",
+    "tin",
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

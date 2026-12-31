@@ -2,16 +2,15 @@
   "id": "lb-plaster-soffit",
   "name": "Timber floor with lime soffit",
   "category": "Architecture",
+  "section": "Floors & ceilings",
   "tags": [
-    "timber",
-    "floor",
-    "building",
-    "storey",
+    "floor"
+  ],
+  "materials": [
     "wood",
-    "ceiling",
-    "underside",
-    "partition",
-    "interior",
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

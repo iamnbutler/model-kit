@@ -4,15 +4,17 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Wash basin",
-  "category": "Kitchen",
+  "category": "Household",
+  "section": "Bath & washroom",
   "tags": [
-    "wash",
-    "basin",
-    "bowl",
-    "ceramic",
-    "china",
-    "stylized",
-    "low-poly"
+    "washbasin"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Wash basin with a bottom-centre pivot. 61 × 17.5 × 61 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

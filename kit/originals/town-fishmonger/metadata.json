@@ -2,6 +2,7 @@
   "id": "town-fishmonger",
   "name": "Fishmonger",
   "category": "Buildings",
+  "section": "Shops",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,17 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_shops.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
   "description": "A zinc counter of fresh fish sits in the shade of a deep copper hood.",
   "tags": [
-    "fishmonger",
-    "fish",
-    "seafood",
     "shop",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "fishmonger"
+  ],
+  "materials": [
+    "wood",
+    "copper"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life"
+    "stylized"
   ],
   "preview": {
     "azimuth": 37,

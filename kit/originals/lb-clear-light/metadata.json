@@ -2,19 +2,16 @@
   "id": "lb-clear-light",
   "name": "Tall shop window",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "shop",
     "window",
-    "single",
-    "pane",
-    "light",
-    "sidelight",
-    "oak",
-    "fanlight",
-    "reveal",
-    "display",
-    "glass",
-    "street",
+    "shopfront"
+  ],
+  "materials": [
+    "wood",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

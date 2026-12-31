@@ -3,18 +3,16 @@
   "kind": "model",
   "name": "Garland scallop edging",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
-    "trim",
-    "lace",
     "edging",
-    "scallop",
-    "floral",
-    "garland",
-    "picot"
+    "scallop"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Five broad scallops to the repeat, with six-petal flowers, solid leaves and a heavy corded garland on net. 33.75 mm deep, repeating every 180 mm along its length.",
   "origin": "original",

@@ -3,18 +3,16 @@
   "kind": "model",
   "name": "Star brocade band",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
-    "trim",
-    "brocade",
-    "band",
-    "ribbon",
-    "stars",
-    "metallic thread",
-    "scrolls"
+    "border",
+    "brocade"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Open metallic frames and eight-point stars linked by curling scrolls along plain cloth, with a row of small studs inside each piped edge. 36 mm deep, repeating every 195 mm along its length.",
   "origin": "original",

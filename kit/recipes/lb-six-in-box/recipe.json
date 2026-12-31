@@ -2,26 +2,22 @@
   "id": "lb-six-in-box",
   "name": "Brushes and pencils",
   "category": "Tools",
+  "section": "Painting",
   "tags": [
-    "brush",
+    "paintbrush",
     "pencil",
-    "paintbox",
-    "drawing",
-    "paint",
-    "storage",
-    "supplies",
-    "wood",
-    "cedar",
-    "sable",
-    "round",
-    "miniature",
-    "pigment",
-    "low-poly",
-    "sliding",
-    "movement",
-    "lid"
+    "case"
   ],
-  "kind": "recipe",
+  "materials": [
+    "wood",
+    "metal",
+    "fabric",
+    "brass"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -2,17 +2,14 @@
   "id": "lb-salt-spoon",
   "name": "Small silver spoon",
   "category": "Kitchen",
+  "section": "Cutlery & utensils",
   "tags": [
-    "tea",
-    "salt",
-    "coffee",
-    "silver",
-    "spoon",
-    "sugar",
-    "egg",
-    "cutlery",
-    "plate",
-    "kitchen",
+    "spoon"
+  ],
+  "materials": [
+    "silver"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

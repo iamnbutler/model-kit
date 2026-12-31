@@ -1,19 +1,24 @@
 {
   "id": "desk-writing",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Desk with an open journal",
-  "category": "Furniture",
+  "category": "Interiors",
+  "section": "Desks & studies",
   "description": "A writing desk with a cushion chair, ink, a cup of pencils, a notebook and flowers.",
   "tags": [
     "desk",
-    "open",
-    "journal",
-    "office",
-    "notebook",
-    "diary",
-    "writing"
+    "journal"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "paper",
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

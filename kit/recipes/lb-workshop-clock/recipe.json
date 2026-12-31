@@ -1,25 +1,21 @@
 {
   "id": "lb-workshop-clock",
   "name": "Ten past ten",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Clocks",
   "tags": [
-    "time",
-    "wall",
-    "clock",
-    "regulator",
-    "pendant",
-    "pendulum",
-    "walnut",
-    "case",
-    "hands",
-    "roman",
-    "numerals",
-    "face",
-    "tick",
-    "mechanism",
+    "wall-clock",
+    "pendulum"
+  ],
+  "materials": [
+    "steel",
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

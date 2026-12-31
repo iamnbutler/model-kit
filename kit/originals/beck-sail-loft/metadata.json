@@ -2,6 +2,7 @@
   "id": "beck-sail-loft",
   "name": "Boathouse and sail loft",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -13,23 +14,15 @@
   "description": "Sage boards and a copper sailboat vane above wide double doors. Oars dry on one wall and coils of line hang from pegs on the other.",
   "tags": [
     "boathouse",
-    "workshop",
-    "sailmaker",
-    "loft",
-    "oars",
-    "quay",
-    "waterfront",
-    "rope",
-    "buoy",
-    "vane",
-    "cedar",
-    "beckford",
-    "building",
-    "town",
-    "village",
-    "architecture",
-    "stylized",
-    "low-poly"
+    "sail-loft"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "preview": {
     "azimuth": 32,

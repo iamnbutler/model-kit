@@ -11,6 +11,8 @@ from functools import lru_cache, partial
 from itertools import pairwise
 from math import cos, sin, tau
 from pathlib import Path
+
+from catalog_fields import classification
 from random import Random
 
 import numpy as np
@@ -448,8 +450,7 @@ def main():
         meta = {
             "id": key,
             "name": name,
-            "kind": "model",
-            "category": "Architecture",
+            **classification(key),
             "origin": "original",
             "scale": "Metres, Y up.",
             "createdFor": "Model Kit",
@@ -458,7 +459,6 @@ def main():
             "license": "CC0-1.0",
             "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_close.py.",
             "description": desc,
-            "tags": ["beckford", *tags.split(), "stylized", "low-poly"],
             "placement": placement,
             "preview": dict(zip(("azimuth", "elevation"), view)),
             "defaultState": choices[0][0],

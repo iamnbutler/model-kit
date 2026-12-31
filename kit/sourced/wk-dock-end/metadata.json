@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Dock end with ladder",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "dock",
-    "end",
-    "pier",
-    "jetty",
-    "ladder",
-    "posts",
-    "harbour",
-    "waterfront",
+    "dock"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A half span closes the dock with two capped posts and a ladder into the water.",

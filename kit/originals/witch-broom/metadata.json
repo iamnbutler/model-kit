@@ -2,7 +2,8 @@
   "kind": "model",
   "id": "witch-broom",
   "name": "Birch besom",
-  "category": "Tools",
+  "category": "Household",
+  "section": "Cleaning & laundry",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,17 +13,16 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "Birch twigs bound with ribbon to a crooked handle. Tip it about the foot to lean it on a wall.",
   "tags": [
-    "witch",
-    "broom",
-    "besom",
-    "sweep",
-    "twig",
-    "handle",
-    "magic",
-    "spooky",
-    "fantasy",
+    "broom"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 18,

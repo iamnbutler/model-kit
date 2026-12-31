@@ -1,20 +1,15 @@
 {
   "id": "lb-clay-batt",
   "name": "Washed kiln shelf",
-  "category": "Tools",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "ceramic",
-    "fireclay",
-    "kiln",
-    "workshop",
-    "grog",
-    "pottery",
-    "shelf",
-    "slab",
-    "batt",
-    "bat",
-    "furniture",
-    "rack",
+    "kiln-shelf"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

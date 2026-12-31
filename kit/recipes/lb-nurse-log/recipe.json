@@ -3,7 +3,7 @@
   "name": "Life around a fallen birch",
   "category": "Nature",
   "section": "Forest floor",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -13,14 +13,14 @@
   "provenance": "Original arrangement of Model Kit parts.",
   "description": "Moss, fungi and young plants around the shaded side of a fallen birch.",
   "tags": [
-    "landscape",
-    "environment",
-    "fungi",
-    "moss",
-    "fern",
-    "sapling",
-    "log",
-    "mushrooms",
+    "fallen-tree",
+    "mushroom",
+    "moss"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

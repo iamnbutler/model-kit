@@ -1,22 +1,15 @@
 {
   "id": "lb-garden-border",
   "name": "Flowering border seat",
-  "category": "Architecture",
+  "category": "Garden",
+  "section": "Beds & borders",
   "tags": [
-    "garden",
-    "limestone",
-    "geranium",
-    "seat",
-    "wall",
-    "street",
-    "pot",
-    "red",
-    "flowers",
-    "far",
-    "park",
-    "distant",
-    "foliage",
-    "row",
+    "flower-bed"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

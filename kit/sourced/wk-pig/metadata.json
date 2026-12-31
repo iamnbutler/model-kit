@@ -5,15 +5,12 @@
   "scale": "Metres, Y up.",
   "name": "Farm pig",
   "category": "Nature",
+  "section": "Wildlife",
   "description": "A rose-coloured pig with a blunt snout, pointed ears and a curled tail.",
   "tags": [
-    "farm",
-    "pig",
-    "farmyard",
-    "animal",
-    "livestock",
-    "pigpen",
-    "world-kit",
+    "pig"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

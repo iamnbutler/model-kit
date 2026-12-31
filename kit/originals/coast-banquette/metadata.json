@@ -3,21 +3,17 @@
   "kind": "model",
   "name": "Rolled velvet banquette",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "green",
-    "velvet",
-    "train",
-    "railway",
-    "sofa",
-    "seat",
-    "carriage",
-    "brass",
-    "footrest",
-    "upholstered",
-    "bench",
-    "saloon",
-    "settee",
-    "coast-express",
+    "banquette",
+    "bench"
+  ],
+  "materials": [
+    "fabric",
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Seven piped channels, rounded arms and a brass foot rail on turned feet. Faces +Z.",

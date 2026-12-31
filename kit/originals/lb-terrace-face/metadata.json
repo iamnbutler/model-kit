@@ -2,27 +2,17 @@
   "id": "lb-terrace-face",
   "name": "Retaining wall in honey stone",
   "category": "Materials",
+  "section": "Wall finishes",
   "alsoIn": [
     "Architecture"
   ],
-  "section": "Wall finishes",
   "tags": [
-    "stone",
-    "summer",
-    "street",
-    "ashlar",
-    "masonry",
-    "ochre",
-    "limestone",
-    "terrace",
-    "bank",
-    "retaining",
-    "abutment",
-    "cliff",
-    "slope",
-    "downhill",
-    "terrain",
-    "wall",
+    "retaining-wall"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -4,17 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Round scent bottle",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Grooming",
   "tags": [
-    "round",
-    "scent",
-    "bottle",
-    "cottage",
-    "stylized",
-    "perfume",
-    "glass",
-    "blue",
-    "gold"
+    "perfume-bottle"
+  ],
+  "materials": [
+    "glass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Round scent bottle with a bottom-centre pivot. 12 × 20.9 × 12 cm (width, height, depth).",
   "source": "Thimblewick",

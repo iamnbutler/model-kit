@@ -2,19 +2,14 @@
   "id": "lb-wove-sheet",
   "name": "Ivory drawing paper",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
-    "paper",
-    "page",
-    "sheet",
-    "loose",
-    "stationery",
-    "drawing",
-    "sketch",
-    "note",
-    "leaf",
-    "wove",
-    "artist",
-    "tear",
+    "drawing-sheet"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

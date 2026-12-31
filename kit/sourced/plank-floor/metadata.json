@@ -5,14 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Timber floor",
   "category": "Architecture",
+  "section": "Floors & ceilings",
   "description": "A timber room section with its installation pivot.",
   "tags": [
-    "timber",
-    "floor",
-    "interior",
-    "wood",
-    "modular",
-    "detailed"
+    "floor"
+  ],
+  "materials": [
+    "wood"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Old Wooden Floor 01 by Charlotte Baglioni and Dario Barresi, Oak Veneer 01 by Jenelle van Heerden.",

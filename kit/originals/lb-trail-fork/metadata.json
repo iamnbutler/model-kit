@@ -14,16 +14,9 @@
   "description": "A Y junction from −Z to both X edges. Four-metre square centred at grass level. Rotate in quarter turns.",
   "tags": [
     "path",
-    "trail",
-    "footpath",
-    "terrain",
-    "tile",
-    "road",
-    "paving",
-    "flagstone",
-    "modular",
-    "grass",
-    "environment",
+    "fork"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

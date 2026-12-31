@@ -5,11 +5,13 @@
   },
   "id": "mb-rail-fence",
   "name": "Braced rail fence",
-  "category": "Garden",
+  "category": "Architecture",
+  "section": "Fences & gates",
   "tags": [
-    "fence",
-    "rails",
-    "timber"
+    "fence"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "Two bays with a diagonal end brace. Ground pivot between the outer posts, 2.86 m apart along X.",
   "license": "CC0-1.0",

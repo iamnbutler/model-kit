@@ -3,16 +3,15 @@
   "kind": "model",
   "name": "Sliding barrel bolt",
   "category": "Hardware",
+  "section": "Locks & keys",
   "tags": [
-    "bolt",
-    "brass",
-    "hardware",
-    "door",
     "latch",
-    "privacy",
-    "sliding",
-    "lock",
-    "coast-express",
+    "bolt"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A polished 46 mm throw bolt and receiver on screw plates. Fixed back at Z zero.",

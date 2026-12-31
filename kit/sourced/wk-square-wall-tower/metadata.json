@@ -5,14 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Square wall tower",
   "category": "Buildings",
+  "section": "Towers",
   "tags": [
     "tower",
-    "wall",
-    "castle",
-    "town",
-    "square",
-    "room",
-    "battlements",
+    "watchtower"
+  ],
+  "materials": [
+    "wood",
+    "slate",
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A guard tower with a banner over the door. Add a timber lookout with a hipped or gabled roof, or a slate pyramid with a dormer.",

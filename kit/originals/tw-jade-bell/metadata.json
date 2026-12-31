@@ -4,16 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Jade bell",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Bells",
   "tags": [
-    "jade",
-    "bell",
+    "bell"
+  ],
+  "materials": [
     "bronze",
-    "hanging",
-    "brass",
-    "temple",
-    "chime",
-    "church",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A flared green bell with a bronze clapper and golden bands.",

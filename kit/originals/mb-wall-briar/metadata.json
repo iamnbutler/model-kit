@@ -6,11 +6,9 @@
   "id": "mb-wall-briar",
   "name": "Flowering wall briar",
   "category": "Nature",
+  "section": "Vines",
   "tags": [
-    "briar",
-    "climbing",
-    "flowers",
-    "rose"
+    "briar"
   ],
   "description": "Folded leaves and coral blossoms on a trained cane. Set the root at the foot of a wall facing +Z.",
   "license": "CC0-1.0",

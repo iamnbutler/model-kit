@@ -5,17 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Yellow pencil",
   "category": "Stationery",
+  "section": "Writing supplies",
   "description": "A sharpened hexagonal pencil with a banded ferrule and pink eraser. The graphite tip points along −X.",
   "tags": [
-    "yellow",
-    "pencil",
+    "pencil"
+  ],
+  "materials": [
     "wood",
-    "sharpened",
-    "graphite",
-    "stationery",
-    "drawing",
-    "rubber",
-    "eraser",
+    "rubber"
+  ],
+  "styles": [
     "stylized"
   ],
   "source": "Thimblewick",

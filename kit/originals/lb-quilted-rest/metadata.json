@@ -2,18 +2,15 @@
   "id": "lb-quilted-rest",
   "name": "Diamond-stitched headrest",
   "category": "Textiles",
+  "section": "Cushions",
   "tags": [
-    "pillow",
-    "cushion",
     "headrest",
-    "quilting",
-    "daybed",
-    "ecru",
-    "linen",
-    "welt",
-    "sofa",
-    "bed",
-    "bolster",
+    "cushion"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

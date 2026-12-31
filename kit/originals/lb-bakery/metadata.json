@@ -2,34 +2,17 @@
   "id": "lb-bakery",
   "name": "Bakery with a side hatch",
   "category": "Buildings",
+  "section": "Shops",
   "tags": [
     "shop",
-    "bakery",
-    "bread",
-    "street",
-    "square",
-    "service",
-    "alley",
-    "hatch",
-    "building",
-    "shopfront",
-    "buns",
-    "baker",
-    "timber",
-    "framing",
-    "roof",
-    "terrace",
-    "town",
-    "food",
-    "animated",
-    "door",
-    "low-poly",
-    "gable",
-    "windows",
-    "corner",
-    "facade",
-    "distance",
-    "lod"
+    "bakery"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "kind": "model",
   "origin": "original",

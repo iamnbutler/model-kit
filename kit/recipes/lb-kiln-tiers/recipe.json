@@ -1,20 +1,19 @@
 {
   "id": "lb-kiln-tiers",
   "name": "Three kiln shelves",
-  "category": "Tools",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
     "kiln",
-    "workshop",
-    "furniture",
-    "shelf",
-    "batt",
-    "ceramic",
-    "props",
-    "rack",
-    "pottery",
+    "shelf"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

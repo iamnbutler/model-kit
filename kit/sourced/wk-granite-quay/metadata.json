@@ -5,18 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "High granite quay",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
-    "granite",
-    "quay",
-    "stone",
-    "seawall",
-    "steps",
-    "culvert",
-    "retaining",
-    "wall",
-    "harbour",
-    "waterfront",
-    "dock",
+    "quay"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Five courses of granite with a heavy coping, tide-dark courses and patches of wrack.",

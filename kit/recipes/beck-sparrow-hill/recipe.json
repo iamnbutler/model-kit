@@ -1,35 +1,25 @@
 {
   "id": "beck-sparrow-hill",
   "name": "Sparrow Hill",
-  "kind": "recipe",
+  "kind": "scene",
   "category": "Buildings",
+  "section": "Streets & squares",
   "origin": "original",
   "scale": "Metres, Y up.",
   "description": "A double bend climbs past a clockmaker’s bow window and a potter’s shop. Follow the pebble road up to the coach arch or slip through the green wicket into the elm court.",
   "tags": [
-    "beckford",
     "street",
-    "elm",
-    "timber",
-    "historic",
-    "hill",
-    "apothecary",
-    "coach",
-    "arch",
+    "courtyard"
+  ],
+  "materials": [
+    "wood",
     "brick",
-    "flint",
-    "cobbles",
-    "pebble",
-    "shops",
-    "pavement",
-    "slope",
-    "town",
-    "clockmaker",
-    "garden",
-    "hinged",
-    "gate",
-    "stylized",
-    "low-poly"
+    "stone",
+    "glass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "credit": "Model Kit workshop. Individual models retain their credits.",
   "source": "Model Kit workshop",

@@ -1,21 +1,15 @@
 {
   "id": "lb-shelf-turnings",
   "name": "Six rows of clay pots",
-  "category": "Objects",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "display",
-    "pottery",
-    "jars",
-    "shelves",
-    "drying",
-    "shop",
-    "brush",
-    "tray",
-    "window",
-    "card",
-    "impostor",
-    "normal",
-    "silhouette",
+    "pottery-display"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

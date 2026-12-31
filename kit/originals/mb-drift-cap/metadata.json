@@ -6,11 +6,12 @@
   "id": "mb-drift-cap",
   "name": "Housed oak cap",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "mining",
-    "timber",
-    "shoring",
-    "oak"
+    "beam"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "Twin seats in the lower edge of a 5.68 m beam. Pivot at the centre, length along X.",
   "license": "CC0-1.0",

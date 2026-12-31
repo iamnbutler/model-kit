@@ -2,24 +2,15 @@
   "id": "lb-oak-peg",
   "name": "Turned coat peg",
   "category": "Hardware",
+  "section": "Rails & hooks",
   "tags": [
-    "single",
     "peg",
-    "spindle",
-    "oak",
-    "wood",
-    "hook",
-    "knob",
-    "apron",
-    "wall",
-    "hanger",
-    "hanging",
-    "wardrobe",
-    "coat",
-    "hat",
-    "clothes",
-    "towel",
-    "workshop",
+    "coat-hook"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

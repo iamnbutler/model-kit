@@ -4,15 +4,18 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Coiled sunhat",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Hats",
   "tags": [
-    "coiled",
     "sunhat",
-    "cottage",
-    "stylized",
+    "hat"
+  ],
+  "materials": [
     "straw",
-    "hat",
-    "ribbon"
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Coiled sunhat with a bottom-centre pivot. 14.3 × 58.4 × 43.4 cm (width, height, depth).",
   "source": "Thimblewick",

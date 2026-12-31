@@ -4,16 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Oval vanity tray",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Grooming",
   "tags": [
-    "oval",
-    "vanity",
-    "tray",
-    "cottage",
-    "stylized",
-    "porcelain",
-    "dish",
-    "dresser"
+    "vanity-tray"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Oval vanity tray with a bottom-centre pivot. 45.4 × 4.2 × 27.4 cm (width, height, depth).",
   "source": "Thimblewick",

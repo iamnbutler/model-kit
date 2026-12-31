@@ -2,18 +2,16 @@
   "id": "lb-brush-box-lid",
   "name": "Inlaid box slide",
   "category": "Tools",
+  "section": "Painting",
   "tags": [
-    "lid",
-    "brush",
-    "paint",
-    "pencil",
-    "inlay",
-    "brass",
-    "slide",
-    "cover",
+    "brush-box-lid",
+    "lid"
+  ],
+  "materials": [
     "wood",
-    "case",
-    "drawing",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -1,7 +1,8 @@
 {
   "id": "loft-jackshaft",
   "kind": "model",
-  "category": "Hardware",
+  "category": "Equipment",
+  "section": "Mill machinery",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,20 +19,12 @@
     "elevation": 17
   },
   "tags": [
-    "watermill",
-    "flour",
-    "grain",
-    "mill",
-    "gear",
-    "shaft",
+    "jackshaft"
+  ],
+  "materials": [
     "wood",
-    "oak",
-    "arbor",
-    "spindle",
-    "key",
-    "axle",
-    "machinery",
-    "drive"
+    "iron",
+    "bronze"
   ],
   "placement": {
     "Origin": "Centre of the first end",

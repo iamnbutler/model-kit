@@ -13,13 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Small cream seed heads on a close clump of dune grass.",
   "tags": [
-    "grass",
-    "grasses",
-    "meadow",
-    "tuft",
-    "groundcover",
-    "environment",
-    "tail",
+    "grass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

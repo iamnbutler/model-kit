@@ -3,16 +3,14 @@
   "kind": "model",
   "name": "Fan pattern moquette",
   "category": "Textiles",
+  "section": "Rugs & mats",
   "tags": [
-    "railway",
-    "train",
-    "carpet",
-    "textile",
-    "rug",
-    "patterned",
-    "fan",
-    "floor",
-    "coast-express",
+    "carpet"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Wine-coloured carpet over a rigid deck. The 2.70 m edge starts at Z zero.",

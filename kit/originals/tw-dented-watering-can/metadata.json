@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Dented watering can",
   "category": "Garden",
+  "section": "Farm equipment",
   "tags": [
-    "dented",
-    "watering",
-    "can",
-    "water",
-    "pot",
-    "brass",
-    "tools",
-    "green",
+    "watering-can"
+  ],
+  "materials": [
     "metal",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A sage watering can with a dented side and hoop handle.",

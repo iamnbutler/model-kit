@@ -3,6 +3,7 @@
   "id": "witch-pumpkin-lantern",
   "name": "Carved pumpkin lantern",
   "category": "Lighting",
+  "section": "Lanterns",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,16 +13,14 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "A hollow pumpkin with a crooked grin, cut right through its thick flesh. A green squash sits beside it. The face looks along +Z.",
   "tags": [
-    "witch",
-    "pumpkin",
-    "jack-o-lantern",
-    "halloween",
-    "gourd",
-    "carved",
-    "spooky",
-    "fantasy",
+    "lantern",
+    "jack-o-lantern"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 12,

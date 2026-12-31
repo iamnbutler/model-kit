@@ -1,15 +1,13 @@
 {
   "id": "vale-clawfoot",
   "name": "Roll-top slipper bath",
-  "category": "Furniture",
+  "category": "Household",
+  "section": "Bath & washroom",
   "tags": [
-    "clawfoot",
-    "bath",
-    "tub",
-    "bathtub",
+    "bathtub"
+  ],
+  "materials": [
     "enamel",
-    "bathroom",
-    "plumbing",
     "brass"
   ],
   "description": "A raised slipper end, four cast claw feet, a ring plug and a pair of brass risers. Fit taps on the right.",

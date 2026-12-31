@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Folded floral linen",
   "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "folded",
-    "floral",
-    "linen",
-    "cottage",
-    "stylized",
-    "cloth",
-    "fabric",
-    "sewing"
+    "folded-cloth"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Folded floral linen with a bottom-centre pivot. 33.3 × 5 × 29.8 cm (width, height, depth).",
   "source": "Thimblewick",

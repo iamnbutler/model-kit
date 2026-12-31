@@ -3,22 +3,15 @@
   "kind": "model",
   "name": "Slate roof with a gable walk",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "slate",
     "roof",
-    "ridge",
-    "walk",
-    "gable",
-    "lead",
-    "timber",
-    "rafters",
-    "ladder",
-    "loft",
-    "attic",
-    "hatch",
-    "cutaway",
-    "gutter",
-    "joists"
+    "gable"
+  ],
+  "materials": [
+    "wood",
+    "slate",
+    "lead"
   ],
   "description": "A cut section of slate roof with a flat lead walk, hinged access hatch, ladder, pegged oak rafters and half-round gutters. The openings take a round window and a chimney.",
   "origin": "original",

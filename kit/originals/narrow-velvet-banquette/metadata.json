@@ -2,6 +2,7 @@
   "id": "narrow-velvet-banquette",
   "kind": "model",
   "category": "Furniture",
+  "section": "Seating",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,18 +19,13 @@
     "elevation": 21
   },
   "tags": [
-    "railway",
-    "train",
     "banquette",
-    "seat",
-    "bench",
-    "bottle",
-    "green",
-    "velvet",
-    "moquette",
-    "pocket",
-    "chair",
-    "cushion"
+    "bench"
+  ],
+  "materials": [
+    "fabric",
+    "wood",
+    "brass"
   ],
   "placement": {
     "Origin": "Centre of base on the floor",

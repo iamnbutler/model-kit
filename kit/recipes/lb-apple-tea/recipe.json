@@ -1,21 +1,20 @@
 {
   "id": "lb-apple-tea",
   "name": "Apple and two teas",
-  "category": "Kitchen",
+  "category": "Vignettes",
+  "section": "Meals & drinks",
   "tags": [
     "tea",
-    "green",
-    "apples",
-    "snack",
-    "kitchen",
-    "table",
-    "cups",
-    "place",
-    "setting",
-    "afternoon",
+    "apple"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

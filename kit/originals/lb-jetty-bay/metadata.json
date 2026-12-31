@@ -2,17 +2,15 @@
   "id": "lb-jetty-bay",
   "name": "Jetty deck bay",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
     "dock",
-    "pier",
-    "deck",
-    "weathered",
-    "planks",
-    "timber",
-    "landing",
-    "jetty",
-    "quay",
-    "modular",
+    "jetty"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -4,16 +4,18 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Braided garden hat",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Hats",
   "tags": [
-    "braided",
-    "garden",
-    "hat",
-    "cottage",
-    "stylized",
-    "straw",
     "sunhat",
-    "ribbon"
+    "hat"
+  ],
+  "materials": [
+    "straw",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Braided garden hat with a bottom-centre pivot. 55.8 × 55.8 × 23.1 cm (width, height, depth).",
   "source": "Thimblewick",

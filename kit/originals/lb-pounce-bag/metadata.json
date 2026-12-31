@@ -2,20 +2,14 @@
   "id": "lb-pounce-bag",
   "name": "Muslin pounce bag",
   "category": "Tools",
+  "section": "Pottery",
   "tags": [
-    "transfer",
-    "pounce",
-    "charcoal",
-    "sketch",
-    "dust",
-    "pattern",
-    "pottery",
-    "chalk",
-    "sewing",
-    "cloth",
-    "bag",
-    "cord",
-    "muslin",
+    "pounce-bag"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -2,20 +2,15 @@
   "id": "lb-oxblood-writing-pad",
   "name": "Oxblood writing pad",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
-    "tooled",
-    "gilt",
-    "border",
-    "leather",
-    "red",
-    "desk",
-    "letter",
-    "blotter",
-    "writing",
-    "pad",
-    "mat",
-    "stationery",
-    "office",
+    "writing-pad"
+  ],
+  "materials": [
+    "paper",
+    "leather"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -13,18 +13,12 @@
   },
   "name": "Potter’s joist floor",
   "category": "Architecture",
+  "section": "Floors & ceilings",
   "tags": [
-    "workshop",
-    "pottery",
-    "studio",
-    "timber",
-    "oak",
-    "floor",
-    "joists",
-    "boards",
-    "cutaway",
-    "platform",
-    "interior"
+    "floor"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "A cut section of scrubbed oak floor with exposed joists, a corner return and a raised loading step. A pale walking path, slip droplets and a damp ring sit in the finish.",
   "placement": {

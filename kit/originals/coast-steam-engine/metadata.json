@@ -3,18 +3,17 @@
   "kind": "model",
   "name": "Six-coupled steam engine",
   "category": "Transport",
+  "section": "Trains",
   "tags": [
-    "railway",
     "train",
     "locomotive",
-    "express",
-    "steam",
-    "engine",
-    "boiler",
+    "steam-engine"
+  ],
+  "materials": [
     "brass",
-    "driving",
-    "wheels",
-    "coast-express",
+    "enamel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A 4-6-0 with green boiler cladding, cab steps, two pilot axles and three coupled driving axles.",

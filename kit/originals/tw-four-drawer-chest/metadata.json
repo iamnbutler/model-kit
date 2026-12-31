@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Four-drawer chest",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
-    "four",
-    "drawer",
-    "chest",
-    "cottage",
-    "stylized",
-    "oak",
-    "dresser",
-    "drawers"
+    "chest-of-drawers"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Four-drawer chest with a bottom-centre pivot. 168 × 96.1 × 65.5 cm (width, height, depth).",
   "source": "Thimblewick",

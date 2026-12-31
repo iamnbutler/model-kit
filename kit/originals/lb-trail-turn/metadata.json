@@ -14,16 +14,9 @@
   "description": "A quarter turn from −Z to +X. Four-metre square centred at grass level. Rotate in quarter turns.",
   "tags": [
     "path",
-    "trail",
-    "footpath",
-    "terrain",
-    "tile",
-    "road",
-    "paving",
-    "flagstone",
-    "modular",
-    "grass",
-    "environment",
+    "corner"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

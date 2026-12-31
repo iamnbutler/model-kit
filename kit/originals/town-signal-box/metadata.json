@@ -2,6 +2,7 @@
   "id": "town-signal-box",
   "name": "Railway signal box",
   "category": "Buildings",
+  "section": "Stations",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,26 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_trades.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
   "description": "A red semaphore arm rises from the landing outside a glazed control room.",
   "tags": [
-    "signal",
-    "box",
     "railway",
-    "train",
-    "semaphore",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "signal-box"
+  ],
+  "materials": [
+    "wood",
+    "glass"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life",
-    "weathered",
-    "neglected",
-    "derelict",
-    "ruined",
-    "ruins",
-    "abandoned",
-    "overgrown",
-    "ivy"
+    "stylized"
   ],
   "preview": {
     "azimuth": -32,

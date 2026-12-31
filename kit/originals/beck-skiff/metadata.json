@@ -2,6 +2,7 @@
   "id": "beck-skiff",
   "name": "Kingfisher rowing skiff",
   "category": "Transport",
+  "section": "Boats",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,17 +13,14 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
   "description": "A clinker-built pleasure boat with blue strakes, a slim gold rubbing rail and varnished thwarts.",
   "tags": [
-    "beckford",
-    "river",
     "boat",
-    "rowing",
     "skiff",
-    "oar",
-    "clinker",
-    "rowboat",
-    "blue",
-    "boatyard",
-    "punt",
+    "rowboat"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

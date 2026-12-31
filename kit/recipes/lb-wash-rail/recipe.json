@@ -2,20 +2,20 @@
   "id": "lb-wash-rail",
   "name": "Towel by the sink",
   "category": "Textiles",
+  "section": "Towels",
   "tags": [
-    "roller",
-    "hand",
     "towel",
-    "bathroom",
+    "rail"
+  ],
+  "materials": [
+    "wood",
     "brass",
-    "washroom",
-    "kitchen",
-    "cotton",
-    "wall",
-    "bar",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

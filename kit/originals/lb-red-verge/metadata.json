@@ -2,23 +2,16 @@
   "id": "lb-red-verge",
   "name": "Gable and pantile verge",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "workshop",
     "roof",
-    "pottery",
+    "gable"
+  ],
+  "materials": [
     "clay",
-    "fired",
-    "terracotta",
-    "red",
-    "gable",
-    "tile",
-    "pantile",
-    "slate",
-    "pitched",
-    "gutter",
-    "eave",
-    "building",
-    "modular",
+    "lead"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

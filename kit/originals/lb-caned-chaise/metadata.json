@@ -2,20 +2,15 @@
   "id": "lb-caned-chaise",
   "name": "Rolled-arm chaise",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "chaise",
-    "longue",
-    "daybed",
+    "chaise"
+  ],
+  "materials": [
     "wicker",
-    "rattan",
-    "bent",
-    "wood",
-    "cane",
-    "lounge",
-    "reed",
-    "seat",
-    "veranda",
-    "armchair",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

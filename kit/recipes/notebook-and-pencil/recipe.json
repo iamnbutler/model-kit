@@ -1,20 +1,24 @@
 {
   "id": "notebook-and-pencil",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Notebook and pencil",
   "category": "Stationery",
+  "section": "Books & journals",
   "description": "An open ruled notebook with a yellow pencil beside the page.",
   "tags": [
     "notebook",
-    "pencil",
-    "journal",
-    "desk",
-    "writing",
-    "sketchbook",
+    "pencil"
+  ],
+  "materials": [
     "paper",
-    "graphite"
+    "leather",
+    "wood",
+    "rubber"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

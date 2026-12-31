@@ -13,13 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Glossy woodland leaves splay out from a low crown beneath forked brown flowers.",
   "tags": [
-    "grass",
-    "grasses",
-    "meadow",
-    "tuft",
-    "groundcover",
-    "environment",
-    "rush",
+    "rush"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

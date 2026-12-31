@@ -13,17 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "A low drift of lobed leaves in rust and gold, scattered in an oval around the origin.",
   "tags": [
-    "forest",
-    "floor",
-    "woodland",
-    "groundcover",
-    "environment",
-    "oak",
     "leaf",
-    "leaves",
-    "litter",
-    "autumn",
-    "fall",
+    "litter"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

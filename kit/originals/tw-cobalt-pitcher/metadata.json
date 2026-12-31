@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Cobalt pitcher",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "cobalt",
-    "pitcher",
-    "jug",
-    "ceramic",
-    "stylized",
-    "market"
+    "jug"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Cobalt pitcher with a bottom-centre pivot. 31.4 × 27.3 × 24 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

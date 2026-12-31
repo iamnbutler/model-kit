@@ -3,6 +3,7 @@
   "id": "witch-gloam-tree",
   "name": "Gloaming tree",
   "category": "Nature",
+  "section": "Trees",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,19 +13,14 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "A bowed forest tree with uneven violet crowns and two curled lower limbs.",
   "tags": [
-    "witch",
-    "tree",
-    "forest",
-    "purple",
-    "violet",
-    "broadleaf",
-    "twilight",
-    "spooky",
-    "fantasy",
-    "low-poly",
-    "stylized"
+    "tree"
   ],
-  "section": "Trees",
+  "styles": [
+    "low-poly",
+    "stylized",
+    "fantasy",
+    "spooky"
+  ],
   "preview": {
     "azimuth": 20,
     "elevation": 12

@@ -13,16 +13,12 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Rounded blocks ride high on an uneven base. The top block leans to the left. Set the base at ground level.",
   "tags": [
-    "rock",
-    "rocks",
-    "stone",
-    "formation",
-    "environment",
-    "granite",
-    "boulders",
-    "summit",
-    "weathered",
-    "pile",
+    "tor"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

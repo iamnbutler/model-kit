@@ -5,13 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Wildflower bouquet",
   "category": "Garden",
+  "section": "Flowers & bouquets",
   "tags": [
-    "wildflower",
     "bouquet",
-    "cottage",
-    "stylized",
-    "flowers",
-    "vase"
+    "wildflower"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Wildflower bouquet with a bottom-centre pivot. 38.6 × 60.7 × 41.2 cm (width, height, depth).",
   "source": "Thimblewick",

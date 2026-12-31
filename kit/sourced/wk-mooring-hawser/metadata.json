@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Spliced mooring hawser",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "mooring",
-    "hawser",
-    "line",
+    "mooring-line"
+  ],
+  "materials": [
     "rope",
-    "ship",
-    "eye",
-    "harbour",
-    "waterfront",
-    "dock",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A heavy line from a served eye on the quay to a brass-capped fairlead aboard ship.",

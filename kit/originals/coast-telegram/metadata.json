@@ -3,17 +3,14 @@
   "kind": "model",
   "name": "Express wire form",
   "category": "Stationery",
+  "section": "Letters & post",
   "tags": [
-    "message",
-    "telegram",
-    "mail",
-    "rail",
-    "post",
-    "paper",
-    "stationery",
-    "telegraph",
-    "express",
-    "coast-express",
+    "telegram"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Cream wire form with a ruled border, four gummed message strips and a round dispatch stamp. The address and message fields are blank.",

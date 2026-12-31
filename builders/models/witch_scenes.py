@@ -12,6 +12,8 @@ import sys
 from math import cos, radians, sin
 from pathlib import Path
 
+from catalog_fields import classification
+
 if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
 
@@ -312,11 +314,11 @@ RECIPES = {
 }
 
 
-def common(key, name, category, tags, description, source):
+def common(key, name, description, source):
     return {
         "id": key,
         "name": name,
-        "category": category,
+        **classification(key, recipe=key in RECIPES),
         "origin": "original",
         "scale": "Metres, Y up.",
         "credit": CREDIT,
@@ -325,7 +327,6 @@ def common(key, name, category, tags, description, source):
         "source": source,
         "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
         "description": description,
-        "tags": list(dict.fromkeys(["witch", *tags.split(), "spooky", "fantasy", "low-poly", "stylized"])),
     }
 
 
@@ -344,9 +345,7 @@ def model(dest, key):
 
     module = next(m for m in (witch_hut, witch_cottages, witch_familiars, witch_ground, witch_workshop, witchwood) if key in m.MODELS)
     name, category, section, tags, view, states = MODELS[key]
-    info = {"kind": "model", **common(key, name, category, tags, states[0][2], f"builders/models/{module.__name__}.py")}
-    if section:
-        info["section"] = section
+    info = common(key, name, states[0][2], f"builders/models/{module.__name__}.py")
     info["preview"] = NIGHT_VIEW if view is None else {"azimuth": view[0], "elevation": view[1]}
     if states[0][0]:
         info["defaultState"] = states[0][0]
@@ -367,7 +366,7 @@ def model(dest, key):
 def recipe(dest, key):
     name, category, tags, states = RECIPES[key]
     _, _, text, parts, view = states[0]
-    info = {"kind": "recipe", **common(key, name, category, tags, text, "builders/models/witch_scenes.py"), "preview": view, "parts": parts()}
+    info = {**common(key, name, text, "builders/models/witch_scenes.py"), "preview": view, "parts": parts()}
     info["credit"] = CREDIT + ". Individual models retain their credits."
     if states[0][0]:
         info["defaultState"] = states[0][0]

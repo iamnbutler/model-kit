@@ -2,24 +2,14 @@
   "id": "lb-looped-linen",
   "name": "Loop-fringed linen",
   "category": "Textiles",
+  "section": "Table linens",
   "tags": [
-    "tablecloth",
-    "mat",
-    "flax",
-    "linen",
-    "shelf",
-    "loop",
-    "fringe",
-    "tuck",
-    "threads",
-    "ivory",
-    "dresser",
-    "tea",
-    "table",
-    "runner",
-    "textile",
-    "place",
-    "setting",
+    "placemat"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -3,7 +3,6 @@ pieces with an openwork stitch picked out along the short side. The
 broad lower face lies flat. Both long axes fit a 1.5 m double bed.
 """
 from facing import *
-from build import part
 A=.337
 B=.224
 TRIM='ebcca0';LINEN='fef5df';BASE='e2d3b8';SHADE='c6ac8d';STEM='708f81';BLUE='416889'
@@ -103,6 +102,3 @@ def make(add):
         ('room','Room','Fewer folds and a simpler seam.',lambda:pillow(1)),
         ('distant','Distant','Pale fabric with a rolled edge.',lambda:pillow(2))],
         summary='One closed mesh. The top, seam and flat bottom are modelled. A repeating yarn normal uses its own texture coordinates.')
-    add('pillow-pair','Pillows turned out','Textiles','bedding pillows pair double bed linen',
-         'Two pillows centred on the mattress, each embroidered end facing out.',
-         [part('feather-pillow',-.366,0.,.012,1.68),part('feather-pillow',.366,0.,-.007,177.66)],(32,27))

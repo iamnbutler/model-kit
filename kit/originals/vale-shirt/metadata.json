@@ -1,17 +1,14 @@
 {
   "id": "vale-shirt",
   "name": "Fallen lawn shirt",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "shirt",
-    "ivory",
-    "collar",
-    "buttons",
-    "sleeves",
-    "cuffs",
-    "clothing",
-    "cotton",
-    "floor"
+    "shirt"
+  ],
+  "materials": [
+    "fabric",
+    "shell"
   ],
   "description": "A loose ivory shirt with shell buttons, one bent sleeve, topstitched cuffs and a collar on the fold.",
   "kind": "model",

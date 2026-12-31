@@ -6,10 +6,13 @@
   "id": "mb-greywacke-crow-wing",
   "name": "Crow wing greywacke",
   "category": "Terrain",
+  "section": "Cliffs & caves",
   "tags": [
     "rock",
-    "greywacke",
-    "slab"
+    "outcrop"
+  ],
+  "materials": [
+    "stone"
   ],
   "description": "A weathered greywacke slab with a bevelled crown. Pivot at bottom centre, feature face toward +Z.",
   "license": "CC0-1.0",

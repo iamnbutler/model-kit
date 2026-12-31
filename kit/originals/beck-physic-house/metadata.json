@@ -2,6 +2,7 @@
   "id": "beck-physic-house",
   "name": "Golden mortar apothecary",
   "category": "Buildings",
+  "section": "Shops",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,27 +13,17 @@
   "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
   "description": "A brass mortar marks a herbalist’s door below a stepped brick gable. A dozen coloured bottles catch the light in the green shop window.",
   "tags": [
-    "apothecary",
-    "herbalist",
-    "pharmacy",
-    "chemist",
-    "herbs",
-    "bottle",
-    "medicine",
     "shop",
-    "mortar",
-    "pestle",
-    "stepped",
-    "gable",
+    "apothecary"
+  ],
+  "materials": [
     "brick",
-    "crowsteps",
-    "beckford",
-    "building",
-    "town",
-    "village",
-    "architecture",
-    "stylized",
-    "low-poly"
+    "glass",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "preview": {
     "azimuth": 25,

@@ -1,20 +1,20 @@
 {
   "id": "lb-return-cans",
   "name": "Churns to collect",
-  "category": "Containers",
+  "category": "Vignettes",
+  "section": "Still life",
   "tags": [
-    "milk",
-    "farm",
-    "empty",
-    "dairy",
-    "bottle",
-    "delivery",
-    "can",
-    "churn",
-    "pickup",
+    "milk-churn"
+  ],
+  "materials": [
+    "steel",
+    "tin",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

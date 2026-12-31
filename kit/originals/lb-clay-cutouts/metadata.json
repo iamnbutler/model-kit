@@ -1,21 +1,15 @@
 {
   "id": "lb-clay-cutouts",
   "name": "Earthenware shelf insert",
-  "category": "Objects",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "pottery",
-    "shop",
-    "shelf",
-    "card",
-    "cutout",
-    "impostor",
-    "jars",
-    "silhouette",
-    "clay",
-    "storage",
-    "distant",
-    "crock",
-    "vase",
+    "pottery-display"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

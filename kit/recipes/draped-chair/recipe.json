@@ -1,17 +1,19 @@
 {
   "id": "draped-chair",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Chair with a wool throw",
   "category": "Furniture",
+  "section": "Seating",
   "description": "A spindle chair with indigo wool draped over its back.",
   "tags": [
     "chair",
-    "wool",
-    "throw",
-    "seat",
-    "blanket"
+    "throw"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
   ],
   "parts": [
     {

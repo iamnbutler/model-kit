@@ -1,24 +1,23 @@
 {
   "id": "lb-button-repair",
   "name": "Replacing a button",
-  "category": "Objects",
+  "category": "Vignettes",
+  "section": "Tools & crafts",
   "tags": [
     "button",
-    "sewing",
     "needle",
-    "thread",
-    "silk",
-    "spool",
-    "spare",
-    "thimble",
-    "mending",
-    "repair",
+    "thimble"
+  ],
+  "materials": [
+    "steel",
+    "shell",
     "brass",
-    "needlework",
-    "hemming",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -2,22 +2,19 @@
   "id": "lb-under-the-bough",
   "name": "Under the bough",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
     "teapot",
-    "tea",
-    "pot",
-    "lid",
-    "porcelain",
-    "pearlware",
-    "blue",
-    "cobalt",
-    "china",
-    "floral",
-    "gold",
-    "table",
+    "lid"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -4,17 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Ribbon top hat",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Hats",
   "tags": [
-    "ribbon",
-    "top",
-    "hat",
-    "black",
-    "felt",
-    "tall",
-    "gold",
-    "formal",
-    "costume",
+    "top-hat",
+    "hat"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A high felt crown with a gold band and bow.",

@@ -2,6 +2,7 @@
   "id": "mill-race-bank",
   "kind": "model",
   "category": "Waterfront",
+  "section": "Water",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,19 +19,12 @@
     "elevation": 27
   },
   "tags": [
-    "watermill",
-    "mill",
-    "race",
-    "bank",
-    "stream",
-    "riverbed",
-    "fall",
-    "grass",
+    "mill-race",
+    "bank"
+  ],
+  "materials": [
     "stone",
-    "earth",
-    "cutaway",
-    "section",
-    "channel"
+    "slate"
   ],
   "placement": {
     "Datum": "Shared with mill-race-water and stone-loft-frame",

@@ -2,18 +2,20 @@
   "id": "lb-plate-window",
   "name": "Plate glass display",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "oak",
-    "shop",
-    "glass",
-    "panel",
-    "hatch",
-    "window",
-    "street",
     "display",
+    "window"
+  ],
+  "materials": [
+    "glass",
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

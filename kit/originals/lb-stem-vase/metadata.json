@@ -2,18 +2,14 @@
   "id": "lb-stem-vase",
   "name": "Blue stem vase",
   "category": "Containers",
+  "section": "Vases",
   "tags": [
-    "bud",
-    "vase",
-    "tulip",
-    "pottery",
-    "wheel",
-    "narrow",
-    "cobalt",
-    "flowers",
-    "blue",
-    "bottle",
-    "glaze",
+    "vase"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

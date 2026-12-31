@@ -1,6 +1,6 @@
 {
   "id": "willow-cove",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Willow cove",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -605,18 +605,12 @@
   "category": "Nature",
   "section": "Waterways",
   "tags": [
-    "pond",
-    "water",
-    "cutaway",
-    "bank",
-    "wetland",
     "willow",
-    "mallard",
-    "duckling",
-    "lily",
-    "iris",
-    "rushes",
-    "summer"
+    "pond",
+    "duck"
+  ],
+  "materials": [
+    "stone"
   ],
   "description": "A willow leans over a mallard and four ducklings. A curved cut through the bank and water shows roots growing down to the bed.",
   "preview": {

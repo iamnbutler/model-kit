@@ -2,22 +2,21 @@
   "id": "lb-open-in-window",
   "name": "Swivel sign in a shop window",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "sign",
-    "shop",
-    "open",
-    "closed",
     "window",
-    "glass",
-    "opening",
-    "hours",
-    "store",
-    "pottery",
+    "sign"
+  ],
+  "materials": [
     "brass",
-    "spindle",
+    "wood",
+    "glass",
+    "enamel"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

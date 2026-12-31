@@ -3,18 +3,16 @@
   "kind": "model",
   "name": "Garden flower lace",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
     "lace",
-    "floral",
-    "net",
-    "corded",
-    "vines",
-    "sheer",
-    "all-over"
+    "floral"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Ruffled blossoms, corded leaves and curling vines on fine six-sided net. Petals thin towards the middle. Repeats every 225 × 225 mm.",
   "origin": "original",

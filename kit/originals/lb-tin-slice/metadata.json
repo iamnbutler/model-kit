@@ -2,20 +2,12 @@
   "id": "lb-tin-slice",
   "name": "Tin loaf slice",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "baker",
-    "bakery",
-    "loaf",
-    "tin",
     "bread",
-    "toast",
-    "breakfast",
-    "crumb",
-    "crust",
-    "sandwich",
-    "wheat",
-    "flour",
-    "slice",
+    "bread-slice"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

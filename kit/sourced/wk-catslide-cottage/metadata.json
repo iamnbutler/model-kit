@@ -5,14 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Catslide cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "catslide",
-    "cottage",
-    "rose",
-    "thatch",
-    "ochre",
-    "village",
-    "building",
+    "house",
+    "cottage"
+  ],
+  "materials": [
+    "plaster",
+    "wood",
+    "thatch"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Roses climb a blue-green door in ochre cob. The long back slope shelters a low service room.",

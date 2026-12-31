@@ -2,18 +2,11 @@
   "id": "lb-garden-pea",
   "name": "Garden pea",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "pea",
-    "garden",
-    "vegetable",
-    "food",
-    "green",
-    "seed",
-    "shelled",
-    "kitchen",
-    "spring",
-    "dry",
-    "summer",
+    "pea"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

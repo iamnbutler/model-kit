@@ -2,17 +2,11 @@
   "id": "lb-brown-egg",
   "name": "Brown egg",
   "category": "Food",
+  "section": "Eggs & dairy",
   "tags": [
-    "egg",
-    "soft",
-    "boiled",
-    "yolk",
-    "breakfast",
-    "shell",
-    "baking",
-    "spoon",
-    "opened",
-    "food",
+    "egg"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

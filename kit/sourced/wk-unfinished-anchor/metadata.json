@@ -5,17 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Anchor on shores",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "unfinished",
-    "anchor",
-    "smith",
-    "forge",
-    "stock",
-    "iron",
-    "fluke",
-    "harbour",
-    "waterfront",
-    "dock",
+    "anchor"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An unfinished anchor braced upright with its loose palm beside the baulk.",

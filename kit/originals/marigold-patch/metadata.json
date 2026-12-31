@@ -5,14 +5,12 @@
   "scale": "Metres, Y up.",
   "name": "Marigold patch",
   "category": "Garden",
+  "section": "Beds & borders",
   "tags": [
-    "marigold",
-    "patch",
-    "plant",
-    "flowers",
-    "stem",
-    "orange",
-    "bloom",
+    "flower-bed",
+    "marigold"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

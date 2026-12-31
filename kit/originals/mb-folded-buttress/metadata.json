@@ -6,11 +6,13 @@
   "id": "mb-folded-buttress",
   "name": "Folded gritstone buttress",
   "category": "Terrain",
+  "section": "Cliffs & caves",
   "tags": [
     "rock",
-    "escarpment",
-    "gritstone",
-    "moss"
+    "outcrop"
+  ],
+  "materials": [
+    "stone"
   ],
   "description": "Tilted courses with recessed joints and a ragged fringe of turf. Front toward +Z. Sink the open base into the bank.",
   "license": "CC0-1.0",

@@ -5,13 +5,12 @@
   "scale": "Metres, Y up.",
   "name": "Ink bottle",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
-    "ink",
-    "bottle",
-    "cottage",
-    "stylized",
-    "inkwell",
-    "jar"
+    "ink-bottle"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Ink bottle with a bottom-centre pivot. 7.4 × 9.7 × 7.4 cm (width, height, depth).",
   "source": "Thimblewick",

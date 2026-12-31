@@ -5,18 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Botanical notebook",
   "category": "Stationery",
+  "section": "Books & journals",
   "description": "An unmarked writing surface in a painted binding with a lacquer pencil.",
   "tags": [
-    "botanical",
-    "notebook",
-    "book",
-    "blank",
-    "paper",
-    "stationery",
-    "illustration",
-    "garden",
-    "botany",
-    "detailed"
+    "notebook"
+  ],
+  "materials": [
+    "paper"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

@@ -3,6 +3,7 @@
   "id": "witch-wisps",
   "name": "Marsh wisps",
   "category": "Lighting",
+  "section": "Candles & flames",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,18 +13,13 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "Five green lights drift above a tuft of grass in an eight second loop. Set the grass on turf or just below water.",
   "tags": [
-    "witch",
-    "wisp",
-    "firefly",
-    "spirit",
-    "glowing",
-    "swamp",
-    "light",
-    "animated",
-    "spooky",
-    "fantasy",
+    "will-o-the-wisp"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 20,

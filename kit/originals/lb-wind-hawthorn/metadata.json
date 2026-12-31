@@ -14,16 +14,9 @@
   "description": "The trunk bows into a low crown. Orient +X downwind along a ridge or a boundary.",
   "tags": [
     "tree",
-    "trees",
-    "woodland",
-    "forest",
-    "environment",
-    "windswept",
-    "hawthorn",
-    "hill",
-    "hedgerow",
-    "blossom",
-    "berries",
+    "hawthorn"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

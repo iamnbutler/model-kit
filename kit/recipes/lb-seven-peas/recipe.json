@@ -2,20 +2,15 @@
   "id": "lb-seven-peas",
   "name": "Seven peas in a pod",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "vegetables",
-    "fresh",
-    "green",
-    "pod",
-    "spring",
-    "harvest",
-    "kitchen",
-    "summer",
-    "shell",
     "pea",
+    "pod"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

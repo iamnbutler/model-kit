@@ -5,19 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Camp cooking fire",
   "category": "Kitchen",
+  "section": "Cooking",
   "description": "A black iron pot hangs on a chain over a ring of stones and burning logs.",
   "tags": [
     "campfire",
-    "camp",
-    "cooking",
-    "hearth",
-    "soup",
-    "pot",
-    "cauldron",
-    "tripod",
-    "fire",
-    "embers",
-    "world-kit",
+    "hearth"
+  ],
+  "materials": [
+    "iron",
+    "wood",
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

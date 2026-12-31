@@ -2,26 +2,17 @@
   "id": "lb-lime-cottage",
   "name": "Cottage with sea-green shutters",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "cottage",
-    "small",
-    "green",
-    "single-storey",
-    "hip",
-    "street",
-    "exterior",
-    "lowpoly",
-    "village",
-    "distant",
-    "shutter",
-    "painted",
-    "plaster",
-    "mediterranean",
-    "hill",
-    "town",
-    "day",
-    "roof",
-    "pantile",
+    "house",
+    "cottage"
+  ],
+  "materials": [
+    "stone",
+    "clay",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

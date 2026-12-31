@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Riveted knee rib",
   "category": "Architecture",
+  "section": "Columns & beams",
   "description": "Riveted knee rib for a vaulted hall.",
   "tags": [
-    "riveted",
-    "knee",
     "rib",
-    "metal",
-    "beam",
-    "detailed"
+    "arch"
+  ],
+  "materials": [
+    "metal"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

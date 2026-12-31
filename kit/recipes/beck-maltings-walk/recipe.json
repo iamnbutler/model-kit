@@ -1,25 +1,23 @@
 {
   "id": "beck-maltings-walk",
   "name": "Maltings Walk",
-  "kind": "recipe",
+  "kind": "scene",
   "category": "Waterfront",
+  "section": "Quays",
   "origin": "original",
   "scale": "Metres, Y up.",
   "description": "A timber footbridge joins two flower-lined towpaths. Barrels stand beneath the maltings hoist across from the willow.",
   "tags": [
-    "beckford",
-    "path",
-    "river",
-    "towpath",
     "footbridge",
-    "warehouse",
-    "hoist",
-    "ducks",
-    "punt",
-    "willow",
-    "walking",
-    "stylized",
-    "low-poly"
+    "towpath"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "credit": "Model Kit workshop. Individual models retain their credits.",
   "source": "Model Kit workshop",

@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Window box",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "window",
-    "box",
-    "flowers",
-    "planter",
-    "stylized",
-    "market"
+    "window-box"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Window box with a bottom-centre pivot. 156 × 89.9 × 73.3 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

@@ -2,20 +2,16 @@
   "id": "lb-paired-walls",
   "name": "Front room walls",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "wall",
+    "wall"
+  ],
+  "materials": [
     "plaster",
     "brick",
-    "ashlar",
-    "sandstone",
-    "residential",
-    "facade",
-    "infill",
-    "terrace",
-    "street",
-    "house",
-    "apartment",
-    "threshold",
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

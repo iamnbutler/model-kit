@@ -1,18 +1,14 @@
 {
   "id": "vale-pooled-silk",
   "name": "Embroidered silk on the floor",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "textile",
-    "blue",
-    "silk",
-    "dress",
-    "gold",
-    "embroidered",
-    "hem",
-    "stars",
-    "cloth",
-    "puddle"
+    "dress"
+  ],
+  "materials": [
+    "fabric",
+    "metal"
   ],
   "description": "Loops of embroidered silk with a long gauze end, a patterned hem and applied metal stars. Place a loose clasp independently.",
   "kind": "model",

@@ -2,23 +2,19 @@
   "id": "lb-china-on-green",
   "name": "China on green boards",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
-    "china",
-    "plates",
-    "kitchen",
-    "display",
-    "shelf",
-    "rack",
-    "storage",
-    "mugs",
     "dresser",
-    "pantry",
-    "furniture",
-    "room",
-    "low-poly",
-    "distant"
+    "dish"
   ],
-  "kind": "recipe",
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

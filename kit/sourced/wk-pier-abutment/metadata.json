@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Granite pier abutment",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
     "pier",
-    "abutment",
-    "quay",
-    "granite",
-    "steps",
-    "jetty",
-    "harbour",
-    "waterfront",
-    "dock",
+    "abutment"
+  ],
+  "materials": [
+    "stone",
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two shallow steps from the high quay to a timber sill at the head of the pier.",

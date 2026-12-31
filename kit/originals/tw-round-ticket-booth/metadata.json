@@ -5,17 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Round ticket booth",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "round",
-    "ticket",
-    "booth",
-    "kiosk",
-    "tickets",
-    "box",
-    "office",
-    "theatre",
-    "theater",
-    "cylinder",
+    "ticket-booth",
+    "kiosk"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A round wooden ticket kiosk with a teal base and brass rails.",

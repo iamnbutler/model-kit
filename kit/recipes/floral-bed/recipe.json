@@ -1,18 +1,22 @@
 {
   "id": "floral-bed",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Floral cottage bed",
   "category": "Furniture",
+  "section": "Beds",
   "description": "A cottage bed with two patterned cushions and a fitted daisy bedspread.",
   "tags": [
-    "floral",
-    "cottage",
     "bed",
-    "bedroom",
-    "quilt",
-    "bedding"
+    "bedspread"
+  ],
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

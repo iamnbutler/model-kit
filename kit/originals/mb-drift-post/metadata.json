@@ -6,11 +6,12 @@
   "id": "mb-drift-post",
   "name": "Hewn oak post",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "mining",
-    "timber",
-    "shoring",
-    "oak"
+    "post"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "A heavy support with paired checks. Both cuts rise along Y from the same foot.",
   "license": "CC0-1.0",

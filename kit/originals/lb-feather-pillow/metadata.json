@@ -2,19 +2,14 @@
   "id": "lb-feather-pillow",
   "name": "Embroidered feather pillow",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
-    "bed",
-    "pillow",
-    "down",
-    "cushion",
-    "ticking",
-    "pillowcase",
-    "linen",
-    "embroidery",
-    "guest",
-    "cottage",
-    "flowers",
-    "bolster",
+    "pillow"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

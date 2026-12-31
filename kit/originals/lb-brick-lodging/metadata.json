@@ -2,28 +2,17 @@
   "id": "lb-brick-lodging",
   "name": "Lodgings in red brick",
   "category": "Buildings",
+  "section": "Inns & lodging",
   "tags": [
-    "terrace",
-    "home",
-    "house",
+    "lodging"
+  ],
+  "materials": [
     "brick",
-    "red",
-    "door",
-    "tiled",
-    "roof",
-    "residence",
-    "building",
-    "sash",
-    "blue",
-    "shutter",
-    "street",
-    "arch",
-    "low-poly",
-    "residential",
-    "terraced",
-    "exterior",
-    "distant",
-    "lod"
+    "wood",
+    "fabric"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "kind": "model",
   "origin": "original",

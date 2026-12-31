@@ -5,19 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Flagstone walk",
   "category": "Architecture",
+  "section": "Roads & paving",
   "description": "A 2.5 m stretch of footpath in staggered rows of warm stone with clipped corners.",
   "tags": [
-    "flagstone",
-    "path",
-    "garden",
-    "pavement",
-    "walking",
-    "paving",
-    "stone",
-    "village",
-    "churchyard",
-    "modular",
-    "world-kit",
+    "footpath",
+    "paving"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

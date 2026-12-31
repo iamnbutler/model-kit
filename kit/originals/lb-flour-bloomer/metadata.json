@@ -2,20 +2,12 @@
   "id": "lb-flour-bloomer",
   "name": "Flour-dusted bloomer",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
     "bread",
-    "bakery",
-    "roll",
-    "loaf",
-    "wheat",
-    "fresh",
-    "flour",
-    "scored",
-    "sourdough",
-    "crust",
-    "bloomer",
-    "oven",
-    "cut",
+    "loaf"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

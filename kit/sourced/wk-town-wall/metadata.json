@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Town wall",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "span",
-    "town",
-    "parapet",
-    "merlon",
-    "archery",
-    "steps",
     "wall",
-    "stone",
-    "castle",
+    "rampart"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A crenellated town wall with arrow loops, a drain and stepped or shortened runs.",

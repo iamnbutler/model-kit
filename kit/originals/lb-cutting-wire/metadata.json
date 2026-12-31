@@ -2,14 +2,15 @@
   "id": "lb-cutting-wire",
   "name": "Clay cutting wire",
   "category": "Tools",
+  "section": "Pottery",
   "tags": [
-    "clay",
-    "pottery",
-    "wire",
-    "cut",
-    "cheese",
-    "tool",
-    "handle",
+    "cutting-wire"
+  ],
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

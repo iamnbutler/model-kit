@@ -2,21 +2,15 @@
   "id": "lb-lime-casement",
   "name": "Lime wall for a casement",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "lime",
-    "yellow",
-    "ochre",
-    "stucco",
-    "plaster",
-    "honey",
     "wall",
-    "masonry",
-    "building",
-    "modular",
-    "window",
-    "casement",
-    "aperture",
-    "inset",
+    "window"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

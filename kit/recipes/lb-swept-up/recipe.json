@@ -2,20 +2,19 @@
   "id": "lb-swept-up",
   "name": "Trimmings in a dustpan",
   "category": "Tools",
+  "section": "Cleaning",
   "tags": [
-    "potter",
+    "dustpan"
+  ],
+  "materials": [
     "clay",
-    "dustpan",
-    "green",
-    "sweep",
     "enamel",
-    "shavings",
-    "workshop",
-    "floor",
-    "brush",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

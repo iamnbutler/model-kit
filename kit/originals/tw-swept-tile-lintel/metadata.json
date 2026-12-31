@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Swept tile lintel",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "swept",
-    "tile",
     "lintel",
-    "gate",
-    "temple",
-    "shrine",
-    "roof",
+    "canopy"
+  ],
+  "materials": [
+    "clay",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A narrow roof of curved tiles with scalloped ends and a brass-lined crossbeam.",

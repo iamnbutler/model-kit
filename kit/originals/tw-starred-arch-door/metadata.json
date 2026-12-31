@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Starred arch door",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "starred",
-    "arch",
-    "door",
-    "blue",
-    "entrance",
-    "night",
-    "star",
-    "gold",
+    "door"
+  ],
+  "materials": [
+    "wood",
+    "gold"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A midnight blue door with a gold star and wooden lintel.",

@@ -5,18 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Pivoting sun mirror",
   "category": "Equipment",
+  "section": "Astronomy",
   "description": "A silvered sun mirror in a blue fork. The base sits on the floor. Azimuth turns on Y and elevation on the local X trunnions. Includes a tracking movement.",
   "tags": [
-    "pivoting",
-    "sun",
-    "mirror",
-    "solar",
+    "heliostat"
+  ],
+  "materials": [
+    "glass",
     "brass",
-    "optics",
-    "pivot",
-    "animated",
-    "terrace",
-    "detailed"
+    "silver"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

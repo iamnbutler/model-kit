@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Mage tower",
   "category": "Buildings",
+  "section": "Towers",
   "tags": [
-    "wizard",
-    "mage",
     "tower",
-    "magic",
-    "octagon",
-    "slate",
+    "mage-tower"
+  ],
+  "materials": [
+    "stone",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Diamonds of brass and enamel pick out the gallery of a violet-roofed tower. Amber lancets light the shaft.",

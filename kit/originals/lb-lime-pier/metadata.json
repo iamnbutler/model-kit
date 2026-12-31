@@ -2,21 +2,15 @@
   "id": "lb-lime-pier",
   "name": "Lime corner pier",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "lime",
-    "yellow",
-    "ochre",
-    "stucco",
-    "plaster",
-    "honey",
-    "wall",
-    "masonry",
-    "building",
-    "modular",
-    "post",
     "pier",
-    "corner",
-    "porch",
+    "column"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

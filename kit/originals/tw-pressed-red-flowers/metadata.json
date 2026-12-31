@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Pressed red flowers",
   "category": "Signs & decor",
+  "section": "Frames & artwork",
   "tags": [
-    "pressed",
-    "red",
-    "flowers",
-    "cottage",
-    "stylized",
-    "botanical",
-    "framed",
-    "print"
+    "pressed-flower"
+  ],
+  "materials": [
+    "wood",
+    "paper"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Pressed red flowers with a bottom-centre pivot. 60 × 84.2 × 8.7 cm (width, height, depth).",
   "source": "Thimblewick",

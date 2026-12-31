@@ -1,16 +1,14 @@
 {
   "id": "vale-linked-collar",
   "name": "Linked gold collar",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Jewellery",
   "tags": [
-    "necklace",
-    "collar",
+    "necklace"
+  ],
+  "materials": [
     "gold",
-    "gilt",
-    "brass",
-    "clasp",
-    "jewellery",
-    "chain"
+    "brass"
   ],
   "description": "Sixteen beaten discs, a curved hook and an eight-pointed pendant.",
   "kind": "model",

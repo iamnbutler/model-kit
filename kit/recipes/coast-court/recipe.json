@@ -1,21 +1,20 @@
 {
   "id": "coast-court",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Seafront lodgings",
   "category": "Buildings",
+  "section": "Inns & lodging",
   "tags": [
-    "terrace",
-    "street",
-    "tree",
     "lodging",
-    "hotel",
-    "waterfront",
-    "sea",
-    "wall",
-    "quay",
-    "foliage",
-    "cypress",
-    "coast-express",
+    "courtyard"
+  ],
+  "materials": [
+    "plaster",
+    "clay",
+    "wood",
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Two lodgings, potted geraniums and a lemon by the wall. Assemble a stepped street above the water.",

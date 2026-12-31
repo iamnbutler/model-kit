@@ -2,21 +2,15 @@
   "id": "lb-eglantine-dish",
   "name": "Briar rose dish",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "dish",
-    "roses",
-    "briar",
-    "wild",
-    "flowers",
-    "oval",
-    "moulded",
-    "dessert",
-    "sweets",
-    "gold",
-    "rim",
-    "cream",
-    "china",
-    "kitchen",
+    "dish"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

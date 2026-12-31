@@ -5,15 +5,12 @@
   "scale": "Metres, Y up.",
   "name": "Grass plot with village track",
   "category": "Terrain",
+  "section": "Ground surfaces",
   "tags": [
-    "village",
-    "track",
-    "grass",
-    "path",
-    "garden",
-    "rural",
-    "lane",
-    "landscape",
+    "ground",
+    "path"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A 2.4 m track circles an open green, with paths heading to four doorsteps.",

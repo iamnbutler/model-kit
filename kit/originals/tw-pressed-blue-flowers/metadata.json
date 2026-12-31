@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Pressed blue flowers",
   "category": "Signs & decor",
+  "section": "Frames & artwork",
   "tags": [
-    "pressed",
-    "blue",
-    "flowers",
-    "cottage",
-    "stylized",
-    "botanical",
-    "framed",
-    "print"
+    "pressed-flower"
+  ],
+  "materials": [
+    "wood",
+    "paper"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Pressed blue flowers with a bottom-centre pivot. 60 × 84.2 × 8.7 cm (width, height, depth).",
   "source": "Thimblewick",

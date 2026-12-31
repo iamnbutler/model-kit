@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Orchard bushel",
   "category": "Containers",
+  "section": "Baskets & bags",
   "tags": [
-    "orchard",
     "bushel",
-    "barrel",
-    "fruit",
-    "basket",
-    "wood",
-    "tub",
+    "tub"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A tapered wooden tub with a flared rim.",

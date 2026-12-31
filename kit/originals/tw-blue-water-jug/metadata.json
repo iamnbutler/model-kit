@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Blue water jug",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "blue",
-    "water",
-    "jug",
-    "pitcher",
-    "crack",
-    "ceramic",
-    "stylized",
-    "low-poly"
+    "jug"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Blue water jug with a bottom-centre pivot. 43 × 45.2 × 35.6 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

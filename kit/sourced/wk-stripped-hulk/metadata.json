@@ -5,17 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Ship at the breakers",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "ship",
-    "boat",
-    "wreck",
-    "damage",
-    "salvage",
-    "ribs",
-    "timber",
-    "shore",
-    "hulk",
-    "harbour",
+    "shipwreck"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A partly dismantled merchant hull with sawn mast stumps, exposed ribs and a pile of rescued boards.",

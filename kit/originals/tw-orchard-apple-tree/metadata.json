@@ -4,14 +4,13 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Orchard apple tree",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Trees",
   "tags": [
-    "orchard",
-    "apple",
     "tree",
-    "fruit",
-    "leaves",
-    "foliage",
+    "apple"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A low branching apple tree bearing red and amber fruit.",

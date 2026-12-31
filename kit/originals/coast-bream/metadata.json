@@ -3,17 +3,12 @@
   "kind": "model",
   "name": "Grilled sea bream",
   "category": "Food",
+  "section": "Meals",
   "tags": [
     "fish",
-    "bream",
-    "dinner",
-    "whole",
-    "grilled",
-    "roast",
-    "seafood",
-    "coast",
-    "kitchen",
-    "coast-express",
+    "sea-bream"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A whole grilled fish with crisped fins, a forked tail and sear marks. The head points along +Z. Set on the centre of an oval platter.",

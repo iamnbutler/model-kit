@@ -5,20 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Nesting drawers",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "description": "Two sliding trays with a hinged brass pull and an anchor medallion.",
   "tags": [
-    "nesting",
-    "drawers",
-    "tray",
-    "storage",
-    "walnut",
-    "drawer",
-    "cabinet",
-    "miniature",
-    "anchor",
-    "brass",
-    "pull",
-    "detailed"
+    "drawer"
+  ],
+  "materials": [
+    "wood",
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

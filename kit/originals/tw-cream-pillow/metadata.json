@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Cream pillow",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
-    "cream",
-    "pillow",
-    "cottage",
-    "stylized",
-    "cushion",
-    "bedding",
-    "bed"
+    "pillow"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Cream pillow with a bottom-centre pivot. 83.7 × 46.4 × 38.4 cm (width, height, depth).",
   "source": "Thimblewick",

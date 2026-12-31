@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Lace curtains",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "tags": [
-    "lace",
-    "curtains",
-    "cottage",
-    "stylized",
-    "drapes",
-    "wood",
-    "finials",
-    "window"
+    "curtain"
+  ],
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Lace curtains with a bottom-centre pivot. 341.6 × 273.9 × 20.7 cm (width, height, depth).",
   "source": "Thimblewick",

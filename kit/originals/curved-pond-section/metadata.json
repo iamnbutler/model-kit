@@ -19,17 +19,7 @@
     "elevation": 16
   },
   "tags": [
-    "pond",
-    "section",
-    "pool",
-    "water",
-    "cutaway",
-    "mud",
-    "stones",
-    "clay",
-    "circular",
-    "lake",
-    "wetland"
+    "pond"
   ],
   "placement": {
     "Origin": "Centre of the still water at Y = 0",

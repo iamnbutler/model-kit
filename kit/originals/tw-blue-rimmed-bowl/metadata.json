@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Blue-rimmed bowl",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "blue",
-    "rimmed",
-    "bowl",
-    "cottage",
-    "stylized",
-    "mixing",
-    "fruit",
+    "bowl"
+  ],
+  "materials": [
     "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Blue-rimmed bowl with a bottom-centre pivot. 36 × 14.1 × 36 cm (width, height, depth).",
   "source": "Thimblewick",

@@ -7,16 +7,10 @@
   "category": "Nature",
   "section": "Trees",
   "tags": [
-    "silver",
-    "birch",
     "tree",
-    "canopy",
-    "leaves",
-    "foliage",
-    "trunk",
-    "white",
-    "bark",
-    "forest",
+    "broadleaf"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A branching tree with painted leaf clusters and a faceted trunk.",

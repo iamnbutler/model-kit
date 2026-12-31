@@ -2,18 +2,15 @@
   "id": "lb-roller-towel",
   "name": "Striped hand towel",
   "category": "Textiles",
+  "section": "Towels",
   "tags": [
-    "rolled",
-    "hand",
-    "towel",
-    "cotton",
-    "linen",
-    "wash",
-    "kitchen",
-    "bathroom",
-    "pottery",
-    "roller",
-    "cloth",
+    "hand-towel",
+    "towel"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

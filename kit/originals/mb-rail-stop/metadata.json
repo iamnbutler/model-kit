@@ -6,11 +6,14 @@
   "id": "mb-rail-stop",
   "name": "Brass-banded rail stop",
   "category": "Transport",
+  "section": "Railways",
   "tags": [
-    "mining",
     "railway",
-    "buffer",
-    "oak"
+    "buffer-stop"
+  ],
+  "materials": [
+    "wood",
+    "brass"
   ],
   "description": "An oak end stop strapped across both rails. Place at rail height, centred across the track.",
   "license": "CC0-1.0",

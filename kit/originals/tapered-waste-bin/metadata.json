@@ -5,23 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Tapered waste bin",
   "category": "Containers",
+  "section": "Barrels & buckets",
   "description": "A 95 cm floor bin with a tapered grey body and a light lip. The dark top is a solid insert for distant views.",
   "credit": "Cooking demo workshop",
   "createdFor": "Cooking demo",
   "summary": "Original procedural kitchen bin.",
   "tags": [
-    "tapered",
-    "waste",
-    "bin",
-    "garbage",
-    "trash",
-    "can",
-    "kitchen",
-    "dustbin",
-    "rubbish",
-    "grey",
-    "wastebasket",
-    "distant",
+    "waste-bin"
+  ],
+  "styles": [
     "low-poly"
   ],
   "source": "Cooking demo",

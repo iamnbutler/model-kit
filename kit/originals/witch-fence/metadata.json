@@ -2,7 +2,8 @@
   "kind": "model",
   "id": "witch-fence",
   "name": "Crooked picket fence",
-  "category": "Garden",
+  "category": "Architecture",
+  "section": "Fences & gates",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,15 +13,16 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "Uneven pickets between two capped posts. Set panels 2 m apart along X so they share a post.",
   "tags": [
-    "witch",
-    "fence",
-    "picket",
-    "boundary",
-    "garden",
-    "spooky",
-    "fantasy",
+    "fence"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 22,

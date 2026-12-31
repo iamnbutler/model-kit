@@ -2,22 +2,14 @@
   "id": "lb-madder-runner",
   "name": "Madder table runner",
   "category": "Textiles",
+  "section": "Table linens",
   "tags": [
-    "linen",
-    "kitchen",
-    "tea",
-    "cloth",
-    "table",
-    "runner",
-    "cross",
-    "stitch",
-    "madder",
-    "damask",
-    "woven",
-    "embroidered",
-    "dining",
-    "cotton",
-    "floral",
+    "table-runner"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -4,17 +4,9 @@
   "category": "Nature",
   "section": "Wildlife",
   "tags": [
-    "butterfly",
-    "insect",
-    "yellow",
-    "wing",
-    "flutter",
-    "wildlife",
-    "animal",
-    "garden",
-    "moth",
-    "perched",
-    "flight",
+    "butterfly"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

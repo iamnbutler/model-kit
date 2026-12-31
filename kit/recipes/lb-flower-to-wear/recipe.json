@@ -4,21 +4,12 @@
   "category": "Nature",
   "section": "Flowers",
   "tags": [
-    "buttonhole",
-    "flower",
-    "hibiscus",
-    "red",
-    "pin",
-    "bloom",
-    "stem",
-    "bouquet",
-    "cut",
-    "flowers",
-    "pocket",
-    "lapel",
+    "hibiscus"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

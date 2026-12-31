@@ -1,16 +1,22 @@
 {
   "id": "kitchen-sink",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Kitchen sink",
-  "category": "Kitchen",
+  "category": "Interiors",
+  "section": "Kitchens",
   "description": "A Belfast sink and a tap fitted to a row of green cabinets.",
   "tags": [
-    "kitchen",
     "sink",
-    "cupboard",
-    "cabinet"
+    "worktop"
+  ],
+  "materials": [
+    "ceramic",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

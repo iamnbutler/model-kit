@@ -3,17 +3,16 @@
   "kind": "model",
   "name": "Constellation embroidery",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
     "embroidery",
-    "stars",
-    "constellation",
-    "night sky",
-    "metallic thread",
-    "all-over"
+    "constellation"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Branching beaded constellations, eight-point stars and scattered sparkles. The layout is irregular, with no visible grid. Repeats every 675 × 675 mm.",
   "origin": "original",

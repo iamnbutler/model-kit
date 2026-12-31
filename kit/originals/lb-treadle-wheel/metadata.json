@@ -2,20 +2,14 @@
   "id": "lb-treadle-wheel",
   "name": "Treadle pottery wheel",
   "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "clay",
-    "pottery",
-    "ceramic",
-    "foot",
-    "treadle",
-    "wheel",
-    "potter",
-    "throwing",
-    "animation",
-    "workshop",
-    "flywheel",
-    "crank",
-    "craft",
+    "potters-wheel"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

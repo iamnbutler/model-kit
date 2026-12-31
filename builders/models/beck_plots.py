@@ -11,6 +11,8 @@ from functools import lru_cache
 from itertools import pairwise
 from math import cos, pi, sin, sqrt, tau
 from pathlib import Path
+
+from catalog_fields import classification
 from random import Random
 
 if __name__ == "__main__":
@@ -530,12 +532,7 @@ def main():
         row = {
             "id": key,
             "name": name,
-            "category": {
-                "beck-garden-plot": "Garden",
-                "beck-dog-rose": "Nature",
-                "beck-square-elm": "Nature",
-            }.get(key, "Architecture"),
-            "kind": "model",
+            **classification(key),
             "origin": "original",
             "scale": "Metres, Y up.",
             "createdFor": "Model Kit",
@@ -543,7 +540,6 @@ def main():
             "source": "Model Kit workshop",
             "license": "CC0-1.0",
             "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_plots.py.",
-            "tags": ["beckford", *tags, "stylized", "low-poly"],
             "description": desc,
             "placement": placement,
             "preview": {

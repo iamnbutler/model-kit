@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Drying rack",
   "category": "Kitchen",
+  "section": "Washing up",
   "tags": [
-    "drying",
-    "rack",
-    "cottage",
-    "stylized",
-    "dish",
-    "wooden",
-    "holder"
+    "dish-rack"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Drying rack with a bottom-centre pivot. 63 × 16.4 × 39 cm (width, height, depth).",
   "source": "Thimblewick",

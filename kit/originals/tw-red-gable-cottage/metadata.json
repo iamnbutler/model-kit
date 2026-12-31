@@ -5,23 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Red gable cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "red",
-    "gable",
-    "cottage",
-    "home",
     "house",
-    "village",
-    "chimney",
-    "tiled",
-    "roof",
-    "yellow",
-    "attic",
-    "building",
-    "architecture",
-    "exterior",
-    "stylized",
-    "gable-cottages"
+    "cottage"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "gable-cottages",
   "description": "A cherry-red gable above pale yellow plaster and timber braces.",

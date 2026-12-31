@@ -1,17 +1,23 @@
 {
   "id": "kettle-on-range",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Kettle on a range",
   "category": "Kitchen",
+  "section": "Cooking",
   "description": "A red kettle with an arched handle on a freestanding iron range.",
   "tags": [
-    "kettle",
     "range",
-    "oven",
-    "stove",
-    "iron"
+    "kettle"
+  ],
+  "materials": [
+    "iron",
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "parts": [
     {

@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Twin stone arches",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "twin",
-    "stone",
-    "arches",
-    "viaduct",
-    "aqueduct",
-    "bridge",
-    "arcade",
-    "gate",
-    "support",
+    "arch"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A double masonry span with a continuous stone cap.",

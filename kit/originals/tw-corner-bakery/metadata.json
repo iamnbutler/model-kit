@@ -5,19 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Corner bakery",
   "category": "Buildings",
+  "section": "Shops",
   "tags": [
-    "corner",
-    "bakery",
-    "bread",
-    "loaf",
-    "store",
     "shop",
-    "timber",
-    "awning",
-    "building",
-    "architecture",
-    "exterior",
-    "town",
+    "bakery"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A timber bakery with two shop windows, a hanging loaf sign and an ochre awning.",

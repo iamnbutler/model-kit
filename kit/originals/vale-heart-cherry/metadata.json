@@ -2,13 +2,9 @@
   "id": "vale-heart-cherry",
   "name": "Heart cherry on the stem",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "cherry",
-    "fruit",
-    "orchard",
-    "red",
-    "summer",
-    "stalk"
+    "cherry"
   ],
   "description": "Dark heart cherry with a curved stem and a dimple at the shoulder.",
   "kind": "model",

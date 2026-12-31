@@ -2,28 +2,14 @@
   "id": "lb-flax-bowl",
   "name": "Blue flax bowl",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "tableware",
-    "pottery",
-    "ceramic",
-    "china",
-    "earthenware",
-    "glaze",
-    "stoneware",
-    "ivory",
-    "blue",
-    "cobalt",
-    "flax",
-    "floral",
-    "painted",
-    "brushwork",
-    "bowl",
-    "washing",
-    "preparation",
-    "dessert",
-    "flower",
-    "rosette",
-    "breakfast",
+    "bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

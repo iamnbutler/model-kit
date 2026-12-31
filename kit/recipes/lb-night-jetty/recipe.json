@@ -2,19 +2,21 @@
   "id": "lb-night-jetty",
   "name": "Lamplit landing",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "dock",
-    "pier",
-    "light",
-    "river",
-    "mooring",
-    "wharf",
     "jetty",
+    "pier"
+  ],
+  "materials": [
     "wood",
-    "safety",
+    "rope",
+    "iron",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

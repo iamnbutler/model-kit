@@ -2,6 +2,7 @@
   "id": "travel-hatbox",
   "kind": "model",
   "category": "Containers",
+  "section": "Luggage",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,16 +19,11 @@
     "elevation": 29
   },
   "tags": [
-    "luggage",
+    "hatbox"
+  ],
+  "materials": [
     "leather",
-    "hatbox",
-    "bandbox",
-    "case",
-    "travel",
-    "carriage",
-    "rack",
-    "handle",
-    "stitching"
+    "brass"
   ],
   "placement": {
     "Origin": "Base centre",

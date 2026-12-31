@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Brick wall section",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "brick",
-    "wall",
-    "section",
+    "wall"
+  ],
+  "materials": [
     "stone",
-    "stylized",
-    "market"
+    "brick"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Brick wall section with a bottom-centre pivot. 238.6 × 148.8 × 11.7 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

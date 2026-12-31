@@ -1,24 +1,21 @@
 {
   "id": "lb-under-the-hatchet",
   "name": "Under the hatchet",
-  "category": "Equipment",
+  "category": "Vignettes",
+  "section": "Tools & crafts",
   "tags": [
-    "outdoor",
-    "kindling",
-    "yard",
-    "firewood",
-    "stove",
-    "ash",
-    "tool",
-    "cut",
-    "wood",
-    "timber",
-    "block",
+    "chopping-block",
     "axe",
-    "split",
+    "firewood"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

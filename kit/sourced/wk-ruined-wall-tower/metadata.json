@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Ruined wall tower",
   "category": "Buildings",
+  "section": "Towers",
   "tags": [
-    "ruin",
     "tower",
-    "castle",
-    "rubble",
-    "wall",
-    "breach",
+    "watchtower",
+    "ruin"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An open shell with a breach on the town side, loose stones and plants in the mortar.",

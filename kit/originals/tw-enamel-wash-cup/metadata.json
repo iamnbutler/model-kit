@@ -4,15 +4,17 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Enamel wash cup",
-  "category": "Kitchen",
+  "category": "Household",
+  "section": "Bath & washroom",
   "tags": [
-    "enamel",
-    "wash",
-    "cup",
-    "mug",
-    "ceramic",
-    "stylized",
-    "low-poly"
+    "wash-cup"
+  ],
+  "materials": [
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Enamel wash cup with a bottom-centre pivot. 19.5 × 14 × 16.6 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

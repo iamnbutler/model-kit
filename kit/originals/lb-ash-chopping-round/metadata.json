@@ -1,21 +1,15 @@
 {
   "id": "lb-ash-chopping-round",
   "name": "Ash chopping round",
-  "category": "Equipment",
+  "category": "Household",
+  "section": "Hearth & firewood",
   "tags": [
-    "wood",
-    "endgrain",
-    "block",
-    "axe",
-    "chopping",
-    "stump",
-    "firewood",
-    "outdoor",
-    "garden",
-    "bark",
-    "ring",
-    "split",
-    "saw",
+    "chopping-block"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

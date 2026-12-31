@@ -5,18 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Mill drive gear",
   "category": "Equipment",
+  "section": "Mill machinery",
   "tags": [
-    "mill",
-    "drive",
-    "gear",
-    "cog",
-    "wheel",
-    "timber",
-    "mechanism",
-    "clockwork",
-    "brass",
-    "stylized",
-    "animated"
+    "gear"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "A twenty-tooth drive wheel with a brass rim.",
   "credit": "Thimblewick workshop",

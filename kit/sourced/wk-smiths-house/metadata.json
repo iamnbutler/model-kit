@@ -5,21 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Smith’s cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "description": "A slate roof over warm stone, a red arched door and a gilded anvil sign. The right gable has a broad masonry wall for the forge.",
   "tags": [
     "house",
-    "cottage",
-    "blacksmith",
-    "forge",
-    "smithy",
-    "slate",
-    "gable",
-    "workshop",
-    "village",
-    "farrier",
-    "anvil",
-    "sign",
-    "world-kit",
+    "cottage"
+  ],
+  "materials": [
+    "stone",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

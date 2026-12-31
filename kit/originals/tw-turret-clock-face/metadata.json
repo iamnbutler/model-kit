@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Turret clock face",
   "category": "Signs & decor",
+  "section": "Clocks",
   "tags": [
-    "turret",
     "clock",
-    "face",
-    "time",
-    "town",
-    "brass",
-    "hands",
+    "clock-face"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A clock with twelve studs and two hands.",

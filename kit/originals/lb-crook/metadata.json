@@ -2,17 +2,14 @@
   "id": "lb-crook",
   "name": "Wharf lamp post",
   "category": "Lighting",
+  "section": "Street lights",
   "tags": [
-    "lamp",
-    "post",
-    "crane",
-    "hook",
-    "bracket",
-    "hanging",
-    "oak",
-    "quay",
-    "pier",
-    "jetty",
+    "lamppost"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

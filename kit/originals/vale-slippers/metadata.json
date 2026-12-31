@@ -1,14 +1,13 @@
 {
   "id": "vale-slippers",
   "name": "Plum house slippers",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Footwear",
   "tags": [
-    "footwear",
-    "shoes",
-    "plum",
-    "slippers",
-    "house",
-    "wool"
+    "slipper"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Low open heels and gold-edged wool vamps. Toes towards −Z.",
   "kind": "model",

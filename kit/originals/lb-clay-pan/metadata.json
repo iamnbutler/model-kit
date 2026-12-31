@@ -13,23 +13,12 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "The plates curl upwards as the clay dries. Broken clay plates in two shallow hollows. 4 m square. All four sides meet level ground.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "drought",
-    "mud",
-    "parched",
-    "rain",
-    "earth",
-    "cracked",
-    "bare",
-    "soil",
-    "puddles",
-    "footprints",
-    "hare",
-    "ground",
-    "tile",
+    "ground"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

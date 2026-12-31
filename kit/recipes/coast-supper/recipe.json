@@ -1,23 +1,17 @@
 {
   "id": "coast-supper",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Supper for two",
-  "category": "Furniture",
+  "category": "Vignettes",
+  "section": "Meals & drinks",
   "tags": [
-    "table",
     "dinner",
-    "fish",
-    "flower",
-    "terrace",
-    "chair",
-    "linen",
-    "candle",
-    "meal",
-    "wine",
-    "supper",
-    "restaurant",
-    "dining",
-    "coast-express",
+    "table"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "An outdoor supper of grilled fish with lemon, bread, a bottle of white wine and fresh hibiscus. Everything lifts away from the table.",

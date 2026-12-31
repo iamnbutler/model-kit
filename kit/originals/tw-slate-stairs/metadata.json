@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Slate stairs",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "slate",
-    "stairs",
-    "staircase",
-    "steps",
-    "stone",
-    "stair",
-    "outdoor",
-    "terraced",
+    "stairs"
+  ],
+  "materials": [
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Eleven shallow stone steps in a double run.",

@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Tallow candle",
   "category": "Lighting",
+  "section": "Candles & flames",
   "description": "A scalloped lip surrounds a shallow wax pool. Five trails end at different heights below it.",
   "tags": [
-    "tallow",
-    "candle",
+    "candle"
+  ],
+  "materials": [
     "wax",
-    "flame",
-    "wick",
-    "lighting",
-    "detailed"
+    "iron"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Lantern 01 by Rajil Jose Macatangay.",

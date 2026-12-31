@@ -4,22 +4,16 @@
   "category": "Nature",
   "section": "Trees",
   "tags": [
-    "tree",
-    "summer",
-    "lime",
     "linden",
-    "street",
-    "planting",
-    "avenue",
-    "footway",
-    "grate",
-    "nature",
-    "narrow",
-    "road",
-    "sidewalk",
+    "tree-grate"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

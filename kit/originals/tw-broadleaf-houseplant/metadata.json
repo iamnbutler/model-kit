@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Broadleaf houseplant",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "broadleaf",
-    "houseplant",
-    "pot",
-    "house",
-    "plant",
-    "greenery",
-    "foliage",
+    "potted-plant",
+    "houseplant"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Broad leaves in a tapered terracotta pot.",

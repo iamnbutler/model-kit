@@ -5,17 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Velvet curtains",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "description": "Two unevenly drawn curtains hang from a recessed track. The leading edges turn into the bay.",
   "tags": [
-    "velvet",
-    "curtains",
-    "drapes",
-    "parcel",
-    "curtain",
-    "fabric",
-    "drapery",
-    "interior",
-    "detailed"
+    "curtain"
+  ],
+  "materials": [
+    "fabric"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

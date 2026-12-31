@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Braided kitchen rug",
   "category": "Textiles",
+  "section": "Rugs & mats",
   "tags": [
-    "braided",
-    "kitchen",
-    "rug",
-    "cottage",
-    "stylized",
-    "circular",
-    "mat",
-    "woven",
-    "wheat"
+    "rug"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Braided kitchen rug with a bottom-centre pivot. 316 × 0 × 316 cm (width, height, depth).",
   "source": "Thimblewick",

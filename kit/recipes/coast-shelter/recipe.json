@@ -1,21 +1,20 @@
 {
   "id": "coast-shelter",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Iron platform canopy",
   "category": "Architecture",
+  "section": "Railways",
   "tags": [
-    "station",
-    "railway",
-    "gabled",
-    "iron",
     "platform",
-    "arcade",
-    "shelter",
-    "pavilion",
-    "canopy",
-    "market",
-    "awning",
-    "coast-express",
+    "canopy"
+  ],
+  "materials": [
+    "iron",
+    "brass",
+    "metal",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "An open bay with four posts, two cross trusses and a deep striped valance. Share end supports between bays.",

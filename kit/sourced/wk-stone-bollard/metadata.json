@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Quayside boundary post",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
+    "bollard"
+  ],
+  "materials": [
     "stone",
-    "bollard",
-    "chain",
-    "eye",
-    "barrier",
-    "harbour",
-    "waterfront",
-    "dock",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Octagonal dressed stone with a domed cap and iron eyes for a chain.",

@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Plain china saucer",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "plain",
-    "china",
-    "saucer",
-    "tea",
-    "dish",
-    "plate",
-    "porcelain",
+    "saucer"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A small cream china plate.",

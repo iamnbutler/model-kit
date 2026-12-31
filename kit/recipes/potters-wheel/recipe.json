@@ -1,20 +1,22 @@
 {
   "id": "potters-wheel",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Pottery work station",
   "category": "Equipment",
+  "section": "Pottery",
   "description": "A clay pot on a kick wheel and a low stool.",
   "tags": [
-    "pottery",
-    "work",
-    "station",
-    "ceramic",
-    "throwing",
-    "stool",
-    "workbench",
-    "workshop"
+    "potters-wheel",
+    "stool"
+  ],
+  "materials": [
+    "wood",
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

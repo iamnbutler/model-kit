@@ -2,6 +2,7 @@
   "id": "town-bookshop",
   "name": "Bookshop",
   "category": "Buildings",
+  "section": "Shops",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,26 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_shops.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
   "description": "Three shelves of coloured bindings and an open book sign mark a narrow shop with a garret.",
   "tags": [
-    "bookshop",
-    "books",
-    "stationery",
-    "store",
     "shop",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "bookshop"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life",
-    "weathered",
-    "neglected",
-    "derelict",
-    "ruined",
-    "ruins",
-    "abandoned",
-    "overgrown",
-    "ivy"
+    "stylized"
   ],
   "preview": {
     "azimuth": -34,

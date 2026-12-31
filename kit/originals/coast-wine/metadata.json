@@ -3,17 +3,11 @@
   "kind": "model",
   "name": "Wine for a gilt glass",
   "category": "Food",
+  "section": "Drinks",
   "tags": [
-    "wine",
-    "drink",
-    "white",
-    "gold",
-    "glass",
-    "dinner",
-    "pour",
-    "liquid",
-    "still-life",
-    "coast-express",
+    "wine"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "The pale straw surface and meniscus of a small pour. Drop into the matching gilt glass at the same origin.",

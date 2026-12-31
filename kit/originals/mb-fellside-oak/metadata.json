@@ -6,10 +6,9 @@
   "id": "mb-fellside-oak",
   "name": "Fellside oak",
   "category": "Nature",
+  "section": "Trees",
   "tags": [
-    "oak",
-    "tree",
-    "broadleaf"
+    "tree"
   ],
   "description": "A spreading crown on crooked boughs and flared roots. Pivot at soil level.",
   "license": "CC0-1.0",

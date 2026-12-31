@@ -2,22 +2,15 @@
   "id": "lb-notched-oak",
   "name": "Notched oak threshold",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "passage",
-    "oak",
-    "plank",
-    "sill",
-    "threshold",
-    "door",
-    "lining",
-    "four",
-    "panel",
-    "brass",
-    "stop",
-    "timber",
-    "interior",
+    "threshold"
+  ],
+  "materials": [
     "wood",
-    "floor",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

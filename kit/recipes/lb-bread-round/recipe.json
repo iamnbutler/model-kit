@@ -1,22 +1,19 @@
 {
   "id": "lb-bread-round",
   "name": "Stack for a bread round",
-  "category": "Transport",
+  "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "bakery",
-    "van",
-    "cart",
-    "transport",
-    "goods",
-    "shipping",
-    "carried",
-    "stack",
-    "crates",
-    "loaves",
-    "distant",
+    "bread",
+    "tray"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

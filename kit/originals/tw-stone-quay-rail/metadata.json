@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Stone quay rail",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
-    "stone",
     "quay",
-    "rail",
-    "fence",
-    "river",
-    "bank",
-    "post",
-    "wall",
+    "railing"
+  ],
+  "materials": [
+    "stone",
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two wooden rails over a low stone retaining wall.",

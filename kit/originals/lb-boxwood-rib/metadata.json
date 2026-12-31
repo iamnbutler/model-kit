@@ -2,18 +2,15 @@
   "id": "lb-boxwood-rib",
   "name": "Boxwood rib",
   "category": "Tools",
+  "section": "Pottery",
   "tags": [
-    "clay",
-    "wood",
-    "rib",
-    "kidney",
-    "throwing",
-    "pottery",
     "scraper",
-    "forming",
-    "thumb",
-    "grip",
-    "tool",
+    "pottery-rib"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

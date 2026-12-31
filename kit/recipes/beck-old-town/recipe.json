@@ -1,28 +1,26 @@
 {
   "id": "beck-old-town",
   "name": "Beckford old town",
-  "kind": "recipe",
+  "kind": "scene",
   "category": "Buildings",
+  "section": "Streets & squares",
   "origin": "original",
   "scale": "Metres, Y up.",
   "description": "Climb the flint street, cross the twin arches and turn into the market. A second route follows the rose steps down to the elm.",
   "tags": [
-    "beckford",
-    "district",
     "town",
-    "river",
-    "old",
-    "street",
     "market",
-    "hill",
-    "buildings",
-    "bridge",
-    "quay",
-    "landing",
-    "shop",
-    "waterfront",
-    "stylized",
-    "low-poly"
+    "bridge"
+  ],
+  "materials": [
+    "stone",
+    "wood",
+    "brick",
+    "iron"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "credit": "Model Kit workshop. Individual models retain their credits.",
   "source": "Model Kit workshop",

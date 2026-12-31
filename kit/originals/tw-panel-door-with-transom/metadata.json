@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Panel door with transom",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "panel",
-    "door",
-    "transom",
-    "entry",
-    "wood",
-    "staircase",
-    "stylized",
-    "market"
+    "door"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Panel door with transom with a bottom-centre pivot. 137 × 270.3 × 31.8 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

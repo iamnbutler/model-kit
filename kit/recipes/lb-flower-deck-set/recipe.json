@@ -1,24 +1,19 @@
 {
   "id": "lb-flower-deck-set",
-  "name": "Steamer with a blue towel",
+  "name": "Cane steamer chair",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "deck",
-    "chair",
-    "steamer",
-    "chaise",
-    "wicker",
-    "cane",
-    "towel",
-    "summer",
-    "pillow",
-    "cream",
-    "recliner",
-    "low",
-    "seat",
+    "deckchair"
+  ],
+  "materials": [
+    "fabric",
+    "wicker"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",
@@ -70,7 +65,7 @@
   "states": [
     {
       "id": "near",
-      "name": "Near",
+      "name": "Dressed",
       "description": "A curved cane steamer chair dressed with a honey-coloured cushion, washed linen, a loose quilted pillow and an indigo bath sheet. All five pieces can be removed or replaced.",
       "lods": [
         "room",
@@ -162,6 +157,68 @@
           "state": "distant"
         }
       ]
+    },
+    {
+      "id": "padded",
+      "name": "Cushion only",
+      "description": "A low bent cane frame with its matching corded mattress in place. Keep the two floor pivots together.",
+      "parts": [
+        {
+          "id": "lb-scallop-steamer"
+        },
+        {
+          "id": "lb-channel-squab"
+        }
+      ],
+      "lods": [
+        "padded-room",
+        "padded-distant"
+      ],
+      "source": "builders/models/squab.py#cane-deck-set",
+      "preview": {
+        "azimuth": 29.0,
+        "elevation": 18.0
+      }
+    },
+    {
+      "id": "padded-room",
+      "name": "Cushion only · Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-scallop-steamer",
+          "state": "room"
+        },
+        {
+          "id": "lb-channel-squab",
+          "state": "room"
+        }
+      ],
+      "source": "builders/models/squab.py#cane-deck-set",
+      "preview": {
+        "azimuth": 29.0,
+        "elevation": 18.0
+      }
+    },
+    {
+      "id": "padded-distant",
+      "name": "Cushion only · Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-scallop-steamer",
+          "state": "distant"
+        },
+        {
+          "id": "lb-channel-squab",
+          "state": "distant"
+        }
+      ],
+      "source": "builders/models/squab.py#cane-deck-set",
+      "preview": {
+        "azimuth": 29.0,
+        "elevation": 18.0
+      }
     }
   ]
 }

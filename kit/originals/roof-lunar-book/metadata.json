@@ -3,21 +3,12 @@
   "kind": "model",
   "name": "Open lunar notebook",
   "category": "Stationery",
+  "section": "Books & journals",
   "tags": [
-    "notebook",
-    "book",
-    "lunar",
-    "phases",
-    "astronomy",
-    "observing",
-    "paper",
-    "charts",
-    "sky",
-    "stars",
-    "binding",
-    "ribbon",
-    "open",
-    "journal"
+    "notebook"
+  ],
+  "materials": [
+    "paper"
   ],
   "description": "An open observing book with eight moon studies on one page, a circular finder chart on the other and a red ribbon in the gutter.",
   "origin": "original",

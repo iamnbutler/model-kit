@@ -1,28 +1,21 @@
 {
   "id": "lb-summer-frock-at-rest",
   "name": "Linen sundress on a peg",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "dress",
-    "frock",
-    "russet",
-    "brown",
-    "linen",
-    "clothing",
-    "fashion",
-    "hanging",
-    "garment",
-    "straps",
     "sundress",
-    "wardrobe",
-    "sewing",
-    "hook",
-    "peg",
-    "oak",
-    "hanger",
+    "hanger"
+  ],
+  "materials": [
+    "wood",
+    "brass",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

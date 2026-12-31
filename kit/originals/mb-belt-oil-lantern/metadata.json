@@ -2,13 +2,15 @@
   "id": "mb-belt-oil-lantern",
   "name": "Belt oil lantern",
   "category": "Lighting",
+  "section": "Lanterns",
   "tags": [
-    "mining",
     "lantern",
-    "oil",
-    "belt",
-    "brass",
-    "emissive"
+    "oil-lamp"
+  ],
+  "materials": [
+    "iron",
+    "leather",
+    "brass"
   ],
   "description": "Four brass stays guard an amber oil globe beneath a leather loop. Base pivot. Emissive globe without a light.",
   "source": "Minebound · Valley",

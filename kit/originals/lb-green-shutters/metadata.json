@@ -2,29 +2,17 @@
   "id": "lb-green-shutters",
   "name": "Limewash and green shutters",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "town",
     "house",
-    "terraced",
-    "building",
-    "limewash",
-    "stone",
-    "sash",
-    "classical",
-    "arch",
-    "parlour",
-    "street",
-    "shutters",
-    "dwelling",
-    "home",
-    "mid",
-    "terrace",
-    "low-poly",
-    "blue",
-    "residential",
-    "facade",
-    "lod",
-    "distant"
+    "terraced-house"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "kind": "model",
   "origin": "original",

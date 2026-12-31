@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Kitchen worktop",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "kitchen",
-    "worktop",
-    "cottage",
-    "stylized",
-    "counter",
-    "sink",
-    "sage",
-    "cabinet",
+    "worktop"
+  ],
+  "materials": [
     "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Kitchen worktop with a bottom-centre pivot. 582 × 86.3 × 73.8 cm (width, height, depth).",
   "source": "Thimblewick",

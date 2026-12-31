@@ -2,6 +2,7 @@
   "id": "beck-flower-urn",
   "name": "Geranium street planter",
   "category": "Garden",
+  "section": "Potted plants",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,18 +13,13 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
   "description": "Scarlet geranium heads and trailing ivy spill over a fluted pot with a turquoise glaze.",
   "tags": [
-    "beckford",
-    "planter",
-    "garden",
-    "pot",
-    "flower",
-    "geranium",
-    "red",
-    "street",
-    "ivy",
-    "doorstep",
-    "urn",
-    "ceramic",
+    "potted-plant",
+    "geranium"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

@@ -1,26 +1,25 @@
 {
   "id": "beck-bridge-end",
   "name": "Bridge End",
-  "kind": "recipe",
+  "kind": "scene",
   "category": "Waterfront",
+  "section": "Quays",
   "origin": "original",
   "scale": "Metres, Y up.",
   "description": "Two brick arches carry the road to a blue inn. A skiff waits at the ferry steps opposite a willow and a red punt.",
   "tags": [
-    "beckford",
-    "river",
-    "quay",
     "bridge",
-    "pub",
-    "inn",
-    "willow",
-    "landing",
-    "ferry",
-    "shop",
-    "town",
-    "water",
-    "stylized",
-    "low-poly"
+    "inn"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "stone",
+    "brick"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "credit": "Model Kit workshop. Individual models retain their credits.",
   "source": "Model Kit workshop",

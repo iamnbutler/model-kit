@@ -3,18 +3,15 @@
   "kind": "model",
   "name": "Removable dressing tray",
   "category": "Containers",
+  "section": "Trays",
   "tags": [
-    "case",
     "tray",
-    "leather",
-    "dressing",
-    "divider",
-    "lift",
-    "luggage",
-    "suitcase",
-    "jewellery",
-    "box",
-    "coast-express",
+    "luggage-tray"
+  ],
+  "materials": [
+    "leather"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A divided leather tray with two small pull loops. Drop onto the ledges in the overnight case.",

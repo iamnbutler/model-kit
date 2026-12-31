@@ -5,22 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Brick bottle kiln",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "tags": [
+    "kiln"
+  ],
+  "materials": [
     "brick",
-    "bottle",
-    "kiln",
-    "pottery",
-    "clay",
-    "ceramic",
-    "oven",
-    "chimney",
-    "fire",
-    "furnace",
-    "workshop",
-    "building",
-    "architecture",
-    "exterior",
-    "village",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A tapering brick kiln with dark iron bands and arched firebox.",

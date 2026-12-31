@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Bridge faucet",
   "category": "Hardware",
+  "section": "Plumbing",
   "tags": [
-    "bridge",
-    "faucet",
-    "cottage",
-    "stylized",
-    "tap",
-    "water",
-    "sink"
+    "faucet"
+  ],
+  "materials": [
+    "metal"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Bridge faucet with a bottom-centre pivot. 44.2 × 42.5 × 28.6 cm (width, height, depth).",
   "source": "Thimblewick",

@@ -2,20 +2,14 @@
   "id": "lb-sewing-thimble",
   "name": "Dimpled brass thimble",
   "category": "Tools",
+  "section": "Sewing",
   "tags": [
-    "thimble",
-    "tailor",
-    "sewing",
-    "tool",
-    "mending",
-    "punched",
-    "brass",
-    "finger",
-    "dimple",
-    "metal",
-    "embroidery",
-    "dress",
-    "needle",
+    "thimble"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

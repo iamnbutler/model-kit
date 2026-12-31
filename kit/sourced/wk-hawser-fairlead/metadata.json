@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Hawser and fairlead",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
     "hawser",
-    "fairlead",
-    "ship",
+    "fairlead"
+  ],
+  "materials": [
     "rope",
-    "line",
-    "mooring",
-    "harbour",
-    "waterfront",
-    "dock",
+    "metal"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A pair of horns guides the hawser over the rail and down onto the deck.",

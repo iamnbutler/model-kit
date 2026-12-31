@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Apple seller’s shop",
   "category": "Buildings",
+  "section": "Shops",
   "tags": [
     "shop",
-    "front",
-    "grocer",
-    "market",
-    "apple",
-    "awning",
-    "timber",
-    "village",
-    "building",
+    "greengrocer"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A hanging apple sign marks a striped awning and a counter of fruit below a jettied upper storey.",

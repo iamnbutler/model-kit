@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Two rail fence",
   "category": "Architecture",
+  "section": "Fences & gates",
   "tags": [
-    "two",
-    "rail",
-    "fence",
-    "wooden",
-    "post",
-    "garden",
-    "modular",
+    "fence"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

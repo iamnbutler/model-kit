@@ -13,20 +13,12 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Wind has worn away the soft layers under the ledges. An 8 m square. Join an earth trail to the middle of either Z edge. The path bends between the walls.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "canyon",
-    "stone",
-    "sandstone",
-    "cliff",
-    "desert",
-    "arid",
-    "rock",
-    "escarpment",
-    "erosion",
-    "mesa",
+    "gorge"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

@@ -2,26 +2,21 @@
   "id": "lb-five-rises",
   "name": "Five rises to the shop",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "stoop",
-    "terrace",
-    "clear",
-    "shop",
-    "window",
-    "shopfront",
-    "open",
-    "door",
     "entrance",
-    "steps",
-    "stair",
-    "high",
-    "street",
+    "steps"
+  ],
+  "materials": [
     "stone",
-    "limestone",
-    "modular",
+    "plaster",
+    "wood",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

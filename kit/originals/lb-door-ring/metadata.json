@@ -2,23 +2,14 @@
   "id": "lb-door-ring",
   "name": "Brass drop knocker",
   "category": "Hardware",
+  "section": "Fittings",
   "tags": [
-    "door",
-    "ring",
-    "brass",
-    "hardware",
-    "porch",
-    "rap",
-    "knock",
-    "double",
-    "animated",
-    "letter",
-    "box",
-    "fitting",
-    "entrance",
-    "merchant",
-    "handle",
-    "metal",
+    "door-knocker"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

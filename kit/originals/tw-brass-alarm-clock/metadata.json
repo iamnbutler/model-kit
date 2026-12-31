@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Brass alarm clock",
   "category": "Signs & decor",
+  "section": "Clocks",
   "tags": [
-    "brass",
-    "alarm",
     "clock",
-    "cottage",
-    "stylized",
-    "bedside",
-    "twin",
-    "bell"
+    "alarm-clock"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Brass alarm clock with a bottom-centre pivot. 22.1 × 25.5 × 11.8 cm (width, height, depth).",
   "source": "Thimblewick",

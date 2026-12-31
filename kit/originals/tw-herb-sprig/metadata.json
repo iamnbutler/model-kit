@@ -5,13 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Herb sprig",
   "category": "Garden",
+  "section": "Flowers & bouquets",
   "tags": [
     "herb",
-    "sprig",
-    "cottage",
-    "stylized",
-    "plant",
-    "pot"
+    "sprig"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Herb sprig with a bottom-centre pivot. 43.2 × 55.6 × 47 cm (width, height, depth).",
   "source": "Thimblewick",

@@ -2,16 +2,17 @@
   "id": "lb-upper-storey",
   "name": "Limewash with dressed quoins",
   "category": "Architecture",
+  "section": "Rooms",
   "tags": [
-    "terrace",
-    "upper",
-    "house",
-    "stackable",
-    "facade",
-    "ashlar",
+    "storey",
+    "room-shell"
+  ],
+  "materials": [
     "plaster",
     "brick",
-    "street",
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

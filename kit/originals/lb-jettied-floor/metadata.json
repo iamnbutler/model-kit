@@ -2,21 +2,15 @@
   "id": "lb-jettied-floor",
   "name": "Jettied timber floor",
   "category": "Architecture",
+  "section": "Floors & ceilings",
   "tags": [
-    "half-timber",
-    "framed",
-    "timber",
-    "plaster",
-    "house",
-    "shop",
-    "jetty",
-    "overhang",
-    "oak",
-    "structural",
-    "brace",
-    "terrace",
-    "storey",
-    "gable",
+    "floor"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

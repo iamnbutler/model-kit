@@ -2,17 +2,14 @@
   "id": "lb-ware-board",
   "name": "Pottery drying board",
   "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "wood",
-    "board",
-    "pottery",
-    "kiln",
-    "drying",
-    "slip",
-    "clay",
-    "ware",
-    "tray",
-    "shelves",
+    "drying-board"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

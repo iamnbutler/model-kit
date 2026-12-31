@@ -4,17 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Jade banded jug",
-  "category": "Containers",
+  "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "jade",
-    "banded",
-    "jug",
-    "pot",
-    "ceramic",
-    "pottery",
-    "green",
-    "stylized",
-    "banded-jugs"
+    "jug"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "banded-jugs",
   "description": "A teal vessel with a pale waist band.",

@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Portcullis",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "town",
-    "grid",
-    "portcullis",
-    "grille",
-    "gate",
-    "castle",
+    "portcullis"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Iron points tip a studded oak grid that closes the outer throat of the gate.",

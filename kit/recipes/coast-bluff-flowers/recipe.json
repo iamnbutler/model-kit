@@ -1,19 +1,17 @@
 {
   "id": "coast-bluff-flowers",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Rock garden on a ledge",
   "category": "Garden",
+  "section": "Beds & borders",
   "tags": [
-    "foliage",
-    "flower",
-    "coast",
-    "stone",
-    "boulder",
-    "aloe",
-    "geranium",
-    "cliff",
-    "shrub",
-    "coast-express",
+    "rock-garden",
+    "aloe"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A flowering aloe with red geraniums and scrub between three weathered rocks.",

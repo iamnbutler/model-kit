@@ -2,18 +2,15 @@
   "id": "lb-saddle-seat",
   "name": "Ash saddle stool",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "splayed",
     "stool",
-    "three",
-    "legs",
-    "dowel",
-    "saddle",
-    "seat",
-    "oak",
-    "workshop",
-    "desk",
-    "wheel",
+    "saddle-stool"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

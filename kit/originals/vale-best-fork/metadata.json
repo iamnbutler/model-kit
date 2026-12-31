@@ -2,13 +2,12 @@
   "id": "vale-best-fork",
   "name": "Silver table fork",
   "category": "Kitchen",
+  "section": "Cutlery & utensils",
   "tags": [
-    "fork",
-    "cutlery",
-    "picnic",
-    "silver",
-    "table",
-    "dinner"
+    "fork"
+  ],
+  "materials": [
+    "silver"
   ],
   "description": "A four-tine fork with a swelled handle and two inlaid studs.",
   "kind": "model",

@@ -2,18 +2,14 @@
   "id": "lb-upper-landing",
   "name": "Two steps above a terrace",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "limestone",
-    "street",
-    "town",
-    "stone",
-    "ashlar",
-    "modular",
-    "entrance",
-    "steps",
-    "landing",
-    "stoop",
-    "stair",
+    "stairs"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

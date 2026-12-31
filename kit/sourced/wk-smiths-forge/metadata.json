@@ -5,21 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Smith’s forge",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "tags": [
     "forge",
-    "smithy",
-    "smith",
-    "blacksmith",
-    "hearth",
-    "chimney",
-    "bellows",
-    "anvil",
-    "quench",
-    "trough",
-    "tools",
-    "workshop",
-    "masonry",
-    "village",
+    "blacksmith"
+  ],
+  "materials": [
+    "stone",
+    "brick",
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A wall-mounted forge with a tiled hood, glowing coals, leather bellows, a horned anvil and a quench trough.",

@@ -5,17 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Pottery display table",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "pottery",
-    "display",
     "table",
-    "side",
-    "market",
-    "small",
-    "vendor",
-    "square",
-    "wood",
-    "timber",
+    "display-table"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A narrow wooden display table on four straight legs.",

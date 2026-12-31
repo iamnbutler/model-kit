@@ -2,19 +2,14 @@
   "id": "lb-oven-tray",
   "name": "Blackened oven tray",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "steel",
-    "bakeware",
-    "oven",
-    "bakery",
-    "tray",
-    "bread",
-    "biscuit",
-    "sheet",
-    "baking",
-    "pan",
-    "rim",
-    "scratched",
+    "baking-tray"
+  ],
+  "materials": [
+    "steel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

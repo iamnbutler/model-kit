@@ -4,15 +4,10 @@
   "category": "Nature",
   "section": "Flowers",
   "tags": [
-    "wildflower",
-    "iris",
-    "yellow",
-    "reed",
-    "marsh",
     "flower",
-    "river",
-    "bank",
-    "summer",
+    "iris"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

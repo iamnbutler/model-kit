@@ -5,18 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Farm wheelbarrow",
   "category": "Transport",
+  "section": "Carts & bicycles",
   "description": "An oak barrow with painted grips, iron straps and a single spoked wheel.",
   "tags": [
-    "garden",
-    "farm",
-    "cart",
-    "barrow",
-    "handcart",
-    "wheel",
-    "transport",
-    "firewood",
-    "farmyard",
-    "world-kit",
+    "wheelbarrow"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

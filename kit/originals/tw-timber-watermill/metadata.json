@@ -5,25 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Timber watermill",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "tags": [
-    "timber",
-    "watermill",
     "mill",
-    "water",
-    "wheel",
-    "waterwheel",
-    "river",
-    "flour",
-    "grain",
-    "riverside",
-    "cottage",
-    "workshop",
-    "building",
-    "architecture",
-    "exterior",
-    "village",
-    "stylized",
-    "animated"
+    "watermill"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "A plaster mill with a shingled roof, projecting loft and working waterwheel. Place the wheel below bank level.",
   "credit": "Thimblewick workshop",

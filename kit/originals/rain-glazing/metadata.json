@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Rain on the sash",
   "category": "Architecture",
+  "section": "Windows",
   "description": "Six panes of glazing with a blue rim, individual rain beads and rivulets drawn as translucent triangles.",
   "tags": [
-    "rain",
-    "sash",
-    "glass",
     "window",
-    "weather",
-    "detailed"
+    "rain"
+  ],
+  "materials": [
+    "glass"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

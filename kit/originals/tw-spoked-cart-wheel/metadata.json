@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Spoked cart wheel",
   "category": "Hardware",
+  "section": "Machine parts",
   "tags": [
-    "spoked",
-    "cart",
-    "wheel",
+    "wheel"
+  ],
+  "materials": [
     "wood",
-    "iron",
-    "wagon",
-    "stylized",
-    "market"
+    "iron"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Spoked cart wheel with a bottom-centre pivot. 91.4 × 91.4 × 19.4 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

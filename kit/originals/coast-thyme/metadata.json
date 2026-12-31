@@ -3,17 +3,12 @@
   "kind": "model",
   "name": "Fresh herb garnish",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "sprig",
-    "leaf",
-    "food",
-    "garnish",
     "thyme",
-    "fresh",
-    "herb",
-    "cooking",
-    "kitchen",
-    "coast-express",
+    "herb"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Three sprigs to lay on a dish or cutting board. Stems meet at the origin.",

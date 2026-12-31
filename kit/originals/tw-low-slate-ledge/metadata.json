@@ -7,15 +7,14 @@
   "category": "Nature",
   "section": "Rocks",
   "tags": [
-    "low",
-    "slate",
-    "ledge",
+    "ledge"
+  ],
+  "materials": [
     "stone",
-    "shelf",
-    "cliff",
-    "rock",
-    "stylized",
-    "slate-shelves"
+    "slate"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "slate-shelves",
   "description": "A faceted rock with a painted surface fitted to its individual faces.",

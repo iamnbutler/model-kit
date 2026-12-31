@@ -2,29 +2,14 @@
   "id": "lb-flax-dish",
   "name": "Blue flax dish",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "tableware",
-    "pottery",
-    "ceramic",
-    "china",
-    "earthenware",
-    "glaze",
-    "stoneware",
-    "ivory",
-    "blue",
-    "cobalt",
-    "flax",
-    "floral",
-    "painted",
-    "brushwork",
-    "plate",
-    "dish",
-    "fruit",
-    "breakfast",
-    "garland",
-    "side",
-    "cake",
-    "serving",
+    "dish"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

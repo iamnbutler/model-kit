@@ -2,6 +2,7 @@
   "id": "eight-sleeper-track",
   "kind": "model",
   "category": "Transport",
+  "section": "Railways",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -19,16 +20,10 @@
   },
   "tags": [
     "railway",
-    "train",
-    "track",
-    "straight",
-    "sleeper",
-    "ties",
-    "rail",
-    "standard",
-    "gauge",
-    "cutaway",
-    "gravel",
+    "track"
+  ],
+  "materials": [
+    "wood",
     "iron"
   ],
   "placement": {

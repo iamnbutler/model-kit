@@ -5,13 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Round loaf",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "round",
-    "loaf",
     "bread",
-    "bakery",
-    "stylized",
-    "market"
+    "loaf"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Round loaf with a bottom-centre pivot. 37 × 20.6 × 25.4 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

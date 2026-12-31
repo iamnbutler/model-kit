@@ -13,16 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Two bends between −Z and +Z. Four-metre square centred at bank level. Water is 14 cm below the bank.",
   "tags": [
-    "waterway",
-    "water",
-    "river",
-    "stream",
     "brook",
-    "terrain",
-    "tile",
-    "modular",
-    "bank",
-    "environment",
+    "bend"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

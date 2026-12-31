@@ -2,14 +2,12 @@
   "id": "vale-playing-card",
   "name": "Playing card with star back",
   "category": "Games",
+  "section": "Cards",
   "tags": [
-    "cards",
-    "deck",
-    "playing",
-    "picnic",
-    "game",
-    "suits",
-    "heart"
+    "playing-card"
+  ],
+  "materials": [
+    "paper"
   ],
   "description": "An ivory playing card with a deep blue patterned back. Stack at 0.46 mm.",
   "kind": "model",

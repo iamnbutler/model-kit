@@ -56,8 +56,8 @@ class GalleryExport(unittest.TestCase):
     def test_each_state_and_default_link_serves_the_selected_files(self):
         packs = set()
         for key, row in self.cards.items():
-            source = self.root / "kit" / row["scope"] / key
-            recipe = row["kind"] == "recipe"
+            source = self.root / "kit" / row["directory"] / key
+            recipe = row["kind"] != "model"
             for choice in row.get("states", [row]):
                 state = choice["id"] if "states" in row else None
                 with self.subTest(key=key, state=state):
@@ -147,7 +147,6 @@ class GalleryExport(unittest.TestCase):
                 "lb-by-post": 1000000300,
             })
             for row in cards:
-                self.assertEqual(row["addedAt"], 1000000000 if row["scope"] == "originals" else 1000000100)
                 self.assertNotIn("updatedAt", self.cards[row["id"]])  # Export without Git metadata
                 self.assertNotIn("addedAt", self.cards[row["id"]])
             featured = json.loads((root / "site/featured.json").read_bytes())

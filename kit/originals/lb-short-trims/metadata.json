@@ -2,19 +2,14 @@
   "id": "lb-short-trims",
   "name": "Short trimmings",
   "category": "Tools",
+  "section": "Pottery",
   "tags": [
-    "pottery",
-    "workshop",
-    "sweep",
-    "debris",
-    "floor",
-    "clay",
-    "trimmings",
-    "wheel",
-    "offcuts",
-    "shavings",
-    "crumbs",
-    "dust",
+    "trimmings"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

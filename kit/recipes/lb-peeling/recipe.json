@@ -1,21 +1,20 @@
 {
   "id": "lb-peeling",
   "name": "Apple on a saucer",
-  "category": "Kitchen",
+  "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
     "apple",
-    "hand",
-    "peel",
-    "spiral",
-    "fruit",
-    "kitchen",
-    "snack",
-    "green",
-    "tea",
-    "porcelain",
+    "peel"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

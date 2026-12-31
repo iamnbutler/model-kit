@@ -2,26 +2,14 @@
   "id": "lb-round-brewing-pot",
   "name": "Low brewing pot",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "crock",
-    "brew",
-    "pantry",
-    "wide",
-    "mouth",
-    "tea",
-    "pot",
-    "round",
-    "grey",
-    "charcoal",
-    "stone",
-    "iron",
-    "glaze",
-    "stoneware",
-    "hearth",
-    "thrown",
-    "pottery",
-    "shop",
-    "ceramic",
+    "brewing-pot"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

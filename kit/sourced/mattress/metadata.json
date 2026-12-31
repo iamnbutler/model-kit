@@ -5,16 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Sewn single mattress",
   "category": "Textiles",
+  "section": "Bedding",
   "description": "A narrow mattress with piping around both shoulders and a folded cuff at the head.",
   "tags": [
-    "sewn",
-    "single",
-    "mattress",
-    "bed",
-    "ticking",
-    "bedding",
-    "linen",
-    "detailed"
+    "mattress"
+  ],
+  "materials": [
+    "fabric"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers.",

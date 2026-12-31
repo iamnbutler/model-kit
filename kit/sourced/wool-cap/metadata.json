@@ -4,16 +4,15 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Indigo wool cap",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Hats",
   "description": "A gathered wool crown with a folded ribbed brim, still tilted as it hung from the peg.",
   "tags": [
-    "indigo",
-    "wool",
     "cap",
-    "hat",
-    "clothing",
-    "textile",
-    "detailed"
+    "hat"
+  ],
+  "materials": [
+    "fabric"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Poly Wool Herringbone by colormass and Rico Cilliers.",

@@ -1,21 +1,16 @@
 {
   "id": "lb-banked-ash",
   "name": "Banked ash",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Hearth & firewood",
   "tags": [
-    "stacked",
-    "ash",
-    "silhouette",
     "firewood",
-    "log",
-    "fire",
-    "fuel",
-    "woodpile",
-    "rick",
-    "wood",
-    "stack",
-    "winter",
-    "distance",
+    "woodpile"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

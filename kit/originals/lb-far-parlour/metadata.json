@@ -2,26 +2,15 @@
   "id": "lb-far-parlour",
   "name": "Distant ground storey",
   "category": "Architecture",
+  "section": "Rooms",
   "tags": [
-    "terrace",
-    "house",
-    "distant",
-    "wall",
-    "shop",
-    "opening",
-    "street",
-    "right",
-    "passage",
-    "bay",
-    "mid",
-    "middle",
-    "outside",
-    "facade",
-    "store",
-    "ground",
-    "floor",
-    "shell",
-    "lod",
+    "storey",
+    "room-shell"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

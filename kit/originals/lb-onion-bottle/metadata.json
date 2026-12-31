@@ -2,26 +2,14 @@
   "id": "lb-onion-bottle",
   "name": "Onion bottle",
   "category": "Containers",
+  "section": "Bottles",
   "tags": [
-    "bottle",
-    "water",
-    "neck",
-    "long",
-    "flower",
-    "vase",
-    "ceramic",
-    "narrow",
-    "stoneware",
-    "clay",
-    "brown",
-    "round",
-    "bulb",
-    "flask",
-    "pottery",
-    "fired",
-    "pot",
-    "throwing",
-    "wheel",
+    "bottle"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

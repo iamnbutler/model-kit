@@ -13,25 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Small wavelets catch the light. Brown rush heads above a soft, muddy inlet. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "shore",
-    "lake",
-    "beach",
-    "water",
-    "edge",
-    "riverbank",
-    "coast",
-    "bank",
-    "tile",
-    "wetland",
-    "rush",
-    "cattail",
-    "reed",
-    "mud",
-    "marsh",
+    "marsh"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

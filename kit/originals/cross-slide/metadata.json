@@ -5,19 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Cross slide",
   "category": "Hardware",
+  "section": "Machine parts",
   "description": "Twin guide rods and a sliding crossbar with a knurled enamel wheel.",
   "tags": [
-    "cross",
-    "slide",
-    "bench",
-    "tool",
-    "control",
-    "guide",
-    "rail",
-    "knob",
+    "cross-slide"
+  ],
+  "materials": [
     "brass",
-    "enamel",
-    "detailed"
+    "enamel"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

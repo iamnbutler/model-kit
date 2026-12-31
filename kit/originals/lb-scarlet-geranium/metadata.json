@@ -4,20 +4,10 @@
   "category": "Nature",
   "section": "Flowers",
   "tags": [
-    "geranium",
-    "summer",
-    "pelargonium",
-    "plant",
-    "scarlet",
-    "red",
-    "bloom",
     "flower",
-    "leaves",
-    "garden",
-    "window",
-    "shop",
-    "houseplant",
-    "terrace",
+    "geranium"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

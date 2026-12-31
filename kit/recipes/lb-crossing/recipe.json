@@ -2,20 +2,20 @@
   "id": "lb-crossing",
   "name": "Bollards at a crossing",
   "category": "Architecture",
+  "section": "Roads & paving",
   "tags": [
-    "pedestrian",
-    "street",
-    "post",
-    "path",
     "crossing",
-    "storm",
-    "grate",
-    "drain",
-    "cobble",
-    "rain",
+    "bollard"
+  ],
+  "materials": [
+    "stone",
+    "iron",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

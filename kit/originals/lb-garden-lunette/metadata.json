@@ -2,20 +2,16 @@
   "id": "lb-garden-lunette",
   "name": "Garden lunette",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "window",
+    "wall",
+    "lunette"
+  ],
+  "materials": [
     "glass",
-    "fanlight",
-    "garden",
-    "barrel",
-    "arcade",
-    "arch",
-    "iron",
-    "coloured",
-    "stained",
-    "tympanum",
-    "skylight",
-    "sunburst",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -1,22 +1,22 @@
 {
   "id": "wk-boatyard",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Boatyard under the quay",
   "category": "Waterfront",
+  "section": "Slipways",
   "tags": [
     "boatyard",
-    "slipway",
-    "shipwright",
-    "cradle",
-    "ropewalk",
-    "timber",
-    "dock",
-    "capstan",
-    "harbour",
-    "granite",
-    "quay",
+    "slipway"
+  ],
+  "materials": [
+    "wood",
+    "rope",
+    "iron",
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Three timber slips cross the tidal mud below a granite quay. A cradle waits on the middle ways under the capstan and the ropewalk.",

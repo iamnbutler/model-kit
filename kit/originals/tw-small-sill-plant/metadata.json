@@ -5,14 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Small sill plant",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "small",
-    "sill",
-    "plant",
-    "cottage",
-    "stylized",
-    "pot",
-    "herb"
+    "potted-plant",
+    "houseplant"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Small sill plant with a bottom-centre pivot. 31.3 × 27.6 × 30.5 cm (width, height, depth).",
   "source": "Thimblewick",

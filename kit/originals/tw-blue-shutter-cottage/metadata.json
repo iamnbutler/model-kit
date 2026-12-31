@@ -5,21 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Blue shutter cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "blue",
-    "shutter",
-    "cottage",
-    "home",
     "house",
-    "village",
-    "chimney",
-    "tiled",
-    "roof",
-    "green",
-    "navy",
-    "building",
-    "architecture",
-    "exterior",
+    "cottage"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A shallow blue roof, green plaster and blue shutters.",

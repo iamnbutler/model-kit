@@ -1,26 +1,18 @@
 {
   "id": "lb-oxblood-pair",
   "name": "Pair of oxblood pumps",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Footwear",
   "tags": [
-    "left",
-    "right",
-    "leather",
-    "footwear",
-    "shoes",
-    "pumps",
-    "oxblood",
-    "brown",
-    "sewing",
-    "stitched",
-    "cap",
-    "toe",
-    "low",
-    "heel",
-    "dressing",
+    "shoe"
+  ],
+  "materials": [
+    "leather"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

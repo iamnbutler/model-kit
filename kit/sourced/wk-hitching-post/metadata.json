@@ -5,12 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Hitching post",
   "category": "Equipment",
+  "section": "Stable gear",
   "tags": [
-    "horse",
-    "hitching",
-    "post",
-    "tie",
-    "rail",
+    "hitching-post"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A square oak post with a peaked cap, iron straps and a brass tie ring.",

@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Pier head",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "pier",
-    "head",
-    "pile",
-    "landing",
-    "jetty",
-    "ladder",
-    "harbour",
-    "waterfront",
-    "dock",
+    "pier"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A broad planked landing with a ladder and capped piles around the perimeter.",

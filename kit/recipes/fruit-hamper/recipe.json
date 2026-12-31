@@ -1,17 +1,22 @@
 {
   "id": "fruit-hamper",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Fruit hamper",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "description": "A woven hamper with three apples and a pear.",
   "tags": [
     "fruit",
-    "hamper",
-    "picnic",
-    "basket",
-    "orchard"
+    "basket"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
+    "stylized",
+    "low-poly"
   ],
   "parts": [
     {

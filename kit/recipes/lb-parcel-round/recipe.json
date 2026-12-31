@@ -2,22 +2,21 @@
   "id": "lb-parcel-round",
   "name": "Parcel round",
   "category": "Transport",
+  "section": "Carts & bicycles",
   "tags": [
-    "delivery",
     "bicycle",
-    "hamper",
-    "parcels",
-    "basket",
-    "mail",
-    "messenger",
-    "courier",
-    "cargo",
-    "low-poly",
-    "pedalling",
-    "animation",
-    "riding"
+    "parcel"
   ],
-  "kind": "recipe",
+  "materials": [
+    "metal",
+    "enamel",
+    "wicker",
+    "paper"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

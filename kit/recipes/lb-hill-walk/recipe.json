@@ -2,27 +2,17 @@
   "id": "lb-hill-walk",
   "name": "Sixteen steps down",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "hillside",
-    "hill",
-    "passage",
-    "embankment",
-    "stepped",
-    "lane",
-    "staircase",
-    "street",
-    "stairs",
-    "stone",
-    "limestone",
-    "gully",
-    "rain",
-    "drain",
-    "retaining",
-    "wall",
-    "paving",
+    "staircase"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

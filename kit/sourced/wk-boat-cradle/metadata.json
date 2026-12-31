@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Launching cradle",
   "category": "Waterfront",
+  "section": "Slipways",
   "tags": [
-    "boat",
-    "cradle",
-    "slipway",
-    "supports",
-    "shipwright",
-    "harbour",
-    "waterfront",
-    "dock",
+    "boat-cradle"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Three crossbeams carry level keel blocks and two long rails on raking shores.",

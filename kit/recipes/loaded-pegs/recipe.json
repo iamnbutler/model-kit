@@ -1,16 +1,20 @@
 {
   "id": "loaded-pegs",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Coat pegs",
   "category": "Hardware",
+  "section": "Rails & hooks",
   "description": "A scarf and folded wool hat on a four-hook rail.",
   "tags": [
-    "coat",
-    "pegs",
-    "hat",
-    "scarf"
+    "coat-rack",
+    "hat"
+  ],
+  "materials": [
+    "fabric",
+    "wood",
+    "brass"
   ],
   "parts": [
     {

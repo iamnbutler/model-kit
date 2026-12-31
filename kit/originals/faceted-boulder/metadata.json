@@ -4,14 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Faceted boulder",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Rocks",
   "tags": [
-    "faceted",
-    "boulder",
     "rock",
-    "stone",
-    "grey",
-    "landscape",
+    "boulder"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

@@ -2,18 +2,16 @@
   "id": "lb-panel-counter",
   "name": "Panelled shop counter",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "shop",
-    "wood",
-    "register",
     "counter",
-    "trim",
-    "panel",
-    "drawer",
-    "pottery",
-    "retail",
-    "brass",
-    "merchant",
+    "shop-counter"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

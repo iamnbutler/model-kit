@@ -5,22 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Forest cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "forest",
-    "cottage",
     "house",
-    "woodland",
-    "green",
-    "door",
+    "cottage"
+  ],
+  "materials": [
     "clay",
-    "tile",
-    "roof",
-    "country",
-    "home",
-    "building",
-    "architecture",
-    "exterior",
-    "village",
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An ivory cottage with red barrel tiles, a round attic window and a green arched door.",

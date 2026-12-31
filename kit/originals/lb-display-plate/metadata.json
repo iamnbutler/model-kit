@@ -2,18 +2,15 @@
   "id": "lb-display-plate",
   "name": "Polished display plate",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "clear",
-    "glass",
-    "display",
-    "shop",
     "window",
-    "panel",
-    "frosted",
-    "polished",
-    "silicate",
-    "hatch",
-    "transmission",
+    "pane"
+  ],
+  "materials": [
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

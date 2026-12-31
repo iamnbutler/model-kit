@@ -3,14 +3,11 @@
   "kind": "model",
   "name": "Dimpled lemon",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "lemon",
-    "citrus",
-    "fruit",
-    "yellow",
-    "sliced",
-    "garnish",
-    "coast-express",
+    "lemon"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A pointed lemon with a green calyx and stippled peel. Rests on the blossom end.",

@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Flagged quay apron",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
-    "pavement",
-    "paving",
-    "stone",
-    "flagstone",
-    "masonry",
-    "quayside",
-    "harbour",
-    "dock",
+    "quay",
+    "paving"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A deep bed of stone topped with pale flagstones for the landward side of a harbour wall.",

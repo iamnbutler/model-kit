@@ -4,13 +4,11 @@
   "category": "Materials",
   "section": "Floors & paving",
   "tags": [
-    "tile",
-    "floor",
     "mosaic",
-    "bath",
-    "marble",
-    "rose",
-    "ivory"
+    "floor"
+  ],
+  "materials": [
+    "stone"
   ],
   "description": "A warm pink variation of the fan mosaic. Repeat on a two metre grid.",
   "kind": "model",

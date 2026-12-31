@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Paper wave row",
   "category": "Games",
+  "section": "Miniatures",
   "description": "A painted miniature for a harbour diorama.",
   "tags": [
-    "paper",
-    "wave",
-    "row",
-    "toy",
-    "shoreline",
-    "detailed"
+    "miniature",
+    "wave"
+  ],
+  "materials": [
+    "paper"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

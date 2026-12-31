@@ -2,27 +2,17 @@
   "id": "lb-narrow-gable",
   "name": "The narrow gable",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "narrow",
     "house",
-    "green",
-    "white",
-    "gable",
-    "attic",
-    "street",
-    "exterior",
-    "lowpoly",
-    "village",
-    "distant",
-    "shutter",
-    "painted",
+    "townhouse"
+  ],
+  "materials": [
     "plaster",
-    "mediterranean",
-    "hill",
-    "town",
-    "day",
-    "roof",
-    "pantile",
+    "clay",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -1,21 +1,12 @@
 {
   "id": "lb-water-ring",
   "name": "Ripple in a round pan",
-  "category": "Kitchen",
+  "category": "Effects",
+  "section": "Water",
   "tags": [
-    "pot",
-    "rain",
-    "meniscus",
-    "ring",
-    "circular",
-    "puddle",
-    "ripple",
-    "wave",
-    "drink",
-    "water",
-    "animation",
-    "reflection",
-    "liquid",
+    "ripple"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

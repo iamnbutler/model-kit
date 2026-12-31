@@ -3,6 +3,7 @@
   "id": "witch-crooked-tree",
   "name": "Crooked curl tree",
   "category": "Nature",
+  "section": "Trees",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,19 +13,14 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "A thin trunk that bows over and winds up at the top, hung with moss. The big curl takes a lantern at (1.10, 3.48, 0.06) m.",
   "tags": [
-    "witch",
-    "tree",
-    "spooky",
-    "bare",
-    "curl",
-    "spiral",
-    "gnarled",
-    "hook",
-    "fantasy",
-    "low-poly",
-    "stylized"
+    "tree"
   ],
-  "section": "Trees",
+  "styles": [
+    "low-poly",
+    "stylized",
+    "fantasy",
+    "spooky"
+  ],
   "preview": {
     "azimuth": 12,
     "elevation": 10

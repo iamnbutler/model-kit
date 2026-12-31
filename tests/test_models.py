@@ -54,7 +54,7 @@ class Selections(unittest.TestCase):
         self.assertEqual(json.loads(counts), {"Materials": len(fabrics), "Textiles": len(fabrics)})
 
     def test_additional_categories_are_distinct_and_shared_by_states(self):
-        item = dict(id="cloth", name="Cloth", category="Materials")
+        item = dict(id="cloth", name="Cloth", category="Materials", section="Fabric patterns", tags=["lace"])
         for extra in ("Textiles", [" "], [1], ["materials"], ["Textiles", "textiles"]):
             with self.subTest(extra=extra), self.assertRaises(ValueError):
                 catalog.metadata(json.dumps(dict(item, alsoIn=extra)).encode(), "model")
@@ -73,7 +73,7 @@ class Selections(unittest.TestCase):
 
     def test_recipe_round_trip(self):
         for row in self.rows.values():
-            if row["kind"] == "recipe" and row.get("states"):
+            if row["kind"] != "model" and row.get("states"):
                 for choice in catalog.views(row):
                     default = catalog.select(choice, row["defaultState"])
                     self.assertEqual(default["parts"], row["parts"], row["id"])
@@ -83,7 +83,7 @@ class Selections(unittest.TestCase):
                     self.assertNotIn("defaultState", data)
 
     def test_cli_recipe_paths_contain_the_requested_placements(self):
-        search_paths = ["--scope", "recipes", "--paths", "-n", "1"]
+        search_paths = ["--scope", "assemblies", "--paths", "-n", "1"]
         for key, state, command in [
             ("lb-blue-flax-table", "room", ["get", "--state", "room"]),
             ("lb-blue-flax-table", "room", ["search", *search_paths, "--state", "room"]),
@@ -109,7 +109,7 @@ class Selections(unittest.TestCase):
 
     def test_animated_selects_one_file_that_meets_every_limit(self):
         def letters(**options):
-            return [r["state"] for r in search.find(self.rows, "lb-by-post", scope="recipes", **options)
+            return [r["state"] for r in search.find(self.rows, "lb-by-post", scope="assemblies", **options)
                     if r["id"] == "lb-by-post"]
 
         self.assertEqual(letters(), ["sealed"])
@@ -152,7 +152,7 @@ class Authoring(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             shutil.copytree(ROOT / "bin", root / "bin")
-            for scope in catalog.SCOPES:
+            for scope in catalog.DIRECTORIES:
                 (root / "kit" / scope).mkdir(parents=True)
 
             def cli(*args, check=True):
@@ -162,13 +162,13 @@ class Authoring(unittest.TestCase):
             (root / "part.glb").write_bytes(triangle())
             image = base64.b64decode("UklGRjQAAABXRUJQVlA4TCgAAAAvCcABAA9wvf+H/N/yf/7jAYoaSYpqL55IQArSkI6OiP4HadmO6/kA")
             (root / "preview.webp").write_bytes(image)
-            meta = dict(id="sky-chip", name="Sky chip", source="Custom drawing", credit="Blue Studio")
+            meta = dict(id="sky-chip", name="Sky chip", category="Backdrops", section="Skies", tags=["sky"], source="Custom drawing", credit="Blue Studio")
             (root / "part.json").write_text(json.dumps(meta))
             cli("add", "part.glb", "part.json", "--preview", "preview.webp")
             self.assertNotEqual(cli("add", "part.glb", "part.json", check=False).returncode, 0)
             self.assertEqual(json.loads(cli("show", "sky-chip").stdout)["source"], meta["source"])
             self.assertEqual(Path(cli("get", "sky-chip", "--preview").stdout.strip()).read_bytes(), image)
-            recipe = dict(id="pair", name="Pair", parts=[{"id": "sky-chip"}, {"id": "sky-chip", "translation": [1, 0, 0]}])
+            recipe = dict(id="pair", name="Pair", kind="assembly", category="Backdrops", section="Skies", tags=["sky"], parts=[{"id": "sky-chip"}, {"id": "sky-chip", "translation": [1, 0, 0]}])
             (root / "recipe.json").write_text(json.dumps(recipe))
             cli("recipe", "recipe.json")
             cli("validate")

@@ -1,6 +1,6 @@
 {
   "id": "window-table-carriage",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Window table carriage",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -249,21 +249,17 @@
       ]
     }
   ],
-  "category": "Transport",
+  "category": "Interiors",
+  "section": "Trains & stations",
   "tags": [
     "train",
     "carriage",
-    "compartment",
-    "cutaway",
-    "railway",
-    "coach",
-    "track",
-    "bogie",
-    "window",
-    "table",
-    "velvet",
-    "luggage",
-    "interior"
+    "compartment"
+  ],
+  "materials": [
+    "wood",
+    "brass",
+    "fabric"
   ],
   "description": "One open bay of a passenger carriage on a ballasted track. Two facing velvet seats share a sliding table by the window. The short barrel roof carries a brass luggage rack and a round case.",
   "preview": {

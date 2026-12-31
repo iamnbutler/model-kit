@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Ship’s gangway",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "ship",
-    "gangway",
-    "boarding",
-    "plank",
-    "cargo",
-    "ramp",
-    "harbour",
-    "waterfront",
-    "dock",
+    "gangplank"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A sloping timber bridge with rope handrails, teal stringers and iron hooks.",

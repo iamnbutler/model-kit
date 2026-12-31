@@ -2,16 +2,15 @@
   "id": "lb-curling-iron",
   "name": "Scrollwork sign bracket",
   "category": "Hardware",
+  "section": "Brackets",
   "tags": [
-    "hanging",
-    "sign",
-    "trade",
-    "shop",
     "bracket",
-    "wrought",
-    "iron",
-    "frontage",
-    "street",
+    "sign-mount"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

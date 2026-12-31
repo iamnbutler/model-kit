@@ -3,21 +3,16 @@
   "kind": "model",
   "name": "Shuttered seaside lodging",
   "category": "Buildings",
+  "section": "Inns & lodging",
   "tags": [
-    "hotel",
-    "coastal",
-    "stucco",
-    "summer",
-    "terrace",
-    "pensione",
-    "shutter",
-    "balcony",
-    "lodging",
-    "town",
-    "terracotta",
-    "mediterranean",
-    "house",
-    "coast-express",
+    "lodging"
+  ],
+  "materials": [
+    "plaster",
+    "clay",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Three storeys of lime plaster, timber shutters and a first-floor balcony. Four finished faces for a hillside.",

@@ -2,19 +2,14 @@
   "id": "lb-bands-pot",
   "name": "Blue band brush pot",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "studio",
-    "painting",
-    "paint",
-    "pot",
-    "mug",
-    "wash",
-    "water",
-    "cup",
-    "holder",
-    "stripes",
-    "crock",
-    "workshop",
+    "brush-pot"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -2,23 +2,20 @@
   "id": "lb-sprig-wall",
   "name": "Panelled wall",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "architecture",
-    "bay",
     "wall",
-    "dado",
-    "wallpaper",
-    "room",
-    "interior",
-    "gallery",
-    "panels",
-    "wainscot",
+    "panelling"
+  ],
+  "materials": [
     "plaster",
-    "cornice",
-    "painted",
+    "paper",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

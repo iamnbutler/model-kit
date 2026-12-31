@@ -5,26 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Oak waterwheel",
   "category": "Equipment",
+  "section": "Mill machinery",
   "tags": [
-    "oak",
-    "waterwheel",
-    "mill",
-    "bucket",
-    "race",
-    "spindle",
-    "spoke",
-    "paddles",
-    "water",
-    "river",
-    "turbine",
-    "wheel",
-    "stylized",
-    "animated",
-    "parked",
-    "hub",
-    "paddle",
-    "float",
-    "timber"
+    "waterwheel"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "A sixteen-paddle wheel on an iron-capped hub.",
   "credit": "Thimblewick workshop and Twitter workshop",

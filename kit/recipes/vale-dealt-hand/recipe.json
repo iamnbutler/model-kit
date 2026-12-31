@@ -2,16 +2,15 @@
   "id": "vale-dealt-hand",
   "name": "Six cards on the table",
   "category": "Games",
+  "section": "Cards",
   "tags": [
-    "playing",
-    "cards",
-    "deal",
-    "game",
-    "picnic",
-    "fan"
+    "playing-card"
+  ],
+  "materials": [
+    "paper"
   ],
   "description": "Four suits and six different faces. Fan out or collect the cards.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

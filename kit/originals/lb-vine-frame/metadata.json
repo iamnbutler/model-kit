@@ -2,14 +2,14 @@
   "id": "lb-vine-frame",
   "name": "Garden arbour frame",
   "category": "Garden",
+  "section": "Garden structures",
   "tags": [
-    "garden",
-    "pergola",
-    "arbor",
-    "wooden",
-    "trellis",
-    "climber",
-    "oak",
+    "arbour"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

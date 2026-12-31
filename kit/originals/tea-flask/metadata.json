@@ -5,14 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Enamel tea flask",
   "category": "Kitchen",
+  "section": "Drinkware",
   "description": "A fluted cup, ivory enamel band and vermilion shell. Base pivot, 30 cm tall.",
   "tags": [
-    "enamel",
-    "tea",
-    "flask",
-    "thermos",
-    "bottle",
-    "detailed"
+    "flask"
+  ],
+  "materials": [
+    "enamel"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

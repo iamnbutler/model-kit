@@ -1,24 +1,17 @@
 {
   "id": "lb-enamel-alarm",
   "name": "Seven thirteen",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Clocks",
   "tags": [
-    "alarm",
     "clock",
-    "wind",
-    "up",
-    "mechanical",
-    "brass",
-    "bell",
-    "key",
-    "bedside",
-    "bedroom",
+    "alarm-clock"
+  ],
+  "materials": [
     "enamel",
-    "time",
-    "seconds",
-    "hand",
-    "dial",
-    "clockwork",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

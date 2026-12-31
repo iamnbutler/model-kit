@@ -1,17 +1,15 @@
 {
   "id": "lb-cut-clay",
   "name": "Cut earthenware clay",
-  "category": "Objects",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "clay",
-    "red",
-    "terracotta",
-    "wet",
-    "ceramic",
-    "pottery",
-    "sliced",
-    "brick",
-    "wedging",
+    "clay-block"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

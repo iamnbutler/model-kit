@@ -14,15 +14,9 @@
   "description": "A five-lobed maple with a tall central leader and a scarlet autumn crown. The roots meet at the origin.",
   "tags": [
     "tree",
-    "trees",
-    "woodland",
-    "forest",
-    "environment",
-    "maple",
-    "red",
-    "scarlet",
-    "deciduous",
-    "canada",
+    "maple"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

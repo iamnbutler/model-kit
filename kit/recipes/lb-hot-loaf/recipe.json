@@ -2,19 +2,18 @@
   "id": "lb-hot-loaf",
   "name": "Bread out of the oven",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "bakery",
-    "peel",
-    "oven",
     "bread",
-    "wood",
-    "lifting",
-    "hot",
-    "paddle",
-    "loaf",
+    "peel"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

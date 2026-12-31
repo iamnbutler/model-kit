@@ -2,6 +2,7 @@
   "id": "beck-tree-seat",
   "name": "Octagonal tree seat",
   "category": "Furniture",
+  "section": "Seating",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,17 +13,13 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
   "description": "An oak seat winds around the trunk on eight pairs of scroll feet.",
   "tags": [
-    "beckford",
     "bench",
-    "tree",
-    "park",
-    "circular",
-    "round",
-    "public",
-    "square",
-    "oak",
-    "seat",
-    "garden",
+    "tree-seat"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

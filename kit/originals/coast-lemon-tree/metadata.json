@@ -5,15 +5,10 @@
   "category": "Nature",
   "section": "Trees",
   "tags": [
-    "lemon",
     "tree",
-    "fruit",
-    "citrus",
-    "foliage",
-    "orchard",
-    "canopy",
-    "summer",
-    "coast-express",
+    "lemon"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Low, spreading citrus for the edge of an orchard. Place the trunk at soil level.",

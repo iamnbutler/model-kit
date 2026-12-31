@@ -2,20 +2,16 @@
   "id": "lb-ash-hand-axe",
   "name": "Ash hand axe",
   "category": "Tools",
+  "section": "Hand tools",
   "tags": [
-    "wood",
     "axe",
-    "hatchet",
-    "hand",
-    "kindling",
-    "cutting",
-    "blade",
-    "forged",
-    "iron",
-    "splitting",
-    "adze",
-    "tool",
-    "haft",
+    "hatchet"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

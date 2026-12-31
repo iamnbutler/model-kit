@@ -2,20 +2,15 @@
   "id": "coast-trousers",
   "kind": "model",
   "name": "Pressed linen trousers",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "pleated",
-    "ivory",
-    "linen",
-    "trousers",
-    "hanging",
-    "hanger",
-    "pants",
-    "suit",
-    "clothes",
-    "wardrobe",
-    "cuff",
-    "coast-express",
+    "trousers"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Cuffed legs folded together over a beech trouser bar. Fits inside the waistcoat.",

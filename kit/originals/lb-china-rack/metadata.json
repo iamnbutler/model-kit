@@ -2,19 +2,14 @@
   "id": "lb-china-rack",
   "name": "Six-shelf dresser",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
-    "ceramic",
-    "display",
-    "shelves",
-    "cupboard",
-    "china",
-    "pottery",
-    "dish",
-    "shop",
-    "rack",
-    "plate",
-    "timber",
-    "cabinet",
+    "dresser"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

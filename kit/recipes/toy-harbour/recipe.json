@@ -1,18 +1,19 @@
 {
   "id": "toy-harbour",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Miniature harbour",
-  "category": "Games",
+  "category": "Vignettes",
+  "section": "Miniatures",
   "description": "A desktop harbour with paper waves, cottages and a launch on a deep blue leather display mat.",
   "tags": [
-    "miniature",
     "harbour",
-    "village",
-    "sea",
-    "toy",
-    "boat"
+    "cottage",
+    "lighthouse"
+  ],
+  "materials": [
+    "paper"
   ],
   "parts": [
     {

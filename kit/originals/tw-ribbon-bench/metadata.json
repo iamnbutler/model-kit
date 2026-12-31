@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Ribbon bench",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "ribbon",
-    "bench",
-    "stall",
-    "wood",
-    "worktable",
-    "table",
-    "sewing",
+    "bench"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A long, narrow wooden workbench.",

@@ -5,13 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Spindle chair",
   "category": "Furniture",
+  "section": "Seating",
   "description": "Seven turned spindles beneath a curved wooden crest.",
   "tags": [
-    "spindle",
     "chair",
-    "seat",
-    "wood",
-    "detailed"
+    "spindle-chair"
+  ],
+  "materials": [
+    "wood"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden.",

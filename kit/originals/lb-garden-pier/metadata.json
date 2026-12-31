@@ -2,21 +2,15 @@
   "id": "lb-garden-pier",
   "name": "Capped garden pier",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "garden",
-    "limestone",
-    "stone",
-    "masonry",
-    "outdoor",
-    "lichen",
-    "pillar",
-    "end",
-    "corner",
-    "square",
-    "plant",
-    "pedestal",
-    "post",
-    "gate",
+    "pier",
+    "column"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

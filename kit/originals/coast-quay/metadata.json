@@ -3,17 +3,16 @@
   "kind": "model",
   "name": "Quay with mooring eyes",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
-    "quay",
-    "harbour",
-    "waterfront",
-    "masonry",
+    "quay"
+  ],
+  "materials": [
     "stone",
-    "wall",
-    "mooring",
-    "sea",
-    "dock",
-    "coast-express",
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "An eight metre length of sea wall with stone coping, timber fenders and iron rings. Water lies on the +Z side.",

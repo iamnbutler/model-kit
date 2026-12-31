@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Oak wall shelf",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "oak",
-    "wall",
     "shelf",
-    "cottage",
-    "stylized",
-    "wood",
-    "bracket"
+    "wall-shelf"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Oak wall shelf with a bottom-centre pivot. 172 × 36.1 × 32.7 cm (width, height, depth).",
   "source": "Thimblewick",

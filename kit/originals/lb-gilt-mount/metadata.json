@@ -1,25 +1,16 @@
 {
   "id": "lb-gilt-mount",
   "name": "Gilt slip portrait frame",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Frames & artwork",
   "tags": [
-    "frame",
-    "photograph",
-    "portrait",
-    "image",
-    "print",
-    "easel",
-    "gilt",
-    "picture",
-    "mount",
-    "mat",
-    "walnut",
-    "bedside",
-    "tabletop",
-    "wall",
-    "miter",
-    "mitre",
-    "hinge",
+    "picture-frame"
+  ],
+  "materials": [
+    "wood",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

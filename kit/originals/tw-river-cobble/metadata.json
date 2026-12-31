@@ -7,13 +7,12 @@
   "category": "Nature",
   "section": "Rocks",
   "tags": [
-    "river",
-    "cobble",
-    "boulder",
-    "stone",
-    "rock",
-    "smooth",
-    "bank",
+    "cobble"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A low faceted river stone.",

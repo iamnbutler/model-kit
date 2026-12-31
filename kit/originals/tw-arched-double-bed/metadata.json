@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Arched double bed",
   "category": "Furniture",
+  "section": "Beds",
   "tags": [
-    "arched",
-    "double",
     "bed",
-    "cottage",
-    "stylized",
-    "headboard",
-    "oak",
-    "frame"
+    "double-bed"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Arched double bed with a bottom-centre pivot. 209.8 × 143.1 × 231.4 cm (width, height, depth).",
   "source": "Thimblewick",

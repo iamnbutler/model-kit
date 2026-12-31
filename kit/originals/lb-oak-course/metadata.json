@@ -4,24 +4,14 @@
   "category": "Materials",
   "section": "Floors & paving",
   "tags": [
-    "floorboard",
-    "plank",
-    "oak",
-    "wood",
-    "knot",
-    "reclaimed",
-    "woodwork",
-    "rustic",
-    "workroom",
-    "wooden",
-    "repeat",
-    "tile",
-    "2m",
-    "floor",
-    "material",
-    "normal",
-    "roughness",
-    "low-poly"
+    "floorboard"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "rustic"
   ],
   "kind": "model",
   "origin": "original",

@@ -2,20 +2,15 @@
   "id": "lb-scroll-cup",
   "name": "Gilt scroll cup",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "tea",
-    "coffee",
-    "bone",
-    "china",
-    "porcelain",
-    "gilding",
-    "gold",
-    "scroll",
-    "handle",
-    "fancy",
-    "teacup",
-    "pottery",
-    "blank",
+    "cup"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

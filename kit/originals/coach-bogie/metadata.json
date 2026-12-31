@@ -2,6 +2,7 @@
   "id": "coach-bogie",
   "kind": "model",
   "category": "Transport",
+  "section": "Trains",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,17 +19,11 @@
     "elevation": 14
   },
   "tags": [
-    "railway",
-    "train",
-    "wheel",
-    "bogie",
-    "axle",
-    "spring",
-    "undercarriage",
-    "truck",
-    "coach",
-    "suspension",
-    "brake"
+    "carriage",
+    "bogie"
+  ],
+  "materials": [
+    "metal"
   ],
   "placement": {
     "Origin": "Centre of bogie projected onto rail height",

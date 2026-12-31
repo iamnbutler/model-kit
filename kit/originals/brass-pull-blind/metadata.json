@@ -2,6 +2,7 @@
   "id": "brass-pull-blind",
   "kind": "model",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,18 +19,11 @@
     "elevation": 10
   },
   "tags": [
-    "window",
-    "blind",
-    "roller",
-    "pull",
-    "cord",
-    "brass",
-    "tassel",
-    "gilt",
-    "railway",
-    "shade",
-    "pivot",
-    "raised"
+    "blind"
+  ],
+  "materials": [
+    "fabric",
+    "brass"
   ],
   "placement": {
     "Origin": "Top centre at the wall",

@@ -2,18 +2,14 @@
   "id": "lb-porch-linen",
   "name": "Linen over a steamer chair",
   "category": "Textiles",
+  "section": "Cushions",
   "tags": [
-    "throw",
-    "cover",
-    "linen",
-    "woven",
-    "ecru",
-    "cream",
-    "washed",
-    "chair",
-    "veranda",
-    "steamer",
-    "folds",
+    "chair-cover"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

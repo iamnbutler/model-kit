@@ -2,25 +2,14 @@
   "id": "lb-balm-store",
   "name": "Store jar with folded collar",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "large",
-    "jar",
-    "chestnut",
-    "storage",
-    "pickles",
-    "cask",
-    "urn",
-    "round",
-    "umber",
-    "brown",
-    "iron",
-    "glaze",
-    "stoneware",
-    "hearth",
-    "thrown",
-    "pottery",
-    "shop",
-    "ceramic",
+    "jar"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

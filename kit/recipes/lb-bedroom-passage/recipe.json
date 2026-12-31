@@ -2,20 +2,19 @@
   "id": "lb-bedroom-passage",
   "name": "Panelled doorway",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "door",
-    "wall",
-    "doorway",
-    "passage",
-    "bedroom",
-    "interior",
-    "opening",
-    "frame",
-    "partition",
+    "doorway"
+  ],
+  "materials": [
     "plaster",
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -1,20 +1,15 @@
 {
   "id": "lb-damp-linen",
   "name": "Clay under damp linen",
-  "category": "Textiles",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "linen",
-    "cloth",
-    "cover",
-    "kitchen",
-    "baking",
-    "dough",
-    "damp",
-    "clay",
-    "fabric",
-    "towel",
-    "hem",
-    "drape",
+    "cloth-cover"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

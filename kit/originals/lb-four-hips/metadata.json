@@ -2,24 +2,15 @@
   "id": "lb-four-hips",
   "name": "Clay roof with four hips",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
     "roof",
-    "four",
-    "hip",
-    "hipped",
-    "pyramid",
-    "pantile",
-    "terracotta",
-    "ceramic",
-    "tile",
-    "diagonal",
-    "cap",
-    "cottage",
-    "square",
-    "room",
-    "corner",
-    "eaves",
-    "canopy",
+    "hip-roof"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

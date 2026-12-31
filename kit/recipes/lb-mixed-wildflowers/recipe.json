@@ -3,7 +3,7 @@
   "name": "Mixed wildflowers",
   "category": "Nature",
   "section": "Flowers",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -13,15 +13,10 @@
   "provenance": "Original arrangement of Model Kit parts.",
   "description": "Three separate heads on the same leafed stems. Each flower can be swapped at its calyx.",
   "tags": [
-    "landscape",
-    "environment",
-    "flowers",
-    "stem",
-    "petals",
-    "head",
-    "daisy",
-    "cosmos",
-    "chicory",
+    "flower",
+    "wildflower"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

@@ -2,29 +2,16 @@
   "id": "lb-upper-rooms",
   "name": "The rooms with the iron rail",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "house",
-    "upper",
-    "lodging",
-    "balcony",
-    "terracotta",
-    "red",
-    "iron",
-    "gable",
-    "street",
-    "exterior",
-    "lowpoly",
-    "village",
-    "distant",
-    "shutter",
-    "painted",
+    "house"
+  ],
+  "materials": [
     "plaster",
-    "mediterranean",
-    "hill",
-    "town",
-    "day",
-    "roof",
-    "pantile",
+    "clay",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

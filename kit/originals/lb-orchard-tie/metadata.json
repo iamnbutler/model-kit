@@ -2,21 +2,14 @@
   "id": "lb-orchard-tie",
   "name": "Russet training tie",
   "category": "Garden",
+  "section": "Farm equipment",
   "tags": [
-    "belt",
-    "loop",
-    "strap",
-    "leather",
-    "orchard",
-    "fruit",
-    "tree",
-    "binding",
-    "tie",
-    "espaliers",
-    "trellis",
-    "wire",
-    "vineyard",
-    "band",
+    "plant-tie"
+  ],
+  "materials": [
+    "leather"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,12 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Blue book",
   "category": "Stationery",
+  "section": "Books & journals",
   "tags": [
-    "blue",
-    "book",
-    "cottage",
-    "stylized",
+    "book"
+  ],
+  "materials": [
     "paper"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Blue book with a bottom-centre pivot. 24.4 × 5.4 × 18.5 cm (width, height, depth).",
   "source": "Thimblewick",

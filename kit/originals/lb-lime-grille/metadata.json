@@ -2,23 +2,14 @@
   "id": "lb-lime-grille",
   "name": "Linden grate",
   "category": "Architecture",
+  "section": "Roads & paving",
   "tags": [
-    "tree",
-    "grille",
-    "grate",
-    "casting",
-    "iron",
-    "bronze",
-    "root",
-    "guard",
-    "pit",
-    "footway",
-    "sidewalk",
-    "raised",
-    "curb",
-    "well",
-    "street",
-    "rain",
+    "tree-grate"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

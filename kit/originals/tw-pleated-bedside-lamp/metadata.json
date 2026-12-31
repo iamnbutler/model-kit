@@ -5,16 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Pleated bedside lamp",
   "category": "Lighting",
+  "section": "Table lamps",
   "tags": [
-    "pleated",
-    "bedside",
     "lamp",
-    "cottage",
-    "stylized",
-    "shade",
-    "silk",
-    "brass",
-    "ceramic"
+    "bedside-lamp"
+  ],
+  "materials": [
+    "ceramic",
+    "fabric",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Pleated bedside lamp with a bottom-centre pivot. 52.4 × 67.1 × 52.4 cm (width, height, depth).",
   "source": "Thimblewick",

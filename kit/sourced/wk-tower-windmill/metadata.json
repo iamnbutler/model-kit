@@ -5,19 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Tower windmill",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "tags": [
-    "windmill",
     "mill",
-    "sails",
-    "tower",
-    "grain",
-    "working",
-    "animated",
-    "village",
-    "architecture",
-    "timber",
-    "plaster",
+    "windmill"
+  ],
+  "materials": [
     "brick",
+    "plaster",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A tapered grain mill with a timber gallery, a tiled boat cap and striped linen sails that turn at six rpm.",

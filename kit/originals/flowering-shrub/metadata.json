@@ -4,15 +4,12 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Flowering shrub",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Shrubs & ferns",
   "tags": [
-    "flowering",
-    "shrub",
-    "plant",
-    "bush",
-    "hedge",
-    "flowers",
-    "coral",
+    "shrub"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

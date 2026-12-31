@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Walnut chair",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "walnut",
-    "chair",
-    "cottage",
-    "stylized",
-    "seat",
-    "wooden",
-    "dining",
-    "kitchen"
+    "chair"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Walnut chair with a bottom-centre pivot. 46.6 × 105.1 × 49.9 cm (width, height, depth).",
   "source": "Thimblewick",

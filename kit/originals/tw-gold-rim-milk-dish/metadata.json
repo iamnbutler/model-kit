@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Gold rim milk dish",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "gold",
-    "rim",
-    "milk",
-    "dish",
     "bowl",
-    "pet",
-    "teal",
+    "pet-dish"
+  ],
+  "materials": [
     "ceramic",
+    "gold"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A teal bowl with a fine gold rim and a pool of milk.",

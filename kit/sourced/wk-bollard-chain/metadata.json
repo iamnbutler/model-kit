@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Bollard chain",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
     "bollard",
-    "chain",
+    "chain"
+  ],
+  "materials": [
     "iron",
-    "barrier",
-    "links",
-    "fence",
-    "harbour",
-    "waterfront",
-    "dock",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Dark links between brass ends form a shallow hanging barrier.",

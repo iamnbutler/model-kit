@@ -2,15 +2,14 @@
   "id": "lb-trestle-pair",
   "name": "Ware board trestle",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "trestle",
-    "wood",
-    "rack",
-    "support",
-    "pottery",
-    "workbench",
-    "horse",
-    "workshop",
+    "trestle"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

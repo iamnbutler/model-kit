@@ -2,23 +2,17 @@
   "id": "lb-fluted-drop",
   "name": "Fluted drop",
   "category": "Lighting",
+  "section": "Ceiling lights",
   "tags": [
-    "pendant",
-    "brass",
-    "green",
-    "opal",
     "lamp",
-    "light",
-    "hall",
-    "arcade",
-    "hanging",
-    "pressed",
-    "fluted",
+    "pendant"
+  ],
+  "materials": [
     "glass",
-    "enamel",
-    "ceiling",
-    "shade",
-    "globe",
+    "brass",
+    "enamel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

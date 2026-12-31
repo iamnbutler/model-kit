@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Potter’s kick wheel",
   "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "potter",
-    "kick",
-    "wheel",
-    "clay",
-    "pottery",
-    "throwing",
-    "ceramics",
-    "turntable",
-    "studio",
+    "potters-wheel"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A pair of circular platforms on a single spindle.",

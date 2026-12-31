@@ -2,23 +2,16 @@
   "id": "lb-bread-hatch",
   "name": "Serving window with lifting shutter",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "hatch",
-    "back",
-    "lane",
-    "alley",
-    "bakery",
-    "counter",
-    "shutter",
-    "serving",
     "window",
-    "cafe",
-    "bread",
-    "food",
-    "door",
-    "side",
-    "service",
-    "animated",
+    "serving-hatch"
+  ],
+  "materials": [
+    "wood",
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -2,19 +2,14 @@
   "id": "lb-house-stair",
   "name": "Oak half flight",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "interior",
-    "stair",
-    "staircase",
-    "house",
-    "oak",
-    "timber",
-    "steps",
-    "tread",
-    "riser",
-    "downstairs",
-    "landing",
-    "rise",
+    "stairs"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

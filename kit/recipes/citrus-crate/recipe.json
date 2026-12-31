@@ -1,19 +1,21 @@
 {
   "id": "citrus-crate",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Citrus crate",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "description": "A shallow slatted produce box with individually removable fruit.",
   "tags": [
     "citrus",
-    "crate",
-    "fruit",
-    "oranges",
-    "market",
-    "tangerine",
-    "produce"
+    "crate"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

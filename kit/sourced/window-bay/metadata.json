@@ -5,18 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Six-light window bay",
   "category": "Architecture",
+  "section": "Windows",
   "description": "A deep plaster return with a wide oak sill, painted dado, rebated sash and iron slide.",
   "tags": [
-    "six",
-    "light",
     "window",
-    "bay",
-    "sash",
-    "architecture",
-    "sill",
-    "iron",
-    "joinery",
-    "detailed"
+    "sash"
+  ],
+  "materials": [
+    "plaster",
+    "wood",
+    "iron"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Plastered Wall 03 by Rob Tuytel, Distressed Painted Planks by Rob Tuytel, Lantern 01 by Rajil Jose Macatangay.",

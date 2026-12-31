@@ -2,6 +2,7 @@
   "id": "town-manor",
   "name": "Garden manor",
   "category": "Buildings",
+  "section": "Houses",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,19 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_homes.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
   "description": "Steep pavilion roofs rise on either side of the sheltered entrance court.",
   "tags": [
-    "manor",
-    "mansion",
-    "estate",
-    "country",
     "house",
-    "residential",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "manor"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life"
+    "stylized"
   ],
   "preview": {
     "azimuth": 22,

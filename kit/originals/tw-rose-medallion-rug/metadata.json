@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Rose medallion rug",
   "category": "Textiles",
+  "section": "Rugs & mats",
   "tags": [
-    "rose",
-    "medallion",
-    "rug",
-    "carpet",
-    "woven",
-    "fringe",
-    "pink",
-    "ornamental",
+    "rug"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A berry-coloured shop rug with a woven border and cream fringe.",

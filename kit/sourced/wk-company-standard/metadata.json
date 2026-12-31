@@ -5,17 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Company standard",
   "category": "Signs & decor",
+  "section": "Flags & bunting",
   "description": "A red swallowtail hangs from a crossbar with two tassels. Strapped stones hold the staff upright.",
   "tags": [
-    "camp",
     "banner",
-    "flag",
-    "sign",
-    "standard",
-    "garrison",
-    "soldier",
-    "swallowtail",
-    "world-kit",
+    "flag"
+  ],
+  "materials": [
+    "fabric",
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

@@ -5,17 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Indigo wool throw",
   "category": "Textiles",
+  "section": "Bedding",
   "description": "A pleated throw shaped over a chair back, with stitched borders, loose fringe and a hanging corner.",
   "tags": [
-    "indigo",
-    "wool",
-    "throw",
     "blanket",
-    "textile",
-    "herringbone",
-    "linen",
-    "fringe",
-    "detailed"
+    "throw"
+  ],
+  "materials": [
+    "fabric"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers, Poly Wool Herringbone by colormass and Rico Cilliers.",

@@ -2,19 +2,15 @@
   "id": "lb-butterfly-table",
   "name": "Butterfly-key kitchen table",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "walnut",
-    "maple",
     "table",
-    "kitchen",
-    "breakfast",
-    "drawer",
-    "turned",
-    "legs",
-    "key",
-    "cleats",
-    "work",
-    "wood",
+    "kitchen-table"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

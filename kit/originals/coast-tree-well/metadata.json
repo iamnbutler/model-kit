@@ -3,15 +3,14 @@
   "kind": "model",
   "name": "Square limestone tree well",
   "category": "Garden",
+  "section": "Beds & borders",
   "tags": [
-    "tree",
-    "pit",
-    "well",
-    "surround",
-    "stone",
-    "planter",
-    "pavement",
-    "coast-express",
+    "tree-well"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A square soil pocket framed with four pale stones. Flush outer rim at Y zero. Cut a 1.12 m square from the pavement.",

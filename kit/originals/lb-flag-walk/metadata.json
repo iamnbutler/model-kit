@@ -2,18 +2,15 @@
   "id": "lb-flag-walk",
   "name": "Flagstone footway",
   "category": "Architecture",
+  "section": "Roads & paving",
   "tags": [
-    "wet",
-    "modular",
-    "street",
-    "stone",
-    "paving",
-    "rain",
-    "flags",
-    "block",
-    "path",
-    "sidewalk",
-    "pavement",
+    "footpath",
+    "paving"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

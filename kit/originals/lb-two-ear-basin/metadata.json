@@ -1,26 +1,16 @@
 {
   "id": "lb-two-ear-basin",
   "name": "Two-eared mixing basin",
-  "category": "Containers",
+  "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "pottery",
-    "ceramic",
-    "mixing",
-    "glaze",
-    "pan",
-    "basin",
-    "terracotta",
-    "kitchen",
-    "open",
-    "footed",
-    "handles",
-    "loops",
-    "large",
-    "red",
-    "clay",
-    "iron",
-    "slip",
-    "pot",
+    "mixing-bowl",
+    "bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

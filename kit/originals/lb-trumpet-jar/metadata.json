@@ -2,23 +2,14 @@
   "id": "lb-trumpet-jar",
   "name": "Flared flower jar",
   "category": "Containers",
+  "section": "Vases",
   "tags": [
-    "trumpet",
-    "vase",
-    "urn",
-    "flower",
-    "splay",
-    "olive",
-    "broad",
-    "stoneware",
-    "ceramic",
-    "clay",
-    "pottery",
-    "thrown",
-    "salt",
-    "glaze",
-    "craft",
-    "shop",
+    "vase"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -13,22 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "White tufts above moving reflections. Three dark pools among hummocks of cotton grass. Level banks on every side of a 4 m square.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "grass",
-    "ground",
-    "surface",
-    "wetland",
-    "peat",
-    "bog",
-    "moor",
-    "mire",
-    "marsh",
-    "moss",
-    "cotton",
-    "tile",
+    "bog"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

@@ -2,20 +2,15 @@
   "id": "lb-elder-ewer",
   "name": "Elderflower ewer",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "water",
-    "ewer",
-    "wash",
     "jug",
-    "pitcher",
-    "cream",
-    "gold",
-    "botanical",
-    "botanical-print",
-    "ceramic",
-    "glaze",
-    "floral",
-    "pouring",
+    "ewer"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

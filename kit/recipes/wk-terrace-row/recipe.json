@@ -1,18 +1,21 @@
 {
   "id": "wk-terrace-row",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Three timber houses",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "terrace",
-    "row",
-    "house",
-    "timber",
-    "street",
-    "residential",
-    "village"
+    "row-house",
+    "terrace"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Three limewashed homes share two chimney stacks. The middle house turns its gable to the street.",
   "createdFor": "Model Kit",

@@ -5,17 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Cut parcel twine",
   "category": "Stationery",
+  "section": "Letters & post",
   "description": "Two waxed plies twist along a single loose loop, lifting over the pad and tapering into frayed ends.",
   "tags": [
-    "cut",
-    "parcel",
-    "twine",
-    "string",
-    "wrapping",
-    "cord",
-    "packaging",
-    "rope",
-    "detailed"
+    "parcel-string"
+  ],
+  "materials": [
+    "rope"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

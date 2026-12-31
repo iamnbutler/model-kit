@@ -5,17 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Red-wale merchantman",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "ship",
-    "merchant",
-    "cargo",
-    "boat",
-    "harbour",
-    "mast",
-    "merchantman",
-    "red",
-    "sailing",
-    "rigging",
+    "merchantman"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A moored two-master with red wales, a torn topsail, glazed stern cabin and an anchor at the cathead.",

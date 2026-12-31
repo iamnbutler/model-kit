@@ -2,25 +2,20 @@
   "id": "lb-clay-stock",
   "name": "Dry pots on shelves",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "earthenware",
-    "vase",
-    "pottery",
-    "workshop",
-    "jar",
-    "storage",
-    "cupboard",
-    "press",
-    "interior",
-    "display",
-    "shelves",
-    "shop",
-    "studio",
-    "ceramic",
-    "low-poly",
-    "distant"
+    "shelf",
+    "pot"
   ],
-  "kind": "recipe",
+  "materials": [
+    "ceramic",
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",
@@ -527,7 +522,8 @@
       "name": "Near",
       "description": "Twenty-four unglazed vessels on the counter and four upper levels. All are individually removable. Centre of the back at floor level.",
       "lods": [
-        "room"
+        "room",
+        "distant"
       ]
     },
     {
@@ -1020,6 +1016,30 @@
           ]
         }
       ]
+    },
+    {
+      "id": "distant",
+      "name": "Through glass",
+      "description": "A distant cupboard for views along the aisle or across a street. Use at 192 pixels tall or smaller, within 25 degrees of the front. Same footprint as the full display.",
+      "parts": [
+        {
+          "id": "lb-pot-press",
+          "state": "distant"
+        },
+        {
+          "id": "lb-clay-cutouts",
+          "translation": [
+            0.0,
+            0.765,
+            0.183
+          ]
+        }
+      ],
+      "source": "builders/models/frontpots.py#clay-stock-window",
+      "preview": {
+        "azimuth": 11,
+        "elevation": 9
+      }
     }
   ]
 }

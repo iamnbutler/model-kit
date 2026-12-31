@@ -2,6 +2,7 @@
   "id": "beck-shop-flags",
   "name": "Shopfront paving",
   "category": "Architecture",
+  "section": "Roads & paving",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -11,18 +12,16 @@
   "source": "builders/models/beck_streets.py",
   "provenance": "Original procedural geometry and finishes made for Model Kit.",
   "tags": [
-    "beckford",
-    "street",
+    "footpath",
+    "paving"
+  ],
+  "materials": [
+    "stone",
+    "brick"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "flagstone",
-    "pavement",
-    "sidewalk",
-    "curve",
-    "bend",
-    "infill",
-    "shop",
-    "sandstone"
+    "stylized"
   ],
   "description": "Sandstone flags fill the gap between a winding brick verge and a straight line of shops.",
   "notes": "Place at Y 0, every 5 m along X. Keep the shop edge at Z ±5 m. The surface is at Y +0.10 m.",

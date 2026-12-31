@@ -4,18 +4,18 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Henhouse",
-  "category": "Garden",
+  "category": "Buildings",
+  "section": "Farm buildings",
   "description": "A raised coop with a clay roof, teal shutters and a cleated ramp.",
   "tags": [
-    "coop",
-    "chicken",
-    "hen",
-    "poultry",
-    "garden",
-    "farm",
-    "farmyard",
-    "shed",
-    "world-kit",
+    "henhouse",
+    "coop"
+  ],
+  "materials": [
+    "wood",
+    "clay"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

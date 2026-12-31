@@ -5,17 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Harbour fishing boat",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "boat",
-    "fishing",
-    "harbour",
-    "sail",
-    "net",
-    "rig",
-    "clinker",
-    "blue",
-    "mast",
-    "red",
+    "fishing-boat"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A blue fishing boat with a red sail furled on the boom, a corked net aft and a tiller over the transom.",

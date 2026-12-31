@@ -2,6 +2,7 @@
   "id": "beck-flag-pavement",
   "name": "Flags and a brick verge",
   "category": "Architecture",
+  "section": "Roads & paving",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -11,18 +12,16 @@
   "source": "builders/models/beck_streets.py",
   "provenance": "Original procedural geometry and finishes made for Model Kit.",
   "tags": [
-    "beckford",
-    "street",
-    "low-poly",
-    "stylized",
-    "pavement",
-    "sidewalk",
-    "paving",
     "footpath",
-    "kerb",
-    "curb",
-    "brick",
-    "ramp"
+    "paving"
+  ],
+  "materials": [
+    "stone",
+    "brick"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Honey-coloured flags sit between a limestone kerb and a narrow band of red brick.",
   "notes": "Five metres long and 1.25 m wide. Match the road shape and choose the side facing its gutter.",

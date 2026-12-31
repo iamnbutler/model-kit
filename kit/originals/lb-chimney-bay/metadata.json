@@ -2,23 +2,15 @@
   "id": "lb-chimney-bay",
   "name": "Pantile bay with stack opening",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "workshop",
-    "roof",
-    "pottery",
+    "roof"
+  ],
+  "materials": [
     "clay",
-    "fired",
-    "terracotta",
-    "red",
-    "gable",
-    "tile",
-    "pantile",
-    "slate",
-    "pitched",
-    "gutter",
-    "eave",
-    "building",
-    "modular",
+    "lead"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

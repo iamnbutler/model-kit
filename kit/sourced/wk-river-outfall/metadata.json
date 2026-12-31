@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "River outfall",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
-    "river",
-    "outfall",
-    "water",
-    "waterfall",
-    "quay",
-    "mouth",
-    "harbour",
-    "waterfront",
-    "dock",
+    "outfall"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A stone sill between two returns of quay wall where a river spills into the harbour.",

@@ -5,13 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Bound hay bales",
   "category": "Garden",
+  "section": "Crops",
   "tags": [
-    "hay",
-    "bale",
-    "stack",
-    "farm",
-    "stable",
-    "straw",
+    "hay-bale"
+  ],
+  "materials": [
+    "straw"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Bands of dark cord hold the pressed hay in a single bale or a three-bale stack.",

@@ -2,23 +2,21 @@
   "id": "lb-kiln-roof",
   "name": "Pantile workshop roof",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
     "roof",
+    "chimney"
+  ],
+  "materials": [
     "clay",
-    "pottery",
-    "tile",
-    "kiln",
-    "stack",
-    "bell",
-    "chimney",
-    "long",
-    "workshop",
-    "gutter",
-    "shed",
-    "terracotta",
+    "lead",
+    "brick",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

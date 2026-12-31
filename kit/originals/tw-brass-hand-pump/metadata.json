@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Brass hand pump",
   "category": "Equipment",
+  "section": "Street furniture",
   "tags": [
-    "brass",
-    "hand",
-    "pump",
-    "water",
-    "handle",
-    "garden",
-    "well",
-    "hardware",
+    "hand-pump"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A cast hand pump with brass collars and offset lever.",

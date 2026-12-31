@@ -3,6 +3,7 @@
   "name": "River pebble lane",
   "kind": "model",
   "category": "Architecture",
+  "section": "Roads & paving",
   "origin": "original",
   "scale": "Metres, Y up.",
   "createdFor": "Model Kit",
@@ -12,27 +13,15 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_close.py.",
   "description": "Round flints and twin rows of dark setts wind uphill between narrow flagstone walks. Cast covers mark the ends.",
   "tags": [
-    "beckford",
-    "road",
     "lane",
-    "pebbles",
-    "cobblestones",
-    "cobbles",
-    "flint",
-    "paving",
-    "curb",
-    "kerb",
-    "path",
-    "footway",
-    "hill",
-    "street",
-    "slope",
-    "curve",
-    "bend",
-    "pavement",
-    "elevation",
-    "stylized",
-    "low-poly"
+    "road"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "placement": {
     "Origin": "Centre in plan at the lower road height",

@@ -5,21 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Barley stook",
   "category": "Garden",
+  "section": "Crops",
   "description": "Eight sheaves of barley tied in a ring, leaning together to dry.",
   "tags": [
-    "barley",
-    "sheaf",
-    "sheaves",
     "stook",
-    "oat",
-    "grain",
-    "harvest",
-    "wheat",
-    "straw",
-    "farm",
-    "hay",
-    "autumn",
-    "world-kit",
+    "barley"
+  ],
+  "materials": [
+    "straw"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

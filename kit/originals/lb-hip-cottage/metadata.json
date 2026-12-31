@@ -2,23 +2,16 @@
   "id": "lb-hip-cottage",
   "name": "The shop on the turn",
   "category": "Buildings",
+  "section": "Shops",
   "tags": [
-    "shop",
-    "cottage",
-    "small",
-    "market",
-    "stall",
-    "one",
-    "room",
-    "house",
-    "terracotta",
-    "hipped",
-    "roof",
-    "modular",
-    "street",
-    "limestone",
-    "glazing",
-    "pantile",
+    "shop"
+  ],
+  "materials": [
+    "clay",
+    "stone",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

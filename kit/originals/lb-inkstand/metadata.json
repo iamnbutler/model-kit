@@ -2,19 +2,15 @@
   "id": "lb-inkstand",
   "name": "Double inkstand",
   "category": "Stationery",
+  "section": "Desk accessories",
   "tags": [
-    "polished",
-    "walnut",
-    "desk",
-    "letter",
-    "writing",
-    "stationery",
-    "pen",
-    "ink",
-    "brass",
-    "tidy",
-    "recess",
-    "tray",
+    "inkstand"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

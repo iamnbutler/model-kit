@@ -5,19 +5,9 @@
   "section": "Vines",
   "tags": [
     "vine",
-    "grape",
-    "leaves",
-    "plant",
-    "greenery",
-    "arch",
-    "stone",
-    "wall",
-    "climbing",
-    "hanging",
-    "trellis",
-    "shade",
-    "balcony",
-    "foliage",
+    "grapevine"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

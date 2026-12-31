@@ -2,17 +2,19 @@
   "id": "vale-orchard-bed",
   "name": "Oak bed with cherry linen",
   "category": "Furniture",
+  "section": "Beds",
   "tags": [
-    "bed",
-    "double",
-    "mattress",
-    "pillows",
-    "linen",
-    "cherry",
-    "embroidery"
+    "bed"
+  ],
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Arched bed, mattress, feather pillows and an embroidered sheet, all independently removable.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

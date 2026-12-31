@@ -1,7 +1,8 @@
 {
   "id": "beck-acorn-post",
   "name": "Acorn street bollard",
-  "category": "Hardware",
+  "category": "Architecture",
+  "section": "Roads & paving",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,16 +13,13 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
   "description": "A fluted cast-iron post with a brass collar and a little acorn finial.",
   "tags": [
-    "beckford",
-    "bollard",
-    "post",
+    "bollard"
+  ],
+  "materials": [
     "iron",
-    "street",
-    "footpath",
-    "barrier",
-    "acorn",
-    "brass",
-    "pavement",
+    "brass"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

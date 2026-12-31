@@ -1,16 +1,20 @@
 {
   "id": "panelled-room",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Panelled room",
   "category": "Architecture",
+  "section": "Rooms",
   "description": "A complete room with a door, window and beamed ceiling.",
   "tags": [
-    "panelled",
-    "room",
-    "interior",
-    "walls"
+    "room"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
+    "iron",
+    "brass"
   ],
   "parts": [
     {

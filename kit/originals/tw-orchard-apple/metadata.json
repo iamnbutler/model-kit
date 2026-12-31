@@ -5,14 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Orchard apple",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "orchard",
-    "apple",
-    "fruit",
-    "leaf",
-    "green",
-    "stylized",
-    "low-poly"
+    "apple"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Orchard apple with a bottom-centre pivot. 16.3 × 18.4 × 14.8 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

@@ -1,19 +1,22 @@
 {
   "id": "pottery-shelves",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Pottery shelves",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "description": "Three shelves of blue, jade and terracotta pots.",
   "tags": [
-    "pottery",
-    "shelves",
-    "drying",
-    "rack",
-    "studio",
+    "shelf",
+    "pot"
+  ],
+  "materials": [
     "ceramic",
-    "display"
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

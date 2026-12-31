@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Marmalade",
   "category": "Food",
+  "section": "Preserves",
   "tags": [
-    "marmalade",
-    "jar",
-    "orange",
-    "preserves",
-    "stylized",
-    "low-poly"
+    "marmalade"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Marmalade with a bottom-centre pivot. 17.5 × 22.4 × 19 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

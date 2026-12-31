@@ -13,22 +13,14 @@
   },
   "name": "Oak treadle wheel",
   "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "pottery",
-    "potter",
-    "wheel",
-    "kick",
-    "treadle",
-    "foot",
+    "potters-wheel"
+  ],
+  "materials": [
     "wood",
-    "oak",
     "iron",
-    "glaze",
-    "animation",
-    "pedal",
-    "tools",
-    "equipment",
-    "throwing"
+    "brass"
   ],
   "description": "A muted oak wheel with an empty throwing head, slip wipe and two pins. A brass crank in a slotted bar moves the pedal. The head, flywheel and crank each have an axle pivot.",
   "placement": {

@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Pottery drying rack",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "pottery",
-    "drying",
     "rack",
-    "shelves",
-    "shelving",
-    "wood",
-    "storage",
-    "stand",
+    "drying-rack"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A three-tier wooden rack for drying pots.",

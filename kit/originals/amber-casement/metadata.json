@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Amber casement",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "amber",
-    "casement",
     "window",
-    "timber",
-    "warm",
-    "light",
+    "casement"
+  ],
+  "materials": [
+    "wood",
+    "glass"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Woven planter",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "woven",
-    "planter",
-    "cottage",
-    "stylized",
-    "plant",
-    "leaves",
-    "basket"
+    "potted-plant",
+    "houseplant"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Woven planter with a bottom-centre pivot. 58.8 × 55.2 × 65.5 cm (width, height, depth).",
   "source": "Thimblewick",

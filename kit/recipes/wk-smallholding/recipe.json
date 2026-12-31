@@ -1,31 +1,22 @@
 {
   "id": "wk-smallholding",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Thatched smallholding",
   "category": "Garden",
+  "section": "Crops",
   "description": "Stooks of barley stand next to flowering flax and climbing hops beside the longhouse. Woven hurdles protect the kitchen garden, with an open wicket at the foot of the beds.",
   "tags": [
-    "farm",
-    "garden",
-    "farmer",
-    "harvest",
-    "threshing",
-    "kitchen",
-    "crops",
-    "barley",
-    "flax",
-    "hop",
-    "pumpkin",
-    "turnip",
-    "cabbage",
-    "cottage",
-    "cart",
-    "beehive",
-    "field",
-    "rural",
-    "world-kit",
+    "smallholding",
+    "farm"
+  ],
+  "materials": [
+    "wood",
+    "straw",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

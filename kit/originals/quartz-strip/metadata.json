@@ -5,17 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Guarded quartz lamp",
   "category": "Lighting",
+  "section": "Wall lights",
   "description": "A vertical quartz lamp with plated vanes, protective wire cage and porcelain bed. Origin at the centre of the back plate. Faces positive Z.",
   "tags": [
-    "guarded",
-    "quartz",
-    "lamp",
-    "light",
-    "wall",
-    "cage",
-    "ceramic",
-    "fixture",
-    "detailed"
+    "lamp"
+  ],
+  "materials": [
+    "steel",
+    "ceramic"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

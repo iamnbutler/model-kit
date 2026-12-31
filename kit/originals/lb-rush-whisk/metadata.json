@@ -1,21 +1,16 @@
 {
   "id": "lb-rush-whisk",
   "name": "Bound rush hand broom",
-  "category": "Tools",
+  "category": "Household",
+  "section": "Cleaning & laundry",
   "tags": [
-    "broom",
-    "hand",
-    "brush",
-    "rush",
-    "grain",
-    "sweep",
-    "whisk",
+    "broom"
+  ],
+  "materials": [
     "straw",
-    "workshop",
-    "cleaning",
-    "kitchen",
-    "housework",
-    "household",
+    "rope"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

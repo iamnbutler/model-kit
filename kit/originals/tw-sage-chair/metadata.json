@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Sage chair",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "sage",
-    "chair",
-    "cottage",
-    "stylized",
-    "seat",
-    "wooden",
-    "dining",
-    "kitchen"
+    "chair"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Sage chair with a bottom-centre pivot. 46.6 × 105.1 × 49.9 cm (width, height, depth).",
   "source": "Thimblewick",

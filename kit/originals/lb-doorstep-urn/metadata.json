@@ -1,23 +1,16 @@
 {
   "id": "lb-doorstep-urn",
   "name": "Terracotta doorstep urn",
-  "category": "Objects",
+  "category": "Garden",
+  "section": "Planters",
   "tags": [
-    "clay",
-    "red",
-    "pot",
-    "patio",
-    "urn",
-    "dirt",
-    "plant",
-    "flower",
-    "outdoor",
-    "pottery",
-    "garden",
-    "porch",
-    "soil",
-    "weathered",
-    "terracotta",
+    "planter",
+    "urn"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,13 +5,12 @@
   "scale": "Metres, Y up.",
   "name": "Flower bucket",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "flower",
-    "bucket",
-    "yellow",
-    "flowers",
-    "bouquet",
-    "market",
+    "potted-plant",
+    "bucket"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Flower bucket with a bottom-centre pivot. 82.7 × 94.5 × 87.7 cm (width, height, depth).",

@@ -14,16 +14,9 @@
   "description": "A double bend between −Z and +Z. Four-metre square centred at grass level. Rotate in quarter turns.",
   "tags": [
     "path",
-    "trail",
-    "footpath",
-    "terrain",
-    "tile",
-    "road",
-    "paving",
-    "flagstone",
-    "modular",
-    "grass",
-    "environment",
+    "bend"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

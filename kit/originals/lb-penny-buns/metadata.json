@@ -14,14 +14,9 @@
   "description": "A broad chestnut cap and a young companion, with thick, swollen stems.",
   "tags": [
     "mushroom",
-    "mushrooms",
-    "fungi",
-    "fungus",
-    "forest",
-    "floor",
-    "woodland",
-    "environment",
-    "bolete",
+    "bolete"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

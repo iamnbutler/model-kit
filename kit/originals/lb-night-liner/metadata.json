@@ -1,19 +1,15 @@
 {
   "id": "lb-night-liner",
   "name": "Indigo velvet liner",
-  "category": "Furniture",
+  "category": "Equipment",
+  "section": "Shop fittings",
   "tags": [
-    "display",
-    "tray",
-    "cloth",
-    "mat",
-    "velvet",
-    "gold",
-    "gallery",
-    "cabinet",
-    "fabric",
-    "felt",
-    "jewellery",
+    "display-liner"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

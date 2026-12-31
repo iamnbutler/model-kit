@@ -2,15 +2,14 @@
   "id": "vale-claret-seat",
   "name": "Worn velvet window seat",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "window",
-    "seat",
-    "bench",
-    "velvet",
-    "built-in",
-    "claret",
-    "cushion",
-    "drawers"
+    "window-seat",
+    "bench"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
   ],
   "description": "Faded heel marks at the left of a long claret cushion. Three inset panels with ring pulls.",
   "kind": "model",

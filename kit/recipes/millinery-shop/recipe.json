@@ -1,22 +1,24 @@
 {
   "id": "millinery-shop",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Millinery shop",
-  "category": "Textiles",
+  "category": "Interiors",
+  "section": "Shops",
   "description": "A hat display, ribbon shelves, sewing table and tea setting in a cutaway shop.",
   "tags": [
-    "millinery",
-    "shop",
-    "milliner",
-    "store",
-    "room",
-    "interior",
-    "cutaway",
-    "boutique",
-    "sewing",
-    "hats"
+    "hat",
+    "millinery"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "brass",
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

@@ -2,19 +2,19 @@
   "id": "lb-kitchen-pair",
   "name": "Kitchen table for two",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "kitchen",
-    "chair",
-    "table",
-    "breakfast",
-    "cloth",
-    "room",
-    "dining",
-    "cafe",
-    "pair",
+    "dining-table",
+    "chair"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

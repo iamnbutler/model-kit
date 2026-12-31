@@ -2,14 +2,14 @@
   "id": "vale-red-bandbox",
   "name": "Red floral hatbox",
   "category": "Containers",
+  "section": "Luggage",
   "tags": [
-    "hatbox",
-    "round",
-    "luggage",
-    "case",
-    "red",
-    "travel",
-    "silk"
+    "hatbox"
+  ],
+  "materials": [
+    "paper",
+    "rope",
+    "brass"
   ],
   "description": "A deep papered bandbox with a cord handle, brass eyelets and removable lid.",
   "kind": "model",

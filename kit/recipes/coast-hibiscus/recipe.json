@@ -1,20 +1,18 @@
 {
   "id": "coast-hibiscus",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Hibiscus and citrus blossom",
-  "category": "Signs & decor",
+  "category": "Garden",
+  "section": "Flowers & bouquets",
   "tags": [
-    "flowers",
-    "red",
-    "bouquet",
-    "vase",
-    "table",
-    "citrus",
-    "porcelain",
-    "blossom",
     "hibiscus",
-    "floral",
-    "coast-express",
+    "bouquet",
+    "vase"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Four hibiscus blooms among the white stars of citrus blossom, in a narrow blue vase. The stems and individual flowers remain separate.",

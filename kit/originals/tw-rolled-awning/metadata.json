@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Rolled awning",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "tags": [
-    "rolled",
-    "awning",
-    "shop",
-    "canopy",
-    "cloth",
-    "stylized",
-    "market"
+    "awning"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Rolled awning with a bottom-centre pivot. 120.9 × 37.2 × 30.8 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

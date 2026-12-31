@@ -2,24 +2,15 @@
   "id": "lb-mill-sack",
   "name": "Gathered mill sack",
   "category": "Containers",
+  "section": "Baskets & bags",
   "tags": [
-    "flour",
-    "mill",
-    "grain",
-    "ticking",
-    "salt",
-    "delivery",
-    "produce",
-    "linen",
-    "dry",
-    "goods",
-    "trade",
-    "sack",
-    "bag",
-    "shoulder",
-    "fibre",
-    "twine",
-    "cord",
+    "sack"
+  ],
+  "materials": [
+    "fabric",
+    "rope"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

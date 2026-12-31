@@ -2,15 +2,14 @@
   "id": "lb-iron-collar",
   "name": "Stove foot ring",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "stove",
-    "fireplace",
-    "collar",
-    "iron",
-    "hearth",
-    "pipe",
-    "flange",
-    "kitchen",
+    "stove-ring"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

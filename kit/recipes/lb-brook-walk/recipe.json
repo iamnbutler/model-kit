@@ -3,7 +3,7 @@
   "name": "Walk to the spring",
   "category": "Nature",
   "section": "Paths & trails",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -13,15 +13,15 @@
   "provenance": "Original arrangement of Model Kit parts.",
   "description": "Four connected tiles. Follow the path across the stream, round a right-angle bend and up to the seat.",
   "tags": [
-    "landscape",
-    "environment",
-    "paths",
-    "hiking",
-    "ford",
-    "crossing",
     "brook",
-    "rowan",
-    "trail",
+    "path",
+    "bridge"
+  ],
+  "materials": [
+    "stone",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

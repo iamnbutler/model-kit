@@ -2,17 +2,15 @@
   "id": "lb-sash-pole",
   "name": "Beech pole and brass loops",
   "category": "Hardware",
+  "section": "Rails & hooks",
   "tags": [
-    "curtain",
-    "rail",
-    "pole",
-    "brass",
-    "eye",
-    "hooks",
-    "rings",
-    "wall",
-    "window",
-    "rod",
+    "curtain-rail"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

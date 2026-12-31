@@ -5,17 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Lantern landing boat",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "boat",
-    "rowboat",
-    "landing",
-    "rowing",
-    "harbour",
-    "lantern",
-    "night",
-    "light",
-    "oars",
-    "blue",
+    "rowboat"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A clinker rowing boat with a brass storm lantern on the bow post and two green-bladed oars.",

@@ -2,6 +2,7 @@
   "id": "beck-terrace",
   "name": "Raised brick terrace",
   "category": "Architecture",
+  "section": "Foundations",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -11,17 +12,15 @@
   "source": "builders/models/beck_streets.py",
   "provenance": "Original procedural geometry and finishes made for Model Kit.",
   "tags": [
-    "beckford",
-    "street",
-    "low-poly",
-    "stylized",
+    "terrace"
+  ],
+  "materials": [
     "stone",
-    "plinth",
-    "landing",
-    "brick",
-    "platform",
-    "foundation",
-    "wall"
+    "brick"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "A level sandstone deck on four finished walls with limestone footings and warm stock brick.",
   "notes": "Centre on the flat top at Y 0. Lower by 0.10 m when covering with flint paving.",

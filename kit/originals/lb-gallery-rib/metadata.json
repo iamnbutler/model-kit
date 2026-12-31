@@ -2,21 +2,16 @@
   "id": "lb-gallery-rib",
   "name": "Gallery rib",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "gallery",
-    "iron",
-    "arch",
-    "vault",
-    "roof",
-    "span",
-    "glasshouse",
-    "truss",
-    "beam",
-    "hall",
     "rib",
-    "archway",
-    "glazed",
-    "steel",
+    "arch"
+  ],
+  "materials": [
+    "iron",
+    "enamel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -2,20 +2,14 @@
   "id": "lb-stair-rail",
   "name": "Green stair rail",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "interior",
-    "stair",
-    "staircase",
-    "house",
-    "oak",
-    "handrail",
-    "balusters",
-    "left",
-    "green",
-    "painted",
-    "spindle",
-    "railing",
-    "rise",
+    "railing"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

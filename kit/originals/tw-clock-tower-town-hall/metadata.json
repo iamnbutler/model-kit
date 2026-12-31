@@ -5,19 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Clock tower town hall",
   "category": "Buildings",
+  "section": "Public buildings",
   "tags": [
-    "clock",
-    "tower",
-    "town",
-    "hall",
-    "townhall",
-    "guildhall",
-    "civic",
-    "public",
-    "building",
-    "architecture",
-    "exterior",
-    "village",
+    "town-hall"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A clock turret and gilded swallow crown this teal-roofed town hall.",

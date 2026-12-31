@@ -1,24 +1,22 @@
 {
   "id": "wk-harbour-quay",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Fishing boats at the harbour quay",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
-    "quay",
     "harbour",
-    "jetty",
-    "fishing",
-    "boat",
-    "crane",
-    "dock",
-    "pier",
-    "market",
-    "punt",
-    "dinghy",
-    "maritime",
-    "nets",
+    "quay",
+    "fishing-boat"
+  ],
+  "materials": [
+    "wood",
+    "rope",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A timber jetty runs out between a fishing boat and a small punt. Creels, drying nets and a dinghy line the stone quay.",

@@ -2,16 +2,14 @@
   "id": "lb-high-step",
   "name": "Worn stone doorstep",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "step",
-    "threshold",
-    "worn",
-    "stone",
-    "stoop",
-    "stair",
-    "terrace",
-    "entrance",
-    "shop",
+    "doorstep"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

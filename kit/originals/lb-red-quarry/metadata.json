@@ -4,22 +4,14 @@
   "category": "Materials",
   "section": "Floors & paving",
   "tags": [
-    "clay",
-    "red",
-    "kitchen",
     "tile",
-    "terracotta",
-    "yard",
-    "workshop",
+    "floor"
+  ],
+  "materials": [
     "ceramic",
-    "tiles",
-    "fired",
-    "repeat",
-    "2m",
-    "floor",
-    "material",
-    "normal",
-    "roughness",
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

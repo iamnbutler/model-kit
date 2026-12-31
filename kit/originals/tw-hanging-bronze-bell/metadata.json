@@ -4,17 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Hanging bronze bell",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Bells",
   "tags": [
-    "hanging",
+    "bell"
+  ],
+  "materials": [
     "bronze",
-    "bell",
-    "brass",
-    "church",
-    "tower",
-    "chime",
-    "foundry",
-    "music",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A flared bronze bell with a diamond border and crown fitting.",

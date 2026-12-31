@@ -2,23 +2,15 @@
   "id": "lb-slipped-bay",
   "name": "Pantiles with a slipped tile",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "workshop",
-    "roof",
-    "pottery",
+    "roof"
+  ],
+  "materials": [
     "clay",
-    "fired",
-    "terracotta",
-    "red",
-    "gable",
-    "tile",
-    "pantile",
-    "slate",
-    "pitched",
-    "gutter",
-    "eave",
-    "building",
-    "modular",
+    "lead"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

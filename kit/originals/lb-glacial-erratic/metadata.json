@@ -13,13 +13,12 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "A blunt granite shoulder with a deep split near the crown. Set the base at ground level.",
   "tags": [
-    "rock",
-    "rocks",
-    "stone",
-    "formation",
-    "environment",
-    "granite",
-    "boulder",
+    "boulder"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

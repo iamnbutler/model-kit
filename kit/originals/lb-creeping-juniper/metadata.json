@@ -14,14 +14,9 @@
   "description": "A low evergreen with uneven tiers of blue-green sprays. Place on a sunny ledge or at the edge of a stand.",
   "tags": [
     "shrub",
-    "shrubs",
-    "bush",
-    "undergrowth",
-    "understory",
-    "hedge",
-    "foliage",
-    "environment",
-    "juniper",
+    "juniper"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

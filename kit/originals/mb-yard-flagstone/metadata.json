@@ -6,10 +6,12 @@
   "id": "mb-yard-flagstone",
   "name": "Yard flagstone",
   "category": "Terrain",
+  "section": "Ground surfaces",
   "tags": [
-    "stone",
-    "paving",
-    "path"
+    "paving"
+  ],
+  "materials": [
+    "stone"
   ],
   "description": "A single worn paving stone. Set the origin on the path surface to bury the base.",
   "license": "CC0-1.0",

@@ -2,17 +2,20 @@
   "id": "lb-night-watch",
   "name": "Quay light",
   "category": "Lighting",
+  "section": "Lanterns",
   "tags": [
-    "hanging",
-    "lantern",
-    "lamp",
-    "pier",
-    "post",
-    "harbour",
-    "dock",
+    "lantern"
+  ],
+  "materials": [
+    "wood",
+    "glass",
+    "copper",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

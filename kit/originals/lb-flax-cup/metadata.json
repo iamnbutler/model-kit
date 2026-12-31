@@ -2,30 +2,15 @@
   "id": "lb-flax-cup",
   "name": "Blue flax cup",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "tableware",
-    "pottery",
+    "cup"
+  ],
+  "materials": [
     "ceramic",
-    "china",
-    "earthenware",
-    "glaze",
-    "stoneware",
-    "ivory",
-    "blue",
-    "cobalt",
-    "flax",
-    "floral",
-    "painted",
-    "brushwork",
-    "handleless",
-    "teacup",
-    "cup",
-    "tea",
-    "drinking",
-    "bowl",
-    "beaker",
-    "slip",
-    "porcelain",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

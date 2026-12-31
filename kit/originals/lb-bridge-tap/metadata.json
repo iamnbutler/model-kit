@@ -2,21 +2,15 @@
   "id": "lb-bridge-tap",
   "name": "Brass bridge tap",
   "category": "Kitchen",
+  "section": "Washing up",
   "tags": [
-    "water",
-    "sink",
-    "faucet",
-    "tap",
-    "mixer",
-    "kitchen",
-    "bathroom",
-    "swan",
-    "neck",
-    "cross",
-    "handle",
-    "hot",
-    "cold",
-    "wash",
+    "tap"
+  ],
+  "materials": [
+    "brass",
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

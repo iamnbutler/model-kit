@@ -1,18 +1,20 @@
 {
   "id": "coast-wine-pair",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Bottle and two glasses",
-  "category": "Kitchen",
+  "category": "Vignettes",
+  "section": "Meals & drinks",
   "tags": [
     "wine",
-    "pair",
-    "drink",
-    "glass",
-    "poured",
     "bottle",
-    "table",
-    "still-life",
-    "coast-express",
+    "wineglass"
+  ],
+  "materials": [
+    "glass",
+    "paper",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A green bottle and a pair of matching gold-rimmed glasses with white wine. Glasses and contents have matching origins.",

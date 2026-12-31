@@ -2,6 +2,7 @@
   "id": "beck-parget-house",
   "name": "Sparrow House",
   "category": "Buildings",
+  "section": "Houses",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -13,24 +14,16 @@
   "description": "A little sparrow in relief looks out between leaded casements. Curved braces support the projecting storey above a plum door and a flower box.",
   "tags": [
     "house",
-    "jetty",
-    "historic",
-    "lime",
+    "townhouse"
+  ],
+  "materials": [
+    "wood",
     "plaster",
-    "pargeting",
-    "swallow",
-    "sparrow",
-    "carved",
-    "timber",
-    "home",
-    "casement",
-    "beckford",
-    "building",
-    "town",
-    "village",
-    "architecture",
-    "stylized",
-    "low-poly"
+    "glass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "preview": {
     "azimuth": 28,

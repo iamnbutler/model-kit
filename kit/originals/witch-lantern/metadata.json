@@ -3,6 +3,7 @@
   "id": "witch-lantern",
   "name": "Hanging witch light",
   "category": "Lighting",
+  "section": "Lanterns",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,17 +13,17 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "A violet cap over green glass, swinging on a short chain. The pivot is the hook.",
   "tags": [
-    "witch",
-    "lantern",
-    "hanging",
-    "lamp",
-    "chain",
-    "glowing",
-    "animated",
-    "spooky",
-    "fantasy",
+    "lantern"
+  ],
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 20,

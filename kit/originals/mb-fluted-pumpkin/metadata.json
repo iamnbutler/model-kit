@@ -6,10 +6,9 @@
   "id": "mb-fluted-pumpkin",
   "name": "Fluted pumpkin",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "pumpkin",
-    "harvest",
-    "garden"
+    "pumpkin"
   ],
   "description": "A ribbed orange squash with a crooked green stalk. Pivot at the ground.",
   "license": "CC0-1.0",

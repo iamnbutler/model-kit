@@ -1,16 +1,18 @@
 {
   "id": "model-village",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Paper village",
   "category": "Games",
+  "section": "Miniatures",
   "description": "Eight individual cottages in two rows.",
   "tags": [
-    "paper",
     "village",
-    "miniature",
-    "houses"
+    "cottage"
+  ],
+  "materials": [
+    "paper"
   ],
   "parts": [
     {

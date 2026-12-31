@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Blue flower vase",
   "category": "Garden",
+  "section": "Flowers & bouquets",
   "tags": [
-    "blue",
-    "flower",
-    "vase",
-    "cottage",
-    "stylized",
     "bouquet",
-    "flowers",
+    "vase"
+  ],
+  "materials": [
     "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Blue flower vase with a bottom-centre pivot. 40.5 × 37.7 × 32.7 cm (width, height, depth).",
   "source": "Thimblewick",

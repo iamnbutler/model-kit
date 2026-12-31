@@ -5,15 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Heartleaf planter",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "heartleaf",
-    "planter",
-    "cottage",
-    "stylized",
-    "houseplant",
-    "trailing",
-    "leaves",
-    "pot"
+    "potted-plant",
+    "vine"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Heartleaf planter with a bottom-centre pivot. 75.2 × 93 × 51 cm (width, height, depth).",
   "source": "Thimblewick",

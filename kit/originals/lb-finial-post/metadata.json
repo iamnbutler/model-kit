@@ -1,20 +1,15 @@
 {
   "id": "lb-finial-post",
   "name": "Brass gallery post",
-  "category": "Furniture",
+  "category": "Equipment",
+  "section": "Shop fittings",
   "tags": [
-    "gallery",
-    "museum",
-    "display",
-    "stanchion",
-    "barrier",
-    "exhibition",
-    "brass",
-    "standard",
-    "queue",
-    "reception",
-    "hall",
-    "velvet",
+    "stanchion"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

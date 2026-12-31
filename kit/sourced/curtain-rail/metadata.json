@@ -5,13 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Curtain rail",
   "category": "Hardware",
+  "section": "Rails & hooks",
   "description": "A bed canopy rail with two sockets.",
   "tags": [
-    "curtain",
-    "rail",
-    "rod",
-    "brass",
-    "detailed"
+    "curtain-rail"
+  ],
+  "materials": [
+    "wood",
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Lantern 01 by Rajil Jose Macatangay.",

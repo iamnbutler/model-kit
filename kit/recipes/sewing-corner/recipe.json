@@ -1,18 +1,23 @@
 {
   "id": "sewing-corner",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Sewing corner",
-  "category": "Furniture",
+  "category": "Interiors",
+  "section": "Workshops",
   "description": "A two-drawer desk and stool, with supplies for knitting and embroidery.",
   "tags": [
     "sewing",
-    "corner",
+    "desk"
+  ],
+  "materials": [
     "fabric",
-    "shelf",
-    "desk",
-    "craft"
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

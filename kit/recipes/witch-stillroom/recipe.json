@@ -1,8 +1,9 @@
 {
-  "kind": "recipe",
+  "kind": "scene",
   "id": "witch-stillroom",
   "name": "Alchemist’s bench",
-  "category": "Equipment",
+  "category": "Interiors",
+  "section": "Workshops",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop. Individual models retain their credits.",
@@ -12,18 +13,21 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "A copper still drips beside an open book of spells. Everything is a separate piece on the 0.82 m bench.",
   "tags": [
-    "witch",
     "alchemy",
-    "potion",
-    "laboratory",
-    "still",
-    "spellbook",
-    "desk",
-    "animated",
-    "spooky",
-    "fantasy",
+    "workbench",
+    "still"
+  ],
+  "materials": [
+    "glass",
+    "wood",
+    "copper",
+    "paper"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 20,

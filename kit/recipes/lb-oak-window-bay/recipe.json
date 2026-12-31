@@ -2,21 +2,21 @@
   "id": "lb-oak-window-bay",
   "name": "Oak window in lime",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "oak",
-    "masonry",
-    "lime",
-    "casement",
-    "vine",
     "window",
-    "leaf",
-    "wall",
-    "workshop",
-    "room",
-    "modular",
+    "casement"
+  ],
+  "materials": [
+    "plaster",
+    "wood",
+    "glass",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

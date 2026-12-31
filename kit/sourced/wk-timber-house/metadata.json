@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Jettied timber house",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "timber",
     "house",
-    "oak",
-    "residential",
-    "plaster",
-    "limewash",
-    "village",
-    "building",
+    "townhouse"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Flower boxes and split braces dress an oak frame. A deep jetty carries the upper floor past all four walls.",

@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Draped teal runner",
   "category": "Textiles",
+  "section": "Table linens",
   "tags": [
-    "draped",
-    "teal",
-    "runner",
-    "table",
-    "cloth",
-    "fabric",
-    "drape",
+    "table-runner"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A narrow cloth folded over the edge of a counter.",

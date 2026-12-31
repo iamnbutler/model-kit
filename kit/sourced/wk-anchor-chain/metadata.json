@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Heap of anchor chain",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "anchor",
-    "chain",
-    "ship",
-    "iron",
-    "salvage",
-    "links",
-    "harbour",
-    "waterfront",
-    "dock",
+    "anchor-chain"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A short length of thick iron chain in a loose heap with the last links trailing out.",

@@ -1,27 +1,15 @@
 {
   "id": "lb-bramble-jar",
   "name": "Bramble jar",
-  "category": "Kitchen",
+  "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "ceramics",
-    "porcelain",
-    "blue",
-    "cobalt",
-    "blackberry",
-    "flower",
-    "bramble",
-    "china",
-    "salt",
-    "glaze",
-    "firing",
-    "vessel",
-    "pot",
-    "ginger",
-    "bud",
-    "tea",
-    "caddy",
-    "round",
-    "shoulder",
+    "jar"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

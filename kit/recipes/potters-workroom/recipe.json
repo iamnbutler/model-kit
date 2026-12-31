@@ -1,6 +1,6 @@
 {
   "id": "potters-workroom",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Potter’s workroom",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -474,20 +474,19 @@
       ]
     }
   ],
-  "category": "Equipment",
+  "category": "Interiors",
+  "section": "Workshops",
   "tags": [
-    "pottery",
-    "studio",
-    "workroom",
     "potter",
-    "wheel",
-    "cobalt",
-    "porcelain",
-    "glazing",
-    "workshop",
-    "shelving",
-    "tools",
-    "interior"
+    "workshop"
+  ],
+  "materials": [
+    "ceramic",
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "description": "An open-sided pottery workroom on a cut joist floor. A foot-powered wheel faces a saddle stool. Glaze tests hang on the reverse of the plate rack and three raw pots dry on a low stand.",
   "preview": {

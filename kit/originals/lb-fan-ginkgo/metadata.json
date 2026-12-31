@@ -14,15 +14,9 @@
   "description": "Tiers of fan-shaped leaves turn luminous yellow in autumn. Centre on a verge or avenue.",
   "tags": [
     "tree",
-    "trees",
-    "woodland",
-    "forest",
-    "environment",
-    "ginkgo",
-    "maidenhair",
-    "golden",
-    "fan",
-    "avenue",
+    "ginkgo"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

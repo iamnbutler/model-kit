@@ -1,18 +1,16 @@
 {
   "id": "lb-iron-stump",
   "name": "Banded pavement bollard",
-  "category": "Hardware",
+  "category": "Architecture",
+  "section": "Roads & paving",
   "tags": [
-    "street",
-    "furniture",
+    "bollard"
+  ],
+  "materials": [
     "iron",
-    "kerb",
-    "post",
-    "bollard",
-    "pedestrian",
-    "brass",
-    "town",
-    "curb",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

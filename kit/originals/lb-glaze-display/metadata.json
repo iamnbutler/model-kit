@@ -2,25 +2,16 @@
   "id": "lb-glaze-display",
   "name": "Pottery stand for a street",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "street",
-    "market",
-    "pottery",
-    "distant",
-    "model",
-    "grouped",
-    "display",
-    "batch",
-    "cobalt",
-    "jar",
-    "mug",
-    "jug",
     "shelf",
-    "crock",
-    "workshop",
-    "repeat",
-    "shop",
-    "game",
+    "pottery-display"
+  ],
+  "materials": [
+    "wood",
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

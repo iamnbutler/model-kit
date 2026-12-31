@@ -1,22 +1,16 @@
 {
   "id": "lb-broad-pan",
   "name": "Rolled enamel dustpan",
-  "category": "Tools",
+  "category": "Household",
+  "section": "Cleaning & laundry",
   "tags": [
-    "dustpan",
-    "pan",
-    "cleaning",
-    "sweep",
-    "green",
-    "iron",
+    "dustpan"
+  ],
+  "materials": [
     "enamel",
-    "copper",
-    "workshop",
-    "kitchen",
-    "tool",
-    "ash",
-    "brush",
-    "household",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

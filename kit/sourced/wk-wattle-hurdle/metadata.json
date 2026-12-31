@@ -4,23 +4,16 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Hazel hurdle",
-  "category": "Garden",
+  "category": "Architecture",
+  "section": "Fences & gates",
   "description": "Hazel strips pass in front of and behind eleven stakes, with a handhold in the top courses.",
   "tags": [
-    "hedge",
-    "woven",
-    "hurdle",
-    "wattle",
-    "fence",
-    "basket",
-    "hazel",
-    "sheep",
-    "pen",
-    "panel",
-    "field",
-    "farming",
-    "modular",
-    "world-kit",
+    "fence"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

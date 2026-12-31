@@ -2,6 +2,7 @@
   "id": "town-laundry",
   "name": "Steam laundry",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,18 +13,15 @@
   "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_trades.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
   "description": "A tall boiler flue rises above the washroom. Two oak posts support a line of fresh towels.",
   "tags": [
-    "laundry",
-    "washing",
-    "clothes",
-    "textiles",
-    "workplace",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "laundry"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life"
+    "stylized"
   ],
   "preview": {
     "azimuth": 29,

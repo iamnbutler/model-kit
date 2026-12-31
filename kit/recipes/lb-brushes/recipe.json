@@ -2,20 +2,20 @@
   "id": "lb-brushes",
   "name": "Glaze brushes",
   "category": "Tools",
+  "section": "Painting",
   "tags": [
-    "pottery",
-    "paint",
-    "brush",
-    "cup",
-    "tools",
-    "studio",
-    "liner",
-    "glaze",
-    "ceramic",
-    "brushes",
+    "paintbrush",
+    "brush-pot"
+  ],
+  "materials": [
+    "wood",
+    "metal",
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

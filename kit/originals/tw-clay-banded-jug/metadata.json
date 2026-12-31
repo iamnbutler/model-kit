@@ -4,18 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Clay banded jug",
-  "category": "Containers",
+  "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "clay",
-    "banded",
-    "jug",
-    "pot",
-    "ceramic",
-    "pottery",
-    "earthenware",
-    "red",
-    "stylized",
-    "banded-jugs"
+    "jug"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "banded-jugs",
   "description": "A terracotta vessel with a pale waist band.",

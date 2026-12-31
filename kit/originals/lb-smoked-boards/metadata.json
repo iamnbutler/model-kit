@@ -4,19 +4,12 @@
   "category": "Materials",
   "section": "Floors & paving",
   "tags": [
-    "interior",
-    "wood",
-    "timber",
-    "floorboard",
-    "plank",
-    "sawn",
-    "dark",
-    "stained",
-    "old",
-    "join",
-    "floor",
-    "workshop",
-    "repeat",
+    "floorboard"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

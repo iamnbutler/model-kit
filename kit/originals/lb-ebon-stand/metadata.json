@@ -2,19 +2,16 @@
   "id": "lb-ebon-stand",
   "name": "Gilt stretcher display stand",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "display",
-    "table",
-    "furniture",
-    "museum",
-    "wooden",
-    "counter",
     "stand",
-    "turned",
-    "lamp",
-    "hall",
-    "pedestal",
-    "plinth",
+    "display-stand"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

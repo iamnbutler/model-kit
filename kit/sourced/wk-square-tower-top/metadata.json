@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Square tower top",
   "category": "Architecture",
+  "section": "Tower parts",
   "tags": [
-    "castle",
-    "tower",
-    "cap",
-    "room",
-    "timber",
-    "roof",
-    "slate",
-    "lookout",
-    "hoist",
+    "tower"
+  ],
+  "materials": [
+    "wood",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two jettied lookouts and a steep roof with a dormer fit the square wall tower.",

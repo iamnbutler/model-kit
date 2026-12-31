@@ -1,27 +1,23 @@
 {
   "id": "wk-chapel-yard",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Chapel and churchyard",
   "category": "Buildings",
+  "section": "Places of worship",
   "description": "A flagstone walk leads through the lychgate to a limestone chapel, past carved stones, yews and a flowering wall.",
   "tags": [
-    "church",
     "chapel",
-    "parish",
-    "village",
-    "bell",
-    "walled",
-    "garden",
-    "graveyard",
-    "cemetery",
-    "stained-glass",
-    "chapel-yard",
-    "lychgate",
-    "headstone",
-    "yew",
-    "world-kit",
+    "churchyard"
+  ],
+  "materials": [
+    "stone",
+    "glass",
+    "bronze",
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

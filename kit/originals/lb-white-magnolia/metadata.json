@@ -14,16 +14,9 @@
   "description": "A small spreading tree with ivory stars on an open network of slender branches. Plant at the low fork.",
   "tags": [
     "tree",
-    "trees",
-    "woodland",
-    "forest",
-    "environment",
-    "magnolia",
-    "white",
-    "blossom",
-    "pale",
-    "park",
-    "garden",
+    "magnolia"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

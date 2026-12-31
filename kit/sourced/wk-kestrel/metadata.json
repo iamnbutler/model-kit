@@ -5,19 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Kestrel",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "ship",
-    "merchant",
-    "kestrel",
-    "boat",
-    "sailing",
-    "rigging",
-    "livestock",
-    "cargo",
-    "mast",
-    "deck",
-    "harbour",
-    "blue",
+    "merchantman"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A blue-striped merchant ship with furled sails, netted freight and two oxen in the forward pen.",

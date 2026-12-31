@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Oak gate leaves",
   "category": "Architecture",
+  "section": "Fences & gates",
   "tags": [
-    "town",
-    "door",
-    "double",
-    "planks",
-    "gate",
-    "castle",
+    "gate"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two oak leaves with diagonal braces, brass bosses and iron straps.",

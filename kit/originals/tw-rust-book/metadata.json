@@ -5,12 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Rust book",
   "category": "Stationery",
+  "section": "Books & journals",
   "tags": [
-    "rust",
-    "book",
-    "cottage",
-    "stylized",
+    "book"
+  ],
+  "materials": [
     "paper"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Rust book with a bottom-centre pivot. 29.5 × 5.7 × 22 cm (width, height, depth).",
   "source": "Thimblewick",

@@ -14,16 +14,9 @@
   "description": "A young fir with widely spaced whorls and a soft, bright tip. Set between the roots of taller trees.",
   "tags": [
     "tree",
-    "trees",
-    "conifer",
-    "needles",
-    "forest",
-    "woodland",
-    "environment",
-    "fir",
-    "sapling",
-    "young",
-    "seedling",
+    "sapling"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

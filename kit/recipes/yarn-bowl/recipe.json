@@ -1,18 +1,22 @@
 {
   "id": "yarn-bowl",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Bowl of knitting wool",
   "category": "Tools",
+  "section": "Sewing",
   "description": "Three colours of wool in a turned wooden bowl.",
   "tags": [
-    "bowl",
-    "knitting",
-    "wool",
-    "sewing",
-    "craft",
-    "yarn"
+    "yarn-bowl",
+    "knitting"
+  ],
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

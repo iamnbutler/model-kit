@@ -2,19 +2,15 @@
   "id": "lb-swept-kerb",
   "name": "Quarter-round footway",
   "category": "Architecture",
+  "section": "Roads & paving",
   "tags": [
-    "wet",
-    "modular",
-    "street",
-    "stone",
-    "paving",
-    "rain",
-    "sidewalk",
-    "curved",
-    "corner",
-    "curb",
-    "gutter",
-    "alley",
+    "footpath",
+    "paving"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

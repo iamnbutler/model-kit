@@ -2,13 +2,14 @@
   "id": "mb-minecart",
   "name": "Enamel minecart",
   "category": "Transport",
+  "section": "Railways",
   "tags": [
-    "mining",
-    "minecart",
-    "ore",
-    "narrow-gauge",
-    "railway",
-    "brass"
+    "cart",
+    "minecart"
+  ],
+  "materials": [
+    "brass",
+    "enamel"
   ],
   "license": "CC0-1.0",
   "provenance": "Original procedural tub, running gear and faceted ore with flat faces and vertex colours.",

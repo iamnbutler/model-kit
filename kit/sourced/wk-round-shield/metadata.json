@@ -5,17 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Round camp shield",
   "category": "Equipment",
+  "section": "Arms & armour",
   "description": "A crimson shield edged in iron, with a raised brass boss, rim studs and a grip on the back.",
   "tags": [
-    "shield",
-    "round",
-    "painted",
-    "soldier",
-    "camp",
-    "armour",
-    "armor",
-    "boss",
-    "world-kit",
+    "shield"
+  ],
+  "materials": [
+    "iron",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

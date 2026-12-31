@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Panelled window wall",
   "category": "Architecture",
+  "section": "Walls",
   "description": "A timber room section with its installation pivot.",
   "tags": [
-    "panelled",
-    "window",
     "wall",
-    "interior",
-    "wood",
-    "modular",
-    "detailed"
+    "window"
+  ],
+  "materials": [
+    "wood"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Plastered Wall 03 by Rob Tuytel, Distressed Painted Planks by Rob Tuytel.",

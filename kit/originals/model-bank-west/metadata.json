@@ -5,14 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Rocky bank, left",
   "category": "Games",
+  "section": "Miniatures",
   "description": "A painted miniature for a harbour diorama.",
   "tags": [
-    "rocky",
-    "bank",
-    "left",
-    "toy",
-    "shoreline",
-    "detailed"
+    "miniature",
+    "riverbank"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

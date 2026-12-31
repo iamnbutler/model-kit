@@ -1,15 +1,22 @@
 {
   "id": "breakfast-table",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Breakfast table",
-  "category": "Furniture",
+  "category": "Vignettes",
+  "section": "Meals & drinks",
   "description": "A pine table set with a striped runner, a loaf on a board and two turned chairs.",
   "tags": [
     "breakfast",
-    "table",
-    "cottage",
+    "table"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "ceramic"
+  ],
+  "styles": [
     "stylized"
   ],
   "parts": [

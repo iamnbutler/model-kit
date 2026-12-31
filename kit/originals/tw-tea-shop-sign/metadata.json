@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Tea shop sign",
   "category": "Signs & decor",
+  "section": "Signs",
   "tags": [
-    "tea",
-    "shop",
     "sign",
-    "cup",
-    "hanging",
-    "iron",
-    "stylized",
-    "market"
+    "shop-sign"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Tea shop sign with a bottom-centre pivot. 22.4 × 128.1 × 125.7 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

@@ -3,21 +3,14 @@
   "kind": "model",
   "name": "Twin chimney pots with flashing",
   "category": "Architecture",
+  "section": "Chimneys",
   "tags": [
-    "chimney",
+    "chimney"
+  ],
+  "materials": [
     "brick",
-    "roof",
-    "shaft",
     "clay",
-    "pots",
-    "lead",
-    "flashing",
-    "stack",
-    "slate",
-    "coping",
-    "flue",
-    "masonry",
-    "twin"
+    "lead"
   ],
   "description": "Two ribbed clay pots of different heights on a narrow brick shaft with stepped stone coping, folded lead flashing and a lower section for a cutaway attic.",
   "origin": "original",

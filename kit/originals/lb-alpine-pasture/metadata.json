@@ -13,20 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "White daisies, buttercups and blue cups. Low hummocks dotted with stones and clumps of alpine flowers. 4 m square, all edges level.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "ground",
-    "floor",
-    "surface",
-    "grass",
-    "tile",
-    "meadow",
-    "hillside",
-    "pasture",
-    "wildflower",
-    "daisies",
+    "pasture"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

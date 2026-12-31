@@ -5,17 +5,10 @@
   "scale": "Metres, Y up.",
   "name": "Domino 1–6",
   "category": "Games",
+  "section": "Dominoes",
   "family": "double-six",
   "tags": [
-    "domino",
-    "dominoes",
-    "dominos",
-    "tile",
-    "brass",
-    "tabletop",
-    "ivory",
-    "double-six",
-    "pips"
+    "domino"
   ],
   "description": "A polished ivory-coloured tile with a dark foot, inlaid pips and brass spinner. The pivot is under the centre.",
   "credit": "Astral workshop",

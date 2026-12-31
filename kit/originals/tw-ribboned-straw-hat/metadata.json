@@ -4,15 +4,18 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Ribboned straw hat",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Hats",
   "tags": [
-    "ribboned",
-    "straw",
-    "hat",
-    "cottage",
-    "stylized",
     "sunhat",
-    "bow"
+    "hat"
+  ],
+  "materials": [
+    "straw",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Ribboned straw hat with a bottom-centre pivot. 63.2 × 62.3 × 29.6 cm (width, height, depth).",
   "source": "Thimblewick",

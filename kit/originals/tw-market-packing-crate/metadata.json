@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Market packing crate",
   "category": "Containers",
+  "section": "Crates & boxes",
   "tags": [
-    "market",
-    "packing",
-    "crate",
-    "wooden",
-    "box",
-    "stylized",
-    "low-poly"
+    "crate"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Market packing crate with a bottom-centre pivot. 68.6 × 60.6 × 69.9 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

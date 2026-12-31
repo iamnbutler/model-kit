@@ -2,20 +2,14 @@
   "id": "lb-velvet-pincushion",
   "name": "Tomato pincushion",
   "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "pins",
-    "mending",
-    "sewing",
-    "velvet",
-    "calyx",
-    "felt",
-    "red",
-    "tomato",
-    "pincushion",
-    "embroidered",
-    "knot",
-    "needlework",
-    "tools",
+    "pincushion"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

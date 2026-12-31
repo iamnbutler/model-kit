@@ -4,7 +4,6 @@ three-point rest also locates the version turned on its side.
 """
 from mesh import *
 from closework import cloud,plane_field,normals,quantise,fabric_orm,Pixels,Ground,ramp
-from build import part
 from scipy.spatial import ConvexHull
 from gardenpea import resting
 import trimesh
@@ -139,6 +138,3 @@ def make(add):
          ('fallen','On its side at table distance','Shoulder-supported with the simpler skin.',lambda:tilt(1)),
          ('distant','Distant','Eight sectors around the waist. Just the russet blush and the hook.',lambda:pear(2))],
         summary='Seed end, turned skin and stem in one watertight mesh. The sideways versions balance around the volume centroid.')
-    add('two-pears','Two pears','Food','fruit pear gold kitchen pantry summer orchard harvest',
-        'One upright with a green shoulder and one turned on its cheek. Both origins on the table.',
-        [part('gold-pear',-.039,0.,-.009,127),part('gold-pear',.024,0.,.037,17,state='side')],(19,28))

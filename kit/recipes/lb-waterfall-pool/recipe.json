@@ -3,7 +3,7 @@
   "name": "Pool below the falls",
   "category": "Nature",
   "section": "Waterways",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -13,13 +13,14 @@
   "provenance": "Original arrangement of Model Kit parts.",
   "description": "A high bank, a two-metre drop and a deeper pool in two connected four-metre cells.",
   "tags": [
-    "landscape",
-    "environment",
-    "brook",
     "waterfall",
-    "larch",
-    "alpine",
-    "pool",
+    "pool"
+  ],
+  "materials": [
+    "stone",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

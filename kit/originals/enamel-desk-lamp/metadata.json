@@ -5,18 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Enamel desk lamp",
   "category": "Lighting",
+  "section": "Table lamps",
   "description": "A bent brass arm carries an enamel shade over a turned foot. The bronze collar has 42 modeled flutes.",
   "tags": [
-    "enamel",
-    "desk",
     "lamp",
-    "light",
-    "reading",
-    "parcel",
-    "brass",
+    "desk-lamp"
+  ],
+  "materials": [
     "bronze",
-    "lighting",
-    "detailed"
+    "brass",
+    "enamel"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

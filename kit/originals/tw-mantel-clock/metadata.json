@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Mantel clock",
   "category": "Signs & decor",
+  "section": "Clocks",
   "tags": [
-    "mantel",
     "clock",
-    "cottage",
-    "stylized",
-    "time",
+    "mantel-clock"
+  ],
+  "materials": [
     "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Mantel clock with a bottom-centre pivot. 43.4 × 44.4 × 19.7 cm (width, height, depth).",
   "source": "Thimblewick",

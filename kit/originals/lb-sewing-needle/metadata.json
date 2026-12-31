@@ -2,21 +2,14 @@
   "id": "lb-sewing-needle",
   "name": "Tailor’s sharp",
   "category": "Tools",
+  "section": "Sewing",
   "tags": [
-    "needle",
-    "eye",
-    "steel",
-    "thread",
-    "black",
-    "dark",
-    "sewing",
-    "mending",
-    "kit",
-    "sharp",
-    "pin",
-    "embroidery",
-    "point",
-    "haberdashery",
+    "sewing-needle"
+  ],
+  "materials": [
+    "steel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

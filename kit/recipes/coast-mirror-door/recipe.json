@@ -1,19 +1,19 @@
 {
   "id": "coast-mirror-door",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Compartment looking glass",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "brass",
-    "mirror",
-    "sliding",
-    "bolt",
-    "corridor",
     "door",
-    "train",
-    "railway",
-    "cabin",
-    "coast-express",
+    "mirror"
+  ],
+  "materials": [
+    "brass",
+    "wood",
+    "silver"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "The door, brass bolt, oval mirror and the two screened corridor windows.",

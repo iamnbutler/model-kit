@@ -1,18 +1,19 @@
 {
   "id": "coast-tunnel",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Railway into the hill",
   "category": "Architecture",
+  "section": "Railways",
   "tags": [
-    "rail",
-    "train",
-    "track",
     "tunnel",
-    "entrance",
+    "track"
+  ],
+  "materials": [
     "stone",
-    "cliff",
-    "portal",
-    "coast-express",
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "The track passes through a stone portal into a darkened bore.",

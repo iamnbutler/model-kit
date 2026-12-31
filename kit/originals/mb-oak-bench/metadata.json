@@ -6,10 +6,12 @@
   "id": "mb-oak-bench",
   "name": "Cottage oak bench",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "bench",
-    "oak",
-    "seat"
+    "bench"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "Twin seat boards and a raked back on splayed legs. Ground pivot, seat facing +Z.",
   "license": "CC0-1.0",

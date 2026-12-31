@@ -2,6 +2,7 @@
   "id": "barrel-coach-roof",
   "kind": "model",
   "category": "Transport",
+  "section": "Trains",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,18 +19,12 @@
     "elevation": 27
   },
   "tags": [
-    "railway",
     "carriage",
-    "barrel",
-    "roof",
-    "cutaway",
-    "rib",
-    "vent",
-    "panelled",
-    "ceiling",
-    "copper",
-    "vault",
-    "carline"
+    "roof"
+  ],
+  "materials": [
+    "wood",
+    "copper"
   ],
   "placement": {
     "Origin": "End of car at eaves height on the transverse centreline",

@@ -1,17 +1,13 @@
 {
   "id": "coast-open-tangerine",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Partly peeled tangerine",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "citrus",
-    "fruit",
-    "orange",
-    "tangerine",
-    "segment",
-    "peeled",
-    "peel",
-    "coast-express",
+    "tangerine"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Seven individual segments sit in a torn rind. Lift one at a time. Two segments are already missing from the front.",

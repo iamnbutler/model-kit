@@ -5,16 +5,12 @@
   "category": "Nature",
   "section": "Rocks",
   "tags": [
-    "cliff",
-    "coast",
-    "rock",
-    "stone",
-    "limestone",
-    "bluff",
-    "headland",
-    "crag",
-    "outcrop",
-    "coast-express",
+    "cliff"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A broken crag with oblique joints and a sharp shoulder. Sink the base into neighbouring rocks.",

@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "High wall tower",
   "category": "Buildings",
+  "section": "Towers",
   "tags": [
     "tower",
-    "high",
-    "wall",
-    "town",
-    "castle",
-    "corner",
+    "watchtower"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A tall square tower with two tiers of arrow loops and a sheltered passage for the high walk.",

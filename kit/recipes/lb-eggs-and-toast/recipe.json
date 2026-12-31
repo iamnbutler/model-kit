@@ -1,23 +1,23 @@
 {
   "id": "lb-eggs-and-toast",
   "name": "Egg and toast",
-  "category": "Food",
+  "category": "Vignettes",
+  "section": "Meals & drinks",
   "tags": [
-    "breakfast",
-    "toast",
-    "blue",
-    "rim",
-    "plate",
     "egg",
+    "toast",
+    "breakfast"
+  ],
+  "materials": [
+    "ceramic",
     "silver",
-    "spoon",
-    "kitchen",
-    "morning",
-    "butter",
-    "knife",
+    "gold",
+    "bone"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -5,14 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Cruck longhouse",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "longhouse",
-    "byre",
-    "cattle",
-    "thatch",
-    "cottage",
-    "village",
-    "building",
+    "house",
+    "longhouse"
+  ],
+  "materials": [
+    "plaster",
+    "wood",
+    "thatch"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A shared ridge steps down from a cob house with curved cruck blades to the cattle byre. The house door opens to the rear.",

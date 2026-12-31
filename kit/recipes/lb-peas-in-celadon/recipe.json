@@ -2,19 +2,18 @@
   "id": "lb-peas-in-celadon",
   "name": "Peas in a celadon bowl",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "garden",
-    "peas",
-    "bowl",
-    "green",
-    "celadon",
-    "food",
-    "vegetables",
-    "kitchen",
-    "harvest",
+    "pea",
+    "bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

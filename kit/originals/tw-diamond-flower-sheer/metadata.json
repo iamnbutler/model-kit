@@ -3,18 +3,16 @@
   "kind": "model",
   "name": "Diamond flower sheer",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
     "sheer",
-    "knit",
-    "diamond",
-    "lattice",
-    "floral",
-    "hosiery",
-    "all-over"
+    "floral"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "A fine stitched lattice on sheer knit, with a small flower where the lines cross. Repeats every 123.75 × 123.75 mm.",
   "origin": "original",

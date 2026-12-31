@@ -7,18 +7,10 @@
   "category": "Nature",
   "section": "Trees",
   "tags": [
-    "autumn",
-    "broadleaf",
     "tree",
-    "canopy",
-    "leaves",
-    "foliage",
-    "trunk",
-    "amber",
-    "gold",
-    "fall",
-    "orange",
-    "forest",
+    "broadleaf"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A branching tree with painted leaf clusters and a faceted trunk.",

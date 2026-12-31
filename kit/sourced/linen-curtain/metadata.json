@@ -5,16 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Tied linen curtain",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "description": "A seven-pleat curtain gathered with a double cord. The hanging loops, hems and tieback are modelled.",
   "tags": [
-    "tied",
-    "linen",
-    "curtain",
-    "drape",
-    "textile",
-    "drapery",
-    "tieback",
-    "detailed"
+    "curtain"
+  ],
+  "materials": [
+    "fabric"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers, Lantern 01 by Rajil Jose Macatangay.",

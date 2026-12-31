@@ -1,28 +1,26 @@
 {
   "id": "beck-rose-steps",
   "name": "Rose Steps",
-  "kind": "recipe",
+  "kind": "scene",
   "category": "Garden",
+  "section": "Garden structures",
   "origin": "original",
   "scale": "Metres, Y up.",
   "description": "Two flights of steps link a shady rose garden with a drinking fountain above the brick wall. A little cellar sits under the top flight.",
   "tags": [
-    "beckford",
-    "park",
-    "stairs",
-    "garden",
-    "tree",
-    "elm",
-    "shade",
-    "court",
-    "terrace",
-    "bench",
-    "railing",
-    "elevation",
-    "fountain",
-    "kingfisher",
-    "stylized",
-    "low-poly"
+    "rose-garden",
+    "steps",
+    "fountain"
+  ],
+  "materials": [
+    "stone",
+    "brick",
+    "iron",
+    "brass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "credit": "Model Kit workshop. Individual models retain their credits.",
   "source": "Model Kit workshop",

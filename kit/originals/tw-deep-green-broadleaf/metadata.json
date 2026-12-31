@@ -7,17 +7,10 @@
   "category": "Nature",
   "section": "Trees",
   "tags": [
-    "deep",
-    "green",
-    "broadleaf",
     "tree",
-    "canopy",
-    "leaves",
-    "foliage",
-    "trunk",
-    "dark",
-    "forest",
-    "woodland",
+    "broadleaf"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A branching tree with painted leaf clusters and a faceted trunk.",

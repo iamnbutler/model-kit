@@ -4,19 +4,10 @@
   "category": "Nature",
   "section": "Trees",
   "tags": [
-    "street",
-    "avenue",
-    "narrow",
     "tree",
-    "lime",
-    "linden",
-    "espalier",
-    "landscape",
-    "leaf",
-    "summer",
-    "walkway",
-    "foliage",
-    "pruning",
+    "broadleaf"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,12 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Castle standard",
   "category": "Signs & decor",
+  "section": "Flags & bunting",
   "tags": [
     "banner",
-    "flag",
-    "pole",
-    "castle",
-    "standard",
+    "flag"
+  ],
+  "materials": [
+    "fabric",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A gold-edged pennon hangs from an iron-banded pole with a gilt cap.",

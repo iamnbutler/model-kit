@@ -5,16 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Warded brass key",
   "category": "Hardware",
+  "section": "Locks & keys",
   "description": "A flat ring bow, turned collar, hollow nose and two unequal notches on a single bit.",
   "tags": [
-    "warded",
-    "brass",
-    "key",
-    "lock",
-    "wards",
-    "metal",
-    "hardware",
-    "detailed"
+    "key"
+  ],
+  "materials": [
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Lantern 01 by Rajil Jose Macatangay.",

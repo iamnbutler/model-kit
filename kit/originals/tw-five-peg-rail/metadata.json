@@ -5,17 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Five peg rail",
   "category": "Hardware",
+  "section": "Rails & hooks",
   "tags": [
-    "five",
-    "peg",
-    "rail",
-    "cottage",
-    "stylized",
-    "coat",
-    "hooks",
-    "oak",
-    "hanger",
-    "entry"
+    "peg-rail",
+    "coat-hook"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Five peg rail with a bottom-centre pivot. 124 × 14 × 20.1 cm (width, height, depth).",
   "source": "Thimblewick",

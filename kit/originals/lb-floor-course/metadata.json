@@ -2,18 +2,14 @@
   "id": "lb-floor-course",
   "name": "Lime floor band",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "masonry",
-    "wall",
-    "lime",
-    "stucco",
-    "floor",
-    "storey",
-    "plaster",
-    "horizontal",
-    "band",
-    "cornice",
-    "modular",
+    "fascia"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

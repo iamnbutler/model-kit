@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Slate clothbound book",
   "category": "Stationery",
+  "section": "Books & journals",
   "description": "A closed volume with gilt spine rules and individual gatherings.",
   "tags": [
-    "slate",
-    "clothbound",
-    "book",
-    "library",
+    "book"
+  ],
+  "materials": [
     "paper",
-    "detailed"
+    "fabric"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers, Lantern 01 by Rajil Jose Macatangay.",

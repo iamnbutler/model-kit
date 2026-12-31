@@ -2,23 +2,17 @@
   "id": "lb-limestone-base",
   "name": "Dressed limestone base",
   "category": "Architecture",
+  "section": "Foundations",
   "tags": [
-    "stone",
-    "building",
-    "entrance",
-    "limestone",
-    "rough",
-    "shop",
-    "street",
-    "rustic",
-    "ashlar",
-    "foot",
-    "wall",
-    "base",
-    "plinth",
-    "course",
-    "terrace",
-    "low-poly"
+    "foundation",
+    "plinth"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
+    "low-poly",
+    "rustic"
   ],
   "kind": "model",
   "origin": "original",

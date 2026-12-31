@@ -2,13 +2,13 @@
   "id": "vale-gilt-wineglass",
   "name": "Gilt wineglass",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "wineglass",
-    "empty",
-    "crystal",
+    "wineglass"
+  ],
+  "materials": [
     "glass",
-    "stemware",
-    "picnic"
+    "gold"
   ],
   "description": "A blown bowl and drawn stem on a broad foot. Thin crystal with a gilded lip.",
   "kind": "model",

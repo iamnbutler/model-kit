@@ -1,18 +1,17 @@
 {
   "id": "coast-soda",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Soda with a twist",
-  "category": "Kitchen",
+  "category": "Food",
+  "section": "Drinks",
   "tags": [
-    "glass",
-    "tumbler",
-    "drink",
     "soda",
-    "water",
-    "citrus",
-    "bubbles",
-    "orange",
-    "coast-express",
+    "drink"
+  ],
+  "materials": [
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A water-filled reeded glass with a twist of orange, served without a coaster.",

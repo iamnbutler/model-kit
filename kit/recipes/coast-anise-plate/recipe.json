@@ -1,17 +1,17 @@
 {
   "id": "coast-anise-plate",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Plate of aniseed biscuits",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "cookie",
-    "aniseed",
-    "biscuit",
-    "tea",
-    "plate",
-    "crumbs",
-    "food",
-    "coast-express",
+    "biscuit"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Three small rings and a few crumbs on the diamond-rimmed side plate.",

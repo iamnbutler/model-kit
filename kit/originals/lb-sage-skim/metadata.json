@@ -2,26 +2,17 @@
   "id": "lb-sage-skim",
   "name": "Sage skim coat",
   "category": "Materials",
+  "section": "Wall finishes",
   "alsoIn": [
     "Architecture"
   ],
-  "section": "Wall finishes",
   "tags": [
-    "lime",
-    "marble",
-    "mineral",
-    "wall",
-    "plaster",
-    "texture",
-    "float",
-    "pale",
-    "burnished",
-    "interior",
-    "plasterwork",
-    "green",
-    "sage",
-    "damp",
-    "finish",
+    "wall-finish"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -4,13 +4,13 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Umbrella pine",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Trees",
   "tags": [
-    "umbrella",
-    "pine",
     "tree",
-    "conifer",
-    "foliage",
+    "pine"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

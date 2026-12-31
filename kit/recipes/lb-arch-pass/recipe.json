@@ -3,7 +3,7 @@
   "name": "Red arch pass",
   "category": "Nature",
   "section": "Paths & trails",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -13,13 +13,14 @@
   "provenance": "Original arrangement of Model Kit parts.",
   "description": "A walk between the red sandstone pillars. The path runs along Z through the centre of three cells.",
   "tags": [
-    "landscape",
-    "environment",
     "arch",
-    "sandstone",
-    "trail",
-    "path",
-    "gateway",
+    "trail"
+  ],
+  "materials": [
+    "stone",
+    "slate"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

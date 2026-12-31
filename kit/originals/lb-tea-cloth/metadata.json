@@ -2,19 +2,16 @@
   "id": "lb-tea-cloth",
   "name": "Red stripe tablecloth",
   "category": "Textiles",
+  "section": "Table linens",
   "tags": [
-    "linen",
-    "kitchen",
-    "cloth",
-    "table",
-    "tea",
-    "embroidered",
-    "fabric",
-    "drape",
-    "stripe",
-    "dinner",
-    "rustic",
-    "low-poly"
+    "tablecloth"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "low-poly",
+    "rustic"
   ],
   "kind": "model",
   "origin": "original",

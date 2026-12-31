@@ -2,20 +2,12 @@
   "id": "coast-steam",
   "kind": "model",
   "name": "Drifting steam",
-  "category": "Nature",
+  "category": "Effects",
+  "section": "Smoke & steam",
   "tags": [
-    "steam",
-    "plume",
-    "vapour",
-    "railway",
-    "train",
-    "exhaust",
-    "chimney",
-    "condensation",
-    "mist",
-    "animated",
-    "smoke",
-    "coast-express",
+    "steam"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Translucent curls rise and trail towards −X in a 2.4 second loop. Each billow is a small volume of graduated shells, visible from all sides.",

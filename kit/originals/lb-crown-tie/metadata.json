@@ -2,22 +2,14 @@
   "id": "lb-crown-tie",
   "name": "Crown tie",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "beam",
-    "gallery",
-    "iron",
-    "bracket",
-    "span",
-    "roof",
-    "tie",
-    "tension",
-    "arch",
-    "wheel",
-    "truss",
-    "conservatory",
-    "wrought",
-    "metal",
-    "openwork",
+    "beam"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

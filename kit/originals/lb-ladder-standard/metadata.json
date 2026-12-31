@@ -2,16 +2,15 @@
   "id": "lb-ladder-standard",
   "name": "Cast-iron lamp standard",
   "category": "Lighting",
+  "section": "Street lights",
   "tags": [
-    "lamp",
-    "post",
-    "gas",
-    "ladder",
-    "pillar",
+    "lamppost"
+  ],
+  "materials": [
     "iron",
-    "light",
-    "street",
-    "pole",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

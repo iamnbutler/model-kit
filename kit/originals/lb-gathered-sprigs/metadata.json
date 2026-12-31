@@ -2,19 +2,15 @@
   "id": "lb-gathered-sprigs",
   "name": "Gathered sprigged towel",
   "category": "Textiles",
+  "section": "Towels",
   "tags": [
-    "towel",
-    "bath",
-    "blue",
-    "sprig",
-    "floral",
-    "gathered",
-    "chair",
-    "steamer",
-    "cloth",
-    "cotton",
-    "terry",
-    "drape",
+    "hand-towel",
+    "towel"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

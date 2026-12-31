@@ -5,18 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Camp armour stand",
   "category": "Equipment",
+  "section": "Arms & armour",
   "description": "A belted coat of armour and a brass-banded iron helm rest on a cross-footed wooden stand.",
   "tags": [
-    "armour",
-    "armor",
-    "helmet",
-    "soldier",
-    "guard",
-    "camp",
-    "military",
-    "stand",
-    "mail",
-    "world-kit",
+    "armour-stand"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

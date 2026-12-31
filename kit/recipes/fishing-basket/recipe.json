@@ -1,18 +1,22 @@
 {
   "id": "fishing-basket",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Fishing basket",
   "category": "Waterfront",
+  "section": "Fishing",
   "description": "Two river fish in a handled basket.",
   "tags": [
-    "fishing",
-    "basket",
     "fish",
-    "catch",
-    "wicker",
-    "market"
+    "basket"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "parts": [
     {

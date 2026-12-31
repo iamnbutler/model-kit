@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Tilting note stand",
   "category": "Stationery",
+  "section": "Desk accessories",
   "description": "A sloping wooden writing board with a ledge and brass pins.",
   "tags": [
-    "tilting",
-    "note",
-    "stand",
-    "desk",
+    "note-stand"
+  ],
+  "materials": [
     "wood",
-    "detailed"
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

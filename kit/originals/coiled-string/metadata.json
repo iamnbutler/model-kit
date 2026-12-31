@@ -5,15 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Coiled parcel string",
   "category": "Stationery",
+  "section": "Letters & post",
   "description": "A loose, curved length of wrapping string from beside the case.",
   "tags": [
-    "coiled",
-    "parcel",
-    "string",
-    "cord",
-    "wrapping",
-    "rope",
-    "detailed"
+    "parcel-string"
+  ],
+  "materials": [
+    "rope"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

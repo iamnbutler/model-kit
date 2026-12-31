@@ -5,18 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Threshing flail",
   "category": "Tools",
+  "section": "Hand tools",
   "description": "A long ash handle and a shorter club with iron bands joined by a leather hinge.",
   "tags": [
-    "flail",
-    "threshing",
-    "harvest",
-    "tool",
-    "grain",
-    "straw",
-    "farming",
+    "flail"
+  ],
+  "materials": [
     "wood",
-    "field",
-    "world-kit",
+    "iron",
+    "leather"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

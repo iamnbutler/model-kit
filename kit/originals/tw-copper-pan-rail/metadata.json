@@ -5,17 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Copper pan rail",
   "category": "Hardware",
+  "section": "Rails & hooks",
   "tags": [
-    "copper",
-    "pan",
-    "rail",
-    "cottage",
-    "stylized",
-    "kitchen",
-    "rod",
-    "hanging",
-    "brass",
-    "cookware"
+    "pan-rail"
+  ],
+  "materials": [
+    "copper"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Copper pan rail with a bottom-centre pivot. 210 × 2.6 × 2.6 cm (width, height, depth).",
   "source": "Thimblewick",

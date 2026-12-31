@@ -7,14 +7,13 @@
   "category": "Nature",
   "section": "Rocks",
   "tags": [
-    "broad",
-    "boulder",
-    "rock",
-    "river",
-    "bank",
-    "stone",
-    "stylized",
-    "river-rocks"
+    "boulder"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "river-rocks",
   "description": "A faceted rock with a painted surface fitted to its individual faces.",

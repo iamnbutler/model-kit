@@ -14,14 +14,9 @@
   "description": "A low hummock of tiny leaves under spires of purple bells. Combine at different angles on open ground.",
   "tags": [
     "shrub",
-    "shrubs",
-    "bush",
-    "undergrowth",
-    "understory",
-    "hedge",
-    "foliage",
-    "environment",
-    "heather",
+    "heather"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

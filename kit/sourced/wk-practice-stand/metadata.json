@@ -5,13 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Practice stand",
   "category": "Equipment",
+  "section": "Arms & armour",
   "tags": [
-    "castle",
-    "armour",
-    "stand",
-    "dummy",
-    "target",
-    "training",
+    "training-dummy",
+    "target"
+  ],
+  "materials": [
+    "wood",
+    "metal",
+    "straw"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A mail shirt and shield on a timber stand or a straw target with a painted bullseye.",

@@ -2,21 +2,19 @@
   "id": "lb-gold-rim-tea",
   "name": "Tea on gilt china",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "tea",
-    "coffee",
-    "porcelain",
-    "tea-time",
-    "pair",
-    "breakfast",
-    "service",
-    "saucer",
-    "table",
-    "setting",
-    "gilding",
+    "teacup",
+    "saucer"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

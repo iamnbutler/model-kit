@@ -5,18 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Officer’s wall tent",
   "category": "Equipment",
+  "section": "Camp gear",
   "description": "Gold finials and a teal valance mark a furnished canvas tent. Inside are a map desk, cot, chest and iron stove.",
   "tags": [
-    "tent",
-    "canvas",
-    "officer",
-    "soldier",
-    "camp",
-    "map",
-    "desk",
-    "command",
-    "shelter",
-    "world-kit",
+    "tent"
+  ],
+  "materials": [
+    "fabric",
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

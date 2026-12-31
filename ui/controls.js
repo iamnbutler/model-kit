@@ -15,8 +15,9 @@ const flags = [
   ['stateful', 'Multiple states', 'Two or more saved states, including poses, finishes or levels of detail'],
 ]
 
-function Tags({ data, search }) {
-  const { tagCounts, tags, collator } = data
+function Terms({ group, search, collator }) {
+  const { options: tagCounts, selected: tags, name } = group
+  const plural = name.toLowerCase()
   const [query, setQuery] = useState('')
   const list = useRef(null)
   // Observe a single CSS row, even when the list is short or empty. The
@@ -63,7 +64,7 @@ function Tags({ data, search }) {
   }, [items, store])
   function toggle(tag) {
     setQuery('')
-    data.toggle(tag)
+    group.toggle(tag)
   }
   function keyDown(event) {
     if (event.nativeEvent.isComposing || event.altKey || event.ctrlKey || event.metaKey || !items.length) return
@@ -79,18 +80,18 @@ function Tags({ data, search }) {
   const n = tagCounts.size
   return <>
     <div className="tag-heading">
-      <label htmlFor="tag-search">Tags</label>
+      <label htmlFor="tag-search">{name}</label>
       <span id="tag-hint">Match all selected</span>
     </div>
     <label className="search">
       <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
       <input id="tag-search" ref={search} type="search" autoComplete="off" spellCheck={false}
-        placeholder={n ? 'Search ' + n.toLocaleString() + (n === 1 ? ' tag' : ' tags') : 'Search tags'}
-        aria-label="Search tags" aria-controls="tag-options" aria-describedby="tag-hint"
+        placeholder={'Search ' + (n ? n.toLocaleString() + ' ' : '') + (n === 1 ? plural.slice(0, -1) : plural)}
+        aria-label={'Search ' + plural} aria-controls="tag-options" aria-describedby="tag-hint"
         value={query} onChange={e => setQuery(e.target.value)} onKeyDown={keyDown}/>
     </label>
     <span ref={ruler} aria-hidden="true" className="tag-ruler"/>
-    <Composite store={store} id="tag-options" ref={list} role="group" aria-label="Tags"
+    <Composite store={store} id="tag-options" ref={list} role="group" aria-label={name}
         aria-describedby="tag-hint" hidden={!items.length}
         onScroll={({ currentTarget: el }) => {
           atEnd.current = el.scrollTop > 0 && el.scrollTop + el.clientHeight >= el.scrollHeight - 1
@@ -111,7 +112,7 @@ function Tags({ data, search }) {
       </CompositeRenderer>}
     </Composite>
     <p id="tag-empty" role="status" hidden={!!items.length}>
-      {term ? 'No matching tags' : 'No tags for these results'}
+      {term ? 'No matching ' + plural : 'No ' + plural + ' for these results'}
     </p>
   </>
 }
@@ -153,9 +154,16 @@ function Facets({ data }) {
 function Filters({ data, initial, close }) {
   const done = useRef(null)
   const [reset, setReset] = useState(0)
+  const [index, setIndex] = useState(() => Math.max(0, data.groups.findIndex(g => g.selected.size)))
   return <>
     <div className="filter-body">
-      <Tags data={data} search={initial} key={reset}/>
+      <div className="segmented term-groups" role="group" aria-label="Filter by">
+        {data.groups.map(({ name, selected }, i) =>
+          <button type="button" key={name} aria-pressed={index === i} onClick={() => setIndex(i)}>
+            {name}{selected.size ? ' · ' + selected.size : ''}
+          </button>)}
+      </div>
+      <Terms group={data.groups[index]} search={initial} collator={data.collator} key={reset + '-' + index}/>
       <Facets data={data}/>
     </div>
     <footer>

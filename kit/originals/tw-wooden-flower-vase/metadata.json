@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Wooden flower vase",
   "category": "Garden",
+  "section": "Flowers & bouquets",
   "tags": [
-    "wooden",
-    "flower",
-    "vase",
-    "cottage",
-    "stylized",
     "bouquet",
-    "flowers"
+    "vase"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Wooden flower vase with a bottom-centre pivot. 32 × 34.2 × 33.2 cm (width, height, depth).",
   "source": "Thimblewick",

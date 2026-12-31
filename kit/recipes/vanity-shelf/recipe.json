@@ -1,18 +1,24 @@
 {
   "id": "vanity-shelf",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Dressing shelf",
-  "category": "Signs & decor",
+  "category": "Furniture",
+  "section": "Shelves & racks",
   "description": "A tall arched frame, three perfume bottles and a bracelet in a dish.",
   "tags": [
-    "dressing",
     "shelf",
-    "scent",
-    "jewellery",
-    "vanity",
     "mirror"
+  ],
+  "materials": [
+    "wood",
+    "brass",
+    "ceramic",
+    "pearl"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

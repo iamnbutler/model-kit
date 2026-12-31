@@ -5,14 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Pine side table",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "pine",
-    "side",
     "table",
-    "kitchen",
-    "wood",
-    "stylized",
-    "low-poly"
+    "side-table"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Pine side table with a bottom-centre pivot. 79.7 × 79.5 × 102 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

@@ -5,21 +5,12 @@
   "section": "Floors & paving",
   "tags": [
     "mosaic",
-    "tile",
-    "hotel",
-    "hallway",
-    "cafe",
-    "ceramic",
-    "mint",
-    "green",
-    "tesserae",
-    "porch",
-    "repeat",
-    "2m",
-    "floor",
-    "material",
-    "normal",
-    "roughness",
+    "floor"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

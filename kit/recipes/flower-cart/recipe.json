@@ -1,19 +1,22 @@
 {
   "id": "flower-cart",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Flower cart",
   "category": "Transport",
+  "section": "Carts & bicycles",
   "description": "A handcart with a wooden crate, two buckets of flowers and a wicker basket.",
   "tags": [
-    "flower",
-    "cart",
-    "wagon",
-    "market",
-    "garden",
-    "stand",
-    "stall"
+    "flower-cart",
+    "handcart"
+  ],
+  "materials": [
+    "wood",
+    "wicker"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

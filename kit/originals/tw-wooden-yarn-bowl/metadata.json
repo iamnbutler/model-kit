@@ -4,15 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Wooden yarn bowl",
-  "category": "Containers",
+  "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "wooden",
-    "yarn",
-    "bowl",
-    "cottage",
-    "stylized",
-    "craft",
-    "sewing"
+    "yarn-bowl"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Wooden yarn bowl with a bottom-centre pivot. 38 × 13.4 × 38 cm (width, height, depth).",
   "source": "Thimblewick",

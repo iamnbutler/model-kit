@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Hat display pedestal",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "hat",
-    "display",
-    "pedestal",
-    "shop",
-    "plinth",
-    "millinery",
-    "boutique",
+    "hat-stand",
+    "pedestal"
+  ],
+  "materials": [
+    "fabric",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A plum and brass shop pedestal with a small padded hat form.",

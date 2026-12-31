@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Iron-hooped pail",
   "category": "Containers",
+  "section": "Barrels & buckets",
   "description": "An open wooden bucket with two dark hoops and an arched handle with a wooden grip.",
   "tags": [
-    "bucket",
-    "pail",
-    "water",
-    "camp",
-    "well",
-    "wooden",
-    "iron",
-    "world-kit",
+    "bucket"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

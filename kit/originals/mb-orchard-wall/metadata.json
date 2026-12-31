@@ -6,11 +6,12 @@
   "id": "mb-orchard-wall",
   "name": "Orchard wall",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "garden",
-    "stone",
-    "wall",
-    "coping"
+    "wall"
+  ],
+  "materials": [
+    "stone"
   ],
   "description": "Two courses of rubble and a pale coping. Nominal length 6 m along X, origin at ground centre.",
   "license": "CC0-1.0",

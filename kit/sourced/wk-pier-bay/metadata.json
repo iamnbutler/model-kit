@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Pier bay",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "pier",
-    "bay",
-    "pile",
-    "jetty",
-    "landing",
-    "stage",
-    "harbour",
-    "waterfront",
-    "dock",
+    "pier"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An extendible length of high timber pier with a braced pair of piles.",

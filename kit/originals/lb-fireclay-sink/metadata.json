@@ -2,20 +2,14 @@
   "id": "lb-fireclay-sink",
   "name": "Rolled fireclay sink",
   "category": "Kitchen",
+  "section": "Washing up",
   "tags": [
-    "scullery",
-    "sink",
-    "kitchen",
-    "basin",
-    "ceramic",
-    "belfast",
-    "butler",
-    "drain",
-    "plug",
-    "strainer",
-    "fireclay",
-    "glaze",
-    "wash",
+    "sink"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

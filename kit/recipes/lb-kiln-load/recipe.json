@@ -1,29 +1,20 @@
 {
   "id": "lb-kiln-load",
   "name": "A full kiln",
-  "category": "Architecture",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "pottery",
-    "firing",
-    "ceramics",
-    "saggars",
-    "crock",
-    "bottle",
-    "chamber",
-    "load",
-    "shelving",
-    "kiln",
-    "low-poly",
-    "workshop",
-    "hinge",
-    "latch",
-    "opening",
-    "swing",
-    "ceramic",
-    "unloading",
-    "moving"
+    "kiln"
   ],
-  "kind": "recipe",
+  "materials": [
+    "ceramic",
+    "brick",
+    "iron"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

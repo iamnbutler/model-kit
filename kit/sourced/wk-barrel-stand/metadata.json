@@ -5,18 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Water barrel stand",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "description": "Four planks form a low platform over stout legs and two cross rails.",
   "tags": [
-    "barrel",
     "stand",
-    "trestle",
-    "table",
-    "platform",
-    "camp",
-    "timber",
-    "water",
-    "butt",
-    "world-kit",
+    "barrel-stand"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

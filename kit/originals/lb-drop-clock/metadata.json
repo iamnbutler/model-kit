@@ -1,24 +1,17 @@
 {
   "id": "lb-drop-clock",
   "name": "Octagonal drop dial",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Clocks",
   "tags": [
-    "wall",
     "clock",
-    "octagon",
-    "face",
-    "brass",
-    "dial",
-    "roman",
-    "numeral",
-    "walnut",
-    "watch",
-    "regulator",
-    "workshop",
-    "pendulum",
-    "tick",
-    "time",
-    "movement",
+    "wall-clock"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

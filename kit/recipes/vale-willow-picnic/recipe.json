@@ -1,20 +1,20 @@
 {
   "id": "vale-willow-picnic",
   "name": "Picnic with cherries and cards",
-  "category": "Food",
+  "category": "Vignettes",
+  "section": "Meals & drinks",
   "tags": [
     "picnic",
-    "cherry",
-    "chicken",
-    "fork",
-    "tablecloth",
-    "games",
-    "wineglass",
-    "cards",
-    "fruit"
+    "playing-card"
+  ],
+  "materials": [
+    "paper",
+    "fabric",
+    "ceramic",
+    "silver"
   ],
   "description": "Four empty glasses, a single fork and a whole roast on a checked cloth. The cherries and cards can be moved individually.",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

@@ -2,19 +2,15 @@
   "id": "lb-foldback",
   "name": "Broad folding shop door",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
     "door",
-    "opening",
-    "swinging",
-    "shop",
-    "street",
-    "exterior",
-    "panelling",
-    "brass",
-    "letterbox",
-    "transom",
-    "timber",
-    "animated",
+    "folding-door"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,21 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Rose awning shop",
   "category": "Buildings",
+  "section": "Shops",
   "tags": [
-    "rose",
-    "awning",
-    "shop",
-    "market",
-    "store",
-    "boutique",
-    "striped",
-    "retail",
-    "florist",
-    "red",
-    "building",
-    "architecture",
-    "exterior",
-    "village",
+    "shop"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A peach storefront with a striped blind and trailing flowers.",

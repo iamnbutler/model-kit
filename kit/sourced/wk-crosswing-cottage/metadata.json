@@ -5,15 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Crosswing cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "crosswing",
-    "cottage",
-    "thatch",
-    "rubble",
-    "hip",
-    "porch",
-    "village",
-    "building",
+    "house",
+    "cottage"
+  ],
+  "materials": [
+    "stone",
+    "plaster",
+    "thatch"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A red cob wing with a bench porch meets an older thatched range of pale rubble.",

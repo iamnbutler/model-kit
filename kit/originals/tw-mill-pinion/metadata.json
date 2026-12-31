@@ -5,18 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Mill pinion",
   "category": "Equipment",
+  "section": "Mill machinery",
   "tags": [
-    "mill",
-    "pinion",
-    "cog",
     "gear",
-    "wheel",
-    "timber",
-    "mechanism",
-    "clockwork",
-    "brass",
-    "stylized",
-    "animated"
+    "pinion"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "A ten-tooth pinion with six spokes.",
   "credit": "Thimblewick workshop",

@@ -4,16 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Village clothesline",
-  "category": "Textiles",
+  "category": "Household",
+  "section": "Cleaning & laundry",
   "tags": [
-    "village",
-    "clothesline",
-    "laundry",
-    "washing",
-    "line",
-    "pegs",
-    "clothing",
-    "drying",
+    "clothesline"
+  ],
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Six pegged cloths hanging between wooden poles.",

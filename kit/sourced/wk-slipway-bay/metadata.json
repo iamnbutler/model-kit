@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Slipway bay",
   "category": "Waterfront",
+  "section": "Slipways",
   "tags": [
-    "slipway",
-    "bay",
-    "slip",
-    "launching",
-    "ramp",
-    "boatyard",
-    "harbour",
-    "waterfront",
-    "dock",
+    "slipway"
+  ],
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two half slips flanking a raised walkway between the launching rails.",

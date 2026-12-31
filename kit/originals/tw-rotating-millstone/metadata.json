@@ -5,18 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Rotating millstone",
   "category": "Equipment",
+  "section": "Mill machinery",
   "tags": [
-    "rotating",
-    "millstone",
-    "grinding",
-    "mill",
-    "water",
-    "grain",
-    "flour",
-    "mechanism",
-    "wheel",
-    "stylized",
-    "animated"
+    "millstone"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "A moving grooved runner on a stationary stone bed.",
   "credit": "Thimblewick workshop",

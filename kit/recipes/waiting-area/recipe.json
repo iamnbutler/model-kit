@@ -1,18 +1,21 @@
 {
   "id": "waiting-area",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Station waiting area",
-  "category": "Furniture",
+  "category": "Interiors",
+  "section": "Trains & stations",
   "description": "Two benches beneath suspended opaline lamps, flanked by steel ribs.",
   "tags": [
-    "station",
-    "waiting",
-    "area",
-    "bench",
-    "lamps",
-    "terminal"
+    "waiting-room",
+    "bench"
+  ],
+  "materials": [
+    "bronze",
+    "brass",
+    "wood",
+    "glass"
   ],
   "parts": [
     {

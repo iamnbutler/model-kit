@@ -2,6 +2,7 @@
   "id": "dressed-runner",
   "kind": "model",
   "category": "Equipment",
+  "section": "Mill machinery",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,17 +19,11 @@
     "elevation": 31
   },
   "tags": [
-    "watermill",
-    "flour",
-    "grain",
-    "millstone",
-    "runner",
+    "millstone"
+  ],
+  "materials": [
     "stone",
-    "spindle",
-    "grinding",
-    "bed",
-    "burr",
-    "furrow"
+    "wood"
   ],
   "placement": {
     "Origin": "Base centre",

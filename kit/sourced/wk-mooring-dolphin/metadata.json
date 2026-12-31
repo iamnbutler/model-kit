@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Mooring dolphin",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "mooring",
-    "dolphin",
-    "jetty",
-    "rope",
-    "pile",
-    "line",
-    "harbour",
-    "waterfront",
-    "dock",
+    "mooring-dolphin"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Four driven piles lashed together with a hawser falling from the tallest post.",

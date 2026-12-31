@@ -1,16 +1,12 @@
 {
   "id": "lb-twining-stem",
   "name": "Twining flower vine",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Vines",
   "tags": [
-    "climbing",
-    "vine",
-    "wisteria",
-    "stem",
-    "post",
-    "spiral",
-    "pillar",
-    "flowers",
+    "vine"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

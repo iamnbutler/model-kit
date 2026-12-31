@@ -2,17 +2,15 @@
   "id": "lb-ware-trolley",
   "name": "Rolling ware rack",
   "category": "Equipment",
+  "section": "Pottery",
   "tags": [
     "trolley",
-    "cart",
-    "caster",
-    "shelves",
-    "rack",
-    "wood",
-    "pottery",
-    "ceramics",
-    "warehouse",
-    "workshop",
+    "drying-rack"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

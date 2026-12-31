@@ -5,16 +5,9 @@
   "section": "Wildlife",
   "tags": [
     "duck",
-    "duckling",
-    "mallard",
-    "chick",
-    "bird",
-    "waterfowl",
-    "animal",
-    "down",
-    "wildlife",
-    "small",
-    "pond",
+    "duckling"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

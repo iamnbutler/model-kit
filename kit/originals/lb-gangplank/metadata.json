@@ -2,15 +2,15 @@
   "id": "lb-gangplank",
   "name": "Brass rail gangplank",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "gangway",
-    "gangplank",
-    "bridge",
-    "jetty",
-    "dock",
-    "rail",
+    "gangplank"
+  ],
+  "materials": [
     "wood",
-    "boat",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

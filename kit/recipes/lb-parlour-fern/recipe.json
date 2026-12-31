@@ -2,25 +2,18 @@
   "id": "lb-parlour-fern",
   "name": "Parlour fern",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "tropical",
     "fern",
-    "plant",
-    "jardiniere",
-    "indoor",
-    "pot",
-    "glazed",
-    "green",
-    "leaf",
-    "garden",
-    "shade",
-    "foliage",
-    "living",
-    "room",
-    "hall",
+    "planter"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

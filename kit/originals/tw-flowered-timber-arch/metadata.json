@@ -4,17 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Flowered timber arch",
-  "category": "Architecture",
+  "category": "Garden",
+  "section": "Garden structures",
   "tags": [
-    "flowered",
-    "timber",
-    "arch",
-    "gate",
-    "entrance",
-    "archway",
-    "floral",
-    "garden",
-    "fence",
+    "arbour",
+    "arch"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A timber gateway with flowers climbing the posts.",

@@ -1,20 +1,16 @@
 {
   "id": "lb-vine-eye",
   "name": "Training hook",
-  "category": "Nature",
+  "category": "Hardware",
+  "section": "Rails & hooks",
   "tags": [
-    "gardener",
-    "iron",
     "hook",
-    "vine",
-    "bracket",
-    "training",
-    "wall",
-    "orchard",
-    "cane",
-    "wire",
-    "hanger",
-    "screw",
+    "vine-hook"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

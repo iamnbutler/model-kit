@@ -5,17 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Lark",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "boat",
-    "ship",
-    "dry",
-    "harbour",
-    "beached",
-    "fishing",
-    "lark",
-    "clinker",
-    "shore",
-    "red",
+    "fishing-boat"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A red fishing boat braced on six shores with the mast and oars laid inside.",

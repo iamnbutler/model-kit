@@ -14,11 +14,9 @@
   "description": "An uneven ribbon of grass along X, about two metres long. Set beside a path.",
   "tags": [
     "grass",
-    "grasses",
-    "meadow",
-    "tuft",
-    "groundcover",
-    "environment",
+    "verge"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

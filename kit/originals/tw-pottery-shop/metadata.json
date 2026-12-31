@@ -5,20 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Pottery shop",
   "category": "Buildings",
+  "section": "Shops",
   "tags": [
-    "pottery",
     "shop",
-    "store",
+    "pottery"
+  ],
+  "materials": [
+    "wood",
     "ceramic",
-    "red",
-    "awning",
-    "teacup",
-    "trade",
-    "window",
-    "building",
-    "architecture",
-    "exterior",
-    "town",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A teal shop with two red awnings, a cup sign and a recessed display of ceramics.",

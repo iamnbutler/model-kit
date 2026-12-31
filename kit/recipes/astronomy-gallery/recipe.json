@@ -1,19 +1,25 @@
 {
   "id": "astronomy-gallery",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Astronomy gallery",
-  "category": "Equipment",
+  "category": "Interiors",
+  "section": "Rooms",
   "description": "An observatory interior with a telescope, orrery and writing table.",
   "tags": [
-    "astronomy",
-    "gallery",
     "observatory",
-    "cutaway",
     "telescope",
-    "room",
-    "planetary"
+    "orrery"
+  ],
+  "materials": [
+    "wood",
+    "brass",
+    "glass",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "House keys",
   "category": "Hardware",
+  "section": "Locks & keys",
   "tags": [
-    "house",
-    "keys",
-    "cottage",
-    "stylized",
-    "key",
-    "ring",
-    "lock",
-    "iron",
-    "brass"
+    "key"
+  ],
+  "materials": [
+    "brass",
+    "iron"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "House keys with a bottom-centre pivot. 15.6 × 27.8 × 3.6 cm (width, height, depth).",
   "source": "Thimblewick",

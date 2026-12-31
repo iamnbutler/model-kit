@@ -2,16 +2,14 @@
   "id": "lb-height-pipe",
   "name": "Flue with ceiling rose",
   "category": "Architecture",
+  "section": "Chimneys",
   "tags": [
-    "chimney",
-    "stove",
-    "pipe",
-    "ceiling",
-    "rose",
-    "iron",
-    "kitchen",
-    "fireplace",
-    "flue",
+    "flue"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

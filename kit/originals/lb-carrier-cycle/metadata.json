@@ -2,22 +2,16 @@
   "id": "lb-carrier-cycle",
   "name": "Red carrier bicycle",
   "category": "Transport",
+  "section": "Carts & bicycles",
   "tags": [
-    "transport",
-    "cycling",
     "bicycle",
-    "salesman",
-    "delivery",
-    "bike",
-    "rack",
-    "tray",
-    "cargo",
-    "pedal",
-    "wire",
-    "wheel",
-    "animation",
-    "tradesman",
-    "cycle",
+    "cargo-bike"
+  ],
+  "materials": [
+    "metal",
+    "enamel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

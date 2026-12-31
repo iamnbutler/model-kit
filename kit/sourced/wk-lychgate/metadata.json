@@ -5,21 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Churchyard lychgate",
   "category": "Buildings",
+  "section": "Places of worship",
   "description": "A tiled oak shelter with braced posts, a brass boss on each gable and two painted gate leaves.",
   "tags": [
     "lychgate",
-    "gate",
-    "entrance",
-    "porch",
-    "roof",
-    "church",
-    "churchyard",
-    "path",
-    "fence",
-    "timber",
-    "covered",
-    "village",
-    "world-kit",
+    "gate"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

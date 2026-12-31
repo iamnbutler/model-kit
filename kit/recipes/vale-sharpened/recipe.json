@@ -2,17 +2,18 @@
   "id": "vale-sharpened",
   "name": "Six sharpened pencils",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
-    "pencils",
-    "drawing",
-    "writing",
-    "blacklead",
-    "cedar",
-    "slate",
-    "six"
+    "pencil"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "description": "Two loose pencils and four spares, in two finishes. Each can be lifted out.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

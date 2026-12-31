@@ -2,17 +2,17 @@
   "id": "vale-wet-seat",
   "name": "Window seat in the rain",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "velvet",
-    "window",
-    "seat",
+    "window-seat"
+  ],
+  "materials": [
+    "wood",
     "glass",
-    "rain",
-    "cushion",
-    "sill"
+    "fabric"
   ],
   "description": "Worn claret cushion in a wet six-light bay. Mount the origin 132 mm inside the window reveal.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

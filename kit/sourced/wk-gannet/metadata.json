@@ -5,17 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Gannet",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "ship",
-    "boat",
-    "beached",
-    "wreck",
-    "mast",
-    "gannet",
-    "salvage",
-    "dry",
-    "harbour",
-    "blue",
+    "shipwreck",
+    "fishing-boat"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A stranded blue fishing ship with a snapped mast, a red sail on deck and exposed frames at the bow.",

@@ -1,15 +1,16 @@
 {
   "id": "vale-dressing-glass",
   "name": "Oval dressing glass",
-  "category": "Furniture",
+  "category": "Signs & decor",
+  "section": "Mirrors",
   "tags": [
-    "vanity",
-    "dressing",
-    "mirror",
-    "marble",
+    "mirror"
+  ],
+  "materials": [
+    "glass",
+    "stone",
     "wood",
-    "drawers",
-    "stool"
+    "brass"
   ],
   "description": "A pink marble top and brass-mounted oval mirror. The rear face has a wooden back.",
   "kind": "model",

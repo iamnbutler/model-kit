@@ -2,6 +2,7 @@
   "id": "loft-hoist",
   "kind": "model",
   "category": "Equipment",
+  "section": "Mill machinery",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,21 +19,13 @@
     "elevation": 8
   },
   "tags": [
-    "mill",
-    "grain",
-    "sack",
-    "hoist",
-    "derrick",
-    "winch",
+    "hoist"
+  ],
+  "materials": [
+    "wood",
+    "iron",
     "rope",
-    "oak",
-    "pulley",
-    "hook",
-    "gantry",
-    "loft",
-    "flour",
-    "warehouse",
-    "crane"
+    "bronze"
   ],
   "placement": {
     "Origin": "Centre of the main post at deck level",

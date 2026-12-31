@@ -3,19 +3,13 @@
   "kind": "model",
   "name": "Folded wool check",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
     "blanket",
-    "folded",
-    "plaid",
-    "wool",
-    "cloth",
-    "check",
-    "selvedge",
-    "throw",
-    "fringe",
-    "weave",
-    "textile",
-    "tartan"
+    "throw"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "One length of garnet wool folded in thirds with stitched selvedges, rounded turns and a short fringe at the two free ends.",
   "origin": "original",

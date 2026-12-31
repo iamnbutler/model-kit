@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Pennant mast",
   "category": "Signs & decor",
+  "section": "Flags & bunting",
   "tags": [
     "pennant",
-    "mast",
-    "red",
-    "flag",
-    "pole",
-    "triangle",
+    "flag"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

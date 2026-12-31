@@ -1,18 +1,17 @@
 {
   "id": "coast-novel",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Illustrated holiday novel",
   "category": "Stationery",
+  "section": "Books & journals",
   "tags": [
-    "book",
     "novel",
-    "summer",
-    "beach",
-    "travel",
-    "illustration",
-    "reading",
-    "cover",
-    "coast-express",
+    "book"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A wide straw hat, scarlet ribbons and a sailing boat on a removable book jacket.",

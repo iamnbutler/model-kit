@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Hanging light strand",
   "category": "Lighting",
+  "section": "Ceiling lights",
   "tags": [
-    "hanging",
-    "light",
-    "strand",
-    "festoon",
-    "string",
-    "bulbs",
-    "cable",
-    "festival",
-    "gold",
+    "string-lights"
+  ],
+  "materials": [
+    "glass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Six gold drops along a curved cord.",

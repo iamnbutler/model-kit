@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Pointed garden fence",
   "category": "Architecture",
+  "section": "Fences & gates",
   "tags": [
-    "pointed",
-    "garden",
-    "fence",
-    "picket",
-    "timber",
-    "rail",
-    "wood",
-    "boundary",
+    "fence"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A five-bay fence with pale pointed caps.",

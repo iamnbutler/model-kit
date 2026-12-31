@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Green yarn ball",
   "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "green",
-    "yarn",
-    "ball",
-    "cottage",
-    "stylized",
-    "knitting",
-    "wool"
+    "yarn-ball"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Green yarn ball with a bottom-centre pivot. 17 × 17.6 × 17.4 cm (width, height, depth).",
   "source": "Thimblewick",

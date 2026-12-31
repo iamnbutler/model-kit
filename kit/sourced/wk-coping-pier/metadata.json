@@ -5,19 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Garden wall pier",
   "category": "Architecture",
+  "section": "Columns & beams",
   "description": "A square stone post with a stepped plinth and a low pyramidal cap for garden walls.",
   "tags": [
-    "gate",
     "pier",
-    "post",
-    "stone",
-    "pillar",
-    "wall",
-    "garden",
-    "churchyard",
-    "boundary",
-    "modular",
-    "world-kit",
+    "column"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

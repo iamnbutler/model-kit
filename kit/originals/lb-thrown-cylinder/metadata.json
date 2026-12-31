@@ -2,17 +2,14 @@
   "id": "lb-thrown-cylinder",
   "name": "Freshly thrown pot",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "clay",
-    "cylinder",
-    "wet",
-    "wheel",
-    "unfired",
-    "jar",
-    "ceramic",
-    "throwing",
-    "pottery",
-    "craft",
+    "pot"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

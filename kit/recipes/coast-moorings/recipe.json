@@ -1,19 +1,18 @@
 {
   "id": "coast-moorings",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Pair of sailing skiffs",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "sailboat",
-    "bay",
-    "boat",
-    "harbour",
-    "sailing",
     "skiff",
-    "moored",
-    "canvas",
-    "furled",
-    "coast-express",
+    "sailboat"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "One lashed down beside a tanbark rig. Water is at Y zero.",

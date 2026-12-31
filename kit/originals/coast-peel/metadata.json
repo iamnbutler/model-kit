@@ -3,17 +3,12 @@
   "kind": "model",
   "name": "Tangerine ribbon",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "citrus",
-    "orange",
-    "peel",
     "tangerine",
-    "twist",
-    "spiral",
-    "rind",
-    "fruit",
-    "garnish",
-    "coast-express",
+    "peel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A long curl of orange skin with pale pith and tapered ends. Lay it along X.",

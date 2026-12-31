@@ -2,15 +2,14 @@
   "id": "vale-wick-lamp",
   "name": "Adjustable wick lamp",
   "category": "Lighting",
+  "section": "Table lamps",
   "tags": [
-    "oil",
     "lamp",
-    "flame",
-    "wick",
-    "glass",
+    "oil-lamp"
+  ],
+  "materials": [
     "brass",
-    "light",
-    "bedside"
+    "glass"
   ],
   "description": "Brass reservoir, control wheel and open glass chimney. Place a point light at the wick.",
   "kind": "model",

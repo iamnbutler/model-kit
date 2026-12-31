@@ -2,23 +2,16 @@
   "id": "lb-glass-vault-bay",
   "name": "Glass vault bay",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "purlin",
-    "glass",
-    "vault",
-    "glazed",
-    "iron",
     "roof",
-    "sky",
-    "daylight",
-    "hall",
-    "garden",
-    "light",
-    "greenhouse",
-    "atrium",
-    "winter",
-    "bay",
-    "barrel",
+    "vault"
+  ],
+  "materials": [
+    "glass",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

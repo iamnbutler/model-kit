@@ -3,6 +3,7 @@
   "id": "witch-black-cat",
   "name": "Black cat",
   "category": "Nature",
+  "section": "Wildlife",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,19 +13,14 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "Upright with a moon on the collar. Looks about and flicks the tail in an eight second loop. Faces +Z.",
   "tags": [
-    "witch",
-    "cat",
-    "kitten",
-    "familiar",
-    "pet",
-    "animal",
-    "animated",
-    "spooky",
-    "fantasy",
-    "low-poly",
-    "stylized"
+    "cat"
   ],
-  "section": "Wildlife",
+  "styles": [
+    "low-poly",
+    "stylized",
+    "fantasy",
+    "spooky"
+  ],
   "preview": {
     "azimuth": 26,
     "elevation": 12

@@ -13,19 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Tufts of green grass and small flowers between the rocks. The −Z edge stands 1 m above +Z. Its sides match the trail rise and brook rapids.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "hill",
-    "height",
-    "grassland",
-    "slope",
-    "grassy",
-    "meadow",
-    "ridge",
-    "highland",
-    "tile",
+    "slope"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

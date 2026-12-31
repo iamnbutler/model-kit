@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Arched mirror frame",
   "category": "Signs & decor",
+  "section": "Mirrors",
   "tags": [
-    "arched",
-    "mirror",
-    "frame",
-    "cottage",
-    "stylized",
-    "brass",
+    "mirror-frame"
+  ],
+  "materials": [
     "wood",
-    "arch",
-    "wall"
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Arched mirror frame with a bottom-centre pivot. 120 × 217.6 × 28 cm (width, height, depth).",
   "source": "Thimblewick",

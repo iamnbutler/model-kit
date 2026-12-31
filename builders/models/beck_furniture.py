@@ -11,6 +11,8 @@ import sys
 from math import cos, pi, sin, tau
 from pathlib import Path
 
+from catalog_fields import classification
+
 import numpy as np
 
 if __name__ == "__main__":
@@ -1144,8 +1146,7 @@ def main():
         row = {
             "id": key,
             "name": name,
-            "category": cat,
-            "kind": "model",
+            **classification(key),
             "origin": "original",
             "scale": "Metres, Y up.",
             "createdFor": "Model Kit",
@@ -1154,7 +1155,6 @@ def main():
             "license": "CC0-1.0",
             "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
             "description": description,
-            "tags": ["beckford", *tags.split(), "low-poly", "stylized"],
             "placement": placement,
             "preview": dict(zip(("azimuth", "elevation"), angles)),
         }

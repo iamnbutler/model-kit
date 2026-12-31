@@ -2,14 +2,12 @@
   "id": "vale-reading-desk",
   "name": "Oak lectern",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "reading",
-    "lectern",
-    "stand",
-    "hall",
-    "podium",
-    "lecture",
-    "oak",
+    "lectern"
+  ],
+  "materials": [
+    "wood",
     "brass"
   ],
   "description": "An oak rostrum with a rail, two turned corner posts on each side and a small gilt flourish. Reader faces +Z.",

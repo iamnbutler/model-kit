@@ -1,24 +1,16 @@
 {
   "id": "lb-split-ash",
   "name": "Split ash",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Hearth & firewood",
   "tags": [
-    "wood",
-    "log",
     "firewood",
-    "fire",
-    "split",
-    "winter",
-    "fireplace",
-    "fuel",
-    "bark",
-    "billet",
-    "grain",
-    "tree",
-    "stack",
-    "rick",
-    "woodpile",
-    "saw",
+    "log"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -2,21 +2,15 @@
   "id": "lb-sable-point",
   "name": "Sable miniature brush",
   "category": "Tools",
+  "section": "Painting",
   "tags": [
-    "brush",
-    "round",
-    "paintbrush",
-    "watercolor",
-    "sable",
-    "wash",
-    "metal",
+    "paintbrush"
+  ],
+  "materials": [
     "wood",
-    "painting",
-    "watercolour",
-    "pottery",
-    "pigment",
-    "art",
-    "fine",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

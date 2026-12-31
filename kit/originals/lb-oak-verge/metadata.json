@@ -2,21 +2,17 @@
   "id": "lb-oak-verge",
   "name": "Steep roof with oak verges",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "half",
-    "timber",
-    "jetty",
-    "gable",
-    "attic",
-    "loft",
-    "slate",
     "roof",
-    "pantile",
-    "roofline",
-    "timbered",
-    "street",
-    "house",
-    "terracotta",
+    "gable"
+  ],
+  "materials": [
+    "wood",
+    "slate",
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

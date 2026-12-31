@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Model cottage 1",
   "category": "Games",
+  "section": "Miniatures",
   "description": "A painted paper house with a pitched roof, chimneys and inset windows.",
   "tags": [
-    "model",
-    "cottage",
-    "house",
     "miniature",
-    "toy",
-    "detailed",
-    "miniature-cottage"
+    "cottage"
+  ],
+  "materials": [
+    "paper"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

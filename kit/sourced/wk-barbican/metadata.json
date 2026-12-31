@@ -5,12 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Castle barbican",
   "category": "Buildings",
+  "section": "Fortifications",
   "tags": [
-    "barbican",
-    "forecourt",
-    "tower",
-    "gate",
-    "castle",
+    "barbican"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two round towers flank an outer arch. Parallel walls enclose the approach to the inner gate.",

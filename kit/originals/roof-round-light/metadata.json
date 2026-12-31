@@ -3,20 +3,15 @@
   "kind": "model",
   "name": "Round attic light",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "attic",
     "window",
-    "porthole",
-    "circular",
-    "glazing",
-    "panes",
-    "amber",
-    "light",
-    "oak",
-    "brass",
-    "gable",
-    "round",
-    "mullion"
+    "oculus"
+  ],
+  "materials": [
+    "wood",
+    "glass",
+    "brass"
   ],
   "description": "Four warm panes sit inside a turned oak rim with a brass bead, inset stops, crossbars and a small central boss.",
   "origin": "original",

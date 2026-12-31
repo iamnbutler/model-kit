@@ -2,23 +2,17 @@
   "id": "lb-cobalt-pot",
   "name": "Cobalt pigment jar",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "pigment",
-    "cobalt",
-    "oxide",
-    "label",
-    "paint",
-    "royal",
-    "blue",
-    "oil",
-    "ink",
-    "powder",
-    "medium",
-    "jar",
+    "pigment-jar",
+    "jar"
+  ],
+  "materials": [
     "ceramic",
-    "wash",
-    "pottery",
-    "glazing",
+    "cork",
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

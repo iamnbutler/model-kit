@@ -2,14 +2,12 @@
   "id": "vale-rain-trough",
   "name": "Bent eaves gutter",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "eaves",
-    "gutter",
-    "pipe",
-    "rain",
-    "trough",
-    "bracket",
-    "roof"
+    "gutter"
+  ],
+  "materials": [
+    "metal"
   ],
   "description": "A short length of zinc on six brackets. A pronounced dip to the right of centre.",
   "kind": "model",

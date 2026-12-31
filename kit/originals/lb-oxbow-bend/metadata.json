@@ -13,21 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "The surface current moves downstream. A winding river has cut away the outer bank of each bend. 8 m square. Both ends of the brook meet level banks at ±Z.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "stream",
     "river",
-    "brook",
-    "water",
-    "rapids",
-    "alpine",
-    "tile",
-    "oxbow",
-    "bend",
-    "switchback",
-    "meander",
+    "bend"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

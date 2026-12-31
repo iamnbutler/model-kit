@@ -6,11 +6,13 @@
   "id": "mb-pick-shield",
   "name": "Brass pick shield",
   "category": "Signs & decor",
+  "section": "Signs",
   "tags": [
     "sign",
-    "shield",
-    "brass",
-    "pickaxe"
+    "crest"
+  ],
+  "materials": [
+    "brass"
   ],
   "description": "A raised pick on a teal and gold shield. Set the back against a door facing +Z.",
   "license": "CC0-1.0",

@@ -5,14 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Shuttered sash",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "shuttered",
-    "sash",
     "window",
-    "wooden",
-    "shutters",
-    "stylized",
-    "market"
+    "sash"
+  ],
+  "materials": [
+    "wood",
+    "glass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Shuttered sash with a bottom-centre pivot. 277.7 × 205.6 × 50.8 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

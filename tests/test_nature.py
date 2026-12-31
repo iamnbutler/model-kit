@@ -53,8 +53,10 @@ class Nature(unittest.TestCase):
         cls.rows = catalog.load()
 
     def test_section_belongs_to_the_object(self):
-        item = dict(id="elm", name="Elm", category="Nature")
-        self.assertNotIn("section", catalog.metadata(json.dumps(item).encode(), "model"))
+        item = dict(id="elm", name="Elm", category="Nature", tags=["tree"])
+        with self.assertRaises(ValueError):
+            catalog.metadata(json.dumps(item).encode(), "model")
+        item["section"] = "Trees"
         for fields in (dict(section=" "), dict(section=2),
                        dict(defaultState="bare", states=[dict(id="bare", section="Trees")])):
             with self.assertRaises(ValueError):
@@ -68,7 +70,7 @@ class Nature(unittest.TestCase):
             self.assertEqual(moss["section"], "Rocks")
             self.assertTrue(moss["thumbnail"].endswith("/states/mossy.webp"))
             self.assertGreater(moss["triangles"], self.rows[key]["triangles"])
-        paths = search.find(self.rows, scope="recipes", section="Paths & trails", state="winter")
+        paths = search.find(self.rows, scope="scenes", section="Paths & trails", state="winter")
         self.assertIn("lb-brook-walk", [r["id"] for r in paths])
         self.assertTrue(all(r["section"] == "Paths & trails" for r in paths))
 

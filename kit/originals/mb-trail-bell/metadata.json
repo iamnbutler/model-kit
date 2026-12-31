@@ -5,12 +5,15 @@
   },
   "id": "mb-trail-bell",
   "name": "Trail bell",
-  "category": "Architecture",
+  "category": "Signs & decor",
+  "section": "Bells",
   "tags": [
-    "bell",
+    "bell"
+  ],
+  "materials": [
     "bronze",
-    "oak",
-    "village"
+    "wood",
+    "stone"
   ],
   "description": "A patinated bronze bell in a pegged oak frame. Origin under the stone plinth.",
   "license": "CC0-1.0",

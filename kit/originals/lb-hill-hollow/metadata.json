@@ -13,19 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Tufts of green grass and small flowers between the rocks. An inside corner. The −X and −Z edges are 1 m high. The hollow opens towards +X, +Z.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
     "hill",
-    "height",
-    "grassland",
-    "slope",
-    "grassy",
-    "meadow",
-    "ridge",
-    "highland",
-    "tile",
+    "hollow"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

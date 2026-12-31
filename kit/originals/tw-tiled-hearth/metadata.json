@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Tiled hearth",
   "category": "Architecture",
+  "section": "Fireplaces",
   "tags": [
-    "tiled",
     "hearth",
-    "cottage",
-    "stylized",
-    "fireplace",
-    "ceramic",
-    "tile",
-    "mantel"
+    "fireplace"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Tiled hearth with a bottom-centre pivot. 239 × 304 × 95 cm (width, height, depth).",
   "source": "Thimblewick",

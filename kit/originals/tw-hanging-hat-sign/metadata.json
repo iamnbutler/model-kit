@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Hanging hat sign",
   "category": "Signs & decor",
+  "section": "Signs",
   "tags": [
-    "hanging",
-    "hat",
     "sign",
-    "store",
-    "shop",
+    "shop-sign"
+  ],
+  "materials": [
     "gold",
-    "millinery",
-    "brass",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A gilded hat suspended from two wires.",

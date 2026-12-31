@@ -13,23 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Small wavelets catch the light. Outside corner. Land at −X, −Z. Open water on the two positive edges. 4 m square, origin at bank level.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
     "shore",
-    "lake",
-    "beach",
-    "water",
-    "edge",
-    "riverbank",
-    "coast",
-    "bank",
-    "tile",
-    "headland",
-    "point",
-    "cliff",
-    "corner",
+    "point"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

@@ -2,19 +2,15 @@
   "id": "lb-mantle",
   "name": "Four-pane gas lantern",
   "category": "Lighting",
+  "section": "Lanterns",
   "tags": [
-    "lamp",
-    "lantern",
-    "street",
-    "gas",
-    "mantle",
-    "glass",
-    "gold",
-    "cast",
-    "finial",
-    "night",
-    "emissive",
-    "pier",
+    "lantern"
+  ],
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

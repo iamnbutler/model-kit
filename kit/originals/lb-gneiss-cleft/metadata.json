@@ -14,14 +14,12 @@
   "description": "A diagonal cleft between the high face and its smaller toe. Set the base at ground level.",
   "tags": [
     "rock",
-    "rocks",
-    "stone",
-    "formation",
-    "environment",
-    "gneiss",
-    "boulder",
-    "split",
-    "pair",
+    "cleft"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

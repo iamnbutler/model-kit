@@ -2,27 +2,20 @@
   "id": "lb-glaze-stand",
   "name": "Eight shelves of glaze",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "pottery",
-    "stoneware",
-    "oak",
-    "display",
-    "kitchen",
-    "shop",
-    "market",
-    "jar",
-    "bottle",
-    "cobalt",
-    "flowers",
-    "blackberry",
-    "crock",
-    "blue",
-    "china",
-    "herb",
-    "collection",
+    "display-stand",
+    "pot"
+  ],
+  "materials": [
+    "ceramic",
+    "wood",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

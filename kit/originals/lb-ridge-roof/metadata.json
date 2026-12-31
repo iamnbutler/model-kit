@@ -2,17 +2,14 @@
   "id": "lb-ridge-roof",
   "name": "Slate roof with half-round gutters",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "eaves",
-    "slate",
-    "roof",
-    "gable",
-    "facade",
-    "terrace",
-    "clay",
-    "pantile",
-    "gutter",
-    "tiles",
+    "roof"
+  ],
+  "materials": [
+    "slate"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

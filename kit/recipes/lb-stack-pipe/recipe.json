@@ -1,21 +1,20 @@
 {
   "id": "lb-stack-pipe",
   "name": "Kiln with ceiling pipe",
-  "category": "Architecture",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
     "kiln",
-    "flue",
-    "pipe",
-    "low",
-    "workshop",
-    "ceiling",
-    "chimney",
-    "decorated",
-    "studio",
-    "porcelain",
+    "flue"
+  ],
+  "materials": [
+    "iron",
+    "brick"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -5,18 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Chapel bellcote",
   "category": "Architecture",
+  "section": "Tower parts",
   "description": "A flared bronze bell with a hanging clapper in a little stone frame under a tiled canopy.",
   "tags": [
     "bellcote",
-    "bell",
-    "belfry",
-    "church",
-    "chapel",
-    "ridge",
-    "roof",
-    "bronze",
-    "clapper",
-    "world-kit",
+    "bell"
+  ],
+  "materials": [
+    "stone",
+    "bronze"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

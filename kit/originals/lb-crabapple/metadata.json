@@ -14,16 +14,9 @@
   "description": "A crooked orchard tree under blush-pink blossom. The low fork and planting point stay fixed through the year.",
   "tags": [
     "tree",
-    "trees",
-    "woodland",
-    "forest",
-    "environment",
-    "crabapple",
-    "apple",
-    "orchard",
-    "fruit",
-    "pink",
-    "blossom",
+    "crabapple"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

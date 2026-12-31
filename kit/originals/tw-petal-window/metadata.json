@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Petal window",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "petal",
-    "window",
-    "rosette",
-    "round",
-    "flower",
-    "stained",
-    "glass",
+    "window"
+  ],
+  "materials": [
+    "glass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A leaded round window with carved petals.",

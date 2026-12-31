@@ -13,27 +13,13 @@
   },
   "name": "Eight cobalt glaze trials",
   "category": "Tools",
+  "section": "Pottery",
   "tags": [
-    "cobalt",
-    "concentration",
-    "pigment",
-    "sample",
-    "glaze",
-    "glazing",
-    "stamp",
-    "stoneware",
-    "trial",
-    "tiles",
+    "glaze-test"
+  ],
+  "materials": [
     "ceramic",
-    "pottery",
-    "kiln",
-    "blue",
-    "slip",
-    "oxide",
-    "test",
-    "hooks",
-    "close-up",
-    "texture"
+    "brass"
   ],
   "description": "Eight dipping tests on brass pins progress from a faint grey-blue wash to deep cobalt. The stamped tops show raw clay above the two dip contours.",
   "placement": {

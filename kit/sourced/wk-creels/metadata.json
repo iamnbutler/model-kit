@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Lobster creels",
   "category": "Waterfront",
+  "section": "Fishing",
   "tags": [
-    "creels",
-    "lobster",
-    "fishing",
-    "pot",
-    "wicker",
-    "trap",
-    "harbour",
-    "waterfront",
-    "dock",
+    "lobster-trap",
+    "creel"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A pair of wicker pots with curved ribs, one resting on a small packing crate.",

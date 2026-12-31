@@ -2,19 +2,18 @@
   "id": "coast-far-sail",
   "kind": "model",
   "name": "Distant sailing dinghy",
-  "category": "Waterfront",
+  "category": "Transport",
+  "section": "Boats",
   "tags": [
-    "sailboat",
-    "white",
     "boat",
-    "mast",
     "dinghy",
-    "harbour",
-    "horizon",
-    "distant",
-    "sail",
-    "skiff",
-    "coast-express",
+    "sailboat"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Simplified silhouette for open water with the same pivot as the full sailing skiff. Keep the lower hull under water.",

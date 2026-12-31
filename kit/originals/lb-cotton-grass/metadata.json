@@ -13,13 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "White tufts on tall, wiry stems for the edge of a bog or mountain pool.",
   "tags": [
-    "grass",
-    "grasses",
-    "meadow",
-    "tuft",
-    "groundcover",
-    "environment",
-    "cotton",
+    "grass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

@@ -4,17 +4,17 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Leather ankle boots",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Footwear",
   "tags": [
-    "leather",
-    "ankle",
-    "boots",
-    "cottage",
-    "stylized",
-    "shoes",
-    "footwear",
-    "pair",
-    "laces"
+    "boot",
+    "ankle-boot"
+  ],
+  "materials": [
+    "leather"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Leather ankle boots with a bottom-centre pivot. 32.6 × 24.2 × 30.6 cm (width, height, depth).",
   "source": "Thimblewick",

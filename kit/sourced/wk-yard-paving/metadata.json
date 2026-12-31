@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Yard paving",
   "category": "Terrain",
+  "section": "Ground surfaces",
   "tags": [
-    "street",
-    "tile",
-    "paving",
-    "path",
-    "cobble",
-    "stone",
-    "dirt",
-    "yard",
+    "paving"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Staggered cobbles, large flagstones and a patch of packed earth with scattered chips.",

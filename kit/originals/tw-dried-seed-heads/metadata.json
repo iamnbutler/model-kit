@@ -5,15 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Dried seed heads",
   "category": "Garden",
+  "section": "Flowers & bouquets",
   "tags": [
-    "dried",
-    "seed",
-    "heads",
-    "bundle",
-    "stems",
-    "herbs",
-    "stylized",
-    "low-poly"
+    "seed-head"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Dried seed heads with a bottom-centre pivot. 39 × 55.4 × 10.4 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

@@ -3,14 +3,11 @@
   "kind": "model",
   "name": "Tangerine segment",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "citrus",
-    "fruit",
-    "orange",
-    "tangerine",
-    "segment",
-    "slice",
-    "coast-express",
+    "tangerine"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A single segment with ragged pith and fine translucent-coloured membranes. Pair with a whole tangerine at 0.58 scale.",

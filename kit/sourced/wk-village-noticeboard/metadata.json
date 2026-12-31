@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Village noticeboard",
   "category": "Signs & decor",
+  "section": "Signs",
   "tags": [
-    "village",
-    "noticeboard",
-    "sign",
-    "message",
+    "noticeboard"
+  ],
+  "materials": [
+    "wood",
     "paper",
-    "seal",
+    "wax"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two wax-sealed notices hang under a small tiled roof.",

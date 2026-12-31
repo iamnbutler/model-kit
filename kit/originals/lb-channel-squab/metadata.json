@@ -2,19 +2,14 @@
   "id": "lb-channel-squab",
   "name": "Corded steamer cushion",
   "category": "Textiles",
+  "section": "Cushions",
   "tags": [
-    "linen",
-    "mattress",
-    "pad",
-    "squab",
-    "shipboard",
-    "recliner",
-    "chair",
-    "chaise",
-    "folded",
-    "cushion",
-    "damask",
-    "piped",
+    "cushion"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

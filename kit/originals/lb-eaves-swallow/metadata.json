@@ -4,19 +4,10 @@
   "category": "Nature",
   "section": "Wildlife",
   "tags": [
-    "swallow",
-    "russet",
     "bird",
-    "insectivore",
-    "summer",
-    "wing",
-    "flight",
-    "fork",
-    "streamer",
-    "tail",
-    "feather",
-    "wildlife",
-    "animation",
+    "swallow"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Gabled birdhouse",
   "category": "Garden",
+  "section": "Garden structures",
   "tags": [
-    "gabled",
-    "birdhouse",
-    "birds",
-    "nest",
-    "box",
-    "wren",
-    "garden",
+    "birdhouse"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A small nesting box with a perch and a wall bracket.",

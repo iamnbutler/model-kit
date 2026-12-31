@@ -2,15 +2,14 @@
   "id": "vale-sun-arch",
   "name": "Round-headed window bay",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
     "window",
-    "arch",
-    "wall",
+    "fanlight"
+  ],
+  "materials": [
     "plaster",
-    "fanlight",
-    "leaded",
-    "diamond",
-    "casement"
+    "glass"
   ],
   "description": "One plaster bay, 2.928 m square, with an open fanlight and a projecting sill at 766 mm. Face +Z into the room.",
   "kind": "model",

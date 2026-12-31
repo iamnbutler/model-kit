@@ -9,18 +9,17 @@
   "summary": "A limewashed mill with a tiled cap, linen sails and a rear loading hatch. The sail axle remains at (0, 4.755, 1.35) m.",
   "name": "Canvas sail windmill",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "description": "The sails turn once in eight seconds and dip to 1.27 m. Approach from the side. Below 2 m, allow 2.14 m on either side of the axle at Z = 1.31 to 1.43 m, plus room for the player.",
   "tags": [
-    "canvas",
-    "sail",
-    "windmill",
-    "tower",
-    "grain",
-    "wind",
-    "farm",
     "mill",
-    "animated",
-    "rotor",
+    "windmill"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "source": "Isometric world studies",

@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Potter’s stool",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "potter",
-    "stool",
-    "wood",
-    "round",
-    "work",
-    "seat",
-    "pottery",
+    "stool"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A circular wooden seat on a turned base.",

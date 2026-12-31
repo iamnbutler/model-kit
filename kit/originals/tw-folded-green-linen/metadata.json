@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Folded green linen",
   "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "folded",
-    "green",
-    "linen",
-    "cottage",
-    "stylized",
-    "cloth",
-    "fabric",
-    "sewing"
+    "folded-cloth"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Folded green linen with a bottom-centre pivot. 33.3 × 5 × 29.8 cm (width, height, depth).",
   "source": "Thimblewick",

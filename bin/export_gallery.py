@@ -26,7 +26,7 @@ def links(row):
     if "state" in row:
         key += "/" + row["state"]
         urls["metadataUrl"] = f"/choices/{key}.json"
-        if row["kind"] == "recipe":
+        if row["kind"] != "model":
             urls["url"] = urls["metadataUrl"]
     urls["packUrl"] = f"/packs/{key}.zip"
     return urls

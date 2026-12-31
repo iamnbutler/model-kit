@@ -2,14 +2,12 @@
   "id": "vale-reading-copy",
   "name": "Marked reading copy",
   "category": "Stationery",
+  "section": "Letters & post",
   "tags": [
-    "page",
-    "paper",
-    "letter",
-    "handwriting",
-    "reading",
-    "ink",
-    "script"
+    "page"
+  ],
+  "materials": [
+    "paper"
   ],
   "description": "A printed variant of the creased sheet. Abstract pen strokes on the inside with two underlines. The outside is blank.",
   "kind": "model",

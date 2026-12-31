@@ -1,18 +1,17 @@
 {
   "id": "lb-counter-bell",
   "name": "Brass counter bell",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Bells",
   "tags": [
-    "service",
-    "hotel",
     "bell",
-    "brass",
-    "reception",
-    "counter",
-    "shop",
-    "ivory",
-    "button",
-    "call",
+    "service-bell"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -1,23 +1,16 @@
 {
   "id": "lb-plaster-bloom",
   "name": "Damp patch on plaster",
-  "category": "Architecture",
+  "category": "Effects",
+  "section": "Decals",
   "tags": [
-    "water",
-    "leak",
-    "ceiling",
     "stain",
-    "damp",
-    "weathering",
-    "indoor",
-    "rain",
-    "old",
-    "wall",
-    "plaster",
-    "decal",
-    "surface",
-    "peeling",
-    "brown",
+    "decal"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

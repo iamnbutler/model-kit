@@ -2,18 +2,18 @@
   "id": "lb-wisteria-arbour",
   "name": "Flowering arbour",
   "category": "Garden",
+  "section": "Garden structures",
   "tags": [
-    "purple",
-    "arch",
-    "wisteria",
-    "flowers",
-    "vine",
-    "garden",
-    "overhead",
-    "trellis",
+    "arbour",
+    "wisteria"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

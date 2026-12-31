@@ -4,16 +4,13 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Rose perfume bottle",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Grooming",
   "tags": [
-    "rose",
-    "perfume",
-    "bottle",
-    "cottage",
-    "stylized",
-    "scent",
-    "fragrance",
-    "vanity"
+    "perfume-bottle"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Rose perfume bottle with a bottom-centre pivot. 9 × 15.2 × 9 cm (width, height, depth).",
   "source": "Thimblewick",

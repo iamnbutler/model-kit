@@ -1,26 +1,23 @@
 {
   "id": "wk-campsite",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Camp in the pines",
-  "category": "Equipment",
+  "category": "Nature",
+  "section": "Woodland",
   "description": "A company has stopped for breakfast in a grassy clearing. The tents face the cooking fire, with a water stand and bread oven beside the cook’s table.",
   "tags": [
-    "camp",
-    "breakfast",
     "campsite",
     "tent",
-    "fire",
-    "forest",
-    "company",
-    "standard",
-    "bedroll",
-    "cook",
-    "shield",
-    "oven",
-    "outdoors",
-    "world-kit",
+    "campfire"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

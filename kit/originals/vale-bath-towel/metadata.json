@@ -2,15 +2,13 @@
   "id": "vale-bath-towel",
   "name": "Geranium bath towel",
   "category": "Textiles",
+  "section": "Towels",
   "tags": [
-    "towel",
-    "red",
-    "bath",
-    "cloth",
-    "cotton",
-    "laundry",
-    "linen",
-    "terry"
+    "bath-towel",
+    "towel"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Triple fold with double ochre selvedge. Stack with a 64 mm pitch.",
   "kind": "model",

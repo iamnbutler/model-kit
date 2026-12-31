@@ -2,18 +2,11 @@
   "id": "lb-green-pippin",
   "name": "Green pippin",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "apple",
-    "fruit",
-    "green",
-    "orchard",
-    "kitchen",
-    "harvest",
-    "cider",
-    "tree",
-    "cooking",
-    "pippin",
-    "stem",
+    "apple"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

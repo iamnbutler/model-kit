@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Slatted crate",
   "category": "Containers",
+  "section": "Crates & boxes",
   "tags": [
-    "slatted",
-    "crate",
-    "wooden",
-    "box",
-    "storage",
-    "stylized",
-    "market"
+    "crate"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Slatted crate with a bottom-centre pivot. 90.5 × 57 × 63.3 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

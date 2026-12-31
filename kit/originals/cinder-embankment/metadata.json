@@ -2,6 +2,7 @@
   "id": "cinder-embankment",
   "kind": "model",
   "category": "Transport",
+  "section": "Railways",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -19,16 +20,11 @@
   },
   "tags": [
     "railway",
-    "train",
-    "embankment",
-    "cutaway",
-    "slab",
-    "ballast",
-    "earth",
-    "clay",
-    "cinder",
+    "embankment"
+  ],
+  "materials": [
     "stone",
-    "verge"
+    "clay"
   ],
   "placement": {
     "Origin": "Centre of flat track bed",

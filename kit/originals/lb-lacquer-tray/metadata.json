@@ -2,16 +2,16 @@
   "id": "lb-lacquer-tray",
   "name": "Green serving tray",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "tea",
     "tray",
+    "serving-tray"
+  ],
+  "materials": [
     "lacquer",
-    "oval",
-    "green",
-    "brass",
-    "handles",
-    "serving",
-    "cafe",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

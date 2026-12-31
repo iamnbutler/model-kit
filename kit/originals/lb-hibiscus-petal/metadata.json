@@ -4,17 +4,11 @@
   "category": "Nature",
   "section": "Flowers",
   "tags": [
-    "hibiscus",
-    "petal",
-    "red",
-    "scarlet",
     "flower",
-    "loose",
-    "fallen",
-    "wind",
-    "table",
-    "wedding",
-    "confetti",
+    "petal",
+    "hibiscus"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

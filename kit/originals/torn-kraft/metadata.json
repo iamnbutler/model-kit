@@ -5,15 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Torn kraft wrapper",
   "category": "Stationery",
+  "section": "Letters & post",
   "description": "Opened parcel paper with a torn lip, two crushed folds and a return surface that follows the bends.",
   "tags": [
-    "torn",
-    "kraft",
-    "wrapper",
-    "paper",
-    "packaging",
-    "parcel",
-    "detailed"
+    "parcel-wrapper"
+  ],
+  "materials": [
+    "paper"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

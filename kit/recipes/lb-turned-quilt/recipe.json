@@ -2,18 +2,18 @@
   "id": "lb-turned-quilt",
   "name": "Stars under linen",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
     "quilt",
-    "sheet",
-    "folded",
-    "bed",
-    "textile",
-    "linen",
-    "patchwork",
-    "embroidery",
+    "sheet"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

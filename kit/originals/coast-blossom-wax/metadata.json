@@ -3,17 +3,14 @@
   "kind": "model",
   "name": "Blossom sealing wax",
   "category": "Stationery",
+  "section": "Letters & post",
   "tags": [
-    "seal",
-    "sealing",
-    "wax",
-    "flower",
-    "stamp",
-    "red",
-    "blossom",
-    "letter",
-    "stationery",
-    "coast-express",
+    "sealing-wax"
+  ],
+  "materials": [
+    "wax"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Hand-poured pool of wax with a pressed five-petal flower and a raised rim. Put the underside on the closed flap.",

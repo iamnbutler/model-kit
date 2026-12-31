@@ -2,6 +2,7 @@
   "id": "beck-building-plot",
   "name": "Sandstone building plot",
   "category": "Architecture",
+  "section": "Foundations",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -11,18 +12,16 @@
   "license": "CC0-1.0",
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_plots.py.",
   "tags": [
-    "beckford",
     "foundation",
-    "terrace",
-    "paving",
-    "square",
-    "courtyard",
-    "quay",
-    "tree",
-    "grate",
-    "yard",
-    "stylized",
-    "low-poly"
+    "plot"
+  ],
+  "materials": [
+    "stone",
+    "brick"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "A level foundation paved with worn sandstone. Deep brick bases meet the quay and the low towpath.",
   "placement": {

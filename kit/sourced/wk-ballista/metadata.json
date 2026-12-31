@@ -5,12 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Tower ballista",
   "category": "Equipment",
+  "section": "Arms & armour",
   "tags": [
-    "castle",
-    "ballista",
-    "siege",
-    "engine",
-    "crossbow",
+    "ballista"
+  ],
+  "materials": [
+    "wood",
+    "bronze"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A heavy crossbow with a bronze-shod stock, curved wooden limbs and paired skeins on a braced stand.",

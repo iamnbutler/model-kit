@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Scalloped writing desk",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "scalloped",
-    "writing",
     "desk",
-    "cottage",
-    "stylized",
-    "drawers",
-    "table",
+    "writing-desk"
+  ],
+  "materials": [
     "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Scalloped writing desk with a bottom-centre pivot. 173 × 83 × 78.9 cm (width, height, depth).",
   "source": "Thimblewick",

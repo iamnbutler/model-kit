@@ -53,8 +53,9 @@ function savePreference(name, value) {
   }
 }
 
-const shelves = { models: 'Models', recipes: 'Recipes', favorites: 'Favorites' }
-const shelf = (m) => (m.kind === 'recipe' ? 'recipes' : 'models')
+const shelves = { models: 'Models', assemblies: 'Assemblies', scenes: 'Scenes', favorites: 'Favorites' }
+const shelf = (m) => m.scope
+const kindName = (m) => m.kind[0].toUpperCase() + m.kind.slice(1)
 function sourceLabel(model) {
   const inputs = model.sourcedInputs || []
   if (!inputs.length) return model.origin === 'original' ? '' : 'Sourced'
@@ -104,7 +105,7 @@ function showCost(model, switching) {
   box.querySelector('summary').replaceChildren(icon, document.createTextNode(costSummary(model)))
   box.querySelector('p').textContent = budgetText(model)
 }
-const controls = { models: $('#all'), recipes: $('#recipes'), favorites: $('#favorites') }
+const controls = { models: $('#all'), assemblies: $('#assemblies'), scenes: $('#scenes'), favorites: $('#favorites') }
 const collator = new Intl.Collator('en', { numeric: true, sensitivity: 'base' })
 const favorites = new Set(preference('favorites', []))
 const previews = new PreviewQueue($('#results'))
@@ -123,25 +124,11 @@ let records = [],
   mounted,
   returning,
   scrollBefore = 0
-// Accept state query links as well as #id/state.
 const initial = new URLSearchParams(location.search)
-if (initial.has('state')) {
-  const states = initial.getAll('state')
-  initial.delete('state')
-  const route = new URL(location.href)
-  route.search = initial
-  route.hash = route.hash + '/' + (states.length === 1 ? states[0] : '')
-  history.replaceState(history.state, '', route)
-}
 let scope = Object.hasOwn(shelves, initial.get('scope')) ? initial.get('scope') : 'models'
 let category = initial.get('category') || '',
   section = initial.get('section') || '',
   ready = false
-// Keep saved Nature → Backdrops links working after the category split.
-if (category === 'Nature' && section === 'Backdrops') {
-  category = 'Backdrops'
-  section = ''
-}
 search.value = initial.get('q') || ''
 const sorts = {
   featured: 'Featured',
@@ -263,7 +250,7 @@ const downloadName = (item) => item.id + (item.state ? '-' + item.state : '')
 const trailIndex = () => trail.findIndex((item) => item.id === selected?.id)
 
 function trailFor(model) {
-  // A related model or recipe can be outside the grid. Restore the filtered order on return.
+  // A related entry can be outside the grid. Restore the filtered order on return.
   return results.some((item) => item.id === model.id)
     ? results
     : records.filter((item) => shelf(item) === shelf(model))
@@ -346,10 +333,7 @@ function sidebar() {
   const base = records.filter((m) => onShelf(m))
   const names = [...new Set(base.flatMap(categories))].sort(collator.compare)
   if (!names.includes(category)) category = ''
-  // Validate against the entire shelf, never a narrower search or category.
-  for (const tag of tags) if (!base.some((m) => m.tags.includes(tag))) tags.delete(tag)
-  hasStates = base.some(rules.stateful)
-  if (!hasStates) delete choices.stateful
+  hasStates = base.some(rules.stateful) || !!choices.stateful
   $('#categories').replaceChildren()
   names.forEach((name) => {
     facet($('#categories'), name, name, () => {
@@ -391,11 +375,20 @@ function showSections(filtered) {
 }
 
 // Apply these rules to the same state views used for the cards and sorting.
-// Tags are literal catalog labels, independent of the selected GLB's properties.
+// Match all selected subjects, visible materials and visual styles.
 const filterToggle = $('#filter-toggle')
 let hasStates, filterData
 const choices = {}
-const tags = new Set(initial.getAll('tag'))
+const facets = ['tag', 'material', 'style'].map(key => ({
+  key, field: key + 's', name: key[0].toUpperCase() + key.slice(1) + 's',
+  selected: new Set(initial.getAll(key)),
+}))
+const selections = () => facets.flatMap(facet => [...facet.selected].map(value => ({ facet, value })))
+function toggleFacet(facet, value) {
+  if (facet.selected.has(value)) facet.selected.delete(value)
+  else facet.selected.add(value)
+  render()
+}
 const rules = {
   origin: (m, value) => (m.origin === 'original' ? 'original' : 'sourced') === value,
   animated: (m) => m.animated,
@@ -413,10 +406,9 @@ for (const [name, values] of Object.entries(allowed)) {
   if (values.some((v) => String(v) === value)) choices[name] = value
 }
 
-function resetChoices(tag) {
+function resetChoices() {
   for (const key of Object.keys(choices)) delete choices[key]
-  tags.clear()
-  if (tag) tags.add(tag)
+  for (const { selected } of facets) selected.clear()
 }
 function matchingView(item, active) {
   function fits(view) {
@@ -445,21 +437,18 @@ const filtersPanel = panel('filter', filterToggle, notice, () => {
     counts[name] = { '': count(base) }
     for (const value of values) counts[name][value] = count([...base, [name, value]])
   }
-  const tagCounts = new Map()
-  for (const m of matches) {
-    for (const tag of m.tags) tagCounts.set(tag, (tagCounts.get(tag) || 0) + 1)
-  }
-  for (const tag of tags) if (!tagCounts.has(tag)) tagCounts.set(tag, 0)
+  const groups = facets.map(facet => {
+    const options = new Map()
+    for (const m of matches)
+      for (const term of m[facet.field]) options.set(term, (options.get(term) || 0) + 1)
+    for (const term of facet.selected) if (!options.has(term)) options.set(term, 0)
+    return { name: facet.name, options, selected: new Set(facet.selected), toggle: value => toggleFacet(facet, value) }
+  })
   return {
-    tagCounts, tags, counts, hasStates, limits, choices, bytes, collator,
+    groups, counts, hasStates, limits, choices, bytes, collator,
     total: matches.length,
-    canClear: !!(active.length || tags.size || category || search.value),
+    canClear: !!(active.length || selections().length || category || search.value),
     clear: clearFilters,
-    toggle(tag) {
-      if (tags.has(tag)) tags.delete(tag)
-      else tags.add(tag)
-      render()
-    },
     change(name, value) {
       if (value) choices[name] = value
       else delete choices[name]
@@ -471,12 +460,24 @@ const filtersPanel = panel('filter', filterToggle, notice, () => {
 function updateChoices(candidates, matches, active) {
   filterData = { candidates, matches, active }
   filtersPanel.update()
-  const total = active.length + tags.size
+  const applied = selections()
+  const total = active.length + applied.length
+  $('#applied').hidden = !applied.length
+  $('#applied').replaceChildren(...applied.map(({ facet, value }) => {
+    const button = document.createElement('button')
+    button.textContent = facet.name.slice(0, -1) + ' · ' + value + ' ×'
+    label(button, 'Remove ' + facet.key + ' ' + value)
+    button.onclick = () => {
+      toggleFacet(facet, value)
+      filterToggle.focus({ preventScroll: true })
+    }
+    return button
+  }))
   filterToggle.disabled = false
   filterToggle.classList.toggle('filtered', total > 0)
   label(filterToggle, total ? 'Filters, ' + total + ' active' : 'Filters')
   if (total) {
-    const summary = [...tags].map((tag) => '“' + tag + '”')
+    const summary = applied.map(({ facet, value }) => facet.key + ' ' + value)
     for (const [name, value] of active) {
       if (name === 'max_triangles') summary.push('≤ ' + Number(value).toLocaleString() + ' triangles')
       else if (name === 'max_bytes') summary.push('≤ ' + bytes(Number(value)))
@@ -588,7 +589,7 @@ function openCard(event) {
 }
 
 // Load the artwork with the first page. Names and totals come from the full catalog.
-const hero = $('#recipe-hero')
+const hero = $('#scene-hero')
 const heroLinks = hero.dataset.ids.split(' ').map(id => {
   const link = document.createElement('a')
   const image = new Image()
@@ -602,18 +603,18 @@ const heroLinks = hero.dataset.ids.split(' ').map(id => {
 function showHero(home) {
   hero.hidden = !home
   if (!home || !ready) return
-  const recipes = records.filter(m => m.kind === 'recipe')
+  const scenes = records.filter(m => m.kind === 'scene')
   for (const { id, link } of heroLinks) {
-    const recipe = recipes.find(m => m.id === id)
-    if (!recipe) {
+    const scene = scenes.find(m => m.id === id)
+    if (!scene) {
       hero.hidden = true
       return
     }
-    link.lastElementChild.textContent = recipe.name
+    link.lastElementChild.textContent = scene.name
     link.href = '#' + id
     link.onclick = openCard
   }
-  hero.querySelector('.more-recipes span').textContent = (recipes.length - heroLinks.length) + ' more recipes'
+  hero.querySelector('.more-scenes span').textContent = (scenes.length - heroLinks.length) + ' more scenes'
 }
 
 function card(model) {
@@ -678,7 +679,9 @@ function showCards(progressive = false) {
       }
       // The category heading is already visible here. Keep the metadata
       // line short enough to leave room for the state count on small cards.
-      if (model.section) el.querySelector('.category').textContent = category ? model.section : model.category
+      el.querySelector('.category').textContent = scope === 'favorites'
+        ? kindName(model) + ' · ' + model.category
+        : category ? model.section : model.category
       if (model.family) {
         const count = families.get(model.family)
         familyButton(el, model, ready ? (count > 1 ? count : 0) : 1)
@@ -707,16 +710,17 @@ function render(resetScroll = true, progressive = false) {
     ? matches.map((m) => stateViews.get(m.id + '/' + resultState)).filter(Boolean)
     : matches
   const active = Object.keys(rules).filter((key) => choices[key]).map((key) => [key, choices[key]])
-  const selectedTags = [...tags]
-  const tagged = queried.filter((m) => onShelf(m) && selectedTags.every((tag) => m.tags.includes(tag)))
-  const filtered = tagged.map((m) => matchingView(m, active)).filter(Boolean)
+  const applied = selections()
+  const tagged = queried.filter(m => applied.every(({ facet, value }) => m[facet.field].includes(value)))
+  const matching = tagged.map(m => matchingView(m, active)).filter(Boolean)
+  const filtered = matching.filter(m => onShelf(m))
   showSections(filtered)
   const inCategory = (m) => (!category || belongsTo(m, category)) && (!section || m.section === section)
   results = filtered.filter(inCategory)
-  const filterCount = updateChoices(tagged.filter(inCategory), results, active)
+  const filterCount = updateChoices(tagged.filter(m => onShelf(m) && inCategory(m)), results, active)
   const featuredRank = (m) => (category ? m.categoryRank ?? m.featured : m.featured)
   // Uncommitted additions sort ahead of the latest batch in newest-first order.
-  const updated = (m) => m.updatedAt ?? m.addedAt ?? Number.MAX_SAFE_INTEGER
+  const updated = (m) => m.updatedAt ?? Number.MAX_SAFE_INTEGER
   const compare = {
     featured: (a, b) => (ranks ? ranks.get(a.id) - ranks.get(b.id) : featuredRank(a) - featuredRank(b)),
     newest: (a, b) => updated(b) - updated(a),
@@ -730,6 +734,7 @@ function render(resetScroll = true, progressive = false) {
   }[order.value]
   results.sort((a, b) => compare(a, b) || collator.compare(a.name, b.name) || collator.compare(a.id, b.id))
   $('#heading').textContent = $('#heading').title = category || shelves[scope]
+  $('#assets').dataset.scope = scope
   $('#count').textContent = results.length
   $('#result-status').textContent =
     results.length +
@@ -737,15 +742,15 @@ function render(resetScroll = true, progressive = false) {
     shelves[scope].toLowerCase() +
     (category ? ' in ' + category : '') +
     (section ? ' · ' + section : '') +
-    (tags.size ? ' tagged ' + selectedTags.join(', ') : '')
-  if (!selected) pageInfo([category || (scope !== 'models' ? shelves[scope] : ''), section, ...selectedTags].filter(Boolean).join(' · '))
+    applied.map(({ facet, value }) => ' · ' + facet.key + ' ' + value).join('')
+  if (!selected) pageInfo([category || (scope !== 'models' ? shelves[scope] : ''), section, ...applied.map(item => item.value)].filter(Boolean).join(' · '))
   sorts.featured = ranks ? 'Relevance' : 'Featured'
   order.title = 'Sort by · ' + sorts[order.value]
   order.setAttribute('aria-description', sorts[order.value])
   sortPanel.update()
   for (const [name, control] of Object.entries(controls)) {
     pressed(control, name === scope)
-    control.querySelector('.total').textContent = queried.filter((m) => onShelf(m, name)).length
+    control.querySelector('.total').textContent = matching.filter((m) => onShelf(m, name)).length
   }
   for (const b of $$('[data-scope]')) pressed(b, b.dataset.scope === scope)
   for (const el of $$('#categories button')) {
@@ -753,6 +758,7 @@ function render(resetScroll = true, progressive = false) {
     el.querySelector('.total').textContent = filtered.filter((m) => belongsTo(m, el.dataset.value)).length
   }
   const url = new URL(location.href)
+  url.search = ''
   for (const [key, val] of Object.entries({
     scope: scope === 'models' ? '' : scope,
     category,
@@ -761,12 +767,9 @@ function render(resetScroll = true, progressive = false) {
     sort: order.value === 'featured' ? '' : order.value,
   })) {
     if (val) url.searchParams.set(key, val)
-    else url.searchParams.delete(key)
   }
-  for (const key of Object.keys(rules)) url.searchParams.delete(key)
   for (const [key, value] of active) url.searchParams.set(key, value)
-  url.searchParams.delete('tag')
-  for (const tag of tags) url.searchParams.append('tag', tag)
+  for (const { facet, value } of applied) url.searchParams.append(facet.key, value)
   if (location.href !== url.href) history.replaceState(history.state, '', url)
   if (resetScroll && !selected) $('#results').scrollTop = 0
   families.clear()
@@ -792,7 +795,7 @@ function render(resetScroll = true, progressive = false) {
   else if (!records.length)
     state('box', 'The kit is empty', 'Add a model and refresh the library.', 'Refresh library', refresh)
   else if (scope === 'favorites' && !records.some((m) => favorites.has(m.id))) {
-    state('star', 'No favorites yet', 'Star a model or a recipe to keep it here.', 'Browse models', () =>
+    state('star', 'No favorites yet', 'Star an asset to keep it here.', 'Browse models', () =>
       changeShelf('models')
     )
   } else {
@@ -829,12 +832,9 @@ function clearFilters() {
 }
 function changeShelf(s) {
   const focused = $('#empty').contains(document.activeElement)
-  // Follow the same section from objects to their arrangements. The new
-  // shelf's sidebar and section list drop filters that no longer apply.
-  const keepSections = !$('#sections').hidden && s !== 'favorites' && scope !== 'favorites'
+  // Keep active filters across shelves. The sidebar clears unavailable categories.
+  if (scope === 'favorites' || s === 'favorites') category = section = ''
   scope = s
-  if (!keepSections) category = ''
-  resetChoices()
   drawer()
   if (ready) sidebar()
   render()
@@ -893,7 +893,7 @@ async function startPage() {
   const task = (pageRequest = new AbortController())
   const id = location.hash.slice(1).split('/')[0]
   const canStart = scope !== 'favorites' && order.value === 'featured' &&
-    !category && !search.value.trim() && !tags.size && !Object.keys(choices).length
+    !category && !search.value.trim() && !selections().length && !Object.keys(choices).length
   $('#count').textContent = ''
   $('#heading').textContent = category || shelves[scope]
   for (const [name, control] of Object.entries(controls)) pressed(control, name === scope)
@@ -1008,7 +1008,7 @@ function route() {
   if (key && !model) {
     if (!ready) return
     history.replaceState(null, '', location.pathname + location.search)
-    notice('That model or state is no longer in the catalog.')
+    notice('That asset or state is no longer in the catalog.')
   }
   if (model === selected) return
   if (model?.levels !== selected?.levels) detail.close()
@@ -1141,7 +1141,7 @@ function statePicker(model) {
   if (restore) options.querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true })
 }
 function ingredients(model) {
-  const recipe = model.kind === 'recipe'
+  const recipe = model.kind !== 'model'
   const copies = new Map()
   for (const p of model.parts || []) {
     const key = p.id + (p.state ? '/' + p.state : '')
@@ -1149,7 +1149,7 @@ function ingredients(model) {
   }
   for (const key of model.usedIn || []) copies.set(key, 1)
   $('#ingredients').hidden = !copies.size
-  $('#ingredients h2 span').textContent = recipe ? 'Parts' : 'Used in recipes'
+  $('#ingredients h2 span').textContent = recipe ? 'Parts' : 'Used in'
   $('#parts-count').textContent = recipe ? model.parts.length : copies.size
   $('#parts').replaceChildren(
     ...[...copies].map(([id, n]) => {
@@ -1159,6 +1159,11 @@ function ingredients(model) {
       const name = document.createElement('span')
       name.textContent =
         (part?.name || id) + (part?.stateName ? ' · ' + part.stateName : '') + (n > 1 ? ' × ' + n : '')
+      if (!recipe && part) {
+        const kind = document.createElement('small')
+        kind.textContent = kindName(part)
+        a.append(kind)
+      }
       a.append(name)
       if (part && sourceLabel(part)) {
         const badge = $('#card').content.querySelector('.source-badge').cloneNode(true)
@@ -1192,7 +1197,7 @@ function details(model, switching) {
   $('#texture-maps').inert = true
   if (model.category !== 'Materials') $('#texture-maps').hidden = true
   const parent = records.find((r) => r.id === history.state?.fromDetail)
-  $('#back span').textContent = !parent ? 'Library' : parent.parts ? 'Recipe' : 'Model'
+  $('#back span').textContent = !parent ? 'Library' : kindName(parent)
   label($('#back'), 'Back to ' + (parent?.name || 'library') + ' (Esc)')
   const title = model.name + (model.state ? ' · ' + model.stateName : '')
   const description = model.description.startsWith(model.name + ' with a bottom-centre pivot.')
@@ -1201,8 +1206,18 @@ function details(model, switching) {
   pageInfo(title, title + '. ' + description)
   position()
   $('#name').textContent = model.name
+  const projection = model.preview?.position && model.preview?.target
+  $('#camera-info').hidden = !projection
+  if (projection) {
+    const coordinates = xyz => xyz.map(n => Number(n.toFixed(3))).join(', ') + ' m'
+    $('#camera-eye').textContent = coordinates(model.preview.position)
+    $('#camera-target').textContent = coordinates(model.preview.target)
+    $('#camera-fov').textContent = (model.preview.fov ?? 28) + '°'
+  }
+  label($('#fit'), projection ? 'Fit whole mesh (F)' : 'Fit to view (F)')
+  label($('#reset'), projection ? 'Restore backdrop view (R)' : 'Reset camera (R)')
   const current = belongsTo(model, category) ? category : model.category
-  $('#category span').textContent = [current, model.section].filter(Boolean).join(' · ')
+  $('#category span').textContent = [kindName(model), current, model.section].join(' · ')
   $('#category').onclick = () =>
     back(() => {
       scope = shelf(model)
@@ -1273,26 +1288,32 @@ function details(model, switching) {
     license.textContent = model.license || ''
   }
   $('#policy').textContent = model.scale === 'Metres, Y up.' ? 'Y up' : model.scale
-  $('#tags').replaceChildren(
-    ...model.tags.map((t) => {
+  $('#tags').replaceChildren(...facets.filter(f => model[f.field].length).map(facet => {
+    const row = document.createElement('div')
+    const heading = document.createElement('span')
+    heading.textContent = facet.name
+    row.append(heading)
+    for (const value of model[facet.field]) {
       const button = document.createElement('button')
-      button.textContent = t
-      button.onclick = () =>
-        back(() => {
-          scope = shelf(model)
-          resetChoices(t)
-          category = search.value = ''
-          if (ready) sidebar()
-          queryIndex()
-        })
-      return button
-    })
-  )
+      button.textContent = value
+      button.title = 'Browse ' + shelves[shelf(model)].toLowerCase() + ' by ' + facet.key
+      button.onclick = () => back(() => {
+        scope = shelf(model)
+        resetChoices()
+        facet.selected.add(value)
+        category = section = search.value = ''
+        if (ready) sidebar()
+        queryIndex()
+      })
+      row.append(button)
+    }
+    return row
+  }))
   const status = $('#status')
   status.querySelector('span').textContent = sourceLabel(model)
   status.hidden = !sourceLabel(model)
   status.classList.toggle('has-source', !!sourceLabel(model))
-  const recipe = model.kind === 'recipe'
+  const recipe = model.kind !== 'model'
   ingredients(model)
   const filename = downloadName(model)
   const primary = $('#kit')
@@ -1391,7 +1412,8 @@ function updatePlayback(player) {
 function configurePlayback(player) {
   $('#transport').hidden = !player
   $('#dimension-title').textContent = player ? 'Rest dimensions' :
-    selected?.category === 'Materials' ? 'Swatch dimensions' : 'Dimensions'
+    selected?.category === 'Materials' ? 'Swatch dimensions' :
+    selected?.category === 'Backdrops' ? 'Mesh bounds' : 'Dimensions'
   $('#space-action').textContent = player ? 'Play or pause animation' : 'Turntable'
   $('#spin').title = player ? 'Turntable' : 'Turntable (Space)'
   clip.replaceChildren()

@@ -2,18 +2,15 @@
   "id": "lb-liner-brush",
   "name": "Cobalt liner brush",
   "category": "Tools",
+  "section": "Painting",
   "tags": [
-    "pottery",
-    "watercolor",
-    "ceramic",
-    "fine",
-    "liner",
-    "brush",
-    "paint",
-    "sable",
-    "cobalt",
-    "art",
-    "hand",
+    "paintbrush"
+  ],
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

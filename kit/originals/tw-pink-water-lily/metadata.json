@@ -7,16 +7,10 @@
   "category": "Nature",
   "section": "Flowers",
   "tags": [
-    "pink",
-    "water",
-    "lily",
-    "pond",
-    "river",
-    "plant",
-    "leaf",
-    "aquatic",
     "flower",
-    "petals",
+    "water-lily"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A nine-petalled flower floating on a notched pad.",

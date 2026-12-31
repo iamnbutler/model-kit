@@ -2,16 +2,11 @@
   "id": "lb-shell-cap",
   "name": "Eggshell cap",
   "category": "Food",
+  "section": "Eggs & dairy",
   "tags": [
-    "breakfast",
-    "cut",
-    "boiled",
-    "egg",
-    "shell",
-    "cracked",
-    "top",
-    "half",
-    "kitchen",
+    "eggshell"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

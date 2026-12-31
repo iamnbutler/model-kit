@@ -1,20 +1,24 @@
 {
   "id": "afternoon-tea",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Afternoon tea",
-  "category": "Kitchen",
+  "category": "Vignettes",
+  "section": "Meals & drinks",
   "description": "Tea, jam biscuits and a dish of milk at a low table.",
   "tags": [
-    "afternoon",
     "tea",
-    "table",
-    "chair",
-    "cup",
-    "biscuits",
-    "snack",
-    "milk"
+    "table"
+  ],
+  "materials": [
+    "ceramic",
+    "wood",
+    "brass",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

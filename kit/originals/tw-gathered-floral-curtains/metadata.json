@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Gathered floral curtains",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "tags": [
-    "gathered",
-    "floral",
-    "curtains",
-    "cottage",
-    "stylized",
-    "drapes",
-    "window"
+    "curtain"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Gathered floral curtains with a bottom-centre pivot. 351.4 × 188 × 20 cm (width, height, depth).",
   "source": "Thimblewick",

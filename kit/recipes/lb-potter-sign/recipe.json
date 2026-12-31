@@ -2,20 +2,19 @@
   "id": "lb-potter-sign",
   "name": "Potter’s hanging sign",
   "category": "Signs & decor",
+  "section": "Signs",
   "tags": [
-    "potter",
-    "jug",
+    "hanging-sign",
+    "jug"
+  ],
+  "materials": [
     "iron",
-    "sign",
-    "shop",
-    "front",
-    "projection",
-    "bracket",
-    "street",
-    "hanging",
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

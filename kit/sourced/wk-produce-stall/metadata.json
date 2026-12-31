@@ -5,19 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Produce stall",
   "category": "Buildings",
+  "section": "Shops",
   "tags": [
-    "produce",
-    "stall",
     "market",
-    "canopy",
-    "awning",
-    "fabric",
-    "fruit",
-    "groceries",
-    "vendor",
-    "striped",
-    "timber",
-    "market-stall",
+    "stall"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A timber market stall with a red scalloped canopy, a painted pear sign and three trays of fresh produce.",

@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Boutique shelves",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "boutique",
-    "shelves",
-    "shop",
-    "display",
-    "storage",
-    "cabinet",
-    "shelving",
-    "bookcase",
+    "shelf",
+    "display-shelf"
+  ],
+  "materials": [
+    "wood",
+    "gold"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Three deep shelves with berry paint and gilded edges.",

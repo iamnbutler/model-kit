@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Blue pie platter",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "blue",
-    "pie",
-    "platter",
-    "plate",
-    "enamel",
-    "dish",
-    "stylized",
-    "low-poly"
+    "platter"
+  ],
+  "materials": [
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Blue pie platter with a bottom-centre pivot. 56.7 × 6.7 × 56.6 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

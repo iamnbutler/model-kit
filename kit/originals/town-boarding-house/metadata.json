@@ -2,6 +2,7 @@
   "id": "town-boarding-house",
   "name": "Boarding house",
   "category": "Buildings",
+  "section": "Inns & lodging",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,20 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_homes.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
   "description": "Deep timber galleries shelter the front doors of this three-storey lodging house.",
   "tags": [
-    "boarding",
-    "house",
     "lodging",
-    "guest",
-    "rooms",
-    "balconies",
-    "residential",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "boarding-house"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life"
+    "stylized"
   ],
   "preview": {
     "azimuth": 27,

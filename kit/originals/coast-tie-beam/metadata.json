@@ -3,18 +3,14 @@
   "kind": "model",
   "name": "Iron gabled truss",
   "category": "Architecture",
+  "section": "Railways",
   "tags": [
-    "truss",
-    "railway",
-    "arcade",
-    "cast",
-    "iron",
-    "roof",
-    "gable",
-    "station",
-    "canopy",
-    "platform",
-    "coast-express",
+    "truss"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Scrolled webs and pendant bolts under a king post. Place on two columns spaced 5.56 m apart along X.",

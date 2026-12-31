@@ -2,25 +2,14 @@
   "id": "lb-ash-brush-pot",
   "name": "Ash glaze brush jar",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "brush",
-    "pot",
-    "round",
-    "artist",
-    "ink",
-    "container",
-    "grey",
-    "ash",
-    "globe",
-    "tools",
-    "ceramic",
-    "clay",
-    "pottery",
-    "thrown",
-    "salt",
-    "glaze",
-    "craft",
-    "shop",
+    "brush-pot"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

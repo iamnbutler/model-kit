@@ -5,7 +5,6 @@ marks live in the normal, occlusion and roughness maps together.
 from pavers import Ground,ramp,cloud
 from finish import *
 from floors import flooring_orm,quantise
-from build import part
 from scipy.ndimage import map_coordinates
 SIDE=.488
 D=.013
@@ -80,8 +79,6 @@ def bank(level=0):
     m.box(V(SIDE,SIDE,D)*.5,(SIDE,SIDE,D),'ffffff',uvs={'Z':uvbox(0,0,s,s),'Y':trim,'y':trim,'X':trim,'x':trim},
           tones={'Y':'f0e2be','X':'dcc3a2','x':'d5bc99','y':'b89e7a','z':'b58967'})
     return m
-def course(n=3,level=0):
-    return [part('blue-sprig',SIDE*j,0.,0.,state=[None,'room','distant'][level]) for j in range(n)]
 def make(add):
     add('blue-sprig','Blue sprig splashback','Materials',
         'kitchen tile tilework square washroom bathroom splashback porcelain blue enamel glaze flower herb plant sprig wall pattern',
@@ -89,5 +86,3 @@ def make(add):
         bank,(31.,12.),base=('near','Close'),states=[
         ('room','Room','Pigment and grout only.',lambda:bank(1)),('distant','Distant','A tiny repeating colour map.',lambda:bank(2))],
         summary='One 12-triangle box. The full 512 px repeat includes the relief of the glaze and the bedding. A 13 mm projection from the wall.')
-    add('blue-course','Sprig tile frieze','Architecture','tiles wall ceramic splashback kitchen sink blue plant',
-        'Three square panels in a 1.464 m course. One shared mesh and glaze.',course(),(21.,11.))

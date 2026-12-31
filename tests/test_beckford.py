@@ -55,7 +55,7 @@ class Beckford(unittest.TestCase):
 
     def test_distant_scenes_retain_every_placement_and_use_declared_levels(self):
         for key, row in self.rows.items():
-            if not key.startswith("beck-") or row["kind"] != "recipe" or "states" not in row:
+            if not key.startswith("beck-") or row["kind"] == "model" or "states" not in row:
                 continue
             with self.subTest(recipe=key):
                 far = catalog.select(row, "distant")

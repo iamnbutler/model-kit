@@ -1,26 +1,25 @@
 {
   "id": "beck-boat-hire",
   "name": "Boats for hire",
-  "kind": "recipe",
+  "kind": "scene",
   "category": "Waterfront",
+  "section": "Quays",
   "origin": "original",
   "scale": "Metres, Y up.",
   "description": "A boatman’s chalkboard stands between the sail loft and a flight down to a landing. A red punt and blue skiff lie alongside.",
   "tags": [
-    "beckford",
-    "boat",
-    "hire",
-    "oar",
-    "rowing",
-    "skiff",
     "landing",
-    "quay",
-    "stairs",
-    "sail",
-    "loft",
-    "river",
-    "stylized",
-    "low-poly"
+    "boat"
+  ],
+  "materials": [
+    "wood",
+    "stone",
+    "brick",
+    "iron"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "credit": "Model Kit workshop. Individual models retain their credits.",
   "source": "Model Kit workshop",

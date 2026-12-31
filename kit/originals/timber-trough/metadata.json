@@ -5,22 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Timber trough",
   "category": "Containers",
+  "section": "Barrels & buckets",
   "description": "A long, open trough on four legs. The interior is clear for feed, water or fish.",
   "credit": "Dawnmere workshop",
   "createdFor": "Dawnmere on Godot",
   "summary": "Original Dawnmere geometry with new plain finishes.",
   "tags": [
-    "timber",
-    "trough",
-    "wood",
-    "farm",
-    "livestock",
-    "feed",
-    "water",
-    "salt",
-    "open",
-    "basin",
-    "legs"
+    "trough"
+  ],
+  "materials": [
+    "wood"
   ],
   "source": "Dawnmere on Godot",
   "provenance": "Adapted the original geometry from the Godot project. New solid PBR colours replace the runtime drawing atlas and palette ramps. No external assets retained. Left out the contents and trimmed the end boards to meet the side boards.",

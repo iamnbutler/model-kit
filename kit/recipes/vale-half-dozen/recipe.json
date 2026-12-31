@@ -1,19 +1,23 @@
 {
   "id": "vale-half-dozen",
   "name": "Six eggcups and a bill",
-  "category": "Objects",
+  "category": "Vignettes",
+  "section": "Still life",
   "tags": [
-    "pots",
-    "ceramic",
     "eggcup",
-    "china",
-    "sale",
-    "dishes",
-    "set",
-    "receipt"
+    "tray"
+  ],
+  "materials": [
+    "lacquer",
+    "brass",
+    "paper",
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "description": "A pair of staggered rows of eggcups and a stamped bill on a lacquer tray.",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

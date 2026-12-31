@@ -1,19 +1,20 @@
 {
   "id": "coast-cliff-line",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Steam train on the bend",
   "category": "Transport",
+  "section": "Trains",
   "tags": [
-    "viaduct",
     "train",
-    "cliff",
-    "railway",
-    "steam",
-    "engine",
-    "bridge",
-    "curved",
-    "express",
-    "coast-express",
+    "viaduct"
+  ],
+  "materials": [
+    "metal",
+    "enamel",
+    "stone",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A six-span curve with three coaches. The arch, railway, tender, engine and coaches remain individually movable.",

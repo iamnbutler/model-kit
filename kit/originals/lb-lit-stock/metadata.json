@@ -2,19 +2,15 @@
   "id": "lb-lit-stock",
   "name": "Backboard with lit shelves",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
     "display",
-    "shop",
-    "backdrop",
-    "pottery",
-    "bakery",
-    "facade",
-    "window",
-    "interior",
-    "emissive",
-    "light",
-    "illusion",
-    "bread",
+    "shopfront"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -1,25 +1,25 @@
 {
   "id": "beck-lantern-hill",
   "name": "Lantern Hill",
-  "kind": "recipe",
+  "kind": "scene",
   "category": "Buildings",
+  "section": "Streets & squares",
   "origin": "original",
   "scale": "Metres, Y up.",
   "description": "Three level doorsteps overlook a cobbled climb. Short flights link each shop to the rising footway.",
   "tags": [
-    "beckford",
-    "hill",
-    "stairs",
-    "grade",
-    "slope",
-    "elevation",
     "street",
-    "town",
-    "shops",
-    "houses",
-    "railing",
-    "stylized",
-    "low-poly"
+    "shop"
+  ],
+  "materials": [
+    "stone",
+    "iron",
+    "brick",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "credit": "Model Kit workshop. Individual models retain their credits.",
   "source": "Model Kit workshop",

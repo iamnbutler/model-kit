@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Belfast sink",
   "category": "Kitchen",
+  "section": "Washing up",
   "tags": [
-    "belfast",
-    "sink",
-    "cottage",
-    "stylized",
-    "ceramic",
-    "basin"
+    "sink"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Belfast sink with a bottom-centre pivot. 93.4 × 31 × 66 cm (width, height, depth).",
   "source": "Thimblewick",

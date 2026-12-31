@@ -13,16 +13,12 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Thin sloping beds step out over a dark cleft. The lip projects towards +Z. Set the base at ground level.",
   "tags": [
-    "rock",
-    "rocks",
-    "stone",
-    "formation",
-    "environment",
-    "shale",
-    "cliff",
-    "ledge",
-    "slate",
-    "stacked",
+    "ledge"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

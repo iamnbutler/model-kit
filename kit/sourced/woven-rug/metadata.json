@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Woven runner",
   "category": "Textiles",
+  "section": "Rugs & mats",
   "description": "A bound terracotta runner with individual strands of fringe and a diamond weave.",
   "tags": [
-    "woven",
-    "runner",
     "rug",
-    "carpet",
-    "linen",
-    "textile",
-    "fringe",
-    "detailed"
+    "runner"
+  ],
+  "materials": [
+    "fabric"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers.",

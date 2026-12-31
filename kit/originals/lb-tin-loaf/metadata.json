@@ -2,19 +2,12 @@
   "id": "lb-tin-loaf",
   "name": "Half a tin loaf",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
     "bread",
-    "bake",
-    "loaf",
-    "tin",
-    "white",
-    "slice",
-    "flour",
-    "kitchen",
-    "sandwich",
-    "cafe",
-    "bakery",
-    "shop",
+    "loaf"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -3,6 +3,7 @@
   "name": "Green garden wicket",
   "kind": "model",
   "category": "Architecture",
+  "section": "Fences & gates",
   "origin": "original",
   "scale": "Metres, Y up.",
   "createdFor": "Model Kit",
@@ -12,26 +13,16 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_close.py.",
   "description": "Seven teal boards curve between two brick posts. Iron straps turn on a pair of brass pintles.",
   "tags": [
-    "beckford",
-    "gate",
-    "hinged",
-    "wooden",
-    "arch",
-    "door",
-    "pivot",
-    "swing",
-    "garden",
-    "fence",
-    "brass",
-    "shop",
-    "alley",
-    "threshold",
-    "yard",
-    "entry",
-    "wicket",
-    "steps",
-    "stylized",
-    "low-poly"
+    "gate"
+  ],
+  "materials": [
+    "wood",
+    "brick",
+    "iron"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "placement": {
     "Origin": "Centre at ground level",

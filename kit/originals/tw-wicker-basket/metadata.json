@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Wicker basket",
   "category": "Containers",
+  "section": "Baskets & bags",
   "tags": [
-    "wicker",
-    "basket",
-    "woven",
-    "hamper",
-    "handle",
-    "stylized",
-    "low-poly"
+    "basket"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Wicker basket with a bottom-centre pivot. 65.7 × 59.6 × 49.8 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

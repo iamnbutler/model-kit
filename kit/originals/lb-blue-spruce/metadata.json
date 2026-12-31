@@ -14,14 +14,9 @@
   "description": "Blue-green boughs sweep down towards the ground in a full skirt. The base of the trunk is the pivot.",
   "tags": [
     "tree",
-    "trees",
-    "conifer",
-    "needles",
-    "forest",
-    "woodland",
-    "environment",
-    "spruce",
-    "blue",
+    "conifer"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

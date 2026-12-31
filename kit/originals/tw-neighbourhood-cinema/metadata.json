@@ -5,20 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Neighbourhood cinema",
   "category": "Buildings",
+  "section": "Public buildings",
   "tags": [
-    "neighbourhood",
-    "cinema",
-    "theater",
-    "theatre",
-    "movie",
-    "ticket",
-    "marquee",
-    "booth",
-    "show",
-    "building",
-    "architecture",
-    "exterior",
-    "town",
+    "cinema"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Double doors, a round ticket booth and an unlettered marquee with two rows of bulbs.",

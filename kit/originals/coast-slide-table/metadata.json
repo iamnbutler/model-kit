@@ -3,19 +3,16 @@
   "kind": "model",
   "name": "Sliding walnut table",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "train",
     "table",
-    "wall",
-    "foldaway",
-    "slide",
-    "compartment",
-    "tray",
-    "shelf",
-    "brass",
-    "carriage",
-    "rail",
-    "coast-express",
+    "sliding-table"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Two runners, a turned drop, inset surface and raised brass gallery. Put objects 40 mm above the pivot.",

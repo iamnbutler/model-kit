@@ -5,15 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Painted toy ferry",
   "category": "Games",
+  "section": "Toys",
   "description": "Toy boat with brass portholes and a striped funnel. Hull base pivot, approximately 29 cm long.",
   "tags": [
-    "painted",
-    "toy",
-    "ferry",
-    "boat",
-    "ship",
-    "steamer",
-    "detailed"
+    "toy-boat",
+    "ferry"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

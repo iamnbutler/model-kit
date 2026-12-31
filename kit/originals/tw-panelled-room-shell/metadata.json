@@ -5,18 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Panelled room shell",
   "category": "Architecture",
+  "section": "Rooms",
   "tags": [
-    "panelled",
     "room",
-    "shell",
-    "cutaway",
-    "walls",
-    "timber",
-    "plank",
-    "floor",
-    "interior",
-    "shop",
-    "workshop",
+    "room-shell"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An unfurnished cutaway with timber braces, a planked floor and wainscoting.",

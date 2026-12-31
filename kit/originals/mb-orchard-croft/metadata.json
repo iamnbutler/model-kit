@@ -6,12 +6,14 @@
   "id": "mb-orchard-croft",
   "name": "Orchard croft",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "cottage",
-    "village",
-    "timber",
-    "plaster",
-    "chimney"
+    "house",
+    "cottage"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
   ],
   "description": "A little side wing under green tiles. The front door faces +Z. Ground pivot at the centre of the main floor.",
   "license": "CC0-1.0",

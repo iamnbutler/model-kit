@@ -2,17 +2,15 @@
   "id": "lb-sprig-cream",
   "name": "Sprigged cream jug",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "milk",
     "jug",
-    "cream",
-    "pitcher",
-    "cobalt",
-    "china",
-    "ceramic",
-    "floral",
-    "porcelain",
-    "spout",
+    "creamer"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

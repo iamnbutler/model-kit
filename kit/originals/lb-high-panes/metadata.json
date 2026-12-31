@@ -2,20 +2,15 @@
   "id": "lb-high-panes",
   "name": "High workroom panes",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "window",
-    "shop",
-    "street",
-    "light",
-    "atelier",
-    "clear",
-    "workshop",
-    "facade",
-    "daylight",
-    "panel",
-    "wall",
-    "2m",
-    "stone",
+    "window"
+  ],
+  "materials": [
+    "plaster",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

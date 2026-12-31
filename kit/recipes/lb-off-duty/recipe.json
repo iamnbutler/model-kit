@@ -2,20 +2,21 @@
   "id": "lb-off-duty",
   "name": "Apron on a hook",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
     "shelf",
-    "wall",
-    "hooks",
-    "apron",
-    "pottery",
-    "workshop",
-    "clay",
-    "studio",
-    "counter",
-    "pot",
+    "apron"
+  ],
+  "materials": [
+    "wood",
+    "ceramic",
+    "metal",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

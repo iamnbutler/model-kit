@@ -2,19 +2,17 @@
   "id": "coast-saloon-wall",
   "kind": "model",
   "name": "Raised walnut partition",
-  "category": "Architecture",
+  "category": "Transport",
+  "section": "Trains",
   "tags": [
-    "train",
-    "wall",
-    "timber",
-    "panel",
-    "walnut",
-    "hotel",
-    "room",
+    "carriage",
+    "partition"
+  ],
+  "materials": [
     "wood",
-    "compartment",
-    "veneer",
-    "coast-express",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Three moulded fields above and below a brass-edged chair rail. Place the joinery back against the wall.",

@@ -2,19 +2,15 @@
   "id": "lb-porter-hamper",
   "name": "Willow carrier hamper",
   "category": "Transport",
+  "section": "Carts & bicycles",
   "tags": [
-    "cycle",
-    "delivery",
-    "basket",
-    "market",
-    "flowers",
-    "willow",
-    "porter",
-    "hamper",
-    "newspapers",
-    "carrying",
-    "cargo",
-    "tradesman",
+    "bicycle",
+    "hamper"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

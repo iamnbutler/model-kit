@@ -2,21 +2,22 @@
   "id": "lb-trained-window",
   "name": "Trained over a window",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
     "window",
-    "vine",
-    "house",
-    "oak",
-    "leaves",
-    "garden",
-    "arbor",
-    "training",
     "casement",
-    "shade",
+    "vine"
+  ],
+  "materials": [
+    "wood",
+    "glass",
     "brass",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Timber landing pier",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "pile",
-    "pier",
-    "jetty",
-    "ladder",
-    "landing",
-    "stage",
-    "harbour",
-    "waterfront",
-    "dock",
+    "pier"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A ten-metre pier with a broad landing, ladder and rope-wound piles.",

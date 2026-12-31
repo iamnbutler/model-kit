@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Brass edged steps",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "brass",
-    "edged",
-    "steps",
-    "stair",
-    "tread",
-    "entrance",
+    "stairs"
+  ],
+  "materials": [
     "wood",
-    "threshold",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Three wooden steps with metal nosings.",

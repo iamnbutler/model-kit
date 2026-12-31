@@ -1,17 +1,20 @@
 {
   "id": "tea-service",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Cobalt tea service",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "tea",
-    "service",
-    "porcelain",
-    "ceramic",
-    "cup",
+    "tea-service",
     "teapot"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Two cups on painted saucers with a matching teapot and milk pitcher.",
   "credit": "Thimblewick workshop",

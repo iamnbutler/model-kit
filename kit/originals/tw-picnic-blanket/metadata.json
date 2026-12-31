@@ -5,14 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Picnic blanket",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
-    "picnic",
     "blanket",
-    "rug",
-    "checked",
-    "cloth",
-    "stylized",
-    "low-poly"
+    "picnic-blanket"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Picnic blanket with a bottom-centre pivot. 198.2 × 3.6 × 135.8 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

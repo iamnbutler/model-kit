@@ -1,16 +1,12 @@
 {
   "id": "lb-honeycomb-sponge",
   "name": "Honeycomb sponge",
-  "category": "Tools",
+  "category": "Household",
+  "section": "Cleaning & laundry",
   "tags": [
-    "bath",
-    "sponge",
-    "natural",
-    "clay",
-    "painting",
-    "water",
-    "wash",
-    "pottery",
+    "sponge"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

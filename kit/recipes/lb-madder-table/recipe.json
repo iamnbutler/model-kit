@@ -2,20 +2,20 @@
   "id": "lb-madder-table",
   "name": "Breakfast with a runner",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "kitchen",
-    "table",
-    "runner",
-    "linen",
-    "dining",
-    "chairs",
-    "breakfast",
-    "room",
-    "cloth",
-    "two",
+    "dining-table",
+    "chair",
+    "runner"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

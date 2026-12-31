@@ -4,14 +4,10 @@
   "category": "Nature",
   "section": "Flowers",
   "tags": [
-    "lily",
-    "floating",
     "flower",
-    "yellow",
-    "pond",
-    "river",
-    "aquatic",
-    "summer",
+    "water-lily"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

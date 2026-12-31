@@ -6,10 +6,10 @@
   "id": "mb-oxeye-daisies",
   "name": "Oxeye daisies",
   "category": "Nature",
+  "section": "Flowers",
   "tags": [
-    "wildflowers",
     "daisy",
-    "meadow"
+    "flower"
   ],
   "description": "Four pale flowers on bent stems with low leaves. Pivot at soil level.",
   "license": "CC0-1.0",

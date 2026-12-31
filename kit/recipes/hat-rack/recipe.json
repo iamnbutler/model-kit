@@ -1,17 +1,23 @@
 {
   "id": "hat-rack",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Hat and scarf",
   "category": "Hardware",
+  "section": "Rails & hooks",
   "description": "An oak rail with a ribboned straw hat and a striped scarf.",
   "tags": [
-    "hat",
-    "scarf",
-    "hooks",
-    "coat",
-    "pegs"
+    "hat-rack",
+    "scarf"
+  ],
+  "materials": [
+    "fabric",
+    "wood",
+    "straw"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

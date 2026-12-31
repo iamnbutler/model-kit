@@ -2,6 +2,7 @@
   "id": "mill-gable",
   "kind": "model",
   "category": "Architecture",
+  "section": "Roofs",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,19 +19,12 @@
     "elevation": 23
   },
   "tags": [
-    "mill",
-    "watermill",
     "roof",
-    "gable",
-    "half-timbered",
-    "shingle",
-    "tile",
-    "moss",
-    "flower",
-    "box",
-    "timber",
-    "truss",
-    "casement"
+    "gable"
+  ],
+  "materials": [
+    "wood",
+    "glass"
   ],
   "placement": {
     "Origin": "Parent mill datum, offset from the gable",

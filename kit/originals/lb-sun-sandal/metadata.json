@@ -1,23 +1,15 @@
 {
   "id": "lb-sun-sandal",
   "name": "T-bar leather sandal",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Footwear",
   "tags": [
-    "shoe",
-    "pair",
-    "sandal",
-    "tan",
-    "leather",
-    "strap",
-    "band",
-    "t-bar",
-    "left",
-    "right",
-    "flat",
-    "summer",
-    "beach",
-    "foot",
-    "dressing",
+    "sandal"
+  ],
+  "materials": [
+    "leather"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

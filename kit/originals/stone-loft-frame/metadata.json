@@ -2,6 +2,7 @@
   "id": "stone-loft-frame",
   "kind": "model",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,21 +19,13 @@
     "elevation": 20
   },
   "tags": [
-    "watermill",
-    "timber",
-    "frame",
-    "ladder",
-    "wall",
-    "door",
-    "weatherboard",
-    "loft",
-    "floor",
     "mill",
-    "cutaway",
-    "oak",
-    "window",
-    "bearing",
-    "gear"
+    "watermill"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
+    "stone"
   ],
   "placement": {
     "Datum": "Shared with mill-race-bank",

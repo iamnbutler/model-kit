@@ -4,17 +4,17 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Enamel hand mirror",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Grooming",
   "description": "Silvered pocket mirror on a short enamel handle. The origin lies on the butt of the handle, with the glass facing forward.",
   "tags": [
-    "enamel",
-    "hand",
-    "mirror",
+    "hand-mirror",
+    "mirror"
+  ],
+  "materials": [
     "glass",
-    "brass",
-    "prop",
-    "optics",
-    "detailed"
+    "enamel",
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

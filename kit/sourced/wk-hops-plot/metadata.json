@@ -5,28 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Hop poles",
   "category": "Garden",
+  "section": "Crops",
   "description": "Pale hop cones hang from pairs of bines spiralling up the tall poles.",
   "tags": [
-    "hops",
-    "hop",
-    "bines",
-    "brewing",
-    "trellis",
-    "climbing",
-    "vine",
-    "plot",
-    "young",
-    "growing",
-    "ripe",
-    "crop",
-    "field",
-    "farm",
-    "agriculture",
-    "planting",
-    "harvest",
-    "modular",
-    "seasonal",
-    "world-kit",
+    "hops"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

@@ -4,19 +4,10 @@
   "category": "Nature",
   "section": "Flowers",
   "tags": [
-    "pedicel",
-    "leaves",
-    "stalk",
-    "blade",
-    "buttonhole",
-    "bouquet",
-    "sprig",
     "flower",
-    "cut",
-    "stems",
-    "vase",
-    "plant",
-    "hibiscus",
+    "stem"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

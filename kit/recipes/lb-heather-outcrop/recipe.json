@@ -3,7 +3,7 @@
   "name": "Heather outcrop",
   "category": "Nature",
   "section": "Rocks",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -13,13 +13,13 @@
   "provenance": "Original arrangement of Model Kit parts.",
   "description": "A sheltered pocket of heather between a gneiss outcrop and a granite boulder.",
   "tags": [
-    "landscape",
-    "environment",
-    "rock",
-    "moss",
     "heather",
-    "alpine",
-    "juniper",
+    "outcrop"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

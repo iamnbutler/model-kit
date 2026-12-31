@@ -2,25 +2,14 @@
   "id": "lb-hill-guard",
   "name": "Coped parapet for a steep street",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "stone",
-    "summer",
-    "street",
-    "ashlar",
-    "masonry",
-    "ochre",
-    "limestone",
-    "guard",
-    "parapet",
-    "railing",
-    "edge",
-    "walkway",
-    "hill",
-    "alley",
-    "drop",
-    "wall",
-    "coping",
-    "balcony",
+    "parapet"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

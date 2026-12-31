@@ -4,16 +4,15 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Crescent finial",
-  "category": "Signs & decor",
+  "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "crescent",
-    "finial",
-    "gold",
-    "moon",
-    "star",
-    "mast",
-    "roof",
-    "astronomy",
+    "finial"
+  ],
+  "materials": [
+    "gold"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A gold crescent and star on a spindle.",

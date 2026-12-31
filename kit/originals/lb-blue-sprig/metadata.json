@@ -2,28 +2,18 @@
   "id": "lb-blue-sprig",
   "name": "Blue sprig splashback",
   "category": "Materials",
+  "section": "Wall finishes",
   "alsoIn": [
     "Architecture"
   ],
-  "section": "Wall finishes",
   "tags": [
-    "kitchen",
-    "tile",
-    "tilework",
-    "square",
-    "washroom",
-    "bathroom",
     "splashback",
-    "porcelain",
-    "blue",
-    "enamel",
-    "glaze",
-    "flower",
-    "herb",
-    "plant",
-    "sprig",
-    "wall",
-    "pattern",
+    "tile"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

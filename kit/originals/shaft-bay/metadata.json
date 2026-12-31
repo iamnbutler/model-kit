@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Curved shaft bay",
   "category": "Architecture",
+  "section": "Walls",
   "description": "A 45-degree section with expansion joints. Rotate about Y to repeat.",
   "tags": [
-    "curved",
-    "shaft",
-    "bay",
     "wall",
-    "modular",
-    "detailed"
+    "shaft"
+  ],
+  "materials": [
+    "steel"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

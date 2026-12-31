@@ -4,19 +4,17 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Braced field fence",
-  "category": "Garden",
+  "category": "Architecture",
+  "section": "Fences & gates",
   "description": "Three oak rails on pointed posts with a rear diagonal and six iron heads.",
   "tags": [
-    "field",
-    "fence",
-    "rail",
-    "farm",
-    "pen",
-    "pasture",
-    "post",
-    "barrier",
-    "modular",
-    "world-kit",
+    "fence"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

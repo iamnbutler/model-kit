@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Basket of herbs",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "basket",
-    "herbs",
-    "cottage",
-    "stylized",
-    "plant",
-    "kitchen"
+    "potted-plant",
+    "herb"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Basket of herbs with a bottom-centre pivot. 39.6 × 33.3 × 40.7 cm (width, height, depth).",
   "source": "Thimblewick",

@@ -2,24 +2,20 @@
   "id": "lb-oxide-ledge",
   "name": "A shelf of glaze tests",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "workshop",
-    "shelves",
-    "pottery",
+    "shelf",
+    "glaze-sample"
+  ],
+  "materials": [
     "ceramic",
-    "stoneware",
-    "clay",
-    "iron",
-    "oxide",
-    "test",
-    "glaze",
-    "wall",
-    "sample",
-    "tile",
-    "storage",
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",
@@ -191,7 +187,7 @@
   "states": [
     {
       "id": "near",
-      "name": "Near",
+      "name": "Stocked",
       "description": "Four types of unglazed ware above a line of dips. The shelf is placed by its top at the wall.",
       "lods": [
         "room"
@@ -356,6 +352,29 @@
           ]
         }
       ]
+    },
+    {
+      "id": "empty",
+      "name": "Samples only",
+      "description": "Eight hanging samples. The top of the bracket shelf is clear.",
+      "parts": [
+        {
+          "id": "lb-sample-rail"
+        },
+        {
+          "id": "lb-dip-line",
+          "translation": [
+            0.0,
+            -0.069,
+            0.028
+          ]
+        }
+      ],
+      "source": "builders/models/sampleled.py#test-line",
+      "preview": {
+        "azimuth": 12,
+        "elevation": 3
+      }
     }
   ]
 }

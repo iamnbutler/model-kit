@@ -2,6 +2,7 @@
   "id": "day-return-ticket",
   "kind": "model",
   "category": "Stationery",
+  "section": "Letters & post",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,17 +19,10 @@
     "elevation": 70
   },
   "tags": [
-    "ticket",
-    "railway",
-    "fare",
-    "travel",
-    "stub",
-    "paper",
-    "perforated",
-    "card",
-    "train",
-    "day",
-    "return"
+    "ticket"
+  ],
+  "materials": [
+    "paper"
   ],
   "placement": {
     "Origin": "On the table beneath the ticket",

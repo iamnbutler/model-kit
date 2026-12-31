@@ -6,11 +6,13 @@
   "id": "mb-stone-trough",
   "name": "Mossy planting trough",
   "category": "Garden",
+  "section": "Planters",
   "tags": [
     "planter",
-    "trough",
-    "stone",
-    "moss"
+    "trough"
+  ],
+  "materials": [
+    "stone"
   ],
   "description": "A long stone box on block feet. Plant into the dark soil at about 0.4 m above the ground pivot.",
   "license": "CC0-1.0",

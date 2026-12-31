@@ -5,24 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Ochre tile terrace",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "ochre",
-    "tile",
-    "terrace",
-    "townhouse",
     "house",
-    "home",
-    "row",
-    "residential",
-    "shutters",
-    "chimney",
-    "red",
-    "building",
-    "architecture",
-    "exterior",
-    "town",
-    "stylized",
-    "riverside-terraces"
+    "terraced-house"
+  ],
+  "materials": [
+    "clay",
+    "wood",
+    "plaster"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "riverside-terraces",
   "description": "Ochre plaster, red shutters and a tile roof.",

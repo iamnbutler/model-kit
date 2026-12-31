@@ -1,20 +1,15 @@
 {
   "id": "lb-brick-raised-bed",
   "name": "Low raised bed of clay brick",
-  "category": "Architecture",
+  "category": "Garden",
+  "section": "Beds & borders",
   "tags": [
-    "garden",
-    "raised",
-    "bed",
-    "brick",
-    "masonry",
-    "planter",
-    "vegetables",
-    "soil",
-    "brickwork",
-    "ground",
-    "wall",
-    "planting",
+    "raised-bed"
+  ],
+  "materials": [
+    "brick"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

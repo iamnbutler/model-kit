@@ -2,24 +2,14 @@
   "id": "lb-ember-cup",
   "name": "Ember cup",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "tea",
-    "wine",
-    "small",
-    "hand",
-    "cup",
-    "bowl",
-    "round",
-    "rice",
-    "fruit",
-    "iron",
-    "glaze",
-    "stoneware",
-    "hearth",
-    "thrown",
-    "pottery",
-    "shop",
-    "ceramic",
+    "cup"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

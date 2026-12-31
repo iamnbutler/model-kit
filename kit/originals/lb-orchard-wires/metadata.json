@@ -1,20 +1,16 @@
 {
   "id": "lb-orchard-wires",
   "name": "Four training wires",
-  "category": "Architecture",
+  "category": "Garden",
+  "section": "Garden structures",
   "tags": [
-    "garden",
-    "posts",
-    "trellis",
-    "wire",
-    "support",
-    "espalier",
-    "taut",
-    "training",
-    "orchard",
-    "vineyard",
-    "wooden",
-    "fence",
+    "trellis"
+  ],
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Mitred oak frame",
   "category": "Signs & decor",
+  "section": "Frames & artwork",
   "description": "An empty oak surround with gilded moulding.",
   "tags": [
-    "mitred",
-    "oak",
-    "frame",
-    "art",
-    "picture",
-    "detailed"
+    "picture-frame"
+  ],
+  "materials": [
+    "wood",
+    "gold"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Lantern 01 by Rajil Jose Macatangay.",

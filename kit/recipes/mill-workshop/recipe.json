@@ -1,21 +1,24 @@
 {
   "id": "mill-workshop",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Mill workshop",
-  "category": "Equipment",
+  "category": "Interiors",
+  "section": "Workshops",
   "description": "A cutaway mill with a millstone, drive gears, sacks and a hanging bell.",
   "tags": [
     "mill",
-    "workshop",
-    "watermill",
-    "room",
-    "cutaway",
-    "machinery",
-    "interior",
-    "stone",
-    "gear"
+    "millstone"
+  ],
+  "materials": [
+    "wood",
+    "brass",
+    "fabric",
+    "glass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

@@ -6,10 +6,13 @@
   "id": "mb-greywacke-ox-brow",
   "name": "Ox brow greywacke",
   "category": "Terrain",
+  "section": "Cliffs & caves",
   "tags": [
     "rock",
-    "greywacke",
-    "boulder"
+    "outcrop"
+  ],
+  "materials": [
+    "stone"
   ],
   "description": "A weathered greywacke boulder with a bevelled crown. Pivot at bottom centre, feature face toward +Z.",
   "license": "CC0-1.0",

@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Utensil crock",
   "category": "Kitchen",
+  "section": "Cutlery & utensils",
   "tags": [
-    "utensil",
-    "crock",
-    "cottage",
-    "stylized",
-    "ceramic",
-    "pot"
+    "utensil-crock"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Utensil crock with a bottom-centre pivot. 34.8 × 25.8 × 26.7 cm (width, height, depth).",
   "source": "Thimblewick",

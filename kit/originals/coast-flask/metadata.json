@@ -2,19 +2,17 @@
   "id": "coast-flask",
   "kind": "model",
   "name": "Green glass wine bottle",
-  "category": "Kitchen",
+  "category": "Containers",
+  "section": "Bottles",
   "tags": [
-    "wine",
-    "flask",
     "bottle",
+    "wine-bottle"
+  ],
+  "materials": [
     "glass",
-    "dinner",
-    "unbranded",
-    "green",
-    "label",
-    "cork",
-    "table",
-    "coast-express",
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Curved paper label with a small sunburst, deep punt and foil collar. Open, with the first glasses poured.",

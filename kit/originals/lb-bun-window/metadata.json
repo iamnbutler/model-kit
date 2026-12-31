@@ -2,26 +2,17 @@
   "id": "lb-bun-window",
   "name": "Canted bakery window",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "shopfront",
-    "bakery",
-    "canted",
-    "bay",
-    "shop",
     "window",
-    "loaf",
-    "bread",
-    "baguettes",
-    "currants",
-    "buns",
-    "croissants",
-    "brass",
-    "gilded",
-    "wheat",
-    "sugar",
-    "front",
-    "display",
-    "glazed",
+    "shopfront"
+  ],
+  "materials": [
+    "wood",
+    "glass",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

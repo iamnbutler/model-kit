@@ -4,20 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Two-planet orrery",
-  "category": "Objects",
+  "category": "Equipment",
+  "section": "Astronomy",
   "tags": [
-    "two",
-    "planet",
-    "orrery",
-    "astronomy",
-    "sun",
-    "planets",
-    "science",
-    "solar",
-    "orbit",
-    "instrument",
-    "stylized",
-    "animated"
+    "orrery"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Two planets on a rotating brass orbit.",
   "credit": "Thimblewick workshop",

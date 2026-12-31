@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Striped awning",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "tags": [
-    "striped",
-    "awning",
-    "shop",
-    "canopy",
-    "fabric",
-    "stylized",
-    "market"
+    "awning"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Striped awning with a bottom-centre pivot. 393.4 × 108.2 × 96.2 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

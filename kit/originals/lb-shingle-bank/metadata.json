@@ -13,23 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Small wavelets catch the light. A low gravel tongue projects into the water. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
     "shore",
-    "lake",
-    "beach",
-    "water",
-    "edge",
-    "riverbank",
-    "coast",
-    "bank",
-    "tile",
-    "gravel",
-    "shingle",
-    "rock",
-    "spit",
+    "spit"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

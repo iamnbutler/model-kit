@@ -13,16 +13,13 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Loose angular fragments for the toe of a cliff. Set the base at ground level.",
   "tags": [
-    "rock",
-    "rocks",
+    "scree"
+  ],
+  "materials": [
     "stone",
-    "formation",
-    "environment",
-    "scree",
-    "talus",
-    "flakes",
-    "gravel",
-    "slate",
+    "slate"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

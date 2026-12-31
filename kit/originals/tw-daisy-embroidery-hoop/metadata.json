@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Daisy embroidery hoop",
   "category": "Tools",
+  "section": "Sewing",
   "tags": [
-    "daisy",
-    "embroidery",
-    "hoop",
-    "cottage",
-    "stylized",
-    "sewing",
-    "craft",
-    "flower"
+    "embroidery-hoop"
+  ],
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Daisy embroidery hoop with a bottom-centre pivot. 40.4 × 42.1 × 4.5 cm (width, height, depth).",
   "source": "Thimblewick",

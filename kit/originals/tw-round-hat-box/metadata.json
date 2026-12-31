@@ -5,13 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Round hat box",
   "category": "Containers",
+  "section": "Luggage",
   "tags": [
-    "round",
-    "hat",
-    "box",
-    "storage",
-    "shop",
-    "lid",
+    "hatbox"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A round coral hat box with a pale lid and a label plate.",

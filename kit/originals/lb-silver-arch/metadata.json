@@ -1,23 +1,17 @@
 {
   "id": "lb-silver-arch",
   "name": "Silvered arch mirror",
-  "category": "Furniture",
+  "category": "Signs & decor",
+  "section": "Mirrors",
   "tags": [
-    "looking",
+    "mirror"
+  ],
+  "materials": [
     "glass",
-    "mirror",
-    "silver",
-    "reflection",
-    "arch",
-    "wall",
-    "walnut",
-    "gilded",
-    "washstand",
-    "wardrobe",
-    "dressing",
-    "room",
-    "bedroom",
-    "hallway",
+    "wood",
+    "silver"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

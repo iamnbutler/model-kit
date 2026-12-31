@@ -3,7 +3,7 @@
   "name": "A year under the crabapple",
   "category": "Nature",
   "section": "Trees",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -13,15 +13,14 @@
   "provenance": "Original arrangement of Model Kit parts.",
   "description": "The same crooked tree, stone seat and rose in five stages of the year. One four-metre cell.",
   "tags": [
-    "landscape",
-    "environment",
     "orchard",
-    "tree",
-    "seasons",
-    "flowering",
-    "autumn",
-    "winter",
-    "snow",
+    "crabapple",
+    "tree"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

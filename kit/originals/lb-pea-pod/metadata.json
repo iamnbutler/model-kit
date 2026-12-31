@@ -2,19 +2,11 @@
   "id": "lb-pea-pod",
   "name": "Garden pea pod",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "garden",
-    "pea",
-    "vegetable",
-    "pod",
-    "shell",
-    "green",
-    "food",
-    "kitchen",
-    "spring",
-    "summer",
-    "split",
-    "shelling",
+    "pea-pod"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

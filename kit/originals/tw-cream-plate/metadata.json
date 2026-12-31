@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Cream plate",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "cream",
-    "plate",
-    "cottage",
-    "stylized",
-    "crockery",
-    "ceramic",
-    "dinner",
-    "china"
+    "plate"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Cream plate with a bottom-centre pivot. 28.6 × 3.9 × 28.6 cm (width, height, depth).",
   "source": "Thimblewick",

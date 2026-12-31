@@ -1,16 +1,22 @@
 {
   "id": "drying-herbs",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Drying herbs",
   "category": "Garden",
+  "section": "Flowers & bouquets",
   "description": "A bunch of seed heads tied to the middle peg of a timber rack.",
   "tags": [
-    "drying",
-    "herbs",
-    "seeds",
-    "rail"
+    "herb",
+    "drying-rack"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "parts": [
     {

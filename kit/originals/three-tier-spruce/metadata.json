@@ -4,14 +4,13 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Three tier spruce",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Trees",
   "tags": [
-    "three",
-    "tier",
-    "spruce",
-    "evergreen",
     "tree",
-    "conifer",
+    "spruce"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

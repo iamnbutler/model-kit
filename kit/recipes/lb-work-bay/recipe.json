@@ -1,24 +1,22 @@
 {
   "id": "lb-work-bay",
   "name": "Window work bay",
-  "category": "Architecture",
+  "category": "Interiors",
+  "section": "Workshops",
   "tags": [
-    "craft",
-    "atelier",
-    "pottery",
-    "daylight",
-    "interior",
-    "bay",
-    "module",
-    "bench",
-    "room",
-    "sash",
-    "clay",
-    "table",
-    "ledge",
+    "workbench",
+    "potter"
+  ],
+  "materials": [
+    "wood",
+    "metal",
+    "ceramic",
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

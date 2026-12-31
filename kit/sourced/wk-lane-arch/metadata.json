@@ -5,13 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Lane arch",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "lane",
-    "arch",
-    "stair",
-    "terrace",
-    "gate",
-    "castle",
+    "arch"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A round arch for lanes or stair heads, with freestanding ball-capped piers on the third version.",

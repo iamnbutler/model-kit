@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Striped flour sack",
   "category": "Containers",
+  "section": "Baskets & bags",
   "tags": [
-    "striped",
-    "flour",
-    "sack",
-    "bag",
-    "burlap",
-    "mill",
-    "grain",
-    "food",
+    "sack"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A grain sack tied at the neck and marked with two red stripes.",

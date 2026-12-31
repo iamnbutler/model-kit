@@ -2,21 +2,16 @@
   "id": "lb-spark-cowl",
   "name": "Workshop flue with a bell cowl",
   "category": "Architecture",
+  "section": "Chimneys",
   "tags": [
-    "chimney",
-    "stack",
-    "pot",
-    "pottery",
-    "kiln",
-    "vent",
-    "cap",
+    "flue"
+  ],
+  "materials": [
     "brick",
     "clay",
-    "flashing",
-    "lead",
-    "tile",
-    "cowl",
-    "roof",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -2,17 +2,23 @@
   "id": "vale-breakfast-tray",
   "name": "Roll and toast on a tray",
   "category": "Food",
+  "section": "Meals",
   "tags": [
     "breakfast",
-    "roll",
-    "butter",
-    "toast",
     "tray",
-    "mug",
-    "tea"
+    "toast"
+  ],
+  "materials": [
+    "ceramic",
+    "lacquer",
+    "brass",
+    "silver"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "description": "A small tray with a seeded roll, buttered toast, a butter knife and a mug.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

@@ -3,6 +3,7 @@
   "id": "witch-spellbook",
   "name": "Book of spells",
   "category": "Stationery",
+  "section": "Books & journals",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,16 +13,17 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "Open at a glowing star circle, with the method written opposite.",
   "tags": [
-    "witch",
-    "book",
-    "grimoire",
-    "magic",
-    "spell",
-    "moon",
-    "spooky",
-    "fantasy",
+    "spellbook",
+    "book"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 24,

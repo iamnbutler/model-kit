@@ -13,19 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Two fluted trumpets nod above a tuft of narrow leaves.",
   "tags": [
-    "flowers",
     "flower",
-    "flora",
-    "wildflower",
-    "plant",
-    "environment",
-    "daffodil",
-    "narcissus",
-    "spring",
-    "bulb",
-    "yellow",
-    "orange",
-    "white",
+    "daffodil"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

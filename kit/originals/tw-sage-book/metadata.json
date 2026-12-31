@@ -5,12 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Sage book",
   "category": "Stationery",
+  "section": "Books & journals",
   "tags": [
-    "sage",
-    "book",
-    "cottage",
-    "stylized",
+    "book"
+  ],
+  "materials": [
     "paper"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Sage book with a bottom-centre pivot. 23.6 × 4.5 × 16.7 cm (width, height, depth).",
   "source": "Thimblewick",

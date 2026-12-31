@@ -2,25 +2,14 @@
   "id": "lb-florist-baluster",
   "name": "Baluster for tall flowers",
   "category": "Containers",
+  "section": "Vases",
   "tags": [
-    "flowers",
-    "vase",
-    "belly",
-    "jar",
-    "bell",
-    "rolled",
-    "rim",
-    "olive",
-    "buff",
-    "warm",
-    "iron",
-    "glaze",
-    "stoneware",
-    "hearth",
-    "thrown",
-    "pottery",
-    "shop",
-    "ceramic",
+    "vase"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

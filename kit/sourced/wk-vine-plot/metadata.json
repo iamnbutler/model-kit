@@ -5,28 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Grape trellises",
   "category": "Garden",
+  "section": "Crops",
   "description": "Two rows of low vines hung with deep purple grapes.",
   "tags": [
-    "grape",
-    "vine",
-    "trellis",
-    "orchard",
-    "vineyard",
-    "fruit",
-    "wine",
-    "plot",
-    "young",
-    "growing",
-    "ripe",
-    "crop",
-    "field",
-    "farm",
-    "agriculture",
-    "planting",
-    "harvest",
-    "modular",
-    "seasonal",
-    "world-kit",
+    "grapevine",
+    "trellis"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

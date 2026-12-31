@@ -2,21 +2,15 @@
   "id": "lb-reed-glass",
   "name": "Fluted water tumbler",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "glass",
     "tumbler",
-    "drinking",
-    "water",
-    "rinse",
-    "liquid",
-    "clear",
-    "cup",
-    "reeded",
-    "pressed",
-    "kitchen",
-    "fluted",
-    "tableware",
-    "vessel",
+    "drinking-glass"
+  ],
+  "materials": [
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

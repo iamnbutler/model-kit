@@ -1,21 +1,17 @@
 {
   "id": "coast-grilled-fish",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Bream with lemon and thyme",
   "category": "Food",
+  "section": "Meals",
   "tags": [
-    "supper",
-    "dinner",
-    "plate",
-    "platter",
-    "food",
-    "lemon",
-    "grilled",
-    "fish",
-    "herbs",
-    "meal",
-    "seafood",
-    "coast-express",
+    "bream",
+    "fish"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A whole fish on the oval platter with two cut lemons and fresh sprigs. Long axis along Z.",

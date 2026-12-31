@@ -14,14 +14,12 @@
   "description": "Walk through along Z. The opening is narrowest just under the lintel. Set the base at ground level.",
   "tags": [
     "rock",
-    "rocks",
-    "stone",
-    "formation",
-    "environment",
-    "sandstone",
-    "desert",
-    "arch",
-    "gateway",
+    "arch"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

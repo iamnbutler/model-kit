@@ -1,25 +1,17 @@
 {
   "id": "lb-step-arbour",
   "name": "Through the arbour",
-  "category": "Architecture",
+  "category": "Garden",
+  "section": "Garden structures",
   "tags": [
-    "oak",
-    "timber",
-    "frame",
-    "arch",
-    "garden",
-    "gateway",
-    "vine",
-    "grape",
-    "pergola",
-    "porch",
-    "steps",
-    "canopy",
-    "iron",
-    "bolts",
-    "trellis",
-    "street",
-    "shade",
+    "arbour",
+    "arch"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

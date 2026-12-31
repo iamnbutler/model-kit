@@ -5,16 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Walnut plank tabletop",
   "category": "Furniture",
+  "section": "Tables & desks",
   "description": "Ten staggered walnut planks with softened edges, varied stain and a fine varnish grain.",
   "tags": [
-    "walnut",
-    "plank",
-    "tabletop",
-    "wood",
-    "table",
-    "planks",
-    "surface",
-    "detailed"
+    "tabletop"
+  ],
+  "materials": [
+    "wood"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

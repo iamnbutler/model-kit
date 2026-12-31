@@ -2,15 +2,13 @@
   "id": "vale-wide-light",
   "name": "Wide six-light frame",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
+    "window"
+  ],
+  "materials": [
     "wood",
-    "window",
-    "frame",
-    "glazing",
-    "bay",
-    "sill",
-    "walnut",
-    "rain"
+    "glass"
   ],
   "description": "Six large panes with a low, deep sill for books and lamps. Glaze or leave open.",
   "kind": "model",

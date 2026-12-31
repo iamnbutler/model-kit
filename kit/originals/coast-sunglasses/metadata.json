@@ -2,18 +2,16 @@
   "id": "coast-sunglasses",
   "kind": "model",
   "name": "Cat-eye sunglasses",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Accessories",
   "tags": [
-    "cat-eye",
-    "sunglasses",
-    "spectacles",
-    "eyewear",
-    "black",
-    "folded",
-    "acetate",
-    "lenses",
-    "glasses",
-    "coast-express",
+    "sunglasses"
+  ],
+  "materials": [
+    "plastic",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Swept black frames, gold hinge pins and smoked blue lenses. Folded with the temples underneath.",

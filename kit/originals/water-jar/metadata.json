@@ -4,17 +4,15 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Enamel water jug",
-  "category": "Containers",
+  "category": "Kitchen",
+  "section": "Serving",
   "description": "A ring-footed green jug with a looped handle. Origin under the foot.",
   "tags": [
+    "jug"
+  ],
+  "materials": [
     "enamel",
-    "water",
-    "jug",
-    "pitcher",
-    "ceramics",
-    "prop",
-    "pottery",
-    "detailed"
+    "ceramic"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

@@ -6,10 +6,9 @@
   "id": "mb-vernal-grass",
   "name": "Sweet vernal grass",
   "category": "Nature",
+  "section": "Grasses",
   "tags": [
-    "grass",
-    "meadow",
-    "seed"
+    "grass"
   ],
   "description": "Three crossed sprays form one tuft. Pivot at soil level.",
   "license": "CC0-1.0",

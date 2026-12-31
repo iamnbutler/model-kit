@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Cabbage patch",
   "category": "Garden",
+  "section": "Crops",
   "tags": [
-    "cabbage",
-    "patch",
-    "vegetable",
-    "greens",
-    "farm",
-    "raised",
-    "bed",
-    "kitchen",
-    "garden",
+    "cabbage"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two rows of cabbages in a low timber bed.",

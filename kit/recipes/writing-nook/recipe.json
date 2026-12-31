@@ -1,18 +1,21 @@
 {
   "id": "writing-nook",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Rainy writing nook",
-  "category": "Furniture",
+  "category": "Interiors",
+  "section": "Desks & studies",
   "description": "A walnut desk beside a rain-streaked window with a desk lamp, blotter and unwrapped paper.",
   "tags": [
-    "rainy",
-    "writing",
-    "nook",
-    "office",
     "desk",
-    "curtains"
+    "window"
+  ],
+  "materials": [
+    "wood",
+    "bronze",
+    "brass",
+    "enamel"
   ],
   "parts": [
     {

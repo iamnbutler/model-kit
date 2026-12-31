@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Flower basket",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "flower",
-    "basket",
-    "cottage",
-    "stylized",
-    "wicker",
-    "plant",
-    "bloom"
+    "potted-plant",
+    "basket"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Flower basket with a bottom-centre pivot. 92 × 94.4 × 104.7 cm (width, height, depth).",
   "source": "Thimblewick",

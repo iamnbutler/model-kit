@@ -2,17 +2,20 @@
   "id": "lb-slate-ridge",
   "name": "Slated roof with twin stacks",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "terrace",
     "roof",
+    "chimney"
+  ],
+  "materials": [
     "slate",
-    "assembly",
-    "chimney",
-    "street",
-    "skyline",
+    "brick",
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

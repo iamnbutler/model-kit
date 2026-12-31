@@ -1,20 +1,20 @@
 {
   "id": "vale-writing-surface",
   "name": "Walnut writing table",
-  "category": "Furniture",
+  "category": "Interiors",
+  "section": "Desks & studies",
   "tags": [
-    "walnut",
     "desk",
-    "table",
-    "writing",
-    "notebook",
-    "mug",
-    "books",
-    "pencil",
-    "lamp"
+    "notebook"
+  ],
+  "materials": [
+    "paper",
+    "wood",
+    "ceramic",
+    "gold"
   ],
   "description": "A walnut writing table with a shaded brass lamp, a ruled notebook and a sharpened pencil on the right.",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

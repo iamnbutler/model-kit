@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Red cord and stud",
   "category": "Hardware",
+  "section": "Fittings",
   "description": "Two curved lengths of red cord tied around a small brass stud.",
   "tags": [
-    "red",
-    "cord",
-    "stud",
-    "tie",
-    "string",
-    "brass",
-    "detailed"
+    "cord"
+  ],
+  "materials": [
+    "rope",
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

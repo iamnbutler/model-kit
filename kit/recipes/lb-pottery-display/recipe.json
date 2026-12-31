@@ -2,27 +2,20 @@
   "id": "lb-pottery-display",
   "name": "A potter’s shelves",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "clay",
-    "workshop",
-    "store",
-    "display",
-    "brushes",
-    "glazes",
-    "ochre",
-    "brush",
-    "bowl",
+    "shelf",
+    "pot"
+  ],
+  "materials": [
     "ceramic",
-    "pottery",
-    "stoneware",
-    "storage",
-    "jars",
-    "open",
-    "shelves",
-    "rack",
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",
@@ -1809,7 +1802,8 @@
       "name": "Near",
       "description": "An open rack of slip, fireclay and stoneware, with a ledge for sables. All the wares can be picked up. Place against a wall.",
       "lods": [
-        "room"
+        "room",
+        "distant"
       ]
     },
     {
@@ -3584,6 +3578,26 @@
           ]
         }
       ]
+    },
+    {
+      "id": "distant",
+      "name": "Through glass",
+      "description": "A distant rack of salt-glazed pots, bowls and brushes seen through a window. Use within 25 degrees of the front. Each row retains its dressing and all six bearing heights.",
+      "parts": [
+        {
+          "id": "lb-drying-shelves",
+          "state": "distant"
+        },
+        {
+          "id": "lb-shelf-turnings"
+        }
+      ],
+      "source": "builders/models/saltdistance.py#pottery-display-window",
+      "summary": "The same setup as the full drying rack in two draws. Use the room version when looking along the shelves.",
+      "preview": {
+        "azimuth": 8,
+        "elevation": 7
+      }
     }
   ]
 }

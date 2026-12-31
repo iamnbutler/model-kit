@@ -5,18 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Ridge tent",
   "category": "Equipment",
+  "section": "Camp gear",
   "description": "A canvas shelter with crossed poles, red bindings and an open door showing a striped bedroll.",
   "tags": [
-    "tent",
-    "shelter",
-    "canvas",
-    "camp",
-    "soldier",
-    "bedroll",
-    "bivouac",
-    "guy",
-    "ropes",
-    "world-kit",
+    "tent"
+  ],
+  "materials": [
+    "fabric",
+    "wood",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

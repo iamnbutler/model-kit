@@ -4,12 +4,13 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Cypress tree",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Trees",
   "tags": [
-    "cypress",
     "tree",
-    "evergreen",
-    "conifer",
+    "cypress"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

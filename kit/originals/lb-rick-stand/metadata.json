@@ -2,22 +2,16 @@
   "id": "lb-rick-stand",
   "name": "Zinc-roofed wood rack",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
     "rack",
-    "shelter",
-    "lean-to",
-    "timber",
+    "firewood-rack"
+  ],
+  "materials": [
     "wood",
-    "log",
-    "stack",
-    "woodpile",
-    "firewood",
-    "garden",
-    "covered",
-    "outdoor",
-    "roof",
-    "dry",
-    "storage",
+    "zinc"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

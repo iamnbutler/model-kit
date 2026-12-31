@@ -2,19 +2,13 @@
   "id": "coast-torch-aloe",
   "kind": "model",
   "name": "Torch aloe",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Flowers",
   "tags": [
     "aloe",
-    "garden",
-    "agave",
-    "succulent",
-    "blossom",
-    "flower",
-    "mediterranean",
-    "cliff",
-    "coastal",
-    "foliage",
-    "coast-express",
+    "succulent"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A blue-green rosette with pale margins and an orange torch of flowers.",

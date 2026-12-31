@@ -2,16 +2,11 @@
   "id": "lb-bread-crumbs",
   "name": "Scattered crumbs",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "toast",
-    "crumbs",
-    "bread",
-    "pastry",
-    "breakfast",
-    "debris",
-    "scatter",
-    "surface",
-    "dressing",
+    "breadcrumb"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

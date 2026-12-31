@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Rose ribbon reel",
   "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "rose",
-    "ribbon",
-    "reel",
-    "spool",
-    "fabric",
-    "cloth",
-    "thread",
-    "sewing",
+    "ribbon-reel"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A wide rose reel between two cream discs.",

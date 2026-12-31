@@ -5,24 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Cream terrace house",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "cream",
-    "terrace",
     "house",
-    "townhouse",
-    "home",
-    "row",
-    "residential",
-    "shutters",
-    "chimney",
-    "red",
-    "tile",
-    "building",
-    "architecture",
-    "exterior",
-    "town",
-    "stylized",
-    "riverside-terraces"
+    "terraced-house"
+  ],
+  "materials": [
+    "clay",
+    "wood",
+    "plaster"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "riverside-terraces",
   "description": "Cream plaster, red shutters and a tile roof.",

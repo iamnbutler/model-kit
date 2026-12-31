@@ -2,23 +2,14 @@
   "id": "lb-lane-flight",
   "name": "Eight steps with rain channels",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "stone",
-    "stair",
-    "street",
-    "stairs",
-    "hillside",
-    "stepped",
-    "path",
-    "alley",
-    "lane",
-    "drain",
-    "run",
-    "limestone",
-    "gutter",
-    "flume",
-    "pavement",
-    "footway",
+    "stairs"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

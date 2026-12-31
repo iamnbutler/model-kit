@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Coloured pencils",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
-    "coloured",
-    "pencils",
-    "cottage",
-    "stylized",
-    "drawing",
-    "pencil",
-    "bundle",
-    "desk"
+    "pencil"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Coloured pencils with a bottom-centre pivot. 11.1 × 17.6 × 11.3 cm (width, height, depth).",
   "source": "Thimblewick",

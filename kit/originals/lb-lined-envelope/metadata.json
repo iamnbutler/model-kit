@@ -2,20 +2,14 @@
   "id": "lb-lined-envelope",
   "name": "Envelope with a diamond lining",
   "category": "Stationery",
+  "section": "Letters & post",
   "tags": [
-    "envelope",
-    "paper",
-    "handwriting",
-    "letter",
-    "post",
-    "lining",
-    "folded",
-    "parcel",
-    "mail",
-    "postage",
-    "stationery",
-    "flap",
-    "moving",
+    "envelope"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

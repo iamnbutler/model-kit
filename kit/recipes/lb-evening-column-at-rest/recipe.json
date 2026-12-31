@@ -1,26 +1,21 @@
 {
   "id": "lb-evening-column-at-rest",
   "name": "Walking skirt on a peg",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "long",
-    "hanging",
-    "clothes",
-    "garment",
     "skirt",
-    "charcoal",
-    "wool",
-    "waistband",
-    "dress",
-    "wardrobe",
-    "sewing",
-    "hook",
-    "peg",
-    "oak",
-    "hanger",
+    "hanger"
+  ],
+  "materials": [
+    "wood",
+    "brass",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

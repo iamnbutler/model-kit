@@ -13,23 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "The surface current moves downstream. A deep round pool with an eddy at its centre. 8 m square. Both ends of the brook meet level banks at ±Z.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "stream",
-    "river",
-    "brook",
-    "water",
-    "rapids",
-    "alpine",
-    "tile",
-    "eddy",
-    "swimming",
-    "hole",
-    "pool",
-    "basin",
-    "whirlpool",
+    "pool"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

@@ -2,31 +2,21 @@
   "id": "lb-gable-loft",
   "name": "Jettied floor and attic rooms",
   "category": "Architecture",
+  "section": "Rooms",
   "tags": [
-    "roof",
-    "gable",
     "loft",
-    "floor",
-    "timber",
-    "framed",
-    "plastered",
-    "chimney",
-    "radiant",
-    "windows",
-    "long",
-    "narrow",
-    "plot",
-    "building",
-    "street",
-    "upper",
-    "architectural",
-    "low-poly",
-    "gables",
-    "plaster",
-    "lod",
-    "distance"
+    "attic"
   ],
-  "kind": "recipe",
+  "materials": [
+    "wood",
+    "plaster",
+    "slate",
+    "brick"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -5,17 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Low harbour quay",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
-    "low",
-    "quay",
-    "stone",
-    "seawall",
-    "retaining",
-    "ladder",
-    "bollard",
-    "harbour",
-    "waterfront",
-    "dock",
+    "quay"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Stone blocks in shallow courses with a line of pale coping stones.",

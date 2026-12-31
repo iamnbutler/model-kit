@@ -2,20 +2,16 @@
   "id": "lb-opal-vault",
   "name": "Opal vault",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
     "roof",
+    "vault"
+  ],
+  "materials": [
     "glass",
-    "iron",
-    "arcade",
-    "greenhouse",
-    "glasshouse",
-    "vault",
-    "atrium",
-    "barrel",
-    "arch",
-    "distance",
-    "skyline",
-    "building",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

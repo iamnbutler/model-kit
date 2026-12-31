@@ -2,21 +2,14 @@
   "id": "lb-pinwheel-quilt",
   "name": "Four star counterpane",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
-    "quilt",
-    "bedding",
-    "blankets",
-    "bed",
-    "double",
-    "star",
-    "wheel",
-    "counterpane",
-    "cloth",
-    "patchwork",
-    "cotton",
-    "applique",
-    "embroidery",
-    "spread",
+    "quilt"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Red flower bed",
   "category": "Garden",
+  "section": "Beds & borders",
   "tags": [
-    "red",
-    "flower",
-    "bed",
-    "flowers",
-    "planter",
-    "raised",
-    "timber",
-    "daisies",
+    "flower-bed"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Red blooms in a wooden raised bed.",

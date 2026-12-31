@@ -5,19 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Brass hurricane lantern",
   "category": "Lighting",
+  "section": "Lanterns",
   "description": "A weathered oil lantern with a raised wire handle, pierced vents and a flame behind the glass.",
   "tags": [
-    "brass",
-    "hurricane",
     "lantern",
-    "lamp",
-    "light",
-    "oil",
-    "glass",
-    "wick",
-    "flame",
-    "nautical",
-    "detailed"
+    "storm-lantern"
+  ],
+  "materials": [
+    "brass",
+    "glass"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Lantern 01 by Rajil Jose Macatangay, Vintage Oil Lamp by Monsta3D.",

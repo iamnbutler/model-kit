@@ -13,23 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Small wavelets catch the light. A rocky shelf encloses a pool beside the lake. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "shore",
-    "lake",
-    "beach",
-    "water",
-    "edge",
-    "riverbank",
-    "coast",
-    "bank",
-    "tile",
-    "rockpool",
-    "tide",
-    "marine",
-    "stone",
+    "tide-pool"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

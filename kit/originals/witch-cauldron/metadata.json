@@ -3,6 +3,7 @@
   "id": "witch-cauldron",
   "name": "Bubbling cauldron",
   "category": "Kitchen",
+  "section": "Cooking",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,18 +13,18 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "A pot-bellied cauldron froths over a log fire while its paddle stirs. The hearth is 1.9 m across.",
   "tags": [
-    "witch",
-    "cauldron",
-    "potion",
-    "brew",
-    "pot",
-    "fire",
-    "alchemy",
-    "animated",
-    "spooky",
-    "fantasy",
+    "cauldron"
+  ],
+  "materials": [
+    "iron",
+    "wood",
+    "stone"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 24,

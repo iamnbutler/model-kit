@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Framed hills",
   "category": "Signs & decor",
+  "section": "Frames & artwork",
   "tags": [
-    "framed",
-    "hills",
-    "cottage",
-    "stylized",
-    "wall",
-    "landscape",
-    "painting"
+    "landscape-painting"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Framed hills with a bottom-centre pivot. 139 × 88 × 6.5 cm (width, height, depth).",
   "source": "Thimblewick",

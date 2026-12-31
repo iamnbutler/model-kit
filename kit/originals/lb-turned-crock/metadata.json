@@ -2,25 +2,14 @@
   "id": "lb-turned-crock",
   "name": "Wide ochre crock",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "crock",
-    "biscuit",
-    "clay",
-    "brown",
-    "yellow",
-    "earth",
-    "low",
-    "container",
-    "cup",
-    "open",
-    "utensil",
-    "kitchen",
-    "plant",
-    "pot",
-    "pottery",
-    "fired",
-    "throwing",
-    "wheel",
+    "crock"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

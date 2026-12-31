@@ -4,17 +4,13 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Fruiting pear tree",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Trees",
   "tags": [
-    "fruiting",
-    "pear",
     "tree",
-    "fruit",
-    "orchard",
-    "trunk",
-    "foliage",
-    "branches",
-    "yellow",
+    "pear"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A branching orchard tree with clusters of yellow pears.",

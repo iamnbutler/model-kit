@@ -2,22 +2,15 @@
   "id": "lb-weeping-crack",
   "name": "Wet crack in plaster",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "water",
-    "leak",
-    "ceiling",
-    "stain",
-    "damp",
-    "weathering",
-    "indoor",
-    "rain",
-    "old",
-    "wall",
-    "plaster",
-    "decal",
-    "surface",
-    "peeling",
-    "brown",
+    "crack",
+    "decal"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

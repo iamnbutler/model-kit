@@ -13,16 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "A quarter turn from −Z to +X. Four-metre square centred at bank level. Water is 14 cm below the bank.",
   "tags": [
-    "waterway",
-    "water",
-    "river",
-    "stream",
     "brook",
-    "terrain",
-    "tile",
-    "modular",
-    "bank",
-    "environment",
+    "corner"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

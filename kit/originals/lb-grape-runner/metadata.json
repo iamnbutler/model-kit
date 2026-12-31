@@ -4,20 +4,9 @@
   "category": "Nature",
   "section": "Vines",
   "tags": [
-    "green",
-    "summer",
-    "grape",
-    "runner",
-    "climbing",
-    "hanging",
-    "ivy",
-    "leaf",
-    "leaves",
-    "plant",
-    "stem",
-    "creeper",
-    "arbour",
-    "sway",
+    "vine"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

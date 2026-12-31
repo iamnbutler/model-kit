@@ -5,19 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Camp bread oven",
   "category": "Kitchen",
+  "section": "Cooking",
   "description": "A small brick chimney rises from a clay dome. A stepped stone arch frames the fire.",
   "tags": [
-    "camp",
-    "kitchen",
-    "bread",
-    "bakery",
-    "clay",
     "oven",
-    "chimney",
-    "wood",
-    "fire",
-    "embers",
-    "world-kit",
+    "bread-oven"
+  ],
+  "materials": [
+    "clay",
+    "brick",
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

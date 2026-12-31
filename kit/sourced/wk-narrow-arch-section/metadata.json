@@ -5,12 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Narrow arch sections",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "lane",
-    "arch",
-    "street",
-    "gate",
-    "castle",
+    "arch"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Quarter arches, straight crown and a crest for a narrow stair or alley.",

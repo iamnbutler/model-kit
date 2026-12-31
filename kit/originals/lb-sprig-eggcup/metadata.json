@@ -2,15 +2,15 @@
   "id": "lb-sprig-eggcup",
   "name": "Sprigged eggcup",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "eggcup",
-    "breakfast",
-    "china",
+    "eggcup"
+  ],
+  "materials": [
     "ceramic",
-    "flower",
-    "cobalt",
-    "porcelain",
-    "pedestal",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

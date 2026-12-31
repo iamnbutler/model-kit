@@ -2,17 +2,15 @@
   "id": "lb-brass-rail",
   "name": "Turned towel rail",
   "category": "Hardware",
+  "section": "Rails & hooks",
   "tags": [
-    "rail",
-    "bar",
-    "roller",
-    "wooden",
-    "brass",
-    "towel",
-    "sink",
-    "bathroom",
-    "kitchen",
-    "wall",
+    "towel-rail"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

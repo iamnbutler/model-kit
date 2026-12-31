@@ -2,18 +2,15 @@
   "id": "lb-arm-towel",
   "name": "Bath sheet on an arm",
   "category": "Textiles",
+  "section": "Towels",
   "tags": [
-    "blue",
-    "towel",
-    "cotton",
-    "folded",
-    "bath",
-    "terry",
-    "swim",
-    "cloth",
-    "drape",
-    "arm",
-    "carrying",
+    "bath-towel",
+    "towel"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

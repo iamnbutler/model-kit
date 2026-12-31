@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Gallery tavern",
   "category": "Buildings",
+  "section": "Inns & lodging",
   "tags": [
-    "tavern",
-    "gallery",
-    "inn",
-    "timber",
-    "oak",
-    "ale",
-    "village",
-    "building",
+    "tavern"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A brass tankard hangs beside the door of this ochre inn. A sheltered oak gallery runs along the garden wall.",

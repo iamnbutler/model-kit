@@ -4,21 +4,13 @@
   "category": "Materials",
   "section": "Floors & paving",
   "tags": [
-    "cobbles",
-    "street",
-    "terrace",
-    "rain",
-    "water",
-    "wet",
-    "stone",
-    "road",
-    "square",
-    "pavement",
-    "ground",
-    "roughness",
-    "normal",
-    "tile",
-    "seamless",
+    "paving",
+    "sett"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

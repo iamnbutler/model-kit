@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Sewing box",
   "category": "Containers",
+  "section": "Crates & boxes",
   "tags": [
-    "sewing",
-    "box",
-    "cottage",
-    "stylized",
-    "thread",
-    "craft",
-    "hinged",
+    "sewing-box"
+  ],
+  "materials": [
     "wood",
     "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Sewing box with a bottom-centre pivot. 53.3 × 24.3 × 37.1 cm (width, height, depth).",
   "source": "Thimblewick",

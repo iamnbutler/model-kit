@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Burgundy arched door",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "burgundy",
-    "arched",
-    "door",
-    "entrance",
-    "red",
+    "door"
+  ],
+  "materials": [
     "wood",
-    "brass",
-    "hinges",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An arched shop door of painted planks.",

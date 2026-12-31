@@ -4,16 +4,14 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Flowering creeper",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Vines",
   "tags": [
-    "flowering",
-    "creeper",
     "vine",
-    "hanging",
-    "flower",
-    "plant",
-    "stylized",
-    "market"
+    "creeper"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Flowering creeper with a bottom-centre pivot. 232.8 × 208.1 × 43.5 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

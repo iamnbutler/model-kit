@@ -2,18 +2,14 @@
   "id": "lb-rim-plate",
   "name": "Blue line side plate",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "plate",
-    "morning",
-    "breakfast",
-    "dinner",
-    "side",
-    "blue",
-    "rim",
-    "hotel",
-    "dish",
-    "china",
-    "porcelain",
+    "plate"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

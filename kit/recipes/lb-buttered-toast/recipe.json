@@ -2,18 +2,15 @@
   "id": "lb-buttered-toast",
   "name": "Buttered toast",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
     "toast",
-    "butter",
-    "breakfast",
-    "bread",
-    "hotel",
-    "bakery",
-    "pat",
-    "hot",
+    "butter"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -1,20 +1,15 @@
 {
   "id": "lb-propping-tube",
   "name": "Hollow kiln prop",
-  "category": "Tools",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "ceramic",
-    "fireclay",
-    "kiln",
-    "workshop",
-    "grog",
-    "pottery",
-    "tube",
-    "prop",
-    "shelf",
-    "column",
-    "furniture",
-    "support",
+    "kiln-prop"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -4,22 +4,9 @@
   "category": "Nature",
   "section": "Forest floor",
   "tags": [
-    "garden",
-    "turf",
-    "grass",
-    "earth",
-    "dirt",
-    "ground",
-    "tile",
-    "planting",
-    "soil",
-    "tree",
-    "orchard",
-    "patch",
-    "verge",
-    "mulch",
-    "summer",
-    "moss",
+    "ground"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

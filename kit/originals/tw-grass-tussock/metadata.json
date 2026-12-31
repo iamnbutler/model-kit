@@ -8,13 +8,9 @@
   "section": "Grasses",
   "tags": [
     "grass",
-    "tussock",
-    "meadow",
-    "pasture",
-    "weed",
-    "reed",
-    "blades",
-    "tuft",
+    "tussock"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Ten folded blades with raised midribs.",

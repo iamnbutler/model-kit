@@ -2,7 +2,8 @@
   "kind": "model",
   "id": "witch-gate",
   "name": "Moonlit garden gate",
-  "category": "Garden",
+  "category": "Architecture",
+  "section": "Fences & gates",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,18 +13,17 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "Two bent trunks meet over a gate that creaks on its hinge. A brass moon and herbs hang in the arch. Keep 1.2 m clear on +Z.",
   "tags": [
-    "witch",
-    "gate",
-    "arch",
-    "entrance",
-    "garden",
-    "moon",
-    "vine",
-    "animated",
-    "spooky",
-    "fantasy",
+    "gate"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 20,

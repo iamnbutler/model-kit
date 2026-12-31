@@ -5,15 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Lattice pie",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "lattice",
-    "pie",
-    "pastry",
-    "fruit",
-    "tart",
-    "berry",
-    "stylized",
-    "low-poly"
+    "pie"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Lattice pie with a bottom-centre pivot. 45.3 × 14.2 × 45.2 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

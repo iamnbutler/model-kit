@@ -2,23 +2,14 @@
   "id": "lb-pin-rack",
   "name": "Pegged shop dresser",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
-    "shelf",
-    "store",
-    "rack",
-    "wall",
-    "dresser",
-    "storage",
-    "shop",
-    "pottery",
-    "kitchen",
-    "oak",
-    "plank",
-    "display",
-    "peg",
-    "timber",
-    "wood",
-    "joinery",
+    "dresser"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

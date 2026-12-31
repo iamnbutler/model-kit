@@ -2,17 +2,15 @@
   "id": "lb-bow-chair",
   "name": "Bow-back kitchen chair",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
     "chair",
-    "bow",
-    "seat",
-    "dining",
-    "spindle",
-    "wooden",
-    "round",
-    "kitchen",
-    "table",
-    "pub",
+    "bow-back-chair"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

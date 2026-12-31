@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Round corner tower",
   "category": "Buildings",
+  "section": "Towers",
   "tags": [
     "tower",
-    "drum",
-    "corner",
-    "castle",
-    "battlements",
-    "slate",
-    "wall",
+    "watchtower"
+  ],
+  "materials": [
+    "stone",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A round tower with a battered foot, arrow loops and a choice of bare merlons or a pennant over blue slate. The walk turns inside the drum.",

@@ -5,12 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Leafy orange",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "leafy",
-    "orange",
-    "fruit",
-    "citrus",
-    "market",
+    "orange"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Leafy orange with a bottom-centre pivot. 11.8 × 14 × 12.7 cm (width, height, depth).",

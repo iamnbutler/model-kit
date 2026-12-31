@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Brass teaspoon",
   "category": "Kitchen",
+  "section": "Cutlery & utensils",
   "tags": [
-    "brass",
     "teaspoon",
-    "spoon",
-    "cutlery",
-    "tea",
-    "coffee",
-    "utensil",
+    "spoon"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A slim metal spoon resting flat, with an oval bowl.",

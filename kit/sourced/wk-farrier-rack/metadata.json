@@ -5,20 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Farrier’s tool rack",
   "category": "Equipment",
+  "section": "Stable gear",
   "description": "A freestanding peg rack holding two hammers, long pincers and a hearth rake.",
   "tags": [
-    "farrier",
-    "hammer",
-    "tongs",
-    "pincers",
-    "rake",
-    "rack",
-    "forge",
-    "blacksmith",
-    "tools",
-    "smithy",
-    "workshop",
-    "world-kit",
+    "tool-rack"
+  ],
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

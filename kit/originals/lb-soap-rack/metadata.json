@@ -1,19 +1,15 @@
 {
   "id": "lb-soap-rack",
   "name": "Glazed soap dish",
-  "category": "Kitchen",
+  "category": "Household",
+  "section": "Bath & washroom",
   "tags": [
-    "soap",
-    "rack",
-    "ceramic",
-    "dish",
-    "wash",
-    "basin",
-    "bathroom",
-    "tray",
-    "green",
-    "pottery",
-    "stripes",
+    "soap-dish"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

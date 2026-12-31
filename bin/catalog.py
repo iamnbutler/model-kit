@@ -16,7 +16,15 @@ from glb import check_glb, parse_json, require
 
 ROOT = Path(__file__).resolve().parents[1]
 KIT = ROOT / "kit"
-SCOPES = ("originals", "sourced", "recipes")
+SHELVES = {"model": "models", "assembly": "assemblies", "scene": "scenes"}
+DIRECTORIES = ("originals", "sourced", "recipes")
+# Reserve common material, style and technical terms for their dedicated fields.
+NON_SUBJECTS = frozenset("""
+    wood timber wooden brass iron metal steel bronze copper glass gold silver zinc enamel
+    fabric cloth canvas linen silk wool wicker ceramic stone marble plaster slate leather
+    paper clay plastic rubber wax low-poly stylized stylised detailed animated animation
+    lod textured modular original sourced
+""".split())
 ID = r"[a-z0-9]+(?:-[a-z0-9]+)*"
 
 
@@ -30,11 +38,11 @@ def check_id(key):
 
 
 def folder(row):
-    return KIT / row["scope"] / row["id"]
+    return KIT / row["directory"] / row["id"]
 
 
 def sidecar(row):
-    return folder(row) / ("recipe.json" if row["kind"] == "recipe" else "metadata.json")
+    return folder(row) / ("recipe.json" if row["kind"] != "model" else "metadata.json")
 
 
 def alternate(row):
@@ -98,31 +106,39 @@ def categories(row):
     return (row["category"], *row.get("alsoIn", []))
 
 
-def metadata(raw, kind, scope=None):
+def metadata(raw, kind, directory=None):
     """Fill in presentation defaults. Source and credit are plain text supplied by the author."""
     row = parse_json(raw)
     check_id(row.get("id"))
-    require(row.setdefault("kind", kind) == kind, f"expected a {kind}")
-    row.setdefault("tags", [])
+    if kind == "recipe":
+        require(row.get("kind") in ("assembly", "scene"), "set recipe kind to assembly or scene")
+    else:
+        require(row.setdefault("kind", "model") == "model", "expected a model")
     row.setdefault("description", "")
-    row.setdefault("category", "Objects")
     row.setdefault("scale", "Metres, Y up.")
-    row.setdefault("origin", "adaptation" if scope == "sourced" or row.get("sourcedInputs") else "original")
-    for field in ("name", "category"):
-        require(isinstance(row.get(field), str) and row[field].strip(), f"missing {field}")
+    row.setdefault("origin", "adaptation" if directory == "sourced" or row.get("sourcedInputs") else "original")
+    for field in ("name", "category", "section"):
+        value = row.get(field)
+        require(isinstance(value, str) and value and value == value.strip(), f"missing or invalid {field}")
+    require(row["category"] != "Objects", "choose a specific category")
     if "alsoIn" in row:
         extra = row["alsoIn"]
         require(isinstance(extra, list) and all(isinstance(c, str) and c.strip() == c and c for c in extra),
                 "expected additional category names")
         require(len({c.casefold() for c in categories(row)}) == len(extra) + 1, "duplicate category")
-    if "section" in row:
-        require(isinstance(row["section"], str) and row["section"].strip(), "expected a section name")
     for field in ("source", "credit", "license", "description", "origin", "provenance", "notes"):
         require(isinstance(row.get(field, ""), str), f"expected text for {field}")
-    for field in ("tags", "sourcedInputs", "references"):
+    for field in ("tags", "materials", "styles", "sourcedInputs", "references"):
         values = row.get(field, [])
         require(isinstance(values, list) and all(isinstance(x, str) and x for x in values),
                 f"{field} must be a list of strings")
+    require(1 <= len(row.get("tags", [])) <= 3, "use one to three subject tags")
+    require(NON_SUBJECTS.isdisjoint(row["tags"]), "keep materials, styles and technical terms out of tags")
+    seen = set()
+    for field in ("tags", "materials", "styles"):
+        for term in row.setdefault(field, []):
+            require(re.fullmatch(ID, term) and term not in seen, f"invalid or repeated {field} term: {term}")
+            seen.add(term)
     for url in row.get("references", []):
         link = urlsplit(url)
         require(link.scheme in ("https", "http") and link.hostname, f"invalid reference {url}")
@@ -134,7 +150,8 @@ def metadata(raw, kind, scope=None):
         ids = set()
         for s in choices:
             require(isinstance(s, dict), "expected a state object")
-            require(not s.keys() & {"kind", "scope", "category", "alsoIn", "section", "state", "states", "defaultState"},
+            require(not s.keys() & {"kind", "scope", "directory", "category", "alsoIn", "section", "tags", "materials",
+                                    "styles", "state", "states", "defaultState"},
                     "invalid state field")
             key = check_id(s.get("id"))
             require(key not in ids, f"duplicate state {key}")
@@ -188,7 +205,7 @@ def check_preview(path):
 
 
 def components(parts, rows):
-    require(isinstance(parts, list) and parts, "recipe needs a list of parts")
+    require(isinstance(parts, list) and len(parts) >= 2, "an assembly or scene needs at least two placements")
     for part in parts:
         placement(part)
         child = lookup(rows, check_id(part.get("id")), part.get("state"))
@@ -199,6 +216,12 @@ def components(parts, rows):
 def describe(row, rows, stats):
     """Count every placement, but only download each distinct component file once."""
     choices = row.get("states", [{}])
+    # A selection made from another state must restore the original camera
+    # and attribution just as it restores the original parts.
+    for field in ("source", "creatorModel", "summary", "preview"):
+        if any(field in s for s in choices):
+            for s in choices:
+                s.setdefault(field, row.get(field))
     for choice in choices:
         view = dict(row, state=choice.get("id"))
         if row["kind"] == "model":
@@ -207,6 +230,7 @@ def describe(row, rows, stats):
             parts = choice.setdefault("parts", row["parts"])
             children = list(components(parts, rows))
             distinct = {glb_path(c): c for c in children}
+            choice["subjects"] = sorted({word for c in children for word in (c["name"], *c["tags"])})
             choice.update(triangles=sum(c["triangles"] for c in children),
                           sizeBytes=sum(c["sizeBytes"] for c in distinct.values()),
                           animated=any(c["animated"] for c in children))
@@ -247,19 +271,20 @@ def load(validate=False, *, measurements=None):
         return values
 
     rows = {}
-    for scope in SCOPES:
-        shelf = KIT / scope
+    for directory in DIRECTORIES:
+        shelf = KIT / directory
         require(shelf.is_dir() and shelf.resolve() == shelf, f"missing or linked {shelf}")
         for base in sorted(shelf.iterdir()):
             if base.name.startswith("."):
                 continue
             try:
-                kind = "recipe" if scope == "recipes" else "model"
+                kind = "recipe" if directory == "recipes" else "model"
                 path = base / ("recipe.json" if kind == "recipe" else "metadata.json")
-                row = metadata(regular(path).read_bytes(), kind, scope)
+                row = metadata(regular(path).read_bytes(), kind, directory)
                 key = row["id"]
                 require(key == base.name and key not in rows, "mismatched or duplicate ID")
-                row["scope"] = scope
+                row["directory"] = directory
+                row["scope"] = SHELVES[row["kind"]]
                 rows[key] = describe(row, rows, stats)
                 if validate:
                     for view in views(row):
@@ -278,11 +303,11 @@ def load(validate=False, *, measurements=None):
 def add(source, preview=None, glb=None):
     """Check a new folder before making it visible. Never replace another entry."""
     row = metadata(source.read_bytes(), "model" if glb else "recipe")
-    scope = "recipes" if not glb else "originals" if row["origin"] == "original" else "sourced"
+    directory = "recipes" if not glb else "originals" if row["origin"] == "original" else "sourced"
     key = row["id"]
-    require(not any(os.path.lexists(KIT / s / key) for s in SCOPES), f"ID already exists: {key}")
+    require(not any(os.path.lexists(KIT / s / key) for s in DIRECTORIES), f"ID already exists: {key}")
     rows = {} if glb else load()
-    dest = KIT / scope / key
+    dest = KIT / directory / key
     require(dest.parent.resolve() == dest.parent, "linked kit directory")
     dest.parent.mkdir(exist_ok=True, parents=True)
     with tempfile.TemporaryDirectory(dir=dest.parent, prefix=".new-") as name:

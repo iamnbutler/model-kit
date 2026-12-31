@@ -2,22 +2,14 @@
   "id": "lb-gilt-snips",
   "name": "Wing scissors",
   "category": "Tools",
+  "section": "Sewing",
   "tags": [
-    "embroidery",
-    "scissors",
-    "tailor",
-    "sewing",
-    "silk",
-    "snips",
-    "shears",
-    "articulated",
-    "sharp",
-    "steel",
-    "gold",
-    "needlework",
-    "wing",
-    "mending",
-    "openwork",
+    "scissors"
+  ],
+  "materials": [
+    "steel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,25 +5,15 @@
   "section": "Flowers",
   "tags": [
     "geranium",
-    "red",
-    "flower",
-    "scarlet",
-    "pot",
-    "clay",
-    "front",
-    "outdoor",
-    "summer",
-    "garden",
-    "patio",
-    "doorway",
-    "porch",
-    "pelargonium",
-    "low-poly",
-    "distant",
-    "animation",
-    "breeze"
+    "planter"
   ],
-  "kind": "recipe",
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

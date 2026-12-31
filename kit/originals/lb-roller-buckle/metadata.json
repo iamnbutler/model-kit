@@ -1,21 +1,15 @@
 {
   "id": "lb-roller-buckle",
   "name": "Brass shoe buckle",
-  "category": "Objects",
+  "category": "Hardware",
+  "section": "Fittings",
   "tags": [
-    "metal",
-    "brass",
-    "buckle",
-    "roller",
-    "fastening",
-    "shoe",
-    "belt",
-    "sandal",
-    "heel",
-    "gold",
-    "pin",
-    "haberdashery",
-    "seamstress",
+    "buckle"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

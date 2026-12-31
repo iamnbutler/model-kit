@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Wooden coat pegs",
   "category": "Hardware",
+  "section": "Rails & hooks",
   "tags": [
-    "wooden",
-    "coat",
-    "pegs",
-    "cottage",
-    "stylized",
-    "hook",
-    "hanger",
-    "wall"
+    "peg",
+    "coat-hook"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Wooden coat pegs with a bottom-centre pivot. 109.3 × 14.4 × 21 cm (width, height, depth).",
   "source": "Thimblewick",

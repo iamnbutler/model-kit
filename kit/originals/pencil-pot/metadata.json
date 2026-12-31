@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Glazed pencil pot",
   "category": "Stationery",
+  "section": "Desk accessories",
   "description": "Green stoneware with a rolled lip.",
   "tags": [
-    "glazed",
-    "pencil",
-    "pot",
-    "ceramic",
-    "cup",
-    "pen",
-    "detailed"
+    "pen-holder",
+    "pencil-pot"
+  ],
+  "materials": [
+    "ceramic"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

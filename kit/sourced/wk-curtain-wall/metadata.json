@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Castle curtain wall",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "curtain",
-    "talus",
-    "garderobe",
-    "buttress",
-    "span",
     "wall",
-    "stone",
-    "castle",
+    "rampart"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A battered stone apron protects the curtain. Pilasters mark the ends of a run and a corbelled garderobe projects over the field.",

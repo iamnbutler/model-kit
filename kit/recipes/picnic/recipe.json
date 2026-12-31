@@ -1,19 +1,24 @@
 {
   "id": "picnic",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Picnic for two",
-  "category": "Food",
+  "category": "Vignettes",
+  "section": "Meals & drinks",
   "description": "A checked blanket with a fruit hamper, two mugs, jam and a lattice pie.",
   "tags": [
-    "picnic",
-    "two",
-    "outdoor",
-    "blanket",
-    "basket",
-    "jam",
-    "lunch"
+    "picnic"
+  ],
+  "materials": [
+    "paper",
+    "fabric",
+    "wicker",
+    "enamel"
+  ],
+  "styles": [
+    "stylized",
+    "low-poly"
   ],
   "parts": [
     {

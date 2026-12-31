@@ -1,17 +1,21 @@
 {
   "id": "candle-shelf",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Wall-mounted candle shelf",
   "category": "Lighting",
+  "section": "Candles & flames",
   "description": "A bracket shelf with its brass chamberstick and lit taper.",
   "tags": [
-    "wall",
-    "mounted",
     "candle",
-    "shelf",
-    "bracket"
+    "shelf"
+  ],
+  "materials": [
+    "wood",
+    "brass",
+    "wax",
+    "iron"
   ],
   "parts": [
     {

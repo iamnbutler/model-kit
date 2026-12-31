@@ -3,18 +3,16 @@
   "kind": "model",
   "name": "Flower scallop edging",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
-    "trim",
-    "lace",
     "edging",
-    "scallop",
-    "floral",
-    "picot",
-    "net"
+    "floral"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Six scallops to the repeat, each holding a five-petal flower and open leaves on net. Small picot loops follow the edge. 33.75 mm deep, repeating every 180 mm along its length.",
   "origin": "original",

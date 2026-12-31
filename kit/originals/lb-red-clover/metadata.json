@@ -13,19 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "A carpet of trefoils with three rose-pink heads.",
   "tags": [
-    "flowers",
     "flower",
-    "flora",
-    "wildflower",
-    "plant",
-    "environment",
-    "groundcover",
-    "clover",
-    "pink",
-    "white",
-    "four",
-    "leaf",
-    "lawn",
+    "clover"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

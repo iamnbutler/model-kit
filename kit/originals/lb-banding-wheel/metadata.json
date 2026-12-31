@@ -2,22 +2,15 @@
   "id": "lb-banding-wheel",
   "name": "Potter’s banding wheel",
   "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "pottery",
-    "bench",
-    "china",
-    "wheel",
-    "enamel",
-    "brass",
-    "ceramic",
-    "clay",
-    "rings",
-    "painting",
-    "decorating",
-    "turntable",
-    "tool",
-    "workshop",
-    "animated",
+    "banding-wheel"
+  ],
+  "materials": [
+    "iron",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

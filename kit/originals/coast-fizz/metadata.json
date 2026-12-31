@@ -3,19 +3,11 @@
   "kind": "model",
   "name": "Citrus twist and bubbles",
   "category": "Food",
+  "section": "Drinks",
   "tags": [
-    "soda",
-    "citrus",
-    "bubbles",
-    "carbonation",
-    "orange",
-    "twist",
-    "spritz",
-    "water",
-    "drink",
-    "cocktail",
-    "garnish",
-    "coast-express",
+    "cocktail-garnish"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A short citrus twist and rising trails of bubbles. Drop on the origin of a water-filled fluted tumbler.",

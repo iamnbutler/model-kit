@@ -3,19 +3,14 @@
   "kind": "model",
   "name": "Striped scalloped valance",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "tags": [
-    "valance",
-    "railway",
-    "canopy",
-    "awning",
-    "sunshade",
-    "scallop",
-    "scalloped",
-    "stripe",
-    "shop",
-    "market",
-    "stall",
-    "coast-express",
+    "valance"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Alternating cream and madder stripes on the same scallop as the train blinds. The header spans 6.48 m.",

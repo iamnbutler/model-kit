@@ -1,25 +1,22 @@
 {
   "id": "lb-first-breakfast",
   "name": "First breakfast",
-  "category": "Kitchen",
+  "category": "Vignettes",
+  "section": "Meals & drinks",
   "tags": [
-    "tea",
-    "toast",
     "breakfast",
-    "egg",
-    "bread",
-    "hot",
-    "china",
-    "kitchen",
-    "dining",
-    "table",
-    "room",
-    "morning",
-    "meal",
-    "tablecloth",
+    "tea"
+  ],
+  "materials": [
+    "ceramic",
+    "gold",
+    "wood",
+    "silver"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

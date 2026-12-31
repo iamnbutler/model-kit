@@ -3,6 +3,7 @@
   "id": "witch-alembic",
   "name": "Copper alembic",
   "category": "Equipment",
+  "section": "Alchemy",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,17 +13,18 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "A riveted copper still over a spirit lamp. The brew cools through a glass coil and drips into a flask. Fits a 0.8 m length of bench.",
   "tags": [
-    "witch",
-    "alchemy",
-    "still",
-    "distillation",
-    "potion",
-    "laboratory",
-    "animated",
-    "spooky",
-    "fantasy",
+    "alembic",
+    "still"
+  ],
+  "materials": [
+    "copper",
+    "glass"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 22,

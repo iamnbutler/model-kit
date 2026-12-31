@@ -2,6 +2,7 @@
   "id": "town-joinery",
   "name": "Joinery workshop",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,19 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_trades.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
   "description": "A timber canopy covers a carpenter’s bench with a vice, hand plane and plank storage.",
   "tags": [
-    "joinery",
-    "carpenter",
     "workshop",
-    "woodwork",
-    "saw",
-    "bench",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "joinery"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life"
+    "stylized"
   ],
   "preview": {
     "azimuth": -37,

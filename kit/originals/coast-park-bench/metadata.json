@@ -3,20 +3,17 @@
   "kind": "model",
   "name": "Iron and oak bench",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "seat",
-    "garden",
     "bench",
-    "slatted",
-    "oak",
-    "railway",
-    "station",
-    "wrought",
-    "scroll",
-    "outdoor",
-    "platform",
-    "park",
-    "coast-express",
+    "park-bench"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A 1.78 m oak seat between two openwork ends, with rolled arms, brass fixings and a shaped back. Faces +Z.",

@@ -5,17 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Gannet figurehead",
   "category": "Waterfront",
+  "section": "Boat parts",
   "tags": [
-    "ship",
-    "boat",
-    "salvage",
-    "gannet",
-    "bird",
-    "figurehead",
-    "carved",
-    "statue",
-    "maritime",
-    "blue",
+    "figurehead"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A carved woman in blue and gilt with a seabird perched on her arm, salvaged from the bow of Gannet.",

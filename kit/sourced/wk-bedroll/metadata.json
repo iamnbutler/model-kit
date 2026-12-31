@@ -4,18 +4,16 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Striped bedroll",
-  "category": "Textiles",
+  "category": "Equipment",
+  "section": "Camp gear",
   "description": "A red wool blanket lies open on a groundsheet with a cream pillow and a rolled edge.",
   "tags": [
-    "bedroll",
-    "sleeping",
-    "bed",
-    "blanket",
-    "linen",
-    "camp",
-    "wool",
-    "pillow",
-    "world-kit",
+    "bedroll"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

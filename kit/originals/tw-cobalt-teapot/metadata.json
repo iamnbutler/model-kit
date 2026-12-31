@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Cobalt teapot",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "cobalt",
-    "teapot",
-    "tea",
-    "ceramic",
-    "porcelain",
-    "stylized",
-    "market"
+    "teapot"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Cobalt teapot with a bottom-centre pivot. 40.3 × 22 × 24 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

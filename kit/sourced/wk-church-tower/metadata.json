@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Church tower",
   "category": "Buildings",
+  "section": "Towers",
   "tags": [
-    "church",
-    "clock",
-    "tower",
-    "spire",
-    "belfry",
+    "bell-tower",
+    "tower"
+  ],
+  "materials": [
     "stone",
-    "slate",
-    "battlements",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A square clock tower with pairs of shuttered openings, a teal door and a choice of two slate roofs or exposed battlements.",

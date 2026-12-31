@@ -5,25 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Mint awning cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "mint",
-    "awning",
-    "cottage",
-    "home",
     "house",
-    "village",
-    "chimney",
-    "tiled",
-    "roof",
-    "green",
+    "cottage"
+  ],
+  "materials": [
+    "plaster",
     "clay",
-    "orange",
-    "canopy",
-    "building",
-    "architecture",
-    "exterior",
-    "stylized",
-    "awning-cottages"
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "awning-cottages",
   "description": "Mint plaster with clay tiles and a scalloped shop blind.",

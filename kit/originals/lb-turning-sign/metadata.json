@@ -1,22 +1,17 @@
 {
   "id": "lb-turning-sign",
   "name": "Double-sided shop sign",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Signs",
   "tags": [
-    "retail",
-    "store",
-    "opening",
     "sign",
+    "shop-sign"
+  ],
+  "materials": [
     "enamel",
-    "plaque",
-    "green",
-    "closed",
-    "open",
-    "brass",
-    "board",
-    "shutter",
-    "spindle",
-    "flip",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

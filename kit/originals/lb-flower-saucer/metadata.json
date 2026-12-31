@@ -2,17 +2,15 @@
   "id": "lb-flower-saucer",
   "name": "Flower rim saucer",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "cup",
-    "saucer",
-    "tea",
-    "cobalt",
-    "gilt",
-    "porcelain",
-    "china",
-    "bird",
-    "blue",
-    "flowers",
+    "saucer"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

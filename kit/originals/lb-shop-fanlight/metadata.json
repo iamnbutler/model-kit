@@ -2,22 +2,16 @@
   "id": "lb-shop-fanlight",
   "name": "Oak shop door with fanlight",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "street",
-    "door",
-    "fanlight",
-    "shop",
-    "entry",
-    "entrance",
-    "timber",
+    "door"
+  ],
+  "materials": [
     "wood",
-    "oak",
-    "opening",
-    "brass",
-    "hinge",
-    "glazed",
     "glass",
-    "animation",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

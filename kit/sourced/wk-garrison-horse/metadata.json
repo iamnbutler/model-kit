@@ -4,15 +4,16 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Garrison horse",
-  "category": "Transport",
+  "category": "Nature",
+  "section": "Wildlife",
   "tags": [
-    "horse",
-    "saddle",
-    "chestnut",
-    "riding",
-    "stable",
-    "bridle",
-    "stirrup",
+    "horse"
+  ],
+  "materials": [
+    "leather",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A chestnut with a narrow blaze, brass stirrups and a red blanket under the saddle.",

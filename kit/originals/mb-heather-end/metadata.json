@@ -6,12 +6,13 @@
   "id": "mb-heather-end",
   "name": "Heather End workshop",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "tags": [
-    "cottage",
-    "village",
-    "timber",
-    "plaster",
-    "chimney"
+    "workshop"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
   ],
   "description": "A brass pick shield marks the +Z entrance under a weathered roof. Ground pivot at the centre of the main floor.",
   "license": "CC0-1.0",

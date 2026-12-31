@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Trailing basket",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "trailing",
-    "basket",
-    "cottage",
-    "stylized",
-    "plant",
-    "hanging"
+    "hanging-basket",
+    "vine"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Trailing basket with a bottom-centre pivot. 57.3 × 99.3 × 59.3 cm (width, height, depth).",
   "source": "Thimblewick",

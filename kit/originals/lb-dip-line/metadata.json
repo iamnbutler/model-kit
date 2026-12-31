@@ -2,22 +2,15 @@
   "id": "lb-dip-line",
   "name": "Eight hanging glaze trials",
   "category": "Tools",
+  "section": "Pottery",
   "tags": [
-    "sample",
+    "glaze-test"
+  ],
+  "materials": [
     "ceramic",
-    "kiln",
-    "slip",
-    "pottery",
-    "test",
-    "tile",
-    "colour",
-    "cobalt",
-    "oxide",
-    "iron",
-    "row",
-    "studio",
-    "glaze",
-    "workshop",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

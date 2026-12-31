@@ -4,22 +4,16 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Churchyard stone",
-  "category": "Architecture",
+  "category": "Signs & decor",
+  "section": "Monuments",
   "description": "A round-headed stone with a carved six-petal rosette above three short lines.",
   "tags": [
-    "headstone",
-    "stone",
-    "grave",
-    "churchyard",
-    "marker",
-    "tomb",
-    "memorial",
-    "slab",
-    "cross",
-    "chapel",
-    "cemetery",
-    "graveyard",
-    "world-kit",
+    "gravestone"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

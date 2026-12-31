@@ -4,20 +4,10 @@
   "category": "Nature",
   "section": "Shrubs & ferns",
   "tags": [
-    "tree",
-    "fruit",
-    "berry",
-    "evergreen",
-    "yew",
-    "conifer",
-    "winter",
-    "garden",
-    "green",
-    "needle",
-    "branch",
-    "park",
-    "landscape",
-    "treewell",
+    "shrub",
+    "yew"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

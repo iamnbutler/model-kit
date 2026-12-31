@@ -2,19 +2,16 @@
   "id": "lb-marbled-pen",
   "name": "Marbled dip pen",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
-    "letter",
-    "nib",
-    "steel",
-    "writing",
     "pen",
-    "ink",
-    "desk",
-    "gold",
-    "brass",
-    "handle",
-    "tool",
-    "dip",
+    "dip-pen"
+  ],
+  "materials": [
+    "steel",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

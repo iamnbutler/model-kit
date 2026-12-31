@@ -2,25 +2,20 @@
   "id": "lb-pastry-front",
   "name": "Pastry shop frontage",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "shop",
     "bakery",
-    "shopfront",
-    "windows",
-    "projecting",
-    "entrance",
-    "bay",
-    "cream",
-    "gateau",
-    "bun",
-    "display",
-    "trade",
-    "bread",
-    "shopkeeper",
-    "service",
+    "shopfront"
+  ],
+  "materials": [
+    "wood",
+    "glass",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

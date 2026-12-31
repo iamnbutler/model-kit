@@ -5,19 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Shoeing frame",
   "category": "Equipment",
+  "section": "Stable gear",
   "description": "Four banded oak posts carry a windlass with loose leather slings. A low, padded hoof rest stands on the other side.",
   "tags": [
-    "farrier",
-    "forge",
-    "blacksmith",
-    "travis",
-    "horse",
-    "stable",
-    "sling",
-    "hoof",
-    "yard",
-    "smithy",
-    "world-kit",
+    "shoeing-frame"
+  ],
+  "materials": [
+    "wood",
+    "leather"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

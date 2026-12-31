@@ -3,6 +3,7 @@
   "name": "Knapped flint garden wall",
   "kind": "model",
   "category": "Architecture",
+  "section": "Walls",
   "origin": "original",
   "scale": "Metres, Y up.",
   "createdFor": "Model Kit",
@@ -12,21 +13,15 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_close.py.",
   "description": "Pale diamond inlays and dark flints between brick piers, with ivy trailing over the coping on both sides.",
   "tags": [
-    "beckford",
-    "wall",
-    "garden",
-    "flint",
-    "limestone",
-    "panel",
-    "screen",
-    "boundary",
-    "fence",
-    "ivy",
-    "climbing",
-    "plant",
-    "brick",
-    "stylized",
-    "low-poly"
+    "wall"
+  ],
+  "materials": [
+    "stone",
+    "brick"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "placement": {
     "Origin": "Ground at the midpoint",

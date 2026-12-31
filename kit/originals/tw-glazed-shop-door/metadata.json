@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Glazed shop door",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "glazed",
-    "shop",
-    "door",
-    "entry",
+    "door"
+  ],
+  "materials": [
     "wood",
-    "glass",
-    "stylized",
-    "market"
+    "glass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Glazed shop door with a bottom-centre pivot. 139 × 274.3 × 31.8 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

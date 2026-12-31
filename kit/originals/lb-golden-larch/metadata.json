@@ -14,15 +14,9 @@
   "description": "A light, open tree with trailing tufts of soft needles. The autumn needles turn gold.",
   "tags": [
     "tree",
-    "trees",
-    "conifer",
-    "needles",
-    "forest",
-    "woodland",
-    "environment",
-    "larch",
-    "tamarack",
-    "deciduous",
+    "conifer"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

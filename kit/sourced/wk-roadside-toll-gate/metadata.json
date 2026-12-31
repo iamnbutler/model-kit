@@ -5,23 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Roadside toll gate",
   "category": "Buildings",
+  "section": "Public buildings",
   "tags": [
-    "toll",
-    "tollgate",
-    "gate",
-    "barrier",
-    "booth",
-    "road",
-    "checkpoint",
-    "lantern",
-    "keeper",
-    "animated",
-    "timber",
-    "village",
-    "stylized",
-    "door",
-    "hinged",
-    "counterweight"
+    "tollbooth",
+    "gate"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "The barrier lifts and lowers across the road. The keeper’s door swings out on the far side of the booth.",
   "createdFor": "Model Kit",

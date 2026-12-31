@@ -5,24 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Terracotta gable cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "terracotta",
-    "gable",
-    "cottage",
-    "home",
     "house",
-    "village",
-    "chimney",
-    "tiled",
-    "roof",
-    "orange",
+    "cottage"
+  ],
+  "materials": [
     "clay",
-    "attic",
-    "building",
-    "architecture",
-    "exterior",
-    "stylized",
-    "gable-cottages"
+    "wood",
+    "plaster"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "gable-cottages",
   "description": "Clay roof tiles and a paired set of window boxes below the gable.",

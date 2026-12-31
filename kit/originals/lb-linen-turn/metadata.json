@@ -2,18 +2,14 @@
   "id": "lb-linen-turn",
   "name": "Turned sheet",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
-    "cloth",
-    "linen",
-    "sheet",
-    "fold",
-    "turn",
-    "bed",
-    "white",
-    "green",
-    "embroidery",
-    "stripe",
-    "top",
+    "bedsheet"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

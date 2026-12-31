@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Wall footing",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "base",
-    "slope",
-    "hillside",
-    "drain",
-    "buttress",
-    "wall",
-    "stone",
-    "castle",
+    "footing",
+    "wall"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Stepped foundations for a wall above lower ground, with buttresses or a grilled drain.",

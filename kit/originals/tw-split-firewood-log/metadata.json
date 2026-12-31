@@ -4,14 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Split firewood log",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Hearth & firewood",
   "tags": [
-    "split",
     "firewood",
-    "log",
-    "wood",
-    "timber",
-    "kindling",
+    "log"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A cut log with a pale end grain.",

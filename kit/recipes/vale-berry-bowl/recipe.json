@@ -2,16 +2,19 @@
   "id": "vale-berry-bowl",
   "name": "Strawberries in celadon",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "breakfast",
-    "strawberries",
-    "fruit",
-    "bowl",
-    "kitchen",
-    "berry"
+    "strawberry",
+    "bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "description": "A dozen hulled berries with the last three still in leaf. Each is separately placeable.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

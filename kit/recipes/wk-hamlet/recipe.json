@@ -1,21 +1,24 @@
 {
   "id": "wk-hamlet",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Hamlet on a lane",
   "category": "Buildings",
+  "section": "Streets & squares",
   "description": "Five households line a winding lane. A longhouse stands between the dairy and the crosswing, facing the shepherd’s fieldstone cottage and the rose-covered catslide.",
   "tags": [
-    "village",
-    "house",
-    "lane",
-    "rural",
+    "hamlet",
+    "lane"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
     "thatch",
-    "cottage",
-    "landscape",
-    "stylized",
-    "hamlet"
+    "stone"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

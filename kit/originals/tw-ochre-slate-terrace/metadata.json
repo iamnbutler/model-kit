@@ -5,24 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Ochre slate terrace",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "ochre",
-    "slate",
-    "terrace",
-    "townhouse",
     "house",
-    "home",
-    "row",
-    "residential",
-    "shutters",
-    "chimney",
-    "red",
-    "building",
-    "architecture",
-    "exterior",
-    "town",
-    "stylized",
-    "riverside-terraces"
+    "terraced-house"
+  ],
+  "materials": [
+    "plaster",
+    "wood",
+    "slate"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "riverside-terraces",
   "description": "Ochre plaster, red shutters and a slate roof.",

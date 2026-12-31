@@ -13,20 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Two bowls of crinkled scarlet petals and a green seed pod.",
   "tags": [
-    "flowers",
     "flower",
-    "flora",
-    "wildflower",
-    "plant",
-    "environment",
-    "poppy",
-    "poppies",
-    "red",
-    "orange",
-    "scarlet",
-    "seed",
-    "capsule",
-    "meadow",
+    "poppy"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

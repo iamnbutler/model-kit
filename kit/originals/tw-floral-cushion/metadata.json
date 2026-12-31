@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Floral cushion",
   "category": "Textiles",
+  "section": "Cushions",
   "tags": [
-    "floral",
-    "cushion",
-    "cottage",
-    "stylized",
-    "pillow",
-    "bedding"
+    "cushion"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Floral cushion with a bottom-centre pivot. 65.5 × 53.2 × 34.7 cm (width, height, depth).",
   "source": "Thimblewick",

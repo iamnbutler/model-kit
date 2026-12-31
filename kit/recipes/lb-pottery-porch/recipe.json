@@ -2,29 +2,21 @@
   "id": "lb-pottery-porch",
   "name": "The pottery porch",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "shop",
-    "step",
-    "arbour",
-    "trellis",
-    "summer",
     "porch",
-    "opening",
-    "door",
-    "grape",
-    "vine",
-    "iron",
-    "terracotta",
-    "geranium",
-    "oak",
-    "timber",
-    "street",
-    "animated",
-    "low-poly",
-    "shade",
-    "distant"
+    "entrance"
   ],
-  "kind": "recipe",
+  "materials": [
+    "wood",
+    "stone",
+    "glass",
+    "iron"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

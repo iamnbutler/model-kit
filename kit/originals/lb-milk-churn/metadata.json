@@ -2,21 +2,15 @@
   "id": "lb-milk-churn",
   "name": "Two-handled milk churn",
   "category": "Containers",
+  "section": "Barrels & buckets",
   "tags": [
-    "metal",
-    "galvanised",
-    "dairy",
-    "can",
-    "lid",
-    "farm",
-    "milk",
-    "churn",
-    "tin",
+    "milk-churn"
+  ],
+  "materials": [
     "steel",
-    "delivery",
-    "loading",
-    "freight",
-    "transport",
+    "tin"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

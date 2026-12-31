@@ -7,17 +7,11 @@
   "category": "Nature",
   "section": "Trees",
   "tags": [
-    "weeping",
-    "willow",
-    "waterfront",
     "tree",
-    "foliage",
-    "canopy",
-    "leaves",
-    "green",
-    "summer",
-    "stylized",
-    "river-willows"
+    "willow"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "river-willows",
   "description": "A many-rooted willow with drooping leaflets.",

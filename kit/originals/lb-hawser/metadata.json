@@ -2,15 +2,14 @@
   "id": "lb-hawser",
   "name": "Coil of hemp rope",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "mooring",
-    "hawser",
-    "rope",
-    "coil",
-    "dock",
-    "boat",
-    "ship",
-    "rigging",
+    "rope-coil"
+  ],
+  "materials": [
+    "rope"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

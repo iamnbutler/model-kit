@@ -3,16 +3,15 @@
   "kind": "model",
   "name": "Hemstitched linen",
   "category": "Textiles",
+  "section": "Table linens",
   "tags": [
-    "handkerchief",
-    "linen",
-    "folded",
     "napkin",
-    "cloth",
-    "cream",
-    "table",
-    "dining",
-    "coast-express",
+    "handkerchief"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A lighter table-size version of folded cream linen with rolled edges. Three passes of one continuous piece of cloth.",

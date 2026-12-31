@@ -2,21 +2,15 @@
   "id": "lb-correspondence-knife",
   "name": "Marbled paper knife",
   "category": "Stationery",
+  "section": "Letters & post",
   "tags": [
-    "desk",
-    "paper",
-    "letter",
-    "mail",
-    "post",
-    "office",
-    "envelope",
-    "cutter",
-    "opener",
+    "letter-opener"
+  ],
+  "materials": [
     "steel",
-    "brass",
-    "marble",
-    "pen",
-    "tool",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

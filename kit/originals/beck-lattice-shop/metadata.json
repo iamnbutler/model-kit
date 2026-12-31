@@ -2,6 +2,7 @@
   "id": "beck-lattice-shop",
   "name": "Diamond pane tailor",
   "category": "Buildings",
+  "section": "Shops",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,23 +13,17 @@
   "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
   "description": "Brass shears hang over a tailor’s corner shop. Two rails of waistcoats sit beneath the jettied rooms and their diamond panes.",
   "tags": [
-    "tailor",
     "shop",
-    "clothing",
-    "waistcoat",
-    "shears",
-    "leaded",
-    "glass",
-    "gable",
-    "jetty",
-    "timber",
-    "beckford",
-    "building",
-    "town",
-    "village",
-    "architecture",
-    "stylized",
-    "low-poly"
+    "tailor"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
+    "glass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "preview": {
     "azimuth": 28,

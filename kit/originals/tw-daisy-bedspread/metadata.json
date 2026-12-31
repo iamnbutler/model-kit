@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Daisy bedspread",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
-    "daisy",
-    "bedspread",
-    "cottage",
-    "stylized",
-    "duvet",
-    "quilt",
-    "bedding",
-    "knitted",
-    "floral"
+    "bedspread"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Daisy bedspread with a bottom-centre pivot. 219.8 × 78.8 × 234 cm (width, height, depth).",
   "source": "Thimblewick",

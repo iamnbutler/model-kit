@@ -6,11 +6,12 @@
   "id": "mb-sawn-stump",
   "name": "Sawn stump",
   "category": "Nature",
+  "section": "Forest floor",
   "tags": [
-    "tree",
-    "stump",
-    "moss",
-    "roots"
+    "stump"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "Exposed heartwood, moss and a spreading root flare. Pivot at soil level.",
   "license": "CC0-1.0",

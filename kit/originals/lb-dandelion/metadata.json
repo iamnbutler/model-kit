@@ -13,19 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Golden heads above a rosette of notched leaves.",
   "tags": [
-    "flowers",
     "flower",
-    "flora",
-    "wildflower",
-    "plant",
-    "environment",
-    "meadow",
-    "dandelion",
-    "yellow",
-    "seed",
-    "clock",
-    "puffball",
-    "weeds",
+    "dandelion"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

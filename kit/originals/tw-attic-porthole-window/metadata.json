@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Attic porthole window",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "attic",
-    "porthole",
     "window",
-    "round",
-    "glass",
-    "circular",
-    "light",
-    "gable",
-    "frame",
+    "porthole"
+  ],
+  "materials": [
+    "wood",
+    "glass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A round attic light with a timber crossbar.",

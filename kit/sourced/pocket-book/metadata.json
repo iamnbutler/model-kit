@@ -5,12 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Pocket book",
   "category": "Stationery",
+  "section": "Books & journals",
   "description": "A small clothbound volume for a narrow shelf.",
   "tags": [
-    "pocket",
-    "book",
+    "book"
+  ],
+  "materials": [
     "paper",
-    "detailed"
+    "fabric"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers, Lantern 01 by Rajil Jose Macatangay.",

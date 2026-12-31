@@ -14,16 +14,9 @@
   "description": "Four ways across a grassy clearing. Four-metre square centred at grass level. Rotate in quarter turns.",
   "tags": [
     "path",
-    "trail",
-    "footpath",
-    "terrain",
-    "tile",
-    "road",
-    "paving",
-    "flagstone",
-    "modular",
-    "grass",
-    "environment",
+    "crossroads"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

@@ -4,16 +4,14 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Trailing ivy",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Vines",
   "tags": [
-    "trailing",
-    "ivy",
     "vine",
-    "hanging",
-    "leaf",
-    "plant",
-    "stylized",
-    "market"
+    "ivy"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Trailing ivy with a bottom-centre pivot. 199.9 × 129.2 × 35.6 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

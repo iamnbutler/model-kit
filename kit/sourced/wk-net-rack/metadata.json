@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Net drying rack",
   "category": "Waterfront",
+  "section": "Fishing",
   "tags": [
-    "net",
-    "rack",
-    "fishing",
-    "drying",
-    "floats",
-    "harbour",
-    "waterfront",
-    "dock",
+    "net-rack"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two lengths of open mesh with cork floats hang from a painted timber frame.",

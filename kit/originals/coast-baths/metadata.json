@@ -3,19 +3,16 @@
   "kind": "model",
   "name": "Lodgings above the baths",
   "category": "Buildings",
+  "section": "Inns & lodging",
   "tags": [
-    "bathing",
-    "sea",
-    "baths",
-    "arcade",
-    "lodging",
-    "waterfront",
-    "loggia",
-    "hotel",
-    "terrace",
-    "mosaic",
-    "seaside",
-    "coast-express",
+    "bathhouse",
+    "lodging"
+  ],
+  "materials": [
+    "plaster",
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Three open arches across a tiled promenade, a fanlight door and two arched lights beneath a shuttered lodging.",

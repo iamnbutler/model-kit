@@ -5,12 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Stone shot",
   "category": "Equipment",
+  "section": "Arms & armour",
   "tags": [
+    "ammunition"
+  ],
+  "materials": [
     "stone",
-    "shot",
-    "pile",
-    "castle",
-    "siege",
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Pyramidal stack of stone shot on squared timber sleepers.",

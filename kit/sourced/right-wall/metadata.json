@@ -5,15 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Panelled right wall",
   "category": "Architecture",
+  "section": "Walls",
   "description": "A timber room section with its installation pivot.",
   "tags": [
-    "panelled",
-    "right",
-    "wall",
-    "interior",
-    "wood",
-    "modular",
-    "detailed"
+    "wall"
+  ],
+  "materials": [
+    "wood"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Plastered Wall 03 by Rob Tuytel, Distressed Painted Planks by Rob Tuytel.",

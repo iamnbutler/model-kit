@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Dock post",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
     "dock",
-    "post",
-    "mooring",
-    "pile",
-    "timber",
-    "bollard",
-    "harbour",
-    "waterfront",
+    "post"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A single octagonal mooring pile with painted bands and an iron collar.",

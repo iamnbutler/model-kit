@@ -4,14 +4,13 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Layered pine",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Trees",
   "tags": [
-    "layered",
-    "pine",
-    "conifer",
-    "evergreen",
     "tree",
-    "forest",
+    "pine"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

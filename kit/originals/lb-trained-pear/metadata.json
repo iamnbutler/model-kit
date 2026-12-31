@@ -4,20 +4,10 @@
   "category": "Nature",
   "section": "Trees",
   "tags": [
-    "dormant",
-    "twig",
-    "espalier",
     "tree",
-    "winter",
-    "orchard",
-    "garden",
-    "wall",
-    "fruit",
-    "pear",
-    "cordon",
-    "branch",
-    "trained",
-    "leafless",
+    "espalier"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -2,17 +2,21 @@
   "id": "vale-dressing-table",
   "name": "Dressing table with scent bottles",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "mirror",
-    "dressing",
-    "vanity",
-    "perfume",
-    "comb",
-    "jewellery",
-    "brush"
+    "dressing-table"
+  ],
+  "materials": [
+    "wood",
+    "glass",
+    "stone",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "An oval looking glass and three scent bottles with a pair of loose hoops.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

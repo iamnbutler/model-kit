@@ -12,21 +12,13 @@
     "elevation": 24
   },
   "name": "Footed ash ware board",
-  "category": "Furniture",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "board",
-    "ware",
-    "stand",
-    "drying",
-    "pots",
-    "pottery",
-    "ceramic",
-    "ash",
-    "feet",
-    "wood",
-    "shop",
-    "plinth",
-    "display"
+    "drying-board"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "A footed drying stand with a flat surface, eased edge, four side pins and fine ash grain.",
   "placement": {

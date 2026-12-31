@@ -2,22 +2,15 @@
   "id": "lb-rill-end",
   "name": "End flag with two gulley traps",
   "category": "Architecture",
+  "section": "Roads & paving",
   "tags": [
-    "stairs",
     "drain",
-    "gully",
-    "rain",
-    "gutter",
-    "trap",
-    "grate",
-    "stone",
-    "flag",
-    "street",
-    "lane",
-    "crossfall",
-    "limestone",
-    "end",
-    "cap",
+    "grate"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

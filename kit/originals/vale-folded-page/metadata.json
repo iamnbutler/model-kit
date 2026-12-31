@@ -2,14 +2,12 @@
   "id": "vale-folded-page",
   "name": "Creased reading copy",
   "category": "Stationery",
+  "section": "Letters & post",
   "tags": [
-    "paper",
-    "letter",
-    "page",
-    "folded",
-    "notes",
-    "copy",
-    "score"
+    "page"
+  ],
+  "materials": [
+    "paper"
   ],
   "description": "A folded leaf propped open. Both faces are unlettered.",
   "kind": "model",

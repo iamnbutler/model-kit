@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Cream teacup",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "cream",
     "teacup",
-    "tea",
-    "mug",
-    "cup",
-    "filled",
-    "drink",
-    "pottery",
+    "cup"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A tapered cream cup filled with tea.",

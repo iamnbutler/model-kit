@@ -2,24 +2,20 @@
   "id": "lb-call-at-door",
   "name": "Calling at the blue door",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "fan",
-    "knocker",
-    "entry",
     "door",
-    "hardware",
-    "late",
-    "brass",
-    "bell",
-    "animated",
-    "lamp",
-    "residence",
-    "panels",
-    "letter",
-    "plate",
+    "knocker"
+  ],
+  "materials": [
+    "wood",
+    "stone",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

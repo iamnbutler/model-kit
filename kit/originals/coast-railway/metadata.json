@@ -3,17 +3,17 @@
   "kind": "model",
   "name": "Ballasted railway track",
   "category": "Transport",
+  "section": "Railways",
   "tags": [
-    "train",
-    "rail",
-    "track",
     "railway",
-    "ties",
-    "sleeper",
-    "ballast",
-    "modular",
-    "bridge",
-    "coast-express",
+    "track"
+  ],
+  "materials": [
+    "wood",
+    "metal",
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Twelve metres with twenty sleepers. The 65 mm rail heads have a 1.435 m inside gap.",

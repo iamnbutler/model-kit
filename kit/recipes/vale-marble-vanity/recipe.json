@@ -1,18 +1,23 @@
 {
   "id": "vale-marble-vanity",
   "name": "Marble washstand with brass taps",
-  "category": "Furniture",
+  "category": "Household",
+  "section": "Bath & washroom",
   "tags": [
     "washstand",
-    "basin",
-    "bathroom",
-    "towel",
-    "marble",
-    "brass",
-    "soap"
+    "basin"
+  ],
+  "materials": [
+    "ceramic",
+    "stone",
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "description": "Washstand, bridge tap, fresh towels and shell soap on a glazed rack.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

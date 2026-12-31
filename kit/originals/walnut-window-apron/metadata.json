@@ -2,6 +2,7 @@
   "id": "walnut-window-apron",
   "kind": "model",
   "category": "Architecture",
+  "section": "Windows",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,16 +19,12 @@
     "elevation": 16
   },
   "tags": [
-    "walnut",
-    "railway",
-    "train",
-    "apron",
-    "moulding",
-    "panels",
-    "cutaway",
-    "sill",
-    "dado",
-    "panelling"
+    "window",
+    "apron"
+  ],
+  "materials": [
+    "wood",
+    "gold"
   ],
   "placement": {
     "Origin": "At floor level on the mounting wall",

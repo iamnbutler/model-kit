@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Corbelled corner turret",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "turret",
-    "corner",
-    "tower",
-    "roof",
-    "drum",
-    "pennant",
-    "timber",
-    "oriel",
+    "turret"
+  ],
+  "materials": [
+    "wood",
+    "clay"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "One or two tiers of casements above a stepped corbel. A pennant flies from the clay cone.",

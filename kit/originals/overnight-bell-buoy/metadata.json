@@ -2,23 +2,19 @@
   "id": "overnight-bell-buoy",
   "name": "Bell buoy",
   "category": "Waterfront",
+  "section": "Mooring",
   "kind": "model",
   "origin": "original",
   "tags": [
-    "buoy",
-    "bell",
+    "buoy"
+  ],
+  "materials": [
+    "wood",
     "brass",
-    "float",
-    "beacon",
-    "harbour",
-    "river",
-    "navigation",
-    "lantern",
-    "signal",
-    "yellow",
-    "animation",
-    "low-poly",
-    "oxbow"
+    "enamel"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "scale": "Metres, Y up.",
   "description": "A brass bell hangs under a blue iron arch above a planked deck. A grab line circles the butter yellow and ivory float. Faces +X with the pivot at the centre of the waterline.",

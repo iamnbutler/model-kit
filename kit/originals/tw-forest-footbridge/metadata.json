@@ -4,18 +4,17 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Forest footbridge",
-  "category": "Waterfront",
+  "category": "Architecture",
+  "section": "Bridges",
   "tags": [
-    "forest",
-    "footbridge",
-    "wood",
-    "timber",
     "bridge",
-    "crossing",
-    "river",
-    "walkway",
-    "rope",
-    "posts",
+    "footbridge"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A bowed timber footbridge with posts and rope lashings.",

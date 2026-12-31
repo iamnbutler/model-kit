@@ -5,14 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Curved slat bench",
   "category": "Furniture",
+  "section": "Seating",
   "description": "Curved slat bench for a vaulted hall.",
   "tags": [
-    "curved",
-    "slat",
-    "bench",
-    "seat",
-    "wood",
-    "detailed"
+    "bench"
+  ],
+  "materials": [
+    "wood"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

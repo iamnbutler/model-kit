@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Reading lamp",
   "category": "Lighting",
+  "section": "Table lamps",
   "tags": [
-    "reading",
     "lamp",
-    "cottage",
-    "stylized",
-    "desk",
-    "light"
+    "desk-lamp"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Reading lamp with a bottom-centre pivot. 45 × 57.4 × 45 cm (width, height, depth).",
   "source": "Thimblewick",

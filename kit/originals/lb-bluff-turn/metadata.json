@@ -13,21 +13,13 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Exposed stone and small flowers. A 4 m square. Outside corner. The −X, −Z corner is 2 m high. Join bluffs at the two adjacent edges.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
     "cliff",
-    "crag",
-    "ledge",
-    "rock",
-    "bluff",
-    "wall",
-    "steep",
-    "shelf",
-    "geology",
-    "stone",
-    "tile",
+    "corner"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

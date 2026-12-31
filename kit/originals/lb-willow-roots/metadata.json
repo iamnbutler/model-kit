@@ -13,24 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Small wavelets catch the light. A cut willow sends new shoots above a tangle of exposed roots. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "shore",
-    "lake",
-    "beach",
-    "water",
-    "edge",
-    "riverbank",
-    "coast",
     "bank",
-    "tile",
-    "root",
-    "stump",
-    "willow",
-    "tree",
-    "eroded",
+    "roots"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

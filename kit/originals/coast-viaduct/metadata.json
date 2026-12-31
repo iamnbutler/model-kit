@@ -3,17 +3,15 @@
   "kind": "model",
   "name": "Ashlar viaduct span",
   "category": "Architecture",
+  "section": "Bridges",
   "tags": [
-    "rail",
-    "train",
-    "viaduct",
     "bridge",
-    "arch",
-    "stone",
-    "limestone",
-    "railway",
-    "modular",
-    "coast-express",
+    "viaduct"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A load-bearing arch with a deep keystone, projecting spring courses and coping. Repeat at 12 m intervals on X.",

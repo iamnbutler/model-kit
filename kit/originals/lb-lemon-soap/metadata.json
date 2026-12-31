@@ -1,19 +1,12 @@
 {
   "id": "lb-lemon-soap",
   "name": "Lemon soap",
-  "category": "Kitchen",
+  "category": "Household",
+  "section": "Bath & washroom",
   "tags": [
-    "lemon",
-    "soap",
-    "bath",
-    "wash",
-    "basin",
-    "bathroom",
-    "yellow",
-    "toiletry",
-    "bar",
-    "stamp",
-    "star",
+    "soap"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

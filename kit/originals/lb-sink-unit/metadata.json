@@ -2,20 +2,15 @@
   "id": "lb-sink-unit",
   "name": "Scullery base cabinet",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
     "cabinet",
-    "sink",
-    "base",
-    "kitchen",
-    "butler",
-    "basin",
-    "cupboard",
-    "green",
-    "oak",
-    "ash",
-    "pine",
-    "doors",
-    "utility",
+    "sink-unit"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

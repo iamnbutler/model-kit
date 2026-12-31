@@ -2,14 +2,12 @@
   "id": "vale-dividers",
   "name": "Brass chart dividers",
   "category": "Stationery",
+  "section": "Charts & maps",
   "tags": [
-    "map",
-    "divider",
-    "drafting",
-    "compass",
-    "brass",
-    "drawing",
-    "measurement"
+    "dividers"
+  ],
+  "materials": [
+    "brass"
   ],
   "description": "Two needle points and a screw adjuster. Set flat on the paper, hinge at the upper end.",
   "kind": "model",

@@ -1,19 +1,20 @@
 {
   "id": "firewood-stack",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Firewood stack",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Hearth & firewood",
   "description": "Nine cut logs stacked in staggered rows.",
   "tags": [
-    "firewood",
-    "stack",
-    "timber",
-    "wood",
-    "log",
-    "kindling",
-    "pile"
+    "firewood"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

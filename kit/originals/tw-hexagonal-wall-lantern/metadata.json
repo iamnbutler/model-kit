@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Hexagonal wall lantern",
   "category": "Lighting",
+  "section": "Wall lights",
   "tags": [
-    "hexagonal",
-    "wall",
     "lantern",
-    "lamp",
-    "sconce",
-    "light",
-    "hanging",
+    "sconce"
+  ],
+  "materials": [
     "brass",
+    "glass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A six-sided amber lantern with a projecting bracket.",

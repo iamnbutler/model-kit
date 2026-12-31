@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Plum tea chair",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "plum",
-    "tea",
-    "chair",
-    "seat",
-    "cushion",
-    "timber",
-    "dining",
-    "teal",
+    "chair"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A straight-backed chair with a round teal cushion.",

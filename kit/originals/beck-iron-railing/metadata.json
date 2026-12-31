@@ -2,6 +2,7 @@
   "id": "beck-iron-railing",
   "name": "Gilt-tipped iron railing",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -11,18 +12,15 @@
   "source": "builders/models/beck_streets.py",
   "provenance": "Original procedural geometry and finishes made for Model Kit.",
   "tags": [
-    "beckford",
-    "street",
-    "low-poly",
-    "stylized",
-    "railings",
-    "fence",
-    "rail",
-    "stair",
-    "guard",
-    "wrought",
+    "railing"
+  ],
+  "materials": [
     "iron",
-    "balustrade"
+    "brass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Curved iron bars enclose tiny brass lozenges between collared posts and a double handrail.",
   "notes": "Run along X. Set the pivot at the lower walking level. Allow 0.08 m either side of the centreline.",

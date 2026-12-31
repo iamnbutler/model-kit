@@ -14,16 +14,9 @@
   "description": "Climb one metre from +Z to −Z. Four-metre square centred at grass level. Rotate in quarter turns.",
   "tags": [
     "path",
-    "trail",
-    "footpath",
-    "terrain",
-    "tile",
-    "road",
-    "paving",
-    "flagstone",
-    "modular",
-    "grass",
-    "environment",
+    "slope"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

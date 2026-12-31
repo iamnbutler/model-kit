@@ -2,18 +2,14 @@
   "id": "lb-linen-slip",
   "name": "Linen cover for a chaise",
   "category": "Textiles",
+  "section": "Cushions",
   "tags": [
-    "chaise",
-    "throw",
-    "cloth",
-    "sheet",
-    "washable",
-    "linen",
-    "seat",
-    "draped",
-    "daybed",
-    "hem",
-    "curtain",
+    "chair-cover"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

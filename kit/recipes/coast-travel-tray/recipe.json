@@ -1,21 +1,21 @@
 {
   "id": "coast-travel-tray",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Citrus on walnut",
-  "category": "Furniture",
+  "category": "Vignettes",
+  "section": "Meals & drinks",
   "tags": [
-    "tray",
-    "table",
-    "citrus",
-    "soda",
-    "tangerine",
     "drink",
-    "glasses",
-    "peel",
-    "railway",
-    "compartment",
-    "still-life",
-    "coast-express",
+    "table",
+    "sunglasses"
+  ],
+  "materials": [
+    "glass",
+    "wood",
+    "brass",
+    "plastic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "The fluted glass and its garnish share a pivot. A fine linen fold lifts the strip of peel off the walnut.",

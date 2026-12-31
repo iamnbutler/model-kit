@@ -2,17 +2,16 @@
   "id": "coast-coach-ceiling",
   "kind": "model",
   "name": "Panelled carriage ceiling",
-  "category": "Architecture",
+  "category": "Transport",
+  "section": "Trains",
   "tags": [
-    "train",
-    "wood",
-    "ceiling",
-    "roof",
-    "interior",
-    "walnut",
-    "coffer",
-    "room",
-    "coast-express",
+    "carriage",
+    "ceiling"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Drop over the saloon to close the cutaway. The pivot is on the floor under the window.",

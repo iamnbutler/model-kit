@@ -2,15 +2,12 @@
   "id": "vale-desk-paper",
   "name": "Paper with a pencilled margin",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
-    "paper",
-    "letter",
-    "copy",
-    "notebook",
-    "handwriting",
-    "pencil",
-    "receipt",
-    "invoice"
+    "page"
+  ],
+  "materials": [
+    "paper"
   ],
   "description": "A curled leaf with three groups of short lines and two hands in the margin. Nonverbal pen marks.",
   "kind": "model",

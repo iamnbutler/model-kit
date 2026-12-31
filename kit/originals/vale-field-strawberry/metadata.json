@@ -2,13 +2,9 @@
   "id": "vale-field-strawberry",
   "name": "Field strawberry",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "strawberry",
-    "fruit",
-    "red",
-    "berry",
-    "leaves",
-    "breakfast"
+    "strawberry"
   ],
   "description": "Hand-painted achenes and a green cap. Position on the berry tip.",
   "kind": "model",

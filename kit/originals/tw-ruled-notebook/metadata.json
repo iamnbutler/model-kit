@@ -5,19 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Ruled notebook",
   "category": "Stationery",
+  "section": "Books & journals",
   "description": "Open leather notebook with hand-drawn pen strokes, ruled cream paper, brass spine bands and a cloth marker.",
   "tags": [
-    "ruled",
-    "notebook",
-    "book",
-    "sketchbook",
-    "journal",
-    "diary",
+    "notebook"
+  ],
+  "materials": [
     "paper",
-    "red",
-    "writing",
-    "leather",
-    "open",
+    "leather"
+  ],
+  "styles": [
     "stylized"
   ],
   "source": "Thimblewick",

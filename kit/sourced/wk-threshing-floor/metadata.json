@@ -5,19 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Threshing circle",
   "category": "Garden",
+  "section": "Farm equipment",
   "description": "A straw-strewn circle of fitted flagstones ringed with a raised kerb.",
   "tags": [
-    "ground",
-    "farm",
-    "floor",
+    "threshing-floor"
+  ],
+  "materials": [
     "stone",
-    "paving",
-    "threshing",
-    "grain",
-    "straw",
-    "harvest",
-    "yard",
-    "world-kit",
+    "straw"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

@@ -13,13 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Broad arching blades shelter a group of brown spikes. Plant at the waterline.",
   "tags": [
-    "grass",
-    "grasses",
-    "meadow",
-    "tuft",
-    "groundcover",
-    "environment",
-    "sedge",
+    "sedge"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

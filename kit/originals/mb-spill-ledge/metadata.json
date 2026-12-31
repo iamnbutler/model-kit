@@ -6,11 +6,13 @@
   "id": "mb-spill-ledge",
   "name": "Wet spill ledge",
   "category": "Terrain",
+  "section": "Cliffs & caves",
   "tags": [
     "rock",
-    "waterfall",
-    "gritstone",
     "ledge"
+  ],
+  "materials": [
+    "stone"
   ],
   "description": "Dark water-worn ledges dip across a shelf. Front toward +Z. Sink the open base into the riverbed.",
   "license": "CC0-1.0",

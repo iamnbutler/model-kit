@@ -2,18 +2,16 @@
   "id": "lb-street-shell",
   "name": "Ground floor with shop opening",
   "category": "Architecture",
+  "section": "Rooms",
   "tags": [
-    "terrace",
-    "shopfront",
-    "corner",
-    "artisan",
-    "passage",
-    "2m",
-    "room",
-    "street",
-    "shell",
-    "walls",
-    "floor",
+    "storey",
+    "room-shell"
+  ],
+  "materials": [
+    "plaster",
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

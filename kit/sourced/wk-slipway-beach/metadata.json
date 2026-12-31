@@ -5,15 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Boatyard foreshore",
   "category": "Waterfront",
+  "section": "Slipways",
   "tags": [
-    "beach",
-    "boatyard",
-    "shingle",
-    "sand",
-    "slipway",
-    "shore",
-    "mud",
-    "harbour",
+    "foreshore"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Packed sand and mud under the ways with a low bank of wet shingle at the far end.",

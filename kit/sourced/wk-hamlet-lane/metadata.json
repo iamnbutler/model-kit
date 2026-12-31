@@ -5,15 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Winding hamlet lane",
   "category": "Terrain",
+  "section": "Ground surfaces",
   "tags": [
-    "village",
-    "track",
-    "grass",
-    "path",
-    "garden",
-    "rural",
-    "lane",
-    "landscape",
+    "lane"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Five flag paths meet a 3.4 m earth lane between gardens and worn farmyards.",

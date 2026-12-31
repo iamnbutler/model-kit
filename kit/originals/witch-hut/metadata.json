@@ -3,6 +3,7 @@
   "id": "witch-hut",
   "name": "Witch’s hat hut",
   "category": "Buildings",
+  "section": "Cottages",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,20 +13,17 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "A crooked timber cabin under a shingled witch’s hat, with a buckled band and a moon hanging from the tip. The open workshop on +X has a clear floor at Y = 0.18 m. The door faces +Z and has a flap for the cat.",
   "tags": [
-    "witch",
-    "house",
-    "cottage",
-    "cabin",
-    "crooked",
-    "hat",
-    "shingle",
-    "alchemy",
-    "workshop",
-    "chimney",
-    "spooky",
-    "fantasy",
+    "hut",
+    "witch"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 25,

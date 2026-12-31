@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Quill and inkwell",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
     "quill",
-    "inkwell",
-    "feather",
-    "ink",
-    "pen",
-    "writing",
-    "pot",
+    "inkwell"
+  ],
+  "materials": [
+    "feather"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A pale quill in a dark octagonal inkpot.",

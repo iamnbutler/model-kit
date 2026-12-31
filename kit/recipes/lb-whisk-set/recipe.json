@@ -1,23 +1,22 @@
 {
   "id": "lb-whisk-set",
   "name": "Broom and pan",
-  "category": "Tools",
+  "category": "Vignettes",
+  "section": "Tools & crafts",
   "tags": [
     "broom",
-    "whisk",
-    "dustpan",
-    "cleaning",
-    "set",
-    "rush",
+    "dustpan"
+  ],
+  "materials": [
     "clay",
-    "trimming",
     "enamel",
-    "brush",
-    "workshop",
-    "floor",
+    "wood",
+    "straw"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

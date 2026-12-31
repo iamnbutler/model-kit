@@ -1,24 +1,15 @@
 {
   "id": "lb-shell-button",
   "name": "Two-hole shell button",
-  "category": "Objects",
+  "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "button",
-    "pearl",
-    "shell",
-    "fastening",
-    "two",
-    "holes",
-    "sewn",
-    "sewing",
-    "tiny",
-    "spare",
-    "clothes",
-    "costume",
-    "stitch",
-    "polished",
-    "nacre",
-    "cream",
+    "button"
+  ],
+  "materials": [
+    "shell"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -2,19 +2,17 @@
   "id": "lb-scale-shopfront",
   "name": "Shop window with scale tiles",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "street",
-    "shop",
     "window",
-    "storefront",
-    "tile",
-    "glazed",
-    "green",
+    "shopfront"
+  ],
+  "materials": [
+    "glass",
     "ceramic",
-    "terrace",
-    "facade",
-    "mullion",
-    "muntin",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

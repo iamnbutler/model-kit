@@ -2,24 +2,17 @@
   "id": "lb-oak-rain-butt",
   "name": "Oak rain butt",
   "category": "Containers",
+  "section": "Barrels & buckets",
   "tags": [
-    "rain",
-    "barrel",
-    "tub",
-    "garden",
-    "tap",
-    "spigot",
-    "vessel",
-    "staves",
-    "oak",
-    "water",
-    "cooper",
-    "brass",
+    "rain-barrel",
+    "barrel"
+  ],
+  "materials": [
+    "wood",
     "iron",
-    "hoop",
-    "yard",
-    "catchment",
-    "gutter",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

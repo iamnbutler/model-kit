@@ -1,19 +1,22 @@
 {
   "id": "watch-room",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Watch room",
-  "category": "Architecture",
+  "category": "Interiors",
+  "section": "Rooms",
   "description": "A furnished cutaway with a writing table, window bay, chart rack and built-in berth. Each part can be reused independently.",
   "tags": [
-    "watch",
-    "room",
-    "furnished",
-    "bedroom",
-    "office",
     "cabin",
-    "cutaway"
+    "berth",
+    "desk"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "paper",
+    "brass"
   ],
   "parts": [
     {

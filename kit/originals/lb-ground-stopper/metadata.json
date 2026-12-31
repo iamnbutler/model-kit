@@ -2,18 +2,15 @@
   "id": "lb-ground-stopper",
   "name": "Ground ink stopper",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
-    "ink",
-    "black",
+    "ink-stopper"
+  ],
+  "materials": [
     "glass",
-    "pen",
-    "stationery",
-    "bottle",
-    "cap",
-    "plug",
-    "finial",
-    "brass",
-    "writing",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

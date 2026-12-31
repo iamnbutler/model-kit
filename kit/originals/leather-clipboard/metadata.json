@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Leather clipboard",
   "category": "Stationery",
+  "section": "Desk accessories",
   "description": "A tooled backing with a narrow border and a rolled brass spring clip.",
   "tags": [
+    "clipboard"
+  ],
+  "materials": [
     "leather",
-    "clipboard",
-    "paper",
-    "stationery",
-    "brass",
-    "detailed"
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

@@ -4,14 +4,17 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Knight monument",
-  "category": "Garden",
+  "category": "Signs & decor",
+  "section": "Monuments",
   "tags": [
-    "knight",
     "statue",
-    "memorial",
-    "castle",
+    "monument"
+  ],
+  "materials": [
     "stone",
-    "armour",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A stone knight rests both hands on a sword above a brass plaque and a stepped plinth.",

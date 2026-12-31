@@ -5,18 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Salvaged ship timbers",
   "category": "Waterfront",
+  "section": "Boat parts",
   "tags": [
-    "salvaged",
-    "timber",
-    "salvage",
-    "hull",
-    "lumber",
-    "planks",
     "ship",
-    "boards",
-    "harbour",
-    "waterfront",
-    "dock",
+    "salvage"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Frames and knees salvaged from a ship lie on a pile of old planks.",

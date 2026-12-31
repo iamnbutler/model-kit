@@ -5,12 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Water gate",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "river",
-    "water",
-    "grille",
-    "gate",
-    "castle",
+    "gate"
+  ],
+  "materials": [
+    "stone",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A stepped arch with a partial grille above a river channel.",

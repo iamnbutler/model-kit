@@ -19,15 +19,10 @@
     "elevation": 17
   },
   "tags": [
-    "rock",
-    "slate",
-    "shelf",
-    "ledge",
-    "reef",
-    "pond",
-    "water",
-    "river",
-    "submerged"
+    "ledge"
+  ],
+  "materials": [
+    "stone"
   ],
   "placement": {
     "Origin": "Water level over the reed seat",

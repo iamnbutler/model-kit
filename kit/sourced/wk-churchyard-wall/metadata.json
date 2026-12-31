@@ -5,18 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Coped garden wall",
   "category": "Architecture",
+  "section": "Walls",
   "description": "A 2.5 m run of coursed stone with alternating joints and a projecting coping on both sides.",
   "tags": [
-    "wall",
-    "masonry",
-    "garden",
-    "boundary",
-    "churchyard",
-    "stone",
-    "coping",
-    "village",
-    "modular",
-    "world-kit",
+    "wall"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

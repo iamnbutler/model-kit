@@ -1,18 +1,24 @@
 {
   "id": "duck-and-dishes",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Duck and dishes",
-  "category": "Furniture",
+  "category": "Vignettes",
+  "section": "Still life",
   "description": "A carved rocking duck next to a stack of blue-rimmed plates.",
   "tags": [
-    "duck",
-    "dishes",
-    "plate",
-    "toy",
-    "table",
-    "wooden"
+    "side-table",
+    "toy-duck",
+    "plate"
+  ],
+  "materials": [
+    "wood",
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "parts": [
     {

@@ -2,6 +2,7 @@
   "id": "beck-flint-shop",
   "name": "Golden quill stationer",
   "category": "Buildings",
+  "section": "Shops",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,21 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
   "description": "A gilt quill hangs from a knapped flint shop with buff corner stones and bound ledgers in the window.",
   "tags": [
-    "flint",
-    "bookshop",
     "shop",
-    "stationer",
-    "quill",
-    "books",
+    "stationer"
+  ],
+  "materials": [
     "stone",
-    "sash",
-    "beckford",
-    "building",
-    "town",
-    "village",
-    "architecture",
-    "stylized",
-    "low-poly"
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "preview": {
     "azimuth": 24,

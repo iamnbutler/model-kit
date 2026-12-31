@@ -2,21 +2,20 @@
   "id": "lb-morning-shutters",
   "name": "Opening the shutters",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "morning",
-    "folding",
-    "sash",
     "window",
-    "home",
-    "room",
-    "town",
-    "light",
-    "geranium",
-    "animated",
-    "shutter",
+    "shutter"
+  ],
+  "materials": [
+    "wood",
+    "glass",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -13,24 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Falling spray and ripples on a four-second loop. A high chute splits around a pinnacle and drops into a rocky bowl. 8 m square. Brook enters at −Z, 4 m up. Exit at +Z, bank level.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "stream",
-    "river",
-    "brook",
-    "water",
-    "rapids",
-    "alpine",
-    "tile",
-    "waterfall",
-    "large",
-    "split",
-    "curtain",
-    "plunge",
-    "gorge",
-    "slate",
+    "waterfall"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

@@ -3,18 +3,14 @@
   "kind": "model",
   "name": "Slatted privacy blind",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "tags": [
-    "venetian",
-    "shutter",
-    "blind",
-    "privacy",
-    "curtain",
-    "shade",
-    "railway",
-    "pull",
-    "cord",
-    "louvres",
-    "coast-express",
+    "blind"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Twenty-four woven strips with narrow light gaps. The pivot is at the centre of the fixed head rail.",

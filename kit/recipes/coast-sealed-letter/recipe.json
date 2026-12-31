@@ -1,18 +1,19 @@
 {
   "id": "coast-sealed-letter",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Sealed letter",
   "category": "Stationery",
+  "section": "Letters & post",
   "tags": [
     "letter",
     "envelope",
-    "wax",
-    "seal",
+    "seal"
+  ],
+  "materials": [
     "paper",
-    "stationery",
-    "correspondence",
-    "folded",
-    "coast-express",
+    "wax"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A letter folded in thirds, inside a lined envelope. The separate red wax impression straddles the flap.",

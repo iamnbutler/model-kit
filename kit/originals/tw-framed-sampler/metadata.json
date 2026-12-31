@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Framed sampler",
   "category": "Signs & decor",
+  "section": "Frames & artwork",
   "tags": [
-    "framed",
-    "sampler",
-    "cottage",
-    "stylized",
-    "star",
-    "fabric",
-    "hanging"
+    "sampler"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Framed sampler with a bottom-centre pivot. 60.2 × 47.8 × 4.7 cm (width, height, depth).",
   "source": "Thimblewick",

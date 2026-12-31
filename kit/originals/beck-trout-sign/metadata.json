@@ -2,6 +2,7 @@
   "id": "beck-trout-sign",
   "name": "Gilt trout hanging sign",
   "category": "Signs & decor",
+  "section": "Signs",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,20 +13,15 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
   "description": "A carved trout on both faces of a cut board, hung from a scrolled iron bracket.",
   "tags": [
-    "beckford",
-    "trout",
-    "fish",
     "sign",
-    "hanging",
-    "wall",
-    "pub",
-    "inn",
-    "brass",
-    "gold",
-    "bracket",
-    "shop",
+    "hanging-sign"
+  ],
+  "materials": [
+    "wood",
     "iron",
-    "river",
+    "gold"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

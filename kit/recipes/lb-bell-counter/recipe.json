@@ -2,21 +2,20 @@
   "id": "lb-bell-counter",
   "name": "Pottery sales counter",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "shop",
-    "pottery",
-    "store",
     "counter",
+    "shop-counter"
+  ],
+  "materials": [
     "ceramic",
-    "display",
-    "bell",
-    "shopkeeper",
-    "retail",
-    "merchant",
-    "sales",
+    "brass",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

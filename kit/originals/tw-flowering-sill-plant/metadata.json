@@ -5,14 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Flowering sill plant",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "flowering",
-    "sill",
-    "plant",
-    "cottage",
-    "stylized",
-    "pot",
-    "blossom"
+    "potted-plant",
+    "houseplant"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Flowering sill plant with a bottom-centre pivot. 42 × 34.7 × 42 cm (width, height, depth).",
   "source": "Thimblewick",

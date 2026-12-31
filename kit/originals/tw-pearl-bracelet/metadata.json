@@ -4,16 +4,17 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Pearl bracelet",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Jewellery",
   "tags": [
+    "bracelet"
+  ],
+  "materials": [
     "pearl",
-    "bracelet",
-    "cottage",
-    "stylized",
-    "jewelry",
-    "gold",
-    "bangle",
-    "beads"
+    "gold"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Pearl bracelet with a bottom-centre pivot. 14.2 × 2 × 14 cm (width, height, depth).",
   "source": "Thimblewick",

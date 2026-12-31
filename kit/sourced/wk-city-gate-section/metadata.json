@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "City gate sections",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "city",
-    "gatehouse",
-    "span",
-    "arch",
-    "drum",
-    "gate",
-    "castle",
+    "gate"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two arched halves, straight extensions and a crest to widen the twin tower gate.",

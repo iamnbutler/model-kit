@@ -5,25 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Potter’s cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "potter",
-    "cottage",
-    "home",
     "house",
-    "village",
-    "chimney",
-    "tiled",
-    "roof",
-    "teal",
-    "pottery",
-    "awning",
-    "workshop",
-    "striped",
-    "building",
-    "architecture",
-    "exterior",
-    "stylized",
-    "awning-cottages"
+    "cottage"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "awning-cottages",
   "description": "A teal canopy, striped window boxes and a painted arched door.",

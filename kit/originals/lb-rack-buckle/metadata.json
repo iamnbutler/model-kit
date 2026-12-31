@@ -2,17 +2,15 @@
   "id": "lb-rack-buckle",
   "name": "Leather rack tie",
   "category": "Transport",
+  "section": "Carts & bicycles",
   "tags": [
-    "luggage",
-    "carrier",
     "bicycle",
-    "bike",
-    "cargo",
-    "strap",
-    "leather",
-    "buckle",
-    "rack",
-    "clip",
+    "rack-strap"
+  ],
+  "materials": [
+    "leather"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

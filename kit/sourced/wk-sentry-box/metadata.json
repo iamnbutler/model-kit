@@ -5,13 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Timber sentry box",
   "category": "Buildings",
+  "section": "Fortifications",
   "tags": [
-    "guard",
-    "box",
-    "sentry",
-    "lantern",
-    "castle",
-    "building",
+    "sentry-box"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A boarded guard post with three sight slots, a corner lantern and a shield in the gable.",

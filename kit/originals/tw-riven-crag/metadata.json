@@ -7,15 +7,13 @@
   "category": "Nature",
   "section": "Rocks",
   "tags": [
-    "riven",
-    "crag",
-    "stone",
-    "cliff",
-    "rock",
-    "high",
-    "outcrop",
-    "stylized",
-    "standing-stones"
+    "crag"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "standing-stones",
   "description": "A faceted rock with a painted surface fitted to its individual faces.",

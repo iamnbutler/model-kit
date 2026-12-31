@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Wall stair",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "stair",
-    "steps",
-    "walk",
-    "access",
-    "wall",
-    "stone",
-    "castle",
+    "stairs",
+    "rampart"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Straight flights for the lower walk and returning flights to the high wall.",

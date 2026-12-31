@@ -5,13 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Sharpened pencils",
   "category": "Stationery",
+  "section": "Writing supplies",
   "description": "Three sharpened pencils arranged for a desk cup.",
   "tags": [
-    "sharpened",
-    "pencils",
-    "writing",
-    "stationery",
-    "detailed"
+    "pencil"
+  ],
+  "materials": [
+    "wood"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden.",

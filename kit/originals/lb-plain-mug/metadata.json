@@ -2,18 +2,14 @@
   "id": "lb-plain-mug",
   "name": "Creamware mug",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "blank",
-    "white",
-    "glazed",
-    "pottery",
-    "coffee",
-    "tea",
-    "mug",
-    "ceramic",
-    "bisque",
-    "handle",
-    "plain",
+    "mug"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

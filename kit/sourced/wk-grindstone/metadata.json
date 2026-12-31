@@ -5,19 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Cranked grindstone",
   "category": "Tools",
+  "section": "Hand tools",
   "description": "A pale sharpening wheel dips into an oak water trough. A brass pin secures the painted hand crank.",
   "tags": [
-    "sharpen",
-    "grind",
-    "whetstone",
-    "crank",
-    "smithy",
-    "tools",
-    "forge",
-    "workshop",
-    "tool",
-    "blacksmith",
-    "world-kit",
+    "grindstone"
+  ],
+  "materials": [
+    "stone",
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

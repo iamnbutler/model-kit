@@ -2,23 +2,14 @@
   "id": "lb-willow-workbasket",
   "name": "Oval sewing basket",
   "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "tailoring",
-    "sewing",
-    "basket",
-    "open",
-    "wicker",
-    "willow",
-    "loop",
-    "handle",
-    "straw",
-    "workbasket",
-    "woven",
-    "oval",
-    "mending",
-    "needlework",
-    "yarn",
-    "market",
+    "sewing-basket"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

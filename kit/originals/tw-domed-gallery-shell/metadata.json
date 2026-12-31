@@ -5,18 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Domed gallery shell",
   "category": "Architecture",
+  "section": "Rooms",
   "tags": [
-    "domed",
     "gallery",
-    "shell",
-    "cutaway",
-    "observatory",
-    "tower",
-    "stairs",
-    "round",
-    "floor",
-    "room",
-    "interior",
+    "room"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An empty stepped gallery with an inlaid floor, railings and a ribbed half-dome.",

@@ -2,20 +2,15 @@
   "id": "lb-black-silk",
   "name": "Black button silk",
   "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "button",
-    "thread",
-    "silk",
-    "black",
-    "sewing",
-    "tailoring",
-    "haberdashery",
-    "embroidery",
-    "maple",
-    "bobbin",
-    "reel",
-    "spool",
-    "mending",
+    "thread-spool"
+  ],
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

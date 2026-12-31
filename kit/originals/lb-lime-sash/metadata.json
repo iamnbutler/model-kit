@@ -2,19 +2,15 @@
   "id": "lb-lime-sash",
   "name": "Lime wall for a sash",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "window",
-    "plaster",
     "wall",
-    "lime",
-    "aperture",
-    "two",
-    "faces",
-    "upper",
-    "bay",
-    "sitting",
-    "room",
-    "kitchen",
+    "window"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

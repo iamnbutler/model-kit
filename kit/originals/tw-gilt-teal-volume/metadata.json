@@ -5,17 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Gilt teal volume",
   "category": "Stationery",
+  "section": "Books & journals",
   "tags": [
-    "gilt",
-    "teal",
-    "volume",
+    "book"
+  ],
+  "materials": [
     "leather",
-    "book",
-    "library",
-    "journal",
-    "blank",
-    "green",
-    "cover",
+    "paper",
+    "gold"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A small closed volume with five gilt spine bands.",

@@ -2,14 +2,13 @@
   "id": "vale-lens-cap",
   "name": "Gilt leather lens cap",
   "category": "Equipment",
+  "section": "Astronomy",
   "tags": [
-    "telescope",
-    "cap",
-    "lens",
-    "brass",
-    "morocco",
-    "optical",
-    "astronomy"
+    "lens-cap"
+  ],
+  "materials": [
+    "leather",
+    "brass"
   ],
   "description": "Fitted for a 145 mm lens ring. Embossed star on a leather top with two narrow bands of brass.",
   "kind": "model",

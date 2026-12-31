@@ -5,17 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Brass-bound book",
   "category": "Stationery",
+  "section": "Books & journals",
   "tags": [
-    "brass",
-    "bound",
-    "book",
-    "cottage",
-    "stylized",
-    "library",
-    "volume",
-    "gilt",
-    "blue",
-    "spine"
+    "book"
+  ],
+  "materials": [
+    "paper",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Brass-bound book with a bottom-centre pivot. 6.6 × 25 × 16.5 cm (width, height, depth).",
   "source": "Thimblewick",

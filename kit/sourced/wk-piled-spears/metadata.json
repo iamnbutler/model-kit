@@ -5,15 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Piled spears",
   "category": "Equipment",
+  "section": "Arms & armour",
   "description": "Five wooden shafts lean together under a binding of rope, their iron points splayed above the knot.",
   "tags": [
-    "camp",
-    "spears",
-    "pike",
-    "soldier",
-    "garrison",
-    "tripod",
-    "world-kit",
+    "spear"
+  ],
+  "materials": [
+    "wood",
+    "rope",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

@@ -2,19 +2,15 @@
   "id": "lb-sample-rail",
   "name": "Scroll bracket ledge",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "wall",
-    "rack",
     "shelf",
-    "scroll",
-    "wood",
-    "bracket",
-    "test",
-    "rail",
-    "pottery",
-    "studio",
-    "shop",
-    "small",
+    "display-rail"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

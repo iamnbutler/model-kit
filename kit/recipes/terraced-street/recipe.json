@@ -1,20 +1,23 @@
 {
   "id": "terraced-street",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Terraced street",
   "category": "Buildings",
+  "section": "Houses",
   "description": "Four shuttered homes with their front doors aligned.",
   "tags": [
-    "terraced",
-    "street",
-    "row",
-    "house",
-    "town",
-    "lane",
-    "residential",
+    "row-house",
     "terrace"
+  ],
+  "materials": [
+    "plaster",
+    "wood",
+    "slate"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

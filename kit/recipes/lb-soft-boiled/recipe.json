@@ -2,19 +2,19 @@
   "id": "lb-soft-boiled",
   "name": "Soft-boiled egg",
   "category": "Food",
+  "section": "Eggs & dairy",
   "tags": [
-    "boiled",
-    "soft",
-    "breakfast",
     "egg",
-    "cup",
-    "yolk",
-    "porcelain",
-    "kitchen",
-    "hotel",
+    "eggcup"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

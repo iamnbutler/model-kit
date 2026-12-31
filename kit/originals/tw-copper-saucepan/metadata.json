@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Copper saucepan",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "copper",
-    "saucepan",
-    "cottage",
-    "stylized",
-    "cookware",
-    "pan",
-    "hanging",
-    "handle",
-    "metal"
+    "saucepan"
+  ],
+  "materials": [
+    "copper"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Copper saucepan with a bottom-centre pivot. 26 × 45.1 × 11.4 cm (width, height, depth).",
   "source": "Thimblewick",

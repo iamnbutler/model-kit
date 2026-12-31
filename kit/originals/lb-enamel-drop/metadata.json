@@ -2,21 +2,19 @@
   "id": "lb-enamel-drop",
   "name": "Green enamel pendant",
   "category": "Lighting",
+  "section": "Ceiling lights",
   "tags": [
-    "pendant",
-    "workshop",
-    "industrial",
-    "hanging",
-    "light",
-    "shade",
     "lamp",
-    "ceiling",
-    "enamel",
-    "flex",
-    "bulb",
-    "brass",
+    "pendant"
+  ],
+  "materials": [
     "ceramic",
-    "low-poly"
+    "brass",
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "industrial"
   ],
   "kind": "model",
   "origin": "original",

@@ -12,6 +12,8 @@ from itertools import pairwise
 from math import cos, pi, sin
 from pathlib import Path
 
+from catalog_fields import classification
+
 if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
 
@@ -680,8 +682,7 @@ def main():
         data = {
             "id": key,
             "name": name,
-            "category": "Buildings",
-            "kind": "model",
+            **classification(key),
             "origin": "original",
             "scale": "Metres, Y up.",
             "credit": "Model Kit workshop",
@@ -690,11 +691,6 @@ def main():
             "source": "Model Kit workshop",
             "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
             "description": description,
-            "tags": list(
-                dict.fromkeys(
-                    (tags + " beckford building town village architecture stylized low-poly").split()
-                )
-            ),
             "preview": {"azimuth": azimuth, "elevation": 16},
             "defaultState": "near",
             "states": [

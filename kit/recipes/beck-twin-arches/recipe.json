@@ -1,8 +1,9 @@
 {
   "id": "beck-twin-arches",
   "name": "Beckford twin arches",
-  "kind": "recipe",
-  "category": "Waterfront",
+  "kind": "assembly",
+  "category": "Architecture",
+  "section": "Bridges",
   "origin": "original",
   "createdFor": "Model Kit",
   "credit": "Model Kit workshop",
@@ -11,18 +12,16 @@
   "provenance": "Original procedural work by Codex for Model Kit. Editable in builders/models/beck_river.py.",
   "scale": "Metres, Y up.",
   "tags": [
-    "beckford",
-    "river",
     "bridge",
-    "crossing",
-    "cobblestone",
-    "brick",
+    "arch"
+  ],
+  "materials": [
     "stone",
-    "cutwater",
-    "arch",
-    "waterfront",
-    "stylized",
-    "low-poly"
+    "brick"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Two brick bays meet above a pointed pier, carrying a cobbled road between the riverbanks.",
   "preview": {

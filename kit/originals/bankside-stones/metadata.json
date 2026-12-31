@@ -19,14 +19,10 @@
     "elevation": 22
   },
   "tags": [
-    "stones",
-    "bank",
-    "river",
-    "rocks",
-    "moss",
-    "shore",
-    "boulder",
-    "shallow"
+    "rock"
+  ],
+  "materials": [
+    "stone"
   ],
   "placement": {
     "Origin": "Centre of group near water level",

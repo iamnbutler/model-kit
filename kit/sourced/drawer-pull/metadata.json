@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Swinging drawer pull",
   "category": "Hardware",
+  "section": "Fittings",
   "description": "A continuous cast bow hangs from a cross pin between brackets on a four-screw plate.",
   "tags": [
-    "swinging",
-    "drawer",
-    "pull",
     "handle",
-    "brass",
-    "bail",
-    "hardware",
-    "detailed"
+    "drawer-pull"
+  ],
+  "materials": [
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Lantern 01 by Rajil Jose Macatangay.",

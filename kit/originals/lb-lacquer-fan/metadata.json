@@ -1,20 +1,16 @@
 {
   "id": "lb-lacquer-fan",
   "name": "Gilt leaf fan",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Accessories",
   "tags": [
-    "silk",
-    "folding",
-    "fan",
-    "summer",
-    "lacquer",
-    "hand",
-    "reed",
-    "pin",
-    "leaves",
-    "brass",
-    "hinge",
-    "animated",
+    "hand-fan"
+  ],
+  "materials": [
+    "fabric",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

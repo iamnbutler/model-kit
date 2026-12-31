@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Striped cushion",
   "category": "Textiles",
+  "section": "Cushions",
   "tags": [
-    "striped",
-    "cushion",
-    "cottage",
-    "stylized",
-    "pillow",
-    "bedding"
+    "cushion"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Striped cushion with a bottom-centre pivot. 50.5 × 47.7 × 29.5 cm (width, height, depth).",
   "source": "Thimblewick",

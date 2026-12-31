@@ -2,16 +2,14 @@
   "id": "lb-ash-drainer",
   "name": "Ash draining board",
   "category": "Kitchen",
+  "section": "Washing up",
   "tags": [
-    "wooden",
-    "drainer",
-    "dishes",
-    "sink",
-    "draining",
-    "board",
-    "ash",
-    "kitchen",
-    "grooves",
+    "draining-board"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

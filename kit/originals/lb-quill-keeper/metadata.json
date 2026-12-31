@@ -1,27 +1,15 @@
 {
   "id": "lb-quill-keeper",
   "name": "Round quill keeper",
-  "category": "Containers",
+  "category": "Stationery",
+  "section": "Desk accessories",
   "tags": [
-    "brush",
-    "artist",
-    "pen",
-    "pencil",
-    "stand",
-    "tools",
-    "kitchen",
-    "vase",
-    "holder",
-    "ceramic",
-    "round",
-    "olive",
-    "iron",
-    "glaze",
-    "stoneware",
-    "hearth",
-    "thrown",
-    "pottery",
-    "shop",
+    "pen-holder"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

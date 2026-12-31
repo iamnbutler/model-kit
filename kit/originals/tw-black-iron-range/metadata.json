@@ -5,15 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Black iron range",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "black",
-    "iron",
-    "range",
     "stove",
-    "oven",
-    "chimney",
-    "stylized",
-    "low-poly"
+    "range"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Black iron range with a bottom-centre pivot. 108 × 266.3 × 122 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

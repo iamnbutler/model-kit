@@ -2,21 +2,14 @@
   "id": "lb-oxide-test",
   "name": "Dip test on stoneware",
   "category": "Tools",
+  "section": "Pottery",
   "tags": [
-    "sample",
-    "ceramic",
-    "colour",
-    "glaze",
-    "firing",
-    "kiln",
-    "test",
-    "pottery",
-    "tile",
-    "slip",
-    "cobalt",
-    "green",
-    "red",
-    "iron",
+    "glaze-test"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

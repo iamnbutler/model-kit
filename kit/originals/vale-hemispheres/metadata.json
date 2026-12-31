@@ -2,14 +2,12 @@
   "id": "vale-hemispheres",
   "name": "Twin hemisphere sky chart",
   "category": "Stationery",
+  "section": "Charts & maps",
   "tags": [
-    "star",
-    "atlas",
-    "astronomy",
-    "map",
-    "celestial",
-    "chart",
-    "night",
+    "star-chart",
+    "chart"
+  ],
+  "materials": [
     "paper"
   ],
   "description": "Two illustrative polar grids printed on a cream leaf. No geographic or navigational use.",

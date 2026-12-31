@@ -1,18 +1,15 @@
 {
   "id": "lb-bung",
   "name": "Wide cork stopper",
-  "category": "Objects",
+  "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "bung",
-    "stopper",
-    "cork",
-    "pigment",
-    "pot",
-    "wide",
-    "jar",
-    "neck",
-    "lid",
-    "paint",
+    "stopper"
+  ],
+  "materials": [
+    "cork"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

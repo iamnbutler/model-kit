@@ -2,12 +2,10 @@
   "id": "vale-mint",
   "name": "Chalk mint",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "sweet",
     "mint",
-    "candy",
-    "sugar",
-    "lozenge"
+    "candy"
   ],
   "description": "A small pressed peppermint with a thumbprint in the face.",
   "kind": "model",

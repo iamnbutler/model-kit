@@ -3,19 +3,15 @@
   "kind": "model",
   "name": "Brass-cornered overnight case",
   "category": "Containers",
+  "section": "Luggage",
   "tags": [
-    "suitcase",
+    "suitcase"
+  ],
+  "materials": [
     "leather",
-    "travel",
-    "valise",
-    "brass",
-    "luggage",
-    "bag",
-    "case",
-    "train",
-    "overnight",
-    "box",
-    "coast-express",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A small leather case with a stitched handle, twin clasps and rolled guards. Closed without hidden contents.",

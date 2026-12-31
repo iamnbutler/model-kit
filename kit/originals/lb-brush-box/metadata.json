@@ -2,22 +2,16 @@
   "id": "lb-brush-box",
   "name": "Divided brush box",
   "category": "Tools",
+  "section": "Painting",
   "tags": [
-    "box",
-    "case",
+    "brush-box"
+  ],
+  "materials": [
     "wood",
-    "drawing",
-    "pencil",
-    "brush",
-    "paint",
-    "storage",
-    "lid",
-    "brass",
-    "marquetry",
-    "inlay",
-    "workshop",
-    "artist",
-    "sliding",
+    "fabric",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

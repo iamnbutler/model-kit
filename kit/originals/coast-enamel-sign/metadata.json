@@ -3,19 +3,16 @@
   "kind": "model",
   "name": "Hanging enamel nameboard",
   "category": "Signs & decor",
+  "section": "Signs",
   "tags": [
-    "platform",
     "sign",
-    "signage",
-    "blank",
-    "railway",
-    "station",
+    "nameboard"
+  ],
+  "materials": [
     "enamel",
-    "chain",
-    "hanging",
-    "board",
-    "shop",
-    "coast-express",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A double-faced board hung from two short chains. The centre of the face takes lettering or a small symbol.",

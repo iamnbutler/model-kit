@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Four light window",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "four",
-    "light",
-    "window",
-    "casement",
+    "window"
+  ],
+  "materials": [
     "wood",
-    "glass",
-    "timber",
+    "glass"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

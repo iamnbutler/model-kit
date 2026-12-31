@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Timber hoarding",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "hoarding",
-    "timber",
-    "gallery",
-    "roof",
-    "slate",
-    "wall",
-    "stone",
-    "castle",
+    "hoarding"
+  ],
+  "materials": [
+    "wood",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An overhanging gallery with slotted boards, nailed repairs or closed ends.",

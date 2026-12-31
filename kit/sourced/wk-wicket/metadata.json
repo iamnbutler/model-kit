@@ -4,24 +4,17 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Woven garden wicket",
-  "category": "Garden",
+  "category": "Architecture",
+  "section": "Fences & gates",
   "description": "A split-ash frame with a woven hazel panel, iron hinges and a brass latch.",
   "tags": [
-    "gate",
-    "wicket",
-    "swing",
-    "hinges",
-    "latch",
-    "entrance",
-    "farm",
-    "pasture",
-    "fence",
-    "garden",
-    "open",
-    "wooden",
-    "closed",
-    "modular",
-    "world-kit",
+    "gate"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

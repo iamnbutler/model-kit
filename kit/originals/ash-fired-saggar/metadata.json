@@ -13,19 +13,12 @@
   },
   "name": "Ash-fired saggar",
   "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "saggar",
-    "kiln",
-    "furniture",
-    "pottery",
-    "firing",
-    "box",
-    "refractory",
-    "clay",
-    "stoneware",
-    "ash",
-    "ceramic",
-    "open"
+    "saggar"
+  ],
+  "materials": [
+    "ceramic"
   ],
   "description": "A thick open box for kiln loads. Dark oxide flashes and speckled fireclay break across the worn lip.",
   "placement": {

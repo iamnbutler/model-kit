@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Striped shop awning",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "striped",
-    "shop",
-    "awning",
-    "blind",
-    "canopy",
-    "store",
-    "shade",
-    "red",
-    "scallop",
+    "awning"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A red and cream canopy with a scalloped hem.",

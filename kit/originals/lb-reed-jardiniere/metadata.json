@@ -2,22 +2,14 @@
   "id": "lb-reed-jardiniere",
   "name": "Reed jardinière",
   "category": "Garden",
+  "section": "Planters",
   "tags": [
-    "jardiniere",
-    "planter",
-    "glaze",
-    "green",
-    "pot",
-    "garden",
-    "houseplant",
-    "standing",
-    "bowl",
-    "stoneware",
-    "ceramic",
-    "soil",
-    "pedestal",
-    "leaf",
-    "reed",
+    "planter"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

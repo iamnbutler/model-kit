@@ -5,12 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Woven market basket",
   "category": "Containers",
+  "section": "Baskets & bags",
   "tags": [
-    "woven",
-    "market",
-    "basket",
-    "wicker",
-    "handles",
+    "basket"
+  ],
+  "materials": [
+    "wicker"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Woven market basket with a bottom-centre pivot. 72.2 × 73.1 × 72.2 cm (width, height, depth).",

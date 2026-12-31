@@ -4,15 +4,14 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "River fish",
-  "category": "Waterfront",
+  "category": "Nature",
+  "section": "Wildlife",
   "tags": [
-    "river",
-    "fish",
-    "fresh",
-    "trout",
-    "catch",
-    "stylized",
-    "low-poly"
+    "fish"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "River fish with a bottom-centre pivot. 45 × 15.6 × 12.2 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

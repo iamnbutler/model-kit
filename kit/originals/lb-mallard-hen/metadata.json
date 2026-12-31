@@ -5,17 +5,9 @@
   "section": "Wildlife",
   "tags": [
     "duck",
-    "hen",
-    "brown",
-    "mallard",
-    "bird",
-    "waterfowl",
-    "feather",
-    "animal",
-    "wildlife",
-    "river",
-    "swimming",
-    "pond",
+    "mallard"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

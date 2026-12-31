@@ -2,23 +2,15 @@
   "id": "lb-pocket-colours",
   "name": "Pocket watercolours",
   "category": "Tools",
+  "section": "Painting",
   "tags": [
-    "art",
-    "paint",
-    "artist",
-    "pocket",
-    "paintbox",
+    "paint-set"
+  ],
+  "materials": [
     "tin",
-    "watercolour",
-    "watercolor",
-    "palette",
-    "travel",
-    "supplies",
-    "hinged",
-    "metal",
-    "holiday",
-    "painting",
-    "enamel",
+    "enamel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

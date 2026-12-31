@@ -3,18 +3,16 @@
   "kind": "model",
   "name": "Amber drop sconce",
   "category": "Lighting",
+  "section": "Wall lights",
   "tags": [
-    "amber",
-    "light",
     "lamp",
-    "rail",
-    "wall",
-    "glass",
-    "sconce",
-    "fringe",
+    "sconce"
+  ],
+  "materials": [
     "brass",
-    "tulip",
-    "coast-express",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Eighteen flutes and drops of amber glass over a curved bracket. Mount the round plate flush at Z zero.",

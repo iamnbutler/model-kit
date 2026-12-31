@@ -2,21 +2,15 @@
   "id": "lb-drying-shelves",
   "name": "Deep drying shelves",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "open",
     "rack",
-    "shelf",
-    "shop",
-    "pottery",
-    "unglazed",
-    "kitchen",
-    "wooden",
-    "oak",
-    "wall",
-    "cupboard",
-    "cottage",
-    "jars",
-    "fittings",
+    "drying-rack"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

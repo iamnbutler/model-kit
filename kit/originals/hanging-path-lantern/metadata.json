@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Hanging path lantern",
   "category": "Lighting",
+  "section": "Lanterns",
   "tags": [
-    "hanging",
-    "path",
-    "lantern",
-    "lamp",
-    "street",
-    "outdoor",
-    "post",
+    "lantern"
+  ],
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

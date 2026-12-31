@@ -1,22 +1,19 @@
 {
   "id": "coast-jewel-tray",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Gold and pearl dressing tray",
   "category": "Containers",
+  "section": "Trays",
   "tags": [
-    "travel",
-    "dressing",
-    "tray",
     "jewellery",
-    "jewelry",
-    "earrings",
-    "hoop",
-    "pearl",
-    "comb",
-    "necklace",
-    "case",
-    "luggage",
-    "coast-express",
+    "tray"
+  ],
+  "materials": [
+    "gold",
+    "leather",
+    "pearl"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Two small gold hoops, a pearl comb and a sun pendant on a chain, fitted into the removable leather tray.",

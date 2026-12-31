@@ -13,19 +13,13 @@
   },
   "name": "Ash-fired saggar lid",
   "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "saggar",
-    "kiln",
-    "furniture",
-    "pottery",
-    "firing",
-    "box",
-    "refractory",
-    "clay",
-    "lid",
-    "cover",
-    "stoneware",
-    "ash"
+    "saggar-lid",
+    "lid"
+  ],
+  "materials": [
+    "ceramic"
   ],
   "description": "A shallow projecting fireclay lid with a scorched edge and a recessed top centre.",
   "placement": {

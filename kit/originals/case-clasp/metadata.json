@@ -5,18 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Case clasp and strike",
   "category": "Hardware",
+  "section": "Locks & keys",
   "description": "Hinged brass hasp, curved hook, loose ring and the separate keeper on the drawer.",
   "tags": [
-    "case",
-    "clasp",
-    "strike",
-    "latch",
-    "hardware",
-    "bail",
-    "ring",
+    "clasp"
+  ],
+  "materials": [
     "brass",
-    "hinge",
-    "detailed"
+    "bronze"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

@@ -4,15 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Berry bonnet",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Hats",
   "tags": [
-    "berry",
     "bonnet",
-    "hat",
-    "bow",
-    "ribbon",
-    "fashion",
-    "felt",
+    "hat"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A rounded berry-red bonnet with a gold bow.",

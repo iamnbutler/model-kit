@@ -2,17 +2,14 @@
   "id": "lb-zinc-run",
   "name": "Two-storey rainwater pipe",
   "category": "Hardware",
+  "section": "Plumbing",
   "tags": [
-    "eaves",
-    "architecture",
-    "house",
-    "gutter",
-    "downspout",
-    "hopper",
-    "water",
-    "pipe",
-    "terrace",
-    "roof",
+    "downpipe"
+  ],
+  "materials": [
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

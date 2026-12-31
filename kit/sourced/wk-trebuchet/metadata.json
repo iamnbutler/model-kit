@@ -5,12 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Castle trebuchet",
   "category": "Equipment",
+  "section": "Arms & armour",
   "tags": [
-    "siege",
-    "engine",
-    "castle",
-    "trebuchet",
-    "counterweight",
+    "trebuchet"
+  ],
+  "materials": [
+    "stone",
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A stone-filled counterweight hangs from a great oak arm over a twin trestle and winding drum.",

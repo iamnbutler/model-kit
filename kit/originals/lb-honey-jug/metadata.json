@@ -2,17 +2,14 @@
   "id": "lb-honey-jug",
   "name": "Honey glaze pitcher",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "large",
-    "jug",
-    "pitcher",
-    "stoneware",
-    "yellow",
-    "ceramics",
-    "handle",
-    "pottery",
-    "honey",
-    "breakfast",
+    "jug"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

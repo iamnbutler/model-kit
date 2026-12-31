@@ -13,19 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Two tapered spikes of violet pea flowers above fans of eight leaflets.",
   "tags": [
-    "flowers",
     "flower",
-    "flora",
-    "wildflower",
-    "plant",
-    "environment",
-    "lupin",
-    "lupine",
-    "pea",
-    "violet",
-    "pink",
-    "blue",
-    "meadow",
+    "lupine"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

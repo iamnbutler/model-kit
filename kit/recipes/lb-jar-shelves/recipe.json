@@ -2,23 +2,19 @@
   "id": "lb-jar-shelves",
   "name": "A column of pots",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
     "shelf",
-    "rack",
-    "shop",
-    "wall",
-    "storage",
-    "pottery",
-    "clay",
-    "workshop",
-    "pot",
-    "stoneware",
-    "pitcher",
-    "bowl",
-    "crock",
+    "jar"
+  ],
+  "materials": [
+    "ceramic",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

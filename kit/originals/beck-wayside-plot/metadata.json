@@ -3,6 +3,7 @@
   "name": "Hillside doorstep",
   "kind": "model",
   "category": "Architecture",
+  "section": "Foundations",
   "origin": "original",
   "scale": "Metres, Y up.",
   "createdFor": "Model Kit",
@@ -12,22 +13,15 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_close.py.",
   "description": "A level sandstone footing beside the curving pebble lane. The four bases keep door sills level with the middle of each pavement.",
   "tags": [
-    "beckford",
     "foundation",
-    "terrace",
-    "plot",
-    "pavement",
-    "footway",
-    "flags",
-    "shop",
-    "doorstep",
-    "building",
-    "slope",
-    "plinth",
-    "hill",
-    "courtyard",
-    "stylized",
-    "low-poly"
+    "plot"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "placement": {
     "Origin": "Centre of the level top",

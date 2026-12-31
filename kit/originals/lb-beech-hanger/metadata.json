@@ -1,20 +1,16 @@
 {
   "id": "lb-beech-hanger",
   "name": "Notched coat hanger",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Cleaning & laundry",
   "tags": [
-    "hanger",
-    "clothing",
-    "clothes",
-    "rail",
-    "wardrobe",
-    "hook",
-    "beech",
+    "coat-hanger"
+  ],
+  "materials": [
     "wood",
-    "dress",
-    "straps",
-    "trousers",
-    "coat",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Harbour capstan",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "harbour",
-    "capstan",
-    "winch",
-    "winding",
-    "rope",
-    "slipway",
-    "waterfront",
-    "dock",
+    "capstan"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An iron-bound drum with three bars shipped, a loose fourth bar and a length of rope.",

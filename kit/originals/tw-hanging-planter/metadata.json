@@ -5,14 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Hanging planter",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "hanging",
-    "planter",
-    "cottage",
-    "stylized",
-    "basket",
-    "plant",
-    "trailing"
+    "hanging-basket",
+    "vine"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Hanging planter with a bottom-centre pivot. 67.4 × 137.3 × 61.8 cm (width, height, depth).",
   "source": "Thimblewick",

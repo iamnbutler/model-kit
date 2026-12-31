@@ -5,11 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Stable trough",
   "category": "Garden",
+  "section": "Farm equipment",
   "tags": [
-    "horse",
-    "trough",
-    "water",
-    "stable",
+    "trough"
+  ],
+  "materials": [
+    "stone",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A stone trough with an iron lip and a brass spout.",

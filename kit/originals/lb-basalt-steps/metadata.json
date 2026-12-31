@@ -13,21 +13,13 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Exposed stone and small flowers. A 4 m square. Column heads descend 2 m from −Z to +Z. The sides fit the ends of a bluff.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
     "cliff",
-    "crag",
-    "ledge",
-    "rock",
-    "bluff",
-    "wall",
-    "steep",
-    "shelf",
-    "geology",
-    "stone",
-    "tile",
+    "steps"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

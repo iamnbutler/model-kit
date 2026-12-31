@@ -4,17 +4,13 @@
   "category": "Nature",
   "section": "Waterways",
   "tags": [
-    "pond",
-    "yellow",
-    "lily",
-    "flower",
-    "pads",
-    "summer",
-    "water",
-    "floating",
+    "water-lily",
+    "lily-pad"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

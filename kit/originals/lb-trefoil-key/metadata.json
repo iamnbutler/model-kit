@@ -2,22 +2,15 @@
   "id": "lb-trefoil-key",
   "name": "Trefoil door key",
   "category": "Hardware",
+  "section": "Locks & keys",
   "tags": [
-    "key",
+    "key"
+  ],
+  "materials": [
     "brass",
-    "iron",
-    "steel",
-    "trefoil",
-    "lock",
-    "shop",
-    "warded",
-    "hollow",
-    "pipe",
-    "bore",
-    "stem",
-    "turn",
-    "lever",
-    "pocket",
+    "steel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

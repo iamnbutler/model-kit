@@ -2,18 +2,15 @@
   "id": "lb-board-pivots",
   "name": "Brass sign pivots",
   "category": "Hardware",
+  "section": "Brackets",
   "tags": [
-    "shop",
-    "window",
-    "sign",
-    "screw",
-    "hinge",
-    "mount",
-    "bracket",
-    "brass",
-    "spindle",
-    "roller",
-    "bearing",
+    "pivot",
+    "sign-mount"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

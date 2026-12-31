@@ -2,6 +2,7 @@
   "id": "town-engine-shed",
   "name": "Railway engine shed",
   "category": "Buildings",
+  "section": "Stations",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -13,26 +14,16 @@
   "description": "Short rails lead up to an arched engine bay beneath a long ridge ventilator.",
   "tags": [
     "railway",
-    "train",
-    "locomotive",
-    "engine",
-    "depot",
-    "shed",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "engine-shed"
+  ],
+  "materials": [
+    "wood",
+    "brick",
+    "iron"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life",
-    "weathered",
-    "neglected",
-    "derelict",
-    "ruined",
-    "ruins",
-    "abandoned",
-    "overgrown",
-    "ivy"
+    "stylized"
   ],
   "preview": {
     "azimuth": 32,

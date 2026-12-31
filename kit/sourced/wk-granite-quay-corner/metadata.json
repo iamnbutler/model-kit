@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Granite quay corner",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
-    "granite",
-    "quay",
-    "corner",
-    "stone",
-    "retaining",
-    "seawall",
-    "harbour",
-    "waterfront",
-    "dock",
+    "quay"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A dressed stone corner for a turn in a high quay wall.",

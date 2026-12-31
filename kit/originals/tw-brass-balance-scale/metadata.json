@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Brass balance scale",
   "category": "Equipment",
+  "section": "Shop fittings",
   "tags": [
-    "brass",
-    "balance",
-    "scale",
-    "weighing",
-    "weights",
-    "market",
-    "pans",
-    "tool",
+    "balance-scale"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Two empty brass pans on a tapering teal stand.",

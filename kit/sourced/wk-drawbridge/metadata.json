@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Gate drawbridge",
   "category": "Architecture",
+  "section": "Bridges",
   "tags": [
     "bridge",
-    "drawbridge",
-    "moat",
-    "chains",
-    "gate",
-    "castle",
+    "drawbridge"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A strapped plank deck pivots between the two lifting lines.",

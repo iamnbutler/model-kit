@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Brass sighting ring",
   "category": "Hardware",
+  "section": "Machine parts",
   "description": "A single removable bezel with a red tab and a real opening through its centre.",
   "tags": [
+    "sighting-ring"
+  ],
+  "materials": [
     "brass",
-    "sighting",
-    "ring",
-    "bezel",
-    "marker",
-    "miniature",
-    "dial",
-    "detailed"
+    "enamel"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

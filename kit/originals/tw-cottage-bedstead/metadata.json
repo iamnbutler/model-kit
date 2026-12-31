@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Cottage bedstead",
   "category": "Furniture",
+  "section": "Beds",
   "tags": [
-    "cottage",
-    "bedstead",
-    "stylized",
-    "bed",
-    "frame",
+    "bed"
+  ],
+  "materials": [
     "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Cottage bedstead with a bottom-centre pivot. 170 × 123.9 × 226.6 cm (width, height, depth).",
   "source": "Thimblewick",

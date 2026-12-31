@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Sage chest of drawers",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
-    "sage",
-    "chest",
-    "drawers",
-    "cottage",
-    "stylized",
-    "dresser",
-    "cabinet",
-    "oak"
+    "chest-of-drawers"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Sage chest of drawers with a bottom-centre pivot. 172.8 × 98.3 × 67.9 cm (width, height, depth).",
   "source": "Thimblewick",

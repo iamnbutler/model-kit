@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Sage kitchen dresser",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
-    "sage",
-    "kitchen",
-    "dresser",
-    "cottage",
-    "stylized",
-    "cabinet",
-    "hutch",
-    "wooden",
-    "shelving"
+    "dresser"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Sage kitchen dresser with a bottom-centre pivot. 239 × 259.5 × 78.5 cm (width, height, depth).",
   "source": "Thimblewick",

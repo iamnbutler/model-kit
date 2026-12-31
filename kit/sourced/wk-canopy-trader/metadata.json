@@ -5,19 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Canopy trading boat",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "boat",
-    "trader",
-    "trading",
-    "market",
-    "barge",
-    "harbour",
-    "canopy",
-    "canvas",
-    "striped",
-    "fruit",
-    "cargo",
-    "clinker",
+    "trading-boat"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Striped canvas shelters four baskets of fruit, two chests, a cask and a sack in a green trading boat.",

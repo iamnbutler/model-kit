@@ -13,19 +13,12 @@
   },
   "name": "Berry sprig bottle",
   "category": "Containers",
+  "section": "Bottles",
   "tags": [
-    "bottle",
-    "flask",
-    "ceramic",
-    "blackberry",
-    "cobalt",
-    "flower",
-    "berry",
-    "sprig",
-    "glazed",
-    "vase",
-    "pottery",
-    "blue-and-white"
+    "bottle"
+  ],
+  "materials": [
+    "ceramic"
   ],
   "description": "A small round-shouldered bottle with four brushed sprigs, a fine collar and a flared pouring lip.",
   "placement": {

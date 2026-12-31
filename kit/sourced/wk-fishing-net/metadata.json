@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Gathered fishing net",
   "category": "Waterfront",
+  "section": "Fishing",
   "tags": [
-    "fishing",
-    "net",
-    "fisher",
-    "netting",
-    "cork",
-    "floats",
-    "harbour",
-    "waterfront",
-    "dock",
+    "fishing-net"
+  ],
+  "materials": [
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A knotted heap of net with red and yellow floats and a teal binding.",

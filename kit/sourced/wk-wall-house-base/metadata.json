@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Wall house base",
   "category": "Architecture",
+  "section": "Rooms",
   "tags": [
-    "house",
-    "jetty",
-    "window",
-    "door",
-    "base",
-    "curtain",
-    "wall",
-    "stone",
-    "castle",
+    "storey",
+    "room-shell"
+  ],
+  "materials": [
+    "wood",
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A ground floor with a timber plate, jetty struts and a choice of barred or glazed openings.",

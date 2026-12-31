@@ -2,20 +2,14 @@
   "id": "lb-worn-doorstone",
   "name": "Worn doorstone",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "limestone",
-    "threshold",
-    "door",
-    "sill",
-    "porch",
-    "garden",
-    "entrance",
-    "step",
-    "rain",
-    "wet",
-    "dry",
-    "stone",
-    "worn",
+    "doorstep"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

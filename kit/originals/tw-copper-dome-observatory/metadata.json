@@ -5,23 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Copper dome observatory",
   "category": "Buildings",
+  "section": "Public buildings",
   "tags": [
+    "observatory"
+  ],
+  "materials": [
     "copper",
-    "dome",
-    "observatory",
-    "astronomy",
-    "telescope",
-    "clock",
-    "tower",
-    "planetarium",
-    "stars",
-    "landmark",
-    "building",
-    "architecture",
-    "exterior",
-    "village",
-    "stylized",
-    "animated"
+    "brass",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "An octagonal observatory with a brass telescope, copper dome and revolving orrery.",
   "credit": "Thimblewick workshop",

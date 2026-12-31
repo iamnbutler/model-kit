@@ -5,14 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Rolling oak shutter",
   "category": "Architecture",
+  "section": "Windows",
   "description": "A slatted shutter for a service counter.",
   "tags": [
-    "rolling",
-    "oak",
-    "shutter",
-    "window",
-    "ticket",
-    "detailed"
+    "shutter"
+  ],
+  "materials": [
+    "wood"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

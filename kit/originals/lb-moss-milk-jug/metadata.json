@@ -2,18 +2,15 @@
   "id": "lb-moss-milk-jug",
   "name": "Moss glaze milk jug",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "pitcher",
-    "milk",
     "jug",
-    "clay",
-    "glaze",
-    "green",
-    "pottery",
-    "stoneware",
-    "pour",
-    "spout",
-    "slip",
+    "milk-jug"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

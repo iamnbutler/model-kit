@@ -2,19 +2,14 @@
   "id": "lb-rain-chute",
   "name": "Folded rain chute",
   "category": "Hardware",
+  "section": "Plumbing",
   "tags": [
-    "eaves",
-    "gutter",
-    "zinc",
-    "spout",
-    "catcher",
-    "diverter",
-    "roof",
-    "rainwater",
-    "weather",
-    "collector",
-    "garden",
-    "metal",
+    "rain-chute"
+  ],
+  "materials": [
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

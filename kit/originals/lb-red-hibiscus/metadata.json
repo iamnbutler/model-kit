@@ -4,19 +4,10 @@
   "category": "Nature",
   "section": "Flowers",
   "tags": [
-    "tropical",
-    "scarlet",
     "flower",
-    "hibiscus",
-    "red",
-    "bloom",
-    "pin",
-    "buttonhole",
-    "petal",
-    "pollen",
-    "stamen",
-    "hair",
-    "accessory",
+    "hibiscus"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

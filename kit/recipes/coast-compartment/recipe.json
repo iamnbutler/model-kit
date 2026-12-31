@@ -1,19 +1,20 @@
 {
   "id": "coast-compartment",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Green velvet saloon",
-  "category": "Furniture",
+  "category": "Interiors",
+  "section": "Trains & stations",
   "tags": [
-    "saloon",
-    "velvet",
-    "railway",
-    "compartment",
-    "seat",
-    "cabin",
     "train",
-    "interior",
-    "banquette",
-    "coast-express",
+    "compartment"
+  ],
+  "materials": [
+    "brass",
+    "wood",
+    "fabric",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Two opposite seats, luggage racks, a table on rails, two glass lamps and a working blind. Add the separate corridor screen behind the camera.",

@@ -1,16 +1,13 @@
 {
   "id": "vale-trailing-silk",
   "name": "Silk wrap over a rim",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "silk",
-    "ribbon",
-    "wrap",
-    "red",
-    "dressing",
-    "gown",
-    "satin",
-    "draped"
+    "wrap"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Crimson satin, fine edging and a loose tie. Centre at the foot of a bandbox.",
   "kind": "model",

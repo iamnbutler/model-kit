@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Diamond threshold mat",
   "category": "Textiles",
+  "section": "Rugs & mats",
   "tags": [
-    "diamond",
-    "threshold",
-    "mat",
-    "rug",
-    "entrance",
-    "door",
-    "geometric",
+    "doormat"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A narrow mat inlaid with a row of diamonds.",

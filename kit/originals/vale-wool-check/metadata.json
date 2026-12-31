@@ -2,15 +2,13 @@
   "id": "vale-wool-check",
   "name": "Wool plaid with fringe",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
     "blanket",
-    "wool",
-    "shawl",
-    "check",
-    "plaid",
-    "chair",
-    "rail",
-    "drape"
+    "throw"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "A slate and amber check draped over a chair back. The hanging edge has thirty loose ends of wool.",
   "kind": "model",

@@ -3,17 +3,15 @@
   "kind": "model",
   "name": "Ribbed canopy roof",
   "category": "Architecture",
+  "section": "Railways",
   "tags": [
     "roof",
-    "canopy",
-    "railway",
-    "station",
-    "market",
-    "gable",
-    "platform",
-    "shelter",
-    "pavilion",
-    "coast-express",
+    "canopy"
+  ],
+  "materials": [
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A boarded roof with a metal ridge, purlins, two gutters and side beams. Repeat every 6.48 m on X.",

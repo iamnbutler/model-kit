@@ -1,14 +1,13 @@
 {
   "id": "vale-bristle-brush",
   "name": "Oval hairbrush",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Grooming",
   "tags": [
-    "brush",
-    "hairbrush",
-    "vanity",
-    "wooden",
-    "comb",
-    "bath"
+    "hairbrush"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "A dark polished handle and long bristles set in staggered oval rows.",
   "kind": "model",

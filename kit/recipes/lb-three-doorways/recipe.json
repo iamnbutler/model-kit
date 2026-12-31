@@ -2,22 +2,21 @@
   "id": "lb-three-doorways",
   "name": "Three doorways",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "row",
-    "street",
-    "town",
-    "house",
-    "village",
-    "lane",
-    "cottage",
-    "exterior",
-    "terrace",
-    "shutters",
-    "tile",
-    "pitch",
+    "row-house",
+    "terrace"
+  ],
+  "materials": [
+    "clay",
+    "wood",
+    "plaster",
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -3,7 +3,7 @@
   "name": "Field margin",
   "category": "Nature",
   "section": "Flowers",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -13,14 +13,10 @@
   "provenance": "Original arrangement of Model Kit parts.",
   "description": "A small patch of changing wildflowers, centred on the planting area.",
   "tags": [
-    "landscape",
-    "environment",
-    "wildflowers",
-    "poppies",
-    "grasses",
-    "meadow",
-    "blooms",
-    "seasons",
+    "wildflower",
+    "meadow"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

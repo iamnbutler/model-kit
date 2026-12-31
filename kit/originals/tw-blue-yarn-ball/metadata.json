@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Blue yarn ball",
   "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "blue",
-    "yarn",
-    "ball",
-    "cottage",
-    "stylized",
-    "wool",
-    "knitting",
-    "sewing"
+    "yarn-ball"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Blue yarn ball with a bottom-centre pivot. 19.3 × 18.3 × 19.3 cm (width, height, depth).",
   "source": "Thimblewick",

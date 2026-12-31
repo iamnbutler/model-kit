@@ -13,20 +13,13 @@
   },
   "name": "Trailing heart vine",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "plant",
-    "potted",
-    "vine",
-    "trailing",
-    "creeper",
-    "leaf",
-    "heart",
-    "foliage",
-    "shelf",
-    "indoor",
-    "glaze",
-    "pot",
-    "houseplant"
+    "potted-plant",
+    "vine"
+  ],
+  "materials": [
+    "clay"
   ],
   "description": "A potted vine for a shelf end. Folded heart-shaped leaves hang over one side of a clay pot with a green band.",
   "placement": {

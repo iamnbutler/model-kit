@@ -5,19 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Hayrick",
   "category": "Garden",
+  "section": "Crops",
   "description": "A round stack of hay with two pegs at the crown. Loose strands hang down from the courses.",
   "tags": [
-    "hay",
-    "rick",
-    "farm",
-    "barn",
-    "dry",
-    "harvest",
-    "straw",
-    "stack",
-    "haystack",
-    "fodder",
-    "world-kit",
+    "haystack"
+  ],
+  "materials": [
+    "straw"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

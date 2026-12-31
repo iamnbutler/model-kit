@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Winged station clock",
   "category": "Signs & decor",
+  "section": "Clocks",
   "description": "A large round clock with gilded wings.",
   "tags": [
-    "winged",
-    "station",
     "clock",
-    "wall",
-    "time",
-    "detailed"
+    "station-clock"
+  ],
+  "materials": [
+    "gold"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

@@ -2,15 +2,19 @@
   "id": "vale-two-slices",
   "name": "Two slices of buttered toast",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
     "toast",
-    "butter",
-    "plate",
-    "bread",
-    "breakfast"
+    "butter"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "description": "Two pieces of buttered toast on an oval dish.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

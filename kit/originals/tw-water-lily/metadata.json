@@ -7,14 +7,10 @@
   "category": "Nature",
   "section": "Flowers",
   "tags": [
-    "water",
-    "lily",
-    "pond",
-    "pad",
-    "blossom",
-    "aquatic",
     "flower",
-    "leaf",
+    "water-lily"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A pink flower on a notched green leaf.",

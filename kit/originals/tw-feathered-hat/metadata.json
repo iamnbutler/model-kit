@@ -4,15 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Feathered hat",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Hats",
   "tags": [
-    "feathered",
-    "hat",
-    "bow",
-    "ribbon",
-    "plume",
-    "fashion",
-    "felt",
+    "hat"
+  ],
+  "materials": [
+    "fabric",
+    "feather"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A burnt-orange hat with a ribbon and upright plume.",

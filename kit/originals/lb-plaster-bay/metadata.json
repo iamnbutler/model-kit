@@ -2,17 +2,16 @@
   "id": "lb-plaster-bay",
   "name": "Limewashed panel bay",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "warm",
-    "plaster",
-    "inside",
-    "wainscot",
-    "panelling",
-    "dado",
-    "room",
     "wall",
-    "2m",
-    "module",
+    "panelling"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

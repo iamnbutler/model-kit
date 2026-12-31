@@ -1,24 +1,15 @@
 {
   "id": "lb-walking-pump",
   "name": "Oxblood walking shoe",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Footwear",
   "tags": [
-    "shoe",
-    "leather",
-    "low",
-    "heel",
-    "clothing",
-    "foot",
-    "slip",
-    "on",
-    "flats",
-    "welt",
-    "pump",
-    "left",
-    "right",
-    "walking",
-    "oxblood",
-    "burgundy",
+    "shoe"
+  ],
+  "materials": [
+    "leather"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

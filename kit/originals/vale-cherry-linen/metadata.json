@@ -2,15 +2,12 @@
   "id": "vale-cherry-linen",
   "name": "White cherry embroidery",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
-    "sheet",
-    "cotton",
-    "embroidered",
-    "linen",
-    "bedding",
-    "cherry",
-    "white",
-    "summer"
+    "bedsheet"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Turned and gathered double sheet. The three lines of fruit follow the top edge. Pivot at mattress top.",
   "kind": "model",

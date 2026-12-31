@@ -4,14 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Striped muffler",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Accessories",
   "tags": [
-    "striped",
-    "muffler",
-    "cottage",
-    "stylized",
-    "scarf",
-    "winter"
+    "scarf"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Striped muffler with a bottom-centre pivot. 42 × 110.1 × 20.8 cm (width, height, depth).",
   "source": "Thimblewick",

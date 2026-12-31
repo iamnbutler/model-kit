@@ -2,17 +2,18 @@
   "id": "lb-oak-flight",
   "name": "Stair to a half landing",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "stairs",
     "staircase",
-    "riser",
-    "oak",
-    "green",
-    "railing",
-    "interior",
+    "landing"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

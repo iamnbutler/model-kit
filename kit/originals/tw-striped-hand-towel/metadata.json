@@ -5,15 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Striped hand towel",
   "category": "Textiles",
+  "section": "Towels",
   "tags": [
-    "striped",
-    "hand",
-    "towel",
-    "draped",
-    "cotton",
-    "washing",
-    "stylized",
-    "low-poly"
+    "hand-towel",
+    "towel"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Striped hand towel with a bottom-centre pivot. 30.1 × 47.4 × 16.8 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

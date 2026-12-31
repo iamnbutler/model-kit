@@ -2,22 +2,11 @@
   "id": "lb-rosette-bun",
   "name": "Sugar-dusted flower bun",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "glazed",
-    "pastry",
-    "bread",
-    "bun",
-    "brioche",
-    "petals",
-    "bakery",
-    "breakfast",
-    "roll",
-    "tear",
-    "sugar",
-    "oven",
-    "rosette",
-    "picnic",
-    "confectionery",
+    "bun"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

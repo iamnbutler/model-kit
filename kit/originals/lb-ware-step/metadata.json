@@ -2,21 +2,15 @@
   "id": "lb-ware-step",
   "name": "Little stock step",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "step",
-    "riser",
-    "kitchen",
-    "shop",
-    "shelf",
-    "plank",
-    "ledge",
-    "stall",
-    "stand",
-    "display",
-    "peg",
-    "timber",
-    "wood",
-    "joinery",
+    "plinth",
+    "display-stand"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

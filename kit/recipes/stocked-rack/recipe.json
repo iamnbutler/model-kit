@@ -1,18 +1,21 @@
 {
   "id": "stocked-rack",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Stocked chart rack",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "description": "Rolled maps, books and pencils fitted into an oak pigeonhole.",
   "tags": [
-    "stocked",
-    "chart",
-    "rack",
-    "writing",
-    "stationery",
-    "shelf"
+    "chart-rack",
+    "map"
+  ],
+  "materials": [
+    "paper",
+    "fabric",
+    "wood",
+    "ceramic"
   ],
   "parts": [
     {

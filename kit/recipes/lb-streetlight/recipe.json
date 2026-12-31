@@ -2,20 +2,20 @@
   "id": "lb-streetlight",
   "name": "Street lamp with ladder bar",
   "category": "Lighting",
+  "section": "Street lights",
   "tags": [
-    "street",
-    "gas",
-    "lamppost",
-    "lamp",
-    "standing",
-    "night",
-    "lantern",
-    "terrace",
-    "pedestrian",
-    "pavement",
+    "streetlamp"
+  ],
+  "materials": [
+    "iron",
+    "brass",
+    "metal",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

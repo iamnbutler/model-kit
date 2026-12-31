@@ -13,18 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Golden eyes look out from sprays of small blue flowers with lilac buds.",
   "tags": [
-    "flowers",
     "flower",
-    "flora",
-    "wildflower",
-    "plant",
-    "environment",
-    "forget-me-not",
-    "blue",
-    "pink",
-    "yellow",
-    "spring",
-    "edging",
+    "forget-me-not"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

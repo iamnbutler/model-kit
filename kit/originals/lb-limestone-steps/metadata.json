@@ -2,24 +2,16 @@
   "id": "lb-limestone-steps",
   "name": "Three limestone steps",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "stone",
-    "building",
-    "entrance",
-    "limestone",
-    "rough",
-    "shop",
-    "street",
-    "rustic",
-    "stair",
-    "seat",
-    "stoop",
-    "step",
-    "threshold",
-    "stairs",
-    "doorway",
-    "porch",
-    "low-poly"
+    "stairs"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
+    "low-poly",
+    "rustic"
   ],
   "kind": "model",
   "origin": "original",

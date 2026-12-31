@@ -2,20 +2,14 @@
   "id": "lb-buff-curl",
   "name": "Pale clay curl",
   "category": "Tools",
+  "section": "Pottery",
   "tags": [
-    "pottery",
-    "workshop",
-    "sweep",
-    "debris",
-    "floor",
-    "clay",
-    "trimmings",
-    "wheel",
-    "pale",
-    "buff",
-    "curl",
-    "shaving",
-    "scroll",
+    "trimmings"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -2,23 +2,17 @@
   "id": "lb-oak-casement",
   "name": "Pair of oak casements",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
     "window",
-    "casement",
-    "oak",
-    "glass",
+    "casement"
+  ],
+  "materials": [
     "wood",
-    "opening",
-    "room",
-    "pane",
-    "clear",
-    "brass",
-    "house",
-    "workshop",
-    "lattice",
-    "mullion",
-    "light",
-    "sash",
+    "glass",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

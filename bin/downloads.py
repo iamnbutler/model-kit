@@ -17,8 +17,10 @@ def metadata(row):
     result = parse_json(raw)
     result.pop("states")
     result.pop("defaultState")
-    result["description"] = row["description"]
-    if row["kind"] == "recipe":
+    for field in ("description", "preview", "source", "summary", "creatorModel"):
+        if row.get(field) is not None:
+            result[field] = row[field]
+    if row["kind"] != "model":
         result["parts"] = row["parts"]
     note = f"Exported state {row['state']} ({row['stateName']})."
     result["notes"] = (result.get("notes", "") + " " + note).strip()

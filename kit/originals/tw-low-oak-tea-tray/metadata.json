@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Low oak tea tray",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "low",
-    "oak",
-    "tea",
     "tray",
-    "serving",
-    "rim",
-    "tabletop",
-    "wood",
-    "rectangle",
+    "tea-tray"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A plain rectangular tray with a shallow raised lip.",

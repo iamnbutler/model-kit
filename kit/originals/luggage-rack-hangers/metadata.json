@@ -2,6 +2,7 @@
   "id": "luggage-rack-hangers",
   "kind": "model",
   "category": "Hardware",
+  "section": "Brackets",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,17 +19,12 @@
     "elevation": 18
   },
   "tags": [
-    "railway",
-    "carriage",
-    "luggage",
-    "rack",
-    "brass",
-    "hardware",
     "bracket",
-    "hanger",
-    "suspension",
-    "overhead",
-    "support"
+    "hanger"
+  ],
+  "materials": [
+    "wood",
+    "brass"
   ],
   "placement": {
     "Origin": "Same pivot as coast-luggage-rack",

@@ -5,16 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Oak sewing desk",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "oak",
-    "sewing",
     "desk",
-    "cottage",
-    "stylized",
-    "table",
-    "drawers",
-    "brass",
-    "wood"
+    "sewing-desk"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Oak sewing desk with a bottom-centre pivot. 158 × 80.6 × 64 cm (width, height, depth).",
   "source": "Thimblewick",

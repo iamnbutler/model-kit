@@ -6,11 +6,13 @@
   "id": "mb-drift-frame",
   "name": "Housed drift frame",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "mining",
-    "timber",
     "shoring",
-    "oak"
+    "frame"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "Two splayed posts bed into a notched cap. Ground pivot at midspan, passage along Z.",
   "license": "CC0-1.0",

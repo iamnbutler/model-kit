@@ -2,6 +2,7 @@
   "id": "beck-weavers-hall",
   "name": "Weavers’ hall",
   "category": "Buildings",
+  "section": "Public buildings",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,23 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
   "description": "A projecting timber storey with curved knees and a three-sided oriel shelters the arched door of the weavers’ hall.",
   "tags": [
-    "guildhall",
-    "hall",
-    "jetty",
-    "timber",
-    "oriel",
-    "weaving",
-    "weaver",
-    "guild",
-    "leaded",
-    "glass",
-    "beckford",
-    "building",
-    "town",
-    "village",
-    "architecture",
-    "stylized",
-    "low-poly"
+    "guildhall"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
+    "glass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "preview": {
     "azimuth": 32,

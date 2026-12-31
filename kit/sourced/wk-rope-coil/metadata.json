@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Bound rope coil",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "rope",
-    "coil",
-    "hemp",
-    "coiled",
-    "line",
-    "hawser",
-    "harbour",
-    "waterfront",
-    "dock",
+    "rope-coil"
+  ],
+  "materials": [
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Four turns of hemp tied off with two sets of teal lashings.",

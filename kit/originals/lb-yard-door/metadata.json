@@ -2,20 +2,15 @@
   "id": "lb-yard-door",
   "name": "Panelled door wall",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "door",
-    "wood",
-    "green",
-    "brass",
-    "handle",
-    "hinge",
     "wall",
-    "interior",
-    "room",
-    "2m",
-    "doorframe",
-    "open",
-    "animation",
+    "doorway"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

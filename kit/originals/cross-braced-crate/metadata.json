@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Cross braced crate",
   "category": "Containers",
+  "section": "Crates & boxes",
   "tags": [
-    "cross",
-    "braced",
-    "crate",
-    "packing",
-    "wooden",
-    "box",
-    "storage",
+    "crate"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

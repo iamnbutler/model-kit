@@ -1,19 +1,22 @@
 {
   "id": "dressed-double-bed",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Quilted double bed",
-  "category": "Furniture",
+  "category": "Interiors",
+  "section": "Rooms",
   "description": "An oak bed with a star quilt, embroidered pillows and a framed landscape.",
   "tags": [
-    "quilted",
-    "double",
     "bed",
-    "bedroom",
-    "bedding",
-    "quilt",
-    "cushion"
+    "quilt"
+  ],
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

@@ -1,23 +1,16 @@
 {
   "id": "lb-gold-link",
   "name": "Round gilt strap link",
-  "category": "Objects",
+  "category": "Hardware",
+  "section": "Fittings",
   "tags": [
-    "strap",
-    "ring",
-    "link",
-    "gilt",
+    "strap-link"
+  ],
+  "materials": [
     "gold",
-    "fastening",
-    "bag",
-    "costume",
-    "swimwear",
-    "waist",
-    "sash",
-    "brass",
-    "loop",
-    "trim",
-    "fitting",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

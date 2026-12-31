@@ -2,19 +2,15 @@
   "id": "lb-sprig-towel",
   "name": "Indigo bath sheet",
   "category": "Textiles",
+  "section": "Towels",
   "tags": [
-    "towel",
-    "bath",
-    "blue",
-    "cotton",
-    "flower",
-    "sprig",
-    "fabric",
-    "beach",
-    "pool",
-    "terry",
-    "laundry",
-    "floor",
+    "bath-towel",
+    "towel"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

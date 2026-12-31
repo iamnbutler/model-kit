@@ -5,16 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Bridge lantern post",
   "category": "Lighting",
+  "section": "Street lights",
   "tags": [
-    "bridge",
-    "lantern",
-    "post",
-    "bollard",
     "lamp",
-    "railing",
-    "path",
+    "lamppost"
+  ],
+  "materials": [
     "wood",
     "brass",
+    "glass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A simple wooden post with a brass cap and amber lamp.",

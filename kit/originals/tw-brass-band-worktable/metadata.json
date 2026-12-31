@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Brass band worktable",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "brass",
-    "band",
-    "worktable",
-    "carpenter",
-    "mill",
-    "work",
-    "wood",
     "table",
-    "desk",
+    "worktable"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A long worktable with a four-board top and brass-banded legs.",

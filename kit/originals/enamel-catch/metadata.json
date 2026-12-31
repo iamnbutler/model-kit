@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Enamel catch",
   "category": "Hardware",
+  "section": "Locks & keys",
   "description": "A hinged lifting bow with a folding handle and sprung jaws.",
   "tags": [
-    "enamel",
-    "catch",
+    "latch"
+  ],
+  "materials": [
     "brass",
-    "lever",
-    "latch",
-    "detailed"
+    "enamel",
+    "steel"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

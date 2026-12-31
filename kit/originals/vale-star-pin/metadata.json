@@ -1,15 +1,13 @@
 {
   "id": "vale-star-pin",
   "name": "Gold star hairpin",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Jewellery",
   "tags": [
-    "hairpin",
-    "gold",
-    "star",
-    "jewellery",
-    "hair",
-    "accessory",
-    "pin"
+    "hairpin"
+  ],
+  "materials": [
+    "gold"
   ],
   "description": "A hammered eight-pointed star sits over a curved pin. The head points along −Z.",
   "kind": "model",

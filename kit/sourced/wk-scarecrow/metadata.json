@@ -5,19 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Scarecrow",
   "category": "Garden",
+  "section": "Farm equipment",
   "description": "A button-eyed field guard in a patched green coat with straw cuffs, a red scarf and a carrot nose.",
   "tags": [
-    "scarecrow",
-    "farm",
-    "crops",
-    "autumn",
-    "harvest",
+    "scarecrow"
+  ],
+  "materials": [
+    "fabric",
     "straw",
-    "hat",
-    "coat",
-    "bird",
-    "field",
-    "world-kit",
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

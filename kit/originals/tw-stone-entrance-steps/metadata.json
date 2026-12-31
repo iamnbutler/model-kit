@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Stone entrance steps",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "tags": [
-    "stone",
-    "entrance",
-    "steps",
-    "stair",
-    "stairs",
-    "public",
-    "limestone",
-    "porch",
+    "stairs"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Three shallow stone steps with a broad lower tread.",

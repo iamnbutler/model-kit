@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Brass path lamp",
   "category": "Lighting",
+  "section": "Street lights",
   "tags": [
-    "brass",
-    "path",
     "lamp",
-    "lantern",
-    "outdoor",
-    "post",
-    "garden",
-    "light",
+    "lamppost"
+  ],
+  "materials": [
+    "brass",
+    "glass"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

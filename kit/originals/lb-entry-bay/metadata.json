@@ -2,21 +2,16 @@
   "id": "lb-entry-bay",
   "name": "Passage entrance",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "street",
     "door",
-    "external",
-    "yard",
-    "service",
-    "stone",
-    "frame",
-    "panel",
-    "shop",
-    "rear",
-    "stair",
-    "narrow",
-    "2m",
-    "wall",
+    "entrance"
+  ],
+  "materials": [
+    "wood",
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

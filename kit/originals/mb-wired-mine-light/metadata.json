@@ -2,14 +2,15 @@
   "id": "mb-wired-mine-light",
   "name": "Wired mine light",
   "category": "Lighting",
+  "section": "Ceiling lights",
   "tags": [
-    "mining",
-    "electric",
-    "pendant",
-    "enamel",
-    "cage",
-    "cable",
-    "emissive"
+    "lamp",
+    "pendant"
+  ],
+  "materials": [
+    "brass",
+    "iron",
+    "enamel"
   ],
   "license": "CC0-1.0",
   "provenance": "Original procedural frame and cable with vertex colours. The reflector and globe use the original lamp colours as emission.",

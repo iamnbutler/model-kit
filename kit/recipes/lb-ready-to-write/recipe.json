@@ -2,22 +2,21 @@
   "id": "lb-ready-to-write",
   "name": "Ready to write",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
-    "desk",
-    "pen",
     "inkstand",
-    "ink",
-    "nib",
+    "pen"
+  ],
+  "materials": [
+    "brass",
     "glass",
-    "bottle",
-    "well",
-    "letter",
-    "stationery",
-    "tool",
-    "writing",
+    "wood",
+    "steel"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

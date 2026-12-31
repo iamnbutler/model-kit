@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Copper medallion rug",
   "category": "Textiles",
+  "section": "Rugs & mats",
   "tags": [
-    "copper",
-    "medallion",
-    "rug",
-    "carpet",
-    "woven",
-    "fringe",
-    "runner",
-    "pattern",
+    "rug"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A burnt-orange patterned carpet with pale fringe.",

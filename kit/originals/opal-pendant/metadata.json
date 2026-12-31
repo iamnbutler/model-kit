@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Twin opaline pendant",
   "category": "Lighting",
+  "section": "Ceiling lights",
   "description": "Twin opaline pendant for a vaulted hall.",
   "tags": [
-    "twin",
-    "opaline",
-    "pendant",
     "lamp",
+    "pendant"
+  ],
+  "materials": [
     "glass",
-    "hanging",
-    "detailed"
+    "bronze",
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

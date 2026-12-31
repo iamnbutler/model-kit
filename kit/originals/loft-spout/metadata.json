@@ -2,6 +2,7 @@
   "id": "loft-spout",
   "kind": "model",
   "category": "Equipment",
+  "section": "Mill machinery",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,17 +19,12 @@
     "elevation": -11
   },
   "tags": [
-    "watermill",
-    "mill",
-    "flour",
-    "chute",
-    "spout",
-    "sack",
-    "grain",
-    "iron",
+    "flour-spout"
+  ],
+  "materials": [
     "wood",
-    "timber",
-    "collar"
+    "iron",
+    "bronze"
   ],
   "placement": {
     "Origin": "Centre of the intake mounting",

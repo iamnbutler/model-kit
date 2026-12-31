@@ -1,21 +1,19 @@
 {
   "id": "lb-clean-hands",
   "name": "Soap on a dish",
-  "category": "Kitchen",
+  "category": "Household",
+  "section": "Bath & washroom",
   "tags": [
-    "bar",
-    "sink",
-    "wash",
-    "basin",
     "soap",
-    "bath",
-    "dish",
-    "lemon",
-    "pottery",
-    "glazed",
+    "soap-dish"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

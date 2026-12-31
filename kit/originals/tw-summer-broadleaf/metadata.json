@@ -7,15 +7,10 @@
   "category": "Nature",
   "section": "Trees",
   "tags": [
-    "summer",
-    "broadleaf",
     "tree",
-    "canopy",
-    "leaves",
-    "foliage",
-    "trunk",
-    "green",
-    "forest",
+    "broadleaf"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A branching tree with painted leaf clusters and a faceted trunk.",

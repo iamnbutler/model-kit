@@ -1,21 +1,15 @@
 {
   "id": "lb-ash-peel",
   "name": "Long oven peel",
-  "category": "Tools",
+  "category": "Kitchen",
+  "section": "Cutlery & utensils",
   "tags": [
-    "bakery",
-    "kitchen",
-    "baker",
-    "bread",
-    "peel",
-    "ash",
-    "wooden",
-    "paddle",
-    "hand",
-    "hole",
-    "lifting",
-    "oven",
-    "shovel",
+    "bread-peel"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

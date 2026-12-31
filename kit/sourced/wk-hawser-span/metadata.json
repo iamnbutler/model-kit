@@ -5,18 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Hawser span",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "hawser",
-    "span",
-    "ship",
-    "rope",
-    "line",
-    "mooring",
-    "rat",
-    "guard",
-    "harbour",
-    "waterfront",
-    "dock",
+    "hawser"
+  ],
+  "materials": [
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A shallow dip of rope between the eye and the rising end of a ship’s mooring line.",

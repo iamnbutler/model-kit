@@ -2,14 +2,12 @@
   "id": "vale-checked-cloth",
   "name": "Picnic tablecloth",
   "category": "Textiles",
+  "section": "Table linens",
   "tags": [
-    "cloth",
-    "picnic",
-    "check",
-    "linen",
-    "embroidered",
-    "lawn",
-    "blanket"
+    "tablecloth"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Embroidered checks with loose corners and a flat centre. Place a setting 5 mm above the ground.",
   "kind": "model",

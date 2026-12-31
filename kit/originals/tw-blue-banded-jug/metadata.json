@@ -4,16 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Blue banded jug",
-  "category": "Containers",
+  "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "blue",
-    "banded",
-    "jug",
-    "pot",
-    "ceramic",
-    "pottery",
-    "stylized",
-    "banded-jugs"
+    "jug"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "banded-jugs",
   "description": "A cobalt vessel with a pale waist band.",

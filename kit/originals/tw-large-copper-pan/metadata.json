@@ -5,17 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Large copper pan",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "large",
-    "copper",
     "pan",
-    "cottage",
-    "stylized",
-    "cookware",
-    "saucepan",
-    "hanging",
-    "handle",
-    "metal"
+    "saucepan"
+  ],
+  "materials": [
+    "copper"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Large copper pan with a bottom-centre pivot. 33.2 × 59.7 × 11.4 cm (width, height, depth).",
   "source": "Thimblewick",

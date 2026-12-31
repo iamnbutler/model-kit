@@ -1,17 +1,24 @@
 {
   "id": "vanity",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Dressing table",
-  "category": "Furniture",
+  "category": "Interiors",
+  "section": "Dressing tables",
   "description": "A dresser with perfume bottles, pressed flowers, a bouquet and three books.",
   "tags": [
-    "dressing",
-    "table",
-    "dresser",
-    "vanity",
+    "dressing-table",
     "perfume"
+  ],
+  "materials": [
+    "paper",
+    "wood",
+    "ceramic",
+    "glass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

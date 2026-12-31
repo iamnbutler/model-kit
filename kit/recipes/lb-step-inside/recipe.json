@@ -2,28 +2,21 @@
   "id": "lb-step-inside",
   "name": "Shop entrance with three steps",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "step",
-    "sun",
-    "street",
-    "shop",
     "entrance",
-    "opening",
-    "door",
-    "limestone",
-    "wall",
-    "lime",
-    "pottery",
-    "crafts",
-    "doorway",
-    "square",
-    "oak",
-    "window",
-    "low-poly",
-    "animation",
-    "distant"
+    "steps"
   ],
-  "kind": "recipe",
+  "materials": [
+    "stone",
+    "wood",
+    "glass",
+    "plaster"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

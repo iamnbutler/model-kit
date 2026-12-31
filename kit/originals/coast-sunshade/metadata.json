@@ -3,17 +3,14 @@
   "kind": "model",
   "name": "Striped train sunshade",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "tags": [
-    "striped",
-    "awning",
-    "red",
-    "cream",
-    "canopy",
-    "saloon",
-    "window",
-    "scalloped",
-    "train",
-    "coast-express",
+    "awning"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A compact version of a scalloped shop blind, sized to fit the rolling stock. Mount the top bar on an exterior wall.",

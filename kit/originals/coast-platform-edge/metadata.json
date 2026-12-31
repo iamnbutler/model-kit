@@ -3,19 +3,14 @@
   "kind": "model",
   "name": "Grooved railway platform edge",
   "category": "Architecture",
+  "section": "Railways",
   "tags": [
-    "station",
-    "platform",
-    "railway",
-    "rail",
-    "train",
-    "coping",
-    "edging",
-    "border",
-    "modular",
-    "stone",
-    "flagstone",
-    "coast-express",
+    "platform"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A 6.48 m platform base with a pale band and five grooves along the projecting stone coping. Finish the surface with ten flagstones.",

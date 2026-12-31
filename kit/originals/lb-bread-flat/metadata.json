@@ -2,19 +2,15 @@
   "id": "lb-bread-flat",
   "name": "Bread delivery tray",
   "category": "Containers",
+  "section": "Trays",
   "tags": [
-    "slatted",
-    "wood",
-    "bakery",
-    "transport",
-    "bread",
-    "box",
-    "crate",
-    "stack",
-    "produce",
-    "handle",
-    "returnable",
-    "delivery",
+    "tray",
+    "bread-tray"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

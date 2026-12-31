@@ -1,27 +1,15 @@
 {
   "id": "lb-bramble-pot",
   "name": "Bramble brush pot",
-  "category": "Kitchen",
+  "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "ceramics",
-    "porcelain",
-    "blue",
-    "cobalt",
-    "blackberry",
-    "flower",
-    "bramble",
-    "china",
-    "salt",
-    "glaze",
-    "firing",
-    "vessel",
-    "pot",
-    "tools",
-    "painter",
-    "brushes",
-    "handle",
-    "well",
-    "squat",
+    "brush-pot"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

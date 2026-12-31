@@ -5,15 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Slender bell tower",
   "category": "Buildings",
+  "section": "Towers",
   "tags": [
-    "bell",
-    "clock",
-    "tower",
-    "church",
-    "belfry",
+    "bell-tower",
+    "tower"
+  ],
+  "materials": [
+    "stone",
     "slate",
-    "masonry",
-    "vane",
+    "bronze"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A bronze bell hangs in an open arcade under a saddleback roof. A gilt clock marks the west face in the clock version.",

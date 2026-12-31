@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Pottery jug",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "pottery",
-    "jug",
-    "cottage",
-    "stylized",
-    "pitcher",
+    "jug"
+  ],
+  "materials": [
     "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Pottery jug with a bottom-centre pivot. 33.8 × 33.8 × 27.1 cm (width, height, depth).",
   "source": "Thimblewick",

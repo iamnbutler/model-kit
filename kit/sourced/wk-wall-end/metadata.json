@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Town wall end",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "end",
-    "cap",
-    "pier",
-    "town",
-    "high",
     "wall",
+    "rampart"
+  ],
+  "materials": [
     "stone",
-    "castle",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A dressed pier to close an exposed walk, with a slate cap for the high wall.",

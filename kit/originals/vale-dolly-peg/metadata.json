@@ -2,12 +2,12 @@
   "id": "vale-dolly-peg",
   "name": "Split wooden peg",
   "category": "Hardware",
+  "section": "Fittings",
   "tags": [
-    "peg",
-    "washing",
-    "clothesline",
-    "wood",
-    "laundry"
+    "clothes-peg"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "An old-fashioned cleft peg with a turned head. Centre the split on the line.",
   "kind": "model",

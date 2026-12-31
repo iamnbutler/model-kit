@@ -5,14 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Draped shop window",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "draped",
-    "shop",
     "window",
-    "drapes",
-    "fabric",
-    "curtains",
-    "timber",
+    "shopfront"
+  ],
+  "materials": [
+    "wood",
+    "glass",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Ruby curtains held with gold tiebacks around a tall window.",

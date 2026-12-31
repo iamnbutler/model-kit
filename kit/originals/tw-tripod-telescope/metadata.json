@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Tripod telescope",
   "category": "Equipment",
+  "section": "Astronomy",
   "tags": [
-    "tripod",
-    "telescope",
-    "spyglass",
-    "astronomy",
-    "observatory",
-    "stars",
-    "optical",
-    "lens",
+    "telescope"
+  ],
+  "materials": [
     "brass",
+    "glass",
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A brass spotting scope on a three-legged wooden stand.",

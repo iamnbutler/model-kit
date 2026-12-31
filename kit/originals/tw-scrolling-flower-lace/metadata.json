@@ -3,18 +3,16 @@
   "kind": "model",
   "name": "Scrolling flower lace",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
     "lace",
-    "floral",
-    "net",
-    "scroll",
-    "corded",
-    "sheer",
-    "all-over"
+    "floral"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Broad scalloped scrolls and open-petalled flowers with heavy cords. A larger net fills the windows inside the motifs. Repeats every 225 × 225 mm.",
   "origin": "original",

@@ -2,14 +2,10 @@
   "id": "vale-poppy-roll",
   "name": "Poppy seed roll",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
     "bread",
-    "roll",
-    "bun",
-    "poppy",
-    "seed",
-    "bakery",
-    "breakfast"
+    "roll"
   ],
   "description": "A split crust studded with dark seeds. The broad side faces forward.",
   "kind": "model",

@@ -13,23 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Small wavelets catch the light. Inside corner. Water at +X, +Z. Grass on the two negative edges. 4 m square, origin at bank level.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
     "shore",
-    "lake",
-    "beach",
-    "water",
-    "edge",
-    "riverbank",
-    "coast",
-    "bank",
-    "tile",
-    "bay",
-    "cove",
-    "sand",
-    "corner",
+    "cove"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

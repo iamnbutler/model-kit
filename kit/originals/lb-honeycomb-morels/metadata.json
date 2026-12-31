@@ -14,14 +14,9 @@
   "description": "Pairs of tapering, honey-coloured caps with deep pits between raised ridges.",
   "tags": [
     "mushroom",
-    "mushrooms",
-    "fungi",
-    "fungus",
-    "forest",
-    "floor",
-    "woodland",
-    "environment",
-    "morel",
+    "morel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

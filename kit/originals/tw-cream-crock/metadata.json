@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Cream crock",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "cream",
-    "crock",
-    "cottage",
-    "stylized",
+    "crock"
+  ],
+  "materials": [
     "ceramic",
-    "jar"
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Cream crock with a bottom-centre pivot. 18.6 × 22.5 × 18.6 cm (width, height, depth).",
   "source": "Thimblewick",

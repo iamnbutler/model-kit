@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Oxblood suitcase",
   "category": "Containers",
+  "section": "Luggage",
   "description": "Oxblood case with reinforced corners, buckles, tag and lighthouse stamp. Floor pivot, approximately 71 cm tall with handle.",
   "tags": [
-    "oxblood",
-    "suitcase",
-    "luggage",
+    "suitcase"
+  ],
+  "materials": [
     "leather",
-    "case",
-    "travel",
-    "detailed"
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

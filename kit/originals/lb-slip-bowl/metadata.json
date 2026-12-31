@@ -2,15 +2,14 @@
   "id": "lb-slip-bowl",
   "name": "Celadon slip bowl",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "bowl",
-    "ceramic",
-    "celadon",
-    "pottery",
-    "green",
-    "stoneware",
-    "terracotta",
-    "earthenware",
+    "bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

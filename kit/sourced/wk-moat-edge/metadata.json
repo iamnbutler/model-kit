@@ -5,13 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Moat revetment",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "revetment",
-    "river",
-    "moat",
-    "bank",
-    "gate",
-    "castle",
+    "moat"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Dressed stone banks with pale coping for a moat.",

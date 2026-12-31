@@ -2,24 +2,15 @@
   "id": "lb-chestnut-urn",
   "name": "Chestnut storage urn",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "large",
-    "vessel",
-    "red",
-    "brown",
     "urn",
-    "jar",
-    "storage",
-    "flared",
-    "shoulder",
-    "ceramic",
-    "clay",
-    "pottery",
-    "thrown",
-    "salt",
-    "glaze",
-    "craft",
-    "shop",
+    "jar"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

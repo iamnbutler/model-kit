@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Gingham cushion",
   "category": "Textiles",
+  "section": "Cushions",
   "tags": [
-    "gingham",
-    "cushion",
-    "cottage",
-    "stylized",
-    "pillow",
-    "checked"
+    "cushion"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Gingham cushion with a bottom-centre pivot. 56.5 × 49.5 × 32.2 cm (width, height, depth).",
   "source": "Thimblewick",

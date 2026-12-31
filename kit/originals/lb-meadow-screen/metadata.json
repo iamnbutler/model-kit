@@ -2,25 +2,17 @@
   "id": "lb-meadow-screen",
   "name": "Water meadow folding screen",
   "category": "Furniture",
+  "section": "Screens",
   "tags": [
-    "screen",
-    "divider",
-    "partition",
-    "privacy",
-    "changing",
-    "oak",
-    "linen",
-    "brass",
-    "folding",
-    "hinge",
-    "animation",
-    "nature",
-    "water",
-    "marsh",
-    "bird",
-    "swallow",
-    "iris",
-    "flowers",
+    "folding-screen",
+    "room-divider"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -1,18 +1,17 @@
 {
   "id": "coast-lemon-court",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Lemon tree in paving",
   "category": "Garden",
+  "section": "Beds & borders",
   "tags": [
-    "tree",
-    "lemon",
-    "paving",
-    "flower",
-    "terrace",
-    "geranium",
-    "citrus",
-    "garden",
-    "coast-express",
+    "lemon-tree",
+    "tree-well"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Citrus rooted in a square pavement opening with two scarlet geraniums.",

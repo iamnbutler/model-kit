@@ -6,10 +6,9 @@
   "id": "mb-trailing-fern",
   "name": "Trailing fern",
   "category": "Nature",
+  "section": "Shrubs & ferns",
   "tags": [
-    "fern",
-    "hanging",
-    "leaves"
+    "fern"
   ],
   "description": "Long blades arch over a ledge toward +Z. Pivot where the roots meet the lip.",
   "license": "CC0-1.0",

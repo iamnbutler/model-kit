@@ -1,18 +1,20 @@
 {
   "id": "vale-filled-bath",
   "name": "Bath with a towel on the rim",
-  "category": "Furniture",
+  "category": "Household",
+  "section": "Bath & washroom",
   "tags": [
-    "clawfoot",
-    "bath",
-    "taps",
-    "bathroom",
-    "towel",
-    "water",
-    "enamel"
+    "bathtub",
+    "towel"
+  ],
+  "materials": [
+    "brass",
+    "enamel",
+    "ceramic",
+    "fabric"
   ],
   "description": "Water, a red towel and the swan-neck tap. Use the same centre for an empty version.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

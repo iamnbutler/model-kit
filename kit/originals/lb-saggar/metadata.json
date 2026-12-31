@@ -1,22 +1,15 @@
 {
   "id": "lb-saggar",
   "name": "Stacking saggar",
-  "category": "Containers",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "ceramic",
-    "fireclay",
-    "kiln",
-    "workshop",
-    "grog",
-    "pottery",
-    "saggar",
-    "box",
-    "round",
-    "refractory",
-    "buff",
-    "open",
-    "firing",
-    "stack",
+    "saggar"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

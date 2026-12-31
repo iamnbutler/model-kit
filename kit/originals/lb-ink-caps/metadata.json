@@ -14,14 +14,9 @@
   "description": "Bell-shaped caps turn black and drip from the edges as they open.",
   "tags": [
     "mushroom",
-    "mushrooms",
-    "fungi",
-    "fungus",
-    "forest",
-    "floor",
-    "woodland",
-    "environment",
-    "ink",
+    "ink-cap"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

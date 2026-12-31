@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Floral pillow",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
-    "floral",
-    "pillow",
-    "cottage",
-    "stylized",
-    "flower",
-    "cushion",
-    "bed"
+    "pillow"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Floral pillow with a bottom-centre pivot. 95.8 × 61.1 × 40.8 cm (width, height, depth).",
   "source": "Thimblewick",

@@ -3,6 +3,7 @@
   "id": "witch-brambles",
   "name": "Curled brambles",
   "category": "Nature",
+  "section": "Shrubs & ferns",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,18 +13,14 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "Wound runners with violet and green leaves and small plum berries. Use it to soften a fence line or the foot of a wall.",
   "tags": [
-    "witch",
-    "bramble",
-    "bush",
-    "berries",
-    "thorn",
-    "undergrowth",
-    "spooky",
-    "fantasy",
-    "low-poly",
-    "stylized"
+    "bramble"
   ],
-  "section": "Shrubs & ferns",
+  "styles": [
+    "low-poly",
+    "stylized",
+    "fantasy",
+    "spooky"
+  ],
   "preview": {
     "azimuth": 24,
     "elevation": 24

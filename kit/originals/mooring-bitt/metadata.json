@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Double-horn mooring bitt",
   "category": "Waterfront",
+  "section": "Mooring",
   "description": "A twin post for securing a vessel to the quay.",
   "tags": [
-    "double",
-    "horn",
-    "mooring",
-    "bitt",
-    "dock",
-    "ship",
-    "rope",
-    "detailed"
+    "bitt"
+  ],
+  "materials": [
+    "brass",
+    "bronze",
+    "enamel"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

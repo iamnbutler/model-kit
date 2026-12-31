@@ -4,14 +4,9 @@
   "category": "Nature",
   "section": "Waterways",
   "tags": [
-    "pads",
-    "lily",
-    "floating",
-    "leaves",
-    "pond",
-    "river",
-    "aquatic",
-    "summer",
+    "lily-pad"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

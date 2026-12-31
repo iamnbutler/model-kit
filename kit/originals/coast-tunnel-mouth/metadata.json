@@ -3,17 +3,14 @@
   "kind": "model",
   "name": "Tunnel portal",
   "category": "Architecture",
+  "section": "Railways",
   "tags": [
-    "tunnel",
-    "portal",
-    "rail",
-    "railway",
-    "cliff",
-    "cutting",
-    "masonry",
-    "stone",
-    "arch",
-    "coast-express",
+    "tunnel"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Place at rail zero. The train runs into the arch along +X. The crest rises 6.29 m.",

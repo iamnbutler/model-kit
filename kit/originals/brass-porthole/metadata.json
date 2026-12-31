@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Brass porthole",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "brass",
-    "porthole",
-    "round",
     "window",
-    "nautical",
-    "ship",
+    "porthole"
+  ],
+  "materials": [
+    "brass",
+    "glass"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

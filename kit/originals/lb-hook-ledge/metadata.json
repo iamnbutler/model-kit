@@ -2,17 +2,16 @@
   "id": "lb-hook-ledge",
   "name": "Wooden shelf and hooks",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "peg",
-    "hook",
-    "hanging",
-    "brackets",
-    "wall",
     "shelf",
-    "ledge",
-    "kitchen",
-    "brass",
-    "towel",
+    "hook-rack"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

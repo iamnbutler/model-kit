@@ -7,16 +7,10 @@
   "category": "Nature",
   "section": "Trees",
   "tags": [
-    "pollarded",
-    "lane",
     "tree",
-    "canopy",
-    "leaves",
-    "foliage",
-    "trunk",
-    "narrow",
-    "street",
-    "pollard",
+    "pollard"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A branching tree with painted leaf clusters and a faceted trunk.",

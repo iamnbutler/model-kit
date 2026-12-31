@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Folding lift handle",
   "category": "Hardware",
+  "section": "Fittings",
   "description": "A hinged brass bow with twin posts and a turned, ribbed enamel grip.",
   "tags": [
-    "folding",
-    "lift",
-    "handle",
-    "drawer",
+    "handle"
+  ],
+  "materials": [
     "brass",
-    "hardware",
-    "enamel",
-    "detailed"
+    "enamel"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

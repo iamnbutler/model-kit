@@ -4,19 +4,13 @@
   "category": "Nature",
   "section": "Grasses",
   "tags": [
-    "river",
-    "bank",
     "reed",
-    "bed",
-    "marsh",
-    "pond",
-    "shoreline",
-    "summer",
-    "iris",
-    "flowers",
+    "iris"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

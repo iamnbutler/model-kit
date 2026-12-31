@@ -2,21 +2,22 @@
   "id": "lb-pastry-window",
   "name": "Pastries to take away",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
     "bakery",
-    "cake",
-    "slice",
-    "market",
-    "stand",
-    "counter",
-    "stall",
-    "serving",
     "hatch",
-    "takeaway",
-    "food",
+    "pastry"
+  ],
+  "materials": [
+    "wood",
+    "stone",
+    "steel",
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

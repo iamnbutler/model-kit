@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Promenade span",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "description": "A planked section with capped rails, life rings and rope.",
   "tags": [
     "promenade",
-    "span",
-    "deck",
-    "ship",
-    "dock",
-    "detailed"
+    "deck"
+  ],
+  "materials": [
+    "wood",
+    "rope"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

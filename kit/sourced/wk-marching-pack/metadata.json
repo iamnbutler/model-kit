@@ -5,18 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Marching pack",
   "category": "Containers",
+  "section": "Baskets & bags",
   "description": "A crimson blanket is strapped across a buckled leather pack with a small canvas pocket.",
   "tags": [
-    "backpack",
-    "pack",
-    "camp",
-    "rucksack",
-    "leather",
-    "blanket",
-    "bag",
-    "luggage",
-    "soldier",
-    "world-kit",
+    "backpack"
+  ],
+  "materials": [
+    "fabric",
+    "leather"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

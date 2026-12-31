@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Market trestle table",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "market",
-    "trestle",
     "table",
-    "stall",
-    "timber",
-    "wooden",
-    "produce",
-    "shop",
-    "counter",
+    "trestle-table"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A broad wooden market table on four square legs.",

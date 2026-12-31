@@ -2,17 +2,18 @@
   "id": "vale-satin-box",
   "name": "Silk in an open bandbox",
   "category": "Containers",
+  "section": "Luggage",
   "tags": [
-    "case",
-    "open",
-    "satin",
-    "silk",
-    "hatbox",
-    "dressing",
-    "gown"
+    "hatbox"
+  ],
+  "materials": [
+    "paper",
+    "rope",
+    "brass",
+    "fabric"
   ],
   "description": "Open the hatbox to a spill of red silk.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

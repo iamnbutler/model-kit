@@ -19,14 +19,11 @@
     "elevation": 22
   },
   "tags": [
-    "stones",
     "ford",
-    "river",
-    "pebbles",
-    "rocks",
-    "shore",
-    "shallow",
-    "crossing"
+    "stepping-stones"
+  ],
+  "materials": [
+    "stone"
   ],
   "placement": {
     "Origin": "Water level at the centre of the group",

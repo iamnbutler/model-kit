@@ -2,21 +2,15 @@
   "id": "lb-green-panels",
   "name": "Green four-panel door",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "door",
-    "kitchen",
-    "interior",
-    "cottage",
-    "four",
-    "panel",
-    "opening",
-    "brass",
-    "lever",
-    "moving",
-    "hinge",
-    "animated",
-    "passage",
-    "casing",
+    "door"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

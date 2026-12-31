@@ -2,29 +2,19 @@
   "id": "lb-flower-tray",
   "name": "Six flower buns",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "breakfast",
-    "pastry",
-    "oven",
-    "baking",
-    "tray",
-    "rolls",
-    "case",
-    "bakery",
-    "display",
-    "sweet",
-    "kitchen",
-    "catering",
-    "rosette",
-    "glazed",
     "bun",
-    "low-poly",
-    "shelf",
-    "counter",
-    "distant",
-    "lod"
+    "pastry"
   ],
-  "kind": "recipe",
+  "materials": [
+    "steel",
+    "paper"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

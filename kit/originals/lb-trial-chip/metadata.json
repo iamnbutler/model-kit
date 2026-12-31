@@ -2,24 +2,14 @@
   "id": "lb-trial-chip",
   "name": "Plate fragment for brush trials",
   "category": "Tools",
+  "section": "Pottery",
   "tags": [
-    "plate",
-    "fragment",
-    "broken",
-    "chip",
-    "scrap",
-    "art",
-    "painting",
-    "brush",
-    "strokes",
-    "cobalt",
-    "sample",
-    "pottery",
-    "glaze",
-    "test",
-    "ceramic",
-    "porcelain",
-    "sherd",
+    "potsherd"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

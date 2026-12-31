@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Quay post and rope",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
     "quay",
-    "fence",
-    "balustrade",
-    "railing",
-    "barrier",
-    "bollard",
-    "harbour",
-    "waterfront",
-    "dock",
+    "railing"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Square timber posts with painted collars carry a pale rope along the quay.",

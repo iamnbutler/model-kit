@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Stone sentry turret",
   "category": "Buildings",
+  "section": "Towers",
   "tags": [
-    "guard",
-    "sentry",
-    "turret",
-    "arch",
-    "tower",
-    "castle",
-    "building",
+    "turret"
+  ],
+  "materials": [
+    "stone",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A narrow guard chamber sits under a conical slate roof behind an open arch.",

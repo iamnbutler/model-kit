@@ -9,6 +9,8 @@ import json
 import sys
 from pathlib import Path
 
+from catalog_fields import classification
+
 
 def write_model(model, key, path):
     triangles = sum(len(f[0]) - 2 for f in model.faces)
@@ -35,9 +37,6 @@ def write_conditions(target, slug, data):
         states.append(info)
     data["defaultState"] = "intact"
     data["states"] = states
-    data["tags"] += ["weathered", "neglected", "derelict", "ruined", "ruins", "abandoned"]
-    if weather.PLANS[slug].wild:
-        data["tags"].extend(["overgrown", "ivy"])
 
 
 def main():
@@ -76,8 +75,7 @@ def main():
         data = {
             "id": key,
             "name": name,
-            "category": "Buildings",
-            "kind": "model",
+            **classification(key),
             "origin": "original",
             "scale": "Metres, Y up.",
             "credit": "Model Kit workshop",
@@ -86,11 +84,6 @@ def main():
             "source": "Model Kit workshop",
             "provenance": f"Original procedural building by Codex for Model Kit. Plan in builders/models/{module.__name__}.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
             "description": description,
-            "tags": list(
-                dict.fromkeys(
-                    (tags + " building village town architecture low-poly stylized town-life").split()
-                )
-            ),
             "preview": {"azimuth": view[0], "elevation": view[1]},
         }
         write_conditions(target, slug, data)

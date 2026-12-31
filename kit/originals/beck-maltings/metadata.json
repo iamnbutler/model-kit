@@ -2,6 +2,7 @@
   "id": "beck-maltings",
   "name": "Towpath maltings",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,23 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
   "description": "A tarred sack hoist projects over three loading doors in a brick malt house. Leave space over the towpath for the hook, 4.48 m forward of the centre.",
   "tags": [
-    "maltings",
-    "brewery",
-    "warehouse",
+    "maltings"
+  ],
+  "materials": [
     "brick",
-    "pantile",
-    "canal",
-    "waterfront",
-    "hoist",
-    "pulley",
-    "loading",
-    "beckford",
-    "building",
-    "town",
-    "village",
-    "architecture",
-    "stylized",
-    "low-poly"
+    "clay",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "preview": {
     "azimuth": 29,

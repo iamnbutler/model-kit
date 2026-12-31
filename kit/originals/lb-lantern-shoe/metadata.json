@@ -2,16 +2,15 @@
   "id": "lb-lantern-shoe",
   "name": "Iron lantern bracket",
   "category": "Hardware",
+  "section": "Brackets",
   "tags": [
-    "wall",
-    "scroll",
-    "wrought",
-    "iron",
-    "lamp",
     "bracket",
-    "lantern",
-    "shoe",
-    "projection",
+    "lantern-mount"
+  ],
+  "materials": [
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

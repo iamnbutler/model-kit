@@ -5,14 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Walnut worktop",
   "category": "Furniture",
+  "section": "Tables & desks",
   "description": "Five boards with a raised wooden edge.",
   "tags": [
-    "walnut",
-    "worktop",
-    "table",
-    "wood",
-    "plank",
-    "detailed"
+    "worktop"
+  ],
+  "materials": [
+    "wood"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

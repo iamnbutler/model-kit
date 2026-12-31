@@ -2,20 +2,14 @@
   "id": "lb-foot-ribbon",
   "name": "Long clay paring",
   "category": "Tools",
+  "section": "Pottery",
   "tags": [
-    "pottery",
-    "workshop",
-    "sweep",
-    "debris",
-    "floor",
-    "clay",
-    "trimmings",
-    "wheel",
-    "coil",
-    "spiral",
-    "curl",
-    "shaving",
-    "orange",
+    "trimmings"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

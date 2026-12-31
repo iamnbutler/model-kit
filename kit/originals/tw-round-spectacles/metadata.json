@@ -4,16 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Round spectacles",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Accessories",
   "tags": [
-    "round",
-    "spectacles",
-    "cottage",
-    "stylized",
-    "eyeglasses",
-    "glasses",
-    "brass",
-    "reading"
+    "spectacles"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Round spectacles with a bottom-centre pivot. 12.1 × 1.2 × 5.7 cm (width, height, depth).",
   "source": "Thimblewick",

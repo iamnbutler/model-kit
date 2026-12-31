@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Timber dock span",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "dock",
-    "span",
-    "jetty",
-    "pier",
-    "planks",
-    "walkway",
-    "harbour",
-    "waterfront",
+    "dock"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Twelve bolted planks across three joists on a pair of banded piles.",

@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Blue-bladed rowing oars",
   "category": "Waterfront",
+  "section": "Boat parts",
   "tags": [
-    "boat",
-    "rowing",
-    "oars",
-    "paddles",
-    "harbour",
-    "ash",
-    "blue",
+    "oar"
+  ],
+  "materials": [
+    "wood",
+    "leather"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A pair of ash oars with leather collars, cream bands across the blades and turned grips.",

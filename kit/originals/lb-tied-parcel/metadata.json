@@ -1,20 +1,16 @@
 {
   "id": "lb-tied-parcel",
   "name": "Brown paper parcel",
-  "category": "Containers",
+  "category": "Stationery",
+  "section": "Letters & post",
   "tags": [
-    "post",
-    "cargo",
-    "delivery",
-    "parcel",
-    "twine",
-    "string",
-    "shopping",
-    "package",
-    "station",
-    "wrapped",
-    "knot",
-    "kraft",
+    "parcel"
+  ],
+  "materials": [
+    "paper",
+    "rope"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

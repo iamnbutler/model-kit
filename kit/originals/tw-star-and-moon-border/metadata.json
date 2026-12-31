@@ -3,18 +3,16 @@
   "kind": "model",
   "name": "Star and moon border",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
-    "trim",
     "border",
-    "stars",
-    "moon",
-    "metallic thread",
-    "embroidery",
-    "edging"
+    "star"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Two crossing cords form pointed cells holding stars, crescents and a small four-petal flower, on a laid metallic ground with piped edges. 45 mm deep, repeating every 360 mm along its length.",
   "origin": "original",

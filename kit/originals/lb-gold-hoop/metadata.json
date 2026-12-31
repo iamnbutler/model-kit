@@ -1,23 +1,15 @@
 {
   "id": "lb-gold-hoop",
   "name": "Oval gold hoop",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Jewellery",
   "tags": [
-    "hoop",
-    "earring",
-    "jewellery",
-    "jewelry",
-    "oval",
-    "costume",
-    "fashion",
-    "gold",
-    "post",
-    "wire",
-    "accessory",
-    "pierce",
-    "ear",
-    "pair",
-    "dressing",
+    "earring"
+  ],
+  "materials": [
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

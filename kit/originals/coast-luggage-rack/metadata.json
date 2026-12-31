@@ -3,17 +3,16 @@
   "kind": "model",
   "name": "Brass luggage rack",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "railway",
     "rack",
-    "luggage",
-    "carriage",
-    "train",
-    "shelf",
+    "luggage-rack"
+  ],
+  "materials": [
     "brass",
-    "luggage-rack",
-    "hotel",
-    "coast-express",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Open slats on curved wall brackets with a guard rail. Put bags on the 42 mm high ties.",

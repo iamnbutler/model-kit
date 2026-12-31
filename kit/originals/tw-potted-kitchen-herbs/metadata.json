@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Potted kitchen herbs",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "potted",
-    "kitchen",
-    "herbs",
-    "cottage",
-    "stylized",
-    "herb",
-    "pot",
-    "plant"
+    "potted-plant",
+    "herb"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Potted kitchen herbs with a bottom-centre pivot. 67.5 × 77.1 × 67.4 cm (width, height, depth).",
   "source": "Thimblewick",

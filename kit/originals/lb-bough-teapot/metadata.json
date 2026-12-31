@@ -2,22 +2,15 @@
   "id": "lb-bough-teapot",
   "name": "Flowering bough teapot",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "teapot",
-    "tea",
-    "pot",
-    "china",
-    "pearlware",
-    "cobalt",
-    "gold",
-    "branch",
-    "flower",
+    "teapot"
+  ],
+  "materials": [
     "ceramic",
-    "porcelain",
-    "handle",
-    "open",
-    "spout",
-    "hollow",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

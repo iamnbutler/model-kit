@@ -2,14 +2,13 @@
   "id": "vale-finder",
   "name": "Finder scope with clamps",
   "category": "Equipment",
+  "section": "Astronomy",
   "tags": [
     "telescope",
-    "finder",
-    "sight",
-    "brass",
-    "lens",
-    "instrument",
-    "astronomy"
+    "finder-scope"
+  ],
+  "materials": [
+    "brass"
   ],
   "description": "A little sight with knurled rings, two mounting clamps and a second blue objective. The tube points along +Y.",
   "kind": "model",

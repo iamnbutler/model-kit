@@ -13,19 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "A curled rim overhangs the hollow. A freestanding snowdrift with a sheltered hollow on +Z. Plant the pivot at ground level against a wall or tree line.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "winter",
-    "snowbank",
-    "drift",
-    "cornice",
-    "wind",
-    "snow",
-    "ground",
-    "cover",
-    "loose",
+    "snowdrift"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

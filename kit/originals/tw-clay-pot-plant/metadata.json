@@ -5,13 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Clay pot plant",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "clay",
-    "pot",
-    "plant",
-    "cottage",
-    "stylized",
-    "terracotta"
+    "potted-plant",
+    "houseplant"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Clay pot plant with a bottom-centre pivot. 61.4 × 73.3 × 58.5 cm (width, height, depth).",
   "source": "Thimblewick",

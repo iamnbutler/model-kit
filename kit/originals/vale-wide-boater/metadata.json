@@ -1,16 +1,15 @@
 {
   "id": "vale-wide-boater",
   "name": "Wide straw hat",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Hats",
   "tags": [
-    "hat",
-    "sun",
+    "sunhat",
+    "hat"
+  ],
+  "materials": [
     "straw",
-    "ribbon",
-    "garden",
-    "broad",
-    "wide",
-    "brim"
+    "fabric"
   ],
   "description": "A wide undulating brim with concentric courses and a tied cherry ribbon. Rests on the lowest point of the brim.",
   "kind": "model",

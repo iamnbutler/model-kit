@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Blue curtain window",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "blue",
-    "curtain",
-    "window",
-    "drapes",
-    "fabric",
-    "teal",
-    "frame",
+    "window"
+  ],
+  "materials": [
+    "wood",
+    "glass",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Deep blue tied curtains and a wooden sill.",

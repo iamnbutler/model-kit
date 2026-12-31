@@ -2,18 +2,14 @@
   "id": "lb-blacklead",
   "name": "Knife-sharpened drawing pencil",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
-    "lead",
-    "graphite",
-    "pencil",
-    "drawing",
-    "sketch",
-    "point",
-    "artist",
-    "art",
-    "cedar",
-    "wood",
-    "sharpened",
+    "pencil"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

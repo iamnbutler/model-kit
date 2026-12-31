@@ -9,21 +9,17 @@
   "summary": "Original procedural shapes and colours.",
   "name": "Striped hot air balloon",
   "category": "Transport",
+  "section": "Aircraft",
   "description": "A miniature balloon with red and cream panels, a deep blue skirt and a suspended wooden basket. Origin under the basket.",
   "tags": [
-    "striped",
-    "hot",
-    "air",
-    "balloon",
-    "aerostat",
-    "basket",
-    "flight",
-    "flying",
-    "sky",
-    "toy",
-    "miniature",
-    "red",
-    "ivory",
+    "hot-air-balloon"
+  ],
+  "materials": [
+    "fabric",
+    "rope",
+    "wicker"
+  ],
+  "styles": [
     "low-poly"
   ],
   "source": "Isometric world studies",

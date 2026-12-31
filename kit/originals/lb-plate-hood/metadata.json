@@ -1,20 +1,16 @@
 {
   "id": "lb-plate-hood",
   "name": "Plate glass display hood",
-  "category": "Objects",
+  "category": "Equipment",
+  "section": "Shop fittings",
   "tags": [
-    "display",
+    "display-case"
+  ],
+  "materials": [
     "glass",
-    "vitrine",
-    "cover",
-    "cabinet",
-    "case",
-    "glassware",
-    "museum",
-    "exhibition",
-    "bevel",
-    "transmission",
-    "cloche",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

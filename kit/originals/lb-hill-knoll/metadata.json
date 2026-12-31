@@ -13,19 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Tufts of green grass and small flowers between the rocks. A small rounded hill on one 4 m square. All four edges meet flat ground.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "hill",
-    "height",
-    "grassland",
-    "slope",
-    "grassy",
-    "meadow",
-    "ridge",
-    "highland",
-    "tile",
+    "hill"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

@@ -5,17 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Vented sill lantern",
   "category": "Lighting",
+  "section": "Lanterns",
   "description": "A small turned lantern in a brass and oak seat. Two staggered rows of vents pierce the chimney cap.",
   "tags": [
-    "vented",
-    "sill",
-    "lantern",
-    "lamp",
-    "light",
+    "lantern"
+  ],
+  "materials": [
+    "wood",
     "brass",
-    "flame",
-    "miniature",
-    "detailed"
+    "glass"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Lantern 01 by Rajil Jose Macatangay, Vintage Oil Lamp by Monsta3D.",

@@ -3,18 +3,16 @@
   "kind": "model",
   "name": "Cherry blossom print",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
     "print",
-    "floral",
-    "cherry blossom",
-    "watercolour",
-    "spring",
-    "petals",
-    "all-over"
+    "blossom"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Clusters of pale five-petal blossoms and loose petals over a watercolour wash. Repeats every 315 × 315 mm.",
   "origin": "original",

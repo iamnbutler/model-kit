@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Wooden spoon",
   "category": "Kitchen",
+  "section": "Cutlery & utensils",
   "tags": [
-    "wooden",
-    "spoon",
-    "cottage",
-    "stylized",
-    "utensil",
-    "cooking",
-    "baking",
-    "mixing"
+    "spoon"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Wooden spoon with a bottom-centre pivot. 7.5 × 31.7 × 3 cm (width, height, depth).",
   "source": "Thimblewick",

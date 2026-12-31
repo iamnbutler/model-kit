@@ -2,16 +2,16 @@
   "id": "lb-butter-knife",
   "name": "Bone-handled butter knife",
   "category": "Kitchen",
+  "section": "Cutlery & utensils",
   "tags": [
-    "breakfast",
     "knife",
-    "table",
-    "butter",
-    "cutlery",
+    "butter-knife"
+  ],
+  "materials": [
     "silver",
-    "handle",
-    "spread",
-    "kitchen",
+    "bone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

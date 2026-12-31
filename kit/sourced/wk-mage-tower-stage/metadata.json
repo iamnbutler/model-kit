@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Mage tower stages",
   "category": "Architecture",
+  "section": "Tower parts",
   "tags": [
-    "mage",
-    "tower",
-    "stage",
-    "wizard",
-    "shaft",
-    "parapet",
-    "roof",
+    "tower"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An octagonal door stage, a repeatable shaft and a roofed gallery with a gilt orb.",

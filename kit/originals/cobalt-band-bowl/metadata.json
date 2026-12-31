@@ -13,19 +13,12 @@
   },
   "name": "Cobalt band bowl",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "cobalt",
-    "band",
-    "blue",
-    "bowl",
-    "china",
-    "earthenware",
-    "pottery",
-    "hand-painted",
-    "slip",
-    "ceramic",
-    "blue-and-white",
-    "wheel"
+    "bowl"
+  ],
+  "materials": [
+    "ceramic"
   ],
   "description": "A round footed bowl with a thin blue lip and small sprigs under an interrupted brush line. Both the inner and outer strokes taper to a point.",
   "placement": {

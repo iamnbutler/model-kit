@@ -5,14 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Long loaf",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "long",
-    "loaf",
     "bread",
-    "baguette",
-    "bakery",
-    "stylized",
-    "market"
+    "loaf"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Long loaf with a bottom-centre pivot. 60.1 × 20.6 × 15.4 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

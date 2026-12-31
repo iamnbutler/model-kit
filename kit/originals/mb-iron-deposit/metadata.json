@@ -2,13 +2,14 @@
   "id": "mb-iron-deposit",
   "name": "Breakable iron deposit",
   "category": "Terrain",
+  "section": "Ground surfaces",
   "tags": [
-    "mining",
-    "rock",
     "ore",
-    "iron",
-    "hematite",
-    "breakable"
+    "deposit"
+  ],
+  "materials": [
+    "stone",
+    "iron"
   ],
   "description": "A rust-red seam runs across the split stone. Both shapes share a foot pivot with the worked face toward +Z.",
   "defaultState": "intact",

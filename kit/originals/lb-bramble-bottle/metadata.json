@@ -1,27 +1,16 @@
 {
   "id": "lb-bramble-bottle",
   "name": "Bramble bottle",
-  "category": "Kitchen",
+  "category": "Containers",
+  "section": "Vases",
   "tags": [
-    "ceramics",
-    "porcelain",
-    "blue",
-    "cobalt",
-    "blackberry",
-    "flower",
-    "bramble",
-    "china",
-    "salt",
-    "glaze",
-    "firing",
-    "vessel",
-    "pot",
-    "long",
-    "neck",
-    "pour",
-    "bud",
-    "vase",
-    "slender",
+    "bottle",
+    "bud-vase"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -1,6 +1,6 @@
 {
   "id": "stargazers-roof",
-  "kind": "recipe",
+  "kind": "scene",
   "name": "Stargazer’s roof",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -115,22 +115,17 @@
       ]
     }
   ],
-  "category": "Architecture",
+  "category": "Buildings",
+  "section": "Rooftops",
   "tags": [
-    "sky",
-    "telescope",
-    "observing",
-    "astronomy",
-    "roof",
-    "attic",
-    "gable",
-    "slate",
-    "lantern",
-    "skylight",
-    "chimney",
-    "ladder",
-    "diorama",
-    "cutaway"
+    "rooftop",
+    "telescope"
+  ],
+  "materials": [
+    "brass",
+    "wood",
+    "glass",
+    "lead"
   ],
   "description": "A walk on a slate roof with a brass refractor between twin chimney pots and a glowing attic light. A ladder leads to the hatch from the cut side.",
   "preview": {

@@ -2,16 +2,15 @@
   "id": "lb-turning-loop",
   "name": "Trimming loop",
   "category": "Tools",
+  "section": "Pottery",
   "tags": [
-    "clay",
-    "turning",
-    "trimming",
-    "potter",
-    "blade",
-    "loop",
-    "tool",
-    "carving",
-    "ceramic",
+    "trimming-loop"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

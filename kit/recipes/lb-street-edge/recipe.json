@@ -2,20 +2,18 @@
   "id": "lb-street-edge",
   "name": "Street after rain",
   "category": "Architecture",
+  "section": "Roads & paving",
   "tags": [
-    "rain",
-    "wet",
-    "road",
     "pavement",
-    "flagstones",
-    "curb",
-    "street",
-    "terrace",
-    "tile",
-    "setts",
+    "kerb"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

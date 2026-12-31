@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Mossy stone pier",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "mossy",
-    "stone",
     "pier",
-    "temple",
-    "column",
-    "shrine",
-    "pillar",
-    "support",
-    "masonry",
+    "column"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A short ribbed column with a flat stone capital and moss.",

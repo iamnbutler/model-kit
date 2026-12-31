@@ -5,18 +5,19 @@
   "scale": "Metres, Y up.",
   "name": "Single-masted cog",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "ship",
-    "sailing",
-    "cog",
-    "boat",
-    "merchant",
-    "medieval",
-    "castle",
-    "rigging",
-    "harbour",
-    "teal",
-    "stylized"
+    "cog"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "rope"
+  ],
+  "styles": [
+    "stylized",
+    "medieval"
   ],
   "description": "A broad clinker ship with high railed castles, a cocked yard and torn canvas over the waist.",
   "createdFor": "Model Kit",

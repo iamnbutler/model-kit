@@ -1,20 +1,15 @@
 {
   "id": "lb-label-block",
   "name": "Small brass ticket rest",
-  "category": "Objects",
+  "category": "Equipment",
+  "section": "Shop fittings",
   "tags": [
-    "name",
-    "ticket",
-    "label",
-    "card",
-    "business",
-    "desk",
-    "brass",
-    "wedge",
-    "stand",
-    "display",
-    "museum",
-    "placard",
+    "label-holder"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

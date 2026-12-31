@@ -1,27 +1,20 @@
 {
   "id": "lb-vine-shade",
   "name": "Garden arch in leaf",
-  "category": "Architecture",
+  "category": "Garden",
+  "section": "Garden structures",
   "tags": [
-    "timber",
-    "trellis",
-    "pergola",
-    "steps",
-    "entry",
-    "gate",
-    "garden",
-    "wood",
-    "oak",
-    "climbing",
-    "grapevine",
-    "wall",
-    "shade",
-    "breeze",
-    "low-poly",
-    "rustle",
-    "distant"
+    "arch",
+    "arbour"
   ],
-  "kind": "recipe",
+  "materials": [
+    "iron",
+    "wood"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

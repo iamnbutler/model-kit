@@ -5,12 +5,13 @@
   },
   "id": "mb-peat-store",
   "name": "Covered peat stack",
-  "category": "Architecture",
+  "category": "Equipment",
+  "section": "Hearth & firewood",
   "tags": [
-    "peat",
-    "fuel",
-    "shelter",
-    "timber"
+    "peat-stack"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "Peat blocks under a sloping board canopy. Ground pivot, open face toward +Z.",
   "license": "CC0-1.0",

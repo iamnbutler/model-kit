@@ -3,20 +3,14 @@
   "kind": "model",
   "name": "Standing brass refractor",
   "category": "Equipment",
+  "section": "Astronomy",
   "tags": [
-    "telescope",
-    "astronomy",
-    "tripod",
-    "refractor",
+    "telescope"
+  ],
+  "materials": [
     "brass",
-    "optics",
-    "eyepiece",
-    "azimuth",
-    "sky",
-    "lens",
-    "mount",
-    "cherry",
-    "observatory"
+    "glass",
+    "wood"
   ],
   "description": "A brass telescope with a coated blue objective, a rack focus wheel and a swinging saddle on three split cherry legs.",
   "origin": "original",

@@ -1,20 +1,15 @@
 {
   "id": "lb-spade-hand",
   "name": "Spade hour hand",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Clocks",
   "tags": [
-    "clock",
-    "face",
-    "time",
-    "iron",
-    "pendulum",
-    "dial",
-    "horology",
-    "metal",
-    "brass",
-    "hanger",
-    "hand",
-    "hour",
+    "clock-hand"
+  ],
+  "materials": [
+    "steel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Timber quay crane",
   "category": "Waterfront",
+  "section": "Cranes",
   "tags": [
-    "quay",
-    "crane",
-    "hoist",
-    "cargo",
-    "winch",
-    "crate",
-    "harbour",
-    "waterfront",
-    "dock",
+    "crane"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A hand winch hoists a strapped crate in a four-leg sling over the edge of the quay.",

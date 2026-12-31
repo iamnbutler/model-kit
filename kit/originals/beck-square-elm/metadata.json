@@ -2,6 +2,7 @@
   "id": "beck-square-elm",
   "name": "Market square elm",
   "category": "Nature",
+  "section": "Trees",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -11,18 +12,12 @@
   "license": "CC0-1.0",
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_plots.py.",
   "tags": [
-    "beckford",
-    "elm",
     "tree",
-    "green",
-    "street",
-    "leaves",
-    "summer",
-    "park",
-    "town",
-    "shade",
-    "stylized",
-    "low-poly"
+    "elm"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "A broad-crowned elm with a fluted trunk, arching forks and curled sprays of sunlit leaves.",
   "placement": {
@@ -49,6 +44,5 @@
       "name": "Distant",
       "description": "The same branching crown with simpler shoots."
     }
-  ],
-  "section": "Trees"
+  ]
 }

@@ -2,16 +2,20 @@
   "id": "vale-mint-saucer",
   "name": "Peppermints in a saucer",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "candy",
-    "mint",
-    "sweets",
-    "saucer",
-    "hall",
-    "hospitality"
+    "peppermint",
+    "candy"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "description": "Nine loose mints on a blue-flowered saucer.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

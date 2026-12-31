@@ -22,16 +22,21 @@ def arguments():
     commands = parser.add_subparsers(dest="action", required=True)
     serve = commands.add_parser("serve", help="run the local viewer")
     serve.add_argument("--port", type=int, help="default 8765 if free, 0 selects a free port")
-    serve.add_argument("--no-browser", action="store_true", help=argparse.SUPPRESS)
     for name, help_text in [
         ("search", "search by words, prefixes or ID"),
         ("list", "list matching entries"),
+        ("tags", "count subject tags"),
+        ("materials", "count visible materials"),
+        ("styles", "count visual styles"),
         ("categories", "count matches per category"),
         ("sections", "count matches per named section"),
     ]:
         q = commands.add_parser(name, help=help_text)
         q.add_argument("words", nargs="*")
-        q.add_argument("--scope", choices=("models", *catalog.SCOPES, "all"), default="models")
+        q.add_argument("--scope", choices=(*catalog.SHELVES.values(), "all"), default="models")
+        q.add_argument("--origin", choices=("original", "sourced"))
+        q.add_argument("--material", action="append", default=[], help="visible material, e.g. wood or brass")
+        q.add_argument("--style", action="append", default=[], help="visual style, e.g. low-poly")
         q.add_argument("-c", "--category")
         q.add_argument("--section", help="match a section within a category, e.g. Trees")
         q.add_argument("-t", "--tag", action="append", default=[], help="repeat to match all tags")
@@ -121,7 +126,9 @@ def main():
         models = [r for r in rows.values() if r["kind"] == "model"]
         files = sum(1 for m in models for _ in catalog.views(m))
         previews = sum(1 for r in rows.values() for _ in catalog.views(r))
-        return print(f"{len(models)} models, {files} GLBs, {len(rows) - len(models)} recipes, {previews} previews")
+        counts = Counter(r["kind"] for r in rows.values())
+        return print(f"{len(models)} models, {files} GLBs, {counts['assembly']} assemblies, "
+                     f"{counts['scene']} scenes, {previews} previews")
     if args.action == "states":
         row = info(catalog.lookup(rows, args.id))
         return output(dict(id=row["id"], defaultState=row.get("defaultState"), states=row.get("states", [])))
@@ -130,15 +137,18 @@ def main():
         return output(info(row)) if args.action == "show" else save(rows, row, args)
 
     matches = find(rows, " ".join(args.words), scope=args.scope, category=args.category, section=args.section, tags=args.tag,
+                   materials=args.material, styles=args.style, origin=args.origin,
                    animated=args.animated, state=args.state, stateful=args.stateful, cost=args.cost,
                    max_bytes=args.max_bytes, max_triangles=args.max_triangles,
                    limit=args.limit, offset=args.offset)
-    if args.action in ("categories", "sections"):
+    if args.action in ("categories", "sections", "tags", "materials", "styles"):
         if args.action == "categories":
             names = (name for row in matches for name in catalog.categories(row)
                      if not args.category or name.casefold() == args.category.casefold())
+        elif args.action == "sections":
+            names = (row["section"] for row in matches)
         else:
-            names = (row["section"] for row in matches if "section" in row)
+            names = (term for row in matches for term in row[args.action])
         counts = dict(sorted(Counter(names).items()))
         if args.json:
             return output(counts)
@@ -152,7 +162,7 @@ def main():
     else:
         for row in matches:
             key = row["id"] + ("/" + row["state"] if catalog.alternate(row) else "")
-            print(key, row["name"], row["category"], path(row), sep="\t")
+            print(key, row["name"], row["kind"], row["category"], row["section"], path(row), sep="\t")
 
 
 if __name__ == "__main__":

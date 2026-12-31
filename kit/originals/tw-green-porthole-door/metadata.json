@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Green porthole door",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "green",
-    "porthole",
-    "door",
-    "cottage",
-    "arch",
-    "round",
-    "glass",
+    "door"
+  ],
+  "materials": [
     "wood",
-    "entry",
+    "glass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An arched green door with a cross-braced round light.",

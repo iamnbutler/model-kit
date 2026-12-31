@@ -2,19 +2,14 @@
   "id": "lb-spun-mat",
   "name": "Fringed flax mat",
   "category": "Textiles",
+  "section": "Table linens",
   "tags": [
-    "flax",
-    "mat",
-    "linen",
-    "textile",
-    "cloth",
-    "fringe",
-    "place",
-    "setting",
-    "table",
-    "woven",
-    "napkin",
-    "runner",
+    "placemat"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

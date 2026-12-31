@@ -2,20 +2,19 @@
   "id": "lb-velvet-line",
   "name": "Velvet barrier",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "queue",
-    "gallery",
+    "barrier",
+    "stanchion"
+  ],
+  "materials": [
     "brass",
-    "rail",
-    "posts",
-    "rope",
-    "velvet",
-    "museum",
-    "exhibition",
-    "cord",
+    "rope"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

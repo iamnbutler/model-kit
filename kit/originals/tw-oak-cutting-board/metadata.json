@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Oak cutting board",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "oak",
-    "cutting",
-    "board",
-    "cottage",
-    "stylized",
-    "chopping",
-    "wooden",
-    "handle"
+    "cutting-board"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Oak cutting board with a bottom-centre pivot. 59.9 × 3.9 × 41.1 cm (width, height, depth).",
   "source": "Thimblewick",

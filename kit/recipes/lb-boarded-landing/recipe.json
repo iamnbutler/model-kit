@@ -2,17 +2,19 @@
   "id": "lb-boarded-landing",
   "name": "Boarded landing",
   "category": "Architecture",
+  "section": "Floors & ceilings",
   "tags": [
     "landing",
-    "ceiling",
-    "timber",
-    "floor",
-    "board",
-    "stair",
-    "storey",
+    "floor"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -2,18 +2,15 @@
   "id": "lb-high-return",
   "name": "Five-course stone return",
   "category": "Architecture",
+  "section": "Foundations",
   "tags": [
-    "limestone",
-    "street",
-    "town",
-    "stone",
-    "ashlar",
-    "modular",
     "foundation",
-    "corner",
-    "plinth",
-    "post",
-    "pier",
+    "plinth"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

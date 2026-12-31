@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Timber bell frame",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "timber",
     "bell",
-    "frame",
-    "wood",
-    "post",
-    "support",
-    "stand",
+    "frame"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A heavy crossbar between braced timber posts.",

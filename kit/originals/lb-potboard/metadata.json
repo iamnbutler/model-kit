@@ -2,22 +2,15 @@
   "id": "lb-potboard",
   "name": "Painted pot-board dresser",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
-    "dresser",
-    "kitchen",
-    "furniture",
-    "open",
-    "welsh",
-    "pot",
-    "board",
-    "plate",
-    "rack",
-    "oak",
-    "shelves",
-    "drawer",
-    "dining",
-    "cupboard",
-    "green",
+    "dresser"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Blue rim dinner plate",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "blue",
-    "rim",
-    "dinner",
-    "plate",
-    "china",
-    "ceramic",
-    "dish",
-    "stylized",
-    "low-poly"
+    "plate"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Blue rim dinner plate with a bottom-centre pivot. 35 × 3 × 35 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

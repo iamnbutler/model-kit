@@ -1,18 +1,19 @@
 {
   "id": "coast-arched-line",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Railway over three arches",
-  "category": "Transport",
+  "category": "Architecture",
+  "section": "Railways",
   "tags": [
-    "bridge",
-    "train",
-    "stone",
-    "railway",
-    "arch",
     "viaduct",
-    "track",
-    "crossing",
-    "coast-express",
+    "track"
+  ],
+  "materials": [
+    "stone",
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Three interchangeable spans. Place the wheels on Y zero.",

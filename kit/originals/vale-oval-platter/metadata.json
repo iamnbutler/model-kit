@@ -2,13 +2,12 @@
   "id": "vale-oval-platter",
   "name": "Oval platter in sea green",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "platter",
-    "plate",
-    "dish",
-    "sea-green",
-    "roast",
-    "pottery"
+    "platter"
+  ],
+  "materials": [
+    "ceramic"
   ],
   "description": "Twin painted lines run round an oval serving dish. The flat well is 14 mm above the table.",
   "kind": "model",

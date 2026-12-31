@@ -9,19 +9,17 @@
   "summary": "Original procedural shapes and colours.",
   "name": "Iron hoop barrel",
   "category": "Containers",
+  "section": "Barrels & buckets",
   "description": "A tapered ten-sided wooden barrel with two dark hoops. Bottom centre pivot, 80 cm high.",
   "tags": [
-    "iron",
-    "hoop",
-    "barrel",
-    "storage",
-    "cask",
-    "keg",
-    "wine",
+    "barrel"
+  ],
+  "materials": [
     "wood",
-    "banded",
-    "low-poly",
-    "timber"
+    "iron"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "source": "Isometric world studies",
   "provenance": "Isolated the original numeric drawing and solid finishes. One miniature drawing unit is treated as one metre.",

@@ -1,26 +1,19 @@
 {
   "id": "lb-flower-in-blue",
   "name": "One flower in blue",
-  "category": "Containers",
+  "category": "Garden",
+  "section": "Flowers & bouquets",
   "tags": [
-    "still",
-    "life",
-    "pottery",
-    "bud",
-    "vase",
-    "blue",
-    "bottle",
-    "stem",
-    "glazed",
     "hibiscus",
-    "red",
-    "flower",
-    "gift",
-    "cut",
-    "flowers",
+    "vase"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

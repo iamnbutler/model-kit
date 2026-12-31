@@ -2,24 +2,15 @@
   "id": "lb-lime-entrance",
   "name": "Lime shop wall",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "lime",
-    "yellow",
-    "ochre",
-    "stucco",
-    "plaster",
-    "honey",
     "wall",
-    "masonry",
-    "building",
-    "modular",
-    "shop",
-    "door",
-    "entry",
-    "opening",
-    "front",
-    "side",
-    "window",
+    "doorway"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

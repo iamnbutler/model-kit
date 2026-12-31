@@ -14,13 +14,12 @@
   "description": "A narrow blade of pale rock with two short buttresses on its sunward face. Set the base at ground level.",
   "tags": [
     "rock",
-    "rocks",
-    "stone",
-    "formation",
-    "environment",
-    "limestone",
-    "chalk",
-    "pinnacle",
+    "fin"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

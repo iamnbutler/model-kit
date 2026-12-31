@@ -2,16 +2,15 @@
   "id": "lb-lifebuoy",
   "name": "Canvas lifebuoy",
   "category": "Waterfront",
+  "section": "Boat parts",
   "tags": [
-    "life-belt",
-    "lifebuoy",
-    "ring",
-    "coast",
-    "buoy",
-    "rope",
-    "safety",
-    "boat",
-    "orange",
+    "lifebuoy"
+  ],
+  "materials": [
+    "fabric",
+    "rope"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

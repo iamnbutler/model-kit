@@ -1,17 +1,18 @@
 {
   "id": "stacked-books",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Stack of clothbound books",
   "category": "Stationery",
+  "section": "Books & journals",
   "description": "Three closed books with gilt spines.",
   "tags": [
-    "stack",
-    "clothbound",
-    "books",
-    "desk",
-    "reading"
+    "book"
+  ],
+  "materials": [
+    "paper",
+    "fabric"
   ],
   "parts": [
     {

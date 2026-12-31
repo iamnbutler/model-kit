@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Upturned dinghy",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "boat",
-    "rowboat",
-    "dinghy",
-    "beach",
-    "upturned",
-    "keel",
-    "harbour",
-    "shore",
-    "blue",
+    "dinghy"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A blue clinker dinghy airing on the quay with its stern propped on a strapped timber block.",

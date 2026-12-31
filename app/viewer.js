@@ -187,7 +187,7 @@ function prepare(root, preview, bytes) {
     if (!node.isMesh) return
     node.receiveShadow = true
     node.onBeforeShadow = shadowMap
-    node.castShadow = [].concat(node.material).some((m) => !m.transparent || m.alphaTest > 0)
+    node.castShadow = [].concat(node.material).some(m => !m.isMeshBasicMaterial && (!m.transparent || m.alphaTest > 0))
     meshes.push([node, node.material])
     for (const mat of [].concat(node.material)) {
       materials.add(mat)
@@ -340,8 +340,16 @@ function frame(asset, camera, direction, fillX, fillY, authored = true) {
     bottom = Math.min(bottom, py - depth * ty + marginY)
     top = Math.max(top, py + depth * ty - marginY)
   }
-  vertices(asset.group, include)
-  for (const point of asset.moving || []) include(point)
+  if (asset.tracking) {
+    // Leave room for a growing droplet even if the clip is currently at impact.
+    for (const axis of [x, y]) {
+      include(axis)
+      include(axis.clone().negate())
+    }
+  } else {
+    vertices(asset.group, include)
+    for (const point of asset.moving || []) include(point)
+  }
   // Boxes include empty corners. Let them use the margin around the mesh.
   const marginX = (right - left) * (1 - fillX) / 2
   const marginY = (top - bottom) * (1 - fillY) / 2
@@ -497,7 +505,7 @@ export class PreviewQueue {
 
 // Bind clips only inside the inspector. In particular, the first key may
 // differ from the authored pose, so defer activating an action until input.
-function animationPlayer(asset, animations, request) {
+function animationPlayer(asset, animations, request, effect) {
   if (!animations.length) return null
   const root = asset.group.children[0]
   const nodes = new Set()
@@ -512,6 +520,12 @@ function animationPlayer(asset, animations, request) {
 
   asset.moving = movingExtents(asset.group, clips)
   for (const point of asset.moving) asset.radius = Math.max(asset.radius, point.length())
+  // A single particle can travel hundreds of times its own length.
+  // Track the particle at a readable scale, keeping its true motion in metres.
+  if (effect && asset.meshes.length === 1 && asset.radius > 20) {
+    const mesh = asset.meshes[0][0]
+    asset.tracking = { mesh, start: mesh.getWorldPosition(new T.Vector3()), delta: new T.Vector3() }
+  }
   const mixer = new T.AnimationMixer(root)
   let index = 0,
     action = null,
@@ -596,6 +610,8 @@ export function inspect(model, file, viewport, ruler, signal, previous, surface)
     authored = true
   asset.extents = file.sample ? [] : stateExtents(model, asset)
   const scene = lights()
+  if (model.category === 'Effects' && asset.meshes.some(([, material]) => material.transmission > 0))
+    scene.background = new T.Color(0x647887)
   const shadow = scene.children.find((light) => light.castShadow).shadow
   scene.add(asset.group)
   let floor = contact(scene, asset)
@@ -634,9 +650,12 @@ export function inspect(model, file, viewport, ruler, signal, previous, surface)
     width = 0,
     height = 0,
     fitDistance = 0
-  let player = animationPlayer(asset, file.animations, request)
+  let player = animationPlayer(asset, file.animations, request, model.category === 'Effects')
+  // A fixed contact shadow stays at the impact point when the particle rises.
+  if (asset.tracking) floor.shadow.visible = false
   let onScreen = true
   let shadowTime, shadowRest, shadowClip
+  delete ruler.dataset.motion
   let scaleLabel, scaleWidth
   function request() {
     if (!raf && !signal.aborted && onScreen && !document.hidden) raf = requestAnimationFrame(render)
@@ -686,7 +705,15 @@ export function inspect(model, file, viewport, ruler, signal, previous, surface)
         camera.updateProjectionMatrix()
       }
     }
+    const tracking = asset.tracking
+    if (tracking) {
+      const { mesh, start, delta } = tracking
+      mesh.getWorldPosition(delta).sub(start)
+      camera.position.add(delta)
+      ruler.dataset.motion = 'Travel ' + measure(delta.length() * asset.span)
+    }
     gl.render(scene, camera)
+    if (tracking) camera.position.sub(tracking.delta)
     const perPixel = (2 * distance * asset.span * Math.tan(rad(camera.fov / 2))) / height
     const length = nice(perPixel * (width < 540 ? 26 : 41))
     if (scaleLabel !== length) {
@@ -769,7 +796,7 @@ export function inspect(model, file, viewport, ruler, signal, previous, surface)
       node.material = value === 'clay' ? clay : value === 'wire' ? wire : original
     }
     shadow.needsUpdate = true
-    floor.shadow.visible = value !== 'wire'
+    floor.shadow.visible = value !== 'wire' && !asset.tracking
     request()
   }
   function replace(choice, reset) {
@@ -782,7 +809,7 @@ export function inspect(model, file, viewport, ruler, signal, previous, surface)
     release(plane)
     if (file.sample) release(asset.group, false)
     asset = choice
-    player = animationPlayer(asset, file.animations, request)
+    player = animationPlayer(asset, file.animations, request, model.category === 'Effects')
     scene.add(asset.group)
     floor = contact(scene, asset)
     const grid = makeGrid(asset)

@@ -3,17 +3,15 @@
   "kind": "model",
   "name": "Herringbone tweed",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
-    "wool",
-    "tweed",
-    "herringbone",
-    "weave",
-    "flecked",
-    "all-over"
+    "herringbone"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Plump two-tone yarn in 6 mm herringbone wales, with uneven tone and a few pale flecks. Repeats every 72 × 72 mm.",
   "origin": "original",

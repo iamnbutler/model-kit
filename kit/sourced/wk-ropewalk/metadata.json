@@ -5,17 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Covered ropewalk",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "tags": [
-    "ropewalk",
-    "rope",
-    "shed",
-    "tile",
-    "workshop",
-    "building",
-    "dock",
-    "harbour",
-    "hemp",
-    "shipwright",
+    "ropewalk"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Four strands of hemp run between the winch and the twisting head under a long red tile roof.",

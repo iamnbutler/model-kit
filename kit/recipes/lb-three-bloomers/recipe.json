@@ -2,18 +2,18 @@
   "id": "lb-three-bloomers",
   "name": "Three oven bloomers",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "bakery",
-    "loaf",
-    "delivery",
-    "returnable",
     "bread",
-    "crate",
-    "loaves",
-    "cooling",
+    "tray"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

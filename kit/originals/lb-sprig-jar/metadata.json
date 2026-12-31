@@ -2,17 +2,14 @@
   "id": "lb-sprig-jar",
   "name": "Porcelain salve pot",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "jar",
-    "ointment",
-    "cobalt",
-    "box",
-    "trinket",
-    "blooms",
-    "salve",
-    "ceramic",
-    "bird",
-    "lid",
+    "salve-pot"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

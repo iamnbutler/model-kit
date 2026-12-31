@@ -2,17 +2,14 @@
   "id": "lb-oak-threshold",
   "name": "Oak passage strip",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "door",
-    "lining",
-    "threshold",
-    "draught",
-    "interior",
-    "frame",
-    "casing",
-    "floor",
-    "plank",
-    "board",
+    "threshold"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

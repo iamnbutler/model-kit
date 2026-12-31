@@ -2,18 +2,20 @@
   "id": "lb-wall-light",
   "name": "Wall-mounted gas lamp",
   "category": "Lighting",
+  "section": "Wall lights",
   "tags": [
-    "lamplight",
-    "wall",
-    "lamp",
-    "lantern",
-    "sconce",
+    "wall-lamp",
+    "lantern"
+  ],
+  "materials": [
     "iron",
-    "sign",
-    "alley",
+    "metal",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

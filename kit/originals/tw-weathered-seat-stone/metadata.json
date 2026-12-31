@@ -7,15 +7,14 @@
   "category": "Nature",
   "section": "Rocks",
   "tags": [
-    "weathered",
-    "seat",
-    "stone",
-    "rocks",
-    "warm",
-    "shelf",
-    "seating",
-    "stylized",
-    "slate-shelves"
+    "rock",
+    "seat"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "slate-shelves",
   "description": "A faceted rock with a painted surface fitted to its individual faces.",

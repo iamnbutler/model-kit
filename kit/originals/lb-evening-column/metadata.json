@@ -1,19 +1,15 @@
 {
   "id": "lb-evening-column",
   "name": "Walking skirt",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "long",
-    "hanging",
-    "clothes",
-    "garment",
-    "skirt",
-    "charcoal",
-    "wool",
-    "waistband",
-    "dress",
-    "wardrobe",
-    "sewing",
+    "skirt"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

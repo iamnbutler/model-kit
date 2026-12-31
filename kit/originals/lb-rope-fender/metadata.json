@@ -2,16 +2,14 @@
   "id": "lb-rope-fender",
   "name": "Knotted boat fender",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "rope",
-    "mooring",
-    "boat",
-    "yacht",
-    "harbour",
-    "fender",
-    "buoy",
-    "hemp",
-    "coir",
+    "boat-fender"
+  ],
+  "materials": [
+    "rope"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

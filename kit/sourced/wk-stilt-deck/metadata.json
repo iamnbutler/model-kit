@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Stilt deck",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "stilt",
     "deck",
-    "platform",
-    "boardwalk",
-    "jetty",
-    "ladder",
-    "harbour",
-    "waterfront",
-    "dock",
+    "platform"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A square platform with cross-braced piles and a bolted timber deck.",

@@ -2,23 +2,15 @@
   "id": "lb-pot-press",
   "name": "Potter’s cupboard",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
-    "dresser",
-    "cabinet",
-    "shelves",
-    "shelf",
-    "display",
-    "cupboard",
-    "pottery",
-    "shop",
-    "kitchen",
-    "dark",
+    "cupboard"
+  ],
+  "materials": [
     "wood",
-    "fitted",
-    "doors",
-    "hinge",
-    "press",
-    "sideboard",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Dock junction",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "dock",
-    "junction",
-    "pier",
-    "corner",
-    "jetty",
-    "walkway",
-    "harbour",
-    "waterfront",
+    "dock"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Four corner piles protect the edges of a square timber crossing.",

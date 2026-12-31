@@ -2,6 +2,7 @@
   "id": "gilt-coach-sides",
   "kind": "model",
   "category": "Transport",
+  "section": "Trains",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,18 +19,12 @@
     "elevation": 21
   },
   "tags": [
-    "railway",
-    "train",
     "carriage",
-    "shell",
-    "side",
-    "livery",
-    "enamel",
-    "window",
-    "bay",
-    "cutaway",
-    "panel",
-    "gilt"
+    "wall"
+  ],
+  "materials": [
+    "wood",
+    "enamel"
   ],
   "placement": {
     "Origin": "Floor centre",

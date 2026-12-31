@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Timber terrace house",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "terrace",
     "house",
-    "attached",
-    "timber",
-    "row",
-    "street",
-    "residential",
-    "village",
-    "building",
+    "terraced-house"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A cross gable faces the street. The left and right ends have finished outer gables, with one stack per party wall.",

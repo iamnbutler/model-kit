@@ -3,14 +3,14 @@
   "kind": "model",
   "name": "Tunnel lining",
   "category": "Architecture",
+  "section": "Railways",
   "tags": [
-    "tunnel",
-    "railway",
-    "bore",
-    "arch",
-    "cutting",
-    "vault",
-    "coast-express",
+    "tunnel"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A twelve metre open barrel, starting at the near end and running along +X.",

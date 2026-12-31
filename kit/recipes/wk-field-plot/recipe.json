@@ -1,24 +1,23 @@
 {
   "id": "wk-field-plot",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Field at harvest",
   "category": "Garden",
+  "section": "Crops",
   "description": "A straw-hatted guard looks across three rows of crops. The hay cart is waiting outside the five-bar gate.",
   "tags": [
-    "wheat",
-    "cabbages",
-    "corn",
     "field",
-    "farm",
-    "row",
-    "scarecrow",
-    "harvest",
-    "fence",
-    "cart",
-    "growing",
-    "world-kit",
+    "harvest"
+  ],
+  "materials": [
+    "wood",
+    "straw",
+    "iron",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

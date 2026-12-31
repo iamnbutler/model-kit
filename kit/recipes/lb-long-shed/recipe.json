@@ -2,17 +2,18 @@
   "id": "lb-long-shed",
   "name": "Three-bay tiled roof",
   "category": "Architecture",
+  "section": "Roofs",
   "tags": [
-    "roof",
-    "shed",
-    "pantiles",
-    "ridge",
-    "modular",
-    "stable",
-    "market",
+    "roof"
+  ],
+  "materials": [
+    "clay",
+    "lead"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

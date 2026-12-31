@@ -1,24 +1,19 @@
 {
   "id": "lb-pair-of-sandals",
   "name": "Sundays in sandals",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Footwear",
   "tags": [
-    "pair",
-    "shoes",
-    "beach",
-    "brass",
-    "sandal",
-    "buckle",
-    "fastening",
-    "wardrobe",
+    "sandal"
+  ],
+  "materials": [
     "leather",
-    "clothing",
-    "summer",
-    "t-bar",
-    "walking",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

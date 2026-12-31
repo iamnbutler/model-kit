@@ -5,17 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Stone tithe barn",
   "category": "Buildings",
+  "section": "Farm buildings",
   "tags": [
-    "tithe",
-    "barn",
-    "grain",
-    "wagon",
+    "barn"
+  ],
+  "materials": [
     "stone",
-    "slate",
-    "harvest",
-    "farm",
-    "village",
-    "building",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A slate cross gable shelters the open wagon doors. Paired buttresses flank narrow grain vents and the back doors are barred.",

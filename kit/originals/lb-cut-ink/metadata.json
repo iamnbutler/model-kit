@@ -2,20 +2,15 @@
   "id": "lb-cut-ink",
   "name": "Cut ink bottle",
   "category": "Stationery",
+  "section": "Writing supplies",
   "tags": [
-    "ink",
-    "black",
-    "blue",
+    "ink-bottle"
+  ],
+  "materials": [
     "glass",
-    "pen",
-    "stationery",
-    "desk",
-    "writing",
-    "inkstand",
-    "open",
-    "well",
-    "square",
-    "brass",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

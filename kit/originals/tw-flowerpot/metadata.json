@@ -5,13 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Flowerpot",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "flowerpot",
-    "flower",
-    "planter",
-    "pot",
-    "stylized",
-    "market"
+    "potted-plant",
+    "flowerpot"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Flowerpot with a bottom-centre pivot. 103.9 × 98.6 × 100.1 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

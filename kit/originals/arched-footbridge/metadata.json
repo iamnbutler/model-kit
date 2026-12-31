@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Arched footbridge",
   "category": "Architecture",
+  "section": "Bridges",
   "tags": [
-    "arched",
-    "footbridge",
     "bridge",
-    "timber",
-    "walkway",
-    "railing",
-    "park",
+    "footbridge"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

@@ -5,25 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Crimson awning cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "crimson",
-    "awning",
-    "cottage",
-    "home",
     "house",
-    "village",
-    "chimney",
-    "tiled",
-    "roof",
-    "red",
-    "orange",
-    "striped",
-    "canopy",
-    "building",
-    "architecture",
-    "exterior",
-    "stylized",
-    "awning-cottages"
+    "cottage"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "awning-cottages",
   "description": "Apricot plaster, a striped red canopy and shuttered windows.",

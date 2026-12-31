@@ -5,20 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Woodshed",
   "category": "Buildings",
+  "section": "Farm buildings",
   "description": "An open-fronted lean-to stacked with cut logs under a sloping clay roof.",
   "tags": [
-    "farm",
-    "woodshed",
-    "shed",
-    "lean-to",
-    "woodpile",
-    "logs",
-    "firewood",
-    "stacked",
-    "timber",
-    "shelter",
-    "farmyard",
-    "world-kit",
+    "woodshed"
+  ],
+  "materials": [
+    "wood",
+    "clay"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

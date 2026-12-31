@@ -5,15 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Pear cutting",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "pear",
-    "cutting",
-    "cottage",
-    "stylized",
-    "sprig",
-    "twig",
-    "wool",
-    "branch"
+    "potted-plant",
+    "cutting"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Pear cutting with a bottom-centre pivot. 50 × 75.5 × 16.4 cm (width, height, depth).",
   "source": "Thimblewick",

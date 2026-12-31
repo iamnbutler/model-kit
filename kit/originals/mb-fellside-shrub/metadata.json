@@ -6,10 +6,9 @@
   "id": "mb-fellside-shrub",
   "name": "Fellside shrub",
   "category": "Nature",
+  "section": "Shrubs & ferns",
   "tags": [
-    "shrub",
-    "bush",
-    "foliage"
+    "shrub"
   ],
   "description": "Low branches with rounded sprays of leaves. Pivot at soil level.",
   "license": "CC0-1.0",

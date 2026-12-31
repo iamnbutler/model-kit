@@ -4,15 +4,12 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Round canopy tree",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Trees",
   "tags": [
-    "round",
-    "canopy",
-    "tree",
-    "deciduous",
-    "forest",
-    "leaves",
-    "foliage",
+    "tree"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

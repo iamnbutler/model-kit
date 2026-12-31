@@ -6,20 +6,10 @@
   "category": "Nature",
   "section": "Wildlife",
   "tags": [
-    "otter",
-    "river",
-    "pond",
-    "mammal",
-    "animal",
-    "wildlife",
-    "swimming",
-    "paddling",
-    "whiskers",
-    "rescue",
-    "neckerchief",
-    "animation",
-    "low-poly",
-    "oxbow"
+    "otter"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "scale": "Metres, Y up.",
   "description": "A chestnut river otter with a cream bib, pale whiskers and a long tapering tail. The pivot sits at the waterline through the ribcage. Faces +X.",

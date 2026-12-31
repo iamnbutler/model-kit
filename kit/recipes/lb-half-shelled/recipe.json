@@ -1,22 +1,16 @@
 {
   "id": "lb-half-shelled",
   "name": "Half-shelled pods",
-  "category": "Food",
+  "category": "Vignettes",
+  "section": "Still life",
   "tags": [
-    "vegetables",
-    "fresh",
-    "spring",
-    "peas",
-    "half",
-    "open",
-    "pod",
-    "loose",
-    "green",
-    "harvest",
-    "garden",
+    "pea",
+    "pod"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

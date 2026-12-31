@@ -13,21 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Two curtains of water fall two metres between wet ledges. The −Z bank is two metres higher than +Z. Four-metre square centred at bank level. Water is 14 cm below the bank.",
   "tags": [
-    "waterway",
-    "water",
-    "river",
-    "stream",
     "brook",
-    "terrain",
-    "tile",
-    "modular",
-    "bank",
-    "environment",
-    "waterfall",
-    "falls",
-    "cascade",
-    "cliff",
-    "rapids",
+    "waterfall"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Bordered doormat",
   "category": "Textiles",
+  "section": "Rugs & mats",
   "tags": [
-    "bordered",
-    "doormat",
-    "cottage",
-    "stylized",
-    "rug",
-    "mat",
-    "entry",
-    "woven"
+    "doormat"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Bordered doormat with a bottom-centre pivot. 128 × 2.1 × 69.6 cm (width, height, depth).",
   "source": "Thimblewick",

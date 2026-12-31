@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Faceted glass lift",
   "category": "Transport",
+  "section": "Lifts",
   "description": "An open back, faceted windows and twin hoist cables.",
   "tags": [
-    "faceted",
-    "glass",
     "lift",
-    "elevator",
-    "car",
-    "rail",
-    "detailed"
+    "elevator"
+  ],
+  "materials": [
+    "glass",
+    "brass",
+    "steel"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

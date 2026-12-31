@@ -2,18 +2,14 @@
   "id": "lb-course-end",
   "name": "Corner of a floor band",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "masonry",
-    "wall",
-    "lime",
-    "stucco",
-    "floor",
-    "storey",
-    "plaster",
-    "horizontal",
-    "band",
-    "cornice",
-    "modular",
+    "fascia"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

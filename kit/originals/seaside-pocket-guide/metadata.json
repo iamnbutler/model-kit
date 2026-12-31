@@ -2,6 +2,7 @@
   "id": "seaside-pocket-guide",
   "kind": "model",
   "category": "Stationery",
+  "section": "Books & journals",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -19,17 +20,11 @@
   },
   "tags": [
     "book",
-    "pocket",
-    "guide",
-    "travel",
-    "holiday",
-    "coastal",
-    "map",
-    "open",
-    "illustrated",
-    "route",
-    "sea",
-    "sailboat"
+    "guidebook"
+  ],
+  "materials": [
+    "paper",
+    "fabric"
   ],
   "placement": {
     "Origin": "Resting plane under the open book",

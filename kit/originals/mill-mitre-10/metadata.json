@@ -2,6 +2,7 @@
   "id": "mill-mitre-10",
   "kind": "model",
   "category": "Equipment",
+  "section": "Mill machinery",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,19 +19,11 @@
     "elevation": 21
   },
   "tags": [
-    "mill",
-    "watermill",
-    "mitre",
-    "miter",
-    "bevel",
-    "pinion",
-    "gear",
-    "cone",
-    "brass",
+    "gear"
+  ],
+  "materials": [
     "iron",
-    "spindle",
-    "mechanical",
-    "10-tooth"
+    "brass"
   ],
   "placement": {
     "Origin": "Pitch cone apex at the intersection of both shafts",

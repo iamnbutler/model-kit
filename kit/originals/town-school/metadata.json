@@ -2,6 +2,7 @@
   "id": "town-school",
   "name": "Bell porch school",
   "category": "Buildings",
+  "section": "Public buildings",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,17 +13,15 @@
   "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_civic.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
   "description": "An open bell frame straddles the entrance ridge between two banks of tall classroom windows.",
   "tags": [
-    "school",
-    "classroom",
-    "education",
-    "bell",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "school"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life"
+    "stylized"
   ],
   "preview": {
     "azimuth": 27,

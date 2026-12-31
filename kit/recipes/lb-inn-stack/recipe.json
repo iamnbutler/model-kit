@@ -2,19 +2,18 @@
   "id": "lb-inn-stack",
   "name": "Small bread plates",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "plate",
-    "stack",
-    "dessert",
+    "plate"
+  ],
+  "materials": [
     "ceramic",
-    "porcelain",
-    "green",
-    "four",
-    "hotel",
-    "tableware",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

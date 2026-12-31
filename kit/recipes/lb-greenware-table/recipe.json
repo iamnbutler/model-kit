@@ -2,19 +2,19 @@
   "id": "lb-greenware-table",
   "name": "A dozen jugs",
   "category": "Equipment",
+  "section": "Pottery",
   "tags": [
     "jug",
-    "ceramics",
-    "pottery",
-    "drying",
-    "shelf",
-    "workshop",
-    "clay",
-    "milk",
-    "kiln",
+    "drying-board"
+  ],
+  "materials": [
+    "wood",
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

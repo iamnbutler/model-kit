@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Trestle water tower",
   "category": "Buildings",
+  "section": "Towers",
   "tags": [
-    "water",
-    "tower",
-    "tank",
-    "trestle",
-    "timber",
-    "ladder",
-    "trough",
-    "valve",
+    "water-tower",
+    "tower"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Three riveted hoops hold a staved tank on a cross-braced stand. A red handwheel controls the pipe above the trough.",

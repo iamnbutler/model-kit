@@ -2,20 +2,14 @@
   "id": "lb-garden-seat-wall",
   "name": "Limestone garden seat",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "garden",
-    "limestone",
-    "stone",
-    "masonry",
-    "outdoor",
-    "lichen",
-    "wall",
-    "bench",
-    "capstone",
-    "terrace",
-    "parapet",
-    "coping",
-    "courtyard",
+    "wall"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

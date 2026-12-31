@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Blue cup",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "blue",
-    "cup",
-    "cottage",
-    "stylized",
-    "ceramic",
-    "mug",
-    "tea"
+    "cup"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Blue cup with a bottom-centre pivot. 11.5 × 10.5 × 12.1 cm (width, height, depth).",
   "source": "Thimblewick",

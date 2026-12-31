@@ -1,20 +1,15 @@
 {
   "id": "lb-spear-hand",
   "name": "Spear minute hand",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Clocks",
   "tags": [
-    "clock",
-    "face",
-    "time",
-    "iron",
-    "pendulum",
-    "dial",
-    "horology",
-    "metal",
-    "brass",
-    "hanger",
-    "hand",
-    "minute",
+    "clock-hand"
+  ],
+  "materials": [
+    "steel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

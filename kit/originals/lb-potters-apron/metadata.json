@@ -1,20 +1,15 @@
 {
   "id": "lb-potters-apron",
   "name": "Hanging work apron",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "blue",
-    "denim",
-    "linen",
-    "cloth",
-    "apron",
-    "clay",
-    "uniform",
-    "hanging",
-    "fabric",
-    "studio",
-    "pottery",
-    "coverall",
+    "apron"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

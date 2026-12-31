@@ -2,17 +2,15 @@
   "id": "lb-bread-paddle",
   "name": "Bread board",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "cutting",
-    "board",
-    "bread",
-    "bakery",
-    "wooden",
-    "paddle",
-    "baker",
-    "wood",
-    "grain",
-    "handle",
+    "cutting-board",
+    "breadboard"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

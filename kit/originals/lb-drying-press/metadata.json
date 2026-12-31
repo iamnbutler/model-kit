@@ -2,25 +2,15 @@
   "id": "lb-drying-press",
   "name": "Cupboard of drying pots",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
-    "shelf",
-    "cupboard",
-    "clay",
-    "cabinet",
-    "oak",
-    "pot",
-    "display",
-    "studio",
-    "terracotta",
-    "jar",
-    "storage",
-    "craft",
-    "shelves",
-    "kitchen",
-    "shop",
-    "pottery",
-    "distant",
-    "press",
+    "cupboard"
+  ],
+  "materials": [
+    "wood",
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

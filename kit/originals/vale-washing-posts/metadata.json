@@ -2,14 +2,13 @@
   "id": "vale-washing-posts",
   "name": "Twin-bay washing line",
   "category": "Garden",
+  "section": "Garden structures",
   "tags": [
-    "washing",
-    "line",
-    "clothesline",
-    "laundry",
-    "pole",
+    "clothesline"
+  ],
+  "materials": [
     "wood",
-    "garden"
+    "rope"
   ],
   "description": "Two oak posts and a cotton line. Two hanging bays with a 56 mm sag.",
   "kind": "model",

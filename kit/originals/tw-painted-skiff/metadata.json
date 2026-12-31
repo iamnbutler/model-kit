@@ -5,16 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Painted skiff",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
-    "painted",
-    "skiff",
-    "rowboat",
-    "wooden",
     "boat",
-    "oars",
-    "water",
-    "stylized",
-    "low-poly"
+    "skiff",
+    "rowboat"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Painted skiff with a bottom-centre pivot. 359.2 × 64 × 150.3 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

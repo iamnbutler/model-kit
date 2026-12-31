@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Star coverlet",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
-    "star",
-    "coverlet",
-    "cottage",
-    "stylized",
-    "bedding",
-    "quilt",
-    "blanket"
+    "coverlet"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Star coverlet with a bottom-centre pivot. 223.1 × 57.3 × 186.1 cm (width, height, depth).",
   "source": "Thimblewick",

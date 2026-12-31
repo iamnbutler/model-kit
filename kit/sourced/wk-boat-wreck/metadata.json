@@ -4,16 +4,17 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Rowboat ribs in the mud",
-  "category": "Waterfront",
+  "category": "Transport",
+  "section": "Boats",
   "tags": [
     "boat",
     "rowboat",
-    "wreck",
-    "ribs",
-    "mud",
-    "beach",
-    "shore",
-    "salvage",
+    "shipwreck"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Ten pairs of broken frames and a few faded green planks rise from a patch of wet silt.",

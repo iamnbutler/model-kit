@@ -1,20 +1,19 @@
 {
   "id": "coast-red-silk",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Silk dress on a peg",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "wardrobe",
     "dress",
-    "red",
-    "hanger",
-    "hook",
-    "peg",
-    "clothes",
-    "summer",
-    "silk",
-    "wall",
-    "coast-express",
+    "hanger"
+  ],
+  "materials": [
+    "wood",
+    "brass",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A vermilion satin dress hanging from a turned oak peg. Put the back of the peg against a wall.",

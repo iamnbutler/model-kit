@@ -2,13 +2,14 @@
   "id": "mb-mine-track",
   "name": "Four-sleeper mine track",
   "category": "Transport",
+  "section": "Railways",
   "tags": [
-    "mining",
     "railway",
-    "track",
-    "narrow-gauge",
-    "oak",
-    "modular"
+    "track"
+  ],
+  "materials": [
+    "wood",
+    "steel"
   ],
   "license": "CC0-1.0",
   "provenance": "A straight section of the original procedural rails, sleepers, plates and bolts with vertex colours.",

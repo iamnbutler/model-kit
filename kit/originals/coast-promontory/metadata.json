@@ -5,22 +5,12 @@
   "category": "Nature",
   "section": "Rocks",
   "tags": [
-    "headland",
-    "coast",
-    "mountain",
-    "hill",
-    "bank",
-    "foliage",
-    "terrain",
-    "island",
-    "olive",
-    "grove",
-    "cliff",
-    "limestone",
-    "bay",
-    "shoreline",
-    "landscape",
-    "coast-express",
+    "headland"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A low ridge over shelves of exposed rock, with rounded ends. Overlap successive headlands to change the coastline.",

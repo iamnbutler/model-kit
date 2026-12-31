@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Open blank ledger",
   "category": "Stationery",
+  "section": "Books & journals",
   "tags": [
-    "open",
-    "blank",
-    "ledger",
-    "writing",
-    "book",
-    "paper",
-    "journal",
-    "notebook",
-    "sketchbook",
+    "ledger"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An open red-bound volume with clean unmarked pages.",

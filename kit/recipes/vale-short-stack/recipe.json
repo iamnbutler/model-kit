@@ -2,16 +2,18 @@
   "id": "vale-short-stack",
   "name": "Stack of buttered pancakes",
   "category": "Food",
+  "section": "Meals",
   "tags": [
-    "pancakes",
-    "breakfast",
-    "butter",
-    "griddle",
-    "plate",
-    "china"
+    "pancake"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "description": "Five pancakes and a pat of butter on a blue-rimmed plate.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

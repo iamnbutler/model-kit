@@ -2,19 +2,15 @@
   "id": "coast-silk-dress",
   "kind": "model",
   "name": "Bias-cut silk dress",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "clothing",
-    "dress",
-    "satin",
-    "silk",
-    "red",
-    "wardrobe",
-    "evening",
-    "hanger",
-    "slip",
-    "sundress",
-    "coast-express",
+    "dress"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A short red satin dress with a draped back, turned hem and two fine straps. Uses the shoulder and strap pattern of the linen sundress.",

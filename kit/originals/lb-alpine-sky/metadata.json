@@ -13,27 +13,10 @@
   "provenance": "Original geometry and colours generated procedurally for Model Kit.",
   "description": "Pale spring blue with a bank of white cloud. Centre the 288 m radius sphere on the camera and look along −Z. The sky wraps all the way around. Disable shadow casting and set the far clip beyond 288 m.",
   "tags": [
-    "alpine",
-    "landscape",
-    "environment",
-    "panorama",
-    "background",
-    "backdrop",
-    "seasonal",
-    "four-seasons",
-    "spring",
-    "summer",
-    "autumn",
-    "fall",
-    "winter",
     "sky",
-    "skies",
-    "skybox",
-    "skydome",
-    "clouds",
-    "sunset",
-    "equirectangular",
-    "360",
+    "skydome"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

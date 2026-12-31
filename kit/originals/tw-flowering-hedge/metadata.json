@@ -5,14 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Flowering hedge",
   "category": "Garden",
+  "section": "Beds & borders",
   "tags": [
-    "flowering",
-    "hedge",
-    "shrub",
-    "bush",
-    "border",
-    "foliage",
-    "flowers",
+    "hedge"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A short flowering hedge for a garden boundary.",

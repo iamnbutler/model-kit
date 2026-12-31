@@ -2,19 +2,15 @@
   "id": "lb-bath-drape",
   "name": "Bath sheet over a rolled arm",
   "category": "Textiles",
+  "section": "Towels",
   "tags": [
-    "terry",
-    "cotton",
-    "towel",
-    "blue",
-    "bath",
-    "flowers",
-    "chaise",
-    "daybed",
-    "cloth",
-    "pooled",
-    "drape",
-    "beach",
+    "bath-towel",
+    "towel"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

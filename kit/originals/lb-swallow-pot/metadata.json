@@ -2,18 +2,15 @@
   "id": "lb-swallow-pot",
   "name": "Swallow teapot",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "teapot",
-    "tea",
-    "brew",
-    "porcelain",
-    "bird",
-    "blue",
-    "cobalt",
-    "gilt",
-    "pot",
-    "handle",
-    "spout",
+    "teapot"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

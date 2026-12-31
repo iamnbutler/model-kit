@@ -1,23 +1,23 @@
 {
   "id": "lb-dressed-sash",
-  "name": "Marigold window",
+  "name": "Open sash window",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "sash",
     "window",
-    "opening",
-    "air",
-    "raised",
-    "curtains",
-    "pleats",
-    "drapery",
-    "linen",
-    "view",
-    "lime",
+    "sash",
+    "curtain"
+  ],
+  "materials": [
+    "wood",
+    "brass",
     "plaster",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",
@@ -66,7 +66,7 @@
   "states": [
     {
       "id": "near",
-      "name": "Near",
+      "name": "Curtains",
       "description": "A pair of light summer curtains at a raised sash. The placement origin is on the floor against the inner wall.",
       "lods": [
         "room",
@@ -225,6 +225,30 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bare",
+      "name": "Bare sash",
+      "description": "An upper floor bay open for air. From the room side, the 92 mm sill is 823 mm above the floor.",
+      "parts": [
+        {
+          "id": "lb-lime-sash"
+        },
+        {
+          "id": "lb-box-sash",
+          "state": "raised",
+          "translation": [
+            0.0,
+            0.762,
+            -0.122
+          ]
+        }
+      ],
+      "source": "builders/models/sixlight.py#high-sash",
+      "preview": {
+        "azimuth": 23,
+        "elevation": 13
+      }
     }
   ]
 }

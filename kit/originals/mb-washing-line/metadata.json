@@ -6,11 +6,14 @@
   "id": "mb-washing-line",
   "name": "Dyer’s washing line",
   "category": "Garden",
+  "section": "Garden structures",
   "tags": [
-    "clothes",
-    "laundry",
-    "fence",
-    "cloth"
+    "clothesline"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "rope"
   ],
   "description": "Five pegged pieces of washing hang from a sagging line over three fence bays. Ground pivot at midspan.",
   "license": "CC0-1.0",

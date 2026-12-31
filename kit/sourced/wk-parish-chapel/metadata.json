@@ -5,23 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Parish chapel",
   "category": "Buildings",
+  "section": "Places of worship",
   "description": "A limestone chapel with nine leaded windows, two rose windows and a bronze bell under a green tiled roof.",
   "tags": [
     "chapel",
-    "church",
-    "parish",
-    "country",
-    "stained-glass",
-    "bell",
-    "tower",
+    "church"
+  ],
+  "materials": [
     "stone",
-    "nave",
-    "vaulted",
-    "roof",
-    "village",
-    "chapel-yard",
-    "sacred",
-    "world-kit",
+    "glass",
+    "bronze"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

@@ -1,18 +1,13 @@
 {
   "id": "lb-ceiling-drip",
   "name": "Bead of falling water",
-  "category": "Objects",
+  "category": "Effects",
+  "section": "Water",
   "tags": [
-    "rain",
-    "drop",
-    "droplet",
     "drip",
-    "leak",
-    "water",
-    "bead",
-    "roof",
-    "ceiling",
-    "animation",
+    "droplet"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

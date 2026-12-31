@@ -4,15 +4,14 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Twig nest",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Wildlife",
   "tags": [
-    "twig",
-    "nest",
-    "bird",
-    "branch",
-    "twigs",
-    "stylized",
-    "low-poly"
+    "nest"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Twig nest with a bottom-centre pivot. 111.4 × 43.5 × 109.9 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

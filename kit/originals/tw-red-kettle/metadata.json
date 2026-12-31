@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Red kettle",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "red",
-    "kettle",
-    "water",
-    "tea",
-    "pot",
-    "handle",
-    "enamel",
-    "stylized",
-    "low-poly"
+    "kettle"
+  ],
+  "materials": [
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Red kettle with a bottom-centre pivot. 60 × 48.7 × 48 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

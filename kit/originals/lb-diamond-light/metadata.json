@@ -2,21 +2,17 @@
   "id": "lb-diamond-light",
   "name": "Pair of leaded lights",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "casement",
-    "diamond",
-    "lead",
-    "lattice",
-    "glass",
     "window",
-    "glowing",
-    "light",
-    "amber",
-    "night",
-    "street",
-    "timber",
-    "geranium",
-    "curtain",
+    "leadlight"
+  ],
+  "materials": [
+    "wood",
+    "glass",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

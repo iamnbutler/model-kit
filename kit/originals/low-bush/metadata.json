@@ -4,13 +4,12 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Low bush",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Shrubs & ferns",
   "tags": [
-    "low",
-    "bush",
-    "hedge",
-    "garden",
-    "shrub",
+    "shrub"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

@@ -8,22 +8,16 @@
   "summary": "Original geometry and solid finishes.",
   "name": "Opal wall sconce",
   "category": "Lighting",
+  "section": "Wall lights",
   "description": "A tall opaline tube with four brass straps on a bronze backplate. Mount at the back centre, facing +Z.",
   "tags": [
-    "opal",
-    "wall",
-    "sconce",
     "lamp",
-    "brass",
-    "bulkhead",
+    "sconce"
+  ],
+  "materials": [
     "glass",
-    "opaline",
     "bronze",
-    "deco",
-    "vertical",
-    "hallway",
-    "fixture",
-    "light"
+    "brass"
   ],
   "source": "Astral",
   "provenance": "Selected a single fitting before the scene batches are joined. Shapes and finishes come from the original drawing. Removed all scene placement, lighting and effects.",

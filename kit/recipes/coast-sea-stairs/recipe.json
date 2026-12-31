@@ -1,22 +1,18 @@
 {
   "id": "coast-sea-stairs",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Steps into the sea",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
-    "rail",
-    "bathing",
-    "stairs",
-    "stone",
     "steps",
-    "waterfront",
-    "bath",
-    "flight",
-    "brass",
-    "sea",
-    "water",
-    "swimming",
-    "coast-express",
+    "quay"
+  ],
+  "materials": [
+    "stone",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Twelve rises and a pair of brass rails. Take the top landing level with the quay, with the last steps under water.",

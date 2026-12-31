@@ -13,16 +13,12 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "A low blue-grey cobble with a flat crown for a shallow river crossing. Set the base at ground level.",
   "tags": [
-    "rock",
-    "rocks",
-    "stone",
-    "formation",
-    "environment",
-    "river",
-    "cobble",
-    "stepping",
-    "flat",
-    "boulder",
+    "pebble"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

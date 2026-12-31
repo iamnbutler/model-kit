@@ -2,22 +2,16 @@
   "id": "lb-sunburst-door",
   "name": "Sunburst bakery door",
   "category": "Architecture",
+  "section": "Doors",
   "tags": [
-    "doorway",
-    "door",
-    "transom",
-    "hinges",
-    "brass",
-    "swinging",
-    "bay",
-    "bakery",
-    "shopfront",
-    "fanlight",
-    "textured",
+    "door"
+  ],
+  "materials": [
+    "wood",
     "glass",
-    "street",
-    "animated",
-    "lamp",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

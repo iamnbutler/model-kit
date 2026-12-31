@@ -2,6 +2,7 @@
   "id": "hanging-opal-sconce",
   "kind": "model",
   "category": "Lighting",
+  "section": "Wall lights",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -19,17 +20,11 @@
   },
   "tags": [
     "lamp",
-    "opal",
+    "sconce"
+  ],
+  "materials": [
     "brass",
-    "hanging",
-    "pendant",
-    "glass",
-    "railway",
-    "wall",
-    "sconce",
-    "hinge",
-    "light",
-    "shade"
+    "glass"
   ],
   "placement": {
     "Origin": "Centre of wall plate",

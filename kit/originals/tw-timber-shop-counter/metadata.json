@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Timber shop counter",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "timber",
-    "shop",
     "counter",
-    "wood",
-    "desk",
-    "till",
-    "retail",
-    "service",
+    "shop-counter"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A shop counter with a projecting top and two narrow uprights.",

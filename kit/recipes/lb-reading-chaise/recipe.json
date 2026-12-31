@@ -1,22 +1,21 @@
 {
   "id": "lb-reading-chaise",
-  "name": "Rest in the sun",
+  "name": "Cane daybed",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
     "chaise",
-    "cane",
-    "rattan",
-    "reading",
-    "daybed",
-    "seat",
-    "pillow",
-    "cloth",
-    "towel",
-    "summer",
-    "veranda",
+    "daybed"
+  ],
+  "materials": [
+    "fabric",
+    "wicker",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",
@@ -63,7 +62,7 @@
   "states": [
     {
       "id": "near",
-      "name": "Near",
+      "name": "Pillow and towel",
       "description": "Sloping cane daybed on six turned feet with a striped pad, washed cover and a quilted pillow. A blue bath sheet trails off the near arm. All five pieces can be removed or replaced.",
       "lods": [
         "room",
@@ -145,6 +144,141 @@
           "state": "distant"
         }
       ]
+    },
+    {
+      "id": "linen",
+      "name": "Linen cover",
+      "description": "Rolled-armed cane daybed, striped pad and washed linen cover. All three pieces are independently removable and share a floor pivot.",
+      "parts": [
+        {
+          "id": "lb-caned-chaise"
+        },
+        {
+          "id": "lb-ticking-pad"
+        },
+        {
+          "id": "lb-linen-slip"
+        }
+      ],
+      "lods": [
+        "linen-room",
+        "linen-distant"
+      ],
+      "source": "builders/models/daylinen.py#linen-chaise",
+      "preview": {
+        "azimuth": 39,
+        "elevation": 21
+      }
+    },
+    {
+      "id": "linen-room",
+      "name": "Linen cover · Room",
+      "description": "Lighter parts at the same placements, for the far side of a room.",
+      "parts": [
+        {
+          "id": "lb-caned-chaise",
+          "state": "room"
+        },
+        {
+          "id": "lb-ticking-pad",
+          "state": "room"
+        },
+        {
+          "id": "lb-linen-slip",
+          "state": "room"
+        }
+      ],
+      "source": "builders/models/daylinen.py#linen-chaise",
+      "preview": {
+        "azimuth": 39,
+        "elevation": 21
+      }
+    },
+    {
+      "id": "linen-distant",
+      "name": "Linen cover · Distant",
+      "description": "Distant parts at the same placements, for views across a street.",
+      "parts": [
+        {
+          "id": "lb-caned-chaise",
+          "state": "distant"
+        },
+        {
+          "id": "lb-ticking-pad",
+          "state": "distant"
+        },
+        {
+          "id": "lb-linen-slip",
+          "state": "distant"
+        }
+      ],
+      "source": "builders/models/daylinen.py#linen-chaise",
+      "preview": {
+        "azimuth": 39,
+        "elevation": 21
+      }
+    },
+    {
+      "id": "padded",
+      "name": "Striped cushion",
+      "description": "A fitted cushion seated on the six-legged cane frame. Both pieces share the same floor pivot.",
+      "parts": [
+        {
+          "id": "lb-caned-chaise"
+        },
+        {
+          "id": "lb-ticking-pad"
+        }
+      ],
+      "lods": [
+        "padded-room",
+        "padded-distant"
+      ],
+      "source": "builders/models/settlebed.py#padded-chaise",
+      "preview": {
+        "azimuth": 38,
+        "elevation": 22
+      }
+    },
+    {
+      "id": "padded-room",
+      "name": "Striped cushion · Room",
+      "description": "A lighter frame and seat with the open work and curled arms.",
+      "parts": [
+        {
+          "id": "lb-caned-chaise",
+          "state": "room"
+        },
+        {
+          "id": "lb-ticking-pad",
+          "state": "room"
+        }
+      ],
+      "source": "builders/models/settlebed.py#padded-chaise",
+      "preview": {
+        "azimuth": 38,
+        "elevation": 22
+      }
+    },
+    {
+      "id": "padded-distant",
+      "name": "Striped cushion · Distant",
+      "description": "Turned feet and the back rails baked at small scale, padded with a plain cushion.",
+      "parts": [
+        {
+          "id": "lb-caned-chaise",
+          "state": "distant"
+        },
+        {
+          "id": "lb-ticking-pad",
+          "state": "distant"
+        }
+      ],
+      "source": "builders/models/settlebed.py#padded-chaise",
+      "preview": {
+        "azimuth": 38,
+        "elevation": 22
+      }
     }
   ]
 }

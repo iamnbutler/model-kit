@@ -5,15 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Four-pane transom",
   "category": "Architecture",
+  "section": "Windows",
   "tags": [
-    "four",
-    "pane",
-    "transom",
     "window",
-    "glass",
+    "transom"
+  ],
+  "materials": [
     "wood",
-    "stylized",
-    "market"
+    "glass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Four-pane transom with a bottom-centre pivot. 133.8 × 49.2 × 25.8 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

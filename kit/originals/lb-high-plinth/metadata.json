@@ -2,18 +2,15 @@
   "id": "lb-high-plinth",
   "name": "Five-course limestone plinth",
   "category": "Architecture",
+  "section": "Foundations",
   "tags": [
-    "limestone",
-    "street",
-    "town",
-    "stone",
-    "ashlar",
-    "modular",
-    "tall",
-    "wall",
-    "terrace",
     "foundation",
-    "masonry",
+    "plinth"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

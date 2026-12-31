@@ -4,24 +4,17 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Five-bar gate",
-  "category": "Garden",
+  "category": "Architecture",
+  "section": "Fences & gates",
   "description": "A braced farm gate with two iron strap hinges, brass pins and a sliding bolt.",
   "tags": [
-    "gate",
-    "wicket",
-    "swing",
-    "hinges",
-    "latch",
-    "entrance",
-    "farm",
-    "pasture",
-    "fence",
-    "garden",
-    "open",
-    "wooden",
-    "closed",
-    "modular",
-    "world-kit",
+    "gate"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

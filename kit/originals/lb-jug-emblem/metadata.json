@@ -2,18 +2,15 @@
   "id": "lb-jug-emblem",
   "name": "Terracotta jug sign",
   "category": "Signs & decor",
+  "section": "Signs",
   "tags": [
-    "pitcher",
-    "pottery",
-    "jug",
-    "trade",
-    "red",
-    "clay",
-    "hanging",
-    "shop",
     "sign",
-    "animated",
-    "sway",
+    "shop-sign"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

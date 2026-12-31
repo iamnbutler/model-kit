@@ -2,19 +2,14 @@
   "id": "lb-bun-bag",
   "name": "Striped paper bag",
   "category": "Containers",
+  "section": "Baskets & bags",
   "tags": [
-    "bakery",
-    "paper",
-    "bag",
-    "groceries",
-    "roll",
-    "parcel",
-    "goods",
-    "lunch",
-    "bread",
-    "folded",
-    "gusset",
-    "flour",
+    "bag"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

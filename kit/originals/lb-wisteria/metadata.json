@@ -1,18 +1,13 @@
 {
   "id": "lb-wisteria",
   "name": "Trailing wisteria",
-  "category": "Garden",
+  "category": "Nature",
+  "section": "Vines",
   "tags": [
-    "purple",
-    "lavender",
-    "climber",
-    "flowers",
-    "hanging",
     "vine",
-    "arbor",
-    "spring",
-    "raceme",
-    "trellis",
+    "wisteria"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

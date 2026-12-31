@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Inlaid bronze wheel",
   "category": "Signs & decor",
+  "section": "Frames & artwork",
   "tags": [
-    "inlaid",
-    "bronze",
     "wheel",
-    "ring",
-    "dial",
-    "brass",
-    "arch",
-    "clock",
-    "sun",
+    "ornament"
+  ],
+  "materials": [
+    "bronze",
+    "brass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Three nested brass rings with blue inlays and long cardinal points.",

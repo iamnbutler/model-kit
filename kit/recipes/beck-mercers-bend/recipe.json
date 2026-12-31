@@ -1,26 +1,25 @@
 {
   "id": "beck-mercers-bend",
   "name": "Mercers’ Bend",
-  "kind": "recipe",
+  "kind": "scene",
   "category": "Buildings",
+  "section": "Streets & squares",
   "origin": "original",
   "scale": "Metres, Y up.",
   "description": "The flint street bends between a tailor, a potter and a stationer. A ring of seats faces the yellow coach arch.",
   "tags": [
-    "beckford",
-    "cobbles",
-    "shop",
-    "lane",
-    "coach",
-    "arch",
-    "pottery",
-    "tree",
-    "bench",
     "street",
-    "corner",
-    "town",
-    "stylized",
-    "low-poly"
+    "shop"
+  ],
+  "materials": [
+    "stone",
+    "wood",
+    "iron",
+    "brick"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "credit": "Model Kit workshop. Individual models retain their credits.",
   "source": "Model Kit workshop",

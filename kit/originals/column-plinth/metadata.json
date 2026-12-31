@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Column plinth",
   "category": "Architecture",
+  "section": "Columns & beams",
   "description": "Column plinth for a vaulted hall.",
   "tags": [
-    "column",
-    "plinth",
-    "brass",
-    "base",
-    "glazed",
-    "green",
-    "detailed"
+    "plinth"
+  ],
+  "materials": [
+    "ceramic",
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

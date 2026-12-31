@@ -5,18 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Merchant wreck on the reef",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "ship",
-    "wreck",
-    "boat",
-    "reef",
-    "shipwreck",
-    "merchant",
-    "rocks",
-    "sail",
-    "broken",
-    "coast",
-    "sea",
+    "shipwreck"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A split merchant ship with its bow pitched onto wet rocks, the stern settling and bits of sail still on the yard.",

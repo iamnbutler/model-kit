@@ -2,21 +2,22 @@
   "id": "lb-wisteria-landing",
   "name": "Houseboat at the arbour",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
     "boat",
     "houseboat",
-    "quay",
-    "jetty",
-    "arbour",
-    "wisteria",
-    "cabin",
-    "river",
-    "canal",
+    "mooring"
+  ],
+  "materials": [
+    "wood",
+    "brass",
     "rope",
-    "lantern",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

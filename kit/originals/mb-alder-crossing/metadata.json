@@ -6,11 +6,13 @@
   "id": "mb-alder-crossing",
   "name": "Alder crossing",
   "category": "Architecture",
+  "section": "Bridges",
   "tags": [
     "bridge",
-    "timber",
-    "footbridge",
-    "river"
+    "footbridge"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "Thirteen pegged boards on bowed stringers. Pivot at the tread crown. The 6.5 m deck runs along Z.",
   "license": "CC0-1.0",

@@ -3,19 +3,14 @@
   "kind": "model",
   "name": "Perforated first class ticket",
   "category": "Stationery",
+  "section": "Letters & post",
   "tags": [
-    "railway",
-    "ticket",
-    "pass",
-    "fare",
-    "admission",
-    "first",
-    "class",
-    "paper",
-    "train",
-    "stub",
-    "perforated",
-    "coast-express",
+    "ticket"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Buff stock with a numbered carriage, guilloche print and fifteen paper bridges to the gold stub.",

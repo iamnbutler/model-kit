@@ -2,13 +2,9 @@
   "id": "vale-roast-hen",
   "name": "Trussed roast chicken",
   "category": "Food",
+  "section": "Meals",
   "tags": [
-    "roast",
-    "chicken",
-    "picnic",
-    "poultry",
-    "dinner",
-    "trussed"
+    "roast-chicken"
   ],
   "description": "A pair of folded wings and tied drumsticks. Centre on a platter with the legs facing forward.",
   "kind": "model",

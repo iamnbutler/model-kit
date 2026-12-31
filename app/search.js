@@ -1,4 +1,4 @@
-// Browser-only, across both shelves. The viewer still owns category, tag,
+// Browser-only, across all shelves. The viewer still owns category, tag,
 // family grouping, favorites and sorting. The selected file determines cost.
 const tokens = (s) => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').match(/[\p{L}\p{N}]+/gu) || []
 const inputs = new Map([
@@ -14,11 +14,21 @@ export function categories(row) {
 export function indexCatalog(rows) {
   const entries = rows.map((row) => {
     const fields = [
-      row.name, row.id, row.tags.join(' '), [...categories(row), row.section].join(' '), row.aliases.join(' '),
-      row.description, ...(row.states || []).map((s) => s.name + ' ' + s.description),
-      row.source || '', row.credit || '',
-    ]
-    return { row, fields: fields.map(tokens) }
+      row.name, row.id, row.tags.join(' '), [...categories(row), row.section].join(' '),
+      [...row.materials, ...row.styles].join(' '), row.aliases.join(' '),
+    ].map(tokens)
+    const subjects = fields.length
+    const components = row.states?.flatMap(state => state.subjects || []) || row.subjects || []
+    fields.push(tokens(components.join(' ')), tokens(row.description), tokens(row.createdFor || ''),
+      ...(row.states || []).map(s => tokens(s.name + ' ' + s.description)), tokens(row.source || ''), tokens(row.credit || ''))
+    const alternatives = new Map()
+    for (const state of row.states || []) {
+      if (!state.subjects) continue
+      const selected = fields.slice()
+      selected[subjects] = tokens(state.subjects.join(' '))
+      alternatives.set(state.id, selected)
+    }
+    return { row, fields, alternatives }
   })
   return function search(query) {
     const results = []
@@ -38,14 +48,15 @@ export function indexCatalog(rows) {
     const kinds = []
     while (origin === 'sourced' && inputs.has(terms[0])) kinds.push(inputs.get(terms.shift()))
     const phrase = terms.join(' '), words = tokens(phrase)
-    for (const { row, fields } of entries) {
+    for (const { row, fields, alternatives } of entries) {
       if (origin && (origin === 'sourced') !== (row.origin !== 'original')) continue
       if (!kinds.every((kind) => row.sourcedInputs?.includes(kind))) continue
       if (stateful && !row.states) continue
       const view = state ? row.states?.find((s) => s.id === state) : row
       if (!view) continue
       // Prefer an exact ID, then an exact name, then prefix hits in field order.
-      const hits = words.map((word) => fields.findIndex((list) => list.some((t) => t.startsWith(word))))
+      const groups = alternatives.get(state) || fields
+      const hits = words.map(word => groups.findIndex(list => list.some(t => t.startsWith(word))))
       if (hits.includes(-1)) continue
       const score = row.id === phrase ? -2 : row.name.toLowerCase() === phrase ? -1 :
         hits.reduce((n, i) => n + i, 0)

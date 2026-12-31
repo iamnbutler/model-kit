@@ -2,23 +2,16 @@
   "id": "lb-sprig-lining",
   "name": "Sprig paper and dado",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "panel",
-    "wall",
-    "dado",
-    "moulding",
-    "wainscot",
-    "lining",
-    "trim",
-    "rail",
-    "skirting",
     "wallpaper",
-    "stencil",
-    "green",
-    "wood",
-    "cornice",
-    "frieze",
-    "period",
+    "dado"
+  ],
+  "materials": [
+    "paper",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

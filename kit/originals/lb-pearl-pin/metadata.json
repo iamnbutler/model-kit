@@ -2,19 +2,15 @@
   "id": "lb-pearl-pin",
   "name": "Pearl-headed pin",
   "category": "Tools",
+  "section": "Sewing",
   "tags": [
-    "pin",
-    "needle",
+    "pin"
+  ],
+  "materials": [
     "steel",
-    "pearl",
-    "sewing",
-    "dress",
-    "transfer",
-    "pricking",
-    "pattern",
-    "making",
-    "pinning",
-    "haberdashery",
+    "pearl"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

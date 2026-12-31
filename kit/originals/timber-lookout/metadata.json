@@ -4,15 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Timber lookout",
-  "category": "Architecture",
+  "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "timber",
     "lookout",
-    "wood",
-    "deck",
-    "railing",
-    "platform",
-    "pier",
+    "platform"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

@@ -3,19 +3,16 @@
   "kind": "model",
   "name": "Dinghy spritsail rig",
   "category": "Waterfront",
+  "section": "Boat parts",
   "tags": [
-    "mast",
     "sail",
-    "rig",
-    "sailboat",
-    "skiff",
-    "boat",
-    "spritsail",
-    "sailing",
-    "pennant",
-    "sea",
-    "dinghy",
-    "coast-express",
+    "rigging"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A full bellying main, triangular jib, red pennant and standing rigging. Add to the painted skiff without moving its pivot.",

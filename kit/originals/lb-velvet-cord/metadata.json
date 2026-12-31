@@ -1,20 +1,16 @@
 {
   "id": "lb-velvet-cord",
   "name": "Claret gallery cord",
-  "category": "Objects",
+  "category": "Equipment",
+  "section": "Shop fittings",
   "tags": [
-    "velvet",
-    "cord",
-    "museum",
-    "gallery",
-    "rail",
-    "barrier",
+    "barrier-rope"
+  ],
+  "materials": [
     "rope",
-    "catenary",
-    "queue",
-    "drape",
-    "brass",
-    "exhibition",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

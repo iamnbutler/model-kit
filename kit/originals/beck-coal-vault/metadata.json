@@ -2,6 +2,7 @@
   "id": "beck-coal-vault",
   "name": "Coal cellar landing",
   "category": "Architecture",
+  "section": "Stairs & railings",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -11,19 +12,16 @@
   "license": "CC0-1.0",
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_plots.py.",
   "tags": [
-    "beckford",
     "landing",
-    "cellar",
-    "store",
-    "brick",
-    "grate",
-    "hatch",
-    "coal",
-    "vault",
-    "steps",
-    "stairs",
-    "stylized",
-    "low-poly"
+    "stairs"
+  ],
+  "materials": [
+    "stone",
+    "brick"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "A square stair landing on a brick coal store with a low stone arch.",
   "placement": {

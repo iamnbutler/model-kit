@@ -7,14 +7,9 @@
   "category": "Nature",
   "section": "Waterways",
   "tags": [
-    "lily",
-    "pad",
-    "pond",
-    "river",
-    "plant",
-    "leaf",
-    "aquatic",
-    "water",
+    "lily-pad"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A notched green leaf with a curled edge.",

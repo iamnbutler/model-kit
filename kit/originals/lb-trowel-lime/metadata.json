@@ -4,19 +4,12 @@
   "category": "Materials",
   "section": "Wall finishes",
   "tags": [
-    "plaster",
-    "limewash",
-    "trowel",
-    "lime",
-    "render",
-    "chalk",
-    "finish",
-    "wall",
-    "tile",
-    "material",
-    "normal",
-    "roughness",
-    "interior",
+    "wall-finish"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

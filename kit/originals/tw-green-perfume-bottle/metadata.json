@@ -4,16 +4,13 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Green perfume bottle",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Grooming",
   "tags": [
-    "green",
-    "perfume",
-    "bottle",
-    "cottage",
-    "stylized",
-    "scent",
-    "fragrance",
-    "vanity"
+    "perfume-bottle"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Green perfume bottle with a bottom-centre pivot. 10.8 × 19.9 × 10.8 cm (width, height, depth).",
   "source": "Thimblewick",

@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Painted saucer",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "painted",
-    "saucer",
-    "plate",
-    "tea",
-    "china",
-    "ceramic",
-    "stylized",
-    "market"
+    "saucer"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Painted saucer with a bottom-centre pivot. 33.8 × 5 × 33.8 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

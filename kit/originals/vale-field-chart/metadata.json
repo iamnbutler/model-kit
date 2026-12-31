@@ -2,16 +2,13 @@
   "id": "vale-field-chart",
   "name": "Meteor plotting sheet",
   "category": "Stationery",
+  "section": "Charts & maps",
   "tags": [
-    "chart",
-    "sky",
-    "map",
-    "paper",
-    "stars",
-    "grid",
-    "meteor",
-    "plotting",
-    "pencil"
+    "star-chart",
+    "chart"
+  ],
+  "materials": [
+    "paper"
   ],
   "description": "An unmarked graticule on lightly curled stock. Large enough for a desk. Decorative sky and unlabelled colour key.",
   "kind": "model",

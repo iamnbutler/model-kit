@@ -5,15 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Cob cottage and dairy",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "cob",
-    "cottage",
-    "thatch",
-    "dairy",
-    "porch",
-    "oven",
-    "village",
-    "building",
+    "house",
+    "cottage"
+  ],
+  "materials": [
+    "plaster",
+    "wood",
+    "thatch"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A whitewashed bakehouse with a low dairy, an eyebrow dormer and a pair of benches under the tiled porch.",

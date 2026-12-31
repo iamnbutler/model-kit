@@ -1,23 +1,22 @@
 {
   "id": "lb-vitrine",
   "name": "Table vitrine",
-  "category": "Furniture",
+  "category": "Equipment",
+  "section": "Shop fittings",
   "tags": [
-    "display",
-    "glass",
-    "table",
-    "hood",
-    "pedestal",
-    "cabinet",
-    "museum",
-    "gallery",
-    "case",
-    "exhibition",
-    "shop",
-    "window",
+    "display-case",
+    "vitrine"
+  ],
+  "materials": [
+    "brass",
+    "wood",
+    "fabric",
+    "glass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

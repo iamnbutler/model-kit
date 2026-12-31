@@ -2,22 +2,17 @@
   "id": "lb-supper-stack",
   "name": "Bowls for four",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "bowls",
-    "soup",
-    "supper",
-    "stack",
-    "nest",
-    "serving",
-    "home",
-    "pottery",
-    "glazed",
-    "ceramic",
-    "grey",
-    "set",
+    "bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

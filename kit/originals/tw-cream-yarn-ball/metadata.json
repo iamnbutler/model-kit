@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Cream yarn ball",
   "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "cream",
-    "yarn",
-    "ball",
-    "cottage",
-    "stylized",
-    "wool",
-    "knitting",
-    "sewing"
+    "yarn-ball"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Cream yarn ball with a bottom-centre pivot. 14.3 × 13.5 × 14.3 cm (width, height, depth).",
   "source": "Thimblewick",

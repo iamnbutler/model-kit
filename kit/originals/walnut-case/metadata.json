@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Walnut instrument case",
   "category": "Containers",
+  "section": "Luggage",
   "description": "The empty case with stepped base, lined recess, inlaid rails, brass corner straps and catches.",
   "tags": [
-    "walnut",
-    "instrument",
-    "case",
-    "box",
-    "tray",
-    "brass",
-    "hardware",
-    "detailed"
+    "instrument-case"
+  ],
+  "materials": [
+    "wood",
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

@@ -2,7 +2,8 @@
   "id": "beck-raised-bed",
   "name": "Hollyhock bed",
   "kind": "model",
-  "category": "Architecture",
+  "category": "Garden",
+  "section": "Beds & borders",
   "origin": "original",
   "scale": "Metres, Y up.",
   "createdFor": "Model Kit",
@@ -12,21 +13,14 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_close.py.",
   "description": "Spires of pale yellow, pink and crimson hollyhocks flower above a brick bed. An empty version takes other plants.",
   "tags": [
-    "beckford",
-    "architecture",
-    "garden",
-    "edging",
-    "raised",
-    "bed",
-    "bricks",
-    "herbs",
-    "hollyhock",
-    "flowers",
-    "planting",
-    "cottage",
-    "summer",
-    "stylized",
-    "low-poly"
+    "raised-bed"
+  ],
+  "materials": [
+    "brick"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "placement": {
     "Origin": "Ground at the centre",

@@ -5,13 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Jam shortbread",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "jam",
-    "shortbread",
-    "cookie",
-    "biscuit",
-    "pastry",
-    "square",
+    "biscuit"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A square biscuit with a spot of jam.",

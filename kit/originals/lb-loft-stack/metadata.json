@@ -2,21 +2,15 @@
   "id": "lb-loft-stack",
   "name": "Tall brick stack on a pitch",
   "category": "Architecture",
+  "section": "Chimneys",
   "tags": [
-    "gabled",
-    "slope",
-    "verge",
-    "pantile",
-    "loft",
-    "chimney",
-    "fireplace",
-    "smoke",
-    "flue",
-    "pots",
-    "kiln",
+    "chimney"
+  ],
+  "materials": [
     "brick",
-    "tile",
-    "roof",
+    "clay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

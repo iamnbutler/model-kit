@@ -2,6 +2,7 @@
   "id": "town-music-shop",
   "name": "Music shop",
   "category": "Buildings",
+  "section": "Shops",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,18 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_shops.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
   "description": "A piano keyboard fascia separates the shop window from the arched practice room windows.",
   "tags": [
-    "music",
     "shop",
-    "piano",
-    "instrument",
-    "records",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "music-store"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life"
+    "stylized"
   ],
   "preview": {
     "azimuth": 25,

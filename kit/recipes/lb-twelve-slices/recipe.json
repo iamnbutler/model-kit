@@ -2,30 +2,19 @@
   "id": "lb-twelve-slices",
   "name": "A dozen currant slices",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "breakfast",
     "pastry",
-    "oven",
-    "baking",
-    "tray",
-    "rolls",
-    "case",
-    "bakery",
-    "display",
-    "sweet",
-    "kitchen",
-    "catering",
-    "currant",
-    "fruit",
-    "slice",
-    "sugar",
-    "low-poly",
-    "shelf",
-    "counter",
-    "distant",
-    "lod"
+    "tray"
   ],
-  "kind": "recipe",
+  "materials": [
+    "steel",
+    "paper"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

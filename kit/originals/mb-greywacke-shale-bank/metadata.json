@@ -6,10 +6,13 @@
   "id": "mb-greywacke-shale-bank",
   "name": "Shale bank greywacke",
   "category": "Terrain",
+  "section": "Cliffs & caves",
   "tags": [
     "rock",
-    "greywacke",
-    "cliff"
+    "outcrop"
+  ],
+  "materials": [
+    "stone"
   ],
   "description": "A weathered greywacke cliff with a layered scarp. Pivot at bottom centre, feature face toward +Z.",
   "license": "CC0-1.0",

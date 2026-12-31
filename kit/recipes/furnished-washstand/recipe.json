@@ -1,17 +1,25 @@
 {
   "id": "furnished-washstand",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Washstand with basin",
-  "category": "Furniture",
+  "category": "Household",
+  "section": "Bath & washroom",
   "description": "A water jug, wash basin, two inverted cups and striped towel on a painted cupboard.",
   "tags": [
     "washstand",
-    "basin",
-    "bathroom",
-    "pitcher",
-    "towel"
+    "basin"
+  ],
+  "materials": [
+    "ceramic",
+    "wood",
+    "enamel",
+    "fabric"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "parts": [
     {

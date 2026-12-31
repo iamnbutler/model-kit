@@ -5,15 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Lined apron drawer",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "description": "An indigo-lined sliding tray with brass bail.",
   "tags": [
-    "lined",
-    "apron",
-    "drawer",
-    "desk",
-    "oak",
-    "pull",
-    "detailed"
+    "drawer"
+  ],
+  "materials": [
+    "wood",
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden, Poly Wool Herringbone by colormass and Rico Cilliers, Lantern 01 by Rajil Jose Macatangay.",

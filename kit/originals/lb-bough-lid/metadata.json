@@ -2,21 +2,16 @@
   "id": "lb-bough-lid",
   "name": "Flowering bough lid",
   "category": "Kitchen",
+  "section": "Serving",
   "tags": [
-    "lid",
-    "cover",
-    "dome",
-    "vent",
-    "knob",
-    "finial",
-    "teapot",
-    "tea",
-    "pot",
-    "china",
-    "cobalt",
-    "gold",
+    "teapot-lid",
+    "lid"
+  ],
+  "materials": [
     "ceramic",
-    "porcelain",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

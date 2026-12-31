@@ -2,18 +2,16 @@
   "id": "coast-corridor",
   "kind": "model",
   "name": "Carriage screen",
-  "category": "Architecture",
+  "category": "Transport",
+  "section": "Trains",
   "tags": [
-    "compartment",
-    "wall",
-    "blind",
-    "screen",
-    "passage",
-    "rail",
-    "corridor",
-    "part",
-    "partition",
-    "coast-express",
+    "carriage",
+    "partition"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A clear central doorway flanked by two slatted blinds. Insert a door separately.",

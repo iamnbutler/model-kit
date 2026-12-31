@@ -7,7 +7,7 @@
   <title>Model Kit</title>
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; connect-src 'self' blob: data:; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'">
   <link rel="icon" href="data:,">
-  <meta name="description" content="Browse 3D models and recipes by category, tag, triangle count and file size.">
+  <meta name="description" content="Browse 3D models, assemblies and scenes by category, tag, triangle count and file size.">
   <meta name="robots" content="noindex,nofollow">
   <meta name="theme-color" content="#ffffff">
   <link rel="stylesheet" href="./style.css">
@@ -72,11 +72,11 @@
       </div>
       <div class="tools">
         <div id="scope-tabs" role="group" aria-label="Browse">
-          <button data-scope="models">Models</button><button data-scope="recipes">Recipes</button><button data-scope="favorites">Favorites</button>
+          <button data-scope="models">Models</button><button data-scope="assemblies">Assemblies</button><button data-scope="scenes">Scenes</button><button data-scope="favorites">Favorites</button>
         </div>
         <label class="search">
           <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
-          <input id="search" type="search" spellcheck="false" autocomplete="off" placeholder="Search" aria-label="Search models and recipes" aria-controls="results" aria-describedby="warning" aria-keyshortcuts="/">
+          <input id="search" type="search" spellcheck="false" autocomplete="off" placeholder="Search" aria-label="Search models, assemblies and scenes" aria-controls="results" aria-describedby="warning" aria-keyshortcuts="/">
           <kbd>/</kbd>
         </label>
       </div>
@@ -87,7 +87,8 @@
     <aside id="filters" aria-label="Library categories">
       <nav aria-label="Browse by category">
         <button id="all" aria-pressed="true">Models<span class="total"></span></button>
-        <button id="recipes" aria-pressed="false">Recipes<span class="total"></span></button>
+        <button id="assemblies" aria-pressed="false" title="Reusable units built from several models">Assemblies<span class="total"></span></button>
+        <button id="scenes" aria-pressed="false" title="Places and staged compositions">Scenes<span class="total"></span></button>
         <button id="favorites" aria-pressed="false">Favorites<span class="total"></span></button>
         <section>
           <h2>Categories</h2>
@@ -97,7 +98,7 @@
       </nav>
       <footer class="usage">
         <a href="./kit/LICENSE-CC0.txt" target="_blank" rel="noopener" title="License text for files marked CC0-1.0">CC0 1.0</a>
-        <a id="bulk" href="./downloads/model-kit.zip" title="All models, recipes and previews" download>Kit ZIP</a>
+        <a id="bulk" href="./downloads/model-kit.zip" title="All models, assemblies, scenes and previews" download>Kit ZIP</a>
         <button class="icon-button" id="refresh" title="Refresh library" aria-label="Refresh library"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-refresh"/></svg></button>
         <button class="icon-button" data-help aria-label="Keyboard shortcuts and help" title="Keyboard shortcuts and help (?)"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-keyboard"/></svg></button>
       </footer>
@@ -127,10 +128,11 @@
       </div>
       <p id="warning" role="alert" hidden></p>
       <div id="results" tabindex="-1" aria-busy="true">
+        <div id="applied" hidden></div>
         <div id="sections" role="group" aria-label="Sections" hidden></div>
-        <section id="recipe-hero" aria-label="Featured recipes" data-ids="willow-cove stargazers-roof window-table-carriage" hidden>
+        <section id="scene-hero" aria-label="Featured scenes" data-ids="willow-cove stargazers-roof window-table-carriage" hidden>
           <div class="hero-cards"></div>
-          <a class="more-recipes" href="?scope=recipes"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-next"/></svg></a>
+          <a class="more-scenes" href="?scope=scenes"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-next"/></svg></a>
         </section>
         <div class="empty" id="empty" role="status" hidden>
           <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-box"/></svg><h2></h2><p></p>
@@ -274,6 +276,14 @@
           <h2><span>Parts</span><span id="parts-count"></span></h2>
           <ul id="parts" role="list"></ul>
         </section>
+        <section id="camera-info" hidden>
+          <h2>Preview camera</h2>
+          <dl class="stats">
+            <dt>Position</dt><dd id="camera-eye"></dd>
+            <dt>Target</dt><dd id="camera-target"></dd>
+            <dt>Vertical field of view</dt><dd id="camera-fov"></dd>
+          </dl>
+        </section>
         <section id="geometry">
           <h2><span id="dimension-title">Dimensions</span><span id="policy">Y up</span></h2>
           <dl class="dimensions">
@@ -286,7 +296,7 @@
             <dt>Format</dt><dd id="format">GLB 2.0</dd>
             <dt>Triangles</dt><dd id="triangles">—</dd>
             <dt>Meshes</dt><dd id="meshes">—</dd>
-            <dt>Materials</dt><dd id="surfaces">—</dd>
+            <dt>GLB materials</dt><dd id="surfaces">—</dd>
           </dl>
         </section>
         <section class="terms">

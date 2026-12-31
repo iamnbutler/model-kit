@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Low quay corner",
   "category": "Waterfront",
+  "section": "Quays",
   "tags": [
-    "low",
-    "quay",
-    "corner",
-    "stone",
-    "seawall",
-    "retaining",
-    "harbour",
-    "waterfront",
-    "dock",
+    "quay"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A small pier of dressed blocks with a single square coping stone.",

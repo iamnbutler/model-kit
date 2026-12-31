@@ -13,26 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Eight fluted pink petals with a crimson eye. Three stems share a single planting point.",
   "tags": [
-    "flowers",
     "flower",
-    "flora",
-    "wildflower",
-    "plant",
-    "environment",
-    "daisy",
-    "cosmos",
-    "chicory",
-    "susan",
-    "pink",
-    "white",
-    "blue",
-    "yellow",
-    "ray",
-    "petals",
-    "seed",
-    "spray",
-    "stem",
-    "meadow",
+    "wildflower"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

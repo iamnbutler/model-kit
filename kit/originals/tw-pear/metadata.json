@@ -5,13 +5,12 @@
   "scale": "Metres, Y up.",
   "name": "Pear",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "pear",
-    "cottage",
-    "stylized",
-    "fruit",
-    "orchard",
-    "leaf"
+    "pear"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Pear with a bottom-centre pivot. 11.3 × 17.8 × 10.2 cm (width, height, depth).",
   "source": "Thimblewick",

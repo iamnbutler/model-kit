@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Brass sky telescope",
   "category": "Equipment",
+  "section": "Astronomy",
   "tags": [
+    "telescope"
+  ],
+  "materials": [
     "brass",
-    "sky",
-    "telescope",
-    "spyglass",
-    "astronomy",
-    "stars",
-    "lens",
-    "optics",
+    "glass"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A tapering observatory telescope with a blue lens.",

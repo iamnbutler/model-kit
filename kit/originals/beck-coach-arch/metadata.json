@@ -2,6 +2,7 @@
   "id": "beck-coach-arch",
   "name": "Saffron coaching house",
   "category": "Buildings",
+  "section": "Inns & lodging",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,22 +13,15 @@
   "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
   "description": "A saffron lodging house straddles a vaulted coach passage with a dormer above each wing. The arch runs along Z with 2.52 m between the stone wheel guards.",
   "tags": [
-    "coaching",
-    "house",
-    "passage",
-    "arch",
-    "carriage",
-    "gateway",
-    "dormers",
-    "sash",
+    "inn"
+  ],
+  "materials": [
     "plaster",
-    "beckford",
-    "building",
-    "town",
-    "village",
-    "architecture",
-    "stylized",
-    "low-poly"
+    "stone"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "preview": {
     "azimuth": 22,

@@ -13,24 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Small wavelets catch the light. The narrow brook enters from −Z and opens onto the lake. 4 m square, origin at bank level. Open water on +Z. Both X edges are half wet.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "shore",
-    "lake",
-    "beach",
-    "water",
-    "edge",
-    "riverbank",
-    "coast",
-    "bank",
-    "tile",
     "brook",
-    "stream",
-    "river",
-    "estuary",
-    "delta",
+    "estuary"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

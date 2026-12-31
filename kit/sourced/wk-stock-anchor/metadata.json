@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Wooden-stock anchor",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "stock",
-    "anchor",
-    "ship",
-    "mooring",
-    "fluke",
-    "iron",
-    "harbour",
-    "waterfront",
-    "dock",
+    "anchor"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A heavy fluked anchor with an oak stock, iron straps and a length of chain.",

@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Twin tower city gate",
   "category": "Buildings",
+  "section": "Fortifications",
   "tags": [
-    "city",
-    "gatehouse",
-    "arch",
-    "drum",
-    "tower",
     "gate",
-    "castle",
+    "gatehouse"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Twin drums guard a broad roadway. A crest hangs below the shuttered guardroom.",

@@ -5,13 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Market cart",
   "category": "Transport",
+  "section": "Carts & bicycles",
   "tags": [
-    "market",
-    "cart",
-    "handcart",
-    "stall",
-    "wagon",
-    "wood",
+    "cart"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Market cart with a bottom-centre pivot. 374.7 × 91 × 153.6 cm (width, height, depth).",

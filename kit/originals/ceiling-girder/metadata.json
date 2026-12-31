@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Banded ceiling girder",
   "category": "Architecture",
+  "section": "Columns & beams",
   "description": "An iron crossbeam with a bronze lower flange.",
   "tags": [
-    "banded",
-    "ceiling",
-    "girder",
-    "beam",
-    "metal",
-    "steel",
-    "structural",
-    "detailed"
+    "beam"
+  ],
+  "materials": [
+    "iron",
+    "bronze"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

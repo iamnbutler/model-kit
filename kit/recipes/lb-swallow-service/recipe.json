@@ -2,21 +2,21 @@
   "id": "lb-swallow-service",
   "name": "Swallow tea service",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "tea",
-    "service",
-    "two",
-    "cups",
-    "saucer",
-    "jug",
-    "tray",
-    "porcelain",
-    "cobalt",
-    "kitchen",
-    "blue",
+    "tea-service",
+    "teapot"
+  ],
+  "materials": [
+    "ceramic",
+    "gold",
+    "lacquer",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -3,18 +3,15 @@
   "kind": "model",
   "name": "Scrollwork corner bracket",
   "category": "Architecture",
+  "section": "Railways",
   "tags": [
+    "bracket"
+  ],
+  "materials": [
     "iron",
-    "scroll",
-    "cast",
-    "spandrel",
-    "filigree",
-    "arcade",
-    "platform",
-    "bracket",
-    "canopy",
-    "truss",
-    "coast-express",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Openwork bracket with two curls, a wheel and a brass edge. Hang from the top joint and run the long edge along +X.",

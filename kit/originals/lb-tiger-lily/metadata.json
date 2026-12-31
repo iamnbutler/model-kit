@@ -13,18 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Spotted orange petals turn back from six long rust-coloured anthers.",
   "tags": [
-    "flowers",
     "flower",
-    "flora",
-    "wildflower",
-    "plant",
-    "environment",
-    "lily",
-    "orange",
-    "cream",
-    "white",
-    "tiger",
-    "summer",
+    "lily"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

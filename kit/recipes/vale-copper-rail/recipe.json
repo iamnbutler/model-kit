@@ -2,18 +2,20 @@
   "id": "vale-copper-rail",
   "name": "Three pans on a brass rod",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
+    "pan",
+    "rack"
+  ],
+  "materials": [
     "copper",
-    "rail",
-    "pans",
-    "saucepan",
-    "skillet",
-    "griddle",
-    "kitchen",
-    "brass"
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Three graduated copper pans on a turned rail, with two wall brackets. Set the rail height at the mounting point.",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

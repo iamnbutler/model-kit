@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Copper kettle",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "copper",
-    "kettle",
-    "cottage",
-    "stylized",
-    "tea",
-    "pot",
-    "metal",
-    "handle",
-    "stove"
+    "kettle"
+  ],
+  "materials": [
+    "copper"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Copper kettle with a bottom-centre pivot. 40.7 × 35.6 × 30.8 cm (width, height, depth).",
   "source": "Thimblewick",

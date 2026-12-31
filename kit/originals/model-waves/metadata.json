@@ -5,14 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Cut-paper waves",
   "category": "Games",
+  "section": "Miniatures",
   "description": "A painted miniature for a harbour diorama.",
   "tags": [
-    "cut",
-    "paper",
-    "waves",
-    "toy",
-    "shoreline",
-    "detailed"
+    "miniature",
+    "wave"
+  ],
+  "materials": [
+    "paper"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

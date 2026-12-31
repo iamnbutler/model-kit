@@ -4,16 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Small scent bottle",
-  "category": "Objects",
+  "category": "Household",
+  "section": "Grooming",
   "tags": [
-    "small",
-    "scent",
-    "bottle",
-    "cottage",
-    "stylized",
-    "perfume",
-    "glass",
-    "teal"
+    "perfume-bottle"
+  ],
+  "materials": [
+    "glass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Small scent bottle with a bottom-centre pivot. 7.8 × 16.7 × 8 cm (width, height, depth).",
   "source": "Thimblewick",

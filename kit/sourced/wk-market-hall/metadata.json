@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Arcaded market hall",
   "category": "Buildings",
+  "section": "Shops",
   "tags": [
     "market",
-    "hall",
-    "stone",
-    "arches",
-    "arcade",
-    "clock",
-    "turret",
-    "village",
-    "building",
+    "hall"
+  ],
+  "materials": [
+    "wood",
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A clock turret and merchant pennants mark an open stone arcade with an oak-framed room above.",

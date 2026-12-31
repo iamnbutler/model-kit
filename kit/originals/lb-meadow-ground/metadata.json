@@ -14,14 +14,9 @@
   "description": "A four-metre square of grass. Place at the centre of an empty cell beside a path or stream.",
   "tags": [
     "grass",
-    "meadow",
-    "field",
-    "base",
-    "terrain",
-    "tile",
-    "modular",
-    "earth",
-    "environment",
+    "ground"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

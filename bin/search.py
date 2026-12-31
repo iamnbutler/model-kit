@@ -4,7 +4,7 @@ import re
 import unicodedata
 
 from budgets import FILTERS
-from catalog import SCOPES, categories, check_id, select, views
+from catalog import SHELVES, categories, check_id, select, views
 from glb import require
 
 # Order of the first models and recipes in the gallery.
@@ -33,8 +33,13 @@ FEATURED = """
     coast-blossom-wax lb-treadle-wheel lb-bun-window lb-slip-bowl
     tw-gabled-birdhouse tw-jade-bell lb-fluted-drop tw-daisy-embroidery-hoop
     tw-green-porthole-door coast-bream lb-stem-vase tw-arched-mill-bridge
-    watch-room double-six breakfast-table tea-service
-    writing-nook tiled-range
+    witch-hollow beck-old-town willow-cove lb-wisteria-landing
+    stargazers-roof
+    window-table-carriage lb-alpine-pass millinery-shop picnic
+    lb-larch-falls wk-hamlet breakfast-table watch-room writing-nook
+    tea-service lb-wisteria-arbour coast-express tiled-range
+    lb-mixed-wildflowers beck-twin-arches flower-cart lb-by-post
+    floral-bed lb-workshop-clock lb-pottery-display double-six
 """.split()
 RANK = {key: i for i, key in enumerate(FEATURED)}
 # In a category, introduce the different sections before the usual shelf picks.
@@ -74,11 +79,25 @@ SYNONYMS = (
     "spectacles glasses".split(),
     "pull handle".split(),
     "ceramic pottery".split(),
+    "fabric textile cloth".split(),
+    "stream brook".split(),
+    "geese goose".split(),
+    "bookshelf bookcase".split(),
+    "wardrobe armoire".split(),
+    "dock jetty pier".split(),
+    "drip droplet".split(),
+    "trousers pants".split(),
+    "bike bicycle".split(),
+    "path trail footpath".split(),
+    "airplane aeroplane".split(),
+    "sky skies skybox skydome".split(),
+    "color colour".split(),
+    "armor armour".split(),
 )
-# Include subtypes in broad queries, e.g. a search for "wood" can find oak.
+# Include subtypes when searching by a broader term.
 GENERAL = {
-    "wood": "ashwood birch cedar oak pine walnut".split(),
-    "wooden": "ashwood birch cedar oak pine walnut".split(),
+    "animal": "bird cat chicken duck fox fish goose otter pig".split(),
+    "metal": "aluminium brass bronze copper gold iron pewter silver steel tin".split(),
     "seat": "bench chair stool".split(),
     "plant": "flower foliage herb".split(),
     "boat": "ferry skiff yacht".split(),
@@ -94,22 +113,30 @@ def tokens(text):
 
 
 def aliases(row):
-    words = set(tokens(" ".join([row["name"], *row["tags"]])))
+    words = set(tokens(" ".join([row["name"], *row["tags"], *row["materials"], *row["styles"]])))
     matches = {w for group in SYNONYMS if words.intersection(group) for w in group}
+    for tag in row["tags"]:
+        if tag.endswith("y") and not tag.endswith(("ay", "ey", "oy")):
+            matches.add(tag[:-1] + "ies")
+        elif not tag.endswith("s"):
+            matches.add(tag + ("es" if tag.endswith(("ch", "sh", "x")) else "s"))
     if row["category"] == "Materials":
         matches.add("textures")
     if row["category"] == "Backdrops":
-        matches.add("backgrounds")
+        matches.update(("backgrounds", "panorama"))
     return sorted(matches | {w for w, terms in GENERAL.items() if words.intersection(terms)})
 
 
-def score(row, phrase, words):
+def score(row, phrase, words, state):
     if not words or row["id"] == phrase:
         return -2
     if row["name"].casefold() == phrase:
         return -1
-    fields = [row["name"], row["id"], " ".join(row["tags"]), " ".join((*categories(row), row.get("section", ""))),
-              " ".join(aliases(row)), row["description"],
+    choices = row.get("states") if not state else None
+    subjects = (word for choice in (choices or [row]) for word in choice.get("subjects", []))
+    fields = [row["name"], row["id"], " ".join(row["tags"]), " ".join((*categories(row), row["section"])),
+              " ".join(row["materials"] + row["styles"]), " ".join(aliases(row)),
+              " ".join(subjects), row["description"], row.get("createdFor", ""),
               *[s["name"] + " " + s["description"] for s in row.get("states", [])],
               row.get("source", ""), row.get("credit", "")]
     groups = [tokens(f) for f in fields]
@@ -125,8 +152,9 @@ def score(row, phrase, words):
 
 
 def find(rows, query="", *, scope="models", category=None, section=None, tags=(), state=None, stateful=False,
-         animated=False, max_triangles=None, max_bytes=None, cost=None, limit=24, offset=0):
-    require(scope in ("models", "all", *SCOPES), "unknown scope")
+         materials=(), styles=(), origin=None, animated=False, max_triangles=None, max_bytes=None, cost=None, limit=24, offset=0):
+    require(scope in ("all", *SHELVES.values()), "unknown scope")
+    require(origin in (None, "original", "sourced"), "unknown origin")
     require(limit >= 0 and offset >= 0, "negative limit or offset")
     terms = []
     for term in query.casefold().split():
@@ -141,11 +169,16 @@ def find(rows, query="", *, scope="models", category=None, section=None, tags=()
         else:
             terms.append(term)
     require(cost is None or cost in FILTERS, "unknown cost level")
-    origin = terms.pop(0) if terms and terms[0] in ("sourced", "original", "originals") else None
+    prefix = bool(terms) and terms[0] in ("sourced", "original", "originals")
+    if prefix:
+        requested = "sourced" if terms.pop(0) == "sourced" else "original"
+        if origin and requested != origin:
+            return []
+        origin = requested
     kinds = set()
     kinds_by_name = {"models": "model", "mesh": "model", "geometry": "model",
                      "texture": "textures", "material": "materials"}
-    while origin == "sourced" and terms:
+    while prefix and origin == "sourced" and terms:
         kind = kinds_by_name.get(terms[0], terms[0])
         if kind not in ("model", "textures", "materials", "animation", "other"):
             break
@@ -153,7 +186,8 @@ def find(rows, query="", *, scope="models", category=None, section=None, tags=()
         terms.pop(0)
     phrase = " ".join(terms)
     words = tokens(phrase)
-    tags = set(tags)
+    facets = {key: set(values) for key, values in
+              (("tags", tags), ("materials", materials), ("styles", styles)) if values}
 
     def fits(view):
         if animated and not view["animated"]:
@@ -167,7 +201,7 @@ def find(rows, query="", *, scope="models", category=None, section=None, tags=()
 
     matches = []
     for row in rows.values():
-        if scope not in ("all", row["scope"], row["kind"] + "s"):
+        if scope not in ("all", row["scope"]):
             continue
         if category and not any(c.casefold() == category.casefold() for c in categories(row)):
             continue
@@ -175,7 +209,8 @@ def find(rows, query="", *, scope="models", category=None, section=None, tags=()
             continue
         if origin and (origin == "sourced") != (row["origin"] != "original"):
             continue
-        if not kinds.issubset(row.get("sourcedInputs", [])) or not tags.issubset(row["tags"]):
+        if not kinds.issubset(row.get("sourcedInputs", [])) or any(
+                not values.issubset(row[key]) for key, values in facets.items()):
             continue
         if stateful and not row.get("states"):
             continue
@@ -189,7 +224,7 @@ def find(rows, query="", *, scope="models", category=None, section=None, tags=()
             view = next((v for v in views(row) if fits(v)), None)
             if not view:
                 continue
-        rank = score(row, phrase, words)
+        rank = score(view if state else row, phrase, words, state)
         if rank is not None:
             featured = RANK.get(row["id"], 1000)
             if (category or section) and not query:

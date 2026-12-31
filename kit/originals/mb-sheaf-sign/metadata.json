@@ -6,11 +6,13 @@
   "id": "mb-sheaf-sign",
   "name": "Hanging sheaf sign",
   "category": "Signs & decor",
+  "section": "Signs",
   "tags": [
     "sign",
-    "wheat",
-    "bracket",
-    "timber"
+    "shop-sign"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "A golden sheaf on both sides of a teal board. The pivot is at the wall bracket, projecting along +Z.",
   "license": "CC0-1.0",

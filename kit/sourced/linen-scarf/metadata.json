@@ -4,17 +4,14 @@
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Striped linen scarf",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Accessories",
   "description": "Two fringed ends fall from a single loop. The narrow stripes follow the folds near the hem.",
   "tags": [
-    "striped",
-    "linen",
-    "scarf",
-    "fringe",
-    "clothing",
-    "textile",
-    "red",
-    "detailed"
+    "scarf"
+  ],
+  "materials": [
+    "fabric"
   ],
   "source": "Astral",
   "credit": "Astral workshop. Poly Haven supplied Rough Linen by colormass and Rico Cilliers.",

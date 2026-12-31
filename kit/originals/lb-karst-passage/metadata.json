@@ -13,20 +13,13 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Trailers spill over a fractured mountain arch. The ground pivot is halfway through the passage. A lane 2 m wide and 2.3 m tall clears both openings along Z.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "tunnel",
-    "arch",
-    "karst",
     "cave",
-    "walk",
-    "through",
-    "entrance",
-    "natural",
-    "bridge",
-    "path",
+    "passage"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

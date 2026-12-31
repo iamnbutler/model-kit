@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Apple tray",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
     "apple",
-    "tray",
-    "apples",
-    "box",
-    "fruit",
-    "market",
+    "fruit-tray"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A shallow market tray with two rows of red apples.",

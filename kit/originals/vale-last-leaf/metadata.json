@@ -2,15 +2,12 @@
   "id": "vale-last-leaf",
   "name": "Ledger at the last leaf",
   "category": "Stationery",
+  "section": "Books & journals",
   "tags": [
-    "book",
-    "pages",
-    "logbook",
-    "notes",
-    "blue",
-    "watch",
-    "gilt",
     "ledger"
+  ],
+  "materials": [
+    "paper"
   ],
   "description": "A filled-in version of the observing book, with two lines below the last rule. Abstract pen strokes run over the lower edge.",
   "kind": "model",

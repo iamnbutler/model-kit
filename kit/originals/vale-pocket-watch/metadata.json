@@ -1,16 +1,16 @@
 {
   "id": "vale-pocket-watch",
   "name": "Pocket watch with seconds dial",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Accessories",
   "tags": [
-    "time",
     "watch",
-    "dial",
-    "clock",
+    "pocket-watch"
+  ],
+  "materials": [
     "gold",
-    "pocket",
-    "brass",
-    "wind"
+    "glass",
+    "brass"
   ],
   "description": "Gilt case and bow, applied hands, inset dial and curved crystal. Set flat on the back.",
   "kind": "model",

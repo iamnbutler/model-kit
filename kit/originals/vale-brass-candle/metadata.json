@@ -2,14 +2,13 @@
   "id": "vale-brass-candle",
   "name": "Tall brass candlestick",
   "category": "Lighting",
+  "section": "Candles & flames",
   "tags": [
-    "candle",
+    "candlestick"
+  ],
+  "materials": [
     "brass",
-    "tall",
-    "flame",
-    "lit",
-    "wax",
-    "light"
+    "wax"
   ],
   "description": "Turned base with a flared drip pan, beeswax taper and emissive flame.",
   "kind": "model",

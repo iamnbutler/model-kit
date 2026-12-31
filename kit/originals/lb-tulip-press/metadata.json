@@ -2,26 +2,14 @@
   "id": "lb-tulip-press",
   "name": "Tulip wardrobe",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
-    "wardrobe",
-    "cupboard",
-    "armoire",
-    "press",
-    "linen",
-    "clothes",
-    "hanger",
-    "rod",
-    "bedroom",
-    "flower",
-    "painted",
-    "tulip",
-    "folky",
-    "folk",
-    "art",
-    "shelf",
-    "doors",
-    "hinge",
-    "moving",
+    "wardrobe"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Slipway end",
   "category": "Waterfront",
+  "section": "Slipways",
   "tags": [
-    "slipway",
-    "end",
-    "slip",
-    "launching",
-    "ramp",
-    "boatyard",
-    "harbour",
-    "waterfront",
-    "dock",
+    "slipway"
+  ],
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "One outer rail with a protective wale and three short piles.",

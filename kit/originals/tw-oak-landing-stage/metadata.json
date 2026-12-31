@@ -5,16 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Oak landing stage",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "tags": [
-    "oak",
-    "landing",
-    "stage",
     "dock",
-    "pier",
-    "boards",
-    "jetty",
-    "wooden",
-    "wharf",
+    "landing"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A low boardwalk with a timber handrail.",

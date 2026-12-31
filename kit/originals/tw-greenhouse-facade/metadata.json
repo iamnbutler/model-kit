@@ -5,19 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Greenhouse facade",
   "category": "Buildings",
+  "section": "Farm buildings",
   "tags": [
-    "greenhouse",
-    "facade",
-    "nursery",
-    "glasshouse",
+    "greenhouse"
+  ],
+  "materials": [
     "glass",
-    "conservatory",
-    "garden",
-    "florist",
-    "building",
-    "architecture",
-    "exterior",
-    "village",
+    "brick"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A greenhouse with painted panes, double doors on the right gable and two raised vents at the back.",

@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Teal silk spool",
   "category": "Textiles",
+  "section": "Sewing supplies",
   "tags": [
-    "teal",
-    "silk",
-    "spool",
-    "ribbon",
-    "reel",
-    "sewing",
-    "thread",
-    "stylized",
-    "silk-spools"
+    "thread-spool"
+  ],
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "silk-spools",
   "description": "A short reel of teal silk.",

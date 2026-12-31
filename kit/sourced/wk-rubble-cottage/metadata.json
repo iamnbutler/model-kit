@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Fieldstone cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "rubble",
-    "cottage",
-    "slate",
-    "shed",
+    "house",
+    "cottage"
+  ],
+  "materials": [
     "stone",
-    "village",
-    "building",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Blue slates cover a fieldstone house with a red door and a boarded lean-to on the right gable.",

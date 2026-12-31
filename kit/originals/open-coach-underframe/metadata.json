@@ -2,6 +2,7 @@
   "id": "open-coach-underframe",
   "kind": "model",
   "category": "Transport",
+  "section": "Trains",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,17 +19,13 @@
     "elevation": 26
   },
   "tags": [
-    "train",
-    "railway",
-    "underframe",
-    "running",
-    "boards",
-    "timber",
-    "floor",
-    "cutaway",
-    "chassis",
     "carriage",
-    "bolster"
+    "underframe"
+  ],
+  "materials": [
+    "wood",
+    "steel",
+    "brass"
   ],
   "placement": {
     "Origin": "Floor centre",

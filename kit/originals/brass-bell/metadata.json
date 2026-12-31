@@ -5,17 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Swinging brass bell",
   "category": "Signs & decor",
+  "section": "Bells",
   "description": "A turned brass bell with two bands and a clapper under a timber crosspiece.",
   "tags": [
-    "swinging",
-    "brass",
-    "bell",
-    "ship",
-    "nautical",
-    "tower",
-    "clapper",
-    "miniature",
-    "detailed"
+    "bell"
+  ],
+  "materials": [
+    "wood",
+    "brass"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

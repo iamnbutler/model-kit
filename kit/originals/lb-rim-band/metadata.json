@@ -2,21 +2,14 @@
   "id": "lb-rim-band",
   "name": "Nogging band",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "timber",
-    "floor",
-    "building",
-    "storey",
-    "wood",
-    "edges",
-    "joists",
-    "rim",
-    "ends",
-    "outside",
-    "perimeter",
-    "weather",
-    "stair",
-    "trim",
+    "fascia"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

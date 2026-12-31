@@ -2,22 +2,14 @@
   "id": "lb-sienna-jar",
   "name": "Red clay water jar",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "stoneware",
-    "water",
-    "jar",
-    "orange",
-    "unglazed",
-    "earthenware",
-    "vase",
-    "red",
-    "terracotta",
-    "pottery",
-    "fired",
-    "clay",
-    "pot",
-    "throwing",
-    "wheel",
+    "jar"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Harbour rowboat",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
     "boat",
-    "rowboat",
-    "skiff",
-    "dinghy",
-    "oars",
-    "rowing",
-    "harbour",
-    "clinker",
-    "teal",
+    "rowboat"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A little double-ended rowing boat with a teal sheer, iron rowlocks and two red blades shipped across the seats.",

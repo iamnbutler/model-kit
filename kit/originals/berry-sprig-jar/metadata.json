@@ -13,20 +13,12 @@
   },
   "name": "Berry sprig jar",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "jar",
-    "stoneware",
-    "ceramic",
-    "blackberry",
-    "cobalt",
-    "flower",
-    "berry",
-    "sprig",
-    "glazed",
-    "storage",
-    "vase",
-    "pottery",
-    "blue-and-white"
+    "jar"
+  ],
+  "materials": [
+    "ceramic"
   ],
   "description": "A round open jar with a tapered shoulder, four widely spaced blackberry sprigs and a thin cobalt collar on pale glaze.",
   "placement": {

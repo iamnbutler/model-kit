@@ -35,14 +35,13 @@ def export(row, module):
             base=("near", "Close view"), states=(), **notes):
         if ident(slug) != key:
             return
-        # Keep the kit's credit, source, license and detail groupings.
-        row.update(name=name, category=category, description=description.strip(),
-                   tags=list(dict.fromkeys([*tags.split(), "low-poly"])),
+        # The saved entry owns classification, credit, license and detail groupings.
+        row.update(description=description.strip(),
                    preview=view if isinstance(view, dict) else dict(azimuth=view[0], elevation=view[1]))
-        for field in ("family", "summary", "section"):
+        for field in ("family", "summary"):
             if field in notes:
                 row[field] = notes[field]
-        recipe = row["kind"] == "recipe"
+        recipe = row["kind"] != "model"
         if recipe:
             row["parts"] = build
         else:
@@ -52,14 +51,18 @@ def export(row, module):
 
         previous = {s["id"]: s for s in row.pop("states", [])}
         row.pop("defaultState", None)
+        # A recipe may also have variants contributed by other builders.
+        # Retain their editable placements, attribution and detail groups.
+        ids = {s[0] for s in states}
+        variants = [s for key, s in previous.items() if recipe and s.get("source") and key not in ids]
         if states:
             row["defaultState"] = states[0][0]
             row["states"] = []
-            ids = {s[0] for s in states}
+            ids.update(s["id"] for s in variants)
             for sid, title, text, *alternate in states:
                 if not re.fullmatch(r"[a-z0-9-]+", sid):
                     raise ValueError(f"Invalid state ID {sid}")
-                state = dict(id=sid, name=title, description=text)
+                state = dict(id=sid, name=previous.get(sid, {}).get("name", title), description=text)
                 lods = [s for s in previous.get(sid, {}).get("lods", []) if s in ids]
                 if lods:
                     state["lods"] = lods
@@ -69,6 +72,7 @@ def export(row, module):
                     else:
                         files[f"states/{sid}.glb"] = alternate[0]().glb(key)
                 row["states"].append(state)
+            row["states"].extend(variants)
         filename = "recipe.json" if recipe else "metadata.json"
         files[filename] = (json.dumps(row, indent=2, ensure_ascii=False, allow_nan=False) + "\n").encode()
 

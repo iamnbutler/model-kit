@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Broken town wall",
   "category": "Architecture",
+  "section": "Fortifications",
   "tags": [
-    "ruins",
-    "rubble",
-    "town",
-    "breach",
     "wall",
-    "stone",
-    "castle",
+    "rampart",
+    "ruin"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Toothed courses of stone step down toward an open breach.",

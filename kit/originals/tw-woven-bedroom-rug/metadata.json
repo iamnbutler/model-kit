@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Woven bedroom rug",
   "category": "Textiles",
+  "section": "Rugs & mats",
   "tags": [
-    "woven",
-    "bedroom",
-    "rug",
-    "cottage",
-    "stylized",
-    "fringe",
-    "carpet"
+    "rug"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Woven bedroom rug with a bottom-centre pivot. 272 × 1.2 × 263.5 cm (width, height, depth).",
   "source": "Thimblewick",

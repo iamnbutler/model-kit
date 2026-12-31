@@ -2,23 +2,14 @@
   "id": "lb-buff-jar",
   "name": "Cream slip storage jar",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "stoneware",
-    "storage",
-    "vessel",
-    "white",
-    "clay",
-    "ceramic",
-    "container",
-    "rounded",
-    "slip",
-    "china",
-    "studio",
-    "pottery",
-    "fired",
-    "pot",
-    "throwing",
-    "wheel",
+    "jar"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

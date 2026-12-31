@@ -2,24 +2,14 @@
   "id": "lb-barley-bowl",
   "name": "Barley bowl",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "mixing",
-    "bowl",
-    "yellow",
-    "honey",
-    "cereal",
-    "round",
-    "serving",
-    "small",
-    "fruit",
-    "ceramic",
-    "clay",
-    "pottery",
-    "thrown",
-    "salt",
-    "glaze",
-    "craft",
-    "shop",
+    "bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

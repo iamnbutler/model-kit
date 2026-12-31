@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Festival bunting",
   "category": "Signs & decor",
+  "section": "Flags & bunting",
   "tags": [
-    "festival",
-    "bunting",
-    "flags",
-    "pennant",
-    "party",
-    "string",
-    "fair",
-    "poles",
+    "bunting"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A line of colourful pennants strung between two wooden poles.",

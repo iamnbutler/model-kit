@@ -5,20 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Mint market shop",
   "category": "Buildings",
+  "section": "Shops",
   "tags": [
-    "mint",
-    "market",
-    "shop",
-    "store",
-    "awning",
-    "striped",
-    "retail",
-    "green",
-    "grocer",
-    "building",
-    "architecture",
-    "exterior",
-    "village",
+    "shop"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
+    "fabric"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A mint green shop with a tiled roof and teal striped blind.",

@@ -5,15 +5,13 @@
   "scale": "Metres, Y up.",
   "name": "Stoneware tea mug",
   "category": "Kitchen",
+  "section": "Drinkware",
   "description": "A blue-banded cup with a loop handle, turned foot and a shallow meniscus.",
   "tags": [
-    "stoneware",
-    "tea",
-    "mug",
-    "cup",
-    "ceramic",
-    "drink",
-    "detailed"
+    "mug"
+  ],
+  "materials": [
+    "ceramic"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

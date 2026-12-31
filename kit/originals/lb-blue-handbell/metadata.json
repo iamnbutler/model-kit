@@ -1,16 +1,17 @@
 {
   "id": "lb-blue-handbell",
   "name": "Blue porcelain bell",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Bells",
   "tags": [
     "bell",
+    "handbell"
+  ],
+  "materials": [
     "ceramic",
-    "blue",
-    "handbell",
-    "pottery",
-    "sound",
-    "cobalt",
-    "clapper",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

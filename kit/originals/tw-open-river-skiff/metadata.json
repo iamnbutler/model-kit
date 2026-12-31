@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Open river skiff",
   "category": "Transport",
+  "section": "Boats",
   "tags": [
-    "open",
-    "river",
-    "skiff",
-    "rowboat",
     "boat",
-    "wooden",
-    "dinghy",
-    "oars",
-    "fishing",
+    "skiff",
+    "rowboat"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A two-seat rowing boat with clear oarlocks for separately animated oars.",

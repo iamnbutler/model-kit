@@ -1,17 +1,13 @@
 {
   "id": "double-six",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Double-six domino set",
   "category": "Games",
+  "section": "Dominoes",
   "tags": [
-    "dominoes",
-    "dominos",
-    "domino",
-    "tabletop",
-    "game",
-    "tiles"
+    "domino"
   ],
   "description": "All 28 unordered pairs from double blank through double six, laid face up in four columns.",
   "preview": {

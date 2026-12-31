@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Daisy flowerpot",
   "category": "Garden",
+  "section": "Potted plants",
   "tags": [
-    "daisy",
-    "flowerpot",
-    "terracotta",
-    "pot",
-    "flowers",
-    "foliage",
-    "plant",
-    "pink",
+    "potted-plant",
+    "daisy"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A spray of pale and pink daisies above folded green leaves.",

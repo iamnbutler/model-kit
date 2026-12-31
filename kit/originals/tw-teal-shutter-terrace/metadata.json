@@ -5,24 +5,18 @@
   "scale": "Metres, Y up.",
   "name": "Teal shutter terrace",
   "category": "Buildings",
+  "section": "Houses",
   "tags": [
-    "teal",
-    "shutter",
-    "terrace",
-    "townhouse",
     "house",
-    "home",
-    "row",
-    "residential",
-    "shutters",
-    "chimney",
-    "slate",
-    "building",
-    "architecture",
-    "exterior",
-    "town",
-    "stylized",
-    "riverside-terraces"
+    "terraced-house"
+  ],
+  "materials": [
+    "plaster",
+    "wood",
+    "slate"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "riverside-terraces",
   "description": "Apricot plaster, teal shutters and a slate roof.",

@@ -2,21 +2,14 @@
   "id": "lb-three-panel-letter",
   "name": "Three-panel letter",
   "category": "Stationery",
+  "section": "Letters & post",
   "tags": [
-    "paper",
-    "letter",
-    "post",
-    "note",
-    "page",
-    "open",
-    "trifold",
-    "folded",
-    "mail",
-    "correspondence",
-    "fold",
-    "unfold",
-    "crease",
-    "morph",
+    "letter"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

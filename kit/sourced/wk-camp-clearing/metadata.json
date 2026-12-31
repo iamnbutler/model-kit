@@ -5,21 +5,12 @@
   "scale": "Metres, Y up.",
   "name": "Woodland clearing",
   "category": "Terrain",
+  "section": "Ground surfaces",
   "description": "A narrow footpath leads to a circle of worn ground in a meadow of scattered clover.",
   "tags": [
-    "camp",
-    "campsite",
-    "clearing",
-    "path",
-    "trail",
-    "yard",
-    "woodland",
-    "dirt",
-    "meadow",
-    "ground",
-    "grass",
-    "terrain",
-    "world-kit",
+    "clearing"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

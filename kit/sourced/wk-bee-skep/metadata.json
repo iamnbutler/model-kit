@@ -5,19 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Straw beehive",
   "category": "Garden",
+  "section": "Farm equipment",
   "description": "A coiled skep on a small oak stand. A straw hood shelters the landing board.",
   "tags": [
-    "bees",
     "beehive",
-    "hive",
-    "honey",
-    "apiary",
-    "colony",
-    "garden",
-    "pollinator",
-    "skep",
-    "farm",
-    "world-kit",
+    "skep"
+  ],
+  "materials": [
+    "straw",
+    "wood"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

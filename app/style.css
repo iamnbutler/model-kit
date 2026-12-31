@@ -568,6 +568,15 @@ nav .label,
   overscroll-behavior: contain;
   scroll-padding: 8px;
 }
+.term-groups {
+  margin-bottom: 12px;
+}
+.term-groups button {
+  flex: 1;
+  min-height: var(--row);
+  font-size: 0.8125rem;
+  padding: 3px;
+}
 .tag-heading,
 #filter-panel footer {
   display: flex;
@@ -772,7 +781,7 @@ nav .label,
     min-height: 38px;
   }
 }
-.list #recipe-hero {
+.list #scene-hero {
   display: none;
 }
 .hero-cards {
@@ -801,7 +810,7 @@ nav .label,
   display: block;
   min-height: 1lh;
 }
-.more-recipes {
+.more-scenes {
   display: flex;
   width: fit-content;
   margin: 0 0 6px auto;
@@ -811,11 +820,11 @@ nav .label,
   color: var(--accent);
   font-weight: 520;
 }
-.more-recipes svg {
+.more-scenes svg {
   width: 14px;
   height: 14px;
 }
-#recipe-hero a:hover {
+#scene-hero a:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -826,7 +835,7 @@ nav .label,
   .hero-cards span {
     min-height: 2lh;
   }
-  .more-recipes {
+  .more-scenes {
     min-height: 44px;
   }
 }
@@ -913,6 +922,9 @@ nav .label,
   display: grid;
   place-items: center;
   margin-bottom: 6px;
+}
+#browse:not(.list) #assets[data-scope='scenes'] {
+  grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
 }
 .thumb img {
   display: block;
@@ -1168,6 +1180,11 @@ nav .label,
   background: var(--studio);
   isolation: isolate;
   overflow: hidden;
+}
+#scale[data-motion]::before {
+  content: attr(data-motion);
+  display: block;
+  margin-bottom: 4px;
 }
 .stage-view {
   flex: 1;
@@ -1560,11 +1577,29 @@ nav .label,
   overflow-wrap: anywhere;
 }
 #tags {
+  display: grid;
+  gap: 7px;
+  margin-top: 12px;
+}
+#tags > div, #applied {
   display: flex;
+  align-items: baseline;
   flex-wrap: wrap;
   gap: 5px;
 }
-#tags button {
+#tags span {
+  min-width: 4.2rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+#applied {
+  margin-bottom: 10px;
+}
+#parts small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+#tags button, #applied button {
   color: var(--body);
   background: var(--soft);
   border-radius: 5px;
@@ -1573,7 +1608,7 @@ nav .label,
   font-weight: 470;
   overflow-wrap: anywhere;
 }
-#tags button:hover {
+#tags button:hover, #applied button:hover {
   background: var(--selected);
 }
 .detail-body section {
@@ -2714,9 +2749,18 @@ ul {
   }
 }
 @media (max-width: 370px) {
-  .breadcrumb .back span,
-  #scope-tabs [data-scope='recipes'] {
+  .breadcrumb .back span {
     display: none;
+  }
+  #scope-tabs {
+    gap: 0;
+    margin: 0;
+  }
+  #scope-tabs button {
+    padding-inline: 3px;
+  }
+  .mast .search {
+    padding-inline: 5px;
   }
   #materials button {
     padding-inline: 5px;

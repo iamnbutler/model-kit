@@ -1,18 +1,23 @@
 {
   "id": "bell-stand",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Bell on a timber stand",
-  "category": "Objects",
+  "category": "Signs & decor",
+  "section": "Bells",
   "description": "A bronze bell hanging between two braced posts.",
   "tags": [
     "bell",
-    "timber",
-    "stand",
-    "chime",
+    "stand"
+  ],
+  "materials": [
     "wood",
-    "support"
+    "bronze",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
   ],
   "parts": [
     {

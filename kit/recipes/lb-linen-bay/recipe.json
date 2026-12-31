@@ -2,20 +2,19 @@
   "id": "lb-linen-bay",
   "name": "Spare hangers",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
     "wardrobe",
-    "armoire",
-    "hangers",
-    "clothes",
-    "rail",
-    "linen",
-    "low-poly",
-    "hanger",
-    "dress",
-    "cupboard",
-    "opening"
+    "hanger"
   ],
-  "kind": "recipe",
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

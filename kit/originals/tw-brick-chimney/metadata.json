@@ -5,13 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Brick chimney",
   "category": "Architecture",
+  "section": "Chimneys",
   "tags": [
+    "chimney"
+  ],
+  "materials": [
     "brick",
-    "chimney",
-    "stack",
-    "roof",
-    "terracotta",
-    "flue",
+    "clay"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A straight brick chimney with a darker cap.",

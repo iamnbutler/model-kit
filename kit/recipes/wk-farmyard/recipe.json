@@ -1,26 +1,22 @@
 {
   "id": "wk-farmyard",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Picket-fenced farmyard",
-  "category": "Garden",
+  "category": "Buildings",
+  "section": "Farm buildings",
   "description": "A chicken run and a pig pen flank the gate to a weatherboard cottage. A loaded barrow stands across the path from the woodpile.",
   "tags": [
     "farmyard",
-    "farm",
-    "garden",
-    "cottage",
-    "pig",
-    "hen",
-    "chicken",
-    "fence",
-    "woodshed",
-    "gate",
-    "animal",
-    "village",
-    "timber",
-    "world-kit",
+    "chicken-run",
+    "pigpen"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

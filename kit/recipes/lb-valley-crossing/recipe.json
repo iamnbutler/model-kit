@@ -3,7 +3,7 @@
   "name": "Valley crossing",
   "category": "Terrain",
   "section": "Hills & slopes",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -13,22 +13,15 @@
   "provenance": "Original arrangement of Model Kit parts.",
   "description": "A trail comes down the one-metre slope beside the rapids. At the foot of the hill it doubles back across the water.",
   "tags": [
-    "terrain",
-    "landscape",
-    "nature",
-    "scene",
-    "environment",
-    "arrangement",
-    "path",
+    "valley",
     "trail",
-    "ford",
-    "crossing",
-    "bridge",
-    "woodland",
-    "brook",
-    "slope",
-    "hill",
-    "walk",
+    "rapids"
+  ],
+  "materials": [
+    "wood",
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

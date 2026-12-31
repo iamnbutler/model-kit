@@ -3,18 +3,16 @@
   "kind": "model",
   "name": "Blue paper with silk bow",
   "category": "Stationery",
+  "section": "Letters & post",
   "tags": [
-    "blue",
-    "ribbon",
-    "black",
-    "silk",
-    "letter",
-    "roll",
-    "paper",
-    "stationery",
-    "note",
     "scroll",
-    "coast-express",
+    "letter"
+  ],
+  "materials": [
+    "paper",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A loose roll of pale blue paper with two silk loops and hanging ends.",

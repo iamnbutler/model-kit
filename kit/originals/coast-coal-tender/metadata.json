@@ -3,16 +3,16 @@
   "kind": "model",
   "name": "Coal and water tender",
   "category": "Transport",
+  "section": "Trains",
   "tags": [
-    "railway",
-    "locomotive",
-    "steam",
-    "engine",
     "train",
-    "coal",
-    "tender",
-    "bunker",
-    "coast-express",
+    "tender"
+  ],
+  "materials": [
+    "metal",
+    "enamel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Three axles, raked coal, water cap and a ladder at the rear.",

@@ -1,17 +1,20 @@
 {
   "id": "made-berth",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Made-up berth",
   "category": "Furniture",
+  "section": "Beds",
   "description": "A canopy bed with a tied curtain, storage drawer and quilt.",
   "tags": [
-    "made",
-    "up",
-    "berth",
     "bed",
-    "linen"
+    "berth"
+  ],
+  "materials": [
+    "fabric",
+    "wood",
+    "brass"
   ],
   "parts": [
     {

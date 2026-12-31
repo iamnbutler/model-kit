@@ -1,14 +1,15 @@
 {
   "id": "vale-crook-umbrella",
   "name": "Furled umbrella",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Accessories",
   "tags": [
-    "rain",
-    "umbrella",
-    "handle",
-    "shelter",
-    "hall",
-    "wet"
+    "umbrella"
+  ],
+  "materials": [
+    "fabric",
+    "leather",
+    "iron"
   ],
   "description": "Folded plum fabric with a leather keeper and a crook handle. Rest on its iron point.",
   "kind": "model",

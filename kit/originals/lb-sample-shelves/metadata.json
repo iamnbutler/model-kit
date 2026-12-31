@@ -2,19 +2,15 @@
   "id": "lb-sample-shelves",
   "name": "Narrow sample shelves",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "oak",
-    "wood",
-    "sample",
     "shelf",
-    "cupboard",
-    "rack",
-    "shop",
-    "pottery",
-    "library",
-    "market",
-    "display",
-    "shelves",
+    "display-shelf"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Bell tower stages",
   "category": "Architecture",
+  "section": "Tower parts",
   "tags": [
-    "bell",
-    "tower",
-    "stage",
-    "church",
-    "belfry",
-    "clock",
-    "shaft",
-    "slate",
+    "tower"
+  ],
+  "materials": [
+    "stone",
+    "slate"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A stepped porch, two interchangeable shafts and an open bell chamber with a slate roof.",

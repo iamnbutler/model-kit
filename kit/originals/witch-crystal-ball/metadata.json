@@ -2,7 +2,8 @@
   "kind": "model",
   "id": "witch-crystal-ball",
   "name": "Crystal ball",
-  "category": "Objects",
+  "category": "Equipment",
+  "section": "Alchemy",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,18 +13,17 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "Violet glass on a brass claw stand. The mist inside turns once every eight seconds.",
   "tags": [
-    "witch",
-    "crystal",
-    "ball",
-    "seeing",
+    "crystal-ball"
+  ],
+  "materials": [
     "glass",
-    "fortune",
-    "magic",
-    "animated",
-    "spooky",
-    "fantasy",
+    "brass"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 20,

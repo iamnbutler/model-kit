@@ -5,16 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Lotus brazier",
   "category": "Lighting",
+  "section": "Candles & flames",
   "tags": [
-    "lotus",
-    "brazier",
-    "fire",
-    "light",
-    "lantern",
-    "bowl",
-    "bronze",
-    "pedestal",
-    "torch",
+    "brazier"
+  ],
+  "materials": [
+    "bronze"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A low, octagonal pedestal with curved copper petals.",

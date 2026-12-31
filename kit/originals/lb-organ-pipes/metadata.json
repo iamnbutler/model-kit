@@ -14,14 +14,12 @@
   "description": "A crescent of jointed basalt with short broken columns across the front. Set the base at ground level.",
   "tags": [
     "rock",
-    "rocks",
-    "stone",
-    "formation",
-    "environment",
-    "basalt",
-    "columns",
-    "cliff",
-    "hexagonal",
+    "column"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

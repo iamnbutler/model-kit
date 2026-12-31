@@ -2,16 +2,15 @@
   "id": "lb-lime-passage",
   "name": "Lime wall with passage",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "inside",
-    "partition",
-    "lime",
-    "plaster",
-    "opening",
-    "doorway",
-    "cottage",
-    "passage",
     "wall",
+    "doorway"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

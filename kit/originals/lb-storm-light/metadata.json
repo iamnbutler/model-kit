@@ -2,16 +2,17 @@
   "id": "lb-storm-light",
   "name": "Six-pane storm light",
   "category": "Lighting",
+  "section": "Lanterns",
   "tags": [
     "lantern",
-    "wick",
-    "oil",
-    "brass",
-    "lamp",
-    "warm",
-    "dock",
-    "portable",
-    "boat",
+    "storm-lantern"
+  ],
+  "materials": [
+    "glass",
+    "copper",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

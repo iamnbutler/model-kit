@@ -5,16 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Harbour lighthouse",
   "category": "Buildings",
+  "section": "Towers",
   "tags": [
-    "lighthouse",
-    "beacon",
-    "light",
-    "coast",
-    "shore",
-    "harbour",
-    "tower",
-    "gallery",
-    "lantern",
+    "lighthouse"
+  ],
+  "materials": [
+    "plaster",
+    "copper",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Seven windows spiral up the limewashed shaft to an iron gallery and a golden lantern under a copper dome.",

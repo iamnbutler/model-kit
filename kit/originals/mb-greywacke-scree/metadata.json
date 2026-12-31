@@ -6,11 +6,13 @@
   "id": "mb-greywacke-scree",
   "name": "Greywacke scree",
   "category": "Terrain",
+  "section": "Cliffs & caves",
   "tags": [
     "rock",
-    "greywacke",
-    "scree",
-    "rubble"
+    "scree"
+  ],
+  "materials": [
+    "stone"
   ],
   "description": "A small loose stone in four cuts. Each fits a 32 × 18 × 24 cm envelope with a common bottom pivot.",
   "license": "CC0-1.0",

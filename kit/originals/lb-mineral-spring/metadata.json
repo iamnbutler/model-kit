@@ -13,18 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Moving rings trace the rising water. Six terraced pools with scalloped limestone rims. The four sides of this 4 m square meet level grass.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "turquoise",
-    "pool",
-    "hot",
-    "spring",
-    "thermal",
-    "limestone",
-    "terrace",
-    "tile",
+    "spring"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

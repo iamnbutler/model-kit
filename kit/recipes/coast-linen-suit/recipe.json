@@ -1,20 +1,20 @@
 {
   "id": "coast-linen-suit",
-  "kind": "recipe",
+  "kind": "assembly",
   "name": "Travelling suit on a peg",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Clothing",
   "tags": [
-    "clothing",
-    "outfit",
     "suit",
-    "hanger",
-    "peg",
-    "wardrobe",
-    "linen",
-    "ivory",
-    "waistcoat",
-    "trousers",
-    "coast-express",
+    "hanger"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "brass",
+    "shell"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "The waistcoat hangs from the shoulders of the hanger and the trousers fold over its bar. Set the back of the peg on the wall.",

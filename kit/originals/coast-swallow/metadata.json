@@ -6,15 +6,9 @@
   "section": "Wildlife",
   "tags": [
     "bird",
-    "flight",
-    "swallow",
-    "fork",
-    "tail",
-    "sea",
-    "cliff",
-    "sky",
-    "wings",
-    "coast-express",
+    "swallow"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A small fork-tailed bird gliding toward +X. Bank the whole body for turns.",

@@ -2,19 +2,15 @@
   "id": "lb-low-return",
   "name": "Three-course limestone return",
   "category": "Architecture",
+  "section": "Foundations",
   "tags": [
-    "stone",
-    "return",
-    "building",
-    "corner",
-    "shop",
-    "ashlar",
-    "plinth",
-    "steps",
-    "pier",
-    "wall",
-    "limestone",
-    "masonry",
+    "foundation",
+    "plinth"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

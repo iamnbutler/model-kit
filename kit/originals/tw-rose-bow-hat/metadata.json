@@ -4,19 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Rose bow hat",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Hats",
   "tags": [
-    "rose",
-    "bow",
-    "hat",
-    "ribbon",
-    "plume",
-    "wide",
-    "brim",
-    "pink",
-    "millinery",
-    "stylized",
-    "bow-hats"
+    "hat"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "bow-hats",
   "description": "A rose-coloured hat with a pale bow on its ribbon.",

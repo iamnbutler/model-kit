@@ -2,6 +2,7 @@
   "id": "beck-kingfisher-fountain",
   "name": "Kingfisher fountain",
   "category": "Garden",
+  "section": "Garden structures",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,18 +13,13 @@
   "provenance": "Original work by Codex for Model Kit. Editable in builders/models/beck_furniture.py.",
   "description": "An enamel kingfisher perches above two brass taps. The lower trough gives dogs a drink.",
   "tags": [
-    "beckford",
-    "fountain",
-    "drinking",
-    "water",
-    "kingfisher",
-    "basin",
-    "dog",
-    "trough",
-    "bird",
+    "fountain"
+  ],
+  "materials": [
     "iron",
-    "town",
-    "garden",
+    "brass"
+  ],
+  "styles": [
     "low-poly",
     "stylized"
   ],

@@ -4,16 +4,10 @@
   "category": "Nature",
   "section": "Grasses",
   "tags": [
-    "reed",
-    "bullrush",
-    "cattail",
-    "wetland",
-    "marsh",
-    "pond",
-    "stalk",
-    "water",
-    "river",
-    "grass",
+    "bulrush",
+    "reed"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

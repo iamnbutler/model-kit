@@ -2,29 +2,18 @@
   "id": "lb-blue-flax-table",
   "name": "Blue flax tableware",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "ceramic",
-    "pottery",
-    "earthenware",
-    "pitcher",
-    "jug",
-    "cups",
-    "bowls",
-    "plates",
-    "stack",
-    "dishes",
-    "service",
-    "blue",
-    "white",
-    "flowers",
-    "cobalt",
-    "glaze",
-    "near",
-    "low-poly",
-    "room",
-    "distant"
+    "tableware"
   ],
-  "kind": "recipe",
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
+    "low-poly"
+  ],
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

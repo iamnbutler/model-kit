@@ -3,20 +3,16 @@
   "kind": "model",
   "name": "Four-bay saloon coach",
   "category": "Transport",
+  "section": "Trains",
   "tags": [
-    "railway",
     "train",
-    "passenger",
-    "carriage",
-    "express",
-    "coach",
-    "green",
-    "striped",
-    "awning",
-    "vestibule",
-    "rail",
-    "travel",
-    "coast-express",
+    "carriage"
+  ],
+  "materials": [
+    "metal",
+    "enamel"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Deep green, with a curved roof, gilt panels, four pairs of striped sun shades and two bogies. Exterior model.",

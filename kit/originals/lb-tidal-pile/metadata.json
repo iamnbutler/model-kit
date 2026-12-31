@@ -2,16 +2,15 @@
   "id": "lb-tidal-pile",
   "name": "Banded mooring pile",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "dock",
-    "timber",
-    "piling",
-    "post",
-    "bollard",
-    "landing",
-    "wharf",
-    "tidal",
-    "river",
+    "pile"
+  ],
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

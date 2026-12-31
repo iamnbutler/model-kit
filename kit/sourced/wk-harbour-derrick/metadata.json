@@ -5,16 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Harbour derrick",
   "category": "Waterfront",
+  "section": "Cranes",
   "tags": [
-    "harbour",
-    "derrick",
     "crane",
-    "tower",
-    "hoist",
-    "cargo",
-    "winch",
-    "waterfront",
-    "dock",
+    "derrick"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "rope"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A timber tower crane with a hanging cargo net, red ironwork and a rotating jib.",

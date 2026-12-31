@@ -5,14 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Sewing stool",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
-    "sewing",
-    "stool",
-    "cottage",
-    "stylized",
-    "seat",
-    "cushion",
-    "striped"
+    "stool"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Sewing stool with a bottom-centre pivot. 42.2 × 51 × 42.2 cm (width, height, depth).",
   "source": "Thimblewick",

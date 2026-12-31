@@ -2,18 +2,19 @@
   "id": "lb-morning-cup",
   "name": "Tea on a saucer",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "cup",
     "teacup",
-    "tea",
-    "saucer",
-    "bird",
-    "breakfast",
-    "porcelain",
-    "cobalt",
+    "saucer"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

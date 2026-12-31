@@ -14,14 +14,9 @@
   "description": "A tall dark fir with upswept tips and a narrow, silver-green leader. Plant at the root flare.",
   "tags": [
     "tree",
-    "trees",
-    "conifer",
-    "needles",
-    "forest",
-    "woodland",
-    "environment",
-    "fir",
-    "alpine",
+    "conifer"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

@@ -2,19 +2,15 @@
   "id": "lb-piped-blind",
   "name": "Scalloped sunblind",
   "category": "Architecture",
+  "section": "Shopfronts",
   "tags": [
-    "awning",
-    "canvas",
-    "valance",
-    "red",
-    "cloth",
-    "textile",
-    "street",
-    "bakery",
-    "cafe",
-    "terrace",
-    "shop",
-    "shade",
+    "awning"
+  ],
+  "materials": [
+    "fabric",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

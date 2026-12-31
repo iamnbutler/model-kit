@@ -13,18 +13,10 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Spirals of seeds fill a broad golden face above heart-shaped leaves.",
   "tags": [
-    "flowers",
     "flower",
-    "flora",
-    "wildflower",
-    "plant",
-    "environment",
-    "sun",
-    "yellow",
-    "seeds",
-    "helianthus",
-    "field",
-    "summer",
+    "sunflower"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

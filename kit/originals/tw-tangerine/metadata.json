@@ -5,12 +5,11 @@
   "scale": "Metres, Y up.",
   "name": "Tangerine",
   "category": "Food",
+  "section": "Fruit & vegetables",
   "tags": [
-    "tangerine",
-    "fruit",
-    "orange",
-    "citrus",
-    "market",
+    "tangerine"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "Tangerine with a bottom-centre pivot. 11.8 × 11.8 × 12.1 cm (width, height, depth).",

@@ -2,17 +2,16 @@
   "id": "lb-swallow-cup",
   "name": "Swallow teacup",
   "category": "Kitchen",
+  "section": "Drinkware",
   "tags": [
-    "cup",
     "teacup",
-    "swallow",
-    "cobalt",
-    "bird",
-    "gilt",
-    "porcelain",
-    "china",
-    "tea",
-    "handle",
+    "cup"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

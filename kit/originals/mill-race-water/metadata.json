@@ -2,6 +2,7 @@
   "id": "mill-race-water",
   "kind": "model",
   "category": "Waterfront",
+  "section": "Water",
   "origin": "original",
   "license": "CC0-1.0",
   "sourcedInputs": [],
@@ -18,21 +19,8 @@
     "elevation": 29
   },
   "tags": [
-    "watermill",
-    "mill",
-    "race",
     "water",
-    "river",
-    "stream",
-    "weir",
-    "fall",
-    "spillway",
-    "edge",
-    "section",
-    "blue",
-    "enamel",
-    "wave",
-    "foam"
+    "mill-race"
   ],
   "placement": {
     "Datum": "Share the origin and axes of mill-race-bank",

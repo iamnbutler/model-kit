@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Town gatehouse",
   "category": "Buildings",
+  "section": "Fortifications",
   "tags": [
-    "town",
-    "wall",
-    "arch",
-    "gatehouse",
-    "tower",
     "gate",
-    "castle",
+    "gatehouse"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "An arched passage below a covered walk with a pair of lanterns at each end. The sealed version fills the opening with rough stone.",

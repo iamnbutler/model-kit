@@ -2,17 +2,15 @@
   "id": "lb-ticking-pad",
   "name": "Striped chaise pad",
   "category": "Textiles",
+  "section": "Cushions",
   "tags": [
-    "cushion",
-    "pillow",
-    "chaise",
-    "seat",
-    "daybed",
-    "lounge",
-    "cream",
-    "ticking",
-    "cotton",
-    "welt",
+    "seat-pad",
+    "cushion"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

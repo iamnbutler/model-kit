@@ -2,13 +2,11 @@
   "id": "lb-butter-pat",
   "name": "Pat of butter",
   "category": "Food",
+  "section": "Eggs & dairy",
   "tags": [
-    "dairy",
-    "yellow",
-    "butter",
-    "toast",
-    "breakfast",
-    "portion",
+    "butter"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

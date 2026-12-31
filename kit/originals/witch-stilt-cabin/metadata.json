@@ -3,6 +3,7 @@
   "id": "witch-stilt-cabin",
   "name": "Cabin on bog-oak stilts",
   "category": "Buildings",
+  "section": "Cottages",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -12,20 +13,17 @@
   "provenance": "Original procedural geometry, colours and motion by Claude for Model Kit. Uses shared Model Kit builders.",
   "description": "Boarded rooms on six crooked trunks, with a balcony, side stair and bent stovepipe. Leaves 1.9 m of headroom below for a workbench. The door faces +Z.",
   "tags": [
-    "witch",
-    "house",
-    "swamp",
-    "marsh",
-    "treehouse",
-    "stilts",
-    "raised",
-    "balcony",
-    "stairs",
-    "boarded",
-    "spooky",
-    "fantasy",
+    "cabin",
+    "stilt-house"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "azimuth": 24,

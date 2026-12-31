@@ -3,17 +3,16 @@
   "kind": "model",
   "name": "Eyelet scallop edging",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
-    "trim",
     "edging",
-    "eyelet",
-    "broderie",
-    "cotton",
     "scallop"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Ten small scallops to the repeat in plain cotton, with stitched round and leaf-shaped eyelets. 33.75 mm deep, repeating every 180 mm along its length.",
   "origin": "original",

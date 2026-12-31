@@ -3,7 +3,7 @@
   "name": "Duck pond",
   "category": "Nature",
   "section": "Waterways",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop",
@@ -13,14 +13,13 @@
   "provenance": "Original arrangement of Model Kit parts.",
   "description": "A sheltered pool framed by dogwood, reeds and a boulder. One four-metre cell.",
   "tags": [
-    "landscape",
-    "environment",
-    "lily",
-    "water",
-    "ducks",
-    "mallard",
-    "reeds",
-    "bank",
+    "pond",
+    "duck"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

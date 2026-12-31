@@ -2,25 +2,14 @@
   "id": "lb-supper-basin",
   "name": "Stacking supper bowl",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "bowl",
-    "rice",
-    "soup",
-    "dip",
-    "dish",
-    "shallow",
-    "round",
-    "grey",
-    "stack",
-    "kitchen",
-    "iron",
-    "glaze",
-    "stoneware",
-    "hearth",
-    "thrown",
-    "pottery",
-    "shop",
-    "ceramic",
+    "bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

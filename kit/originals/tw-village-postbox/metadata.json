@@ -4,16 +4,14 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Village postbox",
-  "category": "Objects",
+  "category": "Equipment",
+  "section": "Street furniture",
   "tags": [
-    "village",
-    "postbox",
-    "mailbox",
-    "letter",
-    "post",
-    "mail",
-    "stylized",
-    "low-poly"
+    "postbox"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Village postbox with a bottom-centre pivot. 53.9 × 167.3 × 50.9 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

@@ -2,22 +2,20 @@
   "id": "lb-shop-stock",
   "name": "China for sale",
   "category": "Furniture",
+  "section": "Cabinets & drawers",
   "tags": [
-    "stock",
-    "cupboard",
-    "shop",
-    "display",
-    "shelving",
-    "inventory",
-    "mugs",
-    "white",
-    "jugs",
-    "mass",
-    "plates",
     "dresser",
+    "tableware"
+  ],
+  "materials": [
+    "ceramic",
+    "wood",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

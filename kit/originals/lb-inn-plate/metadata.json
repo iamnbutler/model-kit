@@ -2,21 +2,15 @@
   "id": "lb-inn-plate",
   "name": "Green border bread plate",
   "category": "Kitchen",
+  "section": "Tableware",
   "tags": [
-    "bread",
-    "plate",
-    "hotel",
-    "dessert",
-    "tableware",
-    "small",
-    "table",
-    "stack",
+    "plate"
+  ],
+  "materials": [
     "ceramic",
-    "china",
-    "green",
-    "cream",
-    "saucer",
-    "kitchen",
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

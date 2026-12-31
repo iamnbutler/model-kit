@@ -5,14 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Floral linen curtains",
   "category": "Textiles",
+  "section": "Curtains & blinds",
   "tags": [
-    "floral",
-    "linen",
-    "curtains",
-    "cottage",
-    "stylized",
-    "drapes",
-    "window"
+    "curtain"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Floral linen curtains with a bottom-centre pivot. 374.3 × 262.5 × 21.8 cm (width, height, depth).",
   "source": "Thimblewick",

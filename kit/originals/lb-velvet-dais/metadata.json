@@ -2,18 +2,16 @@
   "id": "lb-velvet-dais",
   "name": "Velvet display plinth",
   "category": "Furniture",
+  "section": "Shop fittings",
   "tags": [
-    "cushion",
-    "felt",
-    "museum",
-    "jewellery",
-    "shop",
-    "glass",
     "plinth",
-    "display",
-    "stand",
-    "presentation",
-    "tray",
+    "display-stand"
+  ],
+  "materials": [
+    "fabric",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

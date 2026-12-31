@@ -3,17 +3,12 @@
   "kind": "model",
   "name": "Sunlit bay water",
   "category": "Waterfront",
+  "section": "Water",
   "tags": [
     "water",
-    "ripple",
-    "sea",
-    "wave",
-    "bay",
-    "harbour",
-    "ocean",
-    "tile",
-    "lake",
-    "coast-express",
+    "bay"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A twelve metre square of rippling blue water. The four sides meet adjoining tiles at the same height and slope.",

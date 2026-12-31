@@ -1,27 +1,22 @@
 {
   "id": "wk-smithy",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "Farrier’s yard",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "description": "A chestnut waits in the shoeing frame beside the stone cottage. Follow the anvil sign around the corner to the forge, quench trough and grindstone.",
   "tags": [
     "smithy",
-    "blacksmith",
-    "forge",
-    "farrier",
-    "horse",
-    "trade",
-    "sign",
-    "gable",
-    "anvil",
-    "wheelbarrow",
-    "tool",
-    "workshop",
-    "yard",
-    "village",
-    "world-kit",
+    "forge"
+  ],
+  "materials": [
+    "wood",
+    "stone",
+    "iron"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

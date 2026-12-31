@@ -13,18 +13,12 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Tapered mineral deposits flank a deep recess. A blind chamber entered from +Z. The floor is at Y = 0 and the back wall is solid.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "cavern",
-    "grotto",
-    "cave",
-    "stalactite",
-    "stalagmite",
-    "limestone",
-    "mouth",
-    "hollow",
+    "cave"
+  ],
+  "materials": [
+    "stone"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

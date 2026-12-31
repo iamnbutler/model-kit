@@ -2,22 +2,17 @@
   "id": "lb-closed-pickle-caddy",
   "name": "Covered pickle caddy",
   "category": "Containers",
+  "section": "Jars & pots",
   "tags": [
-    "jar",
-    "covered",
-    "storage",
-    "grey",
-    "pantry",
-    "dish",
-    "lid",
-    "iron",
-    "pottery",
-    "glazed",
-    "ceramic",
-    "set",
+    "pickle-caddy"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

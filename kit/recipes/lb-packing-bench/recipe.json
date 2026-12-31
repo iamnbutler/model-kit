@@ -2,21 +2,21 @@
   "id": "lb-packing-bench",
   "name": "Bakery packing bench",
   "category": "Furniture",
+  "section": "Tables & desks",
   "tags": [
-    "bakery",
-    "work",
-    "preparation",
-    "kitchen",
-    "packing",
-    "bread",
-    "loaf",
-    "orders",
-    "buns",
-    "bags",
-    "parcel",
+    "workbench",
+    "packing-table"
+  ],
+  "materials": [
+    "wood",
+    "paper",
+    "rope",
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

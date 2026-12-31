@@ -2,14 +2,11 @@
   "id": "vale-watch-book",
   "name": "Blue observing book",
   "category": "Stationery",
+  "section": "Books & journals",
   "tags": [
-    "book",
-    "logbook",
-    "journal",
-    "sky",
-    "stars",
-    "notebook",
-    "blue",
+    "notebook"
+  ],
+  "materials": [
     "paper"
   ],
   "description": "Ruled observation columns and pencil marks. The spine runs down the centre.",

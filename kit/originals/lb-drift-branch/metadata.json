@@ -13,18 +13,13 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "A bleached branch with a broken foot. The long axis follows X.",
   "tags": [
-    "woodland",
-    "forest",
-    "floor",
-    "bark",
-    "deadwood",
-    "trunk",
-    "environment",
     "driftwood",
-    "branch",
-    "tide",
-    "beach",
-    "river",
+    "branch"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

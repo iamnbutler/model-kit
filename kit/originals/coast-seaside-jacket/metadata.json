@@ -3,17 +3,14 @@
   "kind": "model",
   "name": "Illustrated summer book jacket",
   "category": "Stationery",
+  "section": "Books & journals",
   "tags": [
-    "cover",
-    "book",
-    "jacket",
-    "illustration",
-    "sea",
-    "beach",
-    "paper",
-    "travel",
-    "novel",
-    "coast-express",
+    "book-jacket"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "Printed paper with a gilt stamp on the spine and an original seaside illustration. Wraps around the existing sage book.",

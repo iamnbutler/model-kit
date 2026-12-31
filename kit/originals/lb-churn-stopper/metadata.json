@@ -2,17 +2,15 @@
   "id": "lb-churn-stopper",
   "name": "Milk churn lid",
   "category": "Hardware",
+  "section": "Fittings",
   "tags": [
-    "cap",
-    "dairy",
-    "milk",
-    "can",
-    "press",
-    "metal",
-    "galvanised",
     "lid",
-    "stopper",
-    "churn",
+    "stopper"
+  ],
+  "materials": [
+    "metal"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

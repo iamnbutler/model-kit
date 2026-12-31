@@ -13,24 +13,9 @@
   "provenance": "Original geometry and surface colours made procedurally for Model Kit.",
   "description": "Last year’s leaves and small chestnut caps. A tangle of roots emerges through a layer of leaf mould. 4 m square, all edges level.",
   "tags": [
-    "nature",
-    "environment",
-    "landscape",
-    "terrain",
-    "ground",
-    "floor",
-    "surface",
-    "grass",
-    "tile",
-    "woodland",
-    "leaves",
-    "mulch",
-    "leaf",
-    "litter",
-    "tree",
-    "roots",
-    "mushrooms",
-    "fallen",
+    "forest-floor"
+  ],
+  "styles": [
     "low-poly"
   ],
   "preview": {

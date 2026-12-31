@@ -2,22 +2,20 @@
   "id": "lb-pin-cushion",
   "name": "Four pearl pins",
   "category": "Tools",
+  "section": "Sewing",
   "tags": [
-    "pearls",
-    "sewing",
-    "pins",
-    "needle",
-    "tomato",
-    "velvet",
     "pincushion",
-    "pin",
-    "tailoring",
-    "mending",
-    "embroidery",
-    "stuffed",
+    "pin"
+  ],
+  "materials": [
+    "fabric",
+    "steel",
+    "pearl"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

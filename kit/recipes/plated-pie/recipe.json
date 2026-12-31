@@ -1,19 +1,22 @@
 {
   "id": "plated-pie",
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Plated lattice pie",
   "category": "Food",
+  "section": "Baking & sweets",
   "description": "A fruit tart on a blue serving plate.",
   "tags": [
-    "plated",
-    "lattice",
     "pie",
-    "pastry",
-    "dish",
-    "dessert",
-    "bakery"
+    "tart"
+  ],
+  "materials": [
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "parts": [
     {

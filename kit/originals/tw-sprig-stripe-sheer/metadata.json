@@ -3,17 +3,16 @@
   "kind": "model",
   "name": "Sprig stripe sheer",
   "category": "Materials",
+  "section": "Fabric patterns",
   "alsoIn": [
     "Textiles"
   ],
-  "section": "Fabric patterns",
   "tags": [
     "sheer",
-    "knit",
-    "stripe",
-    "lace",
-    "hosiery",
-    "all-over"
+    "stripe"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "Lengthwise lace bands of crossing cords and small sprigs, separated by plain sheer knit with fine stitched lines. Repeats every 123.75 × 123.75 mm.",
   "origin": "original",

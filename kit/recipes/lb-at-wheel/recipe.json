@@ -1,21 +1,21 @@
 {
   "id": "lb-at-wheel",
   "name": "At the throwing wheel",
-  "category": "Equipment",
+  "category": "Interiors",
+  "section": "Workshops",
   "tags": [
-    "clay",
-    "pottery",
-    "workstation",
-    "studio",
-    "wheel",
-    "turning",
-    "stool",
-    "animation",
-    "bowl",
-    "tools",
+    "potters-wheel"
+  ],
+  "materials": [
+    "wood",
+    "metal",
+    "ceramic",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

@@ -5,17 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Quay bollard",
   "category": "Waterfront",
+  "section": "Mooring",
   "tags": [
-    "quay",
-    "bollard",
-    "cast",
+    "bollard"
+  ],
+  "materials": [
     "iron",
-    "pile",
-    "rope",
-    "mooring",
-    "harbour",
-    "waterfront",
-    "dock",
+    "bronze"
+  ],
+  "styles": [
     "stylized"
   ],
   "description": "A flared iron bollard with a bronze cap and a bolted foot.",

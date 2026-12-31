@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Lined key tray",
   "category": "Containers",
+  "section": "Trays",
   "description": "A green-lined wooden tray with a fitted leather rest.",
   "tags": [
-    "lined",
-    "key",
     "tray",
-    "storage",
-    "drawer",
-    "box",
-    "detailed"
+    "key-tray"
+  ],
+  "materials": [
+    "wood",
+    "leather"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

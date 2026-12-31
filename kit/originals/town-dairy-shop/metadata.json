@@ -2,6 +2,7 @@
   "id": "town-dairy-shop",
   "name": "Dairy shop",
   "category": "Buildings",
+  "section": "Shops",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,18 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_shops.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
   "description": "Milk bottles with red and blue tops line two shelves beside a sheltered churn return.",
   "tags": [
-    "dairy",
-    "milk",
-    "churn",
     "shop",
-    "store",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "dairy"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life"
+    "stylized"
   ],
   "preview": {
     "azimuth": -28,

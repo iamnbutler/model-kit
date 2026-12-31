@@ -2,24 +2,15 @@
   "id": "lb-kitchen-pan",
   "name": "Straight mixing pan",
   "category": "Kitchen",
+  "section": "Cooking",
   "tags": [
-    "mixing",
-    "bowl",
-    "kitchen",
-    "deep",
-    "glaze",
-    "pan",
-    "cream",
-    "beige",
-    "straight",
-    "dough",
-    "iron",
-    "stoneware",
-    "hearth",
-    "thrown",
-    "pottery",
-    "shop",
-    "ceramic",
+    "mixing-bowl",
+    "bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

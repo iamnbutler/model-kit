@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Linen table runner",
   "category": "Textiles",
+  "section": "Table linens",
   "tags": [
-    "linen",
-    "table",
-    "runner",
-    "cottage",
-    "stylized",
-    "cloth",
-    "draped",
-    "dining"
+    "table-runner"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Linen table runner with a bottom-centre pivot. 43.8 × 24.1 × 92.6 cm (width, height, depth).",
   "source": "Thimblewick",

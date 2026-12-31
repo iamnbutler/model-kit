@@ -2,21 +2,20 @@
   "id": "lb-scullery",
   "name": "Scullery sink",
   "category": "Kitchen",
+  "section": "Washing up",
   "tags": [
     "sink",
-    "wash",
-    "kitchen",
-    "soap",
-    "dish",
-    "bridge",
-    "tap",
-    "cupboard",
-    "utility",
-    "belfast",
-    "scullery",
+    "cupboard"
+  ],
+  "materials": [
+    "ceramic",
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

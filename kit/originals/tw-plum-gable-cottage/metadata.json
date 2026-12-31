@@ -5,24 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Plum gable cottage",
   "category": "Buildings",
+  "section": "Cottages",
   "tags": [
-    "plum",
-    "gable",
-    "cottage",
-    "home",
     "house",
-    "village",
-    "chimney",
-    "tiled",
-    "roof",
-    "pink",
-    "purple",
-    "attic",
-    "building",
-    "architecture",
-    "exterior",
-    "stylized",
-    "gable-cottages"
+    "cottage"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "gable-cottages",
   "description": "A steep plum roof over pink plaster with a round attic window.",

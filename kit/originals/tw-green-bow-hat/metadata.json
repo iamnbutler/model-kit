@@ -4,18 +4,16 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Green bow hat",
-  "category": "Textiles",
+  "category": "Apparel",
+  "section": "Hats",
   "tags": [
-    "green",
-    "bow",
-    "hat",
-    "ribbon",
-    "plume",
-    "wide",
-    "brim",
-    "millinery",
-    "stylized",
-    "bow-hats"
+    "hat"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "family": "bow-hats",
   "description": "A broad green brim and a pale ribbon bow.",

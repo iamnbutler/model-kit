@@ -2,20 +2,14 @@
   "id": "lb-lime-wall",
   "name": "Honey lime wall",
   "category": "Architecture",
+  "section": "Walls",
   "tags": [
-    "lime",
-    "yellow",
-    "ochre",
-    "stucco",
-    "plaster",
-    "honey",
-    "wall",
-    "masonry",
-    "building",
-    "modular",
-    "module",
-    "room",
-    "solid",
+    "wall"
+  ],
+  "materials": [
+    "plaster"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

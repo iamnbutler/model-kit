@@ -2,6 +2,7 @@
   "id": "beck-clockmaker",
   "name": "Bow window clockmaker",
   "category": "Buildings",
+  "section": "Shops",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -13,23 +14,16 @@
   "description": "A two-faced clock tells the time uphill and down. Five mantel and pendulum clocks follow the curve of the blue shop window.",
   "tags": [
     "shop",
-    "clockmaker",
-    "bow",
-    "display",
+    "clockmaker"
+  ],
+  "materials": [
     "brick",
-    "pendulum",
-    "clock",
-    "gilded",
-    "iron",
-    "bracket",
-    "sash",
-    "beckford",
-    "building",
-    "town",
-    "village",
-    "architecture",
-    "stylized",
-    "low-poly"
+    "slate",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "preview": {
     "azimuth": 34,

@@ -1,22 +1,16 @@
 {
   "id": "lb-firemouth",
   "name": "Firebrick decorating kiln",
-  "category": "Architecture",
+  "category": "Equipment",
+  "section": "Pottery",
   "tags": [
-    "workshop",
-    "ceramic",
-    "pottery",
-    "china",
-    "kiln",
-    "chamber",
-    "oven",
-    "metal",
-    "hinge",
-    "door",
-    "firebrick",
-    "arch",
-    "furnace",
-    "masonry",
+    "kiln"
+  ],
+  "materials": [
+    "brick",
+    "iron"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

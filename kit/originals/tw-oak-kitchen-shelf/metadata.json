@@ -5,15 +5,16 @@
   "scale": "Metres, Y up.",
   "name": "Oak kitchen shelf",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "oak",
-    "kitchen",
     "shelf",
-    "cottage",
-    "stylized",
-    "wall",
-    "wood",
-    "bracket"
+    "kitchen-shelf"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Oak kitchen shelf with a bottom-centre pivot. 172 × 31.8 × 37.6 cm (width, height, depth).",
   "source": "Thimblewick",

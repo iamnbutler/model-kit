@@ -6,11 +6,13 @@
   "id": "mb-drift-bay",
   "name": "Braced drift bay",
   "category": "Architecture",
+  "section": "Columns & beams",
   "tags": [
-    "mining",
-    "timber",
     "shoring",
-    "oak"
+    "frame"
+  ],
+  "materials": [
+    "wood"
   ],
   "description": "Two frames joined by side rails, knee braces and split lower rails. Ground pivot halfway along the 4.25 m bay.",
   "license": "CC0-1.0",

@@ -5,17 +5,17 @@
   "scale": "Metres, Y up.",
   "name": "Three peg board",
   "category": "Hardware",
+  "section": "Rails & hooks",
   "tags": [
-    "three",
-    "peg",
-    "board",
-    "hooks",
-    "rack",
-    "rail",
-    "wood",
-    "hanger",
-    "stylized",
-    "low-poly"
+    "peg-rail",
+    "coat-hook"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Three peg board with a bottom-centre pivot. 104 × 12.6 × 19.5 cm (width, height, depth).",
   "credit": "Thimblewick workshop",

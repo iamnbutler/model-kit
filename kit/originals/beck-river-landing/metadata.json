@@ -3,6 +3,7 @@
   "name": "Rope coil landing",
   "kind": "model",
   "category": "Waterfront",
+  "section": "Docks & piers",
   "origin": "original",
   "createdFor": "Model Kit",
   "credit": "Model Kit workshop",
@@ -11,20 +12,16 @@
   "provenance": "Original procedural work by Codex for Model Kit. Editable in builders/models/beck_river.py.",
   "scale": "Metres, Y up.",
   "tags": [
-    "beckford",
-    "river",
-    "landing",
-    "ferry",
-    "pier",
-    "jetty",
-    "platform",
     "dock",
-    "mooring",
-    "timber",
-    "rope",
-    "waterfront",
-    "stylized",
-    "low-poly"
+    "landing"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "description": "Oak planks on driven piles with fenders, paired bollards and a loose coil of line.",
   "preview": {

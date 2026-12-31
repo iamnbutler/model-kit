@@ -2,6 +2,7 @@
   "id": "beck-river-inn",
   "name": "Sunset quay inn",
   "category": "Buildings",
+  "section": "Inns & lodging",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,23 +13,16 @@
   "provenance": "Original procedural building by Codex for Model Kit. Rebuild with builders/models/beck_houses.py. Uses shared Thimblewick and town exterior details.",
   "description": "A blue gable and a red canvas shade overlook a railed terrace. The deck wraps around the right wall, leaving the rear delivery door clear.",
   "tags": [
-    "pub",
-    "terrace",
-    "inn",
-    "awning",
-    "tavern",
-    "quay",
-    "river",
-    "riverside",
+    "inn"
+  ],
+  "materials": [
     "brick",
-    "balcony",
-    "beckford",
-    "building",
-    "town",
-    "village",
-    "architecture",
-    "stylized",
-    "low-poly"
+    "fabric",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
   ],
   "preview": {
     "azimuth": 31,

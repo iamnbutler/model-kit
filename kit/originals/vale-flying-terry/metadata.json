@@ -2,14 +2,12 @@
   "id": "vale-flying-terry",
   "name": "Red towel on the line",
   "category": "Textiles",
+  "section": "Towels",
   "tags": [
-    "towel",
-    "cotton",
-    "clothesline",
-    "breeze",
-    "laundry",
-    "drying",
-    "red"
+    "towel"
+  ],
+  "materials": [
+    "fabric"
   ],
   "description": "A windblown bath towel. Hang from its top edge.",
   "kind": "model",

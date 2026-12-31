@@ -1,23 +1,20 @@
 {
   "id": "lb-ash-under-cover",
   "name": "Ash under cover",
-  "category": "Garden",
+  "category": "Household",
+  "section": "Hearth & firewood",
   "tags": [
-    "winter",
-    "logs",
-    "rack",
-    "stacked",
     "firewood",
-    "woodpile",
-    "cabin",
-    "fuel",
-    "stack",
-    "garden",
-    "zinc",
+    "log-store"
+  ],
+  "materials": [
     "wood",
+    "zinc"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

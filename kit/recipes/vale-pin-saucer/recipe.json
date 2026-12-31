@@ -1,18 +1,23 @@
 {
   "id": "vale-pin-saucer",
   "name": "Hall key and star pin",
-  "category": "Objects",
+  "category": "Vignettes",
+  "section": "Still life",
   "tags": [
     "key",
-    "door",
-    "saucer",
-    "hairpin",
-    "trinkets",
-    "hall",
-    "china"
+    "pin"
+  ],
+  "materials": [
+    "gold",
+    "ceramic",
+    "brass",
+    "steel"
+  ],
+  "styles": [
+    "low-poly"
   ],
   "description": "A brass key and gold pin on a swallow saucer.",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Thimblewick",

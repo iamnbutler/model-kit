@@ -2,20 +2,16 @@
   "id": "lb-terrace-steamer",
   "name": "Distant steamer with a blue towel",
   "category": "Furniture",
+  "section": "Seating",
   "tags": [
     "chair",
-    "summer",
-    "terrace",
-    "distant",
-    "proxy",
-    "steamer",
-    "cushion",
-    "cane",
+    "steamer-chair"
+  ],
+  "materials": [
     "wicker",
-    "towel",
-    "static",
-    "seating",
-    "instance",
+    "fabric"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",

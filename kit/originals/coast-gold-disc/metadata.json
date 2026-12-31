@@ -2,18 +2,16 @@
   "id": "coast-gold-disc",
   "kind": "model",
   "name": "Disc on a chain",
-  "category": "Objects",
+  "category": "Apparel",
+  "section": "Jewellery",
   "tags": [
-    "gold",
     "pendant",
-    "disk",
-    "disc",
-    "chain",
-    "necklace",
-    "jewellery",
-    "jewelry",
-    "sun",
-    "coast-express",
+    "necklace"
+  ],
+  "materials": [
+    "gold"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A small gold sun disc on a fine chain laid flat. The bail points towards −Z.",

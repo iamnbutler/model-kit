@@ -1,25 +1,22 @@
 {
   "id": "wk-windmill",
-  "kind": "recipe",
+  "kind": "scene",
   "origin": "adaptation",
   "scale": "Metres, Y up.",
   "name": "The miller’s round",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "description": "The sails turn above a wagon of flour. Two small stands of golden grain flank the loading yard.",
   "tags": [
-    "cart",
-    "mill",
-    "sails",
-    "windmill",
-    "wheat",
-    "flour",
-    "grain",
-    "wagon",
-    "barley",
-    "animation",
-    "barn",
-    "farming",
-    "world-kit",
+    "windmill"
+  ],
+  "materials": [
+    "wood",
+    "fabric",
+    "iron",
+    "brick"
+  ],
+  "styles": [
     "stylized"
   ],
   "createdFor": "Model Kit",

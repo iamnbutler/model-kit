@@ -2,6 +2,7 @@
   "id": "town-printworks",
   "name": "Printworks",
   "category": "Buildings",
+  "section": "Workshops & mills",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -12,19 +13,15 @@
   "provenance": "Original procedural building by Codex for Model Kit. Plan in builders/models/town_trades.py. Rebuild with builders/models/town_life.py. Uses shared Thimblewick exterior details.",
   "description": "A letterpress emblem marks the loading doors beneath twin sawtooth roof lights.",
   "tags": [
-    "printing",
-    "printworks",
-    "factory",
-    "workshop",
-    "typography",
-    "press",
-    "building",
-    "village",
-    "town",
-    "architecture",
+    "printworks"
+  ],
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "town-life"
+    "stylized"
   ],
   "preview": {
     "azimuth": 33,

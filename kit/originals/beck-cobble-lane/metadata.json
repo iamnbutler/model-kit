@@ -2,6 +2,7 @@
   "id": "beck-cobble-lane",
   "name": "Hand-set flint lane",
   "category": "Architecture",
+  "section": "Roads & paving",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
@@ -11,18 +12,16 @@
   "source": "builders/models/beck_streets.py",
   "provenance": "Original procedural geometry and finishes made for Model Kit.",
   "tags": [
-    "beckford",
-    "street",
+    "lane",
+    "road"
+  ],
+  "materials": [
+    "stone",
+    "iron"
+  ],
+  "styles": [
     "low-poly",
-    "stylized",
-    "cobbles",
-    "cobblestone",
-    "road",
-    "paving",
-    "gutter",
-    "grate",
-    "ramp",
-    "slope"
+    "stylized"
   ],
   "description": "Worn courses of river flint bow towards two sandstone gutters. Slotted iron grates sit at opposite ends.",
   "notes": "Run along X. Ends at X ±2.5 m, gutters 2.373 m either side of centre and bed 0.10 m below road level.",

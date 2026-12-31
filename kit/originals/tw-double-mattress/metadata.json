@@ -5,15 +5,15 @@
   "scale": "Metres, Y up.",
   "name": "Double mattress",
   "category": "Textiles",
+  "section": "Bedding",
   "tags": [
-    "double",
-    "mattress",
-    "cottage",
-    "stylized",
-    "bed",
-    "bedding",
-    "foam",
-    "cushion"
+    "mattress"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
   ],
   "description": "Double mattress with a bottom-centre pivot. 196 × 30.5 × 218 cm (width, height, depth).",
   "source": "Thimblewick",

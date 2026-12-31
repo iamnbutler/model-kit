@@ -5,18 +5,14 @@
   "scale": "Metres, Y up.",
   "name": "Radial sun shutters",
   "category": "Architecture",
+  "section": "Windows",
   "description": "Radial brass ribs over two sliding enamel doors. Move each named leaf independently along X. Origin at the foot of the seam.",
   "tags": [
-    "radial",
-    "sun",
-    "shutters",
+    "shutter"
+  ],
+  "materials": [
     "brass",
-    "doors",
-    "screen",
-    "door",
-    "sliding",
-    "shutter",
-    "detailed"
+    "enamel"
   ],
   "source": "Astral",
   "credit": "Astral workshop",

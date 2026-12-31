@@ -1,8 +1,9 @@
 {
-  "kind": "recipe",
+  "kind": "scene",
   "id": "witch-hollow",
   "name": "Witch’s hollow",
   "category": "Buildings",
+  "section": "Cottages",
   "origin": "original",
   "scale": "Metres, Y up.",
   "credit": "Model Kit workshop. Individual models retain their credits.",
@@ -13,20 +14,17 @@
   "description": "Smoke curls from the hat hut while the cauldron froths, the broom sweeps and the cat keeps watch by the step. Orbit from any side. The backdrop opens towards the camera.",
   "tags": [
     "witch",
-    "scene",
-    "house",
-    "cottage",
-    "forest",
-    "night",
-    "halloween",
-    "cat",
-    "cauldron",
-    "alchemy",
-    "animated",
-    "spooky",
-    "fantasy",
+    "hut",
+    "clearing"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly",
-    "stylized"
+    "stylized",
+    "fantasy",
+    "spooky"
   ],
   "preview": {
     "position": [

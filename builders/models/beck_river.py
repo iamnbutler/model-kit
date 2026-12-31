@@ -12,6 +12,8 @@ from functools import lru_cache
 from itertools import pairwise
 from math import cos, pi, sin, tau
 from pathlib import Path
+
+from catalog_fields import classification
 from random import Random
 
 import numpy as np
@@ -929,11 +931,11 @@ def towpath(abutment=False):
 def entries():
     """Shared placement and selection data for the gallery and local exports."""
     def item(key, title, description, tags, view, placement, *states):
-        data = {"id": f"beck-{key}", "name": title, "kind": "model" if states else "recipe",
-                    "category": "Waterfront", "origin": "original", "createdFor": "Model Kit",
+        data = {"id": f"beck-{key}", "name": title, **classification(f"beck-{key}", recipe=not states),
+                    "origin": "original", "createdFor": "Model Kit",
                     "credit": "Model Kit workshop", "source": "Model Kit workshop", "license": "CC0-1.0",
                     "provenance": "Original procedural work by Codex for Model Kit. Editable in builders/models/beck_river.py.",
-                    "scale": "Metres, Y up.", "tags": ["beckford", *tags.split(), "waterfront", "stylized", "low-poly"],
+                    "scale": "Metres, Y up.",
                     "description": description, "preview": {"azimuth": view[0], "elevation": view[1]}, "placement": placement}
         if len(states) > 1:
             data["defaultState"] = states[0][0]

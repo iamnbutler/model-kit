@@ -1,14 +1,10 @@
 {
   "id": "vale-shell-soap",
   "name": "Scallop shell soap",
-  "category": "Kitchen",
+  "category": "Household",
+  "section": "Bath & washroom",
   "tags": [
-    "pink",
-    "soap",
-    "shell",
-    "bath",
-    "scent",
-    "toiletry"
+    "soap"
   ],
   "description": "A moulded fan of pink soap with eleven ribs.",
   "kind": "model",

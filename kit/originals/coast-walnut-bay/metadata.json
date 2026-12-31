@@ -2,20 +2,17 @@
   "id": "coast-walnut-bay",
   "kind": "model",
   "name": "Panoramic carriage window",
-  "category": "Architecture",
+  "category": "Transport",
+  "section": "Trains",
   "tags": [
-    "train",
-    "window",
-    "wall",
-    "saloon",
-    "compartment",
-    "panel",
-    "carved",
-    "walnut",
-    "brass",
-    "frame",
-    "rail",
-    "coast-express",
+    "carriage",
+    "window"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
     "low-poly"
   ],
   "description": "A real clear opening, with layered brass surrounds, a rubbed sill and six recessed panels. Face the room towards +Z.",

@@ -2,21 +2,22 @@
   "id": "lb-scooped-flour",
   "name": "Scoop in a flour sack",
   "category": "Food",
+  "section": "Baking & sweets",
   "tags": [
-    "measure",
-    "sack",
     "flour",
-    "mill",
-    "bakery",
-    "kitchen",
-    "food",
-    "linen",
-    "cereals",
-    "grain",
-    "dipper",
+    "sack",
+    "scoop"
+  ],
+  "materials": [
+    "fabric",
+    "rope",
+    "zinc",
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
-  "kind": "recipe",
+  "kind": "assembly",
   "origin": "original",
   "license": "CC0-1.0",
   "scale": "Metres, Y up.",

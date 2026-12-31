@@ -2,18 +2,15 @@
   "id": "lb-rubbed-ledge",
   "name": "Rubbed oak shelf",
   "category": "Furniture",
+  "section": "Shelves & racks",
   "tags": [
-    "slab",
-    "display",
-    "stepped",
     "shelf",
-    "board",
-    "plank",
-    "wood",
-    "oak",
-    "counter",
-    "wall",
-    "shop",
+    "wall-shelf"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
     "low-poly"
   ],
   "kind": "model",
