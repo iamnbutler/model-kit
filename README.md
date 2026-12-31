@@ -28,6 +28,8 @@ python3 bin/models serve
 
 Open the printed address. The viewer, GLBs and previews are included. The first run measures the models and caches the results locally. Press Ctrl-C to stop.
 
+Select **Model Kit** in the upper left to return home. Choose a collection or open a featured asset directly. **Variants** opens the whole family of an item. For example, [all double-six tiles](https://model-kit.nate.rip/?q=family%3Adouble-six) use the search `family:double-six`.
+
 Sort by **Last updated** to see recently changed [models](https://model-kit.nate.rip/?sort=newest), [assemblies](https://model-kit.nate.rip/?scope=assemblies&sort=newest) or [scenes](https://model-kit.nate.rip/?scope=scenes&sort=newest). The gallery uses the latest commit that changed the entry’s geometry, metadata, recipe, previews or alternate states. Items updated together sort by name.
 
 Use `/` to search and `?` for shortcuts. Try `state:open` or `has:states`. The detail button switches levels of detail (LOD). Each selection has its own link and download, like the [open sewing box](https://model-kit.nate.rip/#tw-sewing-box/open). **Kit ZIP** downloads the collection. **Get parts ZIP** includes the selected recipe, its parts and credits.

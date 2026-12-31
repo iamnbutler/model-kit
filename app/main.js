@@ -124,12 +124,7 @@ let records = [],
   mounted,
   returning,
   scrollBefore = 0
-const initial = new URLSearchParams(location.search)
-let scope = Object.hasOwn(shelves, initial.get('scope')) ? initial.get('scope') : 'models'
-let category = initial.get('category') || '',
-  section = initial.get('section') || '',
-  ready = false
-search.value = initial.get('q') || ''
+let scope, category, section, libraryQuery, ready = false
 const sorts = {
   featured: 'Featured',
   newest: 'Last updated (newest)',
@@ -141,9 +136,12 @@ const sorts = {
   largest: 'Largest file',
   smallest: 'Smallest file',
 }
-if (Object.hasOwn(sorts, initial.get('sort'))) order.value = initial.get('sort')
 let ranks = null, resultState = null, resultCost = null, findMatches
-const onShelf = (m, name = scope) => (name === 'favorites' ? favorites.has(m.id) : shelf(m) === name)
+// The home sidebar is a shortcut to the model categories.
+function onShelf(m, name = scope) {
+  if (name === 'favorites') return favorites.has(m.id)
+  return shelf(m) === (name === 'home' ? 'models' : name)
+}
 const belongsTo = (m, name) => m.category === name || m.alsoIn?.includes(name)
 
 const filterDialog = $('#shade')
@@ -186,7 +184,7 @@ $('#skip-results').onclick = (event) => {
   focusResults()
 }
 function focusResults() {
-  const target = $('#assets a') || $('#empty button:not([hidden])') || $('#results')
+  const target = $('#home:not([hidden]) a') || $('#assets a') || $('#empty button:not([hidden])') || $('#results')
   target.focus()
 }
 
@@ -337,6 +335,7 @@ function sidebar() {
   $('#categories').replaceChildren()
   names.forEach((name) => {
     facet($('#categories'), name, name, () => {
+      if (scope === 'home') scope = 'models'
       category = category === name ? '' : name
       section = ''
     })
@@ -381,7 +380,7 @@ let hasStates, filterData
 const choices = {}
 const facets = ['tag', 'material', 'style'].map(key => ({
   key, field: key + 's', name: key[0].toUpperCase() + key.slice(1) + 's',
-  selected: new Set(initial.getAll(key)),
+  selected: new Set(),
 }))
 const selections = () => facets.flatMap(facet => [...facet.selected].map(value => ({ facet, value })))
 function toggleFacet(facet, value) {
@@ -401,10 +400,23 @@ const limits = {
   max_bytes: [50_000, 100_000, 250_000, 500_000, 1e6, 2e6, 3e6, 6e6, 12e6],
 }
 const allowed = { origin: ['original', 'sourced'], animated: ['1'], stateful: ['1'], ...limits }
-for (const [name, values] of Object.entries(allowed)) {
-  const value = initial.get(name)
-  if (values.some((v) => String(v) === value)) choices[name] = value
+function readLibraryQuery() {
+  libraryQuery = location.search
+  const params = new URLSearchParams(libraryQuery)
+  const requested = params.get('scope')
+  scope = !libraryQuery ? 'home' : Object.hasOwn(shelves, requested) ? requested : 'models'
+  category = params.get('category') || ''
+  section = params.get('section') || ''
+  search.value = params.get('q') || ''
+  order.value = Object.hasOwn(sorts, params.get('sort')) ? params.get('sort') : 'featured'
+  resetChoices()
+  for (const { key, selected } of facets) for (const term of params.getAll(key)) selected.add(term)
+  for (const [name, values] of Object.entries(allowed)) {
+    const value = params.get(name)
+    if (values.some((v) => String(v) === value)) choices[name] = value
+  }
 }
+readLibraryQuery()
 
 function resetChoices() {
   for (const key of Object.keys(choices)) delete choices[key]
@@ -574,8 +586,8 @@ function familyButton(el, model, count) {
   variants.textContent = title
   variants.title = 'Show every variant of ' + model.name
   variants.onclick = () => {
-    resetChoices(model.family)
-    render()
+    search.value = 'family:' + model.family
+    queryIndex()
     focusResults()
   }
   el.append(variants)
@@ -588,35 +600,50 @@ function openCard(event) {
   route()
 }
 
-// Load the artwork with the first page. Names and totals come from the full catalog.
-const hero = $('#scene-hero')
-const heroLinks = hero.dataset.ids.split(' ').map(id => {
-  const link = document.createElement('a')
-  const image = new Image()
-  image.alt = ''
-  image.loading = 'lazy'
-  image.src = './hero/' + id + '.webp'
-  link.append(image, document.createElement('span'))
-  hero.querySelector('.hero-cards').append(link)
-  return { id, link }
+// Collection links work as ordinary URLs, including open-in-new-tab.
+// In this tab, share the loaded catalog and preserve Back across home visits.
+const homeLink = $('#home-link')
+const collections = [...$$('#collections a')].map(link => {
+  const params = new URL(link.href).searchParams
+  link.querySelector('span').append($('#collection-info').content.cloneNode(true))
+  return { link, count: link.querySelector('small'), category: params.get('category'), shelf: params.get('scope') || 'models' }
 })
-function showHero(home) {
-  hero.hidden = !home
-  if (!home || !ready) return
-  const scenes = records.filter(m => m.kind === 'scene')
-  for (const { id, link } of heroLinks) {
-    const scene = scenes.find(m => m.id === id)
-    if (!scene) {
-      hero.hidden = true
-      return
-    }
-    link.lastElementChild.textContent = scene.name
-    link.href = '#' + id
-    link.onclick = openCard
-  }
-  hero.querySelector('.more-scenes span').textContent = (scenes.length - heroLinks.length) + ' more scenes'
+function openCollection(event) {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+  event.preventDefault()
+  const link = event.currentTarget
+  if (location.href !== link.href) history.pushState(null, '', link.href)
+  restoreLibrary()
+  $('#results').focus({ preventScroll: true })
 }
-
+homeLink.onclick = openCollection
+for (const { link } of collections) link.onclick = openCollection
+function restoreLibrary() {
+  filtersPanel.close()
+  sortPanel.close()
+  readLibraryQuery()
+  if (ready) sidebar()
+  queryIndex()
+}
+function showHome() {
+  const home = scope === 'home'
+  $('#home').hidden = !home
+  $('.toolbar').hidden = home
+  homeLink.setAttribute('aria-current', home ? 'page' : 'false')
+  list.setAttribute('aria-labelledby', home ? 'featured-title' : 'heading')
+  if (!home || !ready) return
+  for (const { category, shelf, count } of collections) {
+    const total = records.filter(m => onShelf(m, shelf) && (!category || belongsTo(m, category))).length
+    count.textContent = total.toLocaleString()
+  }
+}
+// A short, varied selection of individual files and complete compositions.
+const highlights = [
+  'lb-canal-houseboat', 'witch-hollow', 'vale-field-strawberry', 'lb-wisteria-arbour',
+  'striped-hot-air-balloon', 'tw-lattice-pie', 'stargazers-roof', 'tw-sage-chair',
+  'lb-alpine-pass', 'tw-tripod-telescope', 'lb-mixed-wildflowers', 'tw-rose-bow-hat',
+  'window-table-carriage', 'tw-cherry-blossom-print', 'vale-pocket-watch', 'coast-steam-engine',
+]
 function card(model) {
   const el = $('#card').content.firstElementChild.cloneNode(true)
   const link = el.querySelector('a')
@@ -679,7 +706,7 @@ function showCards(progressive = false) {
       }
       // The category heading is already visible here. Keep the metadata
       // line short enough to leave room for the state count on small cards.
-      el.querySelector('.category').textContent = scope === 'favorites'
+      el.querySelector('.category').textContent = scope === 'favorites' || scope === 'home'
         ? kindName(model) + ' · ' + model.category
         : category ? model.section : model.category
       if (model.family) {
@@ -705,6 +732,8 @@ function showCards(progressive = false) {
 function render(resetScroll = true, progressive = false) {
   if (!ready) return startPage()
   if (!selected && resetScroll) drawer()
+  showHome()
+  const home = scope === 'home'
   const matches = records.filter((m) => !ranks || ranks.has(m.id))
   const queried = resultState
     ? matches.map((m) => stateViews.get(m.id + '/' + resultState)).filter(Boolean)
@@ -732,18 +761,22 @@ function render(resetScroll = true, progressive = false) {
     largest: (a, b) => b.sizeBytes - a.sizeBytes,
     smallest: (a, b) => a.sizeBytes - b.sizeBytes,
   }[order.value]
-  results.sort((a, b) => compare(a, b) || collator.compare(a.name, b.name) || collator.compare(a.id, b.id))
-  $('#heading').textContent = $('#heading').title = category || shelves[scope]
+  if (home) {
+    const byId = new Map(records.map(m => [m.id, m]))
+    results = highlights.map(id => byId.get(id)).filter(Boolean)
+    if (!results.length) results = records.slice(0, highlights.length)
+  } else results.sort((a, b) => compare(a, b) || collator.compare(a.name, b.name) || collator.compare(a.id, b.id))
+  $('#heading').textContent = $('#heading').title = home ? 'Home' : category || shelves[scope]
   $('#assets').dataset.scope = scope
-  $('#count').textContent = results.length
-  $('#result-status').textContent =
+  $('#count').textContent = home ? '' : results.length
+  $('#result-status').textContent = home ? '' :
     results.length +
     ' ' +
     shelves[scope].toLowerCase() +
     (category ? ' in ' + category : '') +
     (section ? ' · ' + section : '') +
     applied.map(({ facet, value }) => ' · ' + facet.key + ' ' + value).join('')
-  if (!selected) pageInfo([category || (scope !== 'models' ? shelves[scope] : ''), section, ...applied.map(item => item.value)].filter(Boolean).join(' · '))
+  if (!selected) pageInfo([category || shelves[scope], section, ...applied.map(item => item.value)].filter(Boolean).join(' · '))
   sorts.featured = ranks ? 'Relevance' : 'Featured'
   order.title = 'Sort by · ' + sorts[order.value]
   order.setAttribute('aria-description', sorts[order.value])
@@ -760,7 +793,7 @@ function render(resetScroll = true, progressive = false) {
   const url = new URL(location.href)
   url.search = ''
   for (const [key, val] of Object.entries({
-    scope: scope === 'models' ? '' : scope,
+    scope: home || scope === 'models' ? '' : scope,
     category,
     section,
     q: search.value.trim(),
@@ -770,11 +803,15 @@ function render(resetScroll = true, progressive = false) {
   }
   for (const [key, value] of active) url.searchParams.set(key, value)
   for (const { facet, value } of applied) url.searchParams.append(facet.key, value)
-  if (location.href !== url.href) history.replaceState(history.state, '', url)
+  if (!home && !url.search) url.searchParams.set('scope', scope)
+  if (location.href !== url.href) {
+    if (!location.search && !selected) history.pushState(null, '', url)
+    else history.replaceState(history.state, '', url)
+  }
+  libraryQuery = url.search
   if (resetScroll && !selected) $('#results').scrollTop = 0
   families.clear()
-  showHero(scope === 'models' && order.value === 'featured' && !category && !filterCount && !ranks)
-  if (order.value === 'featured' && !section && !filterCount && !ranks && scope !== 'favorites') {
+  if (!home && order.value === 'featured' && !section && !filterCount && !ranks && scope !== 'favorites') {
     // A search, filter or explicit sort requests individual results.
     results = results.filter((m) => {
       if (!m.family) return true
@@ -869,7 +906,10 @@ function queryIndex(restore = false, progressive = false) {
   warn()
   render(!restore, progressive)
 }
-search.oninput = () => queryIndex()
+search.oninput = () => {
+  if (scope === 'home' && search.value.trim()) scope = 'models'
+  queryIndex()
+}
 
 // The first page gives the gallery a head start on loading the full catalog.
 const list = $('#assets')
@@ -895,11 +935,11 @@ async function startPage() {
   const canStart = scope !== 'favorites' && order.value === 'featured' &&
     !category && !search.value.trim() && !selections().length && !Object.keys(choices).length
   $('#count').textContent = ''
-  $('#heading').textContent = category || shelves[scope]
+  $('#heading').textContent = scope === 'home' ? 'Home' : category || shelves[scope]
   for (const [name, control] of Object.entries(controls)) pressed(control, name === scope)
   for (const b of $$('[data-scope]')) pressed(b, b.dataset.scope === scope)
   order.title = 'Sort by · ' + sorts[order.value]
-  showHero(!id && canStart && scope === 'models')
+  showHome()
   if (records.length) {
     $('#results').scrollTop = 0
     records = results = []
@@ -1050,8 +1090,7 @@ function route() {
         if ($('#refresh').disabled) pendingSlots()
       } else startPage()
       $('#results').scrollTop = scrollBefore
-      const recipe = heroLinks.find(item => item.id === current)?.link
-      const link = cards.get(current)?.querySelector('a') || recipe || $('#assets a') || search
+      const link = cards.get(current)?.querySelector('a') || $('#home:not([hidden]) a') || $('#assets a') || search
       link.focus({ preventScroll: true })
       link.scrollIntoView({ block: 'nearest' })
     }
@@ -1080,7 +1119,10 @@ function move(index) {
   history.replaceState(history.state, '', '#' + routeKey(trail[index]))
   route()
 }
-addEventListener('popstate', route)
+addEventListener('popstate', () => {
+  if (libraryQuery !== location.search) restoreLibrary()
+  route()
+})
 addEventListener('hashchange', route)
 $('#back').onclick = () => back()
 $('#previous').onclick = () => move(trailIndex() - 1)
@@ -1197,8 +1239,9 @@ function details(model, switching) {
   $('#texture-maps').inert = true
   if (model.category !== 'Materials') $('#texture-maps').hidden = true
   const parent = records.find((r) => r.id === history.state?.fromDetail)
-  $('#back span').textContent = !parent ? 'Library' : kindName(parent)
-  label($('#back'), 'Back to ' + (parent?.name || 'library') + ' (Esc)')
+  const destination = scope === 'home' ? 'Home' : 'Library'
+  $('#back span').textContent = !parent ? destination : kindName(parent)
+  label($('#back'), 'Back to ' + (parent?.name || destination.toLowerCase()) + ' (Esc)')
   const title = model.name + (model.state ? ' · ' + model.stateName : '')
   const description = model.description.startsWith(model.name + ' with a bottom-centre pivot.')
     ? 'Pivot at the centre of the base.'

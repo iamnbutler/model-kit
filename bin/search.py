@@ -156,12 +156,15 @@ def find(rows, query="", *, scope="models", category=None, section=None, tags=()
     require(scope in ("all", *SHELVES.values()), "unknown scope")
     require(origin in (None, "original", "sourced"), "unknown origin")
     require(limit >= 0 and offset >= 0, "negative limit or offset")
+    family = None
     terms = []
     for term in query.casefold().split():
         if term.startswith("state:"):
             value = check_id(term[6:])
             require(state is None or state == value, "conflicting state filters")
             state = value
+        elif term.startswith("family:"):
+            family = check_id(term[7:])
         elif term.startswith("cost:"):
             cost = term[5:]
         elif term in ("stateful", "has:states"):
@@ -211,6 +214,8 @@ def find(rows, query="", *, scope="models", category=None, section=None, tags=()
             continue
         if not kinds.issubset(row.get("sourcedInputs", [])) or any(
                 not values.issubset(row[key]) for key, values in facets.items()):
+            continue
+        if family is not None and row.get("family") != family:
             continue
         if stateful and not row.get("states"):
             continue

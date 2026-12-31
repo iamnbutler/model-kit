@@ -30,6 +30,7 @@
       <g id="i-menu"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M9 4v16"/></g>
       <g id="i-close"><path d="m6 6 12 12M6 18 18 6"/></g>
       <g id="i-search"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></g>
+      <g id="i-forward"><path d="M4 12h16m-7-7 7 7-7 7"/></g>
       <g id="i-next"><path d="m9 5 7 7-7 7"/></g>
       <g id="i-prev"><path d="m15 5-7 7 7 7"/></g>
       <g id="i-down"><path d="m6 9 6 6 6-6"/></g>
@@ -68,7 +69,7 @@
     <header class="mast">
       <div class="brand">
         <button class="icon-button" id="menu" aria-label="Show categories" title="Show categories" aria-controls="shade" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg></button>
-        <span>Model Kit</span>
+        <a id="home-link" href="./" aria-label="Model Kit home"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-box"/></svg>Model Kit</a>
       </div>
       <div class="tools">
         <div id="scope-tabs" role="group" aria-label="Browse">
@@ -86,7 +87,7 @@
     </dialog>
     <aside id="filters" aria-label="Library categories">
       <nav aria-label="Browse by category">
-        <button id="all" aria-pressed="true">Models<span class="total"></span></button>
+        <button id="all" aria-pressed="false">Models<span class="total"></span></button>
         <button id="assemblies" aria-pressed="false" title="Reusable units built from several models">Assemblies<span class="total"></span></button>
         <button id="scenes" aria-pressed="false" title="Places and staged compositions">Scenes<span class="total"></span></button>
         <button id="favorites" aria-pressed="false">Favorites<span class="total"></span></button>
@@ -130,10 +131,49 @@
       <div id="results" tabindex="-1" aria-busy="true">
         <div id="applied" hidden></div>
         <div id="sections" role="group" aria-label="Sections" hidden></div>
-        <section id="scene-hero" aria-label="Featured scenes" data-ids="willow-cove stargazers-roof window-table-carriage" hidden>
-          <div class="hero-cards"></div>
-          <a class="more-scenes" href="?scope=scenes"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-next"/></svg></a>
-        </section>
+        <div id="home" hidden>
+          <h1 class="sr-only">Model Kit</h1>
+          <template id="collection-info"><small></small><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-forward"/></svg></template>
+          <nav id="collections" aria-label="Explore the kit">
+            <a class="scenes" href="?scope=scenes">
+              <span>Scenes</span>
+              <div><img alt="" loading="lazy" src="./hero/willow-cove.webp"></div>
+            </a>
+            <a class="models" href="?scope=models">
+              <span>Models</span>
+              <div>
+                <img alt="" loading="lazy" src="./kit/originals/tw-copper-kettle/preview.webp">
+                <img alt="" loading="lazy" src="./kit/originals/lb-carrier-cycle/preview.webp">
+                <img alt="" loading="lazy" src="./kit/originals/lb-sulphur/preview.webp">
+              </div>
+            </a>
+            <a class="assemblies" href="?scope=assemblies">
+              <span>Assemblies</span>
+              <div><img alt="" loading="lazy" src="./kit/recipes/tea-service/preview.webp"></div>
+            </a>
+            <a class="materials" href="?category=Materials">
+              <span>Materials</span>
+              <div>
+                <img alt="" loading="lazy" src="./kit/originals/tw-constellation-embroidery/preview.webp">
+                <img alt="" loading="lazy" src="./kit/originals/lb-fan-mosaic/preview.webp">
+                <img alt="" loading="lazy" src="./kit/originals/tw-herringbone-tweed/preview.webp">
+              </div>
+            </a>
+            <a class="backdrops" href="?category=Backdrops">
+              <span>Backdrops</span>
+              <div><img alt="" loading="lazy" src="./kit/recipes/lb-alpine-pass/preview.webp"></div>
+            </a>
+            <a class="buildings" href="?category=Buildings">
+              <span>Buildings</span>
+              <div><img alt="" loading="lazy" src="./kit/originals/tw-timber-watermill/preview.webp"></div>
+            </a>
+            <a class="nature" href="?category=Nature">
+              <span>Nature</span>
+              <div><img alt="" loading="lazy" src="./kit/originals/tw-pink-blossom-tree/preview.webp"></div>
+            </a>
+          </nav>
+          <h2 id="featured-title">Featured assets</h2>
+        </div>
         <div class="empty" id="empty" role="status" hidden>
           <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-box"/></svg><h2></h2><p></p>
           <button class="action" hidden></button>

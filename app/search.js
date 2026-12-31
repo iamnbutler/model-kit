@@ -32,14 +32,15 @@ export function indexCatalog(rows) {
   })
   return function search(query) {
     const results = []
-    let state = null, cost = null, stateful = false
+    let state = null, cost = null, stateful = false, family = null
     const terms = []
     for (const word of query.toLowerCase().split(/\s+/)) {
       if (word.startsWith('state:')) {
         const id = word.slice(6)
         if (!id || (state && state !== id)) return { state: null, ids: [] }
         state = id
-      } else if (word === 'has:states' || word === 'stateful') stateful = true
+      } else if (word.startsWith('family:')) family = word.slice(7)
+      else if (word === 'has:states' || word === 'stateful') stateful = true
       else if (word.startsWith('cost:')) cost = word.slice(5)
       else terms.push(word)
     }
@@ -51,6 +52,7 @@ export function indexCatalog(rows) {
     for (const { row, fields, alternatives } of entries) {
       if (origin && (origin === 'sourced') !== (row.origin !== 'original')) continue
       if (!kinds.every((kind) => row.sourcedInputs?.includes(kind))) continue
+      if (family !== null && row.family !== family) continue
       if (stateful && !row.states) continue
       const view = state ? row.states?.find((s) => s.id === state) : row
       if (!view) continue

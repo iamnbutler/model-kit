@@ -5,7 +5,9 @@ import subprocess
 import sys
 import unittest
 from collections import Counter
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import parse_qsl, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "bin"))
@@ -19,6 +21,47 @@ class Organization(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.rows = catalog.load()
+
+    def test_home_collections_and_artwork(self):
+        class Collections(HTMLParser):
+            inside = False
+
+            def handle_starttag(self, tag, attrs):
+                data = dict(attrs)
+                if data.get("id") == "home-link":
+                    self.home = data["href"]
+                if data.get("id") == "collections":
+                    self.inside = True
+                if self.inside and tag == "a":
+                    destinations.append(data["href"])
+                if self.inside and tag == "img":
+                    artwork.append(data["src"])
+
+            def handle_endtag(self, tag):
+                if tag == "nav":
+                    self.inside = False
+
+        destinations, artwork = [], []
+        parser = Collections()
+        parser.feed((ROOT / "app/index.html").read_text())
+        self.assertEqual(parser.home, "./")
+        for target in ("?scope=models", "?scope=assemblies", "?scope=scenes",
+                       "?category=Materials", "?category=Backdrops"):
+            self.assertIn(target, destinations)
+        for url in destinations:
+            self.assertTrue(search.find(self.rows, **dict(parse_qsl(urlsplit(url).query))), url)
+        self.assertGreaterEqual(len(artwork), len(destinations))
+        previews = {server.links(row)["thumbnail"] for row in self.rows.values()}
+        for src in artwork:
+            if src.startswith("./kit/"):
+                self.assertIn(src[1:], previews)
+            else:
+                self.assertTrue((ROOT / "app" / src).is_file(), src)
+
+    def test_family_search_expands_the_group_without_a_subject_tag(self):
+        rows = search.find(self.rows, "family:double-six", limit=0)
+        self.assertEqual(len(rows), 28)
+        self.assertTrue(all(row["family"] == "double-six" and "double-six" not in row["tags"] for row in rows))
 
     def test_shelves_partition_the_catalog(self):
         found = Counter()
