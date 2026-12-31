@@ -1,0 +1,53 @@
+{
+  "id": "overnight-bell-buoy",
+  "name": "Bell buoy",
+  "category": "Waterfront",
+  "kind": "model",
+  "origin": "original",
+  "tags": [
+    "buoy",
+    "bell",
+    "brass",
+    "float",
+    "beacon",
+    "harbour",
+    "river",
+    "navigation",
+    "lantern",
+    "signal",
+    "yellow",
+    "animation",
+    "low-poly",
+    "oxbow"
+  ],
+  "scale": "Metres, Y up.",
+  "description": "A brass bell hangs under a blue iron arch above a planked deck. A grab line circles the butter yellow and ivory float. Faces +X with the pivot at the centre of the waterline.",
+  "summary": "The toll clip swings the bell and clapper on separate pivots for 1.6 seconds.",
+  "source": "Overnight",
+  "credit": "Overnight (OpenAI Codex)",
+  "createdFor": "Overnight",
+  "creatorModel": "6.3 Astra",
+  "provenance": "Original procedural geometry, colours and animation made for Overnight. No external assets.",
+  "license": "CC0-1.0",
+  "preview": {
+    "azimuth": 69,
+    "elevation": 14
+  },
+  "defaultState": "day",
+  "states": [
+    {
+      "id": "day",
+      "name": "Daylight",
+      "description": "A turquoise stepped lens crowns the frame."
+    },
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "The beacon glows warm amber. The pivot, geometry and toll are unchanged."
+    }
+  ],
+  "references": [
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/overnight/riverworks"
+  ],
+  "notes": "Place the pivot at the waterline with +Y up and +X forward. In Godot 4.7.2, enable Use as Albedo under Vertex Color on the Waxed wood material."
+}

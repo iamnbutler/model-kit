@@ -1,0 +1,53 @@
+{
+  "id": "overnight-river-otter",
+  "kind": "model",
+  "origin": "original",
+  "name": "River otter",
+  "category": "Nature",
+  "section": "Wildlife",
+  "tags": [
+    "otter",
+    "river",
+    "pond",
+    "mammal",
+    "animal",
+    "wildlife",
+    "swimming",
+    "paddling",
+    "whiskers",
+    "rescue",
+    "neckerchief",
+    "animation",
+    "low-poly",
+    "oxbow"
+  ],
+  "scale": "Metres, Y up.",
+  "description": "A chestnut river otter with a cream bib, pale whiskers and a long tapering tail. The pivot sits at the waterline through the ribcage. Faces +X.",
+  "source": "Overnight",
+  "credit": "Overnight (OpenAI Codex)",
+  "createdFor": "Overnight",
+  "creatorModel": "6.3 Astra",
+  "provenance": "Original procedural geometry, vertex colours and motion made for Overnight. No external assets.",
+  "license": "CC0-1.0",
+  "summary": "Four strokes and a blink in a 3.2 second loop. Move the origin along +X as the tail sweeps and the paws paddle.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 20
+  },
+  "defaultState": "natural",
+  "states": [
+    {
+      "id": "natural",
+      "name": "Natural",
+      "description": "A chestnut river otter with a cream bib, pale whiskers and a long tapering tail. The pivot sits at the waterline through the ribcage. Faces +X."
+    },
+    {
+      "id": "rescue",
+      "name": "Rescue",
+      "description": "A brass clasp holds a vermilion neckerchief with a buttercream stripe. Both ends flutter as the otter swims. Faces +X with the same pivot at the waterline."
+    }
+  ],
+  "references": [
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/overnight/river-otter"
+  ]
+}

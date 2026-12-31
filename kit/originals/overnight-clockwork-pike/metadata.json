@@ -1,0 +1,40 @@
+{
+  "id": "overnight-clockwork-pike",
+  "name": "Clockwork pike",
+  "category": "Games",
+  "kind": "model",
+  "origin": "original",
+  "tags": [
+    "pike",
+    "fish",
+    "wind-up",
+    "clockwork",
+    "toy",
+    "mechanical",
+    "brass",
+    "key",
+    "enamel",
+    "red",
+    "river",
+    "animation",
+    "low-poly",
+    "oxbow"
+  ],
+  "scale": "Metres, Y up.",
+  "description": "A wind-up pike with a double-loop key, crimson enamel and a forked tail. The two rows of ivory teeth close like a pair of shears. Faces +X with the pivot at the waterline midway along the body.",
+  "summary": "Loop swim for a tail stroke and a turn of the key every 0.8 seconds. Play nip for a half-second warning and snap on the two jaw hinges.",
+  "source": "Overnight",
+  "credit": "Overnight (OpenAI Codex)",
+  "createdFor": "Overnight",
+  "creatorModel": "6.3 Astra",
+  "provenance": "Original procedural geometry, colours and animation made for Overnight. No external assets.",
+  "license": "CC0-1.0",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 7
+  },
+  "references": [
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/overnight/riverworks"
+  ],
+  "notes": "In Godot 4.7.2, enable Use as Albedo under Vertex Color on the Kiln enamel material. Set the swim clip to loop for continuous motion."
+}
