@@ -24,7 +24,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "Adapted from World Kit 1.7.0 (pig_pen_a). Built a standalone pig with two coat patterns so it can stand in any size of pen. Editable source in builders/models/farmyard.py.",
+  "provenance": "Adapted from World Kit 1.7.0 (pig_pen_a). Built a standalone pig with two coat patterns so it can stand in any size of pen. Remodelled with rounded forms and painted detail. Editable source in builders/models/farmyard.py.",
   "preview": {
     "azimuth": 48,
     "elevation": 17
@@ -46,5 +46,6 @@
       "name": "Spotted",
       "description": "A cream coat with dark ears and broad chocolate patches."
     }
-  ]
+  ],
+  "creatorModel": "5.6 Opus"
 }
