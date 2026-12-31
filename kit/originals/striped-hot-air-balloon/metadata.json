@@ -5,12 +5,12 @@
   "scale": "Metres, Y up.",
   "credit": "Original miniature studies, Opus 5.5",
   "createdFor": "Isometric world studies",
-  "creatorModel": "5.5 Opus",
+  "creatorModel": "5.6 Opus",
   "summary": "Original procedural shapes and colours.",
   "name": "Striped hot air balloon",
   "category": "Transport",
   "section": "Aircraft",
-  "description": "A miniature balloon with red and cream panels, a deep blue skirt and a suspended wooden basket. Origin under the basket.",
+  "description": "A miniature balloon with red and cream panels, a deep blue skirt and a suspended wicker basket. Origin under the basket.",
   "tags": [
     "hot-air-balloon"
   ],
@@ -20,10 +20,10 @@
     "wicker"
   ],
   "styles": [
-    "low-poly"
+    "stylized"
   ],
   "source": "Isometric world studies",
-  "provenance": "Isolated the original numeric drawing and solid finishes. One miniature drawing unit is treated as one metre. Kept the painted vertex colours. Closed the small apex gap, extended the four suspension lines into the envelope and left out the tether, flag and billboard glow.",
+  "provenance": "Reworked from the balloon in the original miniature study. One drawing unit is treated as one metre. Remodelled with rounded forms and painted detail. Editable source in builders/models/brassware.py.",
   "preview": {
     "azimuth": 24,
     "elevation": 9
