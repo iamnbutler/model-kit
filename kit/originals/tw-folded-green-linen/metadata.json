@@ -15,15 +15,16 @@
   "styles": [
     "stylized"
   ],
-  "description": "Folded green linen with a bottom-centre pivot. 33.3 × 5 × 29.8 cm (width, height, depth).",
+  "description": "Folded green linen with a bottom-centre pivot. 32.9 × 5.1 × 29.4 cm (width, height, depth).",
   "source": "Thimblewick",
   "credit": "Thimblewick workshop",
-  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose. Remodelled with rounded forms and painted detail. Editable source in builders/models/turnery.py.",
   "preview": {
     "azimuth": 27,
     "elevation": 49
   },
   "license": "CC0-1.0",
   "createdFor": "Thimblewick",
-  "summary": "Original procedural shape and colours."
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "5.6 Opus"
 }
