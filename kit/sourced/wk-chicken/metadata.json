@@ -24,7 +24,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "Adapted from World Kit 1.7.0 (chickens_a, coop_a). Separated the chickens into single birds with crests, wattles, layered wings and swept tails. Editable source in builders/models/farmyard.py.",
+  "provenance": "Adapted from World Kit 1.7.0 (chickens_a, coop_a). Separated the chickens into single birds with crests, wattles, layered wings and swept tails. Remodelled with rounded forms and painted detail. Editable source in builders/models/menagerie.py.",
   "preview": {
     "azimuth": 53,
     "elevation": 17
@@ -44,12 +44,13 @@
     {
       "id": "cream",
       "name": "Cream hen",
-      "description": "A pale hen with dark-tipped tail feathers."
+      "description": "A pale hen with dark, pale-edged tail feathers."
     },
     {
       "id": "rooster",
       "name": "Rooster",
       "description": "An upright cockerel with a copper bib and curved green tail feathers."
     }
-  ]
+  ],
+  "creatorModel": "5.6 Opus"
 }
