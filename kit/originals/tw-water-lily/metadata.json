@@ -18,7 +18,7 @@
   "createdFor": "Thimblewick",
   "credit": "Thimblewick workshop",
   "summary": "Original procedural shape and colours.",
-  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Remodelled with rounded forms and painted detail. Editable source in builders/models/potting_bench.py.",
   "preview": {
     "azimuth": 25,
     "elevation": 41
@@ -36,5 +36,6 @@
       "name": "Leaf only",
       "description": "A notched leaf without the flower."
     }
-  ]
+  ],
+  "creatorModel": "5.6 Opus"
 }
