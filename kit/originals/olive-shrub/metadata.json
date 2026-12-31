@@ -11,13 +11,12 @@
     "olive"
   ],
   "styles": [
-    "low-poly",
     "stylized"
   ],
-  "description": "Olive shrub with a bottom-centre pivot. 113.3 × 69.1 × 99 cm (width, height, depth).",
+  "description": "Olive shrub with a bottom-centre pivot. 118.2 × 69.5 × 103.8 cm (width, height, depth).",
   "source": "Isometric world studies",
   "credit": "Original miniature studies, astra-6-3",
-  "provenance": "Procedural geometry and colours. Static pose, with scene animation and light effects removed.",
+  "provenance": "Procedural geometry and colours. Static pose, with scene animation and light effects removed. Remodelled with rounded forms and painted detail. Editable source in builders/models/canopy.py.",
   "preview": {
     "azimuth": 26,
     "elevation": 21
@@ -25,5 +24,5 @@
   "license": "CC0-1.0",
   "createdFor": "Isometric world studies",
   "summary": "Original procedural shape and colours.",
-  "creatorModel": "6.3 Astra"
+  "creatorModel": "5.6 Opus"
 }
