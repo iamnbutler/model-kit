@@ -5,12 +5,12 @@
   "scale": "Metres, Y up.",
   "credit": "Original miniature studies, Opus 5.5",
   "createdFor": "Isometric world studies",
-  "creatorModel": "5.5 Opus",
+  "creatorModel": "5.6 Opus",
   "summary": "Original procedural shapes and colours.",
   "name": "Iron hoop barrel",
   "category": "Containers",
   "section": "Barrels & buckets",
-  "description": "A tapered ten-sided wooden barrel with two dark hoops. Bottom centre pivot, 80 cm high.",
+  "description": "A bulging stave barrel with two riveted iron hoops and a bung. Bottom centre pivot, 80 cm high.",
   "tags": [
     "barrel"
   ],
@@ -19,10 +19,10 @@
     "iron"
   ],
   "styles": [
-    "low-poly"
+    "stylized"
   ],
   "source": "Isometric world studies",
-  "provenance": "Isolated the original numeric drawing and solid finishes. One miniature drawing unit is treated as one metre.",
+  "provenance": "Reworked from the barrel in the original miniature study. One drawing unit is treated as one metre. Remodelled with rounded forms and painted detail. Editable source in builders/models/turnery.py.",
   "preview": {
     "azimuth": 26,
     "elevation": 24
