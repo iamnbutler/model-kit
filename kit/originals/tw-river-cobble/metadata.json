@@ -15,15 +15,16 @@
   "styles": [
     "stylized"
   ],
-  "description": "A low faceted river stone.",
+  "description": "A low, water-worn river stone with pale quartz seams.",
   "source": "Thimblewick",
   "createdFor": "Thimblewick",
   "credit": "Thimblewick workshop",
   "summary": "Original procedural shape and colours.",
-  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects.",
+  "provenance": "Sculpted from the original procedural geometry and vertex colours. Removed scene lighting, interactive effects and surrounding objects. Remodelled with rounded forms and painted detail. Editable source in builders/models/quayside.py.",
   "preview": {
     "azimuth": 25,
     "elevation": 32
   },
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "creatorModel": "5.6 Opus"
 }
