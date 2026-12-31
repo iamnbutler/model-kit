@@ -323,6 +323,7 @@ def metadata(info):
         "origin": "original",
         "source": "Thimblewick",
         "credit": "Thimblewick workshop",
+        "license": "CC0-1.0",
         "createdFor": "Thimblewick",
         "scale": "Metres, Y up.",
         "sourcedInputs": [],
