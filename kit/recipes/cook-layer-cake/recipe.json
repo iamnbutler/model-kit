@@ -1,0 +1,264 @@
+{
+  "id": "cook-layer-cake",
+  "name": "Layer cake",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "cake"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "Two sponges with pink frosting and halved strawberries.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 26
+  },
+  "parts": [
+    {
+      "id": "cook-sponge",
+      "state": "baked",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-frosting",
+      "state": "strawberry",
+      "translation": [
+        0.0,
+        0.07,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-sponge",
+      "state": "baked",
+      "translation": [
+        0.0,
+        0.09,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.42261826,
+        0.0,
+        0.90630779
+      ]
+    },
+    {
+      "id": "cook-frosting",
+      "state": "strawberry",
+      "translation": [
+        0.0,
+        0.16,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.34202014,
+        0.0,
+        0.93969262
+      ]
+    },
+    {
+      "id": "cook-cake-topper",
+      "state": "strawberries",
+      "translation": [
+        0.0,
+        0.192,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "strawberry",
+  "states": [
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "description": "Two sponges with pink frosting and halved strawberries.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 26
+      }
+    },
+    {
+      "id": "birthday",
+      "name": "Birthday",
+      "description": "Vanilla frosting and five lit candles.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 22
+      },
+      "parts": [
+        {
+          "id": "cook-sponge",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-frosting",
+          "state": "vanilla",
+          "translation": [
+            0.0,
+            0.07,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-sponge",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.09,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.42261826,
+            0.0,
+            0.90630779
+          ]
+        },
+        {
+          "id": "cook-frosting",
+          "state": "vanilla",
+          "translation": [
+            0.0,
+            0.16,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ]
+        },
+        {
+          "id": "cook-cake-topper",
+          "state": "candles",
+          "translation": [
+            0.0,
+            0.18,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chocolate",
+      "name": "Chocolate cherry",
+      "description": "Three layers of chocolate frosting under a ring of cherries.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 22
+      },
+      "parts": [
+        {
+          "id": "cook-sponge",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-frosting",
+          "state": "chocolate",
+          "translation": [
+            0.0,
+            0.07,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-sponge",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.09,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.42261826,
+            0.0,
+            0.90630779
+          ]
+        },
+        {
+          "id": "cook-frosting",
+          "state": "chocolate",
+          "translation": [
+            0.0,
+            0.16,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ]
+        },
+        {
+          "id": "cook-sponge",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.18,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.76604444,
+            0.0,
+            0.64278761
+          ]
+        },
+        {
+          "id": "cook-frosting",
+          "state": "chocolate",
+          "translation": [
+            0.0,
+            0.25,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.64278761,
+            0.0,
+            0.76604444
+          ]
+        },
+        {
+          "id": "cook-cake-topper",
+          "state": "cherries",
+          "translation": [
+            0.0,
+            0.282,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

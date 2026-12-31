@@ -1,0 +1,40 @@
+{
+  "id": "cook-potato",
+  "name": "Potato",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "potato"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A lumpy brown potato lying on its side.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 28
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A lumpy brown potato lying on its side."
+    },
+    {
+      "id": "peeled",
+      "name": "Peeled",
+      "description": "The same potato with its skin off."
+    }
+  ]
+}

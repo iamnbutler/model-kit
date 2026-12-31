@@ -1,0 +1,29 @@
+{
+  "id": "cook-order-tablet",
+  "name": "Order tablet",
+  "kind": "model",
+  "category": "Equipment",
+  "section": "Shop fittings",
+  "tags": [
+    "order-screen"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A touchscreen in an oak frame on a teal stand. The screen lists four dishes with the first two ticked.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 18
+  }
+}

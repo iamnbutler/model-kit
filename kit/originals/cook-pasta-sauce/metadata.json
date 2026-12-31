@@ -1,0 +1,50 @@
+{
+  "id": "cook-pasta-sauce",
+  "name": "Pasta sauce",
+  "kind": "model",
+  "category": "Food",
+  "section": "Condiments",
+  "tags": [
+    "pasta-sauce"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Tomato sauce with a basil leaf.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 46
+  },
+  "defaultState": "tomato",
+  "states": [
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "description": "Tomato sauce with a basil leaf."
+    },
+    {
+      "id": "bolognese",
+      "name": "Bolognese",
+      "description": "Rich meat sauce."
+    },
+    {
+      "id": "pesto",
+      "name": "Pesto",
+      "description": "Green pesto with pine nuts."
+    },
+    {
+      "id": "carbonara",
+      "name": "Carbonara",
+      "description": "Creamy, with crisp bacon and pepper."
+    }
+  ]
+}

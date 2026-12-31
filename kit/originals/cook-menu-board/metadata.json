@@ -1,0 +1,53 @@
+{
+  "id": "cook-menu-board",
+  "name": "Menu board",
+  "kind": "model",
+  "category": "Signs & decor",
+  "section": "Signs",
+  "tags": [
+    "menu-board"
+  ],
+  "materials": [
+    "wood",
+    "slate"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "An oak A-board with a burger chalked on both sides.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 14
+  },
+  "defaultState": "burger",
+  "states": [
+    {
+      "id": "burger",
+      "name": "Burger",
+      "description": "An oak A-board with a burger chalked on both sides."
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "description": "The same board with a slice of pizza."
+    },
+    {
+      "id": "noodles",
+      "name": "Noodles",
+      "description": "The same board with a steaming bowl of noodles."
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "description": "The same board with a fish."
+    }
+  ]
+}

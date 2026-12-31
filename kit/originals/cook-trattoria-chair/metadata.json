@@ -1,0 +1,30 @@
+{
+  "id": "cook-trattoria-chair",
+  "name": "Rush-seat chair",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Seating",
+  "tags": [
+    "dining-chair"
+  ],
+  "materials": [
+    "wood",
+    "straw"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dining.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A dark ladder-back chair with a woven rush seat 0.45 m high. Faces +Z.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 20
+  }
+}

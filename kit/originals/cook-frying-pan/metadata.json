@@ -1,0 +1,30 @@
+{
+  "id": "cook-frying-pan",
+  "name": "Frying pan",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cooking",
+  "tags": [
+    "frying-pan"
+  ],
+  "materials": [
+    "iron",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tools.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A deep red enamel pan with a dark cooking surface and an oak handle along +Z. Holds one burger patty or two fried eggs.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 40
+  }
+}

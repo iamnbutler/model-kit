@@ -1,0 +1,62 @@
+{
+  "id": "cook-cheese",
+  "name": "Cheese",
+  "kind": "model",
+  "category": "Food",
+  "section": "Eggs & dairy",
+  "tags": [
+    "cheese"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A wedge with holes and a red wax rind.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "defaultState": "block",
+  "states": [
+    {
+      "id": "block",
+      "name": "Block",
+      "description": "A wedge with holes and a red wax rind."
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "A square slice, one layer of a burger.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 44
+      }
+    },
+    {
+      "id": "melted",
+      "name": "Melted",
+      "description": "The same slice softened over what is below it.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 44
+      }
+    },
+    {
+      "id": "grated",
+      "name": "Grated",
+      "description": "A heap of grated cheese.",
+      "preview": {
+        "azimuth": 26,
+        "elevation": 24
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cook-dishwasher",
+  "name": "Dishwasher",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Washing up",
+  "tags": [
+    "dishwasher"
+  ],
+  "materials": [
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A pass-through washer with its steel hood down. The hood lifts in the Open hood clip.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 20
+  },
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A pass-through washer with its steel hood down. The hood lifts in the Open hood clip."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Hood up, with a rack ready at 0.92 m."
+    },
+    {
+      "id": "running",
+      "name": "Running",
+      "description": "Steam curls from the hood while it runs."
+    }
+  ]
+}

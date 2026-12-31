@@ -1,0 +1,42 @@
+{
+  "id": "cook-plate",
+  "name": "Dinner plate",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Tableware",
+  "tags": [
+    "plate"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Cream china with a broad blue rim. Food sits in the flat well, 0.38 m across at 0.022 m.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 42
+  },
+  "defaultState": "clean",
+  "states": [
+    {
+      "id": "clean",
+      "name": "Clean",
+      "description": "Cream china with a broad blue rim. Food sits in the flat well, 0.38 m across at 0.022 m."
+    },
+    {
+      "id": "dirty",
+      "name": "Dirty",
+      "description": "The plate after supper, with sauce, crumbs and a scrap of lettuce."
+    }
+  ]
+}

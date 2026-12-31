@@ -1,0 +1,58 @@
+{
+  "id": "cook-wall-post",
+  "name": "Restaurant wall post",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Walls",
+  "tags": [
+    "wall",
+    "post"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_rooms.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Cream tiles with a teal band under mint paint. A 0.17 m square post that covers a corner or the end of a run.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 14
+  },
+  "defaultState": "tiled-kitchen",
+  "states": [
+    {
+      "id": "tiled-kitchen",
+      "name": "Tiled kitchen",
+      "description": "Cream tiles with a teal band under mint paint. A 0.17 m square post that covers a corner or the end of a run."
+    },
+    {
+      "id": "trattoria",
+      "name": "Trattoria",
+      "description": "Warm plaster over a terracotta dado with a painted olive border. A 0.17 m square post that covers a corner or the end of a run."
+    },
+    {
+      "id": "diner",
+      "name": "Diner",
+      "description": "Chequered tiles, turquoise beadboard and cream paint with chrome trim. A 0.17 m square post that covers a corner or the end of a run."
+    },
+    {
+      "id": "noodle",
+      "name": "Noodle",
+      "description": "Walnut slats under pale plaster, framed in dark timber. A 0.17 m square post that covers a corner or the end of a run."
+    },
+    {
+      "id": "harbour",
+      "name": "Harbour",
+      "description": "White shiplap over navy boards with a rope rail. A 0.17 m square post that covers a corner or the end of a run."
+    }
+  ]
+}

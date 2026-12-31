@@ -1,0 +1,30 @@
+{
+  "id": "cook-flower-jug",
+  "name": "Flower jug",
+  "kind": "model",
+  "category": "Containers",
+  "section": "Vases",
+  "tags": [
+    "jug",
+    "flower"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A blue banded jug of daisies and lavender. Stands on a table or windowsill.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 14
+  }
+}

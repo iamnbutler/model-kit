@@ -1,0 +1,45 @@
+{
+  "id": "cook-basil",
+  "name": "Basil",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "basil",
+    "herb"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A leafy sprig.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 34
+  },
+  "defaultState": "sprig",
+  "states": [
+    {
+      "id": "sprig",
+      "name": "Sprig",
+      "description": "A leafy sprig."
+    },
+    {
+      "id": "leaves",
+      "name": "Leaves",
+      "description": "Three leaves to finish a dish.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    }
+  ]
+}

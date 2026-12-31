@@ -1,0 +1,29 @@
+{
+  "id": "cook-diner-table",
+  "name": "Diner table",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Tables & desks",
+  "tags": [
+    "dining-table"
+  ],
+  "materials": [
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dining.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Cream laminate flecked with boomerangs, inside a grooved chrome edge on a chrome pedestal. Seats two along Z, or slide a booth to each side.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 26
+  }
+}

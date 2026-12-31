@@ -1,0 +1,46 @@
+{
+  "id": "cook-sponge",
+  "name": "Sponge cake",
+  "kind": "model",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "cake",
+    "sponge"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_bakes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Smooth batter. Pour it into the cake tin.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 32
+  },
+  "defaultState": "raw",
+  "states": [
+    {
+      "id": "raw",
+      "name": "Raw",
+      "description": "Smooth batter. Pour it into the cake tin."
+    },
+    {
+      "id": "baked",
+      "name": "Baked",
+      "description": "One golden layer, turned out of the tin."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Cracked and black."
+    }
+  ]
+}

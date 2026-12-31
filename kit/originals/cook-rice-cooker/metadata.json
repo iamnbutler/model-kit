@@ -1,0 +1,43 @@
+{
+  "id": "cook-rice-cooker",
+  "name": "Rice cooker",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Appliances",
+  "tags": [
+    "rice-cooker"
+  ],
+  "materials": [
+    "enamel",
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_gadgets.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A cream rice cooker with a teal band and a domed lid. The Open clip tips the lid back.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 26
+  },
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A cream rice cooker with a teal band and a domed lid. The Open clip tips the lid back."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The lid is back over a pot of fluffy rice. The top socket is the surface of the rice."
+    }
+  ]
+}

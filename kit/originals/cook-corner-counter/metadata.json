@@ -1,0 +1,58 @@
+{
+  "id": "cook-corner-counter",
+  "name": "Plain counter block",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "kitchen-counter",
+    "island"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_counters.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Teal paint, a planked oak top and brass knobs. Plain panels on all four sides, for corners and islands.",
+  "preview": {
+    "azimuth": 36,
+    "elevation": 27
+  },
+  "defaultState": "teal",
+  "states": [
+    {
+      "id": "teal",
+      "name": "Teal",
+      "description": "Teal paint, a planked oak top and brass knobs. Plain panels on all four sides, for corners and islands."
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "description": "Olive paint, a veined marble top and brass cup handles. Plain panels on all four sides, for corners and islands."
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "description": "Cherry red with cream panels, a steel top and grooved chrome trim. Plain panels on all four sides, for corners and islands."
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "description": "Navy boarding under a white tiled top with an oak lip. Plain panels on all four sides, for corners and islands."
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "description": "Dark walnut slats, a near-black timber top and iron rings. Plain panels on all four sides, for corners and islands."
+    }
+  ]
+}

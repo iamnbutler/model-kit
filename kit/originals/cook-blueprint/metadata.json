@@ -1,0 +1,42 @@
+{
+  "id": "cook-blueprint",
+  "name": "Equipment blueprint",
+  "kind": "model",
+  "category": "Stationery",
+  "section": "Charts & maps",
+  "tags": [
+    "blueprint"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A blue plan rolled up and tied with cord, ready to carry.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 34
+  },
+  "defaultState": "rolled",
+  "states": [
+    {
+      "id": "rolled",
+      "name": "Rolled",
+      "description": "A blue plan rolled up and tied with cord, ready to carry."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Unrolled to show a cooker drawn in white line."
+    }
+  ]
+}

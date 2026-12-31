@@ -1,0 +1,47 @@
+{
+  "id": "cook-mixing-bowl",
+  "name": "Mixing bowl",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cooking",
+  "tags": [
+    "mixing-bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tools.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A big cream bowl with blue bands and a pouring lip on +X.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 36
+  },
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "A big cream bowl with blue bands and a pouring lip on +X."
+    },
+    {
+      "id": "batter",
+      "name": "Batter",
+      "description": "Half full of pancake batter."
+    },
+    {
+      "id": "dough",
+      "name": "Dough",
+      "description": "A soft ball of dough proving in the bowl."
+    }
+  ]
+}

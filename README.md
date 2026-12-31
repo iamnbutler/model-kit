@@ -97,6 +97,23 @@ Choose **Terrain** for hills, cliffs, caves, shorelines, water and ground surfac
   <a href="kit/recipes/lb-beaver-lake/"><img src="kit/recipes/lb-beaver-lake/preview.webp" width="32%" alt="Beaver lodge inside four joined shore corners"></a>
 </p>
 
+## Cooking game
+
+A set for a cooking game in the spirit of a busy shared kitchen: modular counters and stations, ingredients that go from raw to cooked to burnt, dishes that stack from parts, four themed dining rooms, and chefs and guests with looping clips. Everything fits a 1 m grid. See the [placement guide](kit/README.md#cooking-game).
+
+<p>
+  <a href="kit/recipes/cook-restaurant/"><img src="kit/recipes/cook-restaurant/preview.webp" width="32%" alt="Breakfast café with animal chefs at the counters and guests at checked tables"></a>
+  <a href="kit/recipes/cook-burger/"><img src="kit/recipes/cook-burger/states/apart.webp" width="32%" alt="Seven burger layers floating apart"></a>
+  <a href="kit/recipes/cook-avocado-breakfast/"><img src="kit/recipes/cook-avocado-breakfast/preview.webp" width="32%" alt="Avocado toast, scrambled eggs, mushrooms and orange juice"></a>
+</p>
+
+```sh
+./bin/models search "cooking game" --scope all
+./bin/models search --category Kitchen --section "Counters & stations"
+./bin/models search "cooking game" --state burnt
+./bin/models pack cook-restaurant --state diner -o diner.zip
+```
+
 ## Add a model
 
 Put a GLB, a WebP still and a `metadata.json` like this together. A transparent 500 × 400 image works well in the grid.

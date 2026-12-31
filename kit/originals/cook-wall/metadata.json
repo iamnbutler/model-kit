@@ -1,0 +1,60 @@
+{
+  "id": "cook-wall",
+  "name": "Restaurant wall",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Walls",
+  "tags": [
+    "wall",
+    "restaurant"
+  ],
+  "materials": [
+    "plaster",
+    "wood",
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_rooms.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Cream tiles with a teal band under mint paint. A 1 m length, 2.2 m high and 0.12 m thick, finished on both sides.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 16
+  },
+  "defaultState": "tiled-kitchen",
+  "states": [
+    {
+      "id": "tiled-kitchen",
+      "name": "Tiled kitchen",
+      "description": "Cream tiles with a teal band under mint paint. A 1 m length, 2.2 m high and 0.12 m thick, finished on both sides."
+    },
+    {
+      "id": "trattoria",
+      "name": "Trattoria",
+      "description": "Warm plaster over a terracotta dado with a painted olive border. A 1 m length, 2.2 m high and 0.12 m thick, finished on both sides."
+    },
+    {
+      "id": "diner",
+      "name": "Diner",
+      "description": "Chequered tiles, turquoise beadboard and cream paint with chrome trim. A 1 m length, 2.2 m high and 0.12 m thick, finished on both sides."
+    },
+    {
+      "id": "noodle",
+      "name": "Noodle",
+      "description": "Walnut slats under pale plaster, framed in dark timber. A 1 m length, 2.2 m high and 0.12 m thick, finished on both sides."
+    },
+    {
+      "id": "harbour",
+      "name": "Harbour",
+      "description": "White shiplap over navy boards with a rope rail. A 1 m length, 2.2 m high and 0.12 m thick, finished on both sides."
+    }
+  ]
+}

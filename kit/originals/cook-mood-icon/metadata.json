@@ -1,0 +1,51 @@
+{
+  "id": "cook-mood-icon",
+  "name": "Mood icon",
+  "kind": "model",
+  "category": "Games",
+  "section": "Game pieces",
+  "tags": [
+    "mood",
+    "emoji"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_effects.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A smiling yellow face, 0.26 m across, bobbing above the pivot. It faces +Z.",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 6
+  },
+  "defaultState": "happy",
+  "states": [
+    {
+      "id": "happy",
+      "name": "Happy",
+      "description": "A smiling yellow face, 0.26 m across, bobbing above the pivot. It faces +Z."
+    },
+    {
+      "id": "impatient",
+      "name": "Impatient",
+      "description": "An orange face with a flat mouth and a bead of sweat."
+    },
+    {
+      "id": "angry",
+      "name": "Angry",
+      "description": "A red face with heavy brows and two puffs of steam."
+    },
+    {
+      "id": "love",
+      "name": "Love",
+      "description": "A pink heart that beats."
+    }
+  ]
+}

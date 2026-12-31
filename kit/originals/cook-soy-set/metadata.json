@@ -1,0 +1,31 @@
+{
+  "id": "cook-soy-set",
+  "name": "Soy and chopstick tray",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Tableware",
+  "tags": [
+    "soy-sauce",
+    "chopsticks"
+  ],
+  "materials": [
+    "lacquer",
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A lacquer tray with a red-capped soy bottle, a cup of chopsticks and a small dish. Stands on a table or bar.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 26
+  }
+}

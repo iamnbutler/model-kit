@@ -1,0 +1,28 @@
+{
+  "id": "cook-dust-puff",
+  "name": "Footstep dust",
+  "kind": "model",
+  "category": "Effects",
+  "section": "Smoke & steam",
+  "tags": [
+    "dust",
+    "footstep"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_effects.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Five small puffs kicked outwards along the floor in a 0.6 second loop.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 24
+  }
+}

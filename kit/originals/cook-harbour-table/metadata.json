@@ -1,0 +1,31 @@
+{
+  "id": "cook-harbour-table",
+  "name": "Barrel table",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Tables & desks",
+  "tags": [
+    "dining-table",
+    "barrel"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dining.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A round boarded top edged in rope, set on an old brass-hooped barrel. A faded compass is painted in the middle.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 26
+  }
+}

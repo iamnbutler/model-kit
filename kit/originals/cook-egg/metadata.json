@@ -1,0 +1,89 @@
+{
+  "id": "cook-egg",
+  "name": "Egg",
+  "kind": "model",
+  "category": "Food",
+  "section": "Eggs & dairy",
+  "tags": [
+    "egg"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A speckled brown egg.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 28
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A speckled brown egg."
+    },
+    {
+      "id": "cracked",
+      "name": "Cracked",
+      "description": "Raw yolk and clear white, fresh in the pan.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 44
+      }
+    },
+    {
+      "id": "fried",
+      "name": "Fried",
+      "description": "Set white with a crisp frill and a runny yolk.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 44
+      }
+    },
+    {
+      "id": "boiled",
+      "name": "Boiled",
+      "description": "Two halves with jammy yolks.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 28
+      }
+    },
+    {
+      "id": "beaten",
+      "name": "Beaten",
+      "description": "Whisked egg that fills the mixing bowl to its `top` socket.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 44
+      }
+    },
+    {
+      "id": "shells",
+      "name": "Shells",
+      "description": "Two halves of empty shell for the bin.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 36
+      }
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Brown lace and a hard grey yolk.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 44
+      }
+    }
+  ]
+}

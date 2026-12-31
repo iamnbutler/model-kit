@@ -1,0 +1,46 @@
+{
+  "id": "cook-mince",
+  "name": "Mince",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meat & fish",
+  "tags": [
+    "mince",
+    "beef"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A heap of raw mince.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 30
+  },
+  "defaultState": "raw",
+  "states": [
+    {
+      "id": "raw",
+      "name": "Raw",
+      "description": "A heap of raw mince."
+    },
+    {
+      "id": "cooked",
+      "name": "Cooked",
+      "description": "Browned mince for tacos and pasta sauce."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Dried out and black."
+    }
+  ]
+}

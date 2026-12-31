@@ -1,0 +1,27 @@
+{
+  "id": "cook-pork-slices",
+  "name": "Braised pork",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meat & fish",
+  "tags": [
+    "pork"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Three rolled slices with a caramel edge, for a noodle bowl.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 46
+  }
+}

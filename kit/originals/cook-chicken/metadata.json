@@ -1,0 +1,46 @@
+{
+  "id": "cook-chicken",
+  "name": "Whole chicken",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meat & fish",
+  "tags": [
+    "chicken",
+    "roast"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Trussed and ready for the oven.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 24
+  },
+  "defaultState": "raw",
+  "states": [
+    {
+      "id": "raw",
+      "name": "Raw",
+      "description": "Trussed and ready for the oven."
+    },
+    {
+      "id": "roast",
+      "name": "Roast",
+      "description": "Golden, with a crisp back."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Forgotten in the oven."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "cook-broom",
+  "name": "Kitchen broom",
+  "kind": "model",
+  "category": "Household",
+  "section": "Cleaning & laundry",
+  "tags": [
+    "broom"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A stiff-bristled broom with an oak handle and a teal head, standing on its bristles.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 12
+  }
+}

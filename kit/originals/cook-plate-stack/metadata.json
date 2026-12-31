@@ -1,0 +1,42 @@
+{
+  "id": "cook-plate-stack",
+  "name": "Stack of plates",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Tableware",
+  "tags": [
+    "plate"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Four clean plates. The top one is ready to use at 0.082 m.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 28
+  },
+  "defaultState": "clean",
+  "states": [
+    {
+      "id": "clean",
+      "name": "Clean",
+      "description": "Four clean plates. The top one is ready to use at 0.082 m."
+    },
+    {
+      "id": "dirty",
+      "name": "Dirty",
+      "description": "Four plates waiting for the sink, with sauce and scraps between them."
+    }
+  ]
+}

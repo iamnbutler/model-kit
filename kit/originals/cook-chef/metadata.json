@@ -1,0 +1,61 @@
+{
+  "id": "cook-chef",
+  "name": "Chef",
+  "kind": "model",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "chef",
+    "animal"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_people.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Ginger cat in a white jacket, teal apron and tall hat. Clips: Idle, Walk, Carry, Chop, Stir, Wash and Cheer.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 12
+  },
+  "defaultState": "cat",
+  "states": [
+    {
+      "id": "cat",
+      "name": "Cat",
+      "description": "Ginger cat in a white jacket, teal apron and tall hat. Clips: Idle, Walk, Carry, Chop, Stir, Wash and Cheer."
+    },
+    {
+      "id": "bear",
+      "name": "Bear",
+      "description": "Brown bear in a white jacket, teal apron and tall hat. Clips: Idle, Walk, Carry, Chop, Stir, Wash and Cheer."
+    },
+    {
+      "id": "rabbit",
+      "name": "Rabbit",
+      "description": "Grey rabbit in a white jacket, teal apron and tall hat. Clips: Idle, Walk, Carry, Chop, Stir, Wash and Cheer."
+    },
+    {
+      "id": "frog",
+      "name": "Frog",
+      "description": "Green frog in a white jacket, teal apron and tall hat. Clips: Idle, Walk, Carry, Chop, Stir, Wash and Cheer."
+    },
+    {
+      "id": "pig",
+      "name": "Pig",
+      "description": "Pink pig in a white jacket, teal apron and tall hat. Clips: Idle, Walk, Carry, Chop, Stir, Wash and Cheer."
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "description": "Red fox in a white jacket, teal apron and tall hat. Clips: Idle, Walk, Carry, Chop, Stir, Wash and Cheer."
+    }
+  ]
+}

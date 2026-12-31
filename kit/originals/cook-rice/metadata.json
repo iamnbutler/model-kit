@@ -1,0 +1,62 @@
+{
+  "id": "cook-rice",
+  "name": "Rice",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "rice"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A paper sack of rice, tied with string.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 18
+  },
+  "defaultState": "sack",
+  "states": [
+    {
+      "id": "sack",
+      "name": "Sack",
+      "description": "A paper sack of rice, tied with string."
+    },
+    {
+      "id": "cooked",
+      "name": "Cooked",
+      "description": "A fluffy mound for bowls and sushi.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 36
+      }
+    },
+    {
+      "id": "fried",
+      "name": "Fried",
+      "description": "Fried rice with egg, peas and carrot.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 36
+      }
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "The crust from the bottom of the pan.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 36
+      }
+    }
+  ]
+}

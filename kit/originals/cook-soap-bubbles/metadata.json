@@ -1,0 +1,28 @@
+{
+  "id": "cook-soap-bubbles",
+  "name": "Soap bubbles",
+  "kind": "model",
+  "category": "Effects",
+  "section": "Water",
+  "tags": [
+    "soap",
+    "bubble"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_effects.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Clear bubbles drift 0.6 m up from a sink or bucket in a three second loop.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 12
+  }
+}

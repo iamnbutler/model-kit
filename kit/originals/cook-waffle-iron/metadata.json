@@ -1,0 +1,43 @@
+{
+  "id": "cook-waffle-iron",
+  "name": "Waffle iron",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Appliances",
+  "tags": [
+    "waffle-iron"
+  ],
+  "materials": [
+    "steel",
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_gadgets.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A round waffle iron with a cherry handle. The Open clip lifts the lid.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 26
+  },
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A round waffle iron with a cherry handle. The Open clip lifts the lid."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The lid is up over a golden waffle. The top socket is the waffle plate."
+    }
+  ]
+}

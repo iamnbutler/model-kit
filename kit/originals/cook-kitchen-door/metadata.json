@@ -1,0 +1,30 @@
+{
+  "id": "cook-kitchen-door",
+  "name": "Kitchen swing door",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Doors",
+  "tags": [
+    "swing-door"
+  ],
+  "materials": [
+    "wood",
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_rooms.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A teal and cream swing door with a round window and steel kick plates. It swings both ways. Place it at the pivot of a restaurant doorway.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 12
+  }
+}

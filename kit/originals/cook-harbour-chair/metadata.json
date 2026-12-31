@@ -1,0 +1,30 @@
+{
+  "id": "cook-harbour-chair",
+  "name": "Boathouse chair",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Seating",
+  "tags": [
+    "dining-chair"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dining.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "White painted boards with an anchor on the back and a blue striped cushion. The seat is 0.45 m high and faces +Z.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 20
+  }
+}

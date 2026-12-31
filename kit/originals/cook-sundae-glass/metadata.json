@@ -1,0 +1,29 @@
+{
+  "id": "cook-sundae-glass",
+  "name": "Sundae glass",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Serving",
+  "tags": [
+    "sundae-glass"
+  ],
+  "materials": [
+    "glass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A footed glass with a scalloped rim. The first scoop of ice cream sits at 0.085 m.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 20
+  }
+}

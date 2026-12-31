@@ -1,0 +1,43 @@
+{
+  "id": "cook-pizza-oven",
+  "name": "Wood-fired oven",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "pizza-oven"
+  ],
+  "materials": [
+    "brick",
+    "plaster"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A plastered dome on a brick base, with logs burning inside. Covers 2 × 2 tiles. Pizzas go in at 0.98 m.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 20
+  },
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "A plastered dome on a brick base, with logs burning inside. Covers 2 × 2 tiles. Pizzas go in at 0.98 m."
+    },
+    {
+      "id": "cold",
+      "name": "Cold",
+      "description": "Swept out, with split logs stacked underneath."
+    }
+  ]
+}

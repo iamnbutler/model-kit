@@ -1,0 +1,31 @@
+{
+  "id": "cook-cutlery",
+  "name": "Knife, fork and napkin",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cutlery & utensils",
+  "tags": [
+    "cutlery",
+    "napkin"
+  ],
+  "materials": [
+    "steel",
+    "fabric"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A table knife and fork on a folded linen napkin, for one place. Lies along Z with the tips towards -Z.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 50
+  }
+}

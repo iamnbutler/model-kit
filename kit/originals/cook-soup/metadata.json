@@ -1,0 +1,66 @@
+{
+  "id": "cook-soup",
+  "name": "Soup",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "soup",
+    "broth"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Tomato soup with a swirl of cream and basil.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 46
+  },
+  "defaultState": "tomato",
+  "states": [
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "description": "Tomato soup with a swirl of cream and basil."
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "description": "Onion soup with a floating cheese crouton."
+    },
+    {
+      "id": "mushroom",
+      "name": "Mushroom",
+      "description": "Cream of mushroom with three slices on top."
+    },
+    {
+      "id": "pumpkin",
+      "name": "Pumpkin",
+      "description": "Pumpkin soup with cream and seeds."
+    },
+    {
+      "id": "pea",
+      "name": "Pea",
+      "description": "Pea soup with a few whole peas."
+    },
+    {
+      "id": "broth",
+      "name": "Broth",
+      "description": "Clear brown stock for noodles."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Scorched and still smoking. Nobody ordered this."
+    }
+  ]
+}

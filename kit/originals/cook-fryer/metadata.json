@@ -1,0 +1,43 @@
+{
+  "id": "cook-fryer",
+  "name": "Deep fryer",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "fryer"
+  ],
+  "materials": [
+    "steel",
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "The basket hangs above clean hot oil. It lowers in the Lower basket clip.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 34
+  },
+  "defaultState": "raised",
+  "states": [
+    {
+      "id": "raised",
+      "name": "Raised",
+      "description": "The basket hangs above clean hot oil. It lowers in the Lower basket clip."
+    },
+    {
+      "id": "frying",
+      "name": "Frying",
+      "description": "The basket is down and the oil is bubbling."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "cook-pizza-peel",
+  "name": "Pizza peel",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cutlery & utensils",
+  "tags": [
+    "pizza-peel"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tools.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A broad planked paddle that carries one pizza. The handle runs along +Z.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 46
+  }
+}

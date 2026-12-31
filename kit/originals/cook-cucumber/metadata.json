@@ -1,0 +1,53 @@
+{
+  "id": "cook-cucumber",
+  "name": "Cucumber",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "cucumber"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A striped cucumber lying along X.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 30
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A striped cucumber lying along X."
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "Five thin rounds in one overlapping layer.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    },
+    {
+      "id": "sticks",
+      "name": "Sticks",
+      "description": "Batons for sushi and dips.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 30
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "cook-noodle-boiler",
+  "name": "Noodle boiler",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "noodle-boiler"
+  ],
+  "materials": [
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A steel tank of simmering water with four long-handled baskets.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 36
+  }
+}

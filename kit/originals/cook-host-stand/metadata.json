@@ -1,0 +1,30 @@
+{
+  "id": "cook-host-stand",
+  "name": "Host stand",
+  "kind": "model",
+  "category": "Equipment",
+  "section": "Shop fittings",
+  "tags": [
+    "host-stand"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A teal lectern with a sloping oak top, an open bookings diary and a small brass lamp. Guests stand on the +Z side.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 22
+  }
+}

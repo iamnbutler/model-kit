@@ -1,0 +1,59 @@
+{
+  "id": "cook-bar-counter",
+  "name": "Bar counter",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Shop fittings",
+  "tags": [
+    "bar",
+    "counter"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dining.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A 1 m length of bar in teal paint with an oak top at 1.05 m. Diners sit on +Z, where the top overhangs a foot rail. Lengths join along X.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 20
+  },
+  "defaultState": "teal",
+  "states": [
+    {
+      "id": "teal",
+      "name": "Teal",
+      "description": "A 1 m length of bar in teal paint with an oak top at 1.05 m. Diners sit on +Z, where the top overhangs a foot rail. Lengths join along X."
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "description": "Olive paint with a marble top."
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "description": "Cherry red and cream with a steel top and chrome trim."
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "description": "Navy boarding under a white tiled top."
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "description": "Walnut slats under a near-black top."
+    }
+  ]
+}

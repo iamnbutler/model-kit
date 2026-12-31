@@ -1,0 +1,46 @@
+{
+  "id": "cook-prawn",
+  "name": "Prawns",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meat & fish",
+  "tags": [
+    "prawn",
+    "shrimp"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Three grey-blue raw prawns.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 40
+  },
+  "defaultState": "raw",
+  "states": [
+    {
+      "id": "raw",
+      "name": "Raw",
+      "description": "Three grey-blue raw prawns."
+    },
+    {
+      "id": "cooked",
+      "name": "Cooked",
+      "description": "Curled and pink."
+    },
+    {
+      "id": "tempura",
+      "name": "Tempura",
+      "description": "Fried in a light crisp batter."
+    }
+  ]
+}

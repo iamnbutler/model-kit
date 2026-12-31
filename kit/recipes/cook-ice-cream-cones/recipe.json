@@ -1,0 +1,116 @@
+{
+  "id": "cook-ice-cream-cones",
+  "name": "Ice cream cone",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "ice-cream"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "Strawberry, vanilla and mint on one cone.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 8
+  },
+  "parts": [
+    {
+      "id": "cook-ice-cream-cone",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-ice-cream",
+      "state": "strawberry",
+      "translation": [
+        0.0,
+        0.205,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-ice-cream",
+      "state": "vanilla",
+      "translation": [
+        0.0,
+        0.293,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.42261826,
+        0.0,
+        0.90630779
+      ]
+    },
+    {
+      "id": "cook-ice-cream",
+      "state": "mint",
+      "translation": [
+        0.0,
+        0.381,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.76604444,
+        0.0,
+        0.64278761
+      ]
+    }
+  ],
+  "defaultState": "triple",
+  "states": [
+    {
+      "id": "triple",
+      "name": "Three scoops",
+      "description": "Strawberry, vanilla and mint on one cone.",
+      "preview": {
+        "azimuth": 20,
+        "elevation": 8
+      }
+    },
+    {
+      "id": "single",
+      "name": "One scoop",
+      "description": "A single scoop of chocolate.",
+      "preview": {
+        "azimuth": 20,
+        "elevation": 10
+      },
+      "parts": [
+        {
+          "id": "cook-ice-cream-cone",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-ice-cream",
+          "state": "chocolate",
+          "translation": [
+            0.0,
+            0.205,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

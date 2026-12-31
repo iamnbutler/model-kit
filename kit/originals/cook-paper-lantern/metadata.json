@@ -1,0 +1,43 @@
+{
+  "id": "cook-paper-lantern",
+  "name": "Paper lantern",
+  "kind": "model",
+  "category": "Lighting",
+  "section": "Ceiling lights",
+  "tags": [
+    "lantern",
+    "pendant-lamp"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A lit red paper lantern with a steaming bowl brushed on the front and a tassel below. The pivot is the ceiling fixing, 0.86 m above the bottom.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 4
+  },
+  "defaultState": "red",
+  "states": [
+    {
+      "id": "red",
+      "name": "Red",
+      "description": "A lit red paper lantern with a steaming bowl brushed on the front and a tassel below. The pivot is the ceiling fixing, 0.86 m above the bottom."
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "description": "A round white lantern with indigo bamboo leaves."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "cook-sizzle",
+  "name": "Sizzling fat",
+  "kind": "model",
+  "category": "Effects",
+  "section": "Fire & sparks",
+  "tags": [
+    "sizzle",
+    "cooking"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_effects.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Drops of hot fat jump from a ring 0.4 m across, with wisps of steam. Set the pivot on the floor of the pan. The clip loops every second.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 36
+  }
+}

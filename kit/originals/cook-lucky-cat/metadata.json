@@ -1,0 +1,30 @@
+{
+  "id": "cook-lucky-cat",
+  "name": "Beckoning cat",
+  "kind": "model",
+  "category": "Signs & decor",
+  "section": "Ornaments",
+  "tags": [
+    "lucky-cat"
+  ],
+  "materials": [
+    "ceramic",
+    "gold"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A round cream cat with ginger patches that waves one paw and holds a bowl of noodles. It sits on a vermilion cushion, 0.79 m tall, by a door or at the end of a bar. Faces +Z.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 10
+  }
+}

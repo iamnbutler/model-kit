@@ -1,0 +1,31 @@
+{
+  "id": "cook-delivery-stack",
+  "name": "Delivery stack",
+  "kind": "model",
+  "category": "Containers",
+  "section": "Crates & boxes",
+  "tags": [
+    "delivery",
+    "parcel"
+  ],
+  "materials": [
+    "paper",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Three cartons, a sack of flour and a crate of bottles waiting to be unpacked. Fits one 1 m tile.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 22
+  }
+}

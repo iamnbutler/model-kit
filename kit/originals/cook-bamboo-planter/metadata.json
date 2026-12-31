@@ -1,0 +1,29 @@
+{
+  "id": "cook-bamboo-planter",
+  "name": "Bamboo planter",
+  "kind": "model",
+  "category": "Garden",
+  "section": "Potted plants",
+  "tags": [
+    "bamboo"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Seven bamboo canes in a walnut trough with pebbles, 1 m wide and 1.75 m tall. Troughs line up along X as a screen.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 8
+  }
+}

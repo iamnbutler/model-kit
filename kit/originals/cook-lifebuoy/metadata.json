@@ -1,0 +1,29 @@
+{
+  "id": "cook-lifebuoy",
+  "name": "Lifebuoy",
+  "kind": "model",
+  "category": "Signs & decor",
+  "section": "Ornaments",
+  "tags": [
+    "lifebuoy"
+  ],
+  "materials": [
+    "rope"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A painted lifebuoy with red bands and a looped rope, 0.65 m across. The back sits against the wall.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 6
+  }
+}

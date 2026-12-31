@@ -1,0 +1,51 @@
+{
+  "id": "cook-frosting",
+  "name": "Cake frosting",
+  "kind": "model",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "cake",
+    "frosting"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_bakes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Swirled over the top of a sponge and dripping down its side. Fits any layer.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 30
+  },
+  "defaultState": "vanilla",
+  "states": [
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "description": "Swirled over the top of a sponge and dripping down its side. Fits any layer."
+    },
+    {
+      "id": "chocolate",
+      "name": "Chocolate",
+      "description": "Glossy chocolate."
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "description": "Pink, with a fluted rim."
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "description": "Pale green."
+    }
+  ]
+}

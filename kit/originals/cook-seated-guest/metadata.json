@@ -1,0 +1,61 @@
+{
+  "id": "cook-seated-guest",
+  "name": "Seated guest",
+  "kind": "model",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "guest",
+    "animal"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_people.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Ginger cat tucking in. Put the pivot on the floor under a 0.45 m seat.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 12
+  },
+  "defaultState": "cat",
+  "states": [
+    {
+      "id": "cat",
+      "name": "Cat",
+      "description": "Ginger cat tucking in. Put the pivot on the floor under a 0.45 m seat."
+    },
+    {
+      "id": "bear",
+      "name": "Bear",
+      "description": "Brown bear waiting to order. Put the pivot on the floor under a 0.45 m seat."
+    },
+    {
+      "id": "rabbit",
+      "name": "Rabbit",
+      "description": "Grey rabbit tucking in. Put the pivot on the floor under a 0.45 m seat."
+    },
+    {
+      "id": "frog",
+      "name": "Frog",
+      "description": "Green frog waiting to order. Put the pivot on the floor under a 0.45 m seat."
+    },
+    {
+      "id": "pig",
+      "name": "Pig",
+      "description": "Pink pig tucking in. Put the pivot on the floor under a 0.45 m seat."
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "description": "Red fox waiting to order. Put the pivot on the floor under a 0.45 m seat."
+    }
+  ]
+}

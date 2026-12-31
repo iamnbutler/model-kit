@@ -1,0 +1,44 @@
+{
+  "id": "cook-dish-rack",
+  "name": "Draining board",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Washing up",
+  "tags": [
+    "dish-rack",
+    "draining-board"
+  ],
+  "materials": [
+    "steel",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A ribbed steel drainer with a wooden rack for five plates.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 34
+  },
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "A ribbed steel drainer with a wooden rack for five plates."
+    },
+    {
+      "id": "full",
+      "name": "Full",
+      "description": "Five clean plates left to dry."
+    }
+  ]
+}

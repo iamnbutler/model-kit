@@ -1,0 +1,46 @@
+{
+  "id": "cook-pan-mushrooms",
+  "name": "Pan of mushrooms",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "mushroom",
+    "breakfast"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Pale slices tipped into the pan with a knob of butter.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 38
+  },
+  "defaultState": "raw",
+  "states": [
+    {
+      "id": "raw",
+      "name": "Raw",
+      "description": "Pale slices tipped into the pan with a knob of butter."
+    },
+    {
+      "id": "cooked",
+      "name": "Cooked",
+      "description": "Browned in butter, with a little parsley. Fits a frying pan or a plate."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Shrivelled and black."
+    }
+  ]
+}

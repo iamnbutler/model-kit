@@ -1,0 +1,10275 @@
+{
+  "id": "cook-restaurant",
+  "name": "Restaurants on the grid",
+  "kind": "scene",
+  "category": "Interiors",
+  "section": "Kitchens",
+  "tags": [
+    "restaurant",
+    "kitchen"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "Chefs chop avocado, scramble eggs and press oranges behind the pass while the first tables tuck in. Eight tiles by six, open at the front and side.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 38
+  },
+  "parts": [
+    {
+      "id": "cook-staff-at-work",
+      "state": "washing",
+      "translation": [
+        -2.5,
+        0.0,
+        -1.58
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-staff-at-work",
+      "state": "chopping",
+      "translation": [
+        -1.5,
+        0.0,
+        -1.32
+      ]
+    },
+    {
+      "id": "cook-staff-at-work",
+      "state": "stirring",
+      "translation": [
+        -0.5,
+        0.0,
+        -1.6
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-staff-at-work",
+      "state": "serving",
+      "translation": [
+        -0.95,
+        0.0,
+        0.85
+      ],
+      "rotation": [
+        0.0,
+        0.27563736,
+        0.0,
+        0.9612617
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -3.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -3.5,
+        0.0,
+        -1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -3.5,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -3.5,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -3.5,
+        0.0,
+        1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -3.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -2.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -2.5,
+        0.0,
+        -1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -2.5,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -2.5,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -2.5,
+        0.0,
+        1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -2.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -1.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -1.5,
+        0.0,
+        -1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -1.5,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -1.5,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -1.5,
+        0.0,
+        1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -1.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -0.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -0.5,
+        0.0,
+        -1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        -0.5,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -0.5,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -0.5,
+        0.0,
+        1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        -0.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        0.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        0.5,
+        0.0,
+        -1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        0.5,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        0.5,
+        0.0,
+        1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        0.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        1.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        1.5,
+        0.0,
+        -1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        1.5,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        1.5,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        1.5,
+        0.0,
+        1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        1.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        2.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        2.5,
+        0.0,
+        -1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        2.5,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        2.5,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        2.5,
+        0.0,
+        1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        2.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        3.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        3.5,
+        0.0,
+        -1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "quarry",
+      "translation": [
+        3.5,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        3.5,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        3.5,
+        0.0,
+        1.5
+      ]
+    },
+    {
+      "id": "cook-floor-tile",
+      "state": "planks",
+      "translation": [
+        3.5,
+        0.0,
+        2.5
+      ]
+    },
+    {
+      "id": "cook-wall",
+      "state": "tiled-kitchen",
+      "translation": [
+        -3.5,
+        0.0,
+        -3.0
+      ]
+    },
+    {
+      "id": "cook-wall",
+      "state": "tiled-kitchen",
+      "translation": [
+        -2.5,
+        0.0,
+        -3.0
+      ]
+    },
+    {
+      "id": "cook-wall-window",
+      "state": "tiled-kitchen",
+      "translation": [
+        -1.5,
+        0.0,
+        -3.0
+      ]
+    },
+    {
+      "id": "cook-wall",
+      "state": "tiled-kitchen",
+      "translation": [
+        -0.5,
+        0.0,
+        -3.0
+      ]
+    },
+    {
+      "id": "cook-wall",
+      "state": "tiled-kitchen",
+      "translation": [
+        0.5,
+        0.0,
+        -3.0
+      ]
+    },
+    {
+      "id": "cook-wall",
+      "state": "tiled-kitchen",
+      "translation": [
+        1.5,
+        0.0,
+        -3.0
+      ]
+    },
+    {
+      "id": "cook-wall-window",
+      "state": "tiled-kitchen",
+      "translation": [
+        2.5,
+        0.0,
+        -3.0
+      ]
+    },
+    {
+      "id": "cook-wall",
+      "state": "tiled-kitchen",
+      "translation": [
+        3.5,
+        0.0,
+        -3.0
+      ]
+    },
+    {
+      "id": "cook-wall",
+      "state": "tiled-kitchen",
+      "translation": [
+        -4.0,
+        0.0,
+        -2.5
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-wall",
+      "state": "tiled-kitchen",
+      "translation": [
+        -4.0,
+        0.0,
+        -1.5
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-wall",
+      "state": "tiled-kitchen",
+      "translation": [
+        -4.0,
+        0.0,
+        -0.5
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-wall",
+      "state": "harbour",
+      "translation": [
+        -4.0,
+        0.0,
+        0.5
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-wall-window",
+      "state": "harbour",
+      "translation": [
+        -4.0,
+        0.0,
+        1.5
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-wall",
+      "state": "harbour",
+      "translation": [
+        -4.0,
+        0.0,
+        2.5
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-wall-post",
+      "state": "tiled-kitchen",
+      "translation": [
+        -4.0,
+        0.0,
+        -3.0
+      ]
+    },
+    {
+      "id": "cook-wall-post",
+      "state": "tiled-kitchen",
+      "translation": [
+        4.0,
+        0.0,
+        -3.0
+      ]
+    },
+    {
+      "id": "cook-wall-post",
+      "state": "harbour",
+      "translation": [
+        -4.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-wall-post",
+      "state": "harbour",
+      "translation": [
+        -4.0,
+        0.0,
+        3.0
+      ]
+    },
+    {
+      "id": "cook-fridge",
+      "state": "closed",
+      "translation": [
+        -3.5,
+        0.0,
+        -2.48
+      ]
+    },
+    {
+      "id": "cook-sink",
+      "state": "suds",
+      "translation": [
+        -2.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-dish-rack",
+      "state": "full",
+      "translation": [
+        -1.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-hob",
+      "state": "lit",
+      "translation": [
+        -0.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-frying-pan",
+      "translation": [
+        -0.5,
+        0.925,
+        -2.5
+      ],
+      "rotation": [
+        0.0,
+        -0.08715574,
+        0.0,
+        0.9961947
+      ]
+    },
+    {
+      "id": "cook-scrambled-eggs",
+      "state": "setting",
+      "translation": [
+        -0.5,
+        0.943,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-hob",
+      "state": "lit",
+      "translation": [
+        0.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-frying-pan",
+      "translation": [
+        0.5,
+        0.925,
+        -2.5
+      ],
+      "rotation": [
+        0.0,
+        0.10452846,
+        0.0,
+        0.9945219
+      ]
+    },
+    {
+      "id": "cook-pan-mushrooms",
+      "state": "cooked",
+      "translation": [
+        0.5,
+        0.943,
+        -2.5
+      ],
+      "rotation": [
+        0.0,
+        0.34202014,
+        0.0,
+        0.93969262
+      ]
+    },
+    {
+      "id": "cook-extractor",
+      "translation": [
+        0.0,
+        1.42,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-counter",
+      "state": "teal",
+      "translation": [
+        1.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-toaster",
+      "state": "popped",
+      "translation": [
+        1.5,
+        0.9,
+        -2.56
+      ]
+    },
+    {
+      "id": "cook-drawer-counter",
+      "state": "teal",
+      "translation": [
+        2.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-juicer",
+      "translation": [
+        2.36,
+        0.9,
+        -2.58
+      ]
+    },
+    {
+      "id": "cook-tumbler",
+      "state": "orange",
+      "translation": [
+        2.36,
+        0.95,
+        -2.53
+      ]
+    },
+    {
+      "id": "cook-orange",
+      "state": "squeezed",
+      "translation": [
+        2.7,
+        0.9,
+        -2.36
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "id": "cook-crate",
+      "state": "orange",
+      "translation": [
+        3.5,
+        0.0,
+        -2.5
+      ]
+    },
+    {
+      "id": "cook-crate",
+      "state": "bread",
+      "translation": [
+        -3.5,
+        0.0,
+        -1.48
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-crate",
+      "state": "avocado",
+      "translation": [
+        -3.5,
+        0.0,
+        -0.48
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-crate",
+      "state": "egg",
+      "translation": [
+        3.5,
+        0.0,
+        -1.48
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-crate",
+      "state": "mushroom",
+      "translation": [
+        3.5,
+        0.0,
+        -0.48
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-counter",
+      "state": "teal",
+      "translation": [
+        -1.5,
+        0.0,
+        -0.5
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-chopping-board",
+      "translation": [
+        -1.5,
+        0.9,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "sliced",
+      "translation": [
+        -1.6,
+        0.935,
+        -0.6
+      ],
+      "rotation": [
+        0.0,
+        0.9961947,
+        0.0,
+        -0.08715574
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "halved",
+      "translation": [
+        -1.32,
+        0.935,
+        -0.52
+      ],
+      "rotation": [
+        0.0,
+        0.93969262,
+        0.0,
+        -0.34202014
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "id": "cook-counter",
+      "state": "teal",
+      "translation": [
+        -0.5,
+        0.0,
+        -0.5
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-chopping-board",
+      "translation": [
+        -0.5,
+        0.9,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-bread",
+      "state": "toast",
+      "translation": [
+        -0.6,
+        0.935,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        0.9961947,
+        -0.0,
+        -0.08715574
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "spread",
+      "translation": [
+        -0.6,
+        0.965,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        0.9961947,
+        -0.0,
+        -0.08715574
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "sliced",
+      "translation": [
+        -0.6017,
+        0.985,
+        -0.5698
+      ],
+      "rotation": [
+        0.0,
+        0.98768834,
+        -0.0,
+        -0.15643446
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "cook-garnish",
+      "state": "chilli-flakes",
+      "translation": [
+        -0.6,
+        0.999,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        0.90630779,
+        -0.0,
+        -0.42261826
+      ]
+    },
+    {
+      "id": "cook-oil-bottle",
+      "translation": [
+        -0.16,
+        0.9,
+        -0.3
+      ]
+    },
+    {
+      "id": "cook-pass",
+      "state": "lit",
+      "translation": [
+        0.5,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "translation": [
+        0.5,
+        0.904,
+        -0.44
+      ]
+    },
+    {
+      "id": "cook-bread",
+      "state": "toast",
+      "translation": [
+        0.388,
+        0.926,
+        -0.44
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "spread",
+      "translation": [
+        0.388,
+        0.956,
+        -0.44
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "sliced",
+      "translation": [
+        0.3908,
+        0.976,
+        -0.4304
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "cook-garnish",
+      "state": "chilli-flakes",
+      "translation": [
+        0.388,
+        0.99,
+        -0.44
+      ],
+      "rotation": [
+        0.0,
+        0.46947156,
+        0.0,
+        0.88294759
+      ]
+    },
+    {
+      "id": "cook-scrambled-eggs",
+      "state": "cooked",
+      "translation": [
+        0.635,
+        0.926,
+        -0.348
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    {
+      "id": "cook-pan-mushrooms",
+      "state": "cooked",
+      "translation": [
+        0.63,
+        0.926,
+        -0.555
+      ],
+      "rotation": [
+        0.0,
+        0.57357644,
+        0.0,
+        0.81915204
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "cook-pass",
+      "state": "lit",
+      "translation": [
+        1.5,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "translation": [
+        1.42,
+        0.904,
+        -0.44
+      ]
+    },
+    {
+      "id": "cook-bread",
+      "state": "toast",
+      "translation": [
+        1.308,
+        0.926,
+        -0.44
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "spread",
+      "translation": [
+        1.308,
+        0.956,
+        -0.44
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "sliced",
+      "translation": [
+        1.3108,
+        0.976,
+        -0.4304
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "cook-garnish",
+      "state": "chilli-flakes",
+      "translation": [
+        1.308,
+        0.99,
+        -0.44
+      ],
+      "rotation": [
+        0.0,
+        0.46947156,
+        0.0,
+        0.88294759
+      ]
+    },
+    {
+      "id": "cook-scrambled-eggs",
+      "state": "cooked",
+      "translation": [
+        1.555,
+        0.926,
+        -0.348
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    {
+      "id": "cook-pan-mushrooms",
+      "state": "cooked",
+      "translation": [
+        1.55,
+        0.926,
+        -0.555
+      ],
+      "rotation": [
+        0.0,
+        0.57357644,
+        0.0,
+        0.81915204
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "cook-tumbler",
+      "state": "orange",
+      "translation": [
+        1.84,
+        0.904,
+        -0.3
+      ]
+    },
+    {
+      "id": "cook-service-bell",
+      "translation": [
+        1.88,
+        0.904,
+        -0.64
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": "cook-chef",
+      "state": "frog",
+      "translation": [
+        2.25,
+        0.0,
+        -1.55
+      ],
+      "rotation": [
+        0.0,
+        0.97629601,
+        -0.0,
+        -0.21643961
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "translation": [
+        -0.6538,
+        0.774,
+        1.3241
+      ],
+      "rotation": [
+        0.0,
+        0.27563736,
+        0.0,
+        0.9612617
+      ]
+    },
+    {
+      "id": "cook-bread",
+      "state": "toast",
+      "translation": [
+        -0.7488,
+        0.796,
+        1.3834
+      ],
+      "rotation": [
+        0.0,
+        0.40673664,
+        0.0,
+        0.91354546
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "spread",
+      "translation": [
+        -0.7488,
+        0.826,
+        1.3834
+      ],
+      "rotation": [
+        0.0,
+        0.40673664,
+        0.0,
+        0.91354546
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "sliced",
+      "translation": [
+        -0.7413,
+        0.846,
+        1.3901
+      ],
+      "rotation": [
+        0.0,
+        0.46947156,
+        0.0,
+        0.88294759
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "cook-garnish",
+      "state": "chilli-flakes",
+      "translation": [
+        -0.7488,
+        0.86,
+        1.3834
+      ],
+      "rotation": [
+        0.0,
+        0.69465837,
+        0.0,
+        0.7193398
+      ]
+    },
+    {
+      "id": "cook-scrambled-eggs",
+      "state": "cooked",
+      "translation": [
+        -0.4905,
+        0.796,
+        1.3305
+      ],
+      "rotation": [
+        0.0,
+        0.43837115,
+        0.0,
+        0.89879404
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    {
+      "id": "cook-pan-mushrooms",
+      "state": "cooked",
+      "translation": [
+        -0.6045,
+        0.796,
+        1.1576
+      ],
+      "rotation": [
+        0.0,
+        0.77714596,
+        0.0,
+        0.62932039
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "cook-wall-shelf",
+      "state": "stocked",
+      "translation": [
+        -2.0,
+        1.34,
+        -2.94
+      ]
+    },
+    {
+      "id": "cook-wall-clock",
+      "translation": [
+        1.5,
+        1.75,
+        -2.93
+      ]
+    },
+    {
+      "id": "cook-tool-rail",
+      "translation": [
+        3.4,
+        1.62,
+        -2.93
+      ]
+    },
+    {
+      "id": "cook-wall-picture",
+      "state": "boat",
+      "translation": [
+        -3.93,
+        1.55,
+        2.45
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-flower-jug",
+      "translation": [
+        0.81,
+        0.75,
+        1.82
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "id": "cook-doormat",
+      "translation": [
+        1.75,
+        0.001,
+        2.7
+      ]
+    },
+    {
+      "id": "cook-menu-board",
+      "state": "burger",
+      "translation": [
+        3.8,
+        0.0,
+        0.5
+      ],
+      "rotation": [
+        0.0,
+        -0.20791169,
+        0.0,
+        0.9781476
+      ]
+    },
+    {
+      "id": "cook-olive-tree",
+      "translation": [
+        -3.48,
+        0.0,
+        0.45
+      ]
+    },
+    {
+      "id": "cook-bin",
+      "state": "empty",
+      "translation": [
+        -2.55,
+        0.0,
+        -0.2
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "cook-trattoria-table",
+      "translation": [
+        -2.3,
+        0.0,
+        2.05
+      ]
+    },
+    {
+      "id": "cook-harbour-chair",
+      "translation": [
+        -2.3,
+        0.0,
+        1.25
+      ]
+    },
+    {
+      "id": "cook-seated-guest",
+      "state": "cat",
+      "translation": [
+        -2.3,
+        0.0,
+        1.25
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "translation": [
+        -2.4,
+        0.752,
+        1.8
+      ]
+    },
+    {
+      "id": "cook-bread",
+      "state": "toast",
+      "translation": [
+        -2.512,
+        0.774,
+        1.8
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "spread",
+      "translation": [
+        -2.512,
+        0.804,
+        1.8
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "sliced",
+      "translation": [
+        -2.5092,
+        0.824,
+        1.8096
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "cook-garnish",
+      "state": "chilli-flakes",
+      "translation": [
+        -2.512,
+        0.838,
+        1.8
+      ],
+      "rotation": [
+        0.0,
+        0.46947156,
+        0.0,
+        0.88294759
+      ]
+    },
+    {
+      "id": "cook-scrambled-eggs",
+      "state": "cooked",
+      "translation": [
+        -2.265,
+        0.774,
+        1.892
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    {
+      "id": "cook-pan-mushrooms",
+      "state": "cooked",
+      "translation": [
+        -2.27,
+        0.774,
+        1.685
+      ],
+      "rotation": [
+        0.0,
+        0.57357644,
+        0.0,
+        0.81915204
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "cook-tumbler",
+      "state": "orange",
+      "translation": [
+        -2.69,
+        0.752,
+        2.08
+      ]
+    },
+    {
+      "id": "cook-harbour-chair",
+      "translation": [
+        -1.5,
+        0.0,
+        2.05
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-seated-guest",
+      "state": "rabbit",
+      "translation": [
+        -1.5,
+        0.0,
+        2.05
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "translation": [
+        -2.07,
+        0.752,
+        2.26
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-bread",
+      "state": "toast",
+      "translation": [
+        -2.07,
+        0.774,
+        2.148
+      ],
+      "rotation": [
+        0.0,
+        -0.60181502,
+        0.0,
+        0.79863551
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "spread",
+      "translation": [
+        -2.07,
+        0.804,
+        2.148
+      ],
+      "rotation": [
+        0.0,
+        -0.60181502,
+        0.0,
+        0.79863551
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "sliced",
+      "translation": [
+        -2.0796,
+        0.824,
+        2.1508
+      ],
+      "rotation": [
+        0.0,
+        -0.54463904,
+        0.0,
+        0.83867057
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "cook-garnish",
+      "state": "chilli-flakes",
+      "translation": [
+        -2.07,
+        0.838,
+        2.148
+      ],
+      "rotation": [
+        0.0,
+        -0.2923717,
+        0.0,
+        0.95630475
+      ]
+    },
+    {
+      "id": "cook-scrambled-eggs",
+      "state": "cooked",
+      "translation": [
+        -2.162,
+        0.774,
+        2.395
+      ],
+      "rotation": [
+        0.0,
+        -0.57357643,
+        0.0,
+        0.81915204
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    {
+      "id": "cook-pan-mushrooms",
+      "state": "cooked",
+      "translation": [
+        -1.955,
+        0.774,
+        2.39
+      ],
+      "rotation": [
+        0.0,
+        -0.17364817,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "cook-tumbler",
+      "state": "orange",
+      "translation": [
+        -2.4,
+        0.752,
+        2.43
+      ]
+    },
+    {
+      "id": "cook-trattoria-table",
+      "translation": [
+        0.45,
+        0.0,
+        2.2
+      ]
+    },
+    {
+      "id": "cook-harbour-chair",
+      "translation": [
+        0.45,
+        0.0,
+        1.4
+      ]
+    },
+    {
+      "id": "cook-seated-guest",
+      "state": "bear",
+      "translation": [
+        0.45,
+        0.0,
+        1.4
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "translation": [
+        0.35,
+        0.752,
+        1.95
+      ]
+    },
+    {
+      "id": "cook-bread",
+      "state": "toast",
+      "translation": [
+        0.238,
+        0.774,
+        1.95
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "spread",
+      "translation": [
+        0.238,
+        0.804,
+        1.95
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "sliced",
+      "translation": [
+        0.2408,
+        0.824,
+        1.9596
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "cook-garnish",
+      "state": "chilli-flakes",
+      "translation": [
+        0.238,
+        0.838,
+        1.95
+      ],
+      "rotation": [
+        0.0,
+        0.46947156,
+        0.0,
+        0.88294759
+      ]
+    },
+    {
+      "id": "cook-scrambled-eggs",
+      "state": "cooked",
+      "translation": [
+        0.485,
+        0.774,
+        2.042
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    {
+      "id": "cook-pan-mushrooms",
+      "state": "cooked",
+      "translation": [
+        0.48,
+        0.774,
+        1.835
+      ],
+      "rotation": [
+        0.0,
+        0.57357644,
+        0.0,
+        0.81915204
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "cook-tumbler",
+      "state": "orange",
+      "translation": [
+        0.06,
+        0.752,
+        2.23
+      ]
+    },
+    {
+      "id": "cook-harbour-chair",
+      "translation": [
+        1.25,
+        0.0,
+        2.2
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-trattoria-table",
+      "translation": [
+        3.0,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "id": "cook-harbour-chair",
+      "translation": [
+        3.0,
+        0.0,
+        1.2
+      ]
+    },
+    {
+      "id": "cook-seated-guest",
+      "state": "pig",
+      "translation": [
+        3.0,
+        0.0,
+        1.2
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "translation": [
+        2.9,
+        0.752,
+        1.75
+      ]
+    },
+    {
+      "id": "cook-bread",
+      "state": "toast",
+      "translation": [
+        2.788,
+        0.774,
+        1.75
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "spread",
+      "translation": [
+        2.788,
+        0.804,
+        1.75
+      ],
+      "rotation": [
+        0.0,
+        0.1391731,
+        0.0,
+        0.99026807
+      ]
+    },
+    {
+      "id": "cook-avocado",
+      "state": "sliced",
+      "translation": [
+        2.7908,
+        0.824,
+        1.7596
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "cook-garnish",
+      "state": "chilli-flakes",
+      "translation": [
+        2.788,
+        0.838,
+        1.75
+      ],
+      "rotation": [
+        0.0,
+        0.46947156,
+        0.0,
+        0.88294759
+      ]
+    },
+    {
+      "id": "cook-scrambled-eggs",
+      "state": "cooked",
+      "translation": [
+        3.035,
+        0.774,
+        1.842
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    {
+      "id": "cook-pan-mushrooms",
+      "state": "cooked",
+      "translation": [
+        3.03,
+        0.774,
+        1.635
+      ],
+      "rotation": [
+        0.0,
+        0.57357644,
+        0.0,
+        0.81915204
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "cook-tumbler",
+      "state": "orange",
+      "translation": [
+        2.61,
+        0.752,
+        2.03
+      ]
+    },
+    {
+      "id": "cook-harbour-chair",
+      "translation": [
+        3.8,
+        0.0,
+        2.0
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-seated-guest",
+      "state": "fox",
+      "translation": [
+        3.8,
+        0.0,
+        2.0
+      ],
+      "rotation": [
+        0.0,
+        -0.70710678,
+        0.0,
+        0.70710678
+      ]
+    },
+    {
+      "id": "cook-order-bubble",
+      "state": "waiting",
+      "translation": [
+        3.8,
+        1.66,
+        2.0
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "id": "cook-tumbler",
+      "state": "orange",
+      "translation": [
+        3.82,
+        1.98,
+        2.07
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    }
+  ],
+  "defaultState": "breakfast",
+  "states": [
+    {
+      "id": "breakfast",
+      "name": "Breakfast café",
+      "description": "Chefs chop avocado, scramble eggs and press oranges behind the pass while the first tables tuck in. Eight tiles by six, open at the front and side.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 38
+      }
+    },
+    {
+      "id": "trattoria",
+      "name": "Trattoria",
+      "description": "Pizza from a wood-fired oven, soup on the hob and checked tablecloths.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 38
+      },
+      "parts": [
+        {
+          "id": "cook-staff-at-work",
+          "state": "carrying",
+          "translation": [
+            -3.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "chopping",
+          "translation": [
+            -1.5,
+            0.0,
+            -1.32
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "stirring",
+          "translation": [
+            0.5,
+            0.0,
+            -1.6
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "washing",
+          "translation": [
+            2.5,
+            0.0,
+            -1.58
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "serving",
+          "translation": [
+            -0.95,
+            0.0,
+            0.85
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -3.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -3.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -3.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -2.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -2.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -2.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -1.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -1.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -1.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -0.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -0.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            -0.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            0.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            0.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            0.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            1.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            1.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            1.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            2.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            2.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            2.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            3.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            3.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "terracotta",
+          "translation": [
+            3.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -3.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -2.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "tiled-kitchen",
+          "translation": [
+            -1.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -0.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            0.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            1.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "tiled-kitchen",
+          "translation": [
+            2.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            3.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -1.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "trattoria",
+          "translation": [
+            -4.0,
+            0.0,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "trattoria",
+          "translation": [
+            -4.0,
+            0.0,
+            1.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "trattoria",
+          "translation": [
+            -4.0,
+            0.0,
+            2.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "tiled-kitchen",
+          "translation": [
+            4.0,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "trattoria",
+          "translation": [
+            -4.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "trattoria",
+          "translation": [
+            -4.0,
+            0.0,
+            3.0
+          ]
+        },
+        {
+          "id": "cook-pizza-oven",
+          "state": "lit",
+          "translation": [
+            -2.98,
+            0.0,
+            -1.98
+          ]
+        },
+        {
+          "id": "cook-prep-counter",
+          "translation": [
+            -1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "olive",
+          "translation": [
+            -0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-dough",
+          "state": "rolled",
+          "translation": [
+            -0.54,
+            0.9,
+            -2.46
+          ]
+        },
+        {
+          "id": "cook-rolling-pin",
+          "translation": [
+            -0.5,
+            0.92,
+            -2.2
+          ],
+          "rotation": [
+            0.0,
+            0.06975647,
+            0.0,
+            0.99756405
+          ]
+        },
+        {
+          "id": "cook-flour",
+          "state": "sack",
+          "translation": [
+            -0.14,
+            0.9,
+            -2.76
+          ],
+          "rotation": [
+            0.0,
+            -0.10452846,
+            0.0,
+            0.9945219
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "cook-hob",
+          "state": "lit",
+          "translation": [
+            0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-stockpot",
+          "translation": [
+            0.5,
+            0.925,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-soup",
+          "state": "tomato",
+          "translation": [
+            0.5,
+            1.135,
+            -2.5
+          ],
+          "scale": [
+            1.36,
+            1.36,
+            1.36
+          ]
+        },
+        {
+          "id": "cook-hob",
+          "state": "lit",
+          "translation": [
+            1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-saucepan",
+          "translation": [
+            1.5,
+            0.925,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-sink",
+          "state": "suds",
+          "translation": [
+            2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-fridge",
+          "state": "closed",
+          "translation": [
+            3.5,
+            0.0,
+            -2.48
+          ]
+        },
+        {
+          "id": "cook-crate",
+          "state": "tomato",
+          "translation": [
+            3.5,
+            0.0,
+            -1.48
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-crate",
+          "state": "cheese",
+          "translation": [
+            3.5,
+            0.0,
+            -0.48
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "olive",
+          "translation": [
+            -1.5,
+            0.0,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            -1.5,
+            0.9,
+            -0.56
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-tomato",
+          "state": "sliced",
+          "translation": [
+            -1.62,
+            0.935,
+            -0.58
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-basil",
+          "state": "sprig",
+          "translation": [
+            -1.3,
+            0.935,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            0.96592583,
+            0.0,
+            -0.25881905
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "olive",
+          "translation": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pizza",
+          "state": "baked",
+          "translation": [
+            -0.5,
+            0.9,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-pepperoni",
+          "state": "sliced",
+          "translation": [
+            -0.5,
+            0.924,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-pass",
+          "state": "olive",
+          "translation": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            0.5,
+            0.904,
+            -0.44
+          ]
+        },
+        {
+          "id": "cook-pizza",
+          "state": "baked",
+          "translation": [
+            0.5,
+            0.934,
+            -0.44
+          ]
+        },
+        {
+          "id": "cook-pizza-topping",
+          "state": "margherita",
+          "translation": [
+            0.5,
+            0.958,
+            -0.44
+          ]
+        },
+        {
+          "id": "cook-pass",
+          "state": "olive",
+          "translation": [
+            1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-bowl",
+          "translation": [
+            1.4,
+            0.904,
+            -0.46
+          ]
+        },
+        {
+          "id": "cook-spaghetti",
+          "state": "cooked",
+          "translation": [
+            1.4,
+            0.962,
+            -0.46
+          ]
+        },
+        {
+          "id": "cook-pasta-sauce",
+          "state": "tomato",
+          "translation": [
+            1.4,
+            1.022,
+            -0.46
+          ]
+        },
+        {
+          "id": "cook-wine-glass",
+          "state": "red",
+          "translation": [
+            1.82,
+            0.904,
+            -0.32
+          ]
+        },
+        {
+          "id": "cook-pizza",
+          "state": "baked",
+          "translation": [
+            -3.0,
+            0.774,
+            -0.559
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pepperoni",
+          "state": "sliced",
+          "translation": [
+            -3.0,
+            0.798,
+            -0.559
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            -0.6538,
+            0.774,
+            1.3241
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ]
+        },
+        {
+          "id": "cook-pizza",
+          "state": "baked",
+          "translation": [
+            -0.6538,
+            0.804,
+            1.3241
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ]
+        },
+        {
+          "id": "cook-pizza-topping",
+          "state": "veg",
+          "translation": [
+            -0.6538,
+            0.828,
+            1.3241
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ]
+        },
+        {
+          "id": "cook-hanging-string",
+          "state": "garlic",
+          "translation": [
+            -0.4,
+            1.95,
+            -2.92
+          ]
+        },
+        {
+          "id": "cook-hanging-string",
+          "state": "chilli",
+          "translation": [
+            -0.1,
+            1.95,
+            -2.92
+          ]
+        },
+        {
+          "id": "cook-hanging-string",
+          "state": "onion",
+          "translation": [
+            2.1,
+            1.95,
+            -2.92
+          ]
+        },
+        {
+          "id": "cook-wall-picture",
+          "state": "hills",
+          "translation": [
+            -3.93,
+            1.5,
+            2.45
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-vine-garland",
+          "translation": [
+            -3.92,
+            2.06,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-vine-garland",
+          "translation": [
+            -3.92,
+            2.06,
+            2.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-olive-tree",
+          "translation": [
+            -3.48,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-menu-board",
+          "state": "pizza",
+          "translation": [
+            3.8,
+            0.0,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            -0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "cook-doormat",
+          "translation": [
+            1.75,
+            0.001,
+            2.7
+          ]
+        },
+        {
+          "id": "cook-bottle-candle",
+          "translation": [
+            -1.92,
+            0.75,
+            1.69
+          ]
+        },
+        {
+          "id": "cook-bottle-candle",
+          "translation": [
+            0.83,
+            0.75,
+            1.84
+          ]
+        },
+        {
+          "id": "cook-bottle-candle",
+          "translation": [
+            3.38,
+            0.75,
+            1.64
+          ]
+        },
+        {
+          "id": "cook-trattoria-table",
+          "translation": [
+            -2.3,
+            0.0,
+            2.05
+          ]
+        },
+        {
+          "id": "cook-trattoria-chair",
+          "translation": [
+            -2.3,
+            0.0,
+            1.25
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "bear",
+          "translation": [
+            -2.3,
+            0.0,
+            1.25
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            -2.4,
+            0.752,
+            1.8
+          ]
+        },
+        {
+          "id": "cook-pizza",
+          "state": "baked",
+          "translation": [
+            -2.4,
+            0.782,
+            1.8
+          ]
+        },
+        {
+          "id": "cook-pepperoni",
+          "state": "baked",
+          "translation": [
+            -2.4,
+            0.806,
+            1.8
+          ]
+        },
+        {
+          "id": "cook-wine-glass",
+          "state": "red",
+          "translation": [
+            -2.69,
+            0.752,
+            2.08
+          ]
+        },
+        {
+          "id": "cook-trattoria-chair",
+          "translation": [
+            -1.5,
+            0.0,
+            2.05
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "cat",
+          "translation": [
+            -1.5,
+            0.0,
+            2.05
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-bowl",
+          "translation": [
+            -2.07,
+            0.752,
+            2.26
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-spaghetti",
+          "state": "cooked",
+          "translation": [
+            -2.07,
+            0.81,
+            2.26
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-pasta-sauce",
+          "state": "tomato",
+          "translation": [
+            -2.07,
+            0.87,
+            2.26
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wine-glass",
+          "state": "red",
+          "translation": [
+            -2.4,
+            0.752,
+            2.43
+          ]
+        },
+        {
+          "id": "cook-trattoria-table",
+          "translation": [
+            0.45,
+            0.0,
+            2.2
+          ]
+        },
+        {
+          "id": "cook-trattoria-chair",
+          "translation": [
+            0.45,
+            0.0,
+            1.4
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "fox",
+          "translation": [
+            0.45,
+            0.0,
+            1.4
+          ]
+        },
+        {
+          "id": "cook-bowl",
+          "translation": [
+            0.35,
+            0.752,
+            1.95
+          ]
+        },
+        {
+          "id": "cook-spaghetti",
+          "state": "cooked",
+          "translation": [
+            0.35,
+            0.81,
+            1.95
+          ]
+        },
+        {
+          "id": "cook-pasta-sauce",
+          "state": "bolognese",
+          "translation": [
+            0.35,
+            0.87,
+            1.95
+          ]
+        },
+        {
+          "id": "cook-wine-glass",
+          "state": "red",
+          "translation": [
+            0.06,
+            0.752,
+            2.23
+          ]
+        },
+        {
+          "id": "cook-trattoria-chair",
+          "translation": [
+            1.25,
+            0.0,
+            2.2
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-trattoria-table",
+          "translation": [
+            3.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "cook-trattoria-chair",
+          "translation": [
+            3.0,
+            0.0,
+            1.2
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "rabbit",
+          "translation": [
+            3.0,
+            0.0,
+            1.2
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            2.9,
+            0.752,
+            1.75
+          ]
+        },
+        {
+          "id": "cook-pizza",
+          "state": "baked",
+          "translation": [
+            2.9,
+            0.782,
+            1.75
+          ]
+        },
+        {
+          "id": "cook-pizza-topping",
+          "state": "margherita",
+          "translation": [
+            2.9,
+            0.806,
+            1.75
+          ]
+        },
+        {
+          "id": "cook-wine-glass",
+          "state": "red",
+          "translation": [
+            2.61,
+            0.752,
+            2.03
+          ]
+        },
+        {
+          "id": "cook-trattoria-chair",
+          "translation": [
+            3.8,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "frog",
+          "translation": [
+            3.8,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            3.23,
+            0.752,
+            2.21
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-pizza",
+          "state": "baked",
+          "translation": [
+            3.23,
+            0.782,
+            2.21
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-pizza-topping",
+          "state": "veg",
+          "translation": [
+            3.23,
+            0.806,
+            2.21
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wine-glass",
+          "state": "red",
+          "translation": [
+            2.9,
+            0.752,
+            2.38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diner",
+      "name": "Burger diner",
+      "description": "Patties on the grill, shakes at the bar and a jukebox by the wall.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 38
+      },
+      "parts": [
+        {
+          "id": "cook-staff-at-work",
+          "state": "chopping",
+          "translation": [
+            -1.55,
+            0.0,
+            -1.32
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "stirring",
+          "translation": [
+            -2.35,
+            0.0,
+            -1.55
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "serving",
+          "translation": [
+            -1.35,
+            0.0,
+            0.9
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -3.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -3.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -3.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -2.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -2.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -2.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -1.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -1.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -1.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -0.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -0.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            -0.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            0.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            0.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            0.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            1.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            1.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            1.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            2.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            2.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            2.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            3.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            3.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "chequer",
+          "translation": [
+            3.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -3.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -2.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "tiled-kitchen",
+          "translation": [
+            -1.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -0.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            0.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            1.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "tiled-kitchen",
+          "translation": [
+            2.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            3.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -1.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "diner",
+          "translation": [
+            -4.0,
+            0.0,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "diner",
+          "translation": [
+            -4.0,
+            0.0,
+            1.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "diner",
+          "translation": [
+            -4.0,
+            0.0,
+            2.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "tiled-kitchen",
+          "translation": [
+            4.0,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "diner",
+          "translation": [
+            -4.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "diner",
+          "translation": [
+            -4.0,
+            0.0,
+            3.0
+          ]
+        },
+        {
+          "id": "cook-fridge",
+          "state": "closed",
+          "translation": [
+            -3.5,
+            0.0,
+            -2.48
+          ]
+        },
+        {
+          "id": "cook-fryer",
+          "state": "frying",
+          "translation": [
+            -2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-grill",
+          "state": "hot",
+          "translation": [
+            -1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            -1.73,
+            0.905,
+            -2.67
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "raw",
+          "translation": [
+            -1.3,
+            0.905,
+            -2.67
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            -1.73,
+            0.905,
+            -2.32
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "fried",
+          "translation": [
+            -1.3,
+            0.905,
+            -2.33
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "id": "cook-extractor",
+          "translation": [
+            -2.0,
+            1.42,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-prep-counter",
+          "translation": [
+            -0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "cherry",
+          "translation": [
+            0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-shake-mixer",
+          "state": "mixing",
+          "translation": [
+            0.3,
+            0.9,
+            -2.62
+          ]
+        },
+        {
+          "id": "cook-milkshake",
+          "state": "strawberry",
+          "translation": [
+            0.7,
+            0.9,
+            -2.45
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "cherry",
+          "translation": [
+            1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-drinks-fountain",
+          "translation": [
+            1.5,
+            0.9,
+            -2.66
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "cherry",
+          "translation": [
+            2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-soft-serve",
+          "translation": [
+            2.5,
+            0.9,
+            -2.64
+          ]
+        },
+        {
+          "id": "cook-sink",
+          "state": "dirty",
+          "translation": [
+            3.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-crate",
+          "state": "bun",
+          "translation": [
+            -3.5,
+            0.0,
+            -1.48
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-crate",
+          "state": "potato",
+          "translation": [
+            -3.5,
+            0.0,
+            -0.48
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "cherry",
+          "translation": [
+            -1.55,
+            0.0,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            -1.55,
+            0.9,
+            -0.56
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-onion",
+          "state": "sliced",
+          "translation": [
+            -1.69,
+            0.935,
+            -0.58
+          ],
+          "scale": [
+            0.75,
+            0.75,
+            0.75
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-tomato",
+          "state": "sliced",
+          "translation": [
+            -1.39,
+            0.935,
+            -0.54
+          ],
+          "scale": [
+            0.75,
+            0.75,
+            0.75
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-bar-counter",
+          "state": "cherry",
+          "translation": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-bar-counter",
+          "state": "cherry",
+          "translation": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-bar-counter",
+          "state": "cherry",
+          "translation": [
+            1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-bar-counter",
+          "state": "cherry",
+          "translation": [
+            2.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-bar-stool",
+          "state": "diner",
+          "translation": [
+            -0.4,
+            0.0,
+            0.45
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-bar-stool",
+          "state": "diner",
+          "translation": [
+            0.7,
+            0.0,
+            0.45
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-bar-stool",
+          "state": "diner",
+          "translation": [
+            1.8,
+            0.0,
+            0.45
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "bear",
+          "translation": [
+            -0.4,
+            0.326,
+            0.45
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "rabbit",
+          "translation": [
+            1.8,
+            0.326,
+            0.45
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-burger-basket",
+          "translation": [
+            -0.5,
+            1.05,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            -0.43,
+            1.072,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-lettuce",
+          "state": "leaf",
+          "translation": [
+            -0.43,
+            1.118,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            0.98901586,
+            0.0,
+            -0.14780941
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            -0.43,
+            1.13,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            0.95630476,
+            0.0,
+            -0.2923717
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            -0.43,
+            1.176,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            0.90258528,
+            0.0,
+            -0.4305111
+          ]
+        },
+        {
+          "id": "cook-tomato",
+          "state": "sliced",
+          "translation": [
+            -0.43,
+            1.184,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            0.82903757,
+            0.0,
+            -0.5591929
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            -0.43,
+            1.207,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            -0.61,
+            1.072,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            0.96592583,
+            0.0,
+            -0.25881905
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-milkshake",
+          "state": "chocolate",
+          "translation": [
+            -0.08,
+            1.05,
+            -0.38
+          ]
+        },
+        {
+          "id": "cook-burger-basket",
+          "translation": [
+            1.7,
+            1.05,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            1.77,
+            1.072,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            1.77,
+            1.118,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            0.98901586,
+            0.0,
+            -0.14780941
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            1.77,
+            1.164,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            0.95630476,
+            0.0,
+            -0.2923717
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            1.77,
+            1.172,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            1.59,
+            1.072,
+            -0.38
+          ],
+          "rotation": [
+            0.0,
+            0.96592583,
+            0.0,
+            -0.25881905
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-tumbler",
+          "state": "cola",
+          "translation": [
+            2.12,
+            1.05,
+            -0.4
+          ]
+        },
+        {
+          "id": "cook-napkin-holder",
+          "translation": [
+            0.75,
+            1.05,
+            -0.55
+          ]
+        },
+        {
+          "id": "cook-chef",
+          "state": "rabbit",
+          "translation": [
+            1.5,
+            0.0,
+            -1.45
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-jukebox",
+          "translation": [
+            -3.5,
+            0.0,
+            0.55
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall-picture",
+          "state": "burger",
+          "translation": [
+            -3.93,
+            1.55,
+            2.45
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-glow-sign",
+          "state": "burger",
+          "translation": [
+            1.0,
+            1.62,
+            -2.92
+          ]
+        },
+        {
+          "id": "cook-wall-clock",
+          "translation": [
+            -0.5,
+            1.72,
+            -2.93
+          ]
+        },
+        {
+          "id": "cook-gumball-machine",
+          "translation": [
+            3.85,
+            0.0,
+            0.55
+          ]
+        },
+        {
+          "id": "cook-doormat",
+          "translation": [
+            1.75,
+            0.001,
+            2.7
+          ]
+        },
+        {
+          "id": "cook-burger-basket",
+          "translation": [
+            -1.0705,
+            0.774,
+            1.3841
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            -1.1311,
+            0.796,
+            1.4191
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-lettuce",
+          "state": "leaf",
+          "translation": [
+            -1.1311,
+            0.842,
+            1.4191
+          ],
+          "rotation": [
+            0.0,
+            0.39874907,
+            0.0,
+            0.91706007
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            -1.1311,
+            0.854,
+            1.4191
+          ],
+          "rotation": [
+            0.0,
+            0.52991926,
+            0.0,
+            0.8480481
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            -1.1311,
+            0.9,
+            1.4191
+          ],
+          "rotation": [
+            0.0,
+            0.64944805,
+            0.0,
+            0.76040596
+          ]
+        },
+        {
+          "id": "cook-tomato",
+          "state": "sliced",
+          "translation": [
+            -1.1311,
+            0.908,
+            1.4191
+          ],
+          "rotation": [
+            0.0,
+            0.75470958,
+            0.0,
+            0.65605903
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            -1.1311,
+            0.931,
+            1.4191
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            -0.9752,
+            0.796,
+            1.3291
+          ],
+          "rotation": [
+            0.0,
+            0.50000001,
+            0.0,
+            0.86602541
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-diner-table",
+          "translation": [
+            -2.3,
+            0.0,
+            2.05
+          ]
+        },
+        {
+          "id": "cook-diner-chair",
+          "translation": [
+            -2.3,
+            0.0,
+            1.25
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "cat",
+          "translation": [
+            -2.3,
+            0.0,
+            1.25
+          ]
+        },
+        {
+          "id": "cook-burger-basket",
+          "translation": [
+            -2.4,
+            0.752,
+            1.8
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            -2.47,
+            0.774,
+            1.8
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            -2.47,
+            0.82,
+            1.8
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            -2.47,
+            0.866,
+            1.8
+          ],
+          "rotation": [
+            0.0,
+            0.2923717,
+            0.0,
+            0.95630476
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            -2.47,
+            0.874,
+            1.8
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            -2.29,
+            0.774,
+            1.8
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-milkshake",
+          "state": "vanilla",
+          "translation": [
+            -2.69,
+            0.752,
+            2.08
+          ]
+        },
+        {
+          "id": "cook-diner-chair",
+          "translation": [
+            -1.5,
+            0.0,
+            2.05
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-diner-table",
+          "translation": [
+            0.45,
+            0.0,
+            2.2
+          ]
+        },
+        {
+          "id": "cook-diner-chair",
+          "translation": [
+            0.45,
+            0.0,
+            1.4
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "pig",
+          "translation": [
+            0.45,
+            0.0,
+            1.4
+          ]
+        },
+        {
+          "id": "cook-burger-basket",
+          "translation": [
+            0.35,
+            0.752,
+            1.95
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            0.28,
+            0.774,
+            1.95
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            0.28,
+            0.82,
+            1.95
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            0.28,
+            0.866,
+            1.95
+          ],
+          "rotation": [
+            0.0,
+            0.2923717,
+            0.0,
+            0.95630476
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            0.28,
+            0.874,
+            1.95
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            0.46,
+            0.774,
+            1.95
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-milkshake",
+          "state": "vanilla",
+          "translation": [
+            0.06,
+            0.752,
+            2.23
+          ]
+        },
+        {
+          "id": "cook-diner-chair",
+          "translation": [
+            1.25,
+            0.0,
+            2.2
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "rabbit",
+          "translation": [
+            1.25,
+            0.0,
+            2.2
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-burger-basket",
+          "translation": [
+            0.68,
+            0.752,
+            2.41
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            0.68,
+            0.774,
+            2.34
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-lettuce",
+          "state": "leaf",
+          "translation": [
+            0.68,
+            0.82,
+            2.34
+          ],
+          "rotation": [
+            0.0,
+            -0.59482279,
+            0.0,
+            0.80385686
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            0.68,
+            0.832,
+            2.34
+          ],
+          "rotation": [
+            0.0,
+            -0.46947157,
+            0.0,
+            0.88294759
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            0.68,
+            0.878,
+            2.34
+          ],
+          "rotation": [
+            0.0,
+            -0.33380685,
+            0.0,
+            0.94264149
+          ]
+        },
+        {
+          "id": "cook-tomato",
+          "state": "sliced",
+          "translation": [
+            0.68,
+            0.886,
+            2.34
+          ],
+          "rotation": [
+            0.0,
+            -0.190809,
+            0.0,
+            0.98162718
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            0.68,
+            0.909,
+            2.34
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            0.68,
+            0.774,
+            2.52
+          ],
+          "rotation": [
+            0.0,
+            -0.5,
+            0.0,
+            0.86602541
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-milkshake",
+          "state": "vanilla",
+          "translation": [
+            0.35,
+            0.752,
+            2.58
+          ]
+        },
+        {
+          "id": "cook-diner-table",
+          "translation": [
+            3.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "cook-diner-chair",
+          "translation": [
+            3.0,
+            0.0,
+            1.2
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "fox",
+          "translation": [
+            3.0,
+            0.0,
+            1.2
+          ]
+        },
+        {
+          "id": "cook-burger-basket",
+          "translation": [
+            2.9,
+            0.752,
+            1.75
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            2.83,
+            0.774,
+            1.75
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            2.83,
+            0.82,
+            1.75
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            2.83,
+            0.866,
+            1.75
+          ],
+          "rotation": [
+            0.0,
+            0.2923717,
+            0.0,
+            0.95630476
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            2.83,
+            0.874,
+            1.75
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            3.01,
+            0.774,
+            1.75
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-milkshake",
+          "state": "vanilla",
+          "translation": [
+            2.61,
+            0.752,
+            2.03
+          ]
+        },
+        {
+          "id": "cook-diner-chair",
+          "translation": [
+            3.8,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "frog",
+          "translation": [
+            3.8,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-burger-basket",
+          "translation": [
+            3.23,
+            0.752,
+            2.21
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            3.23,
+            0.774,
+            2.14
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-lettuce",
+          "state": "leaf",
+          "translation": [
+            3.23,
+            0.82,
+            2.14
+          ],
+          "rotation": [
+            0.0,
+            -0.59482279,
+            0.0,
+            0.80385686
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            3.23,
+            0.832,
+            2.14
+          ],
+          "rotation": [
+            0.0,
+            -0.46947157,
+            0.0,
+            0.88294759
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            3.23,
+            0.878,
+            2.14
+          ],
+          "rotation": [
+            0.0,
+            -0.33380685,
+            0.0,
+            0.94264149
+          ]
+        },
+        {
+          "id": "cook-tomato",
+          "state": "sliced",
+          "translation": [
+            3.23,
+            0.886,
+            2.14
+          ],
+          "rotation": [
+            0.0,
+            -0.190809,
+            0.0,
+            0.98162718
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            3.23,
+            0.909,
+            2.14
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            3.23,
+            0.774,
+            2.32
+          ],
+          "rotation": [
+            0.0,
+            -0.5,
+            0.0,
+            0.86602541
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-milkshake",
+          "state": "vanilla",
+          "translation": [
+            2.9,
+            0.752,
+            2.38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noodle",
+      "name": "Noodle bar",
+      "description": "Broth, dumplings and sushi served over a walnut bar.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 38
+      },
+      "parts": [
+        {
+          "id": "cook-staff-at-work",
+          "state": "chopping",
+          "translation": [
+            -1.55,
+            0.0,
+            -1.32
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "stirring",
+          "translation": [
+            -0.5,
+            0.0,
+            -1.6
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "washing",
+          "translation": [
+            2.5,
+            0.0,
+            -1.58
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "serving",
+          "translation": [
+            -1.35,
+            0.0,
+            0.9
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -3.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -3.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -3.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -2.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -2.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -2.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -1.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -1.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -1.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -0.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -0.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            -0.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            0.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            0.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            0.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            1.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            1.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            1.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            2.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            2.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            2.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            3.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            3.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "dark-planks",
+          "translation": [
+            3.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -3.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -2.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "tiled-kitchen",
+          "translation": [
+            -1.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -0.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            0.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            1.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "tiled-kitchen",
+          "translation": [
+            2.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            3.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -1.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "noodle",
+          "translation": [
+            -4.0,
+            0.0,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "noodle",
+          "translation": [
+            -4.0,
+            0.0,
+            1.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "noodle",
+          "translation": [
+            -4.0,
+            0.0,
+            2.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "tiled-kitchen",
+          "translation": [
+            4.0,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "noodle",
+          "translation": [
+            -4.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "noodle",
+          "translation": [
+            -4.0,
+            0.0,
+            3.0
+          ]
+        },
+        {
+          "id": "cook-fridge",
+          "state": "closed",
+          "translation": [
+            -3.5,
+            0.0,
+            -2.48
+          ]
+        },
+        {
+          "id": "cook-noodle-boiler",
+          "translation": [
+            -2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-hob",
+          "state": "lit",
+          "translation": [
+            -1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-wok",
+          "translation": [
+            -1.5,
+            0.925,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ]
+        },
+        {
+          "id": "cook-rice",
+          "state": "fried",
+          "translation": [
+            -1.5,
+            0.945,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-hob",
+          "state": "lit",
+          "translation": [
+            -0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-stockpot",
+          "translation": [
+            -0.5,
+            0.925,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-soup",
+          "state": "broth",
+          "translation": [
+            -0.5,
+            1.135,
+            -2.5
+          ],
+          "scale": [
+            1.36,
+            1.36,
+            1.36
+          ]
+        },
+        {
+          "id": "cook-extractor",
+          "translation": [
+            -1.0,
+            1.42,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "walnut",
+          "translation": [
+            0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-bamboo-steamer",
+          "state": "open",
+          "translation": [
+            0.5,
+            0.9,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-dumpling",
+          "state": "steamed",
+          "translation": [
+            0.5,
+            0.93,
+            -2.5
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "walnut",
+          "translation": [
+            1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-rice-cooker",
+          "state": "open",
+          "translation": [
+            1.5,
+            0.9,
+            -2.58
+          ]
+        },
+        {
+          "id": "cook-sink",
+          "state": "suds",
+          "translation": [
+            2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-dish-rack",
+          "state": "full",
+          "translation": [
+            3.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-crate",
+          "state": "fish",
+          "translation": [
+            -3.5,
+            0.0,
+            -1.48
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-crate",
+          "state": "mushroom",
+          "translation": [
+            -3.5,
+            0.0,
+            -0.48
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "walnut",
+          "translation": [
+            -1.55,
+            0.0,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            -1.55,
+            0.9,
+            -0.56
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-salmon",
+          "state": "sliced",
+          "translation": [
+            -1.67,
+            0.935,
+            -0.56
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            -0.70710678
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "cook-cucumber",
+          "state": "sticks",
+          "translation": [
+            -1.37,
+            0.935,
+            -0.54
+          ],
+          "rotation": [
+            0.0,
+            0.76604444,
+            0.0,
+            -0.64278761
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "cook-bar-counter",
+          "state": "walnut",
+          "translation": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-bar-counter",
+          "state": "walnut",
+          "translation": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-bar-counter",
+          "state": "walnut",
+          "translation": [
+            1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-bar-counter",
+          "state": "walnut",
+          "translation": [
+            2.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-bar-stool",
+          "state": "noodle",
+          "translation": [
+            -0.4,
+            0.0,
+            0.45
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-bar-stool",
+          "state": "noodle",
+          "translation": [
+            0.7,
+            0.0,
+            0.45
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-bar-stool",
+          "state": "noodle",
+          "translation": [
+            1.8,
+            0.0,
+            0.45
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "pig",
+          "translation": [
+            -0.4,
+            0.326,
+            0.45
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "fox",
+          "translation": [
+            0.7,
+            0.326,
+            0.45
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-noodle-bowl",
+          "translation": [
+            -0.45,
+            1.05,
+            -0.36
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-soup",
+          "state": "broth",
+          "translation": [
+            -0.45,
+            1.164,
+            -0.36
+          ],
+          "scale": [
+            1.2,
+            1.2,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-noodles",
+          "state": "cooked",
+          "translation": [
+            -0.43,
+            1.148,
+            -0.38
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pork-slices",
+          "translation": [
+            -0.525,
+            1.174,
+            -0.3
+          ],
+          "rotation": [
+            0.0,
+            0.96592583,
+            0.0,
+            0.25881905
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "boiled",
+          "translation": [
+            -0.365,
+            1.172,
+            -0.31
+          ],
+          "rotation": [
+            0.0,
+            0.98480775,
+            0.0,
+            -0.17364818
+          ],
+          "scale": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "id": "cook-fish-cake",
+          "translation": [
+            -0.54,
+            1.176,
+            -0.43
+          ],
+          "rotation": [
+            0.0,
+            0.9961947,
+            0.0,
+            -0.08715574
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-nori",
+          "state": "strips",
+          "translation": [
+            -0.4,
+            1.15,
+            -0.235
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-spring-onion",
+          "state": "chopped",
+          "translation": [
+            -0.42,
+            1.188,
+            -0.435
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-noodle-bowl",
+          "translation": [
+            0.65,
+            1.05,
+            -0.36
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-soup",
+          "state": "broth",
+          "translation": [
+            0.65,
+            1.164,
+            -0.36
+          ],
+          "scale": [
+            1.2,
+            1.2,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-noodles",
+          "state": "cooked",
+          "translation": [
+            0.67,
+            1.148,
+            -0.38
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pork-slices",
+          "translation": [
+            0.575,
+            1.174,
+            -0.3
+          ],
+          "rotation": [
+            0.0,
+            0.96592583,
+            0.0,
+            0.25881905
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "boiled",
+          "translation": [
+            0.735,
+            1.172,
+            -0.31
+          ],
+          "rotation": [
+            0.0,
+            0.98480775,
+            0.0,
+            -0.17364818
+          ],
+          "scale": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "id": "cook-fish-cake",
+          "translation": [
+            0.56,
+            1.176,
+            -0.43
+          ],
+          "rotation": [
+            0.0,
+            0.9961947,
+            0.0,
+            -0.08715574
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-nori",
+          "state": "strips",
+          "translation": [
+            0.7,
+            1.15,
+            -0.235
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-spring-onion",
+          "state": "chopped",
+          "translation": [
+            0.68,
+            1.188,
+            -0.435
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chopsticks",
+          "translation": [
+            -0.06,
+            1.05,
+            -0.3
+          ],
+          "rotation": [
+            0.0,
+            0.66913061,
+            0.0,
+            0.74314483
+          ]
+        },
+        {
+          "id": "cook-soy-set",
+          "translation": [
+            1.8,
+            1.05,
+            -0.45
+          ]
+        },
+        {
+          "id": "cook-lucky-cat",
+          "translation": [
+            2.75,
+            1.05,
+            -0.55
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        {
+          "id": "cook-bamboo-planter",
+          "translation": [
+            -3.48,
+            0.0,
+            0.55
+          ]
+        },
+        {
+          "id": "cook-wall-picture",
+          "state": "wave",
+          "translation": [
+            -3.92,
+            1.5,
+            2.45
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-glow-sign",
+          "state": "noodles",
+          "translation": [
+            1.0,
+            1.62,
+            -2.92
+          ]
+        },
+        {
+          "id": "cook-paper-lantern",
+          "state": "red",
+          "translation": [
+            0.15,
+            2.5,
+            -0.1
+          ]
+        },
+        {
+          "id": "cook-paper-lantern",
+          "state": "white",
+          "translation": [
+            3.0,
+            2.5,
+            -0.1
+          ]
+        },
+        {
+          "id": "cook-menu-board",
+          "state": "noodles",
+          "translation": [
+            3.8,
+            0.0,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            -0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "cook-doormat",
+          "translation": [
+            1.75,
+            0.001,
+            2.7
+          ]
+        },
+        {
+          "id": "cook-noodle-bowl",
+          "translation": [
+            -1.0705,
+            0.774,
+            1.3841
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-soup",
+          "state": "broth",
+          "translation": [
+            -1.0705,
+            0.888,
+            1.3841
+          ],
+          "scale": [
+            1.2,
+            1.2,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-noodles",
+          "state": "cooked",
+          "translation": [
+            -1.0778,
+            0.872,
+            1.4114
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-pork-slices",
+          "translation": [
+            -1.0355,
+            0.898,
+            1.2946
+          ],
+          "rotation": [
+            0.0,
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "boiled",
+          "translation": [
+            -1.1691,
+            0.896,
+            1.3833
+          ],
+          "rotation": [
+            0.0,
+            0.42261826,
+            0.0,
+            0.90630778
+          ],
+          "scale": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "id": "cook-fish-cake",
+          "translation": [
+            -0.9576,
+            0.9,
+            1.3997
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-nori",
+          "state": "strips",
+          "translation": [
+            -1.1763,
+            0.874,
+            1.3009
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-spring-onion",
+          "state": "chopped",
+          "translation": [
+            -1.059,
+            0.912,
+            1.4641
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-noodle-table",
+          "translation": [
+            -2.3,
+            0.0,
+            2.05
+          ]
+        },
+        {
+          "id": "cook-noodle-stool",
+          "translation": [
+            -2.3,
+            0.0,
+            1.25
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "bear",
+          "translation": [
+            -2.3,
+            0.0,
+            1.25
+          ]
+        },
+        {
+          "id": "cook-noodle-bowl",
+          "translation": [
+            -2.4,
+            0.752,
+            1.8
+          ]
+        },
+        {
+          "id": "cook-soup",
+          "state": "broth",
+          "translation": [
+            -2.4,
+            0.866,
+            1.8
+          ],
+          "scale": [
+            1.2,
+            1.2,
+            1.2
+          ]
+        },
+        {
+          "id": "cook-noodles",
+          "state": "cooked",
+          "translation": [
+            -2.42,
+            0.85,
+            1.82
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ]
+        },
+        {
+          "id": "cook-pork-slices",
+          "translation": [
+            -2.325,
+            0.876,
+            1.74
+          ],
+          "rotation": [
+            0.0,
+            -0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "boiled",
+          "translation": [
+            -2.485,
+            0.874,
+            1.75
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ],
+          "scale": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "id": "cook-fish-cake",
+          "translation": [
+            -2.31,
+            0.878,
+            1.87
+          ],
+          "rotation": [
+            0.0,
+            0.08715574,
+            0.0,
+            0.9961947
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-nori",
+          "state": "strips",
+          "translation": [
+            -2.45,
+            0.852,
+            1.675
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ]
+        },
+        {
+          "id": "cook-spring-onion",
+          "state": "chopped",
+          "translation": [
+            -2.43,
+            0.89,
+            1.875
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-mug",
+          "state": "tea",
+          "translation": [
+            -2.69,
+            0.752,
+            2.08
+          ]
+        },
+        {
+          "id": "cook-noodle-stool",
+          "translation": [
+            -1.5,
+            0.0,
+            2.05
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "rabbit",
+          "translation": [
+            -1.5,
+            0.0,
+            2.05
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-sushi-board",
+          "translation": [
+            -2.07,
+            0.752,
+            2.26
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-nigiri",
+          "state": "salmon",
+          "translation": [
+            -2.07,
+            0.804,
+            2.09
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "id": "cook-sushi-roll",
+          "state": "avocado",
+          "translation": [
+            -2.07,
+            0.804,
+            2.29
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wasabi-ginger",
+          "translation": [
+            -2.12,
+            0.804,
+            2.47
+          ],
+          "scale": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-mug",
+          "state": "tea",
+          "translation": [
+            -2.4,
+            0.752,
+            2.43
+          ]
+        },
+        {
+          "id": "cook-noodle-table",
+          "translation": [
+            0.45,
+            0.0,
+            2.2
+          ]
+        },
+        {
+          "id": "cook-noodle-stool",
+          "translation": [
+            0.45,
+            0.0,
+            1.4
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "cat",
+          "translation": [
+            0.45,
+            0.0,
+            1.4
+          ]
+        },
+        {
+          "id": "cook-noodle-bowl",
+          "translation": [
+            0.35,
+            0.752,
+            1.95
+          ]
+        },
+        {
+          "id": "cook-soup",
+          "state": "broth",
+          "translation": [
+            0.35,
+            0.866,
+            1.95
+          ],
+          "scale": [
+            1.2,
+            1.2,
+            1.2
+          ]
+        },
+        {
+          "id": "cook-noodles",
+          "state": "cooked",
+          "translation": [
+            0.33,
+            0.85,
+            1.97
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ]
+        },
+        {
+          "id": "cook-pork-slices",
+          "translation": [
+            0.425,
+            0.876,
+            1.89
+          ],
+          "rotation": [
+            0.0,
+            -0.25881905,
+            0.0,
+            0.96592583
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "boiled",
+          "translation": [
+            0.265,
+            0.874,
+            1.9
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ],
+          "scale": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "id": "cook-fish-cake",
+          "translation": [
+            0.44,
+            0.878,
+            2.02
+          ],
+          "rotation": [
+            0.0,
+            0.08715574,
+            0.0,
+            0.9961947
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-nori",
+          "state": "strips",
+          "translation": [
+            0.3,
+            0.852,
+            1.825
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ]
+        },
+        {
+          "id": "cook-spring-onion",
+          "state": "chopped",
+          "translation": [
+            0.32,
+            0.89,
+            2.025
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-mug",
+          "state": "tea",
+          "translation": [
+            0.06,
+            0.752,
+            2.23
+          ]
+        },
+        {
+          "id": "cook-noodle-stool",
+          "translation": [
+            1.25,
+            0.0,
+            2.2
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-noodle-table",
+          "translation": [
+            3.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "cook-noodle-stool",
+          "translation": [
+            3.0,
+            0.0,
+            1.2
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "frog",
+          "translation": [
+            3.0,
+            0.0,
+            1.2
+          ]
+        },
+        {
+          "id": "cook-sushi-board",
+          "translation": [
+            2.9,
+            0.752,
+            1.75
+          ]
+        },
+        {
+          "id": "cook-nigiri",
+          "state": "salmon",
+          "translation": [
+            2.73,
+            0.804,
+            1.75
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "id": "cook-sushi-roll",
+          "state": "avocado",
+          "translation": [
+            2.93,
+            0.804,
+            1.75
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-wasabi-ginger",
+          "translation": [
+            3.11,
+            0.804,
+            1.8
+          ],
+          "scale": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "id": "cook-mug",
+          "state": "tea",
+          "translation": [
+            2.61,
+            0.752,
+            2.03
+          ]
+        },
+        {
+          "id": "cook-noodle-stool",
+          "translation": [
+            3.8,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "bear",
+          "translation": [
+            3.8,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-noodle-bowl",
+          "translation": [
+            3.23,
+            0.752,
+            2.21
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-soup",
+          "state": "broth",
+          "translation": [
+            3.23,
+            0.866,
+            2.21
+          ],
+          "scale": [
+            1.2,
+            1.2,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-noodles",
+          "state": "cooked",
+          "translation": [
+            3.21,
+            0.85,
+            2.19
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-pork-slices",
+          "translation": [
+            3.29,
+            0.876,
+            2.285
+          ],
+          "rotation": [
+            0.0,
+            -0.86602541,
+            0.0,
+            0.5
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "boiled",
+          "translation": [
+            3.28,
+            0.874,
+            2.125
+          ],
+          "rotation": [
+            0.0,
+            -0.57357643,
+            0.0,
+            0.81915204
+          ],
+          "scale": [
+            0.7,
+            0.7,
+            0.7
+          ]
+        },
+        {
+          "id": "cook-fish-cake",
+          "translation": [
+            3.16,
+            0.878,
+            2.3
+          ],
+          "rotation": [
+            0.0,
+            -0.64278761,
+            0.0,
+            0.76604444
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-nori",
+          "state": "strips",
+          "translation": [
+            3.355,
+            0.852,
+            2.16
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-spring-onion",
+          "state": "chopped",
+          "translation": [
+            3.155,
+            0.89,
+            2.18
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-mug",
+          "state": "tea",
+          "translation": [
+            2.9,
+            0.752,
+            2.38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harbour",
+      "name": "Fish bar",
+      "description": "Fish and chips from two fryers, eaten off barrel tables.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 38
+      },
+      "parts": [
+        {
+          "id": "cook-staff-at-work",
+          "state": "chopping",
+          "translation": [
+            -1.5,
+            0.0,
+            -1.32
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "stirring",
+          "translation": [
+            0.5,
+            0.0,
+            -1.6
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "washing",
+          "translation": [
+            1.5,
+            0.0,
+            -1.58
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-staff-at-work",
+          "state": "serving",
+          "translation": [
+            -0.95,
+            0.0,
+            0.85
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -3.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -3.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -3.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -3.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -2.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -2.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -2.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -2.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -1.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -1.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -1.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            -0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -0.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -0.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            -0.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            0.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            0.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            0.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            1.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            1.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            1.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            2.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            2.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            2.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            2.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "quarry",
+          "translation": [
+            3.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            3.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            3.5,
+            0.0,
+            1.5
+          ]
+        },
+        {
+          "id": "cook-floor-tile",
+          "state": "bleached-boards",
+          "translation": [
+            3.5,
+            0.0,
+            2.5
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -3.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -2.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "tiled-kitchen",
+          "translation": [
+            -1.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -0.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            0.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            1.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "tiled-kitchen",
+          "translation": [
+            2.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            3.5,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -1.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "harbour",
+          "translation": [
+            -4.0,
+            0.0,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall-window",
+          "state": "harbour",
+          "translation": [
+            -4.0,
+            0.0,
+            1.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall",
+          "state": "harbour",
+          "translation": [
+            -4.0,
+            0.0,
+            2.5
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "tiled-kitchen",
+          "translation": [
+            -4.0,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "tiled-kitchen",
+          "translation": [
+            4.0,
+            0.0,
+            -3.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "harbour",
+          "translation": [
+            -4.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-wall-post",
+          "state": "harbour",
+          "translation": [
+            -4.0,
+            0.0,
+            3.0
+          ]
+        },
+        {
+          "id": "cook-fridge",
+          "state": "closed",
+          "translation": [
+            -3.5,
+            0.0,
+            -2.48
+          ]
+        },
+        {
+          "id": "cook-fryer",
+          "state": "frying",
+          "translation": [
+            -2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-fryer",
+          "state": "raised",
+          "translation": [
+            -1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-extractor",
+          "translation": [
+            -2.0,
+            1.42,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "navy",
+          "translation": [
+            -0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-mixing-bowl",
+          "state": "batter",
+          "translation": [
+            -0.64,
+            0.9,
+            -2.55
+          ]
+        },
+        {
+          "id": "cook-fish",
+          "state": "battered",
+          "translation": [
+            -0.3,
+            0.9,
+            -2.3
+          ],
+          "rotation": [
+            0.0,
+            0.5,
+            0.0,
+            0.8660254
+          ]
+        },
+        {
+          "id": "cook-hob",
+          "state": "lit",
+          "translation": [
+            0.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-saucepan",
+          "translation": [
+            0.5,
+            0.925,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            0.12186934,
+            0.0,
+            0.99254615
+          ]
+        },
+        {
+          "id": "cook-soup",
+          "state": "pea",
+          "translation": [
+            0.5,
+            1.04,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-sink",
+          "state": "suds",
+          "translation": [
+            1.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-dish-rack",
+          "state": "full",
+          "translation": [
+            2.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-crate",
+          "state": "fish",
+          "translation": [
+            3.5,
+            0.0,
+            -2.5
+          ]
+        },
+        {
+          "id": "cook-crate",
+          "state": "potato",
+          "translation": [
+            -3.5,
+            0.0,
+            -1.48
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-crate",
+          "state": "lemon",
+          "translation": [
+            -3.5,
+            0.0,
+            -0.48
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "navy",
+          "translation": [
+            -1.5,
+            0.0,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            -1.5,
+            0.9,
+            -0.56
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-fish",
+          "state": "whole",
+          "translation": [
+            -1.52,
+            0.935,
+            -0.6
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "scale": [
+            0.95,
+            0.95,
+            0.95
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "navy",
+          "translation": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            -0.5,
+            0.9,
+            -0.56
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "raw",
+          "translation": [
+            -0.58,
+            0.935,
+            -0.52
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-lemon",
+          "state": "wedges",
+          "translation": [
+            -0.3,
+            0.935,
+            -0.54
+          ],
+          "scale": [
+            0.7,
+            0.7,
+            0.7
+          ],
+          "rotation": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pass",
+          "state": "navy",
+          "translation": [
+            0.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            0.5,
+            0.904,
+            -0.44
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            0.42,
+            0.926,
+            -0.395
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-fish",
+          "state": "fried",
+          "translation": [
+            0.52,
+            0.981,
+            -0.475
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "cook-lemon",
+          "state": "wedges",
+          "translation": [
+            0.65,
+            0.926,
+            -0.32
+          ],
+          "rotation": [
+            0.0,
+            0.5,
+            0.0,
+            0.8660254
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-sauce",
+          "state": "dollop",
+          "translation": [
+            0.66,
+            0.926,
+            -0.57
+          ]
+        },
+        {
+          "id": "cook-pass",
+          "state": "navy",
+          "translation": [
+            1.5,
+            0.0,
+            -0.5
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            1.45,
+            0.904,
+            -0.44
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            1.37,
+            0.926,
+            -0.395
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-fish",
+          "state": "fried",
+          "translation": [
+            1.47,
+            0.981,
+            -0.475
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "cook-lemon",
+          "state": "wedges",
+          "translation": [
+            1.6,
+            0.926,
+            -0.32
+          ],
+          "rotation": [
+            0.0,
+            0.5,
+            0.0,
+            0.8660254
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-sauce",
+          "state": "dollop",
+          "translation": [
+            1.61,
+            0.926,
+            -0.57
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            -0.6538,
+            0.774,
+            1.3241
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            -0.6978,
+            0.796,
+            1.4046
+          ],
+          "rotation": [
+            0.0,
+            0.43837115,
+            0.0,
+            0.89879404
+          ]
+        },
+        {
+          "id": "cook-fish",
+          "state": "fried",
+          "translation": [
+            -0.6554,
+            0.851,
+            1.2838
+          ],
+          "rotation": [
+            0.0,
+            0.46947156,
+            0.0,
+            0.88294759
+          ]
+        },
+        {
+          "id": "cook-lemon",
+          "state": "wedges",
+          "translation": [
+            -0.463,
+            0.796,
+            1.3463
+          ],
+          "rotation": [
+            0.0,
+            0.7193398,
+            0.0,
+            0.69465837
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-sauce",
+          "state": "dollop",
+          "translation": [
+            -0.587,
+            0.796,
+            1.129
+          ],
+          "rotation": [
+            0.0,
+            0.27563736,
+            0.0,
+            0.9612617
+          ]
+        },
+        {
+          "id": "cook-lifebuoy",
+          "translation": [
+            -0.5,
+            1.62,
+            -2.93
+          ]
+        },
+        {
+          "id": "cook-glow-sign",
+          "state": "fish",
+          "translation": [
+            1.5,
+            1.62,
+            -2.92
+          ]
+        },
+        {
+          "id": "cook-ship-wheel",
+          "translation": [
+            -3.93,
+            1.5,
+            2.45
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-fish-plaque",
+          "translation": [
+            -3.93,
+            1.6,
+            0.55
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-perched-gull",
+          "translation": [
+            -3.5,
+            0.0,
+            0.45
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ]
+        },
+        {
+          "id": "cook-menu-board",
+          "state": "fish",
+          "translation": [
+            3.8,
+            0.0,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            -0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "cook-doormat",
+          "translation": [
+            1.75,
+            0.001,
+            2.7
+          ]
+        },
+        {
+          "id": "cook-harbour-table",
+          "translation": [
+            -2.3,
+            0.0,
+            2.05
+          ]
+        },
+        {
+          "id": "cook-harbour-chair",
+          "translation": [
+            -2.3,
+            0.0,
+            1.25
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "frog",
+          "translation": [
+            -2.3,
+            0.0,
+            1.25
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            -2.4,
+            0.752,
+            1.8
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            -2.48,
+            0.774,
+            1.845
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-fish",
+          "state": "fried",
+          "translation": [
+            -2.38,
+            0.829,
+            1.765
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "cook-lemon",
+          "state": "wedges",
+          "translation": [
+            -2.25,
+            0.774,
+            1.92
+          ],
+          "rotation": [
+            0.0,
+            0.5,
+            0.0,
+            0.8660254
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-sauce",
+          "state": "dollop",
+          "translation": [
+            -2.24,
+            0.774,
+            1.67
+          ]
+        },
+        {
+          "id": "cook-tumbler",
+          "state": "lemonade",
+          "translation": [
+            -2.69,
+            0.752,
+            2.08
+          ]
+        },
+        {
+          "id": "cook-harbour-chair",
+          "translation": [
+            -1.5,
+            0.0,
+            2.05
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "pig",
+          "translation": [
+            -1.5,
+            0.0,
+            2.05
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            -2.07,
+            0.752,
+            2.26
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            -2.115,
+            0.774,
+            2.18
+          ],
+          "rotation": [
+            0.0,
+            -0.57357643,
+            0.0,
+            0.81915204
+          ]
+        },
+        {
+          "id": "cook-fish",
+          "state": "fried",
+          "translation": [
+            -2.035,
+            0.829,
+            2.28
+          ],
+          "rotation": [
+            0.0,
+            -0.54463904,
+            0.0,
+            0.83867057
+          ]
+        },
+        {
+          "id": "cook-lemon",
+          "state": "wedges",
+          "translation": [
+            -2.19,
+            0.774,
+            2.41
+          ],
+          "rotation": [
+            0.0,
+            -0.25881904,
+            0.0,
+            0.96592582
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-sauce",
+          "state": "dollop",
+          "translation": [
+            -1.94,
+            0.774,
+            2.42
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-tumbler",
+          "state": "lemonade",
+          "translation": [
+            -2.4,
+            0.752,
+            2.43
+          ]
+        },
+        {
+          "id": "cook-harbour-table",
+          "translation": [
+            0.45,
+            0.0,
+            2.2
+          ]
+        },
+        {
+          "id": "cook-harbour-chair",
+          "translation": [
+            0.45,
+            0.0,
+            1.4
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "rabbit",
+          "translation": [
+            0.45,
+            0.0,
+            1.4
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            0.35,
+            0.752,
+            1.95
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            0.27,
+            0.774,
+            1.995
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-fish",
+          "state": "fried",
+          "translation": [
+            0.37,
+            0.829,
+            1.915
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "cook-lemon",
+          "state": "wedges",
+          "translation": [
+            0.5,
+            0.774,
+            2.07
+          ],
+          "rotation": [
+            0.0,
+            0.5,
+            0.0,
+            0.8660254
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-sauce",
+          "state": "dollop",
+          "translation": [
+            0.51,
+            0.774,
+            1.82
+          ]
+        },
+        {
+          "id": "cook-tumbler",
+          "state": "lemonade",
+          "translation": [
+            0.06,
+            0.752,
+            2.23
+          ]
+        },
+        {
+          "id": "cook-harbour-chair",
+          "translation": [
+            1.25,
+            0.0,
+            2.2
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-harbour-table",
+          "translation": [
+            3.0,
+            0.0,
+            2.0
+          ]
+        },
+        {
+          "id": "cook-harbour-chair",
+          "translation": [
+            3.0,
+            0.0,
+            1.2
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "cat",
+          "translation": [
+            3.0,
+            0.0,
+            1.2
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            2.9,
+            0.752,
+            1.75
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            2.82,
+            0.774,
+            1.795
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-fish",
+          "state": "fried",
+          "translation": [
+            2.92,
+            0.829,
+            1.715
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ]
+        },
+        {
+          "id": "cook-lemon",
+          "state": "wedges",
+          "translation": [
+            3.05,
+            0.774,
+            1.87
+          ],
+          "rotation": [
+            0.0,
+            0.5,
+            0.0,
+            0.8660254
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-sauce",
+          "state": "dollop",
+          "translation": [
+            3.06,
+            0.774,
+            1.62
+          ]
+        },
+        {
+          "id": "cook-tumbler",
+          "state": "lemonade",
+          "translation": [
+            2.61,
+            0.752,
+            2.03
+          ]
+        },
+        {
+          "id": "cook-harbour-chair",
+          "translation": [
+            3.8,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-seated-guest",
+          "state": "bear",
+          "translation": [
+            3.8,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            3.23,
+            0.752,
+            2.21
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-chips",
+          "state": "cooked",
+          "translation": [
+            3.185,
+            0.774,
+            2.13
+          ],
+          "rotation": [
+            0.0,
+            -0.57357643,
+            0.0,
+            0.81915204
+          ]
+        },
+        {
+          "id": "cook-fish",
+          "state": "fried",
+          "translation": [
+            3.265,
+            0.829,
+            2.23
+          ],
+          "rotation": [
+            0.0,
+            -0.54463904,
+            0.0,
+            0.83867057
+          ]
+        },
+        {
+          "id": "cook-lemon",
+          "state": "wedges",
+          "translation": [
+            3.11,
+            0.774,
+            2.36
+          ],
+          "rotation": [
+            0.0,
+            -0.25881904,
+            0.0,
+            0.96592582
+          ],
+          "scale": [
+            0.62,
+            0.62,
+            0.62
+          ]
+        },
+        {
+          "id": "cook-sauce",
+          "state": "dollop",
+          "translation": [
+            3.36,
+            0.774,
+            2.37
+          ],
+          "rotation": [
+            0.0,
+            -0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-tumbler",
+          "state": "lemonade",
+          "translation": [
+            2.9,
+            0.752,
+            2.38
+          ]
+        }
+      ]
+    }
+  ]
+}

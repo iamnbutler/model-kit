@@ -1,0 +1,30 @@
+{
+  "id": "cook-broken-plate",
+  "name": "Broken plate",
+  "kind": "model",
+  "category": "Household",
+  "section": "Cleaning & laundry",
+  "tags": [
+    "plate",
+    "breakage"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A blue-rimmed plate in six pieces, with a few chips.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 46
+  }
+}

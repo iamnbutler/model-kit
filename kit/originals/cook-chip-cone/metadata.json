@@ -1,0 +1,29 @@
+{
+  "id": "cook-chip-cone",
+  "name": "Chip cone",
+  "kind": "model",
+  "category": "Containers",
+  "section": "Baskets & bags",
+  "tags": [
+    "chip-cone"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A striped paper cone with a folded foot, open at the top. Chips fill it to 0.17 m.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 26
+  }
+}

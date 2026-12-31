@@ -1,0 +1,30 @@
+{
+  "id": "cook-diner-lamp",
+  "name": "Diner lamp",
+  "kind": "model",
+  "category": "Lighting",
+  "section": "Ceiling lights",
+  "tags": [
+    "pendant-lamp"
+  ],
+  "materials": [
+    "enamel",
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A lit opal globe under a stepped cherry enamel shade with chrome trim. The pivot is the ceiling fixing, 0.75 m above the bottom.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 8
+  }
+}

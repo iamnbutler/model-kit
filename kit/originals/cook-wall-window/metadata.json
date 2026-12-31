@@ -1,0 +1,60 @@
+{
+  "id": "cook-wall-window",
+  "name": "Restaurant window wall",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Walls",
+  "tags": [
+    "wall",
+    "window"
+  ],
+  "materials": [
+    "plaster",
+    "wood",
+    "glass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_rooms.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Cream and teal tiles around a four-pane window. The same size as the plain wall, finished on both sides.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 14
+  },
+  "defaultState": "tiled-kitchen",
+  "states": [
+    {
+      "id": "tiled-kitchen",
+      "name": "Tiled kitchen",
+      "description": "Cream and teal tiles around a four-pane window. The same size as the plain wall, finished on both sides."
+    },
+    {
+      "id": "trattoria",
+      "name": "Trattoria",
+      "description": "Plaster and terracotta around an arched window in dark timber."
+    },
+    {
+      "id": "diner",
+      "name": "Diner",
+      "description": "Beadboard and chequer around a round-cornered window with a cherry frame."
+    },
+    {
+      "id": "noodle",
+      "name": "Noodle",
+      "description": "Slats and plaster around a square walnut lattice."
+    },
+    {
+      "id": "harbour",
+      "name": "Harbour",
+      "description": "Shiplap around a brass-rimmed porthole."
+    }
+  ]
+}

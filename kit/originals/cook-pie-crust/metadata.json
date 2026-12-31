@@ -1,0 +1,46 @@
+{
+  "id": "cook-pie-crust",
+  "name": "Pie crust",
+  "kind": "model",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "pie",
+    "pastry"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_bakes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "An uncooked pastry case. It fits the pie dish.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 46
+  },
+  "defaultState": "raw",
+  "states": [
+    {
+      "id": "raw",
+      "name": "Raw",
+      "description": "An uncooked pastry case. It fits the pie dish."
+    },
+    {
+      "id": "baked",
+      "name": "Baked",
+      "description": "Blind baked until golden."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Too long in the oven."
+    }
+  ]
+}

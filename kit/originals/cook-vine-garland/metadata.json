@@ -1,0 +1,28 @@
+{
+  "id": "cook-vine-garland",
+  "name": "Vine garland",
+  "kind": "model",
+  "category": "Signs & decor",
+  "section": "Ornaments",
+  "tags": [
+    "vine",
+    "garland"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A metre of grape vine with leaves, tendrils and three bunches of grapes. Both ends meet the next length at the same height. The pivot is level with the ends.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 8
+  }
+}

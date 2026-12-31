@@ -1,0 +1,53 @@
+{
+  "id": "cook-pepperoni",
+  "name": "Pepperoni",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meat & fish",
+  "tags": [
+    "pepperoni"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A cured sausage with a few slices cut.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 34
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A cured sausage with a few slices cut."
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "Slices scattered to fit a pizza.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    },
+    {
+      "id": "baked",
+      "name": "Baked",
+      "description": "Curled and crisp at the rim.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cook-tool-rail",
+  "name": "Tool rail",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cutlery & utensils",
+  "tags": [
+    "utensil-rail"
+  ],
+  "materials": [
+    "wood",
+    "brass",
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tools.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A brass rail with hanging tools and a small copper pan. The back sits on Z = 0, so place it against a wall.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 10
+  }
+}

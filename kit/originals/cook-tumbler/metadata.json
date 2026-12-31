@@ -1,0 +1,58 @@
+{
+  "id": "cook-tumbler",
+  "name": "Tumbler",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Drinkware",
+  "tags": [
+    "tumbler",
+    "drink"
+  ],
+  "materials": [
+    "glass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A plain drinking glass.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 22
+  },
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "A plain drinking glass."
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "description": "Water with two ice cubes."
+    },
+    {
+      "id": "cola",
+      "name": "Cola",
+      "description": "Cola over ice with a striped straw."
+    },
+    {
+      "id": "lemonade",
+      "name": "Lemonade",
+      "description": "Cloudy lemonade with a lemon wheel on the rim."
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "description": "Orange squash with an orange wheel and a straw."
+    }
+  ]
+}

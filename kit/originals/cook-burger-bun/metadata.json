@@ -1,0 +1,54 @@
+{
+  "id": "cook-burger-bun",
+  "name": "Burger bun",
+  "kind": "model",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "burger-bun",
+    "bread"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_bakes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A closed sesame bun, as it comes from the crate.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A closed sesame bun, as it comes from the crate."
+    },
+    {
+      "id": "base",
+      "name": "Base",
+      "description": "The toasted lower half. Build the burger on top of it.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 38
+      }
+    },
+    {
+      "id": "crown",
+      "name": "Crown",
+      "description": "The sesame top. It sits on the last layer.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 24
+      }
+    }
+  ]
+}

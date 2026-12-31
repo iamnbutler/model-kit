@@ -1,0 +1,30 @@
+{
+  "id": "cook-mop-bucket",
+  "name": "Mop and bucket",
+  "kind": "model",
+  "category": "Household",
+  "section": "Cleaning & laundry",
+  "tags": [
+    "mop",
+    "bucket"
+  ],
+  "materials": [
+    "plastic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A yellow bucket on castors with a cherry wringer, soapy water and a string mop.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 16
+  }
+}

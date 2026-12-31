@@ -1,0 +1,30 @@
+{
+  "id": "cook-napkin-holder",
+  "name": "Napkin and sauce caddy",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Tableware",
+  "tags": [
+    "napkin",
+    "condiment"
+  ],
+  "materials": [
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A chrome napkin rack with squeezy ketchup and mustard bottles on one tray. Stands on a diner table.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 22
+  }
+}

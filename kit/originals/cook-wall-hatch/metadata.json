@@ -1,0 +1,59 @@
+{
+  "id": "cook-wall-hatch",
+  "name": "Serving hatch",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Walls",
+  "tags": [
+    "serving-hatch",
+    "wall"
+  ],
+  "materials": [
+    "plaster",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_rooms.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Cream tiles with a teal band under mint paint. A serving hatch with a shelf level with the 0.9 m worktops. Set the valance towards the diners on +Z.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 20
+  },
+  "defaultState": "tiled-kitchen",
+  "states": [
+    {
+      "id": "tiled-kitchen",
+      "name": "Tiled kitchen",
+      "description": "Cream tiles with a teal band under mint paint. A serving hatch with a shelf level with the 0.9 m worktops. Set the valance towards the diners on +Z."
+    },
+    {
+      "id": "trattoria",
+      "name": "Trattoria",
+      "description": "Warm plaster over a terracotta dado with a painted olive border. A serving hatch with a shelf level with the 0.9 m worktops. Set the valance towards the diners on +Z."
+    },
+    {
+      "id": "diner",
+      "name": "Diner",
+      "description": "Chequered tiles, turquoise beadboard and cream paint with chrome trim. A serving hatch with a shelf level with the 0.9 m worktops. Set the valance towards the diners on +Z."
+    },
+    {
+      "id": "noodle",
+      "name": "Noodle",
+      "description": "Walnut slats under pale plaster, framed in dark timber. A serving hatch with a shelf level with the 0.9 m worktops. Set the valance towards the diners on +Z."
+    },
+    {
+      "id": "harbour",
+      "name": "Harbour",
+      "description": "White shiplap over navy boards with a rope rail. A serving hatch with a shelf level with the 0.9 m worktops. Set the valance towards the diners on +Z."
+    }
+  ]
+}

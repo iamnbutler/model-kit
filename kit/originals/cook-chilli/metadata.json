@@ -1,0 +1,44 @@
+{
+  "id": "cook-chilli",
+  "name": "Red chilli",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "chilli"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Two curved red chillies.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 34
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "Two curved red chillies."
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "Thin rings to scatter over a dish.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    }
+  ]
+}

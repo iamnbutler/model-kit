@@ -1,0 +1,53 @@
+{
+  "id": "cook-wall-picture",
+  "name": "Framed picture",
+  "kind": "model",
+  "category": "Signs & decor",
+  "section": "Frames & artwork",
+  "tags": [
+    "picture"
+  ],
+  "materials": [
+    "wood",
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Cypress hills and a farmhouse in a dark wood frame. The back sits against the wall.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 6
+  },
+  "defaultState": "hills",
+  "states": [
+    {
+      "id": "hills",
+      "name": "Hills",
+      "description": "Cypress hills and a farmhouse in a dark wood frame. The back sits against the wall."
+    },
+    {
+      "id": "burger",
+      "name": "Burger",
+      "description": "A sunburst burger poster in a cherry frame."
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "description": "A red sun over layered waves in a walnut frame."
+    },
+    {
+      "id": "boat",
+      "name": "Boat",
+      "description": "A sailing boat and lighthouse in a worn white frame."
+    }
+  ]
+}

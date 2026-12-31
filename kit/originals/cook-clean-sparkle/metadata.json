@@ -1,0 +1,27 @@
+{
+  "id": "cook-clean-sparkle",
+  "name": "Clean sparkle",
+  "kind": "model",
+  "category": "Effects",
+  "section": "Fire & sparks",
+  "tags": [
+    "sparkle"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_effects.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Seven four-pointed glints twinkle over clean plates or a new purchase in a 1.8 second loop. They face +Z.",
+  "preview": {
+    "azimuth": 10,
+    "elevation": 8
+  }
+}

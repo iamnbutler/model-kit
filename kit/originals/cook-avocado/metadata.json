@@ -1,0 +1,80 @@
+{
+  "id": "cook-avocado",
+  "name": "Avocado",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "avocado"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A dark pebbled avocado lying along X.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 32
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A dark pebbled avocado lying along X."
+    },
+    {
+      "id": "halved",
+      "name": "Halved",
+      "description": "Cut open, one half still holding its stone.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 32
+      }
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "Green slivers fanned into one layer.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    },
+    {
+      "id": "mashed",
+      "name": "Mashed",
+      "description": "A rough green heap, straight from the fork.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 38
+      }
+    },
+    {
+      "id": "spread",
+      "name": "Spread",
+      "description": "Mashed avocado shaped to a slice of toast.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    },
+    {
+      "id": "skins",
+      "name": "Skins",
+      "description": "Two empty skins and the stone, for the bin.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 40
+      }
+    }
+  ]
+}

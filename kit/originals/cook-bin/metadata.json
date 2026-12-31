@@ -1,0 +1,42 @@
+{
+  "id": "cook-bin",
+  "name": "Kitchen bin",
+  "kind": "model",
+  "category": "Household",
+  "section": "Cleaning & laundry",
+  "tags": [
+    "bin"
+  ],
+  "materials": [
+    "metal"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A teal bin with a fresh bag folded over the rim.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 32
+  },
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "A teal bin with a fresh bag folded over the rim."
+    },
+    {
+      "id": "full",
+      "name": "Full",
+      "description": "Heaped with peelings, a fish bone and crumpled paper."
+    }
+  ]
+}

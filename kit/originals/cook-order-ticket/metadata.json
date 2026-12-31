@@ -1,0 +1,47 @@
+{
+  "id": "cook-order-ticket",
+  "name": "Order ticket",
+  "kind": "model",
+  "category": "Games",
+  "section": "Game pieces",
+  "tags": [
+    "order-ticket"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A fresh burger order with a full green bar. It hangs from its top edge.",
+  "preview": {
+    "azimuth": 10,
+    "elevation": 6
+  },
+  "defaultState": "new",
+  "states": [
+    {
+      "id": "new",
+      "name": "New",
+      "description": "A fresh burger order with a full green bar. It hangs from its top edge."
+    },
+    {
+      "id": "half",
+      "name": "Half",
+      "description": "The bar is amber and half gone."
+    },
+    {
+      "id": "late",
+      "name": "Late",
+      "description": "Only a red stub is left, and the paper is starting to scorch."
+    }
+  ]
+}

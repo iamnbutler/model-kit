@@ -1,0 +1,30 @@
+{
+  "id": "cook-soft-serve",
+  "name": "Soft serve machine",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Appliances",
+  "tags": [
+    "ice-cream-machine"
+  ],
+  "materials": [
+    "enamel",
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_gadgets.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A cream ice cream machine with three levers under a giant swirl. Hold a cone at the cone socket, below the middle nozzle.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 16
+  }
+}

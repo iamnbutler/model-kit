@@ -1,0 +1,259 @@
+{
+  "id": "cook-taco-plate",
+  "name": "Three tacos",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "taco"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "Crisp shells filled with mince, lettuce and tomato.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 36
+  },
+  "parts": [
+    {
+      "id": "cook-plate",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-tortilla",
+      "state": "crisp",
+      "translation": [
+        -0.105,
+        0.022,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.66913061,
+        0.0,
+        0.74314483
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "cook-mince",
+      "state": "cooked",
+      "translation": [
+        -0.105,
+        0.072,
+        0.0
+      ],
+      "scale": [
+        0.36,
+        0.36,
+        0.36
+      ]
+    },
+    {
+      "id": "cook-lettuce",
+      "state": "shredded",
+      "translation": [
+        -0.105,
+        0.097,
+        0.0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "id": "cook-tomato",
+      "state": "chopped",
+      "translation": [
+        -0.105,
+        0.117,
+        0.0
+      ],
+      "scale": [
+        0.26,
+        0.26,
+        0.26
+      ]
+    },
+    {
+      "id": "cook-tortilla",
+      "state": "crisp",
+      "translation": [
+        0.0,
+        0.022,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "cook-mince",
+      "state": "cooked",
+      "translation": [
+        0.0,
+        0.072,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.34202014,
+        0.0,
+        0.93969262
+      ],
+      "scale": [
+        0.36,
+        0.36,
+        0.36
+      ]
+    },
+    {
+      "id": "cook-lettuce",
+      "state": "shredded",
+      "translation": [
+        0.0,
+        0.097,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.57357644,
+        0.0,
+        0.81915204
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "id": "cook-tomato",
+      "state": "chopped",
+      "translation": [
+        0.0,
+        0.117,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.42261826,
+        0.0,
+        0.90630779
+      ],
+      "scale": [
+        0.26,
+        0.26,
+        0.26
+      ]
+    },
+    {
+      "id": "cook-tortilla",
+      "state": "crisp",
+      "translation": [
+        0.105,
+        0.022,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.74314483,
+        0.0,
+        0.66913061
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "cook-mince",
+      "state": "cooked",
+      "translation": [
+        0.105,
+        0.072,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.64278761,
+        0.0,
+        0.76604444
+      ],
+      "scale": [
+        0.36,
+        0.36,
+        0.36
+      ]
+    },
+    {
+      "id": "cook-lettuce",
+      "state": "shredded",
+      "translation": [
+        0.105,
+        0.097,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.93969262,
+        0.0,
+        0.34202014
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "id": "cook-tomato",
+      "state": "chopped",
+      "translation": [
+        0.105,
+        0.117,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.76604444,
+        0.0,
+        0.64278761
+      ],
+      "scale": [
+        0.26,
+        0.26,
+        0.26
+      ]
+    }
+  ]
+}

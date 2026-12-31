@@ -1,0 +1,45 @@
+{
+  "id": "cook-sausage",
+  "name": "Sausage",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meat & fish",
+  "tags": [
+    "sausage"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A plump raw sausage, lying along X.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 34
+  },
+  "defaultState": "raw",
+  "states": [
+    {
+      "id": "raw",
+      "name": "Raw",
+      "description": "A plump raw sausage, lying along X."
+    },
+    {
+      "id": "cooked",
+      "name": "Cooked",
+      "description": "Browned, with grill marks."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Split and blackened."
+    }
+  ]
+}

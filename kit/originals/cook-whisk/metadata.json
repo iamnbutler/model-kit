@@ -1,0 +1,29 @@
+{
+  "id": "cook-whisk",
+  "name": "Balloon whisk",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cutlery & utensils",
+  "tags": [
+    "whisk"
+  ],
+  "materials": [
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tools.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Five steel loops on a teal handle, resting on its side.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 40
+  }
+}

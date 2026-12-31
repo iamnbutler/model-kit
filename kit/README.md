@@ -98,6 +98,32 @@ The two caves, painted butte, wind-carved shelter and snowbank have ground pivot
 - Pieces for the [alchemist’s bench](recipes/witch-stillroom/recipe.json) sit at Y = 0.822 m on the bench, or 0.223 m on its low shelf.
 - Hang `witch-lantern` from the big curl of `witch-crooked-tree` at `[1.10, 3.48, 0.06]`. `witch-hat` fits over a fence post at Y = 1.03 m.
 
+## Cooking game
+
+[Restaurants on the grid](recipes/cook-restaurant/recipe.json) shows five finished rooms. [Cooking breakfast](recipes/cook-breakfast-steps/recipe.json) follows avocado toast, scrambled eggs, mushrooms and orange juice from crate to plate. Search for “cooking game” to list every part.
+
+### Set out a kitchen
+
+- Tiles are 1 m. Counters, hobs, sinks, crates and the other stations fill one tile with the front facing +Z. `cook-pizza-oven` takes 2 × 2. Worktops are level at Y = 0.9 m and meet edge to edge.
+- Walls are 1 m long, 2.2 m high and centred on the tile edge, so the wall face is 0.06 m from it. Turn a side wall 90°. Cover each corner with `cook-wall-post`. Put `cook-kitchen-door` or `cook-front-door` at the pivot of `cook-wall-door`.
+- `cook-floor-tile` has its top at Y = 0. Every pattern joins on all four sides.
+- On `cook-pass` and `cook-wall-hatch` the cooks stand on the −Z side.
+- Counters, bar counters and passes share the finishes teal, olive, cherry, navy and walnut. Walls, chairs, lamps and rugs come in trattoria, diner, noodle and harbour.
+
+### Put one thing on another
+
+Many models have a `top` node, an empty that marks where the next thing rests. A counter’s is 0.9 m up, the pan stand on `cook-hob` 0.925 m and the well of `cook-plate` 0.022 m. Stack a burger the same way, each layer at the `top` of the last. Food, cookware and tableware are about twice life size, so they read from above. Leave them at scale 1.
+
+- `grip` is where a hand holds a tool. `cook-chef` has `hands` for a carried plate, `tool` in the right hand and `bubble` above the head.
+- Dining tables have `plate-front`, `drink-front`, `plate-back` and `drink-back`. Chairs have `seat`.
+- A fill such as `cook-soup` sits at the bowl’s `top`. Scale it by 1.2 for the noodle bowl and 1.36 for the stockpot.
+
+### Cook, chop and wash
+
+States of one ID share a pivot, so a change of state is a swap in place. Food goes from `raw` to `cooked` to `burnt`, produce from `whole` to `sliced` or `chopped`, and crockery from `clean` to `dirty`. The sliced state of a vegetable is one flat layer, sized for a burger.
+
+The staff and guests have no skeleton. Hands, feet, head and body are separate nodes with looping clips, such as Walk, Carry, Chop and Sit. Stand a cook 0.8 m from the middle of a counter.
+
 ## Beckford
 
 In [Beckford old town](recipes/beck-old-town/recipe.json), +X runs uphill across the bridge. Y = 0 is the waterline. A building sits on the centre of its plot with the front facing +Z. To turn a house towards +X, use the quaternion `[0, 0.70710678, 0, 0.70710678]`.

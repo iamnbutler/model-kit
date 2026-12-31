@@ -1,0 +1,41 @@
+{
+  "id": "cook-fire",
+  "name": "Kitchen fire",
+  "kind": "model",
+  "category": "Effects",
+  "section": "Fire & sparks",
+  "tags": [
+    "fire",
+    "flame"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_effects.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Flames for a pan or a single plate, 0.36 m across, in a 1.2 second loop.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 14
+  },
+  "defaultState": "small",
+  "states": [
+    {
+      "id": "small",
+      "name": "Small",
+      "description": "Flames for a pan or a single plate, 0.36 m across, in a 1.2 second loop."
+    },
+    {
+      "id": "spreading",
+      "name": "Spreading",
+      "description": "Flames, sparks and dark smoke that cover a 1 m tile, in a 2.4 second loop."
+    }
+  ]
+}

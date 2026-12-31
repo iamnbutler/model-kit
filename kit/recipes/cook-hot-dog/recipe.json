@@ -1,0 +1,74 @@
+{
+  "id": "cook-hot-dog",
+  "name": "Hot dog",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "hot-dog"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "A grilled sausage in a split bun with ketchup and mustard.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 30
+  },
+  "parts": [
+    {
+      "id": "cook-hot-dog-bun",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-sausage",
+      "state": "cooked",
+      "translation": [
+        0.0,
+        0.05,
+        0.006
+      ]
+    },
+    {
+      "id": "cook-sauce",
+      "state": "ketchup",
+      "translation": [
+        -0.012,
+        0.117,
+        -0.002
+      ],
+      "scale": [
+        1.0,
+        0.7,
+        0.3
+      ]
+    },
+    {
+      "id": "cook-sauce",
+      "state": "mustard",
+      "translation": [
+        0.012,
+        0.12,
+        0.002
+      ],
+      "scale": [
+        1.0,
+        0.7,
+        0.3
+      ]
+    }
+  ]
+}

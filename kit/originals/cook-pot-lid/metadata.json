@@ -1,0 +1,30 @@
+{
+  "id": "cook-pot-lid",
+  "name": "Pot lid",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cooking",
+  "tags": [
+    "pot-lid"
+  ],
+  "materials": [
+    "enamel",
+    "brass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tools.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "The domed teal lid of the stockpot, with a brass knob. Its rim sits on Y = 0. Scale it to 0.73 for the saucepan.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 34
+  }
+}

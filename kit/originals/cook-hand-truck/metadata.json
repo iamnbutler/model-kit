@@ -1,0 +1,30 @@
+{
+  "id": "cook-hand-truck",
+  "name": "Hand truck",
+  "kind": "model",
+  "category": "Transport",
+  "section": "Carts & bicycles",
+  "tags": [
+    "hand-truck"
+  ],
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A cherry red sack truck with rubber tyres. Boxes ride at the load socket. The Roll clip turns the wheels.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 16
+  }
+}

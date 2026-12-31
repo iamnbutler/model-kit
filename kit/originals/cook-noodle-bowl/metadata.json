@@ -1,0 +1,42 @@
+{
+  "id": "cook-noodle-bowl",
+  "name": "Noodle bowl",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Tableware",
+  "tags": [
+    "noodle-bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A wide blue bowl with a band of painted waves. Broth fills it to 0.12 m.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 32
+  },
+  "defaultState": "clean",
+  "states": [
+    {
+      "id": "clean",
+      "name": "Clean",
+      "description": "A wide blue bowl with a band of painted waves. Broth fills it to 0.12 m."
+    },
+    {
+      "id": "dirty",
+      "name": "Dirty",
+      "description": "Empty but for a puddle of broth, a noodle and a few rings of spring onion."
+    }
+  ]
+}

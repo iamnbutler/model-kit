@@ -1,0 +1,56 @@
+{
+  "id": "cook-sauce",
+  "name": "Sauce squiggle",
+  "kind": "model",
+  "category": "Food",
+  "section": "Condiments",
+  "tags": [
+    "sauce",
+    "ketchup"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A zigzag of ketchup for a burger or hot dog.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 46
+  },
+  "defaultState": "ketchup",
+  "states": [
+    {
+      "id": "ketchup",
+      "name": "Ketchup",
+      "description": "A zigzag of ketchup for a burger or hot dog."
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "description": "A zigzag of mustard."
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "description": "A zigzag of mayonnaise."
+    },
+    {
+      "id": "chocolate",
+      "name": "Chocolate",
+      "description": "Chocolate drizzle for desserts."
+    },
+    {
+      "id": "dollop",
+      "name": "Dollop",
+      "description": "A round dollop of ketchup for the side of a plate."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "cook-extractor",
+  "name": "Extractor hood",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "extractor-hood"
+  ],
+  "materials": [
+    "steel",
+    "brass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A steel hood with a brass rail, for the wall above a hob or grill. The back is at z = -0.5 and the lower edge at Y = 0. Hang it at about 1.75 m.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": -8
+  }
+}

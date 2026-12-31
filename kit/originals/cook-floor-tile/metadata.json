@@ -1,0 +1,75 @@
+{
+  "id": "cook-floor-tile",
+  "name": "Restaurant floor tile",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Floors & ceilings",
+  "tags": [
+    "floor",
+    "restaurant"
+  ],
+  "materials": [
+    "wood",
+    "ceramic",
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_rooms.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Red quarry tiles for a kitchen. One 1 m tile with its top at Y = 0. The pattern joins on every side.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 42
+  },
+  "defaultState": "quarry",
+  "states": [
+    {
+      "id": "quarry",
+      "name": "Quarry",
+      "description": "Red quarry tiles for a kitchen. One 1 m tile with its top at Y = 0. The pattern joins on every side."
+    },
+    {
+      "id": "chequer",
+      "name": "Chequer",
+      "description": "Black and cream chequer for a diner."
+    },
+    {
+      "id": "planks",
+      "name": "Planks",
+      "description": "Oak boards running along X."
+    },
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "description": "Terracotta octagons with small painted insets."
+    },
+    {
+      "id": "dark-planks",
+      "name": "Dark planks",
+      "description": "Wide walnut boards running along Z."
+    },
+    {
+      "id": "bleached-boards",
+      "name": "Bleached boards",
+      "description": "Pale nailed boards running along X."
+    },
+    {
+      "id": "steel-mat",
+      "name": "Steel mat",
+      "description": "Raised steel tread plate for behind the counter."
+    },
+    {
+      "id": "mosaic",
+      "name": "Mosaic",
+      "description": "Small tiles set in a star pattern."
+    }
+  ]
+}

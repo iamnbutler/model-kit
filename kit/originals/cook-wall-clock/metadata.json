@@ -1,0 +1,29 @@
+{
+  "id": "cook-wall-clock",
+  "name": "Kitchen clock",
+  "kind": "model",
+  "category": "Signs & decor",
+  "section": "Clocks",
+  "tags": [
+    "clock"
+  ],
+  "materials": [
+    "metal"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A round cherry clock with chunky numerals. The back is at Z = 0. The Run clip sweeps the hands through twelve hours in 24 seconds.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 6
+  }
+}

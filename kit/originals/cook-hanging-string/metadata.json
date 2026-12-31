@@ -1,0 +1,46 @@
+{
+  "id": "cook-hanging-string",
+  "name": "Hanging string",
+  "kind": "model",
+  "category": "Signs & decor",
+  "section": "Ornaments",
+  "tags": [
+    "garlic",
+    "chilli"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A plait of ten garlic bulbs, 0.62 m long. The pivot is the hook on the wall.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 4
+  },
+  "defaultState": "garlic",
+  "states": [
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "description": "A plait of ten garlic bulbs, 0.62 m long. The pivot is the hook on the wall."
+    },
+    {
+      "id": "chilli",
+      "name": "Chilli",
+      "description": "A thick string of dried red chillies."
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "description": "Seven golden onions on a plaited string."
+    }
+  ]
+}

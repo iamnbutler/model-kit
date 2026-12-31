@@ -1,0 +1,30 @@
+{
+  "id": "cook-queue-rope",
+  "name": "Queue rope",
+  "kind": "model",
+  "category": "Equipment",
+  "section": "Shop fittings",
+  "tags": [
+    "queue-rope"
+  ],
+  "materials": [
+    "brass",
+    "rope"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Two brass posts and a cherry rope. The posts stand 1 m apart, so the next length can share one.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 14
+  }
+}

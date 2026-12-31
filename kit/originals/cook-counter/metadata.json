@@ -1,0 +1,59 @@
+{
+  "id": "cook-counter",
+  "name": "Kitchen counter",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "kitchen-counter",
+    "cabinet"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_counters.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Teal paint, a planked oak top and brass knobs. Two doors face +Z. One 1 m tile, 0.9 m high.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 26
+  },
+  "defaultState": "teal",
+  "states": [
+    {
+      "id": "teal",
+      "name": "Teal",
+      "description": "Teal paint, a planked oak top and brass knobs. Two doors face +Z. One 1 m tile, 0.9 m high."
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "description": "Olive paint, a veined marble top and brass cup handles. Two doors face +Z. One 1 m tile, 0.9 m high."
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "description": "Cherry red with cream panels, a steel top and grooved chrome trim. Two doors face +Z. One 1 m tile, 0.9 m high."
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "description": "Navy boarding under a white tiled top with an oak lip. Two doors face +Z. One 1 m tile, 0.9 m high."
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "description": "Dark walnut slats, a near-black timber top and iron rings. Two doors face +Z. One 1 m tile, 0.9 m high."
+    }
+  ]
+}

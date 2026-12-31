@@ -1,0 +1,53 @@
+{
+  "id": "cook-mug",
+  "name": "Mug",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Drinkware",
+  "tags": [
+    "mug",
+    "coffee"
+  ],
+  "materials": [
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A stout teal mug with a cream lining and its handle on +X.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 42
+  },
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "A stout teal mug with a cream lining and its handle on +X."
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "description": "Black coffee with a ring of crema."
+    },
+    {
+      "id": "latte",
+      "name": "Latte",
+      "description": "Milky coffee with a leaf poured into the foam."
+    },
+    {
+      "id": "tea",
+      "name": "Tea",
+      "description": "Tea with the bag still in."
+    }
+  ]
+}

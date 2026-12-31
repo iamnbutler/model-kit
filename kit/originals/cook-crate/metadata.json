@@ -1,0 +1,133 @@
+{
+  "id": "cook-crate",
+  "name": "Ingredient crate",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "ingredient-crate",
+    "produce"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Ripe tomatoes. Take one from the top at about 0.85 m.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 40
+  },
+  "defaultState": "tomato",
+  "states": [
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "description": "Ripe tomatoes. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "lettuce",
+      "name": "Lettuce",
+      "description": "Heads of lettuce. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "description": "Red onions. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "potato",
+      "name": "Potato",
+      "description": "Brown potatoes. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "description": "Carrots with their tops. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "mushroom",
+      "name": "Mushroom",
+      "description": "Brown-capped mushrooms. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "description": "Striped cucumbers. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "pepper",
+      "name": "Pepper",
+      "description": "Yellow peppers. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "description": "Lemons. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "description": "Red apples. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "bun",
+      "name": "Bun",
+      "description": "Sesame buns. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese",
+      "description": "Wedges of waxed cheese. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "meat",
+      "name": "Meat",
+      "description": "Raw patties on paper. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "description": "Whole fish on ice. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "egg",
+      "name": "Egg",
+      "description": "Eggs in straw. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "flour",
+      "name": "Flour",
+      "description": "Three sacks of flour. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "description": "Dark avocados. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "description": "Bright oranges. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "bread",
+      "name": "Bread",
+      "description": "Tin loaves. Take one from the top at about 0.85 m."
+    },
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "An empty crate. Fill it with anything about 0.2 m across."
+    }
+  ]
+}

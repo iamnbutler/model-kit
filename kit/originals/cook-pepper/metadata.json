@@ -1,0 +1,54 @@
+{
+  "id": "cook-pepper",
+  "name": "Yellow pepper",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "capsicum",
+    "pepper"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A four-lobed yellow pepper.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A four-lobed yellow pepper."
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "Four rings in one overlapping layer.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    },
+    {
+      "id": "chopped",
+      "name": "Chopped",
+      "description": "A heap of diced pepper.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 24
+      }
+    }
+  ]
+}

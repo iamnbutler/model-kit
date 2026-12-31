@@ -1,0 +1,63 @@
+{
+  "id": "cook-tortilla",
+  "name": "Tortilla",
+  "kind": "model",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "tortilla",
+    "taco"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_bakes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A soft round tortilla.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 46
+  },
+  "defaultState": "flat",
+  "states": [
+    {
+      "id": "flat",
+      "name": "Flat",
+      "description": "A soft round tortilla."
+    },
+    {
+      "id": "folded",
+      "name": "Folded",
+      "description": "Folded into a taco shell along X. Fill it from above.",
+      "preview": {
+        "azimuth": 26,
+        "elevation": 34
+      }
+    },
+    {
+      "id": "crisp",
+      "name": "Crisp",
+      "description": "A fried shell in the same shape.",
+      "preview": {
+        "azimuth": 26,
+        "elevation": 34
+      }
+    },
+    {
+      "id": "rolled",
+      "name": "Rolled",
+      "description": "Wrapped up as a burrito.",
+      "preview": {
+        "azimuth": 26,
+        "elevation": 34
+      }
+    }
+  ]
+}

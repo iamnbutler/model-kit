@@ -1,0 +1,30 @@
+{
+  "id": "cook-utensil-pot",
+  "name": "Pot of utensils",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cutlery & utensils",
+  "tags": [
+    "utensil-pot"
+  ],
+  "materials": [
+    "ceramic",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tools.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A cream crock holding a wooden spoon, whisk, ladle and fish slice.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 20
+  }
+}

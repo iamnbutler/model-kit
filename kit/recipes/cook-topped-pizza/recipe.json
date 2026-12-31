@@ -1,0 +1,199 @@
+{
+  "id": "cook-topped-pizza",
+  "name": "Pizza, topped and baked",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "pizza"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "A baked base with crisp pepperoni. Toppings are separate, so any mix works.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 50
+  },
+  "parts": [
+    {
+      "id": "cook-pizza",
+      "state": "baked",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-pepperoni",
+      "state": "baked",
+      "translation": [
+        0.0,
+        0.024,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "pepperoni",
+  "states": [
+    {
+      "id": "pepperoni",
+      "name": "Pepperoni",
+      "description": "A baked base with crisp pepperoni. Toppings are separate, so any mix works.",
+      "preview": {
+        "azimuth": 20,
+        "elevation": 50
+      }
+    },
+    {
+      "id": "margherita",
+      "name": "Margherita",
+      "description": "Torn mozzarella and basil.",
+      "preview": {
+        "azimuth": 20,
+        "elevation": 50
+      },
+      "parts": [
+        {
+          "id": "cook-pizza",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pizza-topping",
+          "state": "margherita",
+          "translation": [
+            0.0,
+            0.024,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "name": "Garden",
+      "description": "Mushroom, pepper and olives.",
+      "preview": {
+        "azimuth": 20,
+        "elevation": 50
+      },
+      "parts": [
+        {
+          "id": "cook-pizza",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pizza-topping",
+          "state": "veg",
+          "translation": [
+            0.0,
+            0.024,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hawaiian",
+      "name": "Ham and pineapple",
+      "description": "Ham squares and pineapple.",
+      "preview": {
+        "azimuth": 20,
+        "elevation": 50
+      },
+      "parts": [
+        {
+          "id": "cook-pizza",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pizza-topping",
+          "state": "ham-and-pineapple",
+          "translation": [
+            0.0,
+            0.024,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boxed",
+      "name": "In a box",
+      "description": "Pepperoni with basil in an open takeaway box.",
+      "preview": {
+        "azimuth": 20,
+        "elevation": 42
+      },
+      "parts": [
+        {
+          "id": "cook-pizza-box",
+          "state": "open",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pizza",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.012,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pepperoni",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.036,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-basil",
+          "state": "leaves",
+          "translation": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        }
+      ]
+    }
+  ]
+}

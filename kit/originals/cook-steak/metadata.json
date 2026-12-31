@@ -1,0 +1,56 @@
+{
+  "id": "cook-steak",
+  "name": "Steak",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meat & fish",
+  "tags": [
+    "steak",
+    "beef"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A raw sirloin with a white strip of fat.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 44
+  },
+  "defaultState": "raw",
+  "states": [
+    {
+      "id": "raw",
+      "name": "Raw",
+      "description": "A raw sirloin with a white strip of fat."
+    },
+    {
+      "id": "rare",
+      "name": "Rare",
+      "description": "Seared outside and still pink at the edge."
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "description": "Brown with crossed grill marks."
+    },
+    {
+      "id": "well-done",
+      "name": "Well done",
+      "description": "Dark brown all through."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Charred black."
+    }
+  ]
+}

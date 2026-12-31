@@ -1,0 +1,30 @@
+{
+  "id": "cook-gumball-machine",
+  "name": "Gumball machine",
+  "kind": "model",
+  "category": "Equipment",
+  "section": "Shop fittings",
+  "tags": [
+    "gumball-machine"
+  ],
+  "materials": [
+    "glass",
+    "metal"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A glass globe of gumballs on a cherry red stand, 1.25 m tall.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 14
+  }
+}

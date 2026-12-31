@@ -1,0 +1,43 @@
+{
+  "id": "cook-bread-bin",
+  "name": "Bread bin",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cooking",
+  "tags": [
+    "bread-bin"
+  ],
+  "materials": [
+    "wood",
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_gadgets.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A cream enamel roll-top with a brass knob. The Open clip rolls the front back.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A cream enamel roll-top with a brass knob. The Open clip rolls the front back."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The front has rolled back over a crusty loaf."
+    }
+  ]
+}

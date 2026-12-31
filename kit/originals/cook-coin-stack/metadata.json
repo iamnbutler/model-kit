@@ -1,0 +1,29 @@
+{
+  "id": "cook-coin-stack",
+  "name": "Coin stack",
+  "kind": "model",
+  "category": "Games",
+  "section": "Game pieces",
+  "tags": [
+    "coin"
+  ],
+  "materials": [
+    "gold"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Three leaning stacks of gold coins with a few spare.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 26
+  }
+}

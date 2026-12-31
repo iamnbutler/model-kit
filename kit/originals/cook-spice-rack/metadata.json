@@ -1,0 +1,30 @@
+{
+  "id": "cook-spice-rack",
+  "name": "Spice rack",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cooking",
+  "tags": [
+    "spice-rack"
+  ],
+  "materials": [
+    "wood",
+    "glass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_gadgets.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Eight corked jars on two oak tiers. It stands on a worktop or hangs flat against a wall behind it.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 14
+  }
+}

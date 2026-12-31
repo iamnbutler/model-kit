@@ -1,0 +1,1455 @@
+{
+  "id": "cook-breakfast-steps",
+  "name": "Cooking breakfast, step by step",
+  "kind": "scene",
+  "category": "Interiors",
+  "section": "Kitchens",
+  "tags": [
+    "breakfast",
+    "cooking"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "Bread, avocados, mushrooms, eggs and oranges from their crates.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 34
+  },
+  "parts": [
+    {
+      "id": "cook-crate",
+      "state": "bread",
+      "translation": [
+        -2.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-crate",
+      "state": "avocado",
+      "translation": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-crate",
+      "state": "mushroom",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-crate",
+      "state": "egg",
+      "translation": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-crate",
+      "state": "orange",
+      "translation": [
+        2.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "gather",
+  "states": [
+    {
+      "id": "gather",
+      "name": "1. Gather",
+      "description": "Bread, avocados, mushrooms, eggs and oranges from their crates.",
+      "preview": {
+        "azimuth": 12,
+        "elevation": 34
+      }
+    },
+    {
+      "id": "chop",
+      "name": "2. Chop",
+      "description": "Left to right: a whole avocado, halved, then mashed and sliced. The last board has a mushroom before and after.",
+      "preview": {
+        "azimuth": 10,
+        "elevation": 40
+      },
+      "parts": [
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            -1.5,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            -0.5,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            0.5,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            1.5,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            -1.5,
+            0.9,
+            0.04
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            -0.5,
+            0.9,
+            0.04
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            0.5,
+            0.9,
+            0.04
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            1.5,
+            0.9,
+            0.04
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "whole",
+          "translation": [
+            -1.56,
+            0.935,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-chefs-knife",
+          "translation": [
+            -1.44,
+            0.935,
+            0.2
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "halved",
+          "translation": [
+            -0.5,
+            0.935,
+            0.04
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "mashed",
+          "translation": [
+            0.36,
+            0.935,
+            0.08
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "sliced",
+          "translation": [
+            0.64,
+            0.935,
+            0.06
+          ],
+          "rotation": [
+            0.0,
+            -0.57357644,
+            0.0,
+            0.81915204
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "skins",
+          "translation": [
+            0.36,
+            0.9,
+            -0.33
+          ],
+          "rotation": [
+            0.0,
+            0.5,
+            0.0,
+            0.8660254
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "cook-mushroom",
+          "state": "whole",
+          "translation": [
+            1.28,
+            0.935,
+            -0.06
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "id": "cook-mushroom",
+          "state": "sliced",
+          "translation": [
+            1.58,
+            0.935,
+            0.04
+          ]
+        },
+        {
+          "id": "cook-chefs-knife",
+          "translation": [
+            1.52,
+            0.935,
+            0.24
+          ],
+          "rotation": [
+            0.0,
+            0.05233596,
+            0.0,
+            0.99862953
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toast",
+      "name": "3. Toast",
+      "description": "Slice the loaf, toast it, then spread the avocado and scatter chilli.",
+      "preview": {
+        "azimuth": 10,
+        "elevation": 34
+      },
+      "parts": [
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            -1.5,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            -0.5,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            0.5,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            1.5,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            -1.5,
+            0.9,
+            0.04
+          ]
+        },
+        {
+          "id": "cook-bread",
+          "state": "loaf",
+          "translation": [
+            -1.62,
+            0.935,
+            -0.02
+          ],
+          "rotation": [
+            0.0,
+            0.66913061,
+            0.0,
+            0.74314483
+          ],
+          "scale": [
+            0.92,
+            0.92,
+            0.92
+          ]
+        },
+        {
+          "id": "cook-bread",
+          "state": "sliced",
+          "translation": [
+            -1.3,
+            0.935,
+            0.08
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-toaster",
+          "state": "toasting",
+          "translation": [
+            -0.5,
+            0.9,
+            -0.05
+          ]
+        },
+        {
+          "id": "cook-toaster",
+          "state": "popped",
+          "translation": [
+            0.5,
+            0.9,
+            -0.05
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            1.5,
+            0.9,
+            0.04
+          ]
+        },
+        {
+          "id": "cook-bread",
+          "state": "toast",
+          "translation": [
+            1.48,
+            0.935,
+            0.04
+          ],
+          "rotation": [
+            0.0,
+            0.12186934,
+            0.0,
+            0.99254615
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "spread",
+          "translation": [
+            1.48,
+            0.965,
+            0.04
+          ],
+          "rotation": [
+            0.0,
+            0.12186934,
+            0.0,
+            0.99254615
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "sliced",
+          "translation": [
+            1.4824,
+            0.985,
+            0.0497
+          ],
+          "rotation": [
+            0.0,
+            0.19080899,
+            0.0,
+            0.98162718
+          ],
+          "scale": [
+            0.78,
+            0.78,
+            0.78
+          ]
+        },
+        {
+          "id": "cook-garnish",
+          "state": "chilli-flakes",
+          "translation": [
+            1.48,
+            0.999,
+            0.04
+          ],
+          "rotation": [
+            0.0,
+            0.4539905,
+            0.0,
+            0.89100652
+          ]
+        },
+        {
+          "id": "cook-oil-bottle",
+          "translation": [
+            1.2,
+            0.9,
+            -0.34
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-pepper-mill",
+          "translation": [
+            1.82,
+            0.9,
+            -0.34
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whisk",
+      "name": "4. Whisk",
+      "description": "Crack the eggs, whisk them, and set out butter and seasoning.",
+      "preview": {
+        "azimuth": 10,
+        "elevation": 38
+      },
+      "parts": [
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "whole",
+          "translation": [
+            -1.24,
+            0.9,
+            0.2
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "whole",
+          "translation": [
+            -1.12,
+            0.9,
+            0.31
+          ],
+          "rotation": [
+            0.0,
+            0.76604444,
+            0.0,
+            0.64278761
+          ]
+        },
+        {
+          "id": "cook-mixing-bowl",
+          "state": "empty",
+          "translation": [
+            -0.86,
+            0.9,
+            -0.02
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "cracked",
+          "translation": [
+            -0.86,
+            0.917,
+            -0.02
+          ],
+          "scale": [
+            0.72,
+            0.72,
+            0.72
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "shells",
+          "translation": [
+            -1.24,
+            0.9,
+            -0.2
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-mixing-bowl",
+          "state": "empty",
+          "translation": [
+            0.0,
+            0.9,
+            0.02
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "beaten",
+          "translation": [
+            0.0,
+            1.005,
+            0.02
+          ]
+        },
+        {
+          "id": "cook-whisk",
+          "translation": [
+            0.12,
+            1.03,
+            0.0
+          ],
+          "rotation": [
+            -0.06261399,
+            0.23367861,
+            -0.25113101,
+            0.9372337
+          ]
+        },
+        {
+          "id": "cook-milk",
+          "state": "bottle",
+          "translation": [
+            -0.33,
+            0.9,
+            -0.3
+          ]
+        },
+        {
+          "id": "cook-butter",
+          "state": "block",
+          "translation": [
+            0.86,
+            0.9,
+            0.12
+          ],
+          "rotation": [
+            0.0,
+            0.10452846,
+            0.0,
+            0.9945219
+          ]
+        },
+        {
+          "id": "cook-butter",
+          "state": "pat",
+          "translation": [
+            1.18,
+            0.9,
+            0.2
+          ],
+          "rotation": [
+            0.0,
+            -0.17364818,
+            0.0,
+            0.98480775
+          ]
+        },
+        {
+          "id": "cook-salt-cellar",
+          "translation": [
+            1.2,
+            0.9,
+            -0.2
+          ]
+        },
+        {
+          "id": "cook-pepper-mill",
+          "translation": [
+            0.84,
+            0.9,
+            -0.26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fry",
+      "name": "5. Fry",
+      "description": "Eggs poured, setting and done. Then mushrooms raw and browned in butter.",
+      "preview": {
+        "azimuth": 10,
+        "elevation": 44
+      },
+      "parts": [
+        {
+          "id": "cook-hob",
+          "state": "lit",
+          "translation": [
+            -2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-hob",
+          "state": "lit",
+          "translation": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-hob",
+          "state": "lit",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-hob",
+          "state": "lit",
+          "translation": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-hob",
+          "state": "lit",
+          "translation": [
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-frying-pan",
+          "translation": [
+            -2.0,
+            0.925,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.08715574,
+            0.0,
+            0.9961947
+          ]
+        },
+        {
+          "id": "cook-scrambled-eggs",
+          "state": "raw",
+          "translation": [
+            -2.0,
+            0.943,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-frying-pan",
+          "translation": [
+            -1.0,
+            0.925,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.12186934,
+            0.0,
+            0.99254615
+          ]
+        },
+        {
+          "id": "cook-scrambled-eggs",
+          "state": "setting",
+          "translation": [
+            -1.0,
+            0.943,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.25881905,
+            0.0,
+            0.96592583
+          ]
+        },
+        {
+          "id": "cook-frying-pan",
+          "translation": [
+            0.0,
+            0.925,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.08715574,
+            0.0,
+            0.9961947
+          ]
+        },
+        {
+          "id": "cook-scrambled-eggs",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.943,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.5,
+            0.0,
+            0.8660254
+          ]
+        },
+        {
+          "id": "cook-frying-pan",
+          "translation": [
+            1.0,
+            0.925,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.12186934,
+            0.0,
+            0.99254615
+          ]
+        },
+        {
+          "id": "cook-pan-mushrooms",
+          "state": "raw",
+          "translation": [
+            1.0,
+            0.943,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.70710678,
+            0.0,
+            0.70710678
+          ]
+        },
+        {
+          "id": "cook-frying-pan",
+          "translation": [
+            2.0,
+            0.925,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.08715574,
+            0.0,
+            0.9961947
+          ]
+        },
+        {
+          "id": "cook-pan-mushrooms",
+          "state": "cooked",
+          "translation": [
+            2.0,
+            0.943,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.8660254,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-turner",
+          "translation": [
+            -1.0,
+            0.973,
+            0.1
+          ],
+          "rotation": [
+            -0.10446242,
+            0.85077811,
+            -0.06276735,
+            0.51119906
+          ]
+        },
+        {
+          "id": "cook-wooden-spoon",
+          "translation": [
+            1.98,
+            0.983,
+            0.05
+          ],
+          "rotation": [
+            -0.07982641,
+            0.56799443,
+            -0.11400393,
+            0.81118011
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice",
+      "name": "6. Juice",
+      "description": "Halve the oranges, pull the lever and fill a glass.",
+      "preview": {
+        "azimuth": 12,
+        "elevation": 32
+      },
+      "parts": [
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-chopping-board",
+          "translation": [
+            -1.0,
+            0.9,
+            0.04
+          ]
+        },
+        {
+          "id": "cook-orange",
+          "state": "halved",
+          "translation": [
+            -1.02,
+            0.935,
+            0.02
+          ]
+        },
+        {
+          "id": "cook-chefs-knife",
+          "translation": [
+            -0.94,
+            0.935,
+            0.2
+          ],
+          "rotation": [
+            0.0,
+            0.06975647,
+            0.0,
+            0.99756405
+          ]
+        },
+        {
+          "id": "cook-orange",
+          "state": "whole",
+          "translation": [
+            -1.28,
+            0.9,
+            -0.33
+          ]
+        },
+        {
+          "id": "cook-orange",
+          "state": "whole",
+          "translation": [
+            -1.06,
+            0.9,
+            -0.36
+          ],
+          "rotation": [
+            0.0,
+            0.64278761,
+            0.0,
+            0.76604444
+          ]
+        },
+        {
+          "id": "cook-juicer",
+          "translation": [
+            -0.02,
+            0.9,
+            -0.06
+          ]
+        },
+        {
+          "id": "cook-tumbler",
+          "state": "orange",
+          "translation": [
+            -0.02,
+            0.95,
+            -0.01
+          ]
+        },
+        {
+          "id": "cook-orange",
+          "state": "squeezed",
+          "translation": [
+            0.78,
+            0.9,
+            0.2
+          ],
+          "rotation": [
+            0.0,
+            0.12186934,
+            0.0,
+            0.99254615
+          ]
+        },
+        {
+          "id": "cook-tumbler",
+          "state": "orange",
+          "translation": [
+            1.14,
+            0.9,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-tumbler",
+          "state": "orange",
+          "translation": [
+            1.3,
+            0.9,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plate",
+      "name": "7. Plate",
+      "description": "Toast first, then eggs, then mushrooms, with juice alongside.",
+      "preview": {
+        "azimuth": 12,
+        "elevation": 36
+      },
+      "parts": [
+        {
+          "id": "cook-pass",
+          "state": "lit",
+          "translation": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pass",
+          "state": "lit",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pass",
+          "state": "lit",
+          "translation": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            -1.0,
+            0.904,
+            0.06
+          ]
+        },
+        {
+          "id": "cook-bread",
+          "state": "toast",
+          "translation": [
+            -1.112,
+            0.926,
+            0.06
+          ],
+          "rotation": [
+            0.0,
+            0.1391731,
+            0.0,
+            0.99026807
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "spread",
+          "translation": [
+            -1.112,
+            0.956,
+            0.06
+          ],
+          "rotation": [
+            0.0,
+            0.1391731,
+            0.0,
+            0.99026807
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "sliced",
+          "translation": [
+            -1.1092,
+            0.976,
+            0.0696
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ],
+          "scale": [
+            0.78,
+            0.78,
+            0.78
+          ]
+        },
+        {
+          "id": "cook-garnish",
+          "state": "chilli-flakes",
+          "translation": [
+            -1.112,
+            0.99,
+            0.06
+          ],
+          "rotation": [
+            0.0,
+            0.46947156,
+            0.0,
+            0.88294759
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            0.0,
+            0.904,
+            0.06
+          ]
+        },
+        {
+          "id": "cook-bread",
+          "state": "toast",
+          "translation": [
+            -0.112,
+            0.926,
+            0.06
+          ],
+          "rotation": [
+            0.0,
+            0.1391731,
+            0.0,
+            0.99026807
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "spread",
+          "translation": [
+            -0.112,
+            0.956,
+            0.06
+          ],
+          "rotation": [
+            0.0,
+            0.1391731,
+            0.0,
+            0.99026807
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "sliced",
+          "translation": [
+            -0.1092,
+            0.976,
+            0.0696
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ],
+          "scale": [
+            0.78,
+            0.78,
+            0.78
+          ]
+        },
+        {
+          "id": "cook-garnish",
+          "state": "chilli-flakes",
+          "translation": [
+            -0.112,
+            0.99,
+            0.06
+          ],
+          "rotation": [
+            0.0,
+            0.46947156,
+            0.0,
+            0.88294759
+          ]
+        },
+        {
+          "id": "cook-scrambled-eggs",
+          "state": "cooked",
+          "translation": [
+            0.135,
+            0.926,
+            0.152
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ],
+          "scale": [
+            0.92,
+            0.92,
+            0.92
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "translation": [
+            0.95,
+            0.904,
+            0.06
+          ]
+        },
+        {
+          "id": "cook-bread",
+          "state": "toast",
+          "translation": [
+            0.838,
+            0.926,
+            0.06
+          ],
+          "rotation": [
+            0.0,
+            0.1391731,
+            0.0,
+            0.99026807
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "spread",
+          "translation": [
+            0.838,
+            0.956,
+            0.06
+          ],
+          "rotation": [
+            0.0,
+            0.1391731,
+            0.0,
+            0.99026807
+          ]
+        },
+        {
+          "id": "cook-avocado",
+          "state": "sliced",
+          "translation": [
+            0.8408,
+            0.976,
+            0.0696
+          ],
+          "rotation": [
+            0.0,
+            0.20791169,
+            0.0,
+            0.9781476
+          ],
+          "scale": [
+            0.78,
+            0.78,
+            0.78
+          ]
+        },
+        {
+          "id": "cook-garnish",
+          "state": "chilli-flakes",
+          "translation": [
+            0.838,
+            0.99,
+            0.06
+          ],
+          "rotation": [
+            0.0,
+            0.46947156,
+            0.0,
+            0.88294759
+          ]
+        },
+        {
+          "id": "cook-scrambled-eggs",
+          "state": "cooked",
+          "translation": [
+            1.085,
+            0.926,
+            0.152
+          ],
+          "rotation": [
+            0.0,
+            0.17364818,
+            0.0,
+            0.98480775
+          ],
+          "scale": [
+            0.92,
+            0.92,
+            0.92
+          ]
+        },
+        {
+          "id": "cook-pan-mushrooms",
+          "state": "cooked",
+          "translation": [
+            1.08,
+            0.926,
+            -0.055
+          ],
+          "rotation": [
+            0.0,
+            0.57357644,
+            0.0,
+            0.81915204
+          ],
+          "scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        },
+        {
+          "id": "cook-tumbler",
+          "state": "orange",
+          "translation": [
+            1.38,
+            0.904,
+            0.26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wash",
+      "name": "8. Wash up",
+      "description": "Scraps in the bin, plates through the suds and onto the rack.",
+      "preview": {
+        "azimuth": 14,
+        "elevation": 36
+      },
+      "parts": [
+        {
+          "id": "cook-bin",
+          "state": "full",
+          "translation": [
+            -1.35,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-sink",
+          "state": "suds",
+          "translation": [
+            -0.5,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-dish-rack",
+          "state": "full",
+          "translation": [
+            0.5,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-counter",
+          "state": "teal",
+          "translation": [
+            1.5,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-plate-stack",
+          "state": "clean",
+          "translation": [
+            1.32,
+            0.9,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-plate",
+          "state": "dirty",
+          "translation": [
+            1.68,
+            0.9,
+            0.12
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "cook-pie-filling",
+  "name": "Pie filling",
+  "kind": "model",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "pie",
+    "filling"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_bakes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Sliced apple in cinnamon syrup.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 46
+  },
+  "defaultState": "apple",
+  "states": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "description": "Sliced apple in cinnamon syrup."
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "description": "Glossy red cherries."
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "description": "Dark berries in their juice."
+    },
+    {
+      "id": "beef",
+      "name": "Beef",
+      "description": "Chunks of beef in gravy."
+    },
+    {
+      "id": "pumpkin",
+      "name": "Pumpkin",
+      "description": "Smooth spiced pumpkin."
+    }
+  ]
+}

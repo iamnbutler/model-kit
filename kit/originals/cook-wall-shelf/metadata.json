@@ -1,0 +1,44 @@
+{
+  "id": "cook-wall-shelf",
+  "name": "Kitchen shelf",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Shelves & racks",
+  "tags": [
+    "shelf"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Two oak boards with jars, bowls and a stack of plates. The back is at z = 0.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 10
+  },
+  "defaultState": "stocked",
+  "states": [
+    {
+      "id": "stocked",
+      "name": "Stocked",
+      "description": "Two oak boards with jars, bowls and a stack of plates. The back is at z = 0."
+    },
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "The same shelf with nothing on it. Boards are at 0.03 m and 0.45 m."
+    }
+  ]
+}

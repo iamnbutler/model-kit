@@ -1,0 +1,521 @@
+{
+  "id": "cook-burger",
+  "name": "Burger, layer by layer",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "burger",
+    "cheeseburger"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "Lettuce, patty, melted cheese, tomato and red onion in a sesame bun. Each layer rests at the `top` socket of the one below.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 16
+  },
+  "parts": [
+    {
+      "id": "cook-burger-bun",
+      "state": "base",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-lettuce",
+      "state": "leaf",
+      "translation": [
+        0.0,
+        0.046,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.14780941,
+        0.0,
+        0.98901586
+      ]
+    },
+    {
+      "id": "cook-patty",
+      "state": "cooked",
+      "translation": [
+        0.0,
+        0.058,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.2923717,
+        0.0,
+        0.95630476
+      ]
+    },
+    {
+      "id": "cook-cheese",
+      "state": "melted",
+      "translation": [
+        0.0,
+        0.104,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.4305111,
+        0.0,
+        0.90258528
+      ]
+    },
+    {
+      "id": "cook-tomato",
+      "state": "sliced",
+      "translation": [
+        0.0,
+        0.112,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.5591929,
+        0.0,
+        0.82903757
+      ]
+    },
+    {
+      "id": "cook-onion",
+      "state": "sliced",
+      "translation": [
+        0.0,
+        0.135,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.67559021,
+        0.0,
+        0.73727734
+      ]
+    },
+    {
+      "id": "cook-burger-bun",
+      "state": "crown",
+      "translation": [
+        0.0,
+        0.157,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "classic",
+  "states": [
+    {
+      "id": "classic",
+      "name": "Classic",
+      "description": "Lettuce, patty, melted cheese, tomato and red onion in a sesame bun. Each layer rests at the `top` socket of the one below.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 16
+      }
+    },
+    {
+      "id": "apart",
+      "name": "Taken apart",
+      "description": "The same seven layers with 7 cm of air between them.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 12
+      },
+      "parts": [
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-lettuce",
+          "state": "leaf",
+          "translation": [
+            0.0,
+            0.116,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.198,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.2923717,
+            0.0,
+            0.95630476
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            0.0,
+            0.314,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.4305111,
+            0.0,
+            0.90258528
+          ]
+        },
+        {
+          "id": "cook-tomato",
+          "state": "sliced",
+          "translation": [
+            0.0,
+            0.392,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.5591929,
+            0.0,
+            0.82903757
+          ]
+        },
+        {
+          "id": "cook-onion",
+          "state": "sliced",
+          "translation": [
+            0.0,
+            0.485,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.67559021,
+            0.0,
+            0.73727734
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            0.0,
+            0.577,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheeseburger",
+      "name": "Cheeseburger",
+      "description": "Just the patty and cheese.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 16
+      },
+      "parts": [
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.046,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            0.0,
+            0.092,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.2923717,
+            0.0,
+            0.95630476
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            0.0,
+            0.1,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "double",
+      "name": "Double bacon",
+      "description": "Two patties, two slices of cheese and crisp bacon.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 14
+      },
+      "parts": [
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-lettuce",
+          "state": "leaf",
+          "translation": [
+            0.0,
+            0.046,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.058,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.2923717,
+            0.0,
+            0.95630476
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            0.0,
+            0.104,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.4305111,
+            0.0,
+            0.90258528
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.112,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.5591929,
+            0.0,
+            0.82903757
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            0.0,
+            0.158,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.67559021,
+            0.0,
+            0.73727734
+          ]
+        },
+        {
+          "id": "cook-bacon",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.166,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.77714596,
+            0.0,
+            0.62932039
+          ]
+        },
+        {
+          "id": "cook-cucumber",
+          "state": "sliced",
+          "translation": [
+            0.0,
+            0.186,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.86162916,
+            0.0,
+            0.50753836
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            0.0,
+            0.205,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "name": "Breakfast bun",
+      "description": "Bacon, cheese and a fried egg.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 16
+      },
+      "parts": [
+        {
+          "id": "cook-burger-bun",
+          "state": "base",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-bacon",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.046,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.14780941,
+            0.0,
+            0.98901586
+          ]
+        },
+        {
+          "id": "cook-patty",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.066,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.2923717,
+            0.0,
+            0.95630476
+          ]
+        },
+        {
+          "id": "cook-cheese",
+          "state": "melted",
+          "translation": [
+            0.0,
+            0.112,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.4305111,
+            0.0,
+            0.90258528
+          ]
+        },
+        {
+          "id": "cook-egg",
+          "state": "fried",
+          "translation": [
+            0.0,
+            0.12,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.5591929,
+            0.0,
+            0.82903757
+          ]
+        },
+        {
+          "id": "cook-burger-bun",
+          "state": "crown",
+          "translation": [
+            0.0,
+            0.136,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

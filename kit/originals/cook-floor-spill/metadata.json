@@ -1,0 +1,45 @@
+{
+  "id": "cook-floor-spill",
+  "name": "Floor spill",
+  "kind": "model",
+  "category": "Household",
+  "section": "Cleaning & laundry",
+  "tags": [
+    "spill"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A small splash with two drips.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 52
+  },
+  "defaultState": "small",
+  "states": [
+    {
+      "id": "small",
+      "name": "Small",
+      "description": "A small splash with two drips."
+    },
+    {
+      "id": "large",
+      "name": "Large",
+      "description": "A puddle that covers most of a 1 m tile."
+    },
+    {
+      "id": "soapy",
+      "name": "Soapy",
+      "description": "Foam and bubbles left by the mop."
+    }
+  ]
+}

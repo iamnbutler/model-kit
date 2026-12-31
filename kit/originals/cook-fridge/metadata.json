@@ -1,0 +1,44 @@
+{
+  "id": "cook-fridge",
+  "name": "Fridge",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "fridge",
+    "freezer"
+  ],
+  "materials": [
+    "enamel",
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A rounded cream fridge with a chrome handle and a few magnets. The door swings in the Open door clip.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 14
+  },
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A rounded cream fridge with a chrome handle and a few magnets. The door swings in the Open door clip."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Door wide open on three shelves. Shelf sockets mark where food goes."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cook-microwave",
+  "name": "Microwave",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Appliances",
+  "tags": [
+    "microwave"
+  ],
+  "materials": [
+    "enamel",
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_gadgets.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A teal microwave with a dotted window. The Open clip swings the door from its left hinge.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 18
+  },
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A teal microwave with a dotted window. The Open clip swings the door from its left hinge."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The door is open. The plate socket is the glass turntable."
+    },
+    {
+      "id": "running",
+      "name": "Running",
+      "description": "The window glows and the timer counts down."
+    }
+  ]
+}

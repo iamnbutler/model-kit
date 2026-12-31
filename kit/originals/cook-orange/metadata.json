@@ -1,0 +1,63 @@
+{
+  "id": "cook-orange",
+  "name": "Orange",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "orange",
+    "citrus"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A bright orange with a green button.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 28
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A bright orange with a green button."
+    },
+    {
+      "id": "halved",
+      "name": "Halved",
+      "description": "Two halves, cut face up, ready for the juicer.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 38
+      }
+    },
+    {
+      "id": "squeezed",
+      "name": "Squeezed",
+      "description": "Two spent halves with a little pulp left. These go in the bin.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 42
+      }
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "Three rounds in one layer, to dress a plate or glass.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    }
+  ]
+}

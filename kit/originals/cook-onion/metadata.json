@@ -1,0 +1,62 @@
+{
+  "id": "cook-onion",
+  "name": "Red onion",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "onion"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A plump red onion with a papery tip.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 24
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A plump red onion with a papery tip."
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "Loose rings, one layer of a burger.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    },
+    {
+      "id": "chopped",
+      "name": "Chopped",
+      "description": "Diced onion for soups and sauces.",
+      "preview": {
+        "azimuth": 22,
+        "elevation": 24
+      }
+    },
+    {
+      "id": "fried",
+      "name": "Fried",
+      "description": "Soft golden rings from the pan.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    }
+  ]
+}

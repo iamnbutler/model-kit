@@ -1,0 +1,30 @@
+{
+  "id": "cook-burger-basket",
+  "name": "Burger basket",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Serving",
+  "tags": [
+    "serving-basket"
+  ],
+  "materials": [
+    "plastic",
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A red woven basket lined with checked paper. A burger and chips fit inside at 0.022 m.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 38
+  }
+}

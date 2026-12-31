@@ -1,0 +1,45 @@
+{
+  "id": "cook-hob",
+  "name": "Gas hob",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "hob",
+    "stove"
+  ],
+  "materials": [
+    "steel",
+    "enamel",
+    "iron"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "One large burner, set for a pan or pot. The pan stand is at 0.925 m.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 34
+  },
+  "defaultState": "off",
+  "states": [
+    {
+      "id": "off",
+      "name": "Off",
+      "description": "One large burner, set for a pan or pot. The pan stand is at 0.925 m."
+    },
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "A ring of blue-tipped flames that flickers in a loop."
+    }
+  ]
+}

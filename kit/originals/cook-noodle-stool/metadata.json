@@ -1,0 +1,30 @@
+{
+  "id": "cook-noodle-stool",
+  "name": "Noodle bar stool",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Seating",
+  "tags": [
+    "stool"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dining.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A splayed walnut stool with a stitched indigo cushion, 0.46 m high.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  }
+}

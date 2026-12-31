@@ -1,0 +1,62 @@
+{
+  "id": "cook-staff-at-work",
+  "name": "Kitchen staff at work",
+  "kind": "model",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "chef",
+    "waiter",
+    "animal"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_people.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "The bear chef chops on a 0.9 m worktop. Stand them 0.8 m from its centre.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 12
+  },
+  "defaultState": "chopping",
+  "states": [
+    {
+      "id": "chopping",
+      "name": "Chopping",
+      "description": "The bear chef chops on a 0.9 m worktop. Stand them 0.8 m from its centre."
+    },
+    {
+      "id": "stirring",
+      "name": "Stirring",
+      "description": "The cat chef stirs a pan with a wooden spoon."
+    },
+    {
+      "id": "washing",
+      "name": "Washing",
+      "description": "The pig chef scrubs at the sink."
+    },
+    {
+      "id": "carrying",
+      "name": "Carrying",
+      "description": "The rabbit chef holds both hands out for a plate or crate at the `hands` socket."
+    },
+    {
+      "id": "serving",
+      "name": "Serving",
+      "description": "The fox waiter brings a plate at the `hands` socket."
+    },
+    {
+      "id": "cheering",
+      "name": "Cheering",
+      "description": "The frog chef jumps for joy."
+    }
+  ]
+}

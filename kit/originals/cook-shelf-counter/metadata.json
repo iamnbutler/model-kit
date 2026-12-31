@@ -1,0 +1,58 @@
+{
+  "id": "cook-shelf-counter",
+  "name": "Open shelf counter",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "kitchen-counter",
+    "shelf"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_counters.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Teal paint, a planked oak top and brass knobs. Open from the front, with one shelf at 0.46 m.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 20
+  },
+  "defaultState": "teal",
+  "states": [
+    {
+      "id": "teal",
+      "name": "Teal",
+      "description": "Teal paint, a planked oak top and brass knobs. Open from the front, with one shelf at 0.46 m."
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "description": "Olive paint, a veined marble top and brass cup handles. Open from the front, with one shelf at 0.46 m."
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "description": "Cherry red with cream panels, a steel top and grooved chrome trim. Open from the front, with one shelf at 0.46 m."
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "description": "Navy boarding under a white tiled top with an oak lip. Open from the front, with one shelf at 0.46 m."
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "description": "Dark walnut slats, a near-black timber top and iron rings. Open from the front, with one shelf at 0.46 m."
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "cook-pancake-stack",
+  "name": "Pancake stack",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "pancake",
+    "breakfast"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "Four pancakes with syrup running down the sides.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 26
+  },
+  "parts": [
+    {
+      "id": "cook-plate",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-pancake",
+      "state": "cooked",
+      "translation": [
+        -0.006,
+        0.022,
+        -0.005
+      ]
+    },
+    {
+      "id": "cook-pancake",
+      "state": "cooked",
+      "translation": [
+        0.006,
+        0.0482,
+        0.005
+      ],
+      "rotation": [
+        0.0,
+        0.34202014,
+        0.0,
+        0.93969262
+      ]
+    },
+    {
+      "id": "cook-pancake",
+      "state": "cooked",
+      "translation": [
+        0.0,
+        0.0744,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.64278761,
+        0.0,
+        0.76604444
+      ]
+    },
+    {
+      "id": "cook-pancake",
+      "state": "cooked",
+      "translation": [
+        -0.006,
+        0.1006,
+        -0.005
+      ],
+      "rotation": [
+        0.0,
+        0.8660254,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "cook-pancake-topping",
+      "state": "syrup",
+      "translation": [
+        0.0,
+        0.1268,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "syrup",
+  "states": [
+    {
+      "id": "syrup",
+      "name": "Syrup and butter",
+      "description": "Four pancakes with syrup running down the sides.",
+      "preview": {
+        "azimuth": 22,
+        "elevation": 26
+      }
+    },
+    {
+      "id": "berries",
+      "name": "Berries and cream",
+      "description": "Four pancakes with cream, strawberries and blueberries.",
+      "preview": {
+        "azimuth": 22,
+        "elevation": 30
+      },
+      "parts": [
+        {
+          "id": "cook-plate",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pancake",
+          "state": "cooked",
+          "translation": [
+            -0.006,
+            0.022,
+            -0.005
+          ]
+        },
+        {
+          "id": "cook-pancake",
+          "state": "cooked",
+          "translation": [
+            0.006,
+            0.0482,
+            0.005
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ]
+        },
+        {
+          "id": "cook-pancake",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.0744,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.64278761,
+            0.0,
+            0.76604444
+          ]
+        },
+        {
+          "id": "cook-pancake",
+          "state": "cooked",
+          "translation": [
+            -0.006,
+            0.1006,
+            -0.005
+          ],
+          "rotation": [
+            0.0,
+            0.8660254,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-pancake-topping",
+          "state": "berries",
+          "translation": [
+            0.0,
+            0.1268,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chocolate",
+      "name": "Chocolate and banana",
+      "description": "Four pancakes with chocolate sauce and banana.",
+      "preview": {
+        "azimuth": 22,
+        "elevation": 28
+      },
+      "parts": [
+        {
+          "id": "cook-plate",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pancake",
+          "state": "cooked",
+          "translation": [
+            -0.006,
+            0.022,
+            -0.005
+          ]
+        },
+        {
+          "id": "cook-pancake",
+          "state": "cooked",
+          "translation": [
+            0.006,
+            0.0482,
+            0.005
+          ],
+          "rotation": [
+            0.0,
+            0.34202014,
+            0.0,
+            0.93969262
+          ]
+        },
+        {
+          "id": "cook-pancake",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.0744,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.64278761,
+            0.0,
+            0.76604444
+          ]
+        },
+        {
+          "id": "cook-pancake",
+          "state": "cooked",
+          "translation": [
+            -0.006,
+            0.1006,
+            -0.005
+          ],
+          "rotation": [
+            0.0,
+            0.8660254,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "id": "cook-pancake-topping",
+          "state": "chocolate",
+          "translation": [
+            0.0,
+            0.1268,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

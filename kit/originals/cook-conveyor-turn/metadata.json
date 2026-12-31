@@ -1,0 +1,43 @@
+{
+  "id": "cook-conveyor-turn",
+  "name": "Conveyor turn",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "conveyor"
+  ],
+  "materials": [
+    "steel",
+    "rubber"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Takes plates in from -Z and turns them out at -X.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 44
+  },
+  "defaultState": "left",
+  "states": [
+    {
+      "id": "left",
+      "name": "Left",
+      "description": "Takes plates in from -Z and turns them out at -X."
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "description": "Takes plates in from -Z and turns them out at +X."
+    }
+  ]
+}

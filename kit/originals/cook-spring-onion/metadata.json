@@ -1,0 +1,45 @@
+{
+  "id": "cook-spring-onion",
+  "name": "Spring onions",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "spring-onion",
+    "scallion"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A tied bunch lying along X.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 34
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A tied bunch lying along X."
+    },
+    {
+      "id": "chopped",
+      "name": "Chopped",
+      "description": "Green rings to scatter over noodles.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    }
+  ]
+}

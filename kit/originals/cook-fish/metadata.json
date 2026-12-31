@@ -1,0 +1,72 @@
+{
+  "id": "cook-fish",
+  "name": "Fish",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meat & fish",
+  "tags": [
+    "fish",
+    "fillet"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A whole blue-backed fish, lying along X.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 28
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A whole blue-backed fish, lying along X."
+    },
+    {
+      "id": "fillet",
+      "name": "Fillet",
+      "description": "A skinned white fillet.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 42
+      }
+    },
+    {
+      "id": "battered",
+      "name": "Battered",
+      "description": "Dipped in pale batter, ready to fry.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 42
+      }
+    },
+    {
+      "id": "fried",
+      "name": "Fried",
+      "description": "Crisp golden batter.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 42
+      }
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Dark and dry from the fryer.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 42
+      }
+    }
+  ]
+}

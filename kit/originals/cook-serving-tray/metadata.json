@@ -1,0 +1,29 @@
+{
+  "id": "cook-serving-tray",
+  "name": "Serving tray",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Serving",
+  "tags": [
+    "tray"
+  ],
+  "materials": [
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A round teal tray with a brass rim, 0.68 m across. It carries two plates or a round of drinks.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 42
+  }
+}

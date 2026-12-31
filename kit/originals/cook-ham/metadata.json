@@ -1,0 +1,40 @@
+{
+  "id": "cook-ham",
+  "name": "Ham",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meat & fish",
+  "tags": [
+    "ham"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A glazed ham joint with a scored rind.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 44
+  },
+  "defaultState": "joint",
+  "states": [
+    {
+      "id": "joint",
+      "name": "Joint",
+      "description": "A glazed ham joint with a scored rind."
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "Three folded slices, one layer of a sandwich."
+    }
+  ]
+}

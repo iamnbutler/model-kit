@@ -1,0 +1,46 @@
+{
+  "id": "cook-cookie",
+  "name": "Cookies",
+  "kind": "model",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "cookie",
+    "biscuit"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_bakes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Three spoonfuls of dough with chocolate chips.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 46
+  },
+  "defaultState": "raw",
+  "states": [
+    {
+      "id": "raw",
+      "name": "Raw",
+      "description": "Three spoonfuls of dough with chocolate chips."
+    },
+    {
+      "id": "baked",
+      "name": "Baked",
+      "description": "Soft golden cookies."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Hard and black."
+    }
+  ]
+}

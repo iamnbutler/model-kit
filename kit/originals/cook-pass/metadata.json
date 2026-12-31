@@ -1,0 +1,65 @@
+{
+  "id": "cook-pass",
+  "name": "Serving pass",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "serving-pass",
+    "heat-lamp"
+  ],
+  "materials": [
+    "wood",
+    "ceramic",
+    "brass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A tiled counter under two warm lamps. Finished plates wait here. The kitchen side is -Z and the customers' side is +Z.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "A tiled counter under two warm lamps. Finished plates wait here. The kitchen side is -Z and the customers' side is +Z."
+    },
+    {
+      "id": "unlit",
+      "name": "Unlit",
+      "description": "The lamps are off."
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "description": "Olive paint to match the counters, lamps lit."
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "description": "Cherry red with cream panels, lamps lit."
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "description": "Navy boarding, lamps lit."
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "description": "Dark walnut slats, lamps lit."
+    }
+  ]
+}

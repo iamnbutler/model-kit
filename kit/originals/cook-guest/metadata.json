@@ -1,0 +1,61 @@
+{
+  "id": "cook-guest",
+  "name": "Restaurant guest",
+  "kind": "model",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "guest",
+    "animal"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_people.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Ginger cat out for dinner. Clips: Idle, Walk, Sit, Eat, Grumble and Cheer. Sits on a 0.45 m seat.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 12
+  },
+  "defaultState": "cat",
+  "states": [
+    {
+      "id": "cat",
+      "name": "Cat",
+      "description": "Ginger cat out for dinner. Clips: Idle, Walk, Sit, Eat, Grumble and Cheer. Sits on a 0.45 m seat."
+    },
+    {
+      "id": "bear",
+      "name": "Bear",
+      "description": "Brown bear out for dinner. Clips: Idle, Walk, Sit, Eat, Grumble and Cheer. Sits on a 0.45 m seat."
+    },
+    {
+      "id": "rabbit",
+      "name": "Rabbit",
+      "description": "Grey rabbit out for dinner. Clips: Idle, Walk, Sit, Eat, Grumble and Cheer. Sits on a 0.45 m seat."
+    },
+    {
+      "id": "frog",
+      "name": "Frog",
+      "description": "Green frog out for dinner. Clips: Idle, Walk, Sit, Eat, Grumble and Cheer. Sits on a 0.45 m seat."
+    },
+    {
+      "id": "pig",
+      "name": "Pig",
+      "description": "Pink pig out for dinner. Clips: Idle, Walk, Sit, Eat, Grumble and Cheer. Sits on a 0.45 m seat."
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "description": "Red fox out for dinner. Clips: Idle, Walk, Sit, Eat, Grumble and Cheer. Sits on a 0.45 m seat."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cook-spaghetti",
+  "name": "Spaghetti",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "spaghetti",
+    "pasta"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A tied bundle of dry spaghetti, lying along X.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 34
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "A tied bundle of dry spaghetti, lying along X."
+    },
+    {
+      "id": "cooked",
+      "name": "Cooked",
+      "description": "A nest of cooked spaghetti for a plate or bowl."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Boiled dry and stuck together."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cook-sauce-bottle",
+  "name": "Sauce bottle",
+  "kind": "model",
+  "category": "Food",
+  "section": "Condiments",
+  "tags": [
+    "sauce-bottle",
+    "ketchup"
+  ],
+  "materials": [
+    "plastic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tools.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A red squeezy bottle with a tomato on the label.",
+  "preview": {
+    "azimuth": 8,
+    "elevation": 14
+  },
+  "defaultState": "ketchup",
+  "states": [
+    {
+      "id": "ketchup",
+      "name": "Ketchup",
+      "description": "A red squeezy bottle with a tomato on the label."
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "description": "Yellow, with a mustard flower on the label."
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "description": "Cream, with an egg on the label."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cook-cake-slice",
+  "name": "Slice of cake",
+  "kind": "model",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "cake"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_bakes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Two layers of sponge with jam and vanilla frosting.",
+  "preview": {
+    "azimuth": 38,
+    "elevation": 26
+  },
+  "defaultState": "vanilla",
+  "states": [
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "description": "Two layers of sponge with jam and vanilla frosting."
+    },
+    {
+      "id": "chocolate",
+      "name": "Chocolate",
+      "description": "Dark sponge and chocolate frosting."
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "description": "Pink frosting with a berry on top."
+    }
+  ]
+}

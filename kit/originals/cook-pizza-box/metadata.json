@@ -1,0 +1,42 @@
+{
+  "id": "cook-pizza-box",
+  "name": "Pizza box",
+  "kind": "model",
+  "category": "Containers",
+  "section": "Crates & boxes",
+  "tags": [
+    "pizza-box"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A flat card box with a pizza printed on the lid.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 36
+  },
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A flat card box with a pizza printed on the lid."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The lid folded back and a sheet of greaseproof paper inside. A pizza sits at 0.012 m."
+    }
+  ]
+}

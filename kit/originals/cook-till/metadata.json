@@ -1,0 +1,43 @@
+{
+  "id": "cook-till",
+  "name": "Shop till",
+  "kind": "model",
+  "category": "Equipment",
+  "section": "Shop fittings",
+  "tags": [
+    "cash-register"
+  ],
+  "materials": [
+    "enamel",
+    "brass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "An old teal till with brass trim and round keys. The Open clip rings up the price and slides the drawer out.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 20
+  },
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "An old teal till with brass trim and round keys. The Open clip rings up the price and slides the drawer out."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The drawer is out, with notes and coins in the tray."
+    }
+  ]
+}

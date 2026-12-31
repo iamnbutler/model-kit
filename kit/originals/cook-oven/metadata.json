@@ -1,0 +1,48 @@
+{
+  "id": "cook-oven",
+  "name": "Oven",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "oven"
+  ],
+  "materials": [
+    "steel",
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A cream enamel oven with a steel top you can still work on. The door opens in the Open door clip.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 24
+  },
+  "defaultState": "closed",
+  "states": [
+    {
+      "id": "closed",
+      "name": "Closed",
+      "description": "A cream enamel oven with a steel top you can still work on. The door opens in the Open door clip."
+    },
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "The door is down and two racks are ready. Trays go in at 0.42 m."
+    },
+    {
+      "id": "baking",
+      "name": "Baking",
+      "description": "Closed, with something rising in the light of the window."
+    }
+  ]
+}

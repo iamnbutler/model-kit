@@ -1,0 +1,51 @@
+{
+  "id": "cook-sushi-roll",
+  "name": "Sushi rolls",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "sushi",
+    "maki"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Six pieces filled with salmon.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 40
+  },
+  "defaultState": "salmon",
+  "states": [
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "description": "Six pieces filled with salmon."
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "description": "Six pieces filled with cucumber."
+    },
+    {
+      "id": "avocado",
+      "name": "Inside out",
+      "description": "Rice outside, avocado and salmon inside, rolled in sesame."
+    },
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A salmon roll before it is cut, lying along X."
+    }
+  ]
+}

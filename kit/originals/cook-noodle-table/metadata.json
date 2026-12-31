@@ -1,0 +1,29 @@
+{
+  "id": "cook-noodle-table",
+  "name": "Noodle bar table",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Tables & desks",
+  "tags": [
+    "dining-table"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dining.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A thick walnut top pegged to two slab legs, with a stitched indigo runner across the middle. Seats two along Z.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 25
+  }
+}

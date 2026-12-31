@@ -257,6 +257,30 @@ turf under each prop. Change the placements in `garden` and `woods`.
 blends balls and limbs into one skin, `tube` and `sheet` make tails and wings, and
 `soften` smooths a faceted mesh while keeping its sharp edges.
 
+## Build the cooking game set
+
+[cook.py](models/cook.py) exports the counters, food, tools, rooms and staff
+with their metadata, and the recipes in [cook_scenes.py](models/cook_scenes.py).
+Pass IDs to rebuild only some of them. Previews are separate.
+
+```sh
+python builders/models/cook.py -o _work/cook cook-patty cook-hob cook-burger
+```
+
+Each builder registers its model and states with `@entry`. Pick a file by what
+you want to change, such as [cook_stations.py](models/cook_stations.py) for the
+hob or [cook_bakes.py](models/cook_bakes.py) for the buns. Shared colours and
+timber are in [cook_paint.py](models/cook_paint.py). Slices, heaps and leaves
+are in [cook_shapes.py](models/cook_shapes.py).
+
+[handpaint.py](shared/handpaint.py) paints a small texture onto simple forms. A
+`Piece` collects boxes, turned shapes, tubes and sheets, each with a paint
+function that receives every texel's position. Use `joint` for a moving part,
+`clip` for its motion, and `socket` for the empty node where the next part goes.
+
+To rearrange a restaurant, edit the room functions in cook_scenes.py. `put`
+places one model and `moved` carries a group.
+
 ## Build towers and ships
 
 For the tower stages and wall joints, see [towerworks.py](models/towerworks.py)

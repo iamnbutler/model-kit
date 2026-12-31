@@ -1,0 +1,47 @@
+{
+  "id": "cook-shop-awning",
+  "name": "Striped shop awning",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Shopfronts",
+  "tags": [
+    "awning"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_rooms.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Red and cream canvas with a scalloped edge on iron arms. A 1 m length that joins along X. The back of the rail is at z = 0 and its top is the pivot. Hang it 2.15 m up a wall.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 14
+  },
+  "defaultState": "red",
+  "states": [
+    {
+      "id": "red",
+      "name": "Red",
+      "description": "Red and cream canvas with a scalloped edge on iron arms. A 1 m length that joins along X. The back of the rail is at z = 0 and its top is the pivot. Hang it 2.15 m up a wall."
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "description": "Bottle green and cream canvas."
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "description": "Blue and white canvas."
+    }
+  ]
+}

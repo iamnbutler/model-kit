@@ -1,0 +1,44 @@
+{
+  "id": "cook-booth",
+  "name": "Diner booth",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Seating",
+  "tags": [
+    "booth",
+    "bench"
+  ],
+  "materials": [
+    "leather",
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dining.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A 1 m bench of cherry vinyl with a channelled back, cream piping and a chrome kick strip. Benches join edge to edge along X and face +Z.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 20
+  },
+  "defaultState": "cherry",
+  "states": [
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "description": "A 1 m bench of cherry vinyl with a channelled back, cream piping and a chrome kick strip. Benches join edge to edge along X and face +Z."
+    },
+    {
+      "id": "turquoise",
+      "name": "Turquoise",
+      "description": "The same bench in turquoise vinyl."
+    }
+  ]
+}

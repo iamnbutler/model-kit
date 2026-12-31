@@ -1,0 +1,29 @@
+{
+  "id": "cook-colander",
+  "name": "Colander",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cooking",
+  "tags": [
+    "colander"
+  ],
+  "materials": [
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tools.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Cream enamel with a cherry rim, two handles and rings of drain holes. Stands on a small foot.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 34
+  }
+}

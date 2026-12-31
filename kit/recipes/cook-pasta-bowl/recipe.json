@@ -1,0 +1,179 @@
+{
+  "id": "cook-pasta-bowl",
+  "name": "Bowl of spaghetti",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "pasta",
+    "spaghetti"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "Spaghetti with tomato sauce and basil.",
+  "preview": {
+    "azimuth": 20,
+    "elevation": 40
+  },
+  "parts": [
+    {
+      "id": "cook-bowl",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-spaghetti",
+      "state": "cooked",
+      "translation": [
+        0.0,
+        0.058,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-pasta-sauce",
+      "state": "tomato",
+      "translation": [
+        0.0,
+        0.118,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "tomato",
+  "states": [
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "description": "Spaghetti with tomato sauce and basil.",
+      "preview": {
+        "azimuth": 20,
+        "elevation": 40
+      }
+    },
+    {
+      "id": "bolognese",
+      "name": "Bolognese",
+      "description": "Spaghetti with meat sauce.",
+      "preview": {
+        "azimuth": 20,
+        "elevation": 40
+      },
+      "parts": [
+        {
+          "id": "cook-bowl",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-spaghetti",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.058,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pasta-sauce",
+          "state": "bolognese",
+          "translation": [
+            0.0,
+            0.118,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pesto",
+      "name": "Pesto",
+      "description": "Spaghetti with green pesto and pine nuts.",
+      "preview": {
+        "azimuth": 20,
+        "elevation": 40
+      },
+      "parts": [
+        {
+          "id": "cook-bowl",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-spaghetti",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.058,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pasta-sauce",
+          "state": "pesto",
+          "translation": [
+            0.0,
+            0.118,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carbonara",
+      "name": "Carbonara",
+      "description": "Spaghetti in a creamy sauce with crisp bacon.",
+      "preview": {
+        "azimuth": 20,
+        "elevation": 40
+      },
+      "parts": [
+        {
+          "id": "cook-bowl",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-spaghetti",
+          "state": "cooked",
+          "translation": [
+            0.0,
+            0.058,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pasta-sauce",
+          "state": "carbonara",
+          "translation": [
+            0.0,
+            0.118,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

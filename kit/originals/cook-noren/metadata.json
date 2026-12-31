@@ -1,0 +1,30 @@
+{
+  "id": "cook-noren",
+  "name": "Noren curtain",
+  "kind": "model",
+  "category": "Textiles",
+  "section": "Curtains & blinds",
+  "tags": [
+    "curtain"
+  ],
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "An indigo split curtain with a white noodle bowl, hung on a walnut rod 1 m wide. The pivot is the middle of the rod. Hang it in a doorway or against a wall.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 4
+  }
+}

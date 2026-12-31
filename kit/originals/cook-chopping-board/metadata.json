@@ -1,0 +1,29 @@
+{
+  "id": "cook-chopping-board",
+  "name": "Chopping board",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cooking",
+  "tags": [
+    "chopping-board"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tools.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A thick oak board with a walnut stripe, a juice groove and a slot to hang it by. It fills two thirds of a worktop.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 42
+  }
+}

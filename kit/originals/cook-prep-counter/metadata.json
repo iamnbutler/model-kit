@@ -1,0 +1,30 @@
+{
+  "id": "cook-prep-counter",
+  "name": "Topping counter",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "topping-counter"
+  ],
+  "materials": [
+    "steel",
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_stations.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Six chilled tubs of toppings behind an oak worktop: tomato sauce, cheese, peppers, olives, onion and lettuce.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 38
+  }
+}

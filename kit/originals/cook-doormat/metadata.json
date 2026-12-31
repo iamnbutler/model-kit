@@ -1,0 +1,29 @@
+{
+  "id": "cook-doormat",
+  "name": "Welcome mat",
+  "kind": "model",
+  "category": "Textiles",
+  "section": "Rugs & mats",
+  "tags": [
+    "doormat"
+  ],
+  "materials": [
+    "straw"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A bristly coir mat with WELCOME between a knife and fork, 0.8 × 0.5 m. Reads from +Z.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 46
+  }
+}

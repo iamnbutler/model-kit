@@ -1,0 +1,53 @@
+{
+  "id": "cook-mushroom",
+  "name": "Mushroom",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "mushroom"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A fat brown-capped mushroom.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 18
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A fat brown-capped mushroom."
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "Four slices in one overlapping layer.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    },
+    {
+      "id": "fried",
+      "name": "Fried",
+      "description": "The same slices, browned in butter.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    }
+  ]
+}

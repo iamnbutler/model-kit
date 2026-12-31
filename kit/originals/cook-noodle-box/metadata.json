@@ -1,0 +1,29 @@
+{
+  "id": "cook-noodle-box",
+  "name": "Noodle box",
+  "kind": "model",
+  "category": "Containers",
+  "section": "Crates & boxes",
+  "tags": [
+    "noodle-box"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "An open folded carton with red waves and a wire handle. Noodles fill it to 0.135 m.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 28
+  }
+}

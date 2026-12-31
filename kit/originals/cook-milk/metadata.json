@@ -1,0 +1,43 @@
+{
+  "id": "cook-milk",
+  "name": "Milk",
+  "kind": "model",
+  "category": "Food",
+  "section": "Eggs & dairy",
+  "tags": [
+    "milk"
+  ],
+  "materials": [
+    "glass",
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A glass bottle with a foil cap.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 16
+  },
+  "defaultState": "bottle",
+  "states": [
+    {
+      "id": "bottle",
+      "name": "Bottle",
+      "description": "A glass bottle with a foil cap."
+    },
+    {
+      "id": "carton",
+      "name": "Carton",
+      "description": "A gabled carton with a blue wave."
+    }
+  ]
+}

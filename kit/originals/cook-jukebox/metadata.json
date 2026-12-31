@@ -1,0 +1,30 @@
+{
+  "id": "cook-jukebox",
+  "name": "Jukebox",
+  "kind": "model",
+  "category": "Equipment",
+  "section": "Shop fittings",
+  "tags": [
+    "jukebox"
+  ],
+  "materials": [
+    "wood",
+    "steel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A glowing arched jukebox in cherry and chrome, 1.38 m tall. The record turns behind the window. Stands against a wall and faces +Z.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 12
+  }
+}

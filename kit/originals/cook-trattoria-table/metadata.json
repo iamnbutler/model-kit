@@ -1,0 +1,30 @@
+{
+  "id": "cook-trattoria-table",
+  "name": "Trattoria table",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Tables & desks",
+  "tags": [
+    "dining-table"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dining.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A square table under a red check cloth, on turned dark wood legs. Seats two, facing each other along Z.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 24
+  }
+}

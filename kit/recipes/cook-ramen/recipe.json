@@ -1,0 +1,152 @@
+{
+  "id": "cook-ramen",
+  "name": "Bowl of ramen",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "ramen",
+    "noodle"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "Noodles in broth with pork, egg, fish cake, seaweed and spring onion.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 48
+  },
+  "parts": [
+    {
+      "id": "cook-noodle-bowl",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-soup",
+      "state": "broth",
+      "translation": [
+        0.0,
+        0.114,
+        0.0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "id": "cook-noodles",
+      "state": "cooked",
+      "translation": [
+        -0.02,
+        0.098,
+        0.02
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "id": "cook-pork-slices",
+      "translation": [
+        0.075,
+        0.124,
+        -0.06
+      ],
+      "rotation": [
+        0.0,
+        -0.25881905,
+        0.0,
+        0.96592583
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "cook-egg",
+      "state": "boiled",
+      "translation": [
+        -0.085,
+        0.122,
+        -0.05
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": "cook-fish-cake",
+      "translation": [
+        0.09,
+        0.126,
+        0.07
+      ],
+      "rotation": [
+        0.0,
+        0.08715574,
+        0.0,
+        0.9961947
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "cook-nori",
+      "state": "strips",
+      "translation": [
+        -0.05,
+        0.1,
+        -0.125
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    {
+      "id": "cook-spring-onion",
+      "state": "chopped",
+      "translation": [
+        -0.03,
+        0.138,
+        0.075
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ]
+}

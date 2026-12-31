@@ -1,0 +1,45 @@
+{
+  "id": "cook-noodles",
+  "name": "Noodles",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "noodle"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A pressed cake of dry noodles.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 36
+  },
+  "defaultState": "dry",
+  "states": [
+    {
+      "id": "dry",
+      "name": "Dry",
+      "description": "A pressed cake of dry noodles."
+    },
+    {
+      "id": "cooked",
+      "name": "Cooked",
+      "description": "A soft swirl of noodles that sits just under the broth line."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Dry, dark and tangled."
+    }
+  ]
+}

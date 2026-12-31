@@ -1,0 +1,53 @@
+{
+  "id": "cook-glow-sign",
+  "name": "Glowing tube sign",
+  "kind": "model",
+  "category": "Signs & decor",
+  "section": "Signs",
+  "tags": [
+    "neon-sign"
+  ],
+  "materials": [
+    "glass",
+    "metal"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A burger in glowing glass tube on a dark panel, 0.6 m wide. The back sits against the wall.",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 4
+  },
+  "defaultState": "burger",
+  "states": [
+    {
+      "id": "burger",
+      "name": "Burger",
+      "description": "A burger in glowing glass tube on a dark panel, 0.6 m wide. The back sits against the wall."
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "description": "A pizza slice in yellow, orange and red."
+    },
+    {
+      "id": "noodles",
+      "name": "Noodles",
+      "description": "A steaming noodle bowl with chopsticks."
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "description": "A fish blowing bubbles."
+    }
+  ]
+}

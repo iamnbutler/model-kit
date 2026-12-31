@@ -1,0 +1,205 @@
+{
+  "id": "cook-fruit-pie",
+  "name": "Baked pie",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "pie"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "A baked lattice over glossy cherries, in its dish.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 38
+  },
+  "parts": [
+    {
+      "id": "cook-pie-dish",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-pie-crust",
+      "state": "baked",
+      "translation": [
+        0.0,
+        0.01,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-pie-filling",
+      "state": "cherry",
+      "translation": [
+        0.0,
+        0.02,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-pie-lid",
+      "state": "baked",
+      "translation": [
+        0.0,
+        0.066,
+        0.0
+      ]
+    }
+  ],
+  "defaultState": "cherry",
+  "states": [
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "description": "A baked lattice over glossy cherries, in its dish.",
+      "preview": {
+        "azimuth": 22,
+        "elevation": 38
+      }
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "description": "Spiced apple under a lattice.",
+      "preview": {
+        "azimuth": 22,
+        "elevation": 38
+      },
+      "parts": [
+        {
+          "id": "cook-pie-dish",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pie-crust",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.01,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pie-filling",
+          "state": "apple",
+          "translation": [
+            0.0,
+            0.02,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pie-lid",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.066,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "description": "Dark berries under a lattice.",
+      "preview": {
+        "azimuth": 22,
+        "elevation": 38
+      },
+      "parts": [
+        {
+          "id": "cook-pie-dish",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pie-crust",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.01,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pie-filling",
+          "state": "blueberry",
+          "translation": [
+            0.0,
+            0.02,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pie-lid",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.066,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pumpkin",
+      "name": "Pumpkin",
+      "description": "Spiced pumpkin in an open crust.",
+      "preview": {
+        "azimuth": 22,
+        "elevation": 38
+      },
+      "parts": [
+        {
+          "id": "cook-pie-dish",
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pie-crust",
+          "state": "baked",
+          "translation": [
+            0.0,
+            0.01,
+            0.0
+          ]
+        },
+        {
+          "id": "cook-pie-filling",
+          "state": "pumpkin",
+          "translation": [
+            0.0,
+            0.02,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cook-bowl",
+  "name": "Soup bowl",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Tableware",
+  "tags": [
+    "bowl"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A deep cream bowl with a blue rim. Soup fills it to 0.095 m.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 34
+  },
+  "defaultState": "clean",
+  "states": [
+    {
+      "id": "clean",
+      "name": "Clean",
+      "description": "A deep cream bowl with a blue rim. Soup fills it to 0.095 m."
+    },
+    {
+      "id": "dirty",
+      "name": "Dirty",
+      "description": "The bowl after lunch, with a tide mark of soup and a few crumbs."
+    }
+  ]
+}

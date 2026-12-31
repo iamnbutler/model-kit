@@ -1,0 +1,84 @@
+{
+  "id": "cook-sushi-plate",
+  "name": "Sushi board",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "sushi"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "Salmon nigiri and inside-out rolls with wasabi and ginger.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 38
+  },
+  "parts": [
+    {
+      "id": "cook-sushi-board",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-nigiri",
+      "state": "salmon",
+      "translation": [
+        -0.17,
+        0.052,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.70710678,
+        0.0,
+        0.70710678
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "id": "cook-sushi-roll",
+      "state": "avocado",
+      "translation": [
+        0.03,
+        0.052,
+        0.0
+      ],
+      "scale": [
+        0.62,
+        0.62,
+        0.62
+      ]
+    },
+    {
+      "id": "cook-wasabi-ginger",
+      "translation": [
+        0.21,
+        0.052,
+        0.05
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    }
+  ]
+}

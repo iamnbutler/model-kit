@@ -1,0 +1,55 @@
+{
+  "id": "cook-pizza",
+  "name": "Pizza",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "pizza"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_bakes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A raw base spread with tomato sauce.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 46
+  },
+  "defaultState": "sauced",
+  "states": [
+    {
+      "id": "sauced",
+      "name": "Sauced",
+      "description": "A raw base spread with tomato sauce."
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese",
+      "description": "Topped with grated cheese, ready for the oven."
+    },
+    {
+      "id": "baked",
+      "name": "Baked",
+      "description": "Bubbling cheese and a browned crust."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Black at the rim."
+    },
+    {
+      "id": "slice",
+      "name": "Slice",
+      "description": "One baked slice, pointing towards +Z."
+    }
+  ]
+}

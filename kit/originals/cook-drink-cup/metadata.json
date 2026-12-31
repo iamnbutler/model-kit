@@ -1,0 +1,29 @@
+{
+  "id": "cook-drink-cup",
+  "name": "Takeaway cup",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Drinkware",
+  "tags": [
+    "drink-cup"
+  ],
+  "materials": [
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_tableware.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A striped paper cup with a white lid and a teal straw.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 16
+  }
+}

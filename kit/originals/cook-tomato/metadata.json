@@ -1,0 +1,53 @@
+{
+  "id": "cook-tomato",
+  "name": "Tomato",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "tomato"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A ribbed red tomato with its green star.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 28
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A ribbed red tomato with its green star."
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "Three overlapping slices, one layer of a burger.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    },
+    {
+      "id": "chopped",
+      "name": "Chopped",
+      "description": "A loose heap of diced tomato for salads, soups and sauces.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 28
+      }
+    }
+  ]
+}

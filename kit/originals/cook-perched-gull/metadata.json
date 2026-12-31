@@ -1,0 +1,31 @@
+{
+  "id": "cook-perched-gull",
+  "name": "Gull on a post",
+  "kind": "model",
+  "category": "Signs & decor",
+  "section": "Ornaments",
+  "tags": [
+    "gull",
+    "mooring-post"
+  ],
+  "materials": [
+    "wood",
+    "rope"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A plump gull keeps watch from a roped mooring post, 1.08 m tall. It turns and tilts its head.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 10
+  }
+}

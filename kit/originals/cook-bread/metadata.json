@@ -1,0 +1,63 @@
+{
+  "id": "cook-bread",
+  "name": "Bread",
+  "kind": "model",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "bread",
+    "toast"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_bakes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A tin loaf with a split crust.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 26
+  },
+  "defaultState": "loaf",
+  "states": [
+    {
+      "id": "loaf",
+      "name": "Loaf",
+      "description": "A tin loaf with a split crust."
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "One soft slice, the outer layer of a sandwich.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 46
+      }
+    },
+    {
+      "id": "toast",
+      "name": "Toast",
+      "description": "The same slice, toasted.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 46
+      }
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Left in the toaster.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 46
+      }
+    }
+  ]
+}

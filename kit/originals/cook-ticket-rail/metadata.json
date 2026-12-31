@@ -1,0 +1,30 @@
+{
+  "id": "cook-ticket-rail",
+  "name": "Ticket rail",
+  "kind": "model",
+  "category": "Equipment",
+  "section": "Shop fittings",
+  "tags": [
+    "order-ticket"
+  ],
+  "materials": [
+    "steel",
+    "paper"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A 1 m steel rail with three orders in its grip. The back is at Z = 0. Hang more tickets from the ticket-1 to ticket-5 sockets.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 8
+  }
+}

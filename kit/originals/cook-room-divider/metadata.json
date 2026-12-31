@@ -1,0 +1,52 @@
+{
+  "id": "cook-room-divider",
+  "name": "Room divider",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Screens",
+  "tags": [
+    "room-divider"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "An oak trellis with climbing leaves over a planter, 1 m wide and 1.48 m tall. Lengths line up along X.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 12
+  },
+  "defaultState": "trattoria",
+  "states": [
+    {
+      "id": "trattoria",
+      "name": "Trattoria",
+      "description": "An oak trellis with climbing leaves over a planter, 1 m wide and 1.48 m tall. Lengths line up along X."
+    },
+    {
+      "id": "diner",
+      "name": "Diner",
+      "description": "Reeded glass in a chrome frame over a turquoise base."
+    },
+    {
+      "id": "noodle",
+      "name": "Noodle",
+      "description": "A walnut lattice backed with paper."
+    },
+    {
+      "id": "harbour",
+      "name": "Harbour",
+      "description": "Navy boards between white posts, with two swags of rope above."
+    }
+  ]
+}

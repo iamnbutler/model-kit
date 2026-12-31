@@ -1,0 +1,29 @@
+{
+  "id": "cook-olive-tree",
+  "name": "Potted olive tree",
+  "kind": "model",
+  "category": "Garden",
+  "section": "Potted plants",
+  "tags": [
+    "olive-tree"
+  ],
+  "materials": [
+    "clay"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A twisted olive tree in a terracotta pot, 1.5 m tall. Fits one tile.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 10
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cook-ice-cream",
+  "name": "Ice cream scoop",
+  "kind": "model",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "ice-cream"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "One scoop with a ruffled skirt. Set it on a cone, a glass or another scoop.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "defaultState": "vanilla",
+  "states": [
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "description": "One scoop with a ruffled skirt. Set it on a cone, a glass or another scoop."
+    },
+    {
+      "id": "chocolate",
+      "name": "Chocolate",
+      "description": "Dark chocolate."
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "description": "Pink with berry pieces."
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "description": "Pale green with chocolate chips."
+    }
+  ]
+}

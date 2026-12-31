@@ -1,0 +1,28 @@
+{
+  "id": "cook-stink-flies",
+  "name": "Flies and stink",
+  "kind": "model",
+  "category": "Effects",
+  "section": "Smoke & steam",
+  "tags": [
+    "fly",
+    "stink"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_effects.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Four flies circle three green wafts of smell. Put the pivot on a full bin or bad food. The clip loops every three seconds.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 10
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "cook-harbour-lamp",
+  "name": "Harbour lamp",
+  "kind": "model",
+  "category": "Lighting",
+  "section": "Ceiling lights",
+  "tags": [
+    "pendant-lamp"
+  ],
+  "materials": [
+    "brass",
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_decor.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A lit glass jar in a brass cage under a navy enamel hood. The pivot is the ceiling fixing, 0.8 m above the bottom.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 6
+  }
+}

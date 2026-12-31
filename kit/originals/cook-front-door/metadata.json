@@ -1,0 +1,53 @@
+{
+  "id": "cook-front-door",
+  "name": "Shop front door",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Doors",
+  "tags": [
+    "shop-door"
+  ],
+  "materials": [
+    "wood",
+    "glass"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_rooms.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "An olive glazed door with an arched light, a brass handle and a sign that reads OPEN outside and CLOSED inside. Place it at the pivot of a restaurant doorway, with +Z to the street.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 12
+  },
+  "defaultState": "trattoria",
+  "states": [
+    {
+      "id": "trattoria",
+      "name": "Trattoria",
+      "description": "An olive glazed door with an arched light, a brass handle and a sign that reads OPEN outside and CLOSED inside. Place it at the pivot of a restaurant doorway, with +Z to the street."
+    },
+    {
+      "id": "diner",
+      "name": "Diner",
+      "description": "Cherry red with a round-cornered window and a chrome push bar."
+    },
+    {
+      "id": "noodle",
+      "name": "Noodle",
+      "description": "A walnut lattice backed with paper."
+    },
+    {
+      "id": "harbour",
+      "name": "Harbour",
+      "description": "Navy boards with a brass porthole."
+    }
+  ]
+}

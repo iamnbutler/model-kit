@@ -1,0 +1,28 @@
+{
+  "id": "cook-wasabi-ginger",
+  "name": "Wasabi and ginger",
+  "kind": "model",
+  "category": "Food",
+  "section": "Condiments",
+  "tags": [
+    "wasabi",
+    "ginger"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A pinch of wasabi and a fold of pink ginger to finish a sushi board.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 40
+  }
+}

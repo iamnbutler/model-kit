@@ -1,0 +1,42 @@
+{
+  "id": "cook-fire-extinguisher",
+  "name": "Fire extinguisher",
+  "kind": "model",
+  "category": "Equipment",
+  "section": "Shop fittings",
+  "tags": [
+    "fire-extinguisher"
+  ],
+  "materials": [
+    "metal"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_service.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A stout red extinguisher with a brass valve. The nozzle socket is the end of the hose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 14
+  },
+  "defaultState": "ready",
+  "states": [
+    {
+      "id": "ready",
+      "name": "Ready",
+      "description": "A stout red extinguisher with a brass valve. The nozzle socket is the end of the hose."
+    },
+    {
+      "id": "spraying",
+      "name": "Spraying",
+      "description": "Foam bursts from the raised hose in a one second loop, towards +Z."
+    }
+  ]
+}

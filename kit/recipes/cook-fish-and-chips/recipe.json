@@ -1,0 +1,97 @@
+{
+  "id": "cook-fish-and-chips",
+  "name": "Fish and chips",
+  "kind": "assembly",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "fish",
+    "chips"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, on a 1 m grid.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_scenes.py",
+  "provenance": "Arranged by Claude for Model Kit from its own models.",
+  "description": "Battered fish over chips, with lemon and ketchup.",
+  "preview": {
+    "azimuth": 18,
+    "elevation": 42
+  },
+  "parts": [
+    {
+      "id": "cook-plate",
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-chips",
+      "state": "cooked",
+      "translation": [
+        -0.08,
+        0.022,
+        0.045
+      ],
+      "rotation": [
+        0.0,
+        0.17364818,
+        0.0,
+        0.98480775
+      ]
+    },
+    {
+      "id": "cook-fish",
+      "state": "fried",
+      "translation": [
+        0.02,
+        0.077,
+        -0.035
+      ],
+      "rotation": [
+        0.0,
+        0.20791169,
+        0.0,
+        0.9781476
+      ]
+    },
+    {
+      "id": "cook-lemon",
+      "state": "wedges",
+      "translation": [
+        0.15,
+        0.022,
+        0.12
+      ],
+      "rotation": [
+        0.0,
+        0.5,
+        0.0,
+        0.8660254
+      ],
+      "scale": [
+        0.62,
+        0.62,
+        0.62
+      ]
+    },
+    {
+      "id": "cook-sauce",
+      "state": "dollop",
+      "translation": [
+        0.16,
+        0.022,
+        -0.13
+      ]
+    }
+  ]
+}

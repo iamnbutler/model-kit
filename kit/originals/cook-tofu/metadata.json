@@ -1,0 +1,45 @@
+{
+  "id": "cook-tofu",
+  "name": "Tofu",
+  "kind": "model",
+  "category": "Food",
+  "section": "Eggs & dairy",
+  "tags": [
+    "tofu"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_meat.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A smooth white block.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 32
+  },
+  "defaultState": "block",
+  "states": [
+    {
+      "id": "block",
+      "name": "Block",
+      "description": "A smooth white block."
+    },
+    {
+      "id": "cubed",
+      "name": "Cubed",
+      "description": "Cubes for soups and stir fries."
+    },
+    {
+      "id": "fried",
+      "name": "Fried",
+      "description": "Cubes with a golden skin."
+    }
+  ]
+}

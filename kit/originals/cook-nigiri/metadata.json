@@ -1,0 +1,51 @@
+{
+  "id": "cook-nigiri",
+  "name": "Nigiri",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "sushi",
+    "nigiri"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Two pieces with striped salmon.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 34
+  },
+  "defaultState": "salmon",
+  "states": [
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "description": "Two pieces with striped salmon."
+    },
+    {
+      "id": "tuna",
+      "name": "Tuna",
+      "description": "Deep red tuna."
+    },
+    {
+      "id": "prawn",
+      "name": "Prawn",
+      "description": "Butterflied pink prawn."
+    },
+    {
+      "id": "omelette",
+      "name": "Omelette",
+      "description": "Sweet omelette tied with seaweed."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "cook-blender",
+  "name": "Blender",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Appliances",
+  "tags": [
+    "blender"
+  ],
+  "materials": [
+    "glass",
+    "enamel"
+  ],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_gadgets.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A teal blender with an empty glass jug. The jug socket is just above the blades.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 18
+  },
+  "defaultState": "idle",
+  "states": [
+    {
+      "id": "idle",
+      "name": "Idle",
+      "description": "A teal blender with an empty glass jug. The jug socket is just above the blades."
+    },
+    {
+      "id": "blending",
+      "name": "Blending",
+      "description": "A berry smoothie whirls in the jug in a one second loop."
+    }
+  ]
+}

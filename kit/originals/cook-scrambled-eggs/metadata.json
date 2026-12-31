@@ -1,0 +1,51 @@
+{
+  "id": "cook-scrambled-eggs",
+  "name": "Scrambled eggs",
+  "kind": "model",
+  "category": "Food",
+  "section": "Meals",
+  "tags": [
+    "scrambled-egg",
+    "breakfast"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_dishes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Beaten egg poured across the pan.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 40
+  },
+  "defaultState": "raw",
+  "states": [
+    {
+      "id": "raw",
+      "name": "Raw",
+      "description": "Beaten egg poured across the pan."
+    },
+    {
+      "id": "setting",
+      "name": "Setting",
+      "description": "Soft curds pushed through egg that is still wet."
+    },
+    {
+      "id": "cooked",
+      "name": "Cooked",
+      "description": "A loose golden heap. Fits a frying pan, toast or plate."
+    },
+    {
+      "id": "burnt",
+      "name": "Burnt",
+      "description": "Brown, dry and stuck."
+    }
+  ]
+}

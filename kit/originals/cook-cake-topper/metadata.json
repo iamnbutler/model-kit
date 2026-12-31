@@ -1,0 +1,46 @@
+{
+  "id": "cook-cake-topper",
+  "name": "Cake toppers",
+  "kind": "model",
+  "category": "Food",
+  "section": "Baking & sweets",
+  "tags": [
+    "cake",
+    "candle"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_bakes.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A ring of cherries with their stalks.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 28
+  },
+  "defaultState": "cherries",
+  "states": [
+    {
+      "id": "cherries",
+      "name": "Cherries",
+      "description": "A ring of cherries with their stalks."
+    },
+    {
+      "id": "strawberries",
+      "name": "Strawberries",
+      "description": "Halved strawberries, points inward."
+    },
+    {
+      "id": "candles",
+      "name": "Candles",
+      "description": "Five lit birthday candles."
+    }
+  ]
+}

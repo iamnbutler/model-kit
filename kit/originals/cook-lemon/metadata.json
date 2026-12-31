@@ -1,0 +1,54 @@
+{
+  "id": "cook-lemon",
+  "name": "Lemon",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "lemon",
+    "citrus"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "A dimpled lemon lying along X.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 28
+  },
+  "defaultState": "whole",
+  "states": [
+    {
+      "id": "whole",
+      "name": "Whole",
+      "description": "A dimpled lemon lying along X."
+    },
+    {
+      "id": "sliced",
+      "name": "Sliced",
+      "description": "Three thin rounds in one layer.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 50
+      }
+    },
+    {
+      "id": "wedges",
+      "name": "Wedges",
+      "description": "Three wedges to serve with fish.",
+      "preview": {
+        "azimuth": 24,
+        "elevation": 28
+      }
+    }
+  ]
+}

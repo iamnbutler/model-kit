@@ -1,0 +1,56 @@
+{
+  "id": "cook-garnish",
+  "name": "Finishing garnish",
+  "kind": "model",
+  "category": "Food",
+  "section": "Fruit & vegetables",
+  "tags": [
+    "garnish",
+    "herb"
+  ],
+  "materials": [],
+  "styles": [
+    "low-poly",
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Drawn about twice life size, to read from above on a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Cooking game set",
+  "source": "builders/models/cook_produce.py",
+  "provenance": "Original procedural geometry, painted textures and motion by Claude for Model Kit.",
+  "description": "Chopped parsley to scatter over eggs, soup or fish.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 50
+  },
+  "defaultState": "parsley",
+  "states": [
+    {
+      "id": "parsley",
+      "name": "Parsley",
+      "description": "Chopped parsley to scatter over eggs, soup or fish."
+    },
+    {
+      "id": "chives",
+      "name": "Chives",
+      "description": "Snipped chives."
+    },
+    {
+      "id": "chilli-flakes",
+      "name": "Chilli flakes",
+      "description": "Dried chilli flakes, for avocado toast."
+    },
+    {
+      "id": "pepper",
+      "name": "Pepper",
+      "description": "Cracked black pepper."
+    },
+    {
+      "id": "seeds",
+      "name": "Seeds",
+      "description": "Mixed sesame seeds."
+    }
+  ]
+}
