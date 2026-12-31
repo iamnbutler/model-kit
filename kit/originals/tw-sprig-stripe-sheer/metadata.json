@@ -2,7 +2,10 @@
   "id": "tw-sprig-stripe-sheer",
   "kind": "model",
   "name": "Sprig stripe sheer",
-  "category": "Textiles",
+  "category": "Materials",
+  "alsoIn": [
+    "Textiles"
+  ],
   "section": "Fabric patterns",
   "tags": [
     "sheer",

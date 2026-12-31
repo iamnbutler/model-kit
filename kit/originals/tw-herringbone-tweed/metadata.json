@@ -2,7 +2,10 @@
   "id": "tw-herringbone-tweed",
   "kind": "model",
   "name": "Herringbone tweed",
-  "category": "Textiles",
+  "category": "Materials",
+  "alsoIn": [
+    "Textiles"
+  ],
   "section": "Fabric patterns",
   "tags": [
     "wool",

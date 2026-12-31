@@ -2,7 +2,10 @@
   "id": "tw-star-and-moon-border",
   "kind": "model",
   "name": "Star and moon border",
-  "category": "Textiles",
+  "category": "Materials",
+  "alsoIn": [
+    "Textiles"
+  ],
   "section": "Fabric patterns",
   "tags": [
     "trim",

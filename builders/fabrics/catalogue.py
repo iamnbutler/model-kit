@@ -310,7 +310,8 @@ def metadata(info):
         "id": id_,
         "kind": "model",
         "name": p["name"],
-        "category": "Textiles",
+        "category": "Materials",
+        "alsoIn": ["Textiles"],
         "section": "Fabric patterns",
         "tags": p["tags"],
         "description": p["description"]

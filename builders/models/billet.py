@@ -105,7 +105,7 @@ def make(add):
             extra.append((sid,face+' at '+distance.lower()+' range',
                 ['Pale split, raised bark and two cut ends.','Grain and branch marks on a straight cut.','The same bearings picked out in vertex colour.'][l],
                 lambda i=i,l=l:billet(i,l)))
-    add('split-ash','Split ash','Materials',
+    add('split-ash','Split ash','Objects',
         'wood log firewood fire split winter fireplace fuel bark billet grain tree stack rick woodpile saw',
         'Three ash splits, 418, 433 and 392 mm long along Z. One cut face sits flat in Y. The pivot is halfway along the pith. Each distance keeps the support polygon.',
         billet,(29.,36.),summary='A branch leaves a knot in the split face. Rings run into the sawn ends. A rough strip of bark stays on each of three cuts.',

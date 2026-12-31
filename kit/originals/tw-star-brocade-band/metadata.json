@@ -2,7 +2,10 @@
   "id": "tw-star-brocade-band",
   "kind": "model",
   "name": "Star brocade band",
-  "category": "Textiles",
+  "category": "Materials",
+  "alsoIn": [
+    "Textiles"
+  ],
   "section": "Fabric patterns",
   "tags": [
     "trim",

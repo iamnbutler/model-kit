@@ -1,7 +1,11 @@
 {
   "id": "lb-terrace-face",
   "name": "Retaining wall in honey stone",
-  "category": "Architecture",
+  "category": "Materials",
+  "alsoIn": [
+    "Architecture"
+  ],
+  "section": "Wall finishes",
   "tags": [
     "stone",
     "summer",

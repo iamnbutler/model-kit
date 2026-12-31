@@ -1,7 +1,7 @@
 # Thimblewick fabrics
 
 The Thimblewick workshop drew these twelve designs procedurally. Each has three colourways.
-Choose a name to open a [swatch in Model Kit](https://model-kit.nate.rip/?category=Textiles&section=Fabric+patterns)
+Choose a name to open a [swatch in Model Kit](https://model-kit.nate.rip/?category=Materials&section=Fabric+patterns)
 or **Maps** for the unlit PNGs and the pattern specification. The GLB shows one repeat
 at its physical size. Use the lossless maps for editing.
 

@@ -1,6 +1,6 @@
 import { PreviewQueue, inspect, measure, readModel, stateVariants } from './viewer.js'
 import { jsonFile } from './files.js'
-import { indexCatalog } from './search.js'
+import { categories, indexCatalog } from './search.js'
 import { modal } from './modal.js'
 import { panel } from './panel.js'
 
@@ -137,7 +137,7 @@ let scope = Object.hasOwn(shelves, initial.get('scope')) ? initial.get('scope') 
 let category = initial.get('category') || '',
   section = initial.get('section') || '',
   ready = false
-// Keep saved Nature → Backdrops views on the same two models.
+// Keep saved Nature → Backdrops links working after the category split.
 if (category === 'Nature' && section === 'Backdrops') {
   category = 'Backdrops'
   section = ''
@@ -157,6 +157,7 @@ const sorts = {
 if (Object.hasOwn(sorts, initial.get('sort'))) order.value = initial.get('sort')
 let ranks = null, resultState = null, resultCost = null, findMatches
 const onShelf = (m, name = scope) => (name === 'favorites' ? favorites.has(m.id) : shelf(m) === name)
+const belongsTo = (m, name) => m.category === name || m.alsoIn?.includes(name)
 
 const filterDialog = $('#shade')
 const filters = $('#filters')
@@ -343,7 +344,7 @@ function facet(container, value, name, onselect) {
 }
 function sidebar() {
   const base = records.filter((m) => onShelf(m))
-  const names = [...new Set(base.map((m) => m.category))].sort(collator.compare)
+  const names = [...new Set(base.flatMap(categories))].sort(collator.compare)
   if (!names.includes(category)) category = ''
   // Validate against the entire shelf, never a narrower search or category.
   for (const tag of tags) if (!base.some((m) => m.tags.includes(tag))) tags.delete(tag)
@@ -365,7 +366,7 @@ function showSections(filtered) {
   const names = new Set()
   if (category) {
     for (const item of records)
-      if (onShelf(item) && item.category === category && item.section) names.add(item.section)
+      if (onShelf(item) && belongsTo(item, category) && item.section) names.add(item.section)
   }
   if (!names.has(section)) section = ''
   bar.hidden = !names.size
@@ -384,7 +385,7 @@ function showSections(filtered) {
     const name = button.dataset.value
     pressed(button, section === name)
     button.querySelector('.total').textContent = filtered.filter(
-      item => item.category === category && (!name || item.section === name)
+      item => belongsTo(item, category) && (!name || item.section === name)
     ).length
   }
 }
@@ -536,7 +537,7 @@ function describeCard(model, link) {
     'aria-label',
     [
       model.name,
-      model.category,
+      ...categories(model),
       model.section,
       shelves[shelf(model)],
       sourceLabel(model),
@@ -710,7 +711,7 @@ function render(resetScroll = true, progressive = false) {
   const tagged = queried.filter((m) => onShelf(m) && selectedTags.every((tag) => m.tags.includes(tag)))
   const filtered = tagged.map((m) => matchingView(m, active)).filter(Boolean)
   showSections(filtered)
-  const inCategory = (m) => (!category || m.category === category) && (!section || m.section === section)
+  const inCategory = (m) => (!category || belongsTo(m, category)) && (!section || m.section === section)
   results = filtered.filter(inCategory)
   const filterCount = updateChoices(tagged.filter(inCategory), results, active)
   const featuredRank = (m) => (category ? m.categoryRank ?? m.featured : m.featured)
@@ -749,7 +750,7 @@ function render(resetScroll = true, progressive = false) {
   for (const b of $$('[data-scope]')) pressed(b, b.dataset.scope === scope)
   for (const el of $$('#categories button')) {
     pressed(el, category === el.dataset.value)
-    el.querySelector('.total').textContent = filtered.filter((m) => m.category === el.dataset.value).length
+    el.querySelector('.total').textContent = filtered.filter((m) => belongsTo(m, el.dataset.value)).length
   }
   const url = new URL(location.href)
   for (const [key, val] of Object.entries({
@@ -992,6 +993,8 @@ const viewport = $('#viewport')
 function clearView() {
   mounted?.abort()
   mounted = view = undefined
+  $('#texture-maps').hidden = true
+  $('#map-links').replaceChildren()
   viewport.replaceChildren()
   $('.scene-switch').hidden = true
   configurePlayback(null)
@@ -1185,6 +1188,9 @@ function position() {
 }
 
 function details(model, switching) {
+  $('#texture-maps').setAttribute('aria-busy', 'true')
+  $('#texture-maps').inert = true
+  if (model.category !== 'Materials') $('#texture-maps').hidden = true
   const parent = records.find((r) => r.id === history.state?.fromDetail)
   $('#back span').textContent = !parent ? 'Library' : parent.parts ? 'Recipe' : 'Model'
   label($('#back'), 'Back to ' + (parent?.name || 'library') + ' (Esc)')
@@ -1195,11 +1201,12 @@ function details(model, switching) {
   pageInfo(title, title + '. ' + description)
   position()
   $('#name').textContent = model.name
-  $('#category span').textContent = [model.category, model.section].filter(Boolean).join(' · ')
+  const current = belongsTo(model, category) ? category : model.category
+  $('#category span').textContent = [current, model.section].filter(Boolean).join(' · ')
   $('#category').onclick = () =>
     back(() => {
       scope = shelf(model)
-      category = model.category
+      category = current
       section = model.section || ''
       resetChoices()
       search.value = ''
@@ -1310,6 +1317,32 @@ function details(model, switching) {
   if (!switching && !inspector.classList.contains('expanded')) $('#name').focus({ preventScroll: true })
 }
 
+function showMaps(model, file, signal) {
+  const panel = $('#texture-maps')
+  panel.hidden = !file.maps?.length
+  panel.setAttribute('aria-busy', 'false')
+  panel.inert = false
+  const links = $('#map-links')
+  links.replaceChildren()
+  if (panel.hidden) return
+  panel.querySelector('h2 span').textContent = file.band ? 'Tiles horizontally' : 'Tiles on both axes'
+  for (const map of file.maps) {
+    const link = $('#map-link').content.firstElementChild.cloneNode(true)
+    const url = URL.createObjectURL(map.blob)
+    signal.addEventListener('abort', () => URL.revokeObjectURL(url), { once: true })
+    link.href = url
+    link.download = downloadName(model) + '-' + map.filename
+    link.querySelector('img').src = url
+    link.querySelector('span').textContent = map.name
+    const format = map.blob.type.slice(6).toUpperCase()
+    const info = [map.dimensions, format, map.channels].filter(Boolean).join(' · ')
+    link.querySelector('small').textContent = info
+    link.title = 'Download ' + map.name + ' · ' + info
+    link.setAttribute('aria-label', link.title)
+    links.append(link)
+  }
+}
+
 function catalogStats(model) {
   $('#format').textContent = (model.parts ? 'GLB parts · ' : 'GLB 2.0 · ') + bytes(model.sizeBytes)
   for (const [i, field] of ['width', 'height', 'depth'].entries()) {
@@ -1319,10 +1352,22 @@ function catalogStats(model) {
   $('#meshes').textContent = $('#surfaces').textContent = '—'
 }
 
-function resetTools(pose) {
+// Keep the same comparison when stepping through the material library.
+let surface = { shape: 'sphere', repeats: 1 }
+function resetTools(pose, swatch) {
   pressed($('#ground'), pose?.grid ?? false)
   pressed($('#spin'), pose?.spin ?? false)
-  for (const el of $$('[data-mode]')) pressed(el, el.dataset.mode === (pose?.mode || 'material'))
+  for (const el of $$('[data-mode]')) {
+    el.hidden = swatch
+    pressed(el, el.dataset.mode === (pose?.mode || 'material'))
+  }
+  for (const el of $$('[data-shape]')) {
+    el.hidden = !swatch
+    pressed(el, el.dataset.shape === surface.shape)
+  }
+  $('#repeat-control').hidden = !swatch
+  $('#repeat').value = surface.repeats
+  $('#materials').setAttribute('aria-label', swatch ? 'Material preview' : 'Surface display')
 }
 
 const clip = $('#clip'),
@@ -1345,7 +1390,8 @@ function updatePlayback(player) {
 }
 function configurePlayback(player) {
   $('#transport').hidden = !player
-  $('#dimension-title').textContent = player ? 'Rest dimensions' : 'Dimensions'
+  $('#dimension-title').textContent = player ? 'Rest dimensions' :
+    selected?.category === 'Materials' ? 'Swatch dimensions' : 'Dimensions'
   $('#space-action').textContent = player ? 'Play or pause animation' : 'Turntable'
   $('#spin').title = player ? 'Turntable' : 'Turntable (Space)'
   clip.replaceChildren()
@@ -1465,9 +1511,10 @@ async function show(model, switching = false) {
     const pose = view?.id === model.id ? view.pose() : undefined
     mounted?.abort()
     mounted = attempt
-    resetTools(pose)
-    view = inspect(model, file, viewport, $('#scale'), signal, pose)
+    resetTools(pose, !!file.sample)
+    view = inspect(model, file, viewport, $('#scale'), signal, pose, surface)
     updateStats()
+    showMaps(model, file, signal)
     scene.replaceChildren(...view.scenes.map((name, i) => new Option(name, i)))
     scene.selectedIndex = view.index
     scene.title = view.scenes[view.index]
@@ -1522,6 +1569,16 @@ for (const el of $$('[data-mode]'))
     for (const button of $$('[data-mode]')) pressed(button, button === el)
     view?.mode(el.dataset.mode)
   }
+function previewSurface(shape) {
+  const repeats = Number($('#repeat').value)
+  if (!view || (surface.shape === shape && surface.repeats === repeats)) return
+  view.sample(shape, repeats)
+  surface = { shape, repeats }
+  for (const button of $$('[data-shape]')) pressed(button, button.dataset.shape === shape)
+  label($('#ground'), 'Ground grid, ' + view.step + ' spacing (G)')
+}
+for (const button of $$('[data-shape]')) button.onclick = () => previewSurface(button.dataset.shape)
+$('#repeat').onchange = () => previewSurface(surface.shape)
 
 addEventListener('keydown', (event) => {
   if (event.metaKey || event.ctrlKey || event.defaultPrevented || help.open || event.isComposing) return
@@ -1543,7 +1600,7 @@ addEventListener('keydown', (event) => {
     }
     return
   }
-  if (event.target === order || event.target === scene || event.target === clip) return
+  if (event.target === order || event.target === scene || event.target === clip || event.target === $('#repeat')) return
   if (event.target === scrub && key !== ' ' && key !== 'Escape') return
   if (key === '?') {
     event.preventDefault()

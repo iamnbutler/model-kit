@@ -48,7 +48,7 @@ def build():
                 ['764832','72442e','bf8453','d1935f'],X*sign)
     return m
 def make(add):
-    add('orchard-tie','Russet training tie','Materials',
+    add('orchard-tie','Russet training tie','Garden',
       'belt loop strap leather orchard fruit tree binding tie espaliers trellis wire vineyard band',
       'A tapered strip for a single branch. The opening runs along Z, with the small return on the negative side. Scale Y and Z independently. Keep the 12.1 mm width on X.',
       build,(66.,27.),summary='A leather loop with a narrow lining, cut edges and a stronger outer turn. Use with a pair of wires, a branch or a garden cane.')

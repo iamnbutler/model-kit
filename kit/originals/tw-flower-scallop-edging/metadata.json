@@ -2,7 +2,10 @@
   "id": "tw-flower-scallop-edging",
   "kind": "model",
   "name": "Flower scallop edging",
-  "category": "Textiles",
+  "category": "Materials",
+  "alsoIn": [
+    "Textiles"
+  ],
   "section": "Fabric patterns",
   "tags": [
     "trim",

@@ -83,7 +83,7 @@ def bank(level=0):
 def course(n=3,level=0):
     return [part('blue-sprig',SIDE*j,0.,0.,state=[None,'room','distant'][level]) for j in range(n)]
 def make(add):
-    add('blue-sprig','Blue sprig splashback','Architecture',
+    add('blue-sprig','Blue sprig splashback','Materials',
         'kitchen tile tilework square washroom bathroom splashback porcelain blue enamel glaze flower herb plant sprig wall pattern',
         'Four runs of four hand-painted 122 mm tiles. Origin on the wall at the lower left. Link bays on the 488 mm grid. Finished face towards +Z.',
         bank,(31.,12.),base=('near','Close'),states=[

@@ -4,7 +4,7 @@
   "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Firewood stack",
-  "category": "Materials",
+  "category": "Objects",
   "description": "Nine cut logs stacked in staggered rows.",
   "tags": [
     "firewood",

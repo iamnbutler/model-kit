@@ -173,7 +173,7 @@ def make(add):
         states=[('distant','Distant','A reduced version for a window or high shelf.',lambda:pitch('lemon',True))])
     add('stem-vase','Blue stem vase','Containers','bud vase tulip pottery wheel narrow cobalt flowers blue bottle glaze',
         'A rounded bottle pulled to a slender stem. The opening takes a single flower.',lambda:pitch('stem'),(-26,18))
-    add('thrown-cylinder','Freshly thrown pot','Materials','clay cylinder wet wheel unfired jar ceramic throwing pottery craft',
+    add('thrown-cylinder','Freshly thrown pot','Containers','clay cylinder wet wheel unfired jar ceramic throwing pottery craft',
         'Soft clay with a thick foot, still waiting for the final cut from the wheel.',blank,(23,31))
     add('slip-bowl','Celadon slip bowl','Kitchen','bowl ceramic celadon pottery green stoneware terracotta earthenware',
         'Red body and a celadon pool in the well. The foot is unglazed.',bowl,(17,32))

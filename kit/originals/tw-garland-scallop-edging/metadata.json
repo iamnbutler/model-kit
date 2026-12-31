@@ -2,7 +2,10 @@
   "id": "tw-garland-scallop-edging",
   "kind": "model",
   "name": "Garland scallop edging",
-  "category": "Textiles",
+  "category": "Materials",
+  "alsoIn": [
+    "Textiles"
+  ],
   "section": "Fabric patterns",
   "tags": [
     "trim",

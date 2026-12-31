@@ -2,7 +2,10 @@
   "id": "tw-cherry-blossom-print",
   "kind": "model",
   "name": "Cherry blossom print",
-  "category": "Textiles",
+  "category": "Materials",
+  "alsoIn": [
+    "Textiles"
+  ],
   "section": "Fabric patterns",
   "tags": [
     "print",

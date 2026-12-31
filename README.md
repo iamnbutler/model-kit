@@ -24,7 +24,9 @@ Sort by **Last updated** to see recently changed [models](https://model-kit.nate
 
 Use `/` to search and `?` for shortcuts. Try `state:open` or `has:states`. The detail button switches levels of detail (LOD). Each selection has its own link and download, like the [open sewing box](https://model-kit.nate.rip/#tw-sewing-box/open). **Kit ZIP** downloads the collection. **Get parts ZIP** includes the selected recipe, its parts and credits.
 
-Browse [Fabric patterns](https://model-kit.nate.rip/?category=Textiles&section=Fabric+patterns) for swatches at their actual repeat size. For the original PNG maps and the Python generator, see [Thimblewick fabrics](builders/fabrics/).
+Browse [Materials](https://model-kit.nate.rip/?category=Materials) for fabric patterns, flooring, paving and wall finishes. Switch between **Flat**, **Sphere** and **Cube** and choose **1×**, **2×** or **4×** to check the repeat. **Texture maps** downloads the images embedded in the selected swatch. The GLB keeps its original geometry and physical scale.
+
+You can also find [Fabric patterns](https://model-kit.nate.rip/?category=Textiles&section=Fabric+patterns) under Textiles. For the source PNGs and the Python generator, see [Thimblewick fabrics](builders/fabrics/).
 
 ## Use the CLI
 
@@ -95,7 +97,7 @@ Put a GLB, a WebP still and a `metadata.json` like this together. A transparent 
 
 Refresh the gallery to see the new entry. You can also edit the folders directly. Use a unique lower-case ID with hyphens. For outside inputs, include `sourcedInputs` (for example `["textures"]`) and any source URLs in `references`. Use `license` for the asset’s license when known.
 
-An optional `section` on the model or recipe groups it within its category. Use the same spelling as the other entries in that section. All states share the section.
+An optional `section` on the model or recipe groups it within its category. Use the same spelling as the other entries in that section. To list the same asset in another category, add `"alsoIn": ["Textiles"]` or the appropriate category names. All states share these categories and the section. Searches return each ID once.
 
 - **States** share a pivot and scale. The default uses `model.glb` and `preview.webp`. Give each alternate a `states/<id>.glb` and `states/<id>.webp`. See the [sewing box](kit/originals/tw-sewing-box/metadata.json) and [roof with two finishes and two detail levels](kit/originals/lb-oak-verge/metadata.json).
 - **Recipes** use `./bin/models recipe recipe.json --preview preview.webp`. Each part names a model and optionally its state, translation, rotation (quaternion XYZW) and scale. Alternate states supply their own `parts` and still. See [blue flax tableware](kit/recipes/lb-blue-flax-table/recipe.json).

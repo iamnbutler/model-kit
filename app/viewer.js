@@ -10,6 +10,7 @@ async function loadThree(signal) {
 }
 
 import { load } from './files.js'
+import { liningColor, swatch, textureMaps } from './surfaces.js'
 
 // State IDs are stable links. Only group explicitly related levels of the same pose.
 export function stateVariants({ states = [] }) {
@@ -79,7 +80,7 @@ function lights() {
   return scene
 }
 
-function release(root) {
+function release(root, ownTextures = true) {
   const textures = new Set(),
     materials = new Set(),
     geometry = new Set()
@@ -90,7 +91,8 @@ function release(root) {
     if (node.isInstancedMesh) node.dispose()
   })
   for (const mat of materials) {
-    for (const value of Object.values(mat)) if (value?.isTexture && value !== environment) textures.add(value)
+    if (ownTextures)
+      for (const value of Object.values(mat)) if (value?.isTexture && value !== environment) textures.add(value)
     mat.dispose()
   }
   for (const map of textures) {
@@ -241,7 +243,7 @@ export async function readModel(model, signal) {
   studio() // Set up the shared environment before preparing materials.
   const gltf = await load(model, signal, release)
   const byteLength = model.sizeBytes
-  const dispose = () => gltf.scenes.forEach(release)
+  const dispose = () => gltf.scenes.forEach((scene) => release(scene))
   try {
     signal.throwIfAborted()
     const scenes = gltf.scenes.map((scene, i) => {
@@ -255,7 +257,21 @@ export async function readModel(model, signal) {
       const preview = model.scenePreviews?.[i] ?? model.preview
       return prepare(scene, preview, byteLength)
     }
-    return { ...select(index), index, scenes, select, dispose, animations: gltf.animations }
+    const file = { ...select(index), index, scenes, select, dispose, animations: gltf.animations }
+    if (model.category === 'Materials' && gltf.parser && file.meshes.length === 1 && file.meshes[0][1].map) {
+      const material = file.meshes[0][1]
+      file.maps = await textureMaps(gltf.parser, material)
+      file.band = material.map.wrapT === T.ClampToEdgeWrapping
+      file.lining = liningColor(material)
+      signal.throwIfAborted()
+      file.sample = (shape, repeats) => {
+        const { root, preview } = swatch(T, file, shape, repeats)
+        const asset = prepare(root, preview, byteLength)
+        asset.shape = shape
+        return asset
+      }
+    }
+    return file
   } catch (error) {
     dispose()
     throw error
@@ -347,7 +363,9 @@ function contact(scene, asset) {
     generateMipmaps: true,
     minFilter: T.LinearMipmapLinearFilter,
   })
-  const camera = new T.OrthographicCamera(-0.8, 0.8, 0.8, -0.8, 0.001, 0.38)
+  // A sample ball touches the floor at one point. Keep its shadow local
+  // so a dark halo doesn't extend past the edge of a thumbnail.
+  const camera = new T.OrthographicCamera(-0.8, 0.8, 0.8, -0.8, 0.001, asset.shape === 'sphere' ? 0.095 : 0.38)
   camera.position.set(0, floor - 0.003, 0)
   camera.up.set(0, 0, 1)
   camera.lookAt(0, 1, 0)
@@ -570,13 +588,13 @@ function animationPlayer(asset, animations, request) {
   }
 }
 
-export function inspect(model, file, viewport, ruler, signal, previous) {
+export function inspect(model, file, viewport, ruler, signal, previous, surface) {
   const gl = studio()
-  let asset = file,
+  let asset = file.sample ? file.sample(surface.shape, surface.repeats) : file,
     index = file.index,
     materialMode = 'material',
     authored = true
-  asset.extents = stateExtents(model, asset)
+  asset.extents = file.sample ? [] : stateExtents(model, asset)
   const scene = lights()
   const shadow = scene.children.find((light) => light.castShadow).shadow
   scene.add(asset.group)
@@ -754,11 +772,7 @@ export function inspect(model, file, viewport, ruler, signal, previous) {
     floor.shadow.visible = value !== 'wire'
     request()
   }
-  // All scenes came from the same GLB. Keep shared maps and geometry alive
-  // until leaving the file, with only the chosen scene in the renderer.
-  function select(next) {
-    if (next === index) return
-    const choice = file.select(next)
+  function replace(choice, reset) {
     const visible = plane.visible,
       previousMode = materialMode
     player?.dispose()
@@ -766,9 +780,9 @@ export function inspect(model, file, viewport, ruler, signal, previous) {
     scene.remove(asset.group, plane, floor.shadow)
     floor.dispose()
     release(plane)
+    if (file.sample) release(asset.group, false)
     asset = choice
     player = animationPlayer(asset, file.animations, request)
-    index = next
     scene.add(asset.group)
     floor = contact(scene, asset)
     const grid = makeGrid(asset)
@@ -778,7 +792,19 @@ export function inspect(model, file, viewport, ruler, signal, previous) {
     plane.visible = visible
     scene.add(plane)
     mode(previousMode)
-    fit(true)
+    // A different repeat count changes texel density on the same form.
+    // Keep the user's exact zoom, target and angle for comparison.
+    if (reset) fit(true)
+  }
+  function select(next) {
+    if (next === index) return
+    replace(file.select(next), true)
+    index = next
+  }
+  function sample(shape, repeats) {
+    if (!file.sample) return
+    replace(file.sample(shape, repeats), shape !== surface.shape)
+    surface = { shape, repeats }
   }
   function doubleClick(event) {
     if (controls.getDistance() < fitDistance * 0.9) fit(Boolean(asset.projection))
@@ -832,6 +858,7 @@ export function inspect(model, file, viewport, ruler, signal, previous) {
       release(plane)
       floor.dispose()
       scene.children.forEach((child) => child.shadow?.dispose())
+      if (file.sample) release(asset.group, false)
       file.dispose()
     },
     { once: true }
@@ -845,6 +872,7 @@ export function inspect(model, file, viewport, ruler, signal, previous) {
     orbit,
     mode,
     select,
+    sample,
     pose() {
       const paired = model.levels?.length > 1
       return {
@@ -876,7 +904,7 @@ export function inspect(model, file, viewport, ruler, signal, previous) {
       return index
     },
     get stats() {
-      return asset.stats
+      return file.sample ? file.stats : asset.stats
     },
     get step() {
       return measure(step)

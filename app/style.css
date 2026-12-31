@@ -1245,6 +1245,42 @@ nav .label,
 #materials button[aria-pressed='true'] {
   color: var(--ink);
 }
+#repeat-control {
+  display: flex;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  margin-left: 3px;
+}
+#repeat-control::before {
+  content: '';
+  width: 1px;
+  height: 16px;
+  background: var(--hairline);
+}
+#repeat-control svg {
+  color: var(--body);
+  width: 13px;
+  height: 13px;
+  position: absolute;
+  right: 6px;
+  pointer-events: none;
+}
+#repeat {
+  appearance: none;
+  height: 100%;
+  border: 0;
+  border-radius: 5px;
+  padding: 0 22px 0 9px;
+  color: var(--body);
+  font-size: 0.75rem;
+  font-weight: 540;
+  font-variant-numeric: tabular-nums;
+  background: transparent;
+}
+#repeat:hover {
+  background: var(--soft);
+}
 .stage-actions {
   top: var(--offset);
   right: var(--offset);
@@ -1555,10 +1591,44 @@ nav .label,
   font-weight: 585;
   margin-bottom: 7px;
 }
-#geometry h2 span:last-child {
+#geometry h2 span:last-child,
+#texture-maps h2 span {
   font-size: 0.75rem;
   font-weight: 450;
   color: var(--muted);
+}
+#map-links a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 540;
+  border-radius: 5px;
+}
+#map-links img {
+  flex: none;
+  object-fit: cover;
+  border-radius: 5px;
+  background: var(--selected);
+}
+#map-links small {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.6875rem;
+  font-weight: 450;
+  color: var(--muted);
+}
+#map-links svg {
+  margin-left: auto;
+}
+#map-links a:hover {
+  color: var(--accent);
+}
+#texture-maps[aria-busy='true'] #map-links {
+  opacity: 0.55;
+  transition: opacity 0.1s 0.2s;
 }
 .detail-body h3 {
   font-size: 0.75rem;

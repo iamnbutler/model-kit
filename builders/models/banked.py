@@ -104,7 +104,7 @@ def makebody(rows):
     return out
 def flat():return makebody(fixed())
 def make(add):
-    add(OUTLINE,'Banked ash','Materials',
+    add(OUTLINE,'Banked ash','Objects',
        'stacked ash silhouette firewood log fire fuel woodpile rick wood stack winter distance',
        'A row of split ash on a single solid bearer. Width 1.088 m. Stand the centred pivot on the floor of a rack, with either cut face towards the lane.',
        flat,(35.,22.),summary='A light mesh for a whole stack in the distance. A broken ridge follows the top logs. A small atlas carries the grain on all six sides.')

@@ -99,7 +99,7 @@ def coat(damp=False,l=0):
     m.plane(np.zeros(3),SIZE,SIZE,'ffffff',normal=Z,right=X,uv=uvbox(0,0,*col.size))
     return m
 def make(add):
-    add('sage-skim','Sage skim coat','Architecture',
+    add('sage-skim','Sage skim coat','Materials',
           'lime marble mineral wall plaster texture float pale burnished interior plasterwork green sage damp finish',
           'A fine plaster finish with short marks from the float. One 569 mm square, facing +Z with the pivot in the centre. Tile the dry coat in either direction.',
           coat,(9.,14.),base=('dry','Dry'),summary='Use in front of a wall or as its inner face. Set adjacent origins 569 mm apart. The damp version repeats along X at floor level.',

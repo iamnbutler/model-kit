@@ -118,7 +118,7 @@ def pot(opened=False,far=False):
         cap(m,HEEL*Y,24)
     return m
 def make(add):
-    add('cobalt-pot','Cobalt pigment jar','Materials','pigment cobalt oxide label paint royal blue oil ink powder medium jar ceramic wash pottery glazing',
+    add('cobalt-pot','Cobalt pigment jar','Containers','pigment cobalt oxide label paint royal blue oil ink powder medium jar ceramic wash pottery glazing',
         'Cobalt blue in a small stoneware pot. A hand-lettered paper ticket and fitted cork. The label faces +Z. Origin under the circular foot.',
         pot,(8,29),base=('sealed','Stoppered'),states=[
             ('open','Open','A small hollow in the paste. Use the separate cork beside the jar.',lambda:pot(True)),

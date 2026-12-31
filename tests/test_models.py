@@ -25,6 +25,43 @@ class Selections(unittest.TestCase):
     def setUpClass(cls):
         cls.rows = catalog.load()
 
+    def test_materials_are_surfaces_and_fabrics_keep_one_identity(self):
+        surfaces = search.find(self.rows, category="Materials", scope="all", limit=0)
+        ids = {r["id"] for r in surfaces}
+        self.assertTrue({"lb-fan-mosaic", "lb-sage-skim", "lb-trowel-lime", "tw-herringbone-tweed"} <= ids)
+        self.assertFalse(ids.intersection({"lb-cobalt-pot", "tw-rust-yarn-ball", "lb-cut-clay", "firewood-stack"}))
+        self.assertIn("lb-cobalt-pot", [r["id"] for r in search.find(self.rows, "pigment", category="Containers")])
+        self.assertEqual(ids, {r["id"] for r in search.find(self.rows, "textures", category="Materials", limit=0)})
+        for key in ("lb-blue-sprig", "lb-terrace-face", "lb-sage-skim"):
+            self.assertIn(key, ids)
+            self.assertEqual(catalog.categories(self.rows[key]), ("Materials", "Architecture"))
+            self.assertEqual(self.rows[key]["section"], "Wall finishes")
+
+        def patterns(category=None):
+            return search.find(self.rows, section="Fabric patterns", category=category, limit=0)
+
+        fabrics = patterns()
+        self.assertIn("tw-eyelet-scallop-edging", {r["id"] for r in fabrics})
+        self.assertEqual(len(fabrics), len({r["id"] for r in fabrics}))
+        self.assertEqual(patterns("Textiles"), fabrics)
+        self.assertEqual(patterns("materials"), fabrics)
+        for fabric in fabrics:
+            for view in catalog.views(fabric):
+                self.assertEqual(catalog.categories(view), ("Materials", "Textiles"))
+                self.assertEqual(view["section"], "Fabric patterns")
+        counts = subprocess.check_output([sys.executable, ROOT / "bin/models", "categories",
+                                          "--section", "Fabric patterns", "--json"])
+        self.assertEqual(json.loads(counts), {"Materials": len(fabrics), "Textiles": len(fabrics)})
+
+    def test_additional_categories_are_distinct_and_shared_by_states(self):
+        item = dict(id="cloth", name="Cloth", category="Materials")
+        for extra in ("Textiles", [" "], [1], ["materials"], ["Textiles", "textiles"]):
+            with self.subTest(extra=extra), self.assertRaises(ValueError):
+                catalog.metadata(json.dumps(dict(item, alsoIn=extra)).encode(), "model")
+        item.update(defaultState="green", states=[dict(id="green", alsoIn=["Textiles"])])
+        with self.assertRaises(ValueError):
+            catalog.metadata(json.dumps(item).encode(), "model")
+
     def test_used_in_recipes_follows_the_selected_parts(self):
         jug = card(catalog.lookup(self.rows, "lb-flax-jug", "room"))
         self.assertCountEqual(jug["usedIn"], ["lb-blue-flax-table/room", "lb-glaze-stand/room"])

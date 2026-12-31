@@ -14,7 +14,7 @@ import server
 # Copy only the viewer and its public dependencies, even in a working checkout.
 APP_FILES = (
     "index.html", "style.css", "main.js", "controls.js", "files.js", "modal.js",
-    "panel.js", "search.js", "viewer.js", "vendor/three.js", "vendor/LICENSE.txt",
+    "panel.js", "search.js", "viewer.js", "surfaces.js", "vendor/three.js", "vendor/LICENSE.txt",
     "hero/stargazers-roof.webp", "hero/willow-cove.webp", "hero/window-table-carriage.webp",
 )
 

@@ -2,7 +2,10 @@
   "id": "tw-diamond-flower-sheer",
   "kind": "model",
   "name": "Diamond flower sheer",
-  "category": "Textiles",
+  "category": "Materials",
+  "alsoIn": [
+    "Textiles"
+  ],
   "section": "Fabric patterns",
   "tags": [
     "sheer",

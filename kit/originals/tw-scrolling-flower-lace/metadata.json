@@ -2,7 +2,10 @@
   "id": "tw-scrolling-flower-lace",
   "kind": "model",
   "name": "Scrolling flower lace",
-  "category": "Textiles",
+  "category": "Materials",
+  "alsoIn": [
+    "Textiles"
+  ],
   "section": "Fabric patterns",
   "tags": [
     "lace",

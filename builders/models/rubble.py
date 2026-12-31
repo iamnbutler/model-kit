@@ -180,7 +180,7 @@ def make(add):
          'Upper edge centred at the pivot. Extends 2.928 m along X and 1.264 m down. Faces +Z. Repeat downwards and sideways. The buried back is open.'),
         ('hill-guard','Coped parapet for a steep street',guard,(-23.,22.),'guard parapet railing edge walkway hill alley drop wall coping balcony',
          'Centre the front toe over the retaining face, on the high pavement. The wall extends 244 mm behind the pivot and the coping sheds water on both sides. Length 2.928 m, height 948 mm.')]:
-        add(k,name,'Architecture','stone summer street ashlar masonry ochre limestone '+tags,desc,build,view,
+        add(k,name,'Materials' if k=='terrace-face' else 'Architecture','stone summer street ashlar masonry ochre limestone '+tags,desc,build,view,
             states=[('room','Street','Smaller colour sheet, with the same span.',lambda f=build:f(1)),
                     ('distant','Distant','A compact silhouette and a small, filtered colour map.',lambda f=build:f(2))],
             summary='One opaque draw. Irregular stretchers, pale mortar and moss in the joints share a repeating bed of stone.')

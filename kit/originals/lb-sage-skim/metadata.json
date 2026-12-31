@@ -1,7 +1,11 @@
 {
   "id": "lb-sage-skim",
   "name": "Sage skim coat",
-  "category": "Architecture",
+  "category": "Materials",
+  "alsoIn": [
+    "Architecture"
+  ],
+  "section": "Wall finishes",
   "tags": [
     "lime",
     "marble",

@@ -7,10 +7,14 @@ const inputs = new Map([
   ['materials', 'materials'], ['animation', 'animation'], ['other', 'other'],
 ])
 
+export function categories(row) {
+  return [row.category, ...(row.alsoIn || [])]
+}
+
 export function indexCatalog(rows) {
   const entries = rows.map((row) => {
     const fields = [
-      row.name, row.id, row.tags.join(' '), [row.category, row.section].join(' '), row.aliases.join(' '),
+      row.name, row.id, row.tags.join(' '), [...categories(row), row.section].join(' '), row.aliases.join(' '),
       row.description, ...(row.states || []).map((s) => s.name + ' ' + s.description),
       row.source || '', row.credit || '',
     ]

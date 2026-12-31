@@ -93,6 +93,11 @@ def lookup(rows, key, state=None):
     return select(rows[key], state)
 
 
+def categories(row):
+    """One entry may be browsed in more than one category."""
+    return (row["category"], *row.get("alsoIn", []))
+
+
 def metadata(raw, kind, scope=None):
     """Fill in presentation defaults. Source and credit are plain text supplied by the author."""
     row = parse_json(raw)
@@ -105,6 +110,11 @@ def metadata(raw, kind, scope=None):
     row.setdefault("origin", "adaptation" if scope == "sourced" or row.get("sourcedInputs") else "original")
     for field in ("name", "category"):
         require(isinstance(row.get(field), str) and row[field].strip(), f"missing {field}")
+    if "alsoIn" in row:
+        extra = row["alsoIn"]
+        require(isinstance(extra, list) and all(isinstance(c, str) and c.strip() == c and c for c in extra),
+                "expected additional category names")
+        require(len({c.casefold() for c in categories(row)}) == len(extra) + 1, "duplicate category")
     if "section" in row:
         require(isinstance(row["section"], str) and row["section"].strip(), "expected a section name")
     for field in ("source", "credit", "license", "description", "origin", "provenance", "notes"):
@@ -124,7 +134,7 @@ def metadata(raw, kind, scope=None):
         ids = set()
         for s in choices:
             require(isinstance(s, dict), "expected a state object")
-            require(not s.keys() & {"kind", "scope", "section", "state", "states", "defaultState"},
+            require(not s.keys() & {"kind", "scope", "category", "alsoIn", "section", "state", "states", "defaultState"},
                     "invalid state field")
             key = check_id(s.get("id"))
             require(key not in ids, f"duplicate state {key}")

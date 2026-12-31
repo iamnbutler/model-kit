@@ -8,7 +8,11 @@ Browse the [gallery](https://model-kit.nate.rip/) or open a `model.glb` directly
 
 See each entry’s JSON for author, source and license information. The [CC0 1.0 text](LICENSE-CC0.txt) accompanies entries marked `CC0-1.0`.
 
-## Fabric patterns
+## Materials
+
+The [material viewer](https://model-kit.nate.rip/?category=Materials) wraps a surface around a sphere or cube for comparison. Choose **Flat** to see the swatch face on. The GLB contains one repeat at the authored size. Use **Texture maps** to download individual images from the current state. Read the GLB's material factors and UVs when applying them. In packed maps, red carries occlusion when present, green carries roughness and blue carries metallic.
+
+### Fabric patterns
 
 Each swatch is one repeat centred on XZ, with the front facing up. U runs toward +X and V toward +Z. Repeat both axes for all-over fabrics. For a border or edging, repeat U and clamp V to each edge at every mip level. Use the straight alpha on lace and sheers as thread coverage.
 

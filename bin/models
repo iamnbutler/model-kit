@@ -134,8 +134,12 @@ def main():
                    max_bytes=args.max_bytes, max_triangles=args.max_triangles,
                    limit=args.limit, offset=args.offset)
     if args.action in ("categories", "sections"):
-        field = "category" if args.action == "categories" else "section"
-        counts = dict(sorted(Counter(row[field] for row in matches if field in row).items()))
+        if args.action == "categories":
+            names = (name for row in matches for name in catalog.categories(row)
+                     if not args.category or name.casefold() == args.category.casefold())
+        else:
+            names = (row["section"] for row in matches if "section" in row)
+        counts = dict(sorted(Counter(names).items()))
         if args.json:
             return output(counts)
         for name, count in counts.items():

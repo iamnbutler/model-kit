@@ -193,6 +193,17 @@
             <button data-mode="material" aria-pressed="true">Material</button>
             <button data-mode="clay" aria-pressed="false">Clay</button>
             <button data-mode="wire" aria-pressed="false">Wireframe</button>
+            <button data-shape="flat" aria-pressed="false" hidden>Flat</button>
+            <button data-shape="sphere" aria-pressed="true" hidden>Sphere</button>
+            <button data-shape="cube" aria-pressed="false" hidden>Cube</button>
+            <label id="repeat-control" title="Texture repeat" hidden>
+              <select id="repeat" aria-label="Texture repeat">
+                <option value="1">1×</option>
+                <option value="2">2×</option>
+                <option value="4">4×</option>
+              </select>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
+            </label>
           </div>
           <div class="stage-actions">
             <button class="icon-button" id="lod" tabindex="0" aria-label="Level of detail" aria-controls="lod-panel" aria-haspopup="dialog" aria-expanded="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lod"/></svg></button>
@@ -248,6 +259,17 @@
         </div>
         <p id="description"></p>
         <div id="tags"></div>
+        <section id="texture-maps" hidden>
+          <h2>Texture maps<span></span></h2>
+          <div id="map-links"></div>
+          <template id="map-link">
+            <a download>
+              <img alt="" width="36" height="36">
+              <div><span></span><small></small></div>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg>
+            </a>
+          </template>
+        </section>
         <section id="ingredients" hidden>
           <h2><span>Parts</span><span id="parts-count"></span></h2>
           <ul id="parts" role="list"></ul>

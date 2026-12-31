@@ -4,7 +4,7 @@ import re
 import unicodedata
 
 from budgets import FILTERS
-from catalog import SCOPES, check_id, select, views
+from catalog import SCOPES, categories, check_id, select, views
 from glb import require
 
 # Order of the first models and recipes in the gallery.
@@ -96,6 +96,10 @@ def tokens(text):
 def aliases(row):
     words = set(tokens(" ".join([row["name"], *row["tags"]])))
     matches = {w for group in SYNONYMS if words.intersection(group) for w in group}
+    if row["category"] == "Materials":
+        matches.add("textures")
+    if row["category"] == "Backdrops":
+        matches.add("backgrounds")
     return sorted(matches | {w for w, terms in GENERAL.items() if words.intersection(terms)})
 
 
@@ -104,7 +108,7 @@ def score(row, phrase, words):
         return -2
     if row["name"].casefold() == phrase:
         return -1
-    fields = [row["name"], row["id"], " ".join(row["tags"]), row["category"] + " " + row.get("section", ""),
+    fields = [row["name"], row["id"], " ".join(row["tags"]), " ".join((*categories(row), row.get("section", ""))),
               " ".join(aliases(row)), row["description"],
               *[s["name"] + " " + s["description"] for s in row.get("states", [])],
               row.get("source", ""), row.get("credit", "")]
@@ -165,7 +169,7 @@ def find(rows, query="", *, scope="models", category=None, section=None, tags=()
     for row in rows.values():
         if scope not in ("all", row["scope"], row["kind"] + "s"):
             continue
-        if category and row["category"].casefold() != category.casefold():
+        if category and not any(c.casefold() == category.casefold() for c in categories(row)):
             continue
         if section and row.get("section", "").casefold() != section.casefold():
             continue

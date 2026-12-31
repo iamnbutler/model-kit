@@ -180,7 +180,7 @@ def make(add):
         'A long tip charged with blue. Use it at a porcelain table or ink desk.',pen,(15,26))
     add('wash-brush','Slip wash brush','Tools','art ceramics slip wash glaze paint flat hake brush bristles',
         'A broad square brush with a three-rivet ferrule. The bristles hold a trace of green glaze.',flatbrush,(-21,39))
-    add('cut-clay','Cut earthenware clay','Materials','clay red terracotta wet ceramic pottery sliced brick wedging',
+    add('cut-clay','Cut earthenware clay','Objects','clay red terracotta wet ceramic pottery sliced brick wedging',
         'A block of red body with a wire cut partway through and a damp, irregular edge.',claywedge,(31,27))
     add('at-wheel','At the throwing wheel','Equipment','clay pottery workstation studio wheel turning stool animation bowl tools',
         'A wet bowl turning on the head, a sponge and tools on the two ledges. The saddle leaves room for the full pedal stroke.',

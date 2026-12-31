@@ -1,7 +1,11 @@
 {
   "id": "lb-blue-sprig",
   "name": "Blue sprig splashback",
-  "category": "Architecture",
+  "category": "Materials",
+  "alsoIn": [
+    "Architecture"
+  ],
+  "section": "Wall finishes",
   "tags": [
     "kitchen",
     "tile",

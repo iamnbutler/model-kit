@@ -2,7 +2,10 @@
   "id": "tw-garden-flower-lace",
   "kind": "model",
   "name": "Garden flower lace",
-  "category": "Textiles",
+  "category": "Materials",
+  "alsoIn": [
+    "Textiles"
+  ],
   "section": "Fabric patterns",
   "tags": [
     "lace",
