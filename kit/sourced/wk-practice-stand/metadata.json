@@ -20,7 +20,7 @@
   ],
   "description": "A mail shirt and shield on a timber stand or a straw target with a painted bullseye.",
   "createdFor": "Model Kit",
-  "creatorModel": "Codex (GPT-6)",
+  "creatorModel": "5.6 Opus",
   "summary": "Adapted from World Kit. A mail shirt and shield on a timber stand or a straw target with a painted bullseye.",
   "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
   "source": "World Kit",
@@ -32,7 +32,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. armour_stand_a, training_dummy_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/castle_yard.py.",
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. armour_stand_a, training_dummy_a. Remodelled with rounded forms and painted detail. Editable source in builders/models/menagerie.py.",
   "notes": "The stand faces −Z.",
   "preview": {
     "azimuth": -152,
