@@ -13,18 +13,18 @@
     "enamel"
   ],
   "styles": [
-    "low-poly",
     "stylized"
   ],
-  "description": "Red kettle with a bottom-centre pivot. 60 × 48.7 × 48 cm (width, height, depth).",
+  "description": "Red kettle with a bottom-centre pivot. 60.3 × 48.7 × 47.9 cm (width, height, depth).",
   "credit": "Thimblewick workshop",
   "source": "Thimblewick",
-  "provenance": "Original procedural geometry and colours. Static pose.",
+  "provenance": "Original procedural geometry and colours. Static pose. Remodelled with rounded forms and painted detail. Editable source in builders/models/crockery.py.",
   "preview": {
     "azimuth": 26,
     "elevation": 22
   },
   "license": "CC0-1.0",
   "createdFor": "Thimblewick",
-  "summary": "Original procedural shape and colours."
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "5.6 Opus"
 }
