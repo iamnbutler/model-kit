@@ -18,7 +18,7 @@
   ],
   "description": "A chestnut with a narrow blaze, brass stirrups and a red blanket under the saddle.",
   "createdFor": "Model Kit",
-  "creatorModel": "Codex (GPT-6)",
+  "creatorModel": "5.6 Opus",
   "summary": "Adapted from World Kit. A chestnut with a narrow blaze, brass stirrups and a red blanket under the saddle.",
   "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
   "source": "World Kit",
@@ -29,7 +29,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. horse_a. Rebuilt from the source forms and dimensions with new geometry and vertex colours in builders/models/garrison.py.",
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. horse_a. Remodelled with rounded forms and painted detail. Editable source in builders/models/menagerie.py.",
   "notes": "The horse faces +X. The pivot is on the ground between its hooves. Fixed standing pose.",
   "preview": {
     "azimuth": 36,
