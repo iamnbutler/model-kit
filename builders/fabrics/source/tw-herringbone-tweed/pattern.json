@@ -1,0 +1,111 @@
+{
+  "id": "tw-herringbone-tweed",
+  "name": "Herringbone tweed",
+  "use": "all-over fabric",
+  "repeatMm": {
+    "width": 72.0,
+    "height": 72.0
+  },
+  "sizeMm": {
+    "width": 72.0,
+    "height": 72.0
+  },
+  "pixels": [
+    512,
+    512
+  ],
+  "pixelsPerMm": [
+    7.1111,
+    7.1111
+  ],
+  "repeats": {
+    "u": true,
+    "v": true
+  },
+  "wrap": {
+    "u": "repeat",
+    "v": "repeat"
+  },
+  "axes": "u runs right and v runs down the picture. On a flat swatch, right is +X and the top is -Z.",
+  "direction": "Wales run along v, the lengthwise grain.",
+  "baseColour": {
+    "colourSpace": "sRGB",
+    "alpha": "none, opaque",
+    "bakedLight": false
+  },
+  "maps": {
+    "raw-rgba.png": {
+      "colourSpace": "linear data",
+      "channels": {
+        "R": "light-yarn",
+        "G": "height",
+        "B": "flecks",
+        "A": "tone"
+      }
+    },
+    "light-yarn.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png R",
+      "meaning": "Light yarn over dark. 0 is dark yarn, 255 is light."
+    },
+    "height.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png G",
+      "meaning": "Relative height of the surface. 0 is lowest. See reliefMm for the depth used in normal.png."
+    },
+    "flecks.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png B",
+      "meaning": "Scattered short fibres in a third colour."
+    },
+    "tone.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png A",
+      "meaning": "Slow, slight variation in tone. Mid-grey is neutral."
+    },
+    "normal.png": {
+      "colourSpace": "linear data",
+      "convention": "glTF tangent space, +Y",
+      "from": "height.png",
+      "reliefMm": 0.5
+    }
+  },
+  "colourways": {
+    "wine": {
+      "default": true,
+      "colours": {
+        "dark": "#54202f",
+        "light": "#96616a",
+        "fleck": "#c79a92"
+      },
+      "swatchShowsMm": [
+        108.0,
+        86.4
+      ]
+    },
+    "moss": {
+      "default": false,
+      "colours": {
+        "dark": "#39402b",
+        "light": "#7d8460",
+        "fleck": "#c6b27c"
+      },
+      "swatchShowsMm": [
+        108.0,
+        86.4
+      ]
+    },
+    "slate": {
+      "default": false,
+      "colours": {
+        "dark": "#2f3840",
+        "light": "#7b868d",
+        "fleck": "#c4b8a6"
+      },
+      "swatchShowsMm": [
+        108.0,
+        86.4
+      ]
+    }
+  }
+}

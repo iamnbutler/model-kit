@@ -24,6 +24,8 @@ Sort by **Last updated** to see recently changed [models](https://model-kit.nate
 
 Use `/` to search and `?` for shortcuts. Try `state:open` or `has:states`. The detail button switches levels of detail (LOD). Each selection has its own link and download, like the [open sewing box](https://model-kit.nate.rip/#tw-sewing-box/open). **Kit ZIP** downloads the collection. **Get parts ZIP** includes the selected recipe, its parts and credits.
 
+Browse [Fabric patterns](https://model-kit.nate.rip/?category=Textiles&section=Fabric+patterns) for swatches at their actual repeat size. For the original PNG maps and the Python generator, see [Thimblewick fabrics](builders/fabrics/).
+
 ## Use the CLI
 
 The CLI also works without a running server. Use `--help` on any command.
@@ -101,6 +103,6 @@ An optional `section` on the model or recipe groups it within its category. Use 
 
 ## Credits and development
 
-The bundled models and recipes carry their credits and [CC0 1.0 notice](kit/LICENSE-CC0.txt) in the kit. See the [software notices](app/vendor/LICENSE.txt) for the bundled viewer dependencies.
+See each model or recipe’s metadata for credits and licence information. The [CC0 1.0 notice](kit/LICENSE-CC0.txt) applies to entries marked `CC0-1.0`. See the [software notices](app/vendor/LICENSE.txt) for the bundled viewer dependencies.
 
 Edit the gallery and renderer in [app](app/). To rebuild just the controls and Three.js bundle, run `npm ci && npm run build` in [ui](ui/). Run the tests with `python3 -m unittest discover -s tests`.

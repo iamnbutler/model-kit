@@ -1,0 +1,111 @@
+{
+  "id": "tw-diamond-flower-sheer",
+  "name": "Diamond flower sheer",
+  "use": "all-over fabric",
+  "repeatMm": {
+    "width": 123.75,
+    "height": 123.75
+  },
+  "sizeMm": {
+    "width": 123.75,
+    "height": 123.75
+  },
+  "pixels": [
+    1024,
+    1024
+  ],
+  "pixelsPerMm": [
+    8.2747,
+    8.2747
+  ],
+  "repeats": {
+    "u": true,
+    "v": true
+  },
+  "wrap": {
+    "u": "repeat",
+    "v": "repeat"
+  },
+  "axes": "u runs right and v runs down the picture. On a flat swatch, right is +X and the top is -Z.",
+  "direction": "Flowers stand upright, petals towards the top of the picture.",
+  "baseColour": {
+    "colourSpace": "sRGB",
+    "alpha": "straight, thread coverage",
+    "bakedLight": false
+  },
+  "maps": {
+    "raw-rgba.png": {
+      "colourSpace": "linear data",
+      "channels": {
+        "R": "coverage",
+        "G": "height",
+        "B": "cord",
+        "A": "tone"
+      }
+    },
+    "coverage.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png R",
+      "meaning": "Thread coverage. 0 is open, 255 is solid. Used as straight alpha in the lace and sheer base colours."
+    },
+    "height.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png G",
+      "meaning": "Relative height of the surface. 0 is lowest. See reliefMm for the depth used in normal.png."
+    },
+    "cord.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png B",
+      "meaning": "Raised cord or outline."
+    },
+    "tone.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png A",
+      "meaning": "Slow, slight variation in tone. Mid-grey is neutral."
+    },
+    "normal.png": {
+      "colourSpace": "linear data",
+      "convention": "glTF tangent space, +Y",
+      "from": "height.png",
+      "reliefMm": 0.15
+    }
+  },
+  "colourways": {
+    "black": {
+      "default": true,
+      "colours": {
+        "thread": "#352a2f",
+        "cord": "#171013"
+      },
+      "swatchShowsMm": [
+        185.62,
+        148.5
+      ],
+      "swatchBacking": "#d3ab9b"
+    },
+    "navy": {
+      "default": false,
+      "colours": {
+        "thread": "#2f3a55",
+        "cord": "#161e33"
+      },
+      "swatchShowsMm": [
+        185.62,
+        148.5
+      ],
+      "swatchBacking": "#d8c3b4"
+    },
+    "ivory": {
+      "default": false,
+      "colours": {
+        "thread": "#e9dfcd",
+        "cord": "#f8f2e4"
+      },
+      "swatchShowsMm": [
+        185.62,
+        148.5
+      ],
+      "swatchBacking": "#8f7466"
+    }
+  }
+}

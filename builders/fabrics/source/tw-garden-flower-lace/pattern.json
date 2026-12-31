@@ -1,0 +1,111 @@
+{
+  "id": "tw-garden-flower-lace",
+  "name": "Garden flower lace",
+  "use": "all-over fabric",
+  "repeatMm": {
+    "width": 225.0,
+    "height": 225.0
+  },
+  "sizeMm": {
+    "width": 225.0,
+    "height": 225.0
+  },
+  "pixels": [
+    1024,
+    1024
+  ],
+  "pixelsPerMm": [
+    4.5511,
+    4.5511
+  ],
+  "repeats": {
+    "u": true,
+    "v": true
+  },
+  "wrap": {
+    "u": "repeat",
+    "v": "repeat"
+  },
+  "axes": "u runs right and v runs down the picture. On a flat swatch, right is +X and the top is -Z.",
+  "direction": "No strict way up. Keep the two axes at the same scale so the net stays regular.",
+  "baseColour": {
+    "colourSpace": "sRGB",
+    "alpha": "straight, thread coverage",
+    "bakedLight": false
+  },
+  "maps": {
+    "raw-rgba.png": {
+      "colourSpace": "linear data",
+      "channels": {
+        "R": "coverage",
+        "G": "height",
+        "B": "cord",
+        "A": "tone"
+      }
+    },
+    "coverage.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png R",
+      "meaning": "Thread coverage. 0 is open, 255 is solid. Used as straight alpha in the lace and sheer base colours."
+    },
+    "height.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png G",
+      "meaning": "Relative height of the surface. 0 is lowest. See reliefMm for the depth used in normal.png."
+    },
+    "cord.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png B",
+      "meaning": "Raised cord or outline."
+    },
+    "tone.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png A",
+      "meaning": "Slow, slight variation in tone. Mid-grey is neutral."
+    },
+    "normal.png": {
+      "colourSpace": "linear data",
+      "convention": "glTF tangent space, +Y",
+      "from": "height.png",
+      "reliefMm": 0.35
+    }
+  },
+  "colourways": {
+    "shell": {
+      "default": true,
+      "colours": {
+        "thread": "#f3d9cc",
+        "cord": "#fbeae0"
+      },
+      "swatchShowsMm": [
+        225.0,
+        180.0
+      ],
+      "swatchBacking": "#8a5f58"
+    },
+    "ivory": {
+      "default": false,
+      "colours": {
+        "thread": "#efe6d4",
+        "cord": "#fbf6ea"
+      },
+      "swatchShowsMm": [
+        225.0,
+        180.0
+      ],
+      "swatchBacking": "#5f7168"
+    },
+    "black": {
+      "default": false,
+      "colours": {
+        "thread": "#3b3436",
+        "cord": "#171315"
+      },
+      "swatchShowsMm": [
+        225.0,
+        180.0
+      ],
+      "swatchBacking": "#d8c4b8"
+    }
+  }
+}

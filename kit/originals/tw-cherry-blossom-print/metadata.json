@@ -1,0 +1,56 @@
+{
+  "id": "tw-cherry-blossom-print",
+  "kind": "model",
+  "name": "Cherry blossom print",
+  "category": "Textiles",
+  "section": "Fabric patterns",
+  "tags": [
+    "print",
+    "floral",
+    "cherry blossom",
+    "watercolour",
+    "spring",
+    "petals",
+    "all-over"
+  ],
+  "description": "Clusters of pale five-petal blossoms and loose petals over a watercolour wash. Repeats every 315 × 315 mm.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "sourcedInputs": [],
+  "provenance": "Drawn by code. No scanned, photographed or traced artwork.",
+  "defaultState": "rose",
+  "states": [
+    {
+      "id": "rose",
+      "name": "Rose",
+      "description": "Clusters of pale five-petal blossoms and loose petals over a watercolour wash. Repeats every 315 × 315 mm."
+    },
+    {
+      "id": "dusk-blue",
+      "name": "Dusk blue",
+      "description": "Clusters of pale five-petal blossoms and loose petals over a watercolour wash. Repeats every 315 × 315 mm."
+    },
+    {
+      "id": "apricot",
+      "name": "Apricot",
+      "description": "Clusters of pale five-petal blossoms and loose petals over a watercolour wash. Repeats every 315 × 315 mm."
+    }
+  ],
+  "references": [
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics/source/tw-cherry-blossom-print",
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics"
+  ],
+  "preview": {
+    "azimuth": 0,
+    "elevation": 89
+  },
+  "placement": {
+    "Swatch": "315 × 315 mm",
+    "Origin": "Centre, face up on XZ",
+    "UV axes": "Right +X, top −Z",
+    "Wrap": "Repeat U and V"
+  }
+}

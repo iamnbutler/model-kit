@@ -1,0 +1,56 @@
+{
+  "id": "tw-constellation-embroidery",
+  "kind": "model",
+  "name": "Constellation embroidery",
+  "category": "Textiles",
+  "section": "Fabric patterns",
+  "tags": [
+    "embroidery",
+    "stars",
+    "constellation",
+    "night sky",
+    "metallic thread",
+    "all-over"
+  ],
+  "description": "Branching beaded constellations, eight-point stars and scattered sparkles. The layout is irregular, with no visible grid. Repeats every 675 × 675 mm.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "sourcedInputs": [],
+  "provenance": "Drawn by code. No scanned, photographed or traced artwork.",
+  "defaultState": "midnight-gold",
+  "states": [
+    {
+      "id": "midnight-gold",
+      "name": "Midnight and gold",
+      "description": "Branching beaded constellations, eight-point stars and scattered sparkles. The layout is irregular, with no visible grid. Repeats every 675 × 675 mm."
+    },
+    {
+      "id": "plum-silver",
+      "name": "Plum and silver",
+      "description": "Branching beaded constellations, eight-point stars and scattered sparkles. The layout is irregular, with no visible grid. Repeats every 675 × 675 mm."
+    },
+    {
+      "id": "ivory-indigo",
+      "name": "Ivory and indigo",
+      "description": "Branching beaded constellations, eight-point stars and scattered sparkles. The layout is irregular, with no visible grid. Repeats every 675 × 675 mm."
+    }
+  ],
+  "references": [
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics/source/tw-constellation-embroidery",
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics"
+  ],
+  "preview": {
+    "azimuth": 0,
+    "elevation": 89
+  },
+  "placement": {
+    "Swatch": "675 × 675 mm",
+    "Origin": "Centre, face up on XZ",
+    "UV axes": "Right +X, top −Z",
+    "Wrap": "Repeat U and V",
+    "Direction": "Keep the top toward −Z"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "tw-flower-scallop-edging",
+  "kind": "model",
+  "name": "Flower scallop edging",
+  "category": "Textiles",
+  "section": "Fabric patterns",
+  "tags": [
+    "trim",
+    "lace",
+    "edging",
+    "scallop",
+    "floral",
+    "picot",
+    "net"
+  ],
+  "description": "Six scallops to the repeat, each holding a five-petal flower and open leaves on net. Small picot loops follow the edge. 33.75 mm deep, repeating every 180 mm along its length.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "sourcedInputs": [],
+  "provenance": "Drawn by code. No scanned, photographed or traced artwork.",
+  "defaultState": "ivory",
+  "states": [
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "description": "Six scallops to the repeat, each holding a five-petal flower and open leaves on net. Small picot loops follow the edge. 33.75 mm deep, repeating every 180 mm along its length."
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "description": "Six scallops to the repeat, each holding a five-petal flower and open leaves on net. Small picot loops follow the edge. 33.75 mm deep, repeating every 180 mm along its length."
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "description": "Six scallops to the repeat, each holding a five-petal flower and open leaves on net. Small picot loops follow the edge. 33.75 mm deep, repeating every 180 mm along its length."
+    }
+  ],
+  "references": [
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics/source/tw-flower-scallop-edging",
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics"
+  ],
+  "preview": {
+    "azimuth": 0,
+    "elevation": 89
+  },
+  "placement": {
+    "Swatch": "180 × 33.75 mm",
+    "Origin": "Centre, face up on XZ",
+    "UV axes": "Right +X, top −Z",
+    "Wrap": "Repeat U, clamp V to edge",
+    "Sewn edge": "−Z, scallops toward +Z",
+    "Alpha": "Straight thread coverage"
+  }
+}

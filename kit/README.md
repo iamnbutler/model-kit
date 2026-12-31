@@ -8,6 +8,12 @@ Browse the [gallery](https://model-kit.nate.rip/) or open a `model.glb` directly
 
 See each entry’s JSON for author, source and license information. The [CC0 1.0 text](LICENSE-CC0.txt) accompanies entries marked `CC0-1.0`.
 
+## Fabric patterns
+
+Each swatch is one repeat centred on XZ, with the front facing up. U runs toward +X and V toward +Z. Repeat both axes for all-over fabrics. For a border or edging, repeat U and clamp V to each edge at every mip level. Use the straight alpha on lace and sheers as thread coverage.
+
+The [flat maps and generator](https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics) are available separately. Each swatch’s `references` links to its original PNGs and `pattern.json` with dimensions, directions and channel meanings.
+
 ## Nature
 
 ### Join paths and waterways

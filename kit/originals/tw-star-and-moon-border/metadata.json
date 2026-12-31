@@ -1,0 +1,57 @@
+{
+  "id": "tw-star-and-moon-border",
+  "kind": "model",
+  "name": "Star and moon border",
+  "category": "Textiles",
+  "section": "Fabric patterns",
+  "tags": [
+    "trim",
+    "border",
+    "stars",
+    "moon",
+    "metallic thread",
+    "embroidery",
+    "edging"
+  ],
+  "description": "Two crossing cords form pointed cells holding stars, crescents and a small four-petal flower, on a laid metallic ground with piped edges. 45 mm deep, repeating every 360 mm along its length.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "sourcedInputs": [],
+  "provenance": "Drawn by code. No scanned, photographed or traced artwork.",
+  "defaultState": "midnight-gold",
+  "states": [
+    {
+      "id": "midnight-gold",
+      "name": "Midnight and gold",
+      "description": "Two crossing cords form pointed cells holding stars, crescents and a small four-petal flower, on a laid metallic ground with piped edges. 45 mm deep, repeating every 360 mm along its length."
+    },
+    {
+      "id": "forest-copper",
+      "name": "Forest and copper",
+      "description": "Two crossing cords form pointed cells holding stars, crescents and a small four-petal flower, on a laid metallic ground with piped edges. 45 mm deep, repeating every 360 mm along its length."
+    },
+    {
+      "id": "ivory-gold",
+      "name": "Ivory and gold",
+      "description": "Two crossing cords form pointed cells holding stars, crescents and a small four-petal flower, on a laid metallic ground with piped edges. 45 mm deep, repeating every 360 mm along its length."
+    }
+  ],
+  "references": [
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics/source/tw-star-and-moon-border",
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics"
+  ],
+  "preview": {
+    "azimuth": 0,
+    "elevation": 89
+  },
+  "placement": {
+    "Swatch": "360 × 45 mm",
+    "Origin": "Centre, face up on XZ",
+    "UV axes": "Right +X, top −Z",
+    "Wrap": "Repeat U, clamp V to edge",
+    "Direction": "Keep the top toward −Z"
+  }
+}

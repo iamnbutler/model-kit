@@ -1,0 +1,56 @@
+{
+  "id": "tw-herringbone-tweed",
+  "kind": "model",
+  "name": "Herringbone tweed",
+  "category": "Textiles",
+  "section": "Fabric patterns",
+  "tags": [
+    "wool",
+    "tweed",
+    "herringbone",
+    "weave",
+    "flecked",
+    "all-over"
+  ],
+  "description": "Plump two-tone yarn in 6 mm herringbone wales, with uneven tone and a few pale flecks. Repeats every 72 × 72 mm.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "sourcedInputs": [],
+  "provenance": "Drawn by code. No scanned, photographed or traced artwork.",
+  "defaultState": "wine",
+  "states": [
+    {
+      "id": "wine",
+      "name": "Wine",
+      "description": "Plump two-tone yarn in 6 mm herringbone wales, with uneven tone and a few pale flecks. Repeats every 72 × 72 mm."
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "description": "Plump two-tone yarn in 6 mm herringbone wales, with uneven tone and a few pale flecks. Repeats every 72 × 72 mm."
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "description": "Plump two-tone yarn in 6 mm herringbone wales, with uneven tone and a few pale flecks. Repeats every 72 × 72 mm."
+    }
+  ],
+  "references": [
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics/source/tw-herringbone-tweed",
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics"
+  ],
+  "preview": {
+    "azimuth": 0,
+    "elevation": 89
+  },
+  "placement": {
+    "Swatch": "72 × 72 mm",
+    "Origin": "Centre, face up on XZ",
+    "UV axes": "Right +X, top −Z",
+    "Wrap": "Repeat U and V",
+    "Grain": "Lengthwise along Z"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "tw-cherry-blossom-print",
+  "name": "Cherry blossom print",
+  "use": "all-over fabric",
+  "repeatMm": {
+    "width": 315.0,
+    "height": 315.0
+  },
+  "sizeMm": {
+    "width": 315.0,
+    "height": 315.0
+  },
+  "pixels": [
+    2048,
+    2048
+  ],
+  "pixelsPerMm": [
+    6.5016,
+    6.5016
+  ],
+  "repeats": {
+    "u": true,
+    "v": true
+  },
+  "wrap": {
+    "u": "repeat",
+    "v": "repeat"
+  },
+  "axes": "u runs right and v runs down the picture. On a flat swatch, right is +X and the top is -Z.",
+  "direction": "Tossed layout with no way up.",
+  "baseColour": {
+    "colourSpace": "sRGB",
+    "alpha": "none, opaque",
+    "bakedLight": false
+  },
+  "maps": {},
+  "colourways": {
+    "rose": {
+      "default": true,
+      "colours": {
+        "ground": [
+          "#f2c9c4",
+          "#d99796"
+        ],
+        "tide": "#d48e90",
+        "petals": [
+          "#fffaf6",
+          "#fdeae5",
+          "#f6cfcb"
+        ],
+        "shade": "#d98f92",
+        "deep": "#b9666f",
+        "pollen": "#c98a4e"
+      },
+      "swatchShowsMm": [
+        315.0,
+        252.0
+      ]
+    },
+    "dusk-blue": {
+      "default": false,
+      "colours": {
+        "ground": [
+          "#a9bccb",
+          "#7890a8"
+        ],
+        "tide": "#6d86a0",
+        "petals": [
+          "#fbfaf7",
+          "#eaf0f3",
+          "#cfdde6"
+        ],
+        "shade": "#8ea6bd",
+        "deep": "#4d6785",
+        "pollen": "#c9a55e"
+      },
+      "swatchShowsMm": [
+        315.0,
+        252.0
+      ]
+    },
+    "apricot": {
+      "default": false,
+      "colours": {
+        "ground": [
+          "#f6d9b4",
+          "#e8b382"
+        ],
+        "tide": "#dfa56f",
+        "petals": [
+          "#fffaf0",
+          "#fdeed9",
+          "#f8d9b3"
+        ],
+        "shade": "#dc9a68",
+        "deep": "#b06a3f",
+        "pollen": "#a87a34"
+      },
+      "swatchShowsMm": [
+        315.0,
+        252.0
+      ]
+    }
+  }
+}

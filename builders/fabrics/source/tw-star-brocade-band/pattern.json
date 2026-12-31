@@ -1,0 +1,107 @@
+{
+  "id": "tw-star-brocade-band",
+  "name": "Star brocade band",
+  "use": "trim",
+  "repeatMm": {
+    "length": 195.0
+  },
+  "sizeMm": {
+    "width": 195.0,
+    "height": 36.0
+  },
+  "pixels": [
+    1024,
+    192
+  ],
+  "pixelsPerMm": [
+    5.2513,
+    5.3333
+  ],
+  "repeats": {
+    "u": true,
+    "v": false
+  },
+  "wrap": {
+    "u": "repeat",
+    "v": "clamp to edge"
+  },
+  "axes": "u runs right and v runs down the picture. On a flat swatch, right is +X and the top is -Z.",
+  "direction": "Runs along u and mirrors top to bottom.",
+  "baseColour": {
+    "colourSpace": "sRGB",
+    "alpha": "none, opaque",
+    "bakedLight": false
+  },
+  "maps": {
+    "raw-rgba.png": {
+      "colourSpace": "linear data",
+      "channels": {
+        "R": "coverage",
+        "G": "height",
+        "B": "open-ground",
+        "A": "piping"
+      }
+    },
+    "coverage.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png R",
+      "meaning": "Thread coverage. 0 is open, 255 is solid. Used as straight alpha in the lace and sheer base colours."
+    },
+    "height.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png G",
+      "meaning": "Relative height of the surface. 0 is lowest. See reliefMm for the depth used in normal.png."
+    },
+    "open-ground.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png B",
+      "meaning": "Plain cloth showing between the metallic threads."
+    },
+    "piping.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png A",
+      "meaning": "The raised lines along both long edges."
+    },
+    "normal.png": {
+      "colourSpace": "linear data",
+      "convention": "glTF tangent space, +Y",
+      "from": "height.png",
+      "reliefMm": 0.5
+    }
+  },
+  "colourways": {
+    "midnight-gold": {
+      "default": true,
+      "colours": {
+        "ground": "#26345e",
+        "metal": "#d0a25f"
+      },
+      "swatchShowsMm": [
+        156.0,
+        124.8
+      ]
+    },
+    "garnet-gold": {
+      "default": false,
+      "colours": {
+        "ground": "#5a1f2b",
+        "metal": "#d3a660"
+      },
+      "swatchShowsMm": [
+        156.0,
+        124.8
+      ]
+    },
+    "charcoal-silver": {
+      "default": false,
+      "colours": {
+        "ground": "#34363b",
+        "metal": "#b9bcc4"
+      },
+      "swatchShowsMm": [
+        156.0,
+        124.8
+      ]
+    }
+  }
+}

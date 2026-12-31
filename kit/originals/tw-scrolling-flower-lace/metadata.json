@@ -1,0 +1,57 @@
+{
+  "id": "tw-scrolling-flower-lace",
+  "kind": "model",
+  "name": "Scrolling flower lace",
+  "category": "Textiles",
+  "section": "Fabric patterns",
+  "tags": [
+    "lace",
+    "floral",
+    "net",
+    "scroll",
+    "corded",
+    "sheer",
+    "all-over"
+  ],
+  "description": "Broad scalloped scrolls and open-petalled flowers with heavy cords. A larger net fills the windows inside the motifs. Repeats every 225 × 225 mm.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "sourcedInputs": [],
+  "provenance": "Drawn by code. No scanned, photographed or traced artwork.",
+  "defaultState": "black",
+  "states": [
+    {
+      "id": "black",
+      "name": "Black",
+      "description": "Broad scalloped scrolls and open-petalled flowers with heavy cords. A larger net fills the windows inside the motifs. Repeats every 225 × 225 mm."
+    },
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "description": "Broad scalloped scrolls and open-petalled flowers with heavy cords. A larger net fills the windows inside the motifs. Repeats every 225 × 225 mm."
+    },
+    {
+      "id": "wine",
+      "name": "Wine",
+      "description": "Broad scalloped scrolls and open-petalled flowers with heavy cords. A larger net fills the windows inside the motifs. Repeats every 225 × 225 mm."
+    }
+  ],
+  "references": [
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics/source/tw-scrolling-flower-lace",
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics"
+  ],
+  "preview": {
+    "azimuth": 0,
+    "elevation": 89
+  },
+  "placement": {
+    "Swatch": "225 × 225 mm",
+    "Origin": "Centre, face up on XZ",
+    "UV axes": "Right +X, top −Z",
+    "Wrap": "Repeat U and V",
+    "Alpha": "Straight thread coverage"
+  }
+}

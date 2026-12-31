@@ -1,0 +1,119 @@
+{
+  "id": "tw-constellation-embroidery",
+  "name": "Constellation embroidery",
+  "use": "all-over fabric",
+  "repeatMm": {
+    "width": 675.0,
+    "height": 675.0
+  },
+  "sizeMm": {
+    "width": 675.0,
+    "height": 675.0
+  },
+  "pixels": [
+    2048,
+    2048
+  ],
+  "pixelsPerMm": [
+    3.0341,
+    3.0341
+  ],
+  "repeats": {
+    "u": true,
+    "v": true
+  },
+  "wrap": {
+    "u": "repeat",
+    "v": "repeat"
+  },
+  "axes": "u runs right and v runs down the picture. On a flat swatch, right is +X and the top is -Z.",
+  "direction": "Stars stand upright, long arm along v. Use one way up.",
+  "baseColour": {
+    "colourSpace": "sRGB",
+    "alpha": "none, opaque",
+    "bakedLight": false
+  },
+  "maps": {
+    "raw-rgba.png": {
+      "colourSpace": "linear data",
+      "channels": {
+        "R": "beaded-thread",
+        "G": "stars",
+        "B": "sparkles",
+        "A": "height"
+      }
+    },
+    "beaded-thread.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png R",
+      "meaning": "Coverage of the beaded metallic thread."
+    },
+    "stars.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png G",
+      "meaning": "Coverage of the eight-point stars."
+    },
+    "sparkles.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png B",
+      "meaning": "Coverage of the tiny scattered sparkles."
+    },
+    "height.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png A",
+      "meaning": "Relative height of the surface. 0 is lowest. See reliefMm for the depth used in normal.png."
+    },
+    "normal.png": {
+      "colourSpace": "linear data",
+      "convention": "glTF tangent space, +Y",
+      "from": "height.png",
+      "reliefMm": 0.5
+    },
+    "metal-mask.png": {
+      "colourSpace": "linear data",
+      "from": "beaded-thread.png and stars.png, whichever is greater",
+      "meaning": "Where the surface is metallic thread."
+    }
+  },
+  "colourways": {
+    "midnight-gold": {
+      "default": true,
+      "colours": {
+        "ground": "#24335f",
+        "thread": "#c99a58",
+        "star": "#f0d49c",
+        "sparkle": "#b9c3e6"
+      },
+      "swatchShowsMm": [
+        675.0,
+        540.0
+      ]
+    },
+    "plum-silver": {
+      "default": false,
+      "colours": {
+        "ground": "#4a2b45",
+        "thread": "#a9a4b4",
+        "star": "#e9e6ee",
+        "sparkle": "#c9a9c4"
+      },
+      "swatchShowsMm": [
+        675.0,
+        540.0
+      ]
+    },
+    "ivory-indigo": {
+      "default": false,
+      "colours": {
+        "ground": "#ece3d2",
+        "thread": "#4a5a8c",
+        "star": "#2c3a68",
+        "sparkle": "#b08a4e"
+      },
+      "swatchShowsMm": [
+        675.0,
+        540.0
+      ]
+    }
+  }
+}

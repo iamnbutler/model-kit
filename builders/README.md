@@ -5,6 +5,9 @@ the `source` field in its `metadata.json` or `recipe.json` to the Python
 file under [models/](models/). Its `make(add)` function lists the IDs and
 states it supplies. Some builders use other parts from the checkout.
 
+The [fabric generator](fabrics/) builds the Thimblewick patterns as flat
+PNG maps and physical swatches. It also works independently of the model exporter.
+
 ## Set up Python 3.12 from the repository root
 
 ```sh

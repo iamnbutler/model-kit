@@ -1,0 +1,57 @@
+{
+  "id": "tw-garden-flower-lace",
+  "kind": "model",
+  "name": "Garden flower lace",
+  "category": "Textiles",
+  "section": "Fabric patterns",
+  "tags": [
+    "lace",
+    "floral",
+    "net",
+    "corded",
+    "vines",
+    "sheer",
+    "all-over"
+  ],
+  "description": "Ruffled blossoms, corded leaves and curling vines on fine six-sided net. Petals thin towards the middle. Repeats every 225 × 225 mm.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "sourcedInputs": [],
+  "provenance": "Drawn by code. No scanned, photographed or traced artwork.",
+  "defaultState": "shell",
+  "states": [
+    {
+      "id": "shell",
+      "name": "Shell",
+      "description": "Ruffled blossoms, corded leaves and curling vines on fine six-sided net. Petals thin towards the middle. Repeats every 225 × 225 mm."
+    },
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "description": "Ruffled blossoms, corded leaves and curling vines on fine six-sided net. Petals thin towards the middle. Repeats every 225 × 225 mm."
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "description": "Ruffled blossoms, corded leaves and curling vines on fine six-sided net. Petals thin towards the middle. Repeats every 225 × 225 mm."
+    }
+  ],
+  "references": [
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics/source/tw-garden-flower-lace",
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics"
+  ],
+  "preview": {
+    "azimuth": 0,
+    "elevation": 89
+  },
+  "placement": {
+    "Swatch": "225 × 225 mm",
+    "Origin": "Centre, face up on XZ",
+    "UV axes": "Right +X, top −Z",
+    "Wrap": "Repeat U and V",
+    "Alpha": "Straight thread coverage"
+  }
+}

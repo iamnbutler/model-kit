@@ -1,0 +1,107 @@
+{
+  "id": "tw-star-and-moon-border",
+  "name": "Star and moon border",
+  "use": "trim",
+  "repeatMm": {
+    "length": 360.0
+  },
+  "sizeMm": {
+    "width": 360.0,
+    "height": 45.0
+  },
+  "pixels": [
+    2048,
+    256
+  ],
+  "pixelsPerMm": [
+    5.6889,
+    5.6889
+  ],
+  "repeats": {
+    "u": true,
+    "v": false
+  },
+  "wrap": {
+    "u": "repeat",
+    "v": "clamp to edge"
+  },
+  "axes": "u runs right and v runs down the picture. On a flat swatch, right is +X and the top is -Z.",
+  "direction": "Runs along u. The frame mirrors top to bottom; the crescents do not.",
+  "baseColour": {
+    "colourSpace": "sRGB",
+    "alpha": "none, opaque",
+    "bakedLight": false
+  },
+  "maps": {
+    "raw-rgba.png": {
+      "colourSpace": "linear data",
+      "channels": {
+        "R": "coverage",
+        "G": "height",
+        "B": "open-ground",
+        "A": "piping"
+      }
+    },
+    "coverage.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png R",
+      "meaning": "Thread coverage. 0 is open, 255 is solid. Used as straight alpha in the lace and sheer base colours."
+    },
+    "height.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png G",
+      "meaning": "Relative height of the surface. 0 is lowest. See reliefMm for the depth used in normal.png."
+    },
+    "open-ground.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png B",
+      "meaning": "Plain cloth showing between the metallic threads."
+    },
+    "piping.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png A",
+      "meaning": "The raised lines along both long edges."
+    },
+    "normal.png": {
+      "colourSpace": "linear data",
+      "convention": "glTF tangent space, +Y",
+      "from": "height.png",
+      "reliefMm": 0.5
+    }
+  },
+  "colourways": {
+    "midnight-gold": {
+      "default": true,
+      "colours": {
+        "ground": "#26345e",
+        "metal": "#d0a25f"
+      },
+      "swatchShowsMm": [
+        288.0,
+        230.4
+      ]
+    },
+    "forest-copper": {
+      "default": false,
+      "colours": {
+        "ground": "#27402f",
+        "metal": "#c4824f"
+      },
+      "swatchShowsMm": [
+        288.0,
+        230.4
+      ]
+    },
+    "ivory-gold": {
+      "default": false,
+      "colours": {
+        "ground": "#efe6d3",
+        "metal": "#b98a3f"
+      },
+      "swatchShowsMm": [
+        288.0,
+        230.4
+      ]
+    }
+  }
+}

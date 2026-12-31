@@ -1,0 +1,120 @@
+{
+  "id": "tw-flower-scallop-edging",
+  "name": "Flower scallop edging",
+  "use": "trim",
+  "repeatMm": {
+    "length": 180.0
+  },
+  "sizeMm": {
+    "width": 180.0,
+    "height": 33.75
+  },
+  "pixels": [
+    1024,
+    192
+  ],
+  "pixelsPerMm": [
+    5.6889,
+    5.6889
+  ],
+  "repeats": {
+    "u": true,
+    "v": false
+  },
+  "wrap": {
+    "u": "repeat",
+    "v": "clamp to edge"
+  },
+  "axes": "u runs right and v runs down the picture. On a flat swatch, right is +X and the top is -Z.",
+  "direction": "Runs along u. v=0 is the straight sewn edge; the scallops point towards +v.",
+  "baseColour": {
+    "colourSpace": "sRGB",
+    "alpha": "straight, thread coverage",
+    "bakedLight": false
+  },
+  "maps": {
+    "raw-rgba.png": {
+      "colourSpace": "linear data",
+      "channels": {
+        "R": "coverage",
+        "G": "height",
+        "B": "cord",
+        "A": "tone"
+      }
+    },
+    "coverage.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png R",
+      "meaning": "Thread coverage. 0 is open, 255 is solid. Used as straight alpha in the lace and sheer base colours."
+    },
+    "height.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png G",
+      "meaning": "Relative height of the surface. 0 is lowest. See reliefMm for the depth used in normal.png."
+    },
+    "cord.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png B",
+      "meaning": "Raised cord or outline."
+    },
+    "tone.png": {
+      "colourSpace": "linear data",
+      "from": "raw-rgba.png A",
+      "meaning": "Slow, slight variation in tone. Mid-grey is neutral."
+    },
+    "normal.png": {
+      "colourSpace": "linear data",
+      "convention": "glTF tangent space, +Y",
+      "from": "height.png",
+      "reliefMm": 0.35
+    },
+    "outline.png": {
+      "colourSpace": "linear data",
+      "from": "coverage.png",
+      "meaning": "Outer silhouette with net and eyelets filled. Use it to cut the scalloped shape."
+    }
+  },
+  "colourways": {
+    "ivory": {
+      "default": true,
+      "colours": {
+        "thread": "#f6e6d2",
+        "cord": "#fff5e6"
+      },
+      "swatchShowsMm": [
+        144.0,
+        115.2
+      ],
+      "swatchBacking": "#a88468"
+    },
+    "white": {
+      "default": false,
+      "colours": {
+        "thread": "#f1f2f2",
+        "cord": "#ffffff"
+      },
+      "swatchShowsMm": [
+        144.0,
+        115.2
+      ],
+      "swatchBacking": "#6f8290"
+    },
+    "black": {
+      "default": false,
+      "colours": {
+        "thread": "#3a2d32",
+        "cord": "#171013"
+      },
+      "swatchShowsMm": [
+        144.0,
+        115.2
+      ],
+      "swatchBacking": "#e0c4b4"
+    }
+  },
+  "edges": {
+    "sewn": "v = 0, top of the picture",
+    "scallops": "towards +v",
+    "deepestThreadMm": 32.7
+  }
+}

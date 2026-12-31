@@ -1,0 +1,56 @@
+{
+  "id": "tw-star-brocade-band",
+  "kind": "model",
+  "name": "Star brocade band",
+  "category": "Textiles",
+  "section": "Fabric patterns",
+  "tags": [
+    "trim",
+    "brocade",
+    "band",
+    "ribbon",
+    "stars",
+    "metallic thread",
+    "scrolls"
+  ],
+  "description": "Open metallic frames and eight-point stars linked by curling scrolls along plain cloth, with a row of small studs inside each piped edge. 36 mm deep, repeating every 195 mm along its length.",
+  "origin": "original",
+  "source": "Thimblewick",
+  "credit": "Thimblewick workshop",
+  "createdFor": "Thimblewick",
+  "scale": "Metres, Y up.",
+  "sourcedInputs": [],
+  "provenance": "Drawn by code. No scanned, photographed or traced artwork.",
+  "defaultState": "midnight-gold",
+  "states": [
+    {
+      "id": "midnight-gold",
+      "name": "Midnight and gold",
+      "description": "Open metallic frames and eight-point stars linked by curling scrolls along plain cloth, with a row of small studs inside each piped edge. 36 mm deep, repeating every 195 mm along its length."
+    },
+    {
+      "id": "garnet-gold",
+      "name": "Garnet and gold",
+      "description": "Open metallic frames and eight-point stars linked by curling scrolls along plain cloth, with a row of small studs inside each piped edge. 36 mm deep, repeating every 195 mm along its length."
+    },
+    {
+      "id": "charcoal-silver",
+      "name": "Charcoal and silver",
+      "description": "Open metallic frames and eight-point stars linked by curling scrolls along plain cloth, with a row of small studs inside each piped edge. 36 mm deep, repeating every 195 mm along its length."
+    }
+  ],
+  "references": [
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics/source/tw-star-brocade-band",
+    "https://github.com/iamnbutler/model-kit/tree/main/builders/fabrics"
+  ],
+  "preview": {
+    "azimuth": 0,
+    "elevation": 89
+  },
+  "placement": {
+    "Swatch": "195 × 36 mm",
+    "Origin": "Centre, face up on XZ",
+    "UV axes": "Right +X, top −Z",
+    "Wrap": "Repeat U, clamp V to edge"
+  }
+}
