@@ -24,7 +24,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "Adapted from World Kit 1.7.0 (crop_pumpkin_1, crop_pumpkin_2, crop_pumpkin_3). Rebuilt the three growing stages on a common planting grid with folded leaves and individual stems. Editable source in builders/models/crops.py.",
+  "provenance": "Adapted from World Kit 1.7.0 (crop_pumpkin_1, crop_pumpkin_2, crop_pumpkin_3). Rebuilt the three growing stages on a common planting grid with folded leaves and individual stems. Remodelled with rounded forms and painted detail. Editable source in builders/models/potting_bench.py.",
   "preview": {
     "azimuth": 34,
     "elevation": 30
@@ -52,5 +52,6 @@
       "name": "Growing",
       "description": "Small green pumpkins on short runners."
     }
-  ]
+  ],
+  "creatorModel": "5.6 Opus"
 }
