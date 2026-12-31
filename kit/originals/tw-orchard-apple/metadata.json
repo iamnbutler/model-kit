@@ -10,18 +10,18 @@
     "apple"
   ],
   "styles": [
-    "low-poly",
     "stylized"
   ],
-  "description": "Orchard apple with a bottom-centre pivot. 16.3 × 18.4 × 14.8 cm (width, height, depth).",
+  "description": "Orchard apple with a bottom-centre pivot. 15.6 × 17.3 × 15.1 cm (width, height, depth).",
   "credit": "Thimblewick workshop",
   "source": "Thimblewick",
-  "provenance": "Original procedural geometry and colours. Static pose.",
+  "provenance": "Original procedural geometry and colours. Static pose. Remodelled with rounded forms and painted detail. Editable source in builders/models/larder.py.",
   "preview": {
     "azimuth": 26,
     "elevation": 22
   },
   "license": "CC0-1.0",
   "createdFor": "Thimblewick",
-  "summary": "Original procedural shape and colours."
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "5.6 Opus"
 }
