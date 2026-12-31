@@ -15,15 +15,16 @@
   "styles": [
     "stylized"
   ],
-  "description": "Green yarn ball with a bottom-centre pivot. 17 × 17.6 × 17.4 cm (width, height, depth).",
+  "description": "Green yarn ball with a bottom-centre pivot. 17 × 17.2 × 16.4 cm (width, height, depth).",
   "source": "Thimblewick",
   "credit": "Thimblewick workshop",
-  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose.",
+  "provenance": "Procedural mesh and finishes, isolated before room batching. Static pose. Remodelled with rounded forms and painted detail. Editable source in builders/models/millinery.py.",
   "preview": {
     "azimuth": 27,
     "elevation": 23
   },
   "license": "CC0-1.0",
   "createdFor": "Thimblewick",
-  "summary": "Original procedural shape and colours."
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "5.6 Opus"
 }
