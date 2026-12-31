@@ -18,7 +18,7 @@
   ],
   "description": "A flared iron bollard with a bronze cap and a bolted foot.",
   "createdFor": "Model Kit",
-  "creatorModel": "Codex (GPT-6)",
+  "creatorModel": "5.6 Opus",
   "summary": "Adapted from World Kit. A flared iron bollard with a bronze cap and a bolted foot.",
   "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
   "source": "World Kit",
@@ -29,7 +29,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. bollard_b, bollard_a, bollard_c. Refinished the crowns and fitted bronze bolts around the feet. Editable in builders/models/maritime_yard.py.",
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. bollard_b, bollard_a, bollard_c. Refinished the crowns and fitted bronze bolts around the feet. Remodelled with rounded forms and painted detail. Editable source in builders/models/quayside.py.",
   "notes": "Placement · Ground at the post axis.",
   "preview": {
     "azimuth": 28,
@@ -54,7 +54,7 @@
     {
       "id": "timber",
       "name": "Timber",
-      "description": "A timber post with an iron band set in a stone socket."
+      "description": "A timber post with a teal band and two iron hoops, set in a stone socket."
     }
   ]
 }
