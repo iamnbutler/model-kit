@@ -1,0 +1,36 @@
+{
+  "id": "lb-starry-sky",
+  "name": "Milky Way",
+  "category": "Backdrops",
+  "section": "Skies",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "creatorModel": "Claude (Opus 5.6)",
+  "source": "builders/models/skies.py",
+  "provenance": "Original clouds, light and colour computed for Model Kit. No outside images or textures.",
+  "description": "The Milky Way leans over the last light on the horizon, in blue and plum with lanes of dust. Centre the 288 m radius dome on the camera, facing −Z. Turn off shadow casting and set the far clip beyond 288 m.",
+  "tags": [
+    "sky",
+    "star"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "preview": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      46.6308,
+      -100
+    ],
+    "fov": 46
+  }
+}

@@ -306,3 +306,27 @@ and [walltowers.py](models/walltowers.py). The ship builder
 [maritime.py](models/maritime.py) takes the World Kit 1.7.0 export folder
 with the original [boat GLBs](https://world-kit.iamnbutler.workers.dev/c/boats)
 in their family subfolders.
+
+## Edit a backdrop
+
+[Vistas](models/vistas.py) lists the landscapes and the scenes that pair them with a sky. Each landscape is a
+short file such as [vista_castle.py](models/vista_castle.py): it shapes the ground, places kit models by ID and sets
+the sun and the mist. Rendering needs Blender 5 on your path and a C++17 compiler named `c++`. Allow a few minutes.
+
+```sh
+python3 builders/export.py lb-castle-ridge -o _work/castle
+```
+
+[Scenes](shared/vistascene.py) are split by distance. Blender renders each layer from the same eye, then
+[vistarelief.py](shared/vistarelief.py) lays the pictures on light meshes at their true depth. For a quick look at
+the composition, render a small framed view instead of the full strip:
+
+```python
+from vistascene import View
+from vista_castle import castle
+picture = castle(View(size=(800, 640), spp=32)).picture(lambda d: d * 0 + 0.6)
+```
+
+[Skies](models/skies.py) needs only the C++ compiler. The clouds are volumes. `cumulus.npz` holds one patch of
+fair-weather cloud that repeats to the horizon. To grow different clouds, call `keep(grow(seed=5))` from
+[vistaclouds.py](shared/vistaclouds.py), which takes about 15 minutes.

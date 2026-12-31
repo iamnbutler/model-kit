@@ -50,9 +50,23 @@ Keep each tree's transform when switching states. [Orchard year](recipes/lb-orch
 
 ## Backdrops
 
-[Alpine pass](recipes/lb-alpine-pass/recipe.json) pairs a 360° [sky](originals/lb-alpine-sky/metadata.json) with [four mountain ridges](originals/lb-alpine-ranges/metadata.json). Switch both parts together using `spring`, `summer`, `autumn` or `winter`. The textures include the light and haze. Use the unlit materials and disable shadow casting on the sky.
+Pick a **sky** and a **landscape**. Every one shares the eye point of [Alpine pass](recipes/lb-alpine-pass/recipe.json), so any pair fits together.
 
-For the gallery view, place the camera at `[0, 5.68, 69.9]` and aim at `[0, 19.8, -10.1]` with a 26° vertical field of view. Set the far clip beyond 288 m. If the camera moves, keep the sky centred on it and leave the ridges fixed. Their pivot is at the foot of the nearest hill and the peaks extend towards −Z.
+- Put the camera at `[0, 5.68, 69.9]`, facing −Z, with a far clip beyond 288 m.
+- Centre the sky on the camera and keep it there if the camera moves. Leave the landscape at the origin.
+- Turn off shadow casting for both. Their materials are unlit, with the light and haze already in the textures.
+
+| Scene | Sky | Landscape |
+| --- | --- | --- |
+| [Morning in the fir valley](recipes/lb-valley-morning/recipe.json) | `lb-fair-sky` | `lb-fir-valley` |
+| [Dusk over the harbour](recipes/lb-harbour-dusk/recipe.json) | `lb-evening-sky` | `lb-harbour-town` |
+| [Dawn at the red canyon](recipes/lb-canyon-dawn/recipe.json) | `lb-dawn-sky` | `lb-red-canyon` |
+
+To change a pairing, edit the `id` of the sky in the recipe. The landscapes are in daylight, apart from `lb-harbour-town` at dusk.
+
+The land is a set of layers that slide past each other as the camera moves. Keep the camera near its starting height and within about 10° either side of the initial view. For Sea cliffs, keep within 5°. Further round, thin gaps can show between the rocks. Your own models go between the camera and Z = 0. For water, aim a little lower than for hills to see the reflections. Each entry’s `preview` has its camera.
+
+[Alpine pass](recipes/lb-alpine-pass/recipe.json) also changes with the season. Switch its [sky](originals/lb-alpine-sky/metadata.json) and [ridges](originals/lb-alpine-ranges/metadata.json) together using `spring`, `summer`, `autumn` or `winter`.
 
 ## Terrain
 

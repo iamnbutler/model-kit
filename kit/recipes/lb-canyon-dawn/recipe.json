@@ -1,0 +1,50 @@
+{
+  "id": "lb-canyon-dawn",
+  "name": "Dawn at the red canyon",
+  "category": "Backdrops",
+  "section": "Landscapes",
+  "kind": "scene",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Includes models by Thimblewick.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "creatorModel": "Claude (Opus 5.6)",
+  "source": "builders/models/vistas.py",
+  "provenance": "Original arrangement of Model Kit backdrops.",
+  "description": "Rose-coloured ripples of cloud over the buttes. Place the camera at (0, 5.68, 69.9) m, facing −Z. Keep the sky centred on it and the far clip beyond 288 m.",
+  "tags": [
+    "desert",
+    "canyon",
+    "sky"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "preview": {
+    "position": [
+      0.0,
+      5.68,
+      69.9
+    ],
+    "target": [
+      0,
+      19.79,
+      -10.1
+    ],
+    "fov": 26
+  },
+  "parts": [
+    {
+      "id": "lb-dawn-sky",
+      "translation": [
+        0.0,
+        5.68,
+        69.9
+      ]
+    },
+    {
+      "id": "lb-red-canyon"
+    }
+  ]
+}

@@ -13,7 +13,7 @@ KIT = HERE.parent / "kit"
 
 def source(key):
     if re.fullmatch(r"[a-z0-9-]+", key):
-        for folder, filename in (("originals", "metadata.json"), ("recipes", "recipe.json")):
+        for folder, filename in (("originals", "metadata.json"), ("sourced", "metadata.json"), ("recipes", "recipe.json")):
             path = KIT / folder / key / filename
             if not path.is_file():
                 continue

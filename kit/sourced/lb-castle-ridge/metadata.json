@@ -1,0 +1,43 @@
+{
+  "id": "lb-castle-ridge",
+  "name": "Castle ridge",
+  "category": "Backdrops",
+  "section": "Landscapes",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Includes models by Minebound art team, Thimblewick and World Kit by iamnbutler (adapted by Codex).",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "creatorModel": "Claude (Opus 5.6)",
+  "source": "builders/models/vistas.py",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Rendered from original terrain and CC0 Model Kit models at commit 4385b6d5. No outside images or textures. Inputs: beck-square-elm, beck-square-elm/distant, lb-crabapple/summer-distant, lb-field-poppy, lb-fine-fescue/distant, lb-meadow-spray, lb-pasture-oak, lb-pasture-oak/distant, mb-oxeye-daisies, tw-deep-green-broadleaf, tw-grass-tussock, tw-summer-broadleaf, wk-castle-barracks, wk-castle-standard, wk-church-tower/spire, wk-cob-cottage/distant, wk-corner-turret/tall-drum, wk-crosswing-cottage/distant, wk-curtain-wall, wk-high-wall-tower, wk-longhouse/distant, wk-mage-tower, wk-parish-chapel/distant, wk-round-corner-tower, wk-rubble-cottage/distant, wk-square-wall-tower/hipped, wk-timber-house/distant, wk-tithe-barn/distant, wk-tower-windmill, wk-town-gatehouse.",
+  "description": "Towers and walls on a crag, with a village, windmills and hedged fields below. Look along −Z from (0, 5.68, 69.9) m. The unlit layers slide past each other as the camera moves. Keep within about 10° either side.",
+  "tags": [
+    "castle",
+    "village"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "preview": {
+    "position": [
+      0.0,
+      5.68,
+      69.9
+    ],
+    "target": [
+      0,
+      19.79,
+      -10.1
+    ],
+    "fov": 26
+  }
+}

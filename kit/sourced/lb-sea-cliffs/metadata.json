@@ -1,0 +1,45 @@
+{
+  "id": "lb-sea-cliffs",
+  "name": "Sea cliffs",
+  "category": "Backdrops",
+  "section": "Landscapes",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Includes models by Minebound art team, Thimblewick and World Kit by iamnbutler (adapted by Codex).",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "creatorModel": "Claude (Opus 5.6)",
+  "source": "builders/models/vistas.py",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Rendered from original terrain and CC0 Model Kit models at commit 4385b6d5. No outside images or textures. Inputs: coast-far-sail, coast-headland-scrub/distant, lb-clifftop-pine, lb-clifftop-pine/distant, lb-fine-fescue/distant, lb-moor-heather/distant, mb-fellside-shrub, mb-oxeye-daisies, tw-grass-tussock, wk-lighthouse/red, wk-rubble-cottage/distant.",
+  "notes": "Best within 5° of the starting view. From about 10° to the left a thin gap shows between two stacks, and from 10° to the right the near grass stretches.",
+  "description": "Pale headlands and sea stacks above the surf, with a lighthouse on the nearest point. Look along −Z from (0, 5.68, 69.9) m. The unlit layers slide past each other as the camera moves. Keep within about 5° either side.",
+  "tags": [
+    "cliff",
+    "sea",
+    "lighthouse"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "preview": {
+    "position": [
+      0.0,
+      5.68,
+      69.9
+    ],
+    "target": [
+      0,
+      14.79,
+      -10.1
+    ],
+    "fov": 26
+  }
+}

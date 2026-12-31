@@ -1,0 +1,38 @@
+{
+  "id": "lb-fir-valley",
+  "name": "Fir valley",
+  "category": "Backdrops",
+  "section": "Landscapes",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Includes models by Minebound art team and Thimblewick.",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "creatorModel": "Claude (Opus 5.6)",
+  "source": "builders/models/vistas.py",
+  "provenance": "Rendered from original terrain and CC0 Model Kit models at commit 0348e4f. No outside images or textures. Inputs: lb-blue-spruce, lb-blue-spruce/distant, lb-creeping-juniper/distant, lb-fine-fescue/distant, lb-gneiss-cleft, lb-golden-larch, lb-golden-larch/distant, lb-lupine, lb-moor-heather/distant, lb-silver-fir, lb-silver-fir/distant, lb-tor-of-stones, mb-fellside-pine, mb-fellside-shrub, mb-greywacke-outcrop, mb-oxeye-daisies, tw-grass-tussock, tw-mountain-spruce, tw-silver-birch, tw-standing-crag.",
+  "notes": "Exporting this again keeps the grey wall but gives different hills in front of it.",
+  "description": "A horned grey wall stands in mist above timbered hills and bright pasture. Look along −Z from (0, 5.68, 69.9) m. The unlit layers slide past each other as the camera moves. Keep within about 10° either side.",
+  "tags": [
+    "mountain",
+    "forest",
+    "valley"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "preview": {
+    "position": [
+      0.0,
+      5.68,
+      69.9
+    ],
+    "target": [
+      0,
+      19.79,
+      -10.1
+    ],
+    "fov": 26
+  }
+}

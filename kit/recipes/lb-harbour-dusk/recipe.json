@@ -1,0 +1,50 @@
+{
+  "id": "lb-harbour-dusk",
+  "name": "Dusk over the harbour",
+  "category": "Backdrops",
+  "section": "Landscapes",
+  "kind": "scene",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Includes models by Minebound art team, Thimblewick and World Kit by iamnbutler (adapted by Codex).",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "creatorModel": "Claude (Opus 5.6)",
+  "source": "builders/models/vistas.py",
+  "provenance": "Original arrangement of Model Kit backdrops.",
+  "description": "The last sun on the clouds and the first lamps on the quay. Place the camera at (0, 5.68, 69.9) m, facing −Z. Keep the sky centred on it and the far clip beyond 288 m.",
+  "tags": [
+    "harbour",
+    "town",
+    "sky"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "preview": {
+    "position": [
+      0.0,
+      5.68,
+      69.9
+    ],
+    "target": [
+      0,
+      14.79,
+      -10.1
+    ],
+    "fov": 26
+  },
+  "parts": [
+    {
+      "id": "lb-evening-sky",
+      "translation": [
+        0.0,
+        5.68,
+        69.9
+      ]
+    },
+    {
+      "id": "lb-harbour-town"
+    }
+  ]
+}

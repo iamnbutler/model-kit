@@ -1,0 +1,36 @@
+{
+  "id": "lb-aurora-sky",
+  "name": "Northern lights",
+  "category": "Backdrops",
+  "section": "Skies",
+  "kind": "model",
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "creatorModel": "Claude (Opus 5.6)",
+  "source": "builders/models/skies.py",
+  "provenance": "Original clouds, light and colour computed for Model Kit. No outside images or textures.",
+  "description": "Green curtains fold across the stars, violet at their tips. Their rays draw together overhead. Centre the 288 m radius dome on the camera, facing −Z. Turn off shadow casting and set the far clip beyond 288 m.",
+  "tags": [
+    "sky",
+    "aurora"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "preview": {
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      42.4475,
+      -100
+    ],
+    "fov": 46
+  }
+}

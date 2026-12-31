@@ -1,0 +1,44 @@
+{
+  "id": "lb-harbour-town",
+  "name": "Harbour town",
+  "category": "Backdrops",
+  "section": "Landscapes",
+  "kind": "model",
+  "origin": "adaptation",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Includes models by Minebound art team, Thimblewick and World Kit by iamnbutler (adapted by Codex).",
+  "license": "CC0-1.0",
+  "createdFor": "Model Kit",
+  "creatorModel": "Claude (Opus 5.6)",
+  "source": "builders/models/vistas.py",
+  "references": [
+    "https://world-kit.iamnbutler.workers.dev/",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "sourcedInputs": [
+    "model"
+  ],
+  "provenance": "Rendered from original terrain and CC0 Model Kit models at commit 0348e4f. No outside images or textures. Inputs: beck-gas-standard, beck-river-inn/distant, beck-square-elm/distant, coast-belfry/distant, coast-column-cypress/distant, coast-far-sail, coast-lemon-tree/distant, coast-pensione/distant, coast-pensione/ochre, coast-pensione/rose, lb-glacial-erratic, lb-gneiss-cleft, lb-silver-fir/distant, mb-greywacke-outcrop, town-apartments, town-villa, tw-apricot-terrace-house/distant, tw-blue-gable-cottage, tw-clock-tower-town-hall/distant, tw-copper-dome-observatory/distant, tw-corner-terrace-house/distant, tw-cream-terrace-house/distant, tw-deep-green-broadleaf, tw-forest-cottage, tw-honey-terrace-house/distant, tw-ochre-slate-terrace/distant, tw-ochre-tile-terrace/distant, tw-plum-gable-cottage, tw-red-gable-cottage, tw-teal-door-terrace/distant, tw-teal-shutter-terrace/distant, tw-terracotta-gable-cottage, wk-canopy-trader, wk-castle-cog, wk-fishing-boat, wk-granite-quay, wk-kestrel, wk-lighthouse/red, wk-merchantman, wk-parish-chapel/distant, wk-round-corner-tower, wk-slender-bell-tower.",
+  "notes": "Exporting this again gives a similar scene with small differences.",
+  "description": "Houses climb a hill above moored ships as the lamps come on. The windows shine in the water. Look along −Z from (0, 5.68, 69.9) m. The unlit layers slide past each other as the camera moves. Keep within about 10° either side.",
+  "tags": [
+    "harbour",
+    "town"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "preview": {
+    "position": [
+      0.0,
+      5.68,
+      69.9
+    ],
+    "target": [
+      0,
+      14.79,
+      -10.1
+    ],
+    "fov": 26
+  }
+}
