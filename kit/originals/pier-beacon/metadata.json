@@ -18,10 +18,14 @@
     "glass"
   ],
   "source": "Astral",
-  "provenance": "Selected a single fitting before the scene batches are joined. Shapes and finishes come from the original drawing. Removed all scene placement, lighting and effects.",
+  "provenance": "Selected a single fitting before the scene batches are joined. Shapes and finishes come from the original drawing. Removed all scene placement, lighting and effects. Remodelled with rounded forms and painted detail. Editable source in builders/models/brassware.py.",
   "preview": {
     "azimuth": 28,
     "elevation": 15
   },
-  "license": "CC0-1.0"
+  "license": "CC0-1.0",
+  "creatorModel": "5.6 Opus",
+  "styles": [
+    "stylized"
+  ]
 }
