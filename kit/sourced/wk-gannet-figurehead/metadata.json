@@ -17,7 +17,7 @@
   ],
   "description": "A carved woman in blue and gilt with a seabird perched on her arm, salvaged from the bow of Gannet.",
   "createdFor": "Model Kit",
-  "creatorModel": "Codex (GPT-6)",
+  "creatorModel": "5.6 Opus",
   "summary": "Adapted from World Kit. A carved woman in blue and gilt with a seabird perched on her arm, salvaged from the bow of Gannet.",
   "credit": "World Kit by iamnbutler. Adaptation by Codex for Model Kit.",
   "source": "World Kit",
@@ -28,7 +28,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. figurehead_a. Restored the carved surface, picked out the eyes and sash, and mounted the leaning stem on a painted plinth. New finishes and contact shading. Editable in builders/models/maritime.py.",
+  "provenance": "World Kit 1.7.0 exports under CC0 1.0 per LICENSE-ASSETS. figurehead_a. Kept the pose and the painted plinth, and rebuilt the face, hands and gannet. Added a nameboard. Remodelled with rounded forms and painted detail. Editable source in builders/models/menagerie.py.",
   "notes": "Origin · Base of the plinth. Front · Faces −Z. Back · Set 0.42 m out from a wall on +Z.",
   "preview": {
     "azimuth": 156,
