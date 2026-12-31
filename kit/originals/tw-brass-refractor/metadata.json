@@ -14,18 +14,18 @@
     "glass"
   ],
   "styles": [
-    "low-poly",
     "stylized"
   ],
-  "description": "Brass refractor with a bottom-centre pivot. 348 × 353.8 × 348 cm (width, height, depth).",
+  "description": "Brass refractor with a bottom-centre pivot. 342.2 × 350.5 × 342.2 cm (width, height, depth).",
   "credit": "Thimblewick workshop",
   "source": "Thimblewick",
-  "provenance": "Original procedural geometry and colours. Static pose.",
+  "provenance": "Original procedural geometry and colours. Static pose. Remodelled with rounded forms and painted detail. Editable source in builders/models/brassware.py.",
   "preview": {
     "azimuth": 26,
     "elevation": 22
   },
   "license": "CC0-1.0",
   "createdFor": "Thimblewick",
-  "summary": "Original procedural shape and colours."
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "5.6 Opus"
 }
