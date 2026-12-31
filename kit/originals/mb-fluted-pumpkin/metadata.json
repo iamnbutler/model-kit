@@ -12,11 +12,15 @@
   ],
   "description": "A ribbed orange squash with a crooked green stalk. Pivot at the ground.",
   "license": "CC0-1.0",
-  "provenance": "Original fluted surface of revolution and carved stalk with vertex pigments.",
+  "provenance": "Original fluted surface of revolution and carved stalk with vertex pigments. Remodelled with rounded forms and painted detail. Editable source in builders/models/larder.py.",
   "kind": "model",
   "origin": "original",
   "scale": "Metres, Y up.",
   "createdFor": "Minebound",
   "source": "Minebound · Valley",
-  "credit": "Minebound art team"
+  "credit": "Minebound art team",
+  "creatorModel": "5.6 Opus",
+  "styles": [
+    "stylized"
+  ]
 }
