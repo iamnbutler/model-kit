@@ -14,13 +14,12 @@
     "glass"
   ],
   "styles": [
-    "low-poly",
     "stylized"
   ],
-  "description": "Hanging path lantern with a bottom-centre pivot. 44.1 × 140.5 × 20 cm (width, height, depth).",
+  "description": "Hanging path lantern with a bottom-centre pivot. 45.3 × 140.5 × 19.2 cm (width, height, depth).",
   "source": "Isometric world studies",
   "credit": "Original miniature studies, opus-5-5",
-  "provenance": "Procedural geometry and colours. Static pose, with scene animation and light effects removed.",
+  "provenance": "Procedural geometry and colours. Static pose, with scene animation and light effects removed. Remodelled with rounded forms and painted detail. Editable source in builders/models/brassware.py.",
   "preview": {
     "azimuth": 26,
     "elevation": 21
@@ -28,5 +27,5 @@
   "license": "CC0-1.0",
   "createdFor": "Isometric world studies",
   "summary": "Original procedural shape and colours.",
-  "creatorModel": "5.5 Opus"
+  "creatorModel": "5.6 Opus"
 }
