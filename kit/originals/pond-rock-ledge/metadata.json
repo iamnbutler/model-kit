@@ -10,8 +10,8 @@
   "scale": "Metres, Y up.",
   "source": "Twitter",
   "credit": "Twitter workshop",
-  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
-  "notes": "One continuous shape replaces the stacked rocks. A shallow slope under the upper edge supports both a reed clump and ford stones. Place on a bed roughly 600 mm below water. Extend the base into the bed. The top is intentionally submerged.",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs. Remodelled with rounded forms and painted detail. Editable source in builders/models/quayside.py.",
+  "notes": "A cut slab stands on a low apron. A shallow slope under the upper edge supports both a reed clump and ford stones. Place on a bed roughly 600 mm below water. Extend the base into the bed. The top is intentionally submerged.",
   "name": "Pond rock ledge",
   "description": "An asymmetric submerged outcrop with a worn seat for reeds, a low apron and a slanting seam in the rock.",
   "preview": {
@@ -29,5 +29,9 @@
     "Facing": "Apron extends toward +X",
     "Top": "About 68 mm below the origin",
     "Foot": "666 mm below the origin"
-  }
+  },
+  "creatorModel": "5.6 Opus",
+  "styles": [
+    "stylized"
+  ]
 }
