@@ -19,7 +19,9 @@
   --control: #787974;
   --mono: ui-monospace, 'SF Mono', Menlo, monospace;
   --rail-width: clamp(164px, 14.5vw, 194px);
-  --head-height: max(46px, 2.8rem);
+  --control-min: 20px;
+  --tool-size: max(var(--control-min), 1.5rem);
+  --head-height: calc(var(--tool-size) + 0.75rem);
   --gutter: clamp(12px, 1.4vw, 22px);
   --gap: clamp(10px, 0.95vw, 16px);
   --side-width: clamp(300px, 26vw, 358px);
@@ -74,6 +76,20 @@ input {
   background: none;
   padding: 0;
 }
+/* Padding follows the text's x-height. Keep the same floor on touch and desktop. */
+:where(
+  button, select, .action, .text-button, .usage a, #home-link,
+  #parts a, #budget summary, #license, #references a, #help a
+) {
+  min-height: var(--control-min);
+  min-width: var(--control-min);
+}
+button,
+select,
+.action,
+.text-button {
+  line-height: 1.25;
+}
 button {
   user-select: none;
   -webkit-user-select: none;
@@ -117,14 +133,14 @@ svg {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  gap: 8px;
-  border-radius: 8px;
+  gap: 0.5em;
+  border-radius: 6px;
   font-weight: 550;
   color: var(--body);
 }
 .icon-button {
-  width: 29px;
-  height: 29px;
+  width: var(--tool-size);
+  height: var(--tool-size);
   flex: none;
 }
 .icon-button:enabled:hover,
@@ -140,8 +156,7 @@ svg {
   color: var(--accent);
 }
 .action {
-  min-height: 33px;
-  padding: 4px 11px;
+  padding: 0.65ex 0.8em;
   color: var(--ink);
   background: var(--paper);
   box-shadow: inset 0 0 0 1px var(--control);
@@ -174,14 +189,13 @@ svg {
   display: flex;
   align-items: center;
   gap: 2px;
-  padding: 3px;
+  padding: 2px;
   background: var(--soft);
-  border-radius: 9px;
+  border-radius: 7px;
 }
 .segmented button,
 #facets .segmented label {
   color: var(--muted);
-  min-height: 25px;
   border-radius: 5px;
 }
 .segmented button:hover,
@@ -281,7 +295,7 @@ kbd {
   min-width: 0;
   gap: 6px;
   padding: 0 8px;
-  height: max(32px, 1.6rem);
+  height: calc(var(--tool-size) + 0.25rem);
   border-radius: 7px;
   background: var(--paper);
   box-shadow: inset 0 0 0 1px var(--control);
@@ -367,8 +381,7 @@ nav button {
   width: 100%;
   align-items: center;
   gap: 5px;
-  min-height: 26px;
-  padding: 4px 9px;
+  padding: 0.5ex 9px;
   font-size: 0.8125rem;
   font-weight: 450;
   letter-spacing: -0.07px;
@@ -426,8 +439,6 @@ nav .label,
 }
 .usage button {
   color: var(--muted);
-  width: 27px;
-  height: 27px;
 }
 .usage button:hover {
   background: var(--selected);
@@ -524,7 +535,7 @@ nav .label,
 }
 #sort-panel,
 #filter-panel {
-  --row: max(28px, 1.75rem);
+  --row: var(--tool-size);
   position: absolute;
   z-index: 3;
   right: var(--gutter);
@@ -1212,7 +1223,6 @@ nav .label,
 }
 #warning button {
   margin-inline-start: 0.5em;
-  min-height: 24px;
   color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -1228,7 +1238,7 @@ nav .label,
 }
 .inspect-head {
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  padding: 0 24px;
+  padding: 0 var(--gutter);
 }
 .inspect-head .tools {
   justify-self: end;
@@ -1252,7 +1262,7 @@ nav .label,
   font-size: 0.8125rem;
   font-weight: 530;
   border: 1px solid var(--control);
-  padding: 7px 32px 7px 11px;
+  padding: 0.45ex 28px 0.45ex 8px;
   background: var(--rail);
   border-radius: 8px;
   text-overflow: ellipsis;
@@ -1267,7 +1277,7 @@ nav .label,
 }
 .back {
   justify-self: start;
-  padding: 7px 11px 7px 7px;
+  padding: 0.5ex 0.6em 0.5ex 0.4em;
   color: var(--ink);
 }
 .pagination {
@@ -1348,7 +1358,7 @@ nav .label,
   display: none;
 }
 .stage-tools {
-  --offset: 22px;
+  --offset: var(--gutter);
 }
 .stage-tools > * {
   position: absolute;
@@ -1365,7 +1375,7 @@ nav .label,
 #materials button {
   font-size: 0.75rem;
   font-weight: 540;
-  padding: 0 12px;
+  padding: 0.5ex 0.7em;
   color: var(--body);
 }
 #materials button[aria-pressed='true'] {
@@ -1493,8 +1503,8 @@ nav .label,
   left: 50%;
   bottom: var(--offset);
   transform: translateX(-50%);
-  border-radius: 12px;
-  padding: 5px;
+  border-radius: 8px;
+  padding: 2px;
   gap: 2px;
   border: 1px solid #11111107;
 }
@@ -1503,7 +1513,8 @@ nav .label,
   color: var(--accent);
 }
 .dock .rule {
-  margin: 0 4px;
+  height: 1em;
+  margin: 0 3px;
 }
 .dock svg,
 .stage-actions svg {
@@ -1511,9 +1522,9 @@ nav .label,
 }
 #scale {
   left: var(--offset);
-  bottom: calc(var(--offset) + 5px);
+  bottom: var(--offset);
   color: var(--body);
-  padding: 7px 9px;
+  padding: 3px 6px;
   border-radius: 7px;
   background: color-mix(in srgb, var(--soft) 88%, transparent);
   display: grid;
@@ -1538,7 +1549,7 @@ nav .label,
   gap: 3px;
   max-width: 1000px;
   margin: auto;
-  padding: 13px clamp(15px, 2vw, 28px) 10px;
+  padding: 0.75ex var(--gutter);
 }
 #play {
   margin-right: 4px;
@@ -1575,12 +1586,11 @@ nav .label,
 }
 #clip {
   appearance: none;
-  min-height: 26px;
   max-width: 100%;
   border: 0;
   background: var(--soft);
   border-radius: 5px;
-  padding: 3px 28px 3px 8px;
+  padding: 0.5ex 28px 0.5ex 8px;
 }
 #clip-time {
   flex: none;
@@ -1591,7 +1601,7 @@ nav .label,
 #lod-slider {
   display: block;
   width: 100%;
-  height: 24px;
+  height: var(--control-min);
   margin: 0;
   cursor: pointer;
   accent-color: var(--accent);
@@ -1652,7 +1662,7 @@ nav .label,
 .name-row {
   margin-top: 10px;
   display: flex;
-  align-items: start;
+  align-items: center;
   gap: 9px;
 }
 #name {
@@ -1662,9 +1672,6 @@ nav .label,
   letter-spacing: -0.5px;
   font-weight: 650;
   line-height: 1.13;
-}
-#save {
-  margin: -3px -7px 0 0;
 }
 #save svg {
   width: 20px;
@@ -1756,7 +1763,7 @@ nav .label,
   display: flex;
   align-items: center;
   gap: 10px;
-  min-height: 48px;
+  padding-block: 0.5ex;
   color: var(--ink);
   font-size: 0.75rem;
   font-weight: 540;
@@ -1942,8 +1949,7 @@ nav .label,
   background: var(--soft);
 }
 button.state-row {
-  min-height: 30px;
-  padding: 4px 6px;
+  padding: 0.6ex 6px;
   color: var(--body);
   border-radius: 5px;
 }
@@ -2012,7 +2018,7 @@ button.state-row[aria-pressed='true'] span:first-child:before {
   flex-wrap: wrap;
   align-items: center;
   gap: 7px;
-  padding: 10px var(--pad);
+  padding: 1ex var(--pad);
   bottom: 0;
   position: sticky;
   z-index: 2;
@@ -2021,7 +2027,7 @@ button.state-row[aria-pressed='true'] span:first-child:before {
 }
 .detail-actions > * {
   flex: 1 1 auto;
-  padding: 4px 9px;
+  padding-inline: 0.65em;
   overflow-wrap: anywhere;
 }
 #help {
@@ -2105,7 +2111,6 @@ button.state-row[aria-pressed='true'] span:first-child:before {
 /* Narrow workspaces */
 @media (max-width: 799px) {
   :root {
-    --head-height: max(52px, 2.8rem);
     --side-width: 307px;
   }
   #library {
@@ -2128,7 +2133,6 @@ button.state-row[aria-pressed='true'] span:first-child:before {
     padding: 0 0 0 8px;
   }
   #home-link {
-    min-height: 36px;
     margin-right: 8px;
   }
   #menu {
@@ -2172,8 +2176,7 @@ button.state-row[aria-pressed='true'] span:first-child:before {
   }
 
   #scale {
-    bottom: 82px;
-    left: 15px;
+    bottom: calc(var(--offset) + var(--tool-size) + 1rem);
   }
   .stage-tools {
     --offset: 15px;
@@ -2183,9 +2186,6 @@ button.state-row[aria-pressed='true'] span:first-child:before {
   }
   #name {
     font-size: 1.25rem;
-  }
-  #materials button {
-    padding: 0 10px;
   }
   .dimensions dd {
     font-size: 0.8125rem;
@@ -2206,7 +2206,6 @@ button.state-row[aria-pressed='true'] span:first-child:before {
   }
   :root {
     --gutter: 11px;
-    --head-height: max(52px, 2.8rem);
   }
   .brand {
     gap: 3px;
@@ -2290,15 +2289,6 @@ button.state-row[aria-pressed='true'] span:first-child:before {
   }
   .stage-tools {
     --offset: 11px;
-  }
-  #scale {
-    bottom: 68px;
-  }
-  .dock {
-    padding: 3px;
-  }
-  .detail-actions {
-    padding-block: 11px;
   }
   .detail-actions > * {
     flex-grow: 1;
@@ -2468,7 +2458,7 @@ button.state-row[aria-pressed='true'] span:first-child:before {
 }
 #parts a {
   color: var(--body);
-  padding: 5px 0;
+  padding: 0.5ex 0;
   font-size: 0.75rem;
   display: flex;
   justify-content: space-between;
@@ -2596,13 +2586,6 @@ ul {
 #parts a {
   align-items: center;
 }
-.usage a,
-#parts a,
-#license,
-#references a,
-.text-button {
-  min-height: 24px;
-}
 #references a,
 #license,
 .usage a {
@@ -2646,9 +2629,6 @@ ul {
 .stats dd {
   min-width: 0;
 }
-.name-row {
-  align-items: center;
-}
 #details .terms > a,
 #references a,
 .origin a {
@@ -2658,78 +2638,21 @@ ul {
 .asset:has(.variants) .source-badge {
   justify-self: end !important;
 }
-@media (pointer: coarse), (max-width: 799px) {
-  #sort-panel,
-  #filter-panel {
-    --row: max(44px, 2rem);
-    --visible-tags: 4;
-  }
-  #facets select {
-    font-size: 1rem;
-  }
-  #search,
-  .search {
-    height: max(44px, 1.6rem);
-  }
-  .search {
-    gap: 4px;
-  }
+@media (pointer: coarse) {
+  #facets select,
   .search input {
     font-size: 1rem;
   }
-  #scope-tabs,
-  .brand,
-  .usage {
-    gap: 0;
-  }
-  .icon-button,
-  nav button,
-  #materials button,
-  .segmented .icon-button,
-  .action,
-  .back,
-  .text-button,
-  .usage a,
-  #parts a,
-  button.state-row,
-  #budget summary,
-  #license,
-  #references a,
-  #clip,
-  #scrub,
-  #lod-slider,
-  .lod-options button,
-  #scene,
-  #help a,
-  #warning button,
-  .variants {
-    min-height: 44px;
-    min-width: 44px;
+}
+@media (max-width: 799px) {
+  .search {
+    gap: 4px;
   }
   #help a {
     max-width: 100%;
   }
-  .asset .star {
-    right: 0;
-    top: 0;
-    background: none;
-  }
-  .asset .star svg {
-    width: 27px;
-    height: 27px;
-    padding: 5px;
-    border-radius: 50%;
-    background: var(--paper);
-  }
-  .list .asset .star {
-    top: calc(50% - 22px);
-    right: 0;
-  }
   .toolbar {
     gap: 4px;
-  }
-  #scope-tabs button {
-    padding-block: 6px;
   }
   #filters .usage {
     padding-left: 5px;
@@ -2738,17 +2661,16 @@ ul {
     gap: 5px;
   }
   .name-row {
-    margin-top: 0;
+    margin-top: 0.6ex;
   }
   #category {
     justify-content: flex-start;
   }
   #details {
     --pad: 14px;
-    scroll-padding-bottom: 76px;
   }
   .detail-body {
-    padding-top: 4px;
+    padding-top: 1ex;
   }
   #state-picker {
     margin: 5px 0;
@@ -2756,31 +2678,8 @@ ul {
   #budget {
     margin-top: 0;
   }
-  #save {
-    margin: 0 -8px 0 0;
-  }
-  #materials {
-    padding: 1px;
-    gap: 0;
-  }
   #materials button {
-    padding-inline: 7px;
-  }
-  .dock {
-    padding: 2px;
-    gap: 0;
-  }
-  .dock .rule {
-    margin-inline: 3px;
-  }
-  #scale {
-    bottom: 70px;
-  }
-  #parts {
-    max-height: 252px;
-  }
-  .action {
-    padding-block: 6px;
+    padding-inline: 0.6em;
   }
   #license,
   #references a,
@@ -2788,8 +2687,7 @@ ul {
     margin-top: 3px;
   }
   .player {
-    padding: 5px 8px;
-    gap: 0;
+    padding-inline: 8px;
   }
   .player .track {
     margin-left: 5px;
@@ -2811,11 +2709,6 @@ ul {
   }
   .origin br {
     display: none;
-  }
-  @media (max-width: 719px) {
-    .list .asset-link {
-      grid-template-columns: 47px minmax(0, 1fr) auto 44px;
-    }
   }
 }
 @media (max-width: 719px) {
@@ -2848,7 +2741,7 @@ ul {
     padding-inline: 6px;
   }
   .inspect-head {
-    grid-template-columns: minmax(0, 1fr) auto minmax(44px, 1fr);
+    grid-template-columns: minmax(0, 1fr) auto minmax(var(--tool-size), 1fr);
   }
   .inspect-head .back {
     padding: 3px 6px 3px 3px;
@@ -2873,9 +2766,6 @@ ul {
   #clip-name {
     font-size: 0.75rem;
   }
-  .detail-actions {
-    padding-block: 8px;
-  }
 }
 @media (max-width: 370px) {
   .breadcrumb .back span {
@@ -2894,7 +2784,7 @@ ul {
     grid-template-columns: repeat(auto-fill, minmax(min(8.3125rem, 100%), 1fr));
   }
   .list .asset-link {
-    grid-template-columns: 44px minmax(0, 1fr) 44px;
+    grid-template-columns: 44px minmax(0, 1fr) 28px;
     grid-template-areas: 'thumb name .' 'thumb category .' 'thumb rights .';
   }
   .list .asset .permission {
@@ -2976,10 +2866,10 @@ ul {
     display: none;
   }
 }
-/* Leave space for five 44px targets beside the action buttons. */
+/* Stack the camera actions on short rows. */
 @container surface (19rem <= width < 23rem) {
   .stage-actions {
-    --actions-width: 50px;
+    --actions-width: calc(var(--tool-size) + 6px);
     flex-direction: column;
   }
 }
@@ -2987,7 +2877,8 @@ ul {
 @container surface (width < 31rem) {
   .player:has(#clip:not([hidden])) {
     display: grid;
-    grid-template-columns: repeat(3, 44px) minmax(0, 1fr);
+    grid-template-columns: repeat(3, max(var(--tool-size), 1.875rem)) minmax(0, 1fr);
+    justify-items: center;
     column-gap: 0;
     row-gap: 0;
   }
