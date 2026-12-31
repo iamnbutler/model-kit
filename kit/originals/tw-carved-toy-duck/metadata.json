@@ -13,18 +13,18 @@
     "wood"
   ],
   "styles": [
-    "low-poly",
     "stylized"
   ],
-  "description": "Carved toy duck with a bottom-centre pivot. 58.7 × 41.5 × 26 cm (width, height, depth).",
+  "description": "Carved toy duck with a bottom-centre pivot. 57.8 × 41.2 × 26 cm (width, height, depth).",
   "credit": "Thimblewick workshop",
   "source": "Thimblewick",
-  "provenance": "Original procedural geometry and colours. Static pose.",
+  "provenance": "Original procedural geometry and colours. Static pose. Remodelled with rounded forms and painted detail. Editable source in builders/models/menagerie.py.",
   "preview": {
     "azimuth": 26,
     "elevation": 22
   },
   "license": "CC0-1.0",
   "createdFor": "Thimblewick",
-  "summary": "Original procedural shape and colours."
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "5.6 Opus"
 }
