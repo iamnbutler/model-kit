@@ -30,7 +30,7 @@
   "sourcedInputs": [
     "model"
   ],
-  "provenance": "Adapted from World Kit 1.7.0 (camp_hearth_a). Shaped each fieldstone, hung a full pot from an iron tripod and gave the flame tips and coals a separate emissive material. Editable source in builders/models/encampment.py.",
+  "provenance": "Adapted from World Kit 1.7.0 (camp_hearth_a). Shaped each fieldstone, hung a full pot from an iron tripod and gave the flame tips and coals a separate emissive material. Remodelled with rounded forms and painted detail. Editable source in builders/models/quayside.py.",
   "preview": {
     "azimuth": -152,
     "elevation": 19
@@ -52,5 +52,6 @@
       "name": "Cold",
       "description": "The fire has gone out. The cooking pot still hangs over the dark logs."
     }
-  ]
+  ],
+  "creatorModel": "5.6 Opus"
 }
