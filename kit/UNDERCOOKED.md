@@ -9,6 +9,8 @@ Start with [the tavern](https://model-kit.nate.rip/#inn-tavern) or [download the
 - `kit/originals/` holds individual models. `kit/recipes/` gives the placement of each part by ID. Keep the original pivots. Translations are in metres, Y is up and the figures face +Z.
 - `rig/` contains the optional Blender and FBX versions of the player, a rigged scarf, paint maps and pose data. Credits are in `CREDITS.txt` and the license text is in `kit/LICENSE-CC0.txt`.
 
+For each individual model state, `manifest.json` lists animation durations in `clipSeconds` and attachment points in `sockets`. Each socket has a parent node, a `local` matrix relative to that parent and a `rest` matrix in model space. Both use glTF column order, with XYZ translation at indices 12 to 14. For example, read the `serve` socket on `inn-counter` to place a dish. For a moving attachment like the innkeeper's hat, use its parent and local transform.
+
 ## Dress the innkeeper
 
 Browse the [assembled outfits](https://model-kit.nate.rip/?scope=assemblies&q=Undercooked&tag=costume). Each of the 24 costumes and the tavern cook's starter set has its own GLB under `assembled/inn-outfit-*.glb`. Use these to try a look or play its accessory clips. Use the individual pieces for a character that changes clothes.

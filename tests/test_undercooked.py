@@ -177,6 +177,12 @@ class UndercookedTests(unittest.TestCase):
                     for v in catalog.views(self.rows[key]):
                         expected.update(p["id"] for p in v.get("parts", []))
                 self.assertEqual(set(index), expected)
+                hat = index["inn-player"]["states"]["carry"]["sockets"]["hat"]
+                self.assertEqual(hat["parent"], "Head")
+                self.assertEqual(hat["rest"], list(frames(self.read("inn-player", "carry"))["hat"]))
+                clips = index["inn-wear-tentacles"]["states"]["default"]["clipSeconds"]
+                self.assertAlmostEqual(clips["Stride"], 0.8, places=5)
+                self.assertAlmostEqual(clips["Curl"], 3.2, places=5)
                 for key, data in index.items():
                     self.assertEqual(data["license"], "CC0-1.0")
                     self.assertIn(data["metadata"], names)

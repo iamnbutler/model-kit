@@ -4,6 +4,8 @@ import zipfile
 
 import catalog
 import downloads
+from bounds import IDENTITY, multiply, transform
+from glb import check_glb
 
 URL = "/downloads/undercooked.zip"
 RIG = (
@@ -18,6 +20,32 @@ RIG = (
 
 def included(row):
     return row.get("createdFor") == "Undercooked · Dungeon tavern set"
+
+
+def model_info(path):
+    """Read attachment points and clip lengths from the selected GLB, including posed states."""
+    with catalog.regular(path).open("rb") as file:
+        doc = check_glb(file)
+    joints = {i for skin in doc.get("skins", []) for i in skin["joints"]}
+    sockets = {}
+
+    def visit(index, parent, matrix):
+        node = doc["nodes"][index]
+        local = transform(node)
+        rest = multiply(matrix, local)
+        # Kit sockets are named, empty leaf nodes. A joint at the end of a bone chain is not a socket.
+        if node.get("name") and "mesh" not in node and not node.get("children") and index not in joints:
+            sockets[node["name"]] = {"parent": parent, "local": local, "rest": rest}
+        for child in node.get("children", []):
+            visit(child, node.get("name"), rest)
+
+    for root in doc["scenes"][doc.get("scene", 0)]["nodes"]:
+        visit(root, None, IDENTITY)
+    clips = {
+        clip["name"]: max(doc["accessors"][s["input"]]["max"][0] for s in clip["samplers"])
+        for clip in doc.get("animations", [])
+    }
+    return {"sockets": sockets, "clipSeconds": clips}
 
 
 def bundle(rows, output):
@@ -64,9 +92,11 @@ def bundle(rows, output):
                     suffix = "-" + view["state"] if catalog.alternate(view) else ""
                     glb = "assembled/" + key + suffix + ".glb"
                     add(glb, downloads.payload(rows, view))
-                entry["states"][view.get("state", "default")] = {
+                state = entry["states"][view.get("state", "default")] = {
                     "glb": glb,
                     "preview": catalog.preview_path(view).relative_to(catalog.ROOT).as_posix(),
                 }
+                if row["kind"] == "model":
+                    state.update(model_info(catalog.glb_path(view)))
         add("manifest.json", catalog.encode(index))
         add("CREDITS.txt", "\n\n".join(downloads.credit(r) for r in selection.values()) + "\n")
