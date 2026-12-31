@@ -9,7 +9,7 @@
     "swallow"
   ],
   "styles": [
-    "low-poly"
+    "stylized"
   ],
   "description": "A small fork-tailed bird gliding toward +X. Bank the whole body for turns.",
   "origin": "original",
@@ -18,7 +18,7 @@
   "createdFor": "Thimblewick",
   "scale": "Metres, Y up.",
   "license": "CC0-1.0",
-  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets.",
+  "provenance": "Thimblewick. Original geometry and procedural finishes. No outside assets. Remodelled with rounded forms and painted detail. Editable source in builders/models/menagerie.py.",
   "preview": {
     "azimuth": 32,
     "elevation": 38
@@ -40,5 +40,6 @@
       "name": "Beating wings",
       "description": "Three beats, a glide, then two beats in a 2.4 second loop. Shoulder and wrist bend independently. Move the bird along +X."
     }
-  ]
+  ],
+  "creatorModel": "5.6 Opus"
 }
