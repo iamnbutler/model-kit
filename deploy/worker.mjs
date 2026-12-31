@@ -29,7 +29,7 @@ export async function identity(request, keySet = keys) {
 }
 
 // A warm isolate only checks the ETag. No per-image map download or TTL during a switch.
-let cached, archive
+let cached
 async function snapshot(bucket) {
   const last = cached
   const object = await bucket.get(current, last && { onlyIf: { etagDoesNotMatch: last.etag } })
@@ -104,9 +104,9 @@ const types = {
 }
 
 // Only read the requested range, even across block boundaries in the full ZIP.
-async function read(bucket, parts, offset, length, legacy) {
+async function read(bucket, parts, offset, length) {
   const get = (part, offset, length) =>
-    bucket.get(legacy ? part : blocks + part, { range: { offset, length } })
+    bucket.get(blocks + part, { range: { offset, length } })
   if (!length) return null
   if (parts.length === 1) return (await get(parts[0], offset, length)).body
   const { readable, writable } = new FixedLengthStream(length)
@@ -125,7 +125,7 @@ async function read(bucket, parts, offset, length, legacy) {
   return readable
 }
 
-async function file(request, bucket, path, [digest, size, offset, ...parts], legacy) {
+async function file(request, bucket, path, [digest, size, offset, ...parts]) {
   const type = path.split('.').pop()
   const etag = '"' + digest + '"'
   const headers = {
@@ -156,7 +156,7 @@ async function file(request, bucket, path, [digest, size, offset, ...parts], leg
   }
   const length = end - start + 1
   headers['Content-Length'] = length
-  const body = request.method === 'HEAD' ? null : await read(bucket, parts, offset + start, length, legacy)
+  const body = request.method === 'HEAD' ? null : await read(bucket, parts, offset + start, length)
   return new Response(body, { status, headers })
 }
 
@@ -173,12 +173,7 @@ export default {
     if (path === '/version.json' && sha) {
       return reply(200, request.method === 'HEAD' ? null : JSON.stringify({ sha }), { 'Content-Type': 'application/json' })
     }
-    if (files[path]) return file(request, bucket, path, files[path], false)
-    // Preserve the previous public downloads and thumbnails outside automatic cleanup.
-    if (!sha || path === '/manifest.json' || /^\/(packs\/[a-f0-9]{64}\.zip|downloads\/model-kit-[\w.-]+\.zip|kit\/previews\/[^/]+\.webp)$/.test(path)) {
-      archive ??= await (await bucket.get('gallery/archive/index.json')).json()
-      if (archive[path]) return file(request, bucket, path, archive[path], true)
-    }
+    if (files[path]) return file(request, bucket, path, files[path])
     return reply(404)
   },
 }

@@ -49,6 +49,7 @@ test('a complete, current snapshot switches the version and files together', asy
       return { etag }
     },
     async get(key, { onlyIf, range } = {}) {
+      assert.notEqual(key, 'gallery/archive/index.json')
       const data = objects.get(key)
       if (!data) return null
       if (onlyIf?.etagDoesNotMatch === etag) return { etag }
@@ -59,16 +60,29 @@ test('a complete, current snapshot switches the version and files together', asy
   }
   const get = (path, headers) => worker.fetch(new Request(origin + path, { headers }), { ARCHIVES: bucket })
   const post = (sha, base, block) => {
-    const files = Object.fromEntries(['/index.html', '/catalog.json', '/featured.json', '/downloads/model-kit.zip']
+    const files = Object.fromEntries(['/index.html', '/catalog.json', '/featured.json', '/downloads/model-kit.zip',
+      '/packs/lb-canal-houseboat/near.zip', '/kit/originals/lb-canal-houseboat/preview.webp']
       .map(path => [path, [block, 4, 1, block]]))
     const body = JSON.stringify({ sha, base, files })
     return publish(new Request(url, { method: 'POST', body }), bucket, sha)
   }
+  assert.equal((await get('/')).status, 404)
   const next = 'b'.repeat(40)
   assert.equal((await post(sha, null, newer)).status, 400)
   assert.equal((await post(sha, null, key)).status, 200)
   assert.equal((await get('/')).headers.get('Content-Type'), 'text/html; charset=utf-8')
   assert.equal(await (await get('/')).text(), 'ello')
+  for (const path of ['/manifest.json', '/packs/' + key + '.zip',
+    '/downloads/model-kit-v1.zip', '/kit/previews/lb-canal-houseboat.webp']) {
+    assert.equal((await get(path)).status, 404)
+  }
+  for (const path of ['/catalog.json', '/featured.json', '/packs/lb-canal-houseboat/near.zip',
+    '/kit/originals/lb-canal-houseboat/preview.webp']) {
+    assert.equal(await (await get(path)).text(), 'ello')
+  }
+  const manifest = await publish(new Request(url), bucket, sha)
+  assert.equal(manifest.status, 200)
+  assert.equal((await manifest.json()).sha, sha)
   const kit = await get('/downloads/model-kit.zip', { Range: 'bytes=1-2' })
   assert.equal(kit.status, 206)
   assert.equal(kit.headers.get('Content-Range'), 'bytes 1-2/4')
