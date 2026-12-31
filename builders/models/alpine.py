@@ -170,6 +170,7 @@ def make(add):
         sky[0],
         partial(Backdrop, 0, True),
         CLOUD_VIEW,
+        section='Skies',
         base=('spring', 'Spring'),
         states=variants(sky, True),
     )
@@ -181,6 +182,7 @@ def make(add):
         ranges[0],
         partial(Backdrop, 0, False),
         LOOKOUT,
+        section='Landscapes',
         base=('spring', 'Spring'),
         states=variants(ranges, False),
     )
@@ -192,5 +194,6 @@ def make(add):
         views[0],
         pair('spring'),
         LOOKOUT,
+        section='Landscapes',
         states=[(s, s.title(), views[i], *([pair(s)] if i else [])) for i, s in enumerate(SEASONS)],
     )

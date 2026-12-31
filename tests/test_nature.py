@@ -85,7 +85,7 @@ class Nature(unittest.TestCase):
         winter = {r["id"]: r for r in results}
         for key in ("lb-alpine-sky", "lb-alpine-ranges", "lb-alpine-pass"):
             self.assertEqual(winter[key]["state"], "winter")
-            self.assertFalse(winter[key].get("section"))
+            self.assertEqual(winter[key]["section"], "Skies" if key == "lb-alpine-sky" else "Landscapes")
 
     def test_alpine_pass_centres_the_matching_sky_on_the_camera(self):
         recipe = self.rows["lb-alpine-pass"]
