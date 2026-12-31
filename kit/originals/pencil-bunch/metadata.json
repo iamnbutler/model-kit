@@ -1,7 +1,7 @@
 {
   "id": "pencil-bunch",
   "kind": "model",
-  "origin": "adaptation",
+  "origin": "original",
   "scale": "Metres, Y up.",
   "name": "Sharpened pencils",
   "category": "Stationery",
@@ -14,19 +14,17 @@
     "wood"
   ],
   "source": "Astral",
-  "credit": "Astral workshop. Poly Haven supplied Oak Veneer 01 by Jenelle van Heerden.",
-  "provenance": "Poly Haven inputs are CC0 1.0.",
+  "credit": "Astral workshop",
+  "provenance": "Original geometry and painted finishes. No external assets. Remodelled with rounded forms and painted detail. Editable source in builders/models/turnery.py.",
   "preview": {
     "azimuth": 22,
     "elevation": 23
   },
-  "references": [
-    "https://polyhaven.com/a/oak_veneer_01"
-  ],
   "license": "CC0-1.0",
-  "sourcedInputs": [
-    "textures"
-  ],
   "createdFor": "Astral",
-  "summary": "Original geometry with sourced textures."
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "5.6 Opus",
+  "styles": [
+    "stylized"
+  ]
 }
