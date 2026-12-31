@@ -10,8 +10,8 @@
   "scale": "Metres, Y up.",
   "source": "Twitter",
   "credit": "Twitter workshop",
-  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs.",
-  "notes": "Clipped patches of moss meet the pebble contours. Rounded shoulders carry a few small mineral inclusions. The four stones form a single partly buried group. Seat the lower half in a bank or riverbed.",
+  "provenance": "Original CC0 1.0 geometry and procedural finishes. No external art inputs. Remodelled with rounded forms and painted detail. Editable source in builders/models/quayside.py.",
+  "notes": "Raised cushions of moss follow the two larger stones. Painted seams and flecks run through the others. The four stones form a single partly buried group. Seat the lower half in a bank or riverbed.",
   "name": "Bankside stones",
   "description": "Four rounded river stones with two patches of moss following the contours of the larger stones.",
   "preview": {
@@ -27,7 +27,11 @@
   "placement": {
     "Origin": "Centre of group near water level",
     "Facing": "Bank toward −Z, smaller stones toward +Z",
-    "Foot": "Lowest point 298 mm below the origin",
-    "Crown": "Highest patch 231 mm above the origin"
-  }
+    "Foot": "Lowest point 296 mm below the origin",
+    "Crown": "Highest patch 238 mm above the origin"
+  },
+  "creatorModel": "5.6 Opus",
+  "styles": [
+    "stylized"
+  ]
 }
