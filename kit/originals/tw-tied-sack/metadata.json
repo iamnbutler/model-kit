@@ -16,15 +16,16 @@
   "styles": [
     "stylized"
   ],
-  "description": "Tied sack with a bottom-centre pivot. 61.6 × 85.4 × 53.2 cm (width, height, depth).",
+  "description": "Tied sack with a bottom-centre pivot. 63.2 × 86.1 × 56.9 cm (width, height, depth).",
   "credit": "Thimblewick workshop",
   "source": "Thimblewick",
-  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting.",
+  "provenance": "Original procedural shape and colours, isolated from the street. No baked scene lighting. Remodelled with rounded forms and painted detail. Editable source in builders/models/crockery.py.",
   "preview": {
     "azimuth": 26,
     "elevation": 21
   },
   "license": "CC0-1.0",
   "createdFor": "Thimblewick",
-  "summary": "Original procedural shape and colours."
+  "summary": "Original procedural shape and colours.",
+  "creatorModel": "5.6 Opus"
 }
