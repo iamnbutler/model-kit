@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-curtain",
+  "name": "Star curtain robe",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Clothing",
+  "tags": [
+    "robe",
+    "curtain"
+  ],
+  "materials": [
+    "velvet"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "The middle of the starry hem lifts to leave room for a running shoe. Attach to the wooden innkeeper’s outfit socket.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 18
+  },
+  "socket": "outfit"
+}

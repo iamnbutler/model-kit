@@ -172,6 +172,41 @@ function movingExtents(group, clips) {
   return samples
 }
 
+// A skinned surface can live beside the bones that move it. Find a single
+// travelling root only when it carries the entire object, including rigid parts.
+function rigRoot(asset, clips) {
+  if (!asset.meshes.some(([mesh]) => mesh.isSkinnedMesh)) return null
+  const parts = asset.meshes.flatMap(([mesh]) => mesh.isSkinnedMesh ? mesh.skeleton.bones : [mesh])
+  const paths = new Set(clips.flatMap(clip => clip.tracks.map(track => track.name)))
+  for (let node = parts[0]; node && node !== asset.group; node = node.parent) {
+    if (paths.has(node.name + '.position') && parts.every(part => node.getObjectById(part.id))) return node
+  }
+  return null
+}
+
+// Fit just the selected motion. An in-place walk stays large even when another
+// clip moves a full body width to the side. Restore the bind pose before drawing.
+function posedExtents(group, mixer, clip) {
+  const points = []
+  const action = mixer.clipAction(clip).play()
+  action.paused = true
+  try {
+    for (let i = 0; i <= 12; i++) {
+      action.time = clip.duration * i / 12
+      mixer.update(0)
+      const box = new T.Box3()
+      vertices(group, point => box.expandByPoint(point))
+      for (const x of [box.min.x, box.max.x])
+        for (const y of [box.min.y, box.max.y])
+          for (const z of [box.min.z, box.max.z]) points.push(new T.Vector3(x, y, z))
+    }
+    return points
+  } finally {
+    action.stop()
+    group.updateMatrixWorld(true)
+  }
+}
+
 // Only cutouts need the colour map for shadows. The renderer shares its
 // opaque depth material across files, including after a bitmap is closed.
 function shadowMap(_renderer, _scene, _camera, _shadowCamera, _geometry, depth) {
@@ -393,7 +428,7 @@ function contact(scene, asset) {
   const shadow = new T.Mesh(
     new T.PlaneGeometry(1.6, 1.6),
     new T.ShaderMaterial({
-      uniforms: { heights: { value: target.texture } },
+      uniforms: { heights: { value: target.texture }, strength: { value: 1 } },
       transparent: true,
       depthWrite: false,
       vertexShader: `
@@ -405,6 +440,7 @@ function contact(scene, asset) {
       fragmentShader: `
       varying vec2 vUv;
       uniform sampler2D heights;
+      uniform float strength;
       float blur(float level) {
         float d = exp2(level) / 430.0;
         return 0.25 * (textureLod(heights, vUv + vec2(d,d), level).r
@@ -414,7 +450,7 @@ function contact(scene, asset) {
       }
       void main() {
         float a = 0.29 * pow(blur(1.1), 3.0) + 0.28 * blur(2.8) + 0.19 * blur(4.3);
-        gl_FragColor = vec4(.115, .09, .07, a);
+        gl_FragColor = vec4(.115, .09, .07, a * strength);
       }`,
     })
   )
@@ -505,7 +541,7 @@ export class PreviewQueue {
 
 // Bind clips only inside the inspector. In particular, the first key may
 // differ from the authored pose, so defer activating an action until input.
-function animationPlayer(asset, animations, request, effect) {
+function animationPlayer(asset, animations, request, effect, refit) {
   if (!animations.length) return null
   const root = asset.group.children[0]
   const nodes = new Set()
@@ -518,15 +554,27 @@ function animationPlayer(asset, animations, request, effect) {
   )
   if (!clips.length) return null
 
-  asset.moving = movingExtents(asset.group, clips)
-  for (const point of asset.moving) asset.radius = Math.max(asset.radius, point.length())
+  const mixer = new T.AnimationMixer(root)
+  const pivot = rigRoot(asset, clips)
+  const poses = new Map()
+  function bounds(clip) {
+    if (!poses.has(clip)) poses.set(clip, posedExtents(asset.group, mixer, clip))
+    asset.moving = poses.get(clip)
+    for (const point of asset.moving) asset.radius = Math.max(asset.radius, point.length())
+  }
+  if (pivot) {
+    asset.rig = { pivot, start: pivot.getWorldPosition(new T.Vector3()), delta: new T.Vector3() }
+    bounds(clips[0])
+  } else {
+    asset.moving = movingExtents(asset.group, clips)
+    for (const point of asset.moving) asset.radius = Math.max(asset.radius, point.length())
+  }
   // A single particle can travel hundreds of times its own length.
   // Track the particle at a readable scale, keeping its true motion in metres.
   if (effect && asset.meshes.length === 1 && asset.radius > 20) {
     const mesh = asset.meshes[0][0]
     asset.tracking = { mesh, start: mesh.getWorldPosition(new T.Vector3()), delta: new T.Vector3() }
   }
-  const mixer = new T.AnimationMixer(root)
   let index = 0,
     action = null,
     playing = false,
@@ -583,6 +631,10 @@ function animationPlayer(asset, animations, request, effect) {
     },
     stop(next = index) {
       restore()
+      if (pivot && index !== next) {
+        bounds(clips[next])
+        refit()
+      }
       index = next
       this.onChange?.(this)
       request()
@@ -650,7 +702,7 @@ export function inspect(model, file, viewport, ruler, signal, previous, surface)
     width = 0,
     height = 0,
     fitDistance = 0
-  let player = animationPlayer(asset, file.animations, request, model.category === 'Effects')
+  let player = animationPlayer(asset, file.animations, request, model.category === 'Effects', fit)
   // A fixed contact shadow stays at the impact point when the particle rises.
   if (asset.tracking) floor.shadow.visible = false
   let onScreen = true
@@ -694,6 +746,13 @@ export function inspect(model, file, viewport, ruler, signal, previous, surface)
       shadowTime = player.time
       shadowRest = player.atRest
       shadow.needsUpdate = true
+      if (asset.rig && !asset.projection) {
+        const { pivot, start, delta } = asset.rig
+        pivot.getWorldPosition(delta).sub(start)
+        floor.shadow.position.x = delta.x
+        floor.shadow.position.z = delta.z
+        floor.shadow.material.uniforms.strength.value = 1 - clamp(delta.y / 0.38, 0, 1)
+      }
     }
     const distance = controls.getDistance()
     // A fixed close-up near plane wastes depth precision on distant trim.
@@ -809,7 +868,7 @@ export function inspect(model, file, viewport, ruler, signal, previous, surface)
     release(plane)
     if (file.sample) release(asset.group, false)
     asset = choice
-    player = animationPlayer(asset, file.animations, request, model.category === 'Effects')
+    player = animationPlayer(asset, file.animations, request, model.category === 'Effects', fit)
     scene.add(asset.group)
     floor = contact(scene, asset)
     const grid = makeGrid(asset)

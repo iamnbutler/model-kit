@@ -1,0 +1,31 @@
+{
+  "id": "inn-wear-shell",
+  "name": "Spiral snail pack",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "snail",
+    "shell",
+    "backpack"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A raised cream spiral follows the curve of the padded shell. Attach to the wooden innkeeper’s back socket.",
+  "preview": {
+    "azimuth": 148,
+    "elevation": 18
+  },
+  "socket": "back"
+}

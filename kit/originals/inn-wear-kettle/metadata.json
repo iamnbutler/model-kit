@@ -1,0 +1,31 @@
+{
+  "id": "inn-wear-kettle",
+  "name": "Upturned pot helmet",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "helmet",
+    "pot"
+  ],
+  "materials": [
+    "steel",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_two.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A wooden handle sticks out from under the rolled rim of a steel pot. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 145,
+    "elevation": 21
+  },
+  "socket": "hat"
+}

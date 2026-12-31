@@ -1,0 +1,31 @@
+{
+  "id": "inn-plate-rack",
+  "name": "Carved plate rack",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Shelves & racks",
+  "tags": [
+    "shelf",
+    "rack"
+  ],
+  "materials": [
+    "wood",
+    "brass",
+    "iron"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_bar.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "Oak shelves with two brass lips and three iron hooks. Mount the back at Z 0 and face into +Z. Place the lower board base at 1.24 m for a cook to reach it.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 15
+  }
+}

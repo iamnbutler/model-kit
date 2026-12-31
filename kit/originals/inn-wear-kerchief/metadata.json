@@ -1,0 +1,29 @@
+{
+  "id": "inn-wear-kerchief",
+  "name": "Ranger’s kerchief",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "kerchief"
+  ],
+  "materials": [
+    "cotton"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_two.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A red head scarf with a short pair of fluttering ends. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 144,
+    "elevation": 27
+  },
+  "socket": "hat"
+}

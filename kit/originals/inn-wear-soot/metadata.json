@@ -1,0 +1,29 @@
+{
+  "id": "inn-wear-soot",
+  "name": "Sweep’s shoulder cape",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Clothing",
+  "tags": [
+    "cape"
+  ],
+  "materials": [
+    "wool"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_three.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A short soot-dark cape drapes over the shoulders. Attach to the wooden innkeeper’s neck socket.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 32
+  },
+  "socket": "neck"
+}

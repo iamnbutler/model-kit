@@ -1,0 +1,29 @@
+{
+  "id": "inn-wear-hearthrug",
+  "name": "Hearth-rug cape",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Clothing",
+  "tags": [
+    "cape"
+  ],
+  "materials": [
+    "fleece"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_four.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A thick fleece collar and five rounded scallops make a bouncing cape. Attach to the wooden innkeeper’s neck socket.",
+  "preview": {
+    "azimuth": 148,
+    "elevation": 19
+  },
+  "socket": "neck"
+}

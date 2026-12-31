@@ -13,6 +13,7 @@ from urllib.parse import parse_qs
 import catalog
 import downloads
 import search
+import undercooked
 from catalog import ID, ROOT, glb_path, lookup, preview_path, regular, sidecar
 
 TYPES = {
@@ -64,6 +65,8 @@ def links(row):
 
 def card(row, make_links=links):
     result = dict(row, **make_links(row), aliases=search.aliases(row), featured=search.RANK.get(row["id"], 1000))
+    if undercooked.included(row):
+        result["collection"] = {"name": "Undercooked", "url": undercooked.URL}
     if row["id"] in search.CATEGORY_RANK:
         result["categoryRank"] = search.CATEGORY_RANK[row["id"]]
     if "states" in row:
@@ -136,6 +139,10 @@ class Handler(BaseHTTPRequestHandler):
             with tempfile.TemporaryFile() as archive:
                 downloads.whole_kit(rows, archive)
                 return self.reply(".zip", archive, "model-kit.zip")
+        if path == undercooked.URL and "inn-tavern" in rows:
+            with tempfile.TemporaryFile() as archive:
+                undercooked.bundle(rows, archive)
+                return self.reply(".zip", archive, "undercooked.zip")
         states = re.fullmatch(rf"/api/states/({ID})", path)
         if states:
             return self.json(card(lookup(rows, states[1], state)))

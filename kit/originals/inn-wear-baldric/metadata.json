@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-baldric",
+  "name": "Bread ranger’s baldric",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "baldric",
+    "strap"
+  ],
+  "materials": [
+    "leather"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_two.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A broad diagonal strap loops around the tunic to support the bread quiver. Attach to the wooden innkeeper’s outfit socket.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 19
+  },
+  "socket": "outfit"
+}

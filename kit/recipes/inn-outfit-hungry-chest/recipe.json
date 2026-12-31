@@ -1,0 +1,42 @@
+{
+  "id": "inn-outfit-hungry-chest",
+  "name": "Hungry chest",
+  "kind": "assembly",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "innkeeper",
+    "costume",
+    "backpack"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "The spare lunch has teeth. Play Snap to see the backpack bite.",
+  "preview": {
+    "azimuth": 158,
+    "elevation": 21
+  },
+  "parts": [
+    {
+      "id": "inn-player",
+      "state": "birch"
+    },
+    {
+      "id": "inn-wear-chest",
+      "translation": [
+        0.0,
+        0.443574,
+        -0.19584
+      ]
+    }
+  ]
+}

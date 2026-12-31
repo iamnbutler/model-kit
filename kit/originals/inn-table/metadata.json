@@ -1,0 +1,31 @@
+{
+  "id": "inn-table",
+  "name": "Oak trestle table",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Tables & desks",
+  "tags": [
+    "dining-table",
+    "trestle"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_keeping.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "Two place settings on a straight-edged plank top at 0.75 m. Place the chair and guest at each floor socket. Use the plate and drink sockets on the same side for their order.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 22
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "inn-wear-helmet",
+  "name": "Washing-up diving helmet",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "diving-helmet"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A broad opening for the face, two ear caps and a valve that lifts as the diver walks. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 15
+  },
+  "socket": "hat"
+}

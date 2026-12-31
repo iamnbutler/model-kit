@@ -1,0 +1,43 @@
+{
+  "id": "inn-floor",
+  "name": "Inn floor tile",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Floors & ceilings",
+  "tags": [
+    "floor",
+    "tile"
+  ],
+  "materials": [
+    "wood",
+    "stone"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_room.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "Square metre tile with its pivot on the walking surface. Repeat on whole metres.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 48
+  },
+  "defaultState": "boards",
+  "states": [
+    {
+      "id": "boards",
+      "name": "Boards",
+      "description": "Wide chestnut boards with knots, split grain and dark peg marks."
+    },
+    {
+      "id": "flags",
+      "name": "Flags",
+      "description": "Cool worn flagstones with clipped joints."
+    }
+  ]
+}

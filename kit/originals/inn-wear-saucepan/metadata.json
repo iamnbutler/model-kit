@@ -1,0 +1,31 @@
+{
+  "id": "inn-wear-saucepan",
+  "name": "Copper saucepan hat",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "hat",
+    "saucepan"
+  ],
+  "materials": [
+    "copper",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_wear.py",
+  "provenance": "Original procedural geometry and painted textures by Claude for Model Kit.",
+  "description": "The long handle points out behind the wearer. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 147,
+    "elevation": 27
+  },
+  "socket": "hat"
+}

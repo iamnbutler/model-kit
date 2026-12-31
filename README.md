@@ -18,6 +18,10 @@ Assemblies and scenes both use editable recipes. Part count alone is a poor guid
   <a href="https://model-kit.nate.rip/#window-table-carriage"><img src="app/hero/window-table-carriage.webp" width="32%" alt="Cutaway of a green railway carriage with two seats at a window table"></a>
 </p>
 
+## Undercooked
+
+Visit the [dungeon tavern](https://model-kit.nate.rip/#inn-tavern), [try on the outfits](https://model-kit.nate.rip/?scope=assemblies&q=Undercooked&tag=costume) or [download the collection](https://model-kit.nate.rip/downloads/undercooked.zip). The [set guide](kit/UNDERCOOKED.md) covers the wardrobe, player rig, guest animations and modular furniture.
+
 ## Run locally
 
 Run this from the checkout with Python 3.9 or newer.

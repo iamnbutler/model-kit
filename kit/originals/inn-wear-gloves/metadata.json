@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-gloves",
+  "name": "Diver’s mitts",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Clothing",
+  "tags": [
+    "mitten",
+    "glove"
+  ],
+  "materials": [
+    "rubber"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "The two shells cover the mittens. When posing the player, move Glove L and Glove R with the corresponding hands. Attach to the wooden innkeeper’s outfit socket.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 25
+  },
+  "socket": "outfit"
+}

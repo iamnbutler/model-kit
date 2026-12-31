@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-lute",
+  "name": "Travelling lute",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "lute"
+  ],
+  "materials": [
+    "wood",
+    "leather"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A pear-shaped soundboard, strings and a fitted shoulder sling. Attach to the wooden innkeeper’s back socket.",
+  "preview": {
+    "azimuth": 156,
+    "elevation": 24
+  },
+  "socket": "back"
+}

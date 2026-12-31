@@ -1,0 +1,54 @@
+{
+  "id": "inn-counter",
+  "name": "Oak tavern pass",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Shop fittings",
+  "tags": [
+    "bar",
+    "counter"
+  ],
+  "materials": [
+    "wood",
+    "brass",
+    "iron"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_bar.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "A scrubbed oak counter with a brass foot rail, two drawers and a low shelf for the cook. Serve from −Z towards +Z. Join along X on metre centres. The uninterrupted top sits at 0.9 m.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 18
+  },
+  "defaultState": "run",
+  "states": [
+    {
+      "id": "run",
+      "name": "Run",
+      "description": "Straight section for the middle of a long bar."
+    },
+    {
+      "id": "left",
+      "name": "Left",
+      "description": "A finished end at −X, on the left when seen from the dining room."
+    },
+    {
+      "id": "right",
+      "name": "Right",
+      "description": "A finished end at +X, on the right when seen from the dining room."
+    },
+    {
+      "id": "single",
+      "name": "Single",
+      "description": "Both ends capped for a freestanding pass."
+    }
+  ]
+}

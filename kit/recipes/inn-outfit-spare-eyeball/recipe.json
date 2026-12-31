@@ -1,0 +1,42 @@
+{
+  "id": "inn-outfit-spare-eyeball",
+  "name": "Spare eyeball",
+  "kind": "assembly",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "innkeeper",
+    "costume",
+    "eye"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "Play Look to send the big amber eye searching around the room.",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 29
+  },
+  "parts": [
+    {
+      "id": "inn-player",
+      "state": "birch"
+    },
+    {
+      "id": "inn-wear-eyeball",
+      "translation": [
+        0.0,
+        1.220005,
+        0.0
+      ]
+    }
+  ]
+}

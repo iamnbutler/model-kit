@@ -1,0 +1,31 @@
+{
+  "id": "inn-dragon-kettle",
+  "name": "Whistling dragon kettle",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Cooking",
+  "tags": [
+    "kettle",
+    "dragon"
+  ],
+  "materials": [
+    "copper",
+    "brass",
+    "iron"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Sized for the tableware in the cooking game set.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_oddments.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "A copper kettle with a curled tail for a handle. Play Rattle for the lid, and put a wisp of steam at the spout.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 19
+  }
+}

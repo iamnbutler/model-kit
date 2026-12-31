@@ -1,0 +1,45 @@
+{
+  "id": "inn-hearth",
+  "name": "Hob over an open fire",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "hearth",
+    "stove",
+    "hob"
+  ],
+  "materials": [
+    "brick",
+    "iron",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_fire.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "A one-tile range with a brick arch, ash pan and black iron hob. Place a pan at the top socket, 0.925 m. The open side faces the cook at +Z.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 19
+  },
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "Logs smoulder behind a fire guard. Play Flicker to stir the flames."
+    },
+    {
+      "id": "cold",
+      "name": "Cold",
+      "description": "The same stove banked for the night, with blackened wood on its grate."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "inn-wear-scarf",
+  "name": "Double-wrap scarf",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Clothing",
+  "tags": [
+    "scarf"
+  ],
+  "materials": [
+    "wool"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_wear.py",
+  "provenance": "Original procedural geometry and painted textures by Claude for Model Kit.",
+  "description": "Two mustard loops with three joints along each trailing end. Attach to the wooden innkeeper’s neck socket.",
+  "preview": {
+    "azimuth": 144,
+    "elevation": 27
+  },
+  "socket": "neck"
+}

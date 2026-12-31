@@ -1,0 +1,47 @@
+{
+  "id": "inn-tankard",
+  "name": "Salt-glazed tankard",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Drinkware",
+  "tags": [
+    "tankard",
+    "mug"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Sized for the tableware in the cooking game set.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_stoneware.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "A tall slipware mug with a pulled handle on +X and a double row of barley. The pivot is under the foot. Turn the handle out at a place setting.",
+  "preview": {
+    "azimuth": -24,
+    "elevation": 17
+  },
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "Rinsed out for the next round."
+    },
+    {
+      "id": "full",
+      "name": "Full",
+      "description": "A fresh pour with a head of foam running down the side."
+    },
+    {
+      "id": "dirty",
+      "name": "Dirty",
+      "description": "A last sip in the foot and a tide mark left inside."
+    }
+  ]
+}

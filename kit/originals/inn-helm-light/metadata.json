@@ -1,0 +1,44 @@
+{
+  "id": "inn-helm-light",
+  "name": "Watchman's night light",
+  "kind": "model",
+  "category": "Lighting",
+  "section": "Candles & flames",
+  "tags": [
+    "candlestick",
+    "helmet"
+  ],
+  "materials": [
+    "iron",
+    "brass",
+    "wax"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Sized for the tableware in the cooking game set.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_fire.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "A stub of tallow burns in a retired helmet. At rest the brass rim sits on the table. A light socket marks the flame for a separate lamp in the room.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 14
+  },
+  "defaultState": "lit",
+  "states": [
+    {
+      "id": "lit",
+      "name": "Lit",
+      "description": "Play Flicker for a wavering flame above the wick."
+    },
+    {
+      "id": "out",
+      "name": "Out",
+      "description": "A cold wick and hardened wax under the same socket."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-besoms",
+  "name": "Winged broom pair",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "broom"
+  ],
+  "materials": [
+    "wood",
+    "straw"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_three.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "Two small brooms fan out on either side of the helmet. The pair spans about 1.09 m. Attach to the wooden innkeeper’s hair socket.",
+  "preview": {
+    "azimuth": 10,
+    "elevation": 21
+  },
+  "socket": "hair"
+}

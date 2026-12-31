@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-fluebrush",
+  "name": "Chimney sweep’s brush",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "chimney-brush"
+  ],
+  "materials": [
+    "iron",
+    "bristle"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_three.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "Five courses of bristles wind around a twisted iron stem behind the hat. Attach to the wooden innkeeper’s hair socket.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 29
+  },
+  "socket": "hair"
+}

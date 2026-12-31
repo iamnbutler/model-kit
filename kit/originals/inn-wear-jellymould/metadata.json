@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-jellymould",
+  "name": "Jelly mould helmet",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "helmet",
+    "jelly-mould"
+  ],
+  "materials": [
+    "copper"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_three.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "The fluted mould ends in a softly waved rim. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 25
+  },
+  "socket": "hat"
+}

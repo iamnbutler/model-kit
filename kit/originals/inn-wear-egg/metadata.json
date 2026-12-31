@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-egg",
+  "name": "Fried egg hat",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "hat",
+    "fried-egg"
+  ],
+  "materials": [
+    "wool"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "The soft white droops over the hairline as the yolk bounces. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 40
+  },
+  "socket": "hat"
+}

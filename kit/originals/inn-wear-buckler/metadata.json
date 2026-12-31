@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-buckler",
+  "name": "Pot-lid buckler",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "shield",
+    "pot-lid"
+  ],
+  "materials": [
+    "steel"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_two.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A small lid sits against the chest below the carrying height of a plate. Attach to the wooden innkeeper’s outfit socket.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 17
+  },
+  "socket": "outfit"
+}

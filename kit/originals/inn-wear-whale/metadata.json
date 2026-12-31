@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-whale",
+  "name": "Spouting whale hood",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "hood",
+    "whale"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_four.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "Pale blue droplets rise from the top of the navy hood. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 24,
+    "elevation": 24
+  },
+  "socket": "hat"
+}

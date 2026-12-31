@@ -11,3 +11,4 @@ export { OrbitControls } from "three/addons/controls/OrbitControls.js";
 export { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 export { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 export { TessellateModifier } from "three/addons/modifiers/TessellateModifier.js";
+export { clone as cloneSkeleton } from "three/addons/utils/SkeletonUtils.js";

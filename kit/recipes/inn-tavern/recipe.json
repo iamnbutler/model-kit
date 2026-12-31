@@ -1,0 +1,2345 @@
+{
+  "id": "inn-tavern",
+  "name": "Undercooked tavern",
+  "kind": "scene",
+  "category": "Interiors",
+  "section": "Kitchens",
+  "tags": [
+    "tavern",
+    "kitchen",
+    "restaurant"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "A mimic and a jelly cube wait for dinner. Neither cook has noticed the pan on fire behind the pass.",
+  "preview": {
+    "azimuth": 23,
+    "elevation": 36
+  },
+  "parts": [
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -4,
+        0,
+        -3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -4,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -4,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -4,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -4,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -4,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -3,
+        0,
+        -3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -3,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -3,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -3,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -3,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -3,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -2,
+        0,
+        -3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -2,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -2,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -2,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -2,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -1,
+        0,
+        -3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -1,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        -1,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -1,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        -1,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        0,
+        0,
+        -3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        0,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards"
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        1,
+        0,
+        -3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        1,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        1,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        2,
+        0,
+        -3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        2,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        2,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        3,
+        0,
+        -3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        3,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        3,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        3,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        4,
+        0,
+        -3
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        4,
+        0,
+        -2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "flags",
+      "translation": [
+        4,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        4,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "inn-floor",
+      "state": "boards",
+      "translation": [
+        4,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "plaster",
+      "translation": [
+        -4,
+        0,
+        -3.5
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "stone",
+      "translation": [
+        -3,
+        0,
+        -3.5
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "stone",
+      "translation": [
+        -2,
+        0,
+        -3.5
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "window",
+      "translation": [
+        -1,
+        0,
+        -3.5
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "doorway",
+      "translation": [
+        0,
+        0,
+        -3.5
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "stone",
+      "translation": [
+        1,
+        0,
+        -3.5
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "plaster",
+      "translation": [
+        2,
+        0,
+        -3.5
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "window",
+      "translation": [
+        3,
+        0,
+        -3.5
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "plaster",
+      "translation": [
+        4,
+        0,
+        -3.5
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "stone",
+      "translation": [
+        -4.5,
+        0,
+        -3
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "window",
+      "translation": [
+        -4.5,
+        0,
+        -2
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "stone",
+      "translation": [
+        -4.5,
+        0,
+        -1
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "inn-lintel",
+      "translation": [
+        -4.5,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "inn-post",
+      "translation": [
+        -4.5,
+        0,
+        -0.5
+      ]
+    },
+    {
+      "id": "inn-post",
+      "translation": [
+        -4.5,
+        0,
+        0.5
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "window",
+      "translation": [
+        -4.5,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "stone",
+      "translation": [
+        -4.5,
+        0,
+        2
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "inn-wall",
+      "state": "stone",
+      "translation": [
+        -4.5,
+        0,
+        3
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "inn-post",
+      "translation": [
+        -4.5,
+        0,
+        -3.5
+      ]
+    },
+    {
+      "id": "inn-post",
+      "translation": [
+        -4.5,
+        0,
+        3.5
+      ]
+    },
+    {
+      "id": "inn-post",
+      "translation": [
+        4.5,
+        0,
+        -3.5
+      ]
+    },
+    {
+      "id": "inn-pantry",
+      "state": "shut",
+      "translation": [
+        -3,
+        0,
+        -2.94
+      ]
+    },
+    {
+      "id": "inn-wash",
+      "state": "suds",
+      "translation": [
+        -2,
+        0,
+        -2.94
+      ]
+    },
+    {
+      "id": "inn-prep",
+      "state": "clean",
+      "translation": [
+        -1,
+        0,
+        -2.94
+      ]
+    },
+    {
+      "id": "inn-hearth",
+      "state": "lit",
+      "translation": [
+        1,
+        0,
+        -2.94
+      ]
+    },
+    {
+      "id": "inn-hearth",
+      "state": "cold",
+      "translation": [
+        2,
+        0,
+        -2.94
+      ]
+    },
+    {
+      "id": "inn-pantry",
+      "state": "open",
+      "translation": [
+        3,
+        0,
+        -2.94
+      ]
+    },
+    {
+      "id": "inn-plate-rack",
+      "translation": [
+        -3,
+        1.24,
+        -3.44
+      ]
+    },
+    {
+      "id": "inn-plate-rack",
+      "translation": [
+        2,
+        1.24,
+        -3.44
+      ]
+    },
+    {
+      "id": "inn-prep",
+      "state": "floured",
+      "translation": [
+        -3,
+        0,
+        -0.7
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "inn-pantry",
+      "state": "shut",
+      "translation": [
+        3,
+        0,
+        0.15
+      ],
+      "rotation": [
+        0,
+        -0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "inn-counter",
+      "state": "left",
+      "translation": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-counter",
+      "state": "run"
+    },
+    {
+      "id": "inn-counter",
+      "state": "right",
+      "translation": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-player",
+      "state": "worktop",
+      "translation": [
+        -0.55,
+        0,
+        -0.81
+      ]
+    },
+    {
+      "id": "inn-wear-saucepan",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.927183851,
+        -0.374606609,
+        0.0,
+        0.0,
+        0.374606609,
+        0.927183851,
+        0.0,
+        -0.55,
+        1.194175115,
+        -0.969042169,
+        1.0
+      ]
+    },
+    {
+      "id": "inn-wear-apron",
+      "translation": [
+        -0.55,
+        0.109254,
+        -0.81
+      ]
+    },
+    {
+      "id": "inn-wear-scarf",
+      "translation": [
+        -0.55,
+        0.648484,
+        -0.81
+      ]
+    },
+    {
+      "id": "inn-player",
+      "state": "worktop",
+      "translation": [
+        0.46,
+        0,
+        -0.81
+      ]
+    },
+    {
+      "id": "inn-wear-kraken",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.927183851,
+        -0.374606609,
+        0.0,
+        0.0,
+        0.374606609,
+        0.927183851,
+        0.0,
+        0.46,
+        1.194175115,
+        -0.969042169,
+        1.0
+      ]
+    },
+    {
+      "id": "inn-wear-tentacles",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.927183851,
+        -0.374606609,
+        0.0,
+        0.0,
+        0.374606609,
+        0.927183851,
+        0.0,
+        0.46,
+        0.918273016,
+        -0.85757048,
+        1.0
+      ]
+    },
+    {
+      "id": "inn-helm-light",
+      "state": "lit",
+      "translation": [
+        -1.21,
+        0.9,
+        -0.09
+      ],
+      "rotation": [
+        0,
+        0.165047606,
+        0,
+        0.986285602
+      ]
+    },
+    {
+      "id": "inn-tankard",
+      "state": "full",
+      "translation": [
+        -0.03,
+        0.9,
+        0.2
+      ],
+      "rotation": [
+        0,
+        -0.233445364,
+        0,
+        0.97236992
+      ]
+    },
+    {
+      "id": "cook-service-bell",
+      "translation": [
+        1.17,
+        0.9,
+        0.15
+      ],
+      "rotation": [
+        0,
+        0.130526192,
+        0,
+        0.991444861
+      ]
+    },
+    {
+      "id": "cook-crate",
+      "state": "potato",
+      "translation": [
+        3,
+        0,
+        -0.85
+      ],
+      "rotation": [
+        0,
+        -0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "inn-dragon-kettle",
+      "translation": [
+        2,
+        0.925,
+        -2.94
+      ],
+      "rotation": [
+        0,
+        -0.956304756,
+        0,
+        0.292371705
+      ]
+    },
+    {
+      "id": "cook-frying-pan",
+      "translation": [
+        1,
+        0.925,
+        -2.94
+      ],
+      "rotation": [
+        0,
+        -0.48480962,
+        0,
+        0.874619707
+      ]
+    },
+    {
+      "id": "cook-pan-mushrooms",
+      "state": "burnt",
+      "translation": [
+        1,
+        0.943,
+        -2.94
+      ],
+      "rotation": [
+        0,
+        -0.48480962,
+        0,
+        0.874619707
+      ]
+    },
+    {
+      "id": "cook-fire",
+      "state": "small",
+      "translation": [
+        1,
+        0.943,
+        -2.94
+      ],
+      "rotation": [
+        0,
+        -0.48480962,
+        0,
+        0.874619707
+      ]
+    },
+    {
+      "id": "inn-butter-sword",
+      "translation": [
+        -3,
+        0.9,
+        -0.7
+      ],
+      "rotation": [
+        0,
+        0.207911691,
+        0,
+        0.978147601
+      ]
+    },
+    {
+      "id": "inn-table",
+      "translation": [
+        -2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "inn-chair",
+      "translation": [
+        -2.0,
+        0,
+        1.2
+      ]
+    },
+    {
+      "id": "inn-chest-mimic",
+      "state": "seated",
+      "translation": [
+        -2.0,
+        0,
+        1.2
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "state": "clean",
+      "translation": [
+        -2.0,
+        0.75,
+        1.71
+      ],
+      "rotation": [
+        0,
+        -1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        0.742,
+        0.742,
+        0.742
+      ]
+    },
+    {
+      "id": "cook-steak",
+      "state": "medium",
+      "translation": [
+        -2.0,
+        0.766324,
+        1.71
+      ],
+      "rotation": [
+        0,
+        -0.173648178,
+        0,
+        0.984807753
+      ],
+      "scale": [
+        0.742,
+        0.742,
+        0.742
+      ]
+    },
+    {
+      "id": "inn-chair",
+      "translation": [
+        -2.0,
+        0,
+        2.8
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "inn-trencher",
+      "state": "dirty",
+      "translation": [
+        -2.0,
+        0.75,
+        2.29
+      ],
+      "scale": [
+        0.742,
+        0.742,
+        0.742
+      ]
+    },
+    {
+      "id": "inn-table",
+      "translation": [
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "inn-chair",
+      "translation": [
+        2.0,
+        0,
+        1.2
+      ]
+    },
+    {
+      "id": "inn-jelly-cube",
+      "state": "seated",
+      "translation": [
+        2.0,
+        0,
+        1.2
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "state": "clean",
+      "translation": [
+        2.0,
+        0.75,
+        1.71
+      ],
+      "rotation": [
+        0,
+        -1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        0.742,
+        0.742,
+        0.742
+      ]
+    },
+    {
+      "id": "cook-bowl",
+      "state": "clean",
+      "translation": [
+        2.0,
+        0.766324,
+        1.71
+      ],
+      "scale": [
+        0.92008,
+        0.92008,
+        0.92008
+      ]
+    },
+    {
+      "id": "cook-soup",
+      "state": "tomato",
+      "translation": [
+        2.0,
+        0.87243,
+        1.71
+      ],
+      "scale": [
+        0.92008,
+        0.92008,
+        0.92008
+      ]
+    },
+    {
+      "id": "inn-chair",
+      "translation": [
+        2.0,
+        0,
+        2.8
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "state": "clean",
+      "translation": [
+        2.0,
+        0.75,
+        2.29
+      ],
+      "scale": [
+        0.742,
+        0.742,
+        0.742
+      ]
+    }
+  ],
+  "defaultState": "supper",
+  "states": [
+    {
+      "id": "supper",
+      "name": "Supper rush",
+      "description": "A mimic and a jelly cube wait for dinner. Neither cook has noticed the pan on fire behind the pass."
+    },
+    {
+      "id": "empty",
+      "name": "Before opening",
+      "description": "An empty dining room with a clear pass and cold stoves. The boards and flagstones follow a nine-by-seven grid.",
+      "parts": [
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -4,
+            0,
+            -3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -4,
+            0,
+            -2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -4,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -4,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -4,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -4,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -4,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -3,
+            0,
+            -3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -3,
+            0,
+            -2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -3,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -3,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -3,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -3,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -3,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -2,
+            0,
+            -3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -2,
+            0,
+            -2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -2,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -2,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -2,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -2,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -1,
+            0,
+            -3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -1,
+            0,
+            -2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            -1,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -1,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -1,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            -1,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            0,
+            0,
+            -3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            0,
+            0,
+            -2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards"
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            1,
+            0,
+            -3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            1,
+            0,
+            -2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            1,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            1,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            2,
+            0,
+            -3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            2,
+            0,
+            -2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            2,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            3,
+            0,
+            -3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            3,
+            0,
+            -2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            3,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            3,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            3,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            3,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            4,
+            0,
+            -3
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            4,
+            0,
+            -2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "flags",
+          "translation": [
+            4,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            4,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            4,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "inn-floor",
+          "state": "boards",
+          "translation": [
+            4,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "plaster",
+          "translation": [
+            -4,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "stone",
+          "translation": [
+            -3,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "stone",
+          "translation": [
+            -2,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "window",
+          "translation": [
+            -1,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "doorway",
+          "translation": [
+            0,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "stone",
+          "translation": [
+            1,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "plaster",
+          "translation": [
+            2,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "window",
+          "translation": [
+            3,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "plaster",
+          "translation": [
+            4,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "stone",
+          "translation": [
+            -4.5,
+            0,
+            -3
+          ],
+          "rotation": [
+            0,
+            0.707106781,
+            0,
+            0.707106781
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "window",
+          "translation": [
+            -4.5,
+            0,
+            -2
+          ],
+          "rotation": [
+            0,
+            0.707106781,
+            0,
+            0.707106781
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "stone",
+          "translation": [
+            -4.5,
+            0,
+            -1
+          ],
+          "rotation": [
+            0,
+            0.707106781,
+            0,
+            0.707106781
+          ]
+        },
+        {
+          "id": "inn-lintel",
+          "translation": [
+            -4.5,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0.707106781,
+            0,
+            0.707106781
+          ]
+        },
+        {
+          "id": "inn-post",
+          "translation": [
+            -4.5,
+            0,
+            -0.5
+          ]
+        },
+        {
+          "id": "inn-post",
+          "translation": [
+            -4.5,
+            0,
+            0.5
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "window",
+          "translation": [
+            -4.5,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            0.707106781,
+            0,
+            0.707106781
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "stone",
+          "translation": [
+            -4.5,
+            0,
+            2
+          ],
+          "rotation": [
+            0,
+            0.707106781,
+            0,
+            0.707106781
+          ]
+        },
+        {
+          "id": "inn-wall",
+          "state": "stone",
+          "translation": [
+            -4.5,
+            0,
+            3
+          ],
+          "rotation": [
+            0,
+            0.707106781,
+            0,
+            0.707106781
+          ]
+        },
+        {
+          "id": "inn-post",
+          "translation": [
+            -4.5,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "inn-post",
+          "translation": [
+            -4.5,
+            0,
+            3.5
+          ]
+        },
+        {
+          "id": "inn-post",
+          "translation": [
+            4.5,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "inn-pantry",
+          "state": "shut",
+          "translation": [
+            -3,
+            0,
+            -2.94
+          ]
+        },
+        {
+          "id": "inn-wash",
+          "state": "empty",
+          "translation": [
+            -2,
+            0,
+            -2.94
+          ]
+        },
+        {
+          "id": "inn-prep",
+          "state": "clean",
+          "translation": [
+            -1,
+            0,
+            -2.94
+          ]
+        },
+        {
+          "id": "inn-hearth",
+          "state": "cold",
+          "translation": [
+            1,
+            0,
+            -2.94
+          ]
+        },
+        {
+          "id": "inn-hearth",
+          "state": "cold",
+          "translation": [
+            2,
+            0,
+            -2.94
+          ]
+        },
+        {
+          "id": "inn-pantry",
+          "state": "open",
+          "translation": [
+            3,
+            0,
+            -2.94
+          ]
+        },
+        {
+          "id": "inn-plate-rack",
+          "translation": [
+            -3,
+            1.24,
+            -3.44
+          ]
+        },
+        {
+          "id": "inn-plate-rack",
+          "translation": [
+            2,
+            1.24,
+            -3.44
+          ]
+        },
+        {
+          "id": "inn-prep",
+          "state": "clean",
+          "translation": [
+            -3,
+            0,
+            -0.7
+          ],
+          "rotation": [
+            0,
+            0.707106781,
+            0,
+            0.707106781
+          ]
+        },
+        {
+          "id": "inn-pantry",
+          "state": "shut",
+          "translation": [
+            3,
+            0,
+            0.15
+          ],
+          "rotation": [
+            0,
+            -0.707106781,
+            0,
+            0.707106781
+          ]
+        },
+        {
+          "id": "inn-counter",
+          "state": "left",
+          "translation": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inn-counter",
+          "state": "run"
+        },
+        {
+          "id": "inn-counter",
+          "state": "right",
+          "translation": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inn-table",
+          "translation": [
+            -2,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "inn-chair",
+          "translation": [
+            -2.0,
+            0,
+            1.2
+          ]
+        },
+        {
+          "id": "inn-chair",
+          "translation": [
+            -2.0,
+            0,
+            2.8
+          ],
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "inn-table",
+          "translation": [
+            2,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "inn-chair",
+          "translation": [
+            2.0,
+            0,
+            1.2
+          ]
+        },
+        {
+          "id": "inn-chair",
+          "translation": [
+            2.0,
+            0,
+            2.8
+          ],
+          "rotation": [
+            0,
+            1.0,
+            0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

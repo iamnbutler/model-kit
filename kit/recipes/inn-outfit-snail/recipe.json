@@ -1,0 +1,50 @@
+{
+  "id": "inn-outfit-snail",
+  "name": "Snail",
+  "kind": "assembly",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "innkeeper",
+    "costume",
+    "snail"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "Two feelers bob above a padded hood. A raised cream spiral winds around the shell.",
+  "preview": {
+    "azimuth": 133,
+    "elevation": 22
+  },
+  "parts": [
+    {
+      "id": "inn-player",
+      "state": "maple"
+    },
+    {
+      "id": "inn-wear-hood",
+      "translation": [
+        0.0,
+        1.220005,
+        0.0
+      ]
+    },
+    {
+      "id": "inn-wear-shell",
+      "translation": [
+        0.0,
+        0.443574,
+        -0.19584
+      ]
+    }
+  ]
+}

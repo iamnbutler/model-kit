@@ -54,7 +54,8 @@ export async function load(model, signal, release) {
     scene.name = model.name
     for (const [i, part] of model.parts.entries()) {
       const file = files.get(views[i].url)
-      const instance = file.scene.clone()
+      // Ordinary scene clones keep the original skeleton's bone references.
+      const instance = file.parser.json.skins?.length ? T.cloneSkeleton(file.scene) : file.scene.clone()
       const prefix = 'part' + i + '_'
       instance.traverse((node) => { if (node.name) node.name = prefix + node.name })
       for (const clip of file.animations) {

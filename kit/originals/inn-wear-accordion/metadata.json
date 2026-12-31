@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-accordion",
+  "name": "Red bellows accordion",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "accordion"
+  ],
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_three.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A small keyboard and three buttons frame the moving folds. The instrument sits low on the back. Attach to the wooden innkeeper’s back socket.",
+  "preview": {
+    "azimuth": 154,
+    "elevation": 26
+  },
+  "socket": "back"
+}

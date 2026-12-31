@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-hood",
+  "name": "Snail hood",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "hood",
+    "snail"
+  ],
+  "materials": [
+    "wool"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "Two curled feelers sway above the cream hood. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 18
+  },
+  "socket": "hat"
+}

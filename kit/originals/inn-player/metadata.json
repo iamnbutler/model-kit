@@ -1,0 +1,106 @@
+{
+  "id": "inn-player",
+  "name": "Wooden innkeeper",
+  "kind": "model",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "innkeeper",
+    "player"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, facing +Z.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_player.py",
+  "provenance": "Original procedural geometry and painted textures by Claude for Model Kit.",
+  "description": "A painted wooden figure with floating mittens and six clothing sockets. Choose a wood finish or inspect one of six working poses.",
+  "preview": {
+    "azimuth": 21,
+    "elevation": 14
+  },
+  "defaultState": "birch",
+  "states": [
+    {
+      "id": "birch",
+      "name": "Birch",
+      "description": "Ginger hair, an olive tunic and gold cuffs. The six clothing sockets share a common fit across all four finishes."
+    },
+    {
+      "id": "oak",
+      "name": "Oak",
+      "description": "Brown hair, a blue tunic and red cuffs. The same hat, hair, face-wear, neck, outfit and back sockets fit every finish."
+    },
+    {
+      "id": "maple",
+      "name": "Maple",
+      "description": "Chestnut hair, a cream tunic and blue cuffs. Wears the same accessories as the other three finishes."
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "description": "Pale hair, an orange tunic and powder-blue cuffs. Wears the same accessories as the other three finishes."
+    },
+    {
+      "id": "stand",
+      "name": "Stand",
+      "description": "The face tips up by 22° for a high camera. The head moves as it tilts to keep its centre steady.",
+      "preview": {
+        "azimuth": 22,
+        "elevation": 38
+      }
+    },
+    {
+      "id": "carry",
+      "name": "Carry",
+      "description": "Both mittens reach around the rim of a plate. Its underside sits 0.78 m above the floor.",
+      "preview": {
+        "azimuth": 15,
+        "elevation": 33
+      }
+    },
+    {
+      "id": "run",
+      "name": "Run",
+      "description": "A long running step with the hands reaching past the tilted body to steady a plate.",
+      "preview": {
+        "azimuth": 46,
+        "elevation": 29
+      }
+    },
+    {
+      "id": "chop",
+      "name": "Chop",
+      "description": "One hand lifts the cleaver and the other steadies a carrot on the chopping board.",
+      "preview": {
+        "azimuth": -23,
+        "elevation": 26
+      }
+    },
+    {
+      "id": "mop",
+      "name": "Mop",
+      "description": "The body leans across a mop handle with both hands on the shaft. The face tips up 18°.",
+      "preview": {
+        "azimuth": 44,
+        "elevation": 26
+      }
+    },
+    {
+      "id": "worktop",
+      "name": "At the pass",
+      "description": "Both hands rest on a worktop 0.90 m high. Stand 0.30 m back from the edge.",
+      "preview": {
+        "azimuth": 12,
+        "elevation": 35
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "inn-post",
+  "name": "Pegged inn post",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Columns & beams",
+  "tags": [
+    "post",
+    "column"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "stone"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_room.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "A pegged oak upright with a stone shoe. Centre on the join of two walls or the corner of a room.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 16
+  }
+}

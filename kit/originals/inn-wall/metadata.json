@@ -1,0 +1,54 @@
+{
+  "id": "inn-wall",
+  "name": "Inn wall",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Walls",
+  "tags": [
+    "wall",
+    "window"
+  ],
+  "materials": [
+    "wood",
+    "plaster",
+    "stone"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_room.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "A metre of double-sided wall. Centre it on the edge of a tile. Both faces have 6 cm of relief from the centreline. Posts cover the ends at corners.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 14
+  },
+  "defaultState": "plaster",
+  "states": [
+    {
+      "id": "plaster",
+      "name": "Plaster",
+      "description": "Lime plaster between oak rails with a low panelled dado."
+    },
+    {
+      "id": "window",
+      "name": "Window",
+      "description": "Twelve warm leaded panes set above the panelling."
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "description": "Cool ashlar, with deep joints to catch the firelight."
+    },
+    {
+      "id": "doorway",
+      "name": "Doorway",
+      "description": "A clear opening 0.94 m wide to walk through, with an oak head and jambs."
+    }
+  ]
+}

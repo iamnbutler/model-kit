@@ -1,0 +1,31 @@
+{
+  "id": "inn-wear-boater",
+  "name": "Ribboned straw boater",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "boater",
+    "hat"
+  ],
+  "materials": [
+    "straw",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_three.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A red band sits just above a flat straw brim. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 31,
+    "elevation": 27
+  },
+  "socket": "hat"
+}

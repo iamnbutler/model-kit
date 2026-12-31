@@ -1,0 +1,50 @@
+{
+  "id": "inn-outfit-big-drum",
+  "name": "Bass drummer",
+  "kind": "assembly",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "innkeeper",
+    "costume",
+    "drum"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "A plumed shako and a bass drum with a little cymbal that shakes with each step.",
+  "preview": {
+    "azimuth": 153,
+    "elevation": 24
+  },
+  "parts": [
+    {
+      "id": "inn-player",
+      "state": "oak"
+    },
+    {
+      "id": "inn-wear-shako",
+      "translation": [
+        0.0,
+        1.220005,
+        0.0
+      ]
+    },
+    {
+      "id": "inn-wear-bassdrum",
+      "translation": [
+        0.0,
+        0.443574,
+        -0.19584
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "inn-jelly-cube",
+  "name": "Jelly cube",
+  "kind": "model",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "jelly-cube",
+    "monster",
+    "guest"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, facing +Z.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_cube.py",
+  "provenance": "Original procedural geometry and painted textures by Claude for Model Kit.",
+  "description": "A mint-green cube with a clear body and two blinking eyes. Place a morsel at the food socket to show it inside.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 39
+  },
+  "notes": "Place at the chair’s floor pivot facing the table. To start a hop, stop the walk 0.70 m to the side and 0.20 m behind the pivot, then use the chair transform. The clip includes the full hop.",
+  "defaultState": "seated",
+  "states": [
+    {
+      "id": "seated",
+      "name": "Seated",
+      "description": "A mint-green cube with a clear body and two blinking eyes. Place a morsel at the food socket to show it inside. Play Wait, Fidget, Grumble, Served or Eat. Scrub Patience to change the mood."
+    },
+    {
+      "id": "seated-impatient",
+      "name": "Seated, impatient",
+      "description": "The cube slumps over the seat as its eyelids grow heavy. The chair and guest share a floor pivot."
+    },
+    {
+      "id": "standing",
+      "name": "Standing",
+      "description": "The cube slides 0.60 m per walking cycle. Walk loops in place at 1.2 m/s. Each left and right hop takes 0.70 s."
+    }
+  ]
+}

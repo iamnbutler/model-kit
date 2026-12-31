@@ -1,0 +1,29 @@
+{
+  "id": "inn-wear-stovepipe",
+  "name": "Sweep’s top hat",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "top-hat"
+  ],
+  "materials": [
+    "felt"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_three.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A low dark band holds the flared crown above the brim. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 21
+  },
+  "socket": "hat"
+}

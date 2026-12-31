@@ -9,6 +9,7 @@ from pathlib import Path
 import catalog
 import downloads
 import server
+import undercooked
 
 
 # Copy only the viewer and its public dependencies, even in a working checkout.
@@ -77,6 +78,9 @@ def export(output, *, reuse=None, measurements=None):
                 target(urls["packUrl"]).write_bytes(downloads.pack(rows, view))
     if not reuse or not reuse("/downloads/model-kit.zip", [catalog.KIT]):
         downloads.whole_kit(rows, target("downloads/model-kit.zip"))
+    bundle_inputs = [catalog.KIT, Path(undercooked.__file__), catalog.ROOT / "bin" / "assembly.py"]
+    if "inn-tavern" in rows and (not reuse or not reuse(undercooked.URL, bundle_inputs)):
+        undercooked.bundle(rows, target(undercooked.URL))
     write_json("featured.json", server.featured(rows, links))
     write_json("catalog.json", [server.card(row, links) for row in rows.values()])
 

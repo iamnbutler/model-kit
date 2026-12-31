@@ -1,0 +1,54 @@
+{
+  "id": "inn-wash",
+  "name": "Hand-pump washstand",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Washing up",
+  "tags": [
+    "sink",
+    "pump"
+  ],
+  "materials": [
+    "copper",
+    "iron",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_keeping.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "A copper tub sunk into an oak stand. Work from +Z. The water line and basin match the cooking set sink. The Pump clip drives the handle. Attach flowing water at the spout socket.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 29
+  },
+  "defaultState": "empty",
+  "states": [
+    {
+      "id": "empty",
+      "name": "Empty",
+      "description": "An empty hammered basin under the hand pump."
+    },
+    {
+      "id": "full",
+      "name": "Full",
+      "description": "A fresh fill with ripples under the spout."
+    },
+    {
+      "id": "suds",
+      "name": "Suds",
+      "description": "Warm water heaped with foam."
+    },
+    {
+      "id": "dirty",
+      "name": "Dirty",
+      "description": "Two sauce-streaked plates in yesterday's water."
+    }
+  ]
+}

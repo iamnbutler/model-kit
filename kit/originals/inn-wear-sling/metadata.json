@@ -1,0 +1,31 @@
+{
+  "id": "inn-wear-sling",
+  "name": "Tuba sling",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "sling",
+    "strap"
+  ],
+  "materials": [
+    "leather",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_two.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A shoulder strap and padded green rest sit inside the turns of the tuba. Attach to the wooden innkeeper’s outfit socket.",
+  "preview": {
+    "azimuth": 142,
+    "elevation": 27
+  },
+  "socket": "outfit"
+}

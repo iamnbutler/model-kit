@@ -1,0 +1,29 @@
+{
+  "id": "inn-wear-collar",
+  "name": "Diving collar",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "collar"
+  ],
+  "materials": [
+    "brass"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A stepped ring sits between the brass helmet and the tunic. Attach to the wooden innkeeper’s neck socket.",
+  "preview": {
+    "azimuth": 25,
+    "elevation": 29
+  },
+  "socket": "neck"
+}

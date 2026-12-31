@@ -1,0 +1,29 @@
+{
+  "id": "inn-wear-apron",
+  "name": "Striped bib apron",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Clothing",
+  "tags": [
+    "apron"
+  ],
+  "materials": [
+    "cotton"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_wear.py",
+  "provenance": "Original procedural geometry and painted textures by Claude for Model Kit.",
+  "description": "A navy stripe runs around the hem of the cream apron. The ties meet in a big bow at the back. Attach to the wooden innkeeper’s outfit socket.",
+  "preview": {
+    "azimuth": 32,
+    "elevation": 18
+  },
+  "socket": "outfit"
+}

@@ -1,0 +1,229 @@
+{
+  "id": "inn-table-for-four",
+  "name": "Dungeon table for four",
+  "kind": "assembly",
+  "category": "Furniture",
+  "section": "Tables",
+  "tags": [
+    "table",
+    "chair",
+    "dinner"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "Four removable oak chairs and four 40 cm place settings on a one-metre table. The mimic has steak, the jelly cube has soup and two guests have already left.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 32
+  },
+  "parts": [
+    {
+      "id": "inn-table"
+    },
+    {
+      "id": "inn-chair",
+      "translation": [
+        0.0,
+        0,
+        -0.8
+      ]
+    },
+    {
+      "id": "inn-jelly-cube",
+      "state": "seated",
+      "translation": [
+        0.0,
+        0,
+        -0.8
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "state": "clean",
+      "translation": [
+        0.0,
+        0.75,
+        -0.29
+      ],
+      "rotation": [
+        0,
+        -1.0,
+        0,
+        0.0
+      ],
+      "scale": [
+        0.742,
+        0.742,
+        0.742
+      ]
+    },
+    {
+      "id": "cook-bowl",
+      "state": "clean",
+      "translation": [
+        0.0,
+        0.766324,
+        -0.29
+      ],
+      "scale": [
+        0.92008,
+        0.92008,
+        0.92008
+      ]
+    },
+    {
+      "id": "cook-soup",
+      "state": "tomato",
+      "translation": [
+        0.0,
+        0.87243,
+        -0.29
+      ],
+      "scale": [
+        0.92008,
+        0.92008,
+        0.92008
+      ]
+    },
+    {
+      "id": "inn-chair",
+      "translation": [
+        -0.8,
+        0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "inn-chest-mimic",
+      "state": "seated",
+      "translation": [
+        -0.8,
+        0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        0.707106781
+      ]
+    },
+    {
+      "id": "cook-plate",
+      "state": "clean",
+      "translation": [
+        -0.29,
+        0.75,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        -0.707106781,
+        0,
+        0.707106781
+      ],
+      "scale": [
+        0.742,
+        0.742,
+        0.742
+      ]
+    },
+    {
+      "id": "cook-steak",
+      "state": "medium",
+      "translation": [
+        -0.29,
+        0.766324,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        -0.173648178,
+        0,
+        0.984807753
+      ],
+      "scale": [
+        0.742,
+        0.742,
+        0.742
+      ]
+    },
+    {
+      "id": "inn-chair",
+      "translation": [
+        -0.0,
+        0,
+        0.8
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "id": "inn-trencher",
+      "state": "dirty",
+      "translation": [
+        -0.0,
+        0.75,
+        0.29
+      ],
+      "scale": [
+        0.742,
+        0.742,
+        0.742
+      ]
+    },
+    {
+      "id": "inn-chair",
+      "translation": [
+        0.8,
+        0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        -0.707106781
+      ]
+    },
+    {
+      "id": "inn-trencher",
+      "state": "dirty",
+      "translation": [
+        0.29,
+        0.75,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0.707106781,
+        0,
+        0.707106781
+      ],
+      "scale": [
+        0.742,
+        0.742,
+        0.742
+      ]
+    }
+  ]
+}

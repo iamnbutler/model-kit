@@ -6,10 +6,10 @@ import json
 import math
 import struct
 
-from glb import require
+from glb import ref, require
 
 TRANSFORMS = {"matrix": 16, "translation": 3, "rotation": 4, "scale": 3}
-ARRAYS = ("accessors", "bufferViews", "images", "materials", "meshes", "nodes", "samplers", "textures")
+ARRAYS = ("accessors", "bufferViews", "images", "materials", "meshes", "nodes", "samplers", "textures", "skins")
 EXTENSIONS = {
     "KHR_materials_emissive_strength",
     "KHR_materials_unlit",
@@ -103,12 +103,27 @@ def remap_buffers(doc, binary, source, data, pictures):
         rebase_material(material, texture_ids)
 
 
+def remap_skin(skin, nodes):
+    """Bind a skin to the joints of one placement. Bind matrices stay in mesh space."""
+    joints = skin.get("joints")
+    require(isinstance(joints, list) and joints, "missing skin joints")
+
+    def joint(index):
+        require(type(index) is int and index in nodes, "invalid skin joint")
+        return nodes[index]
+
+    result = dict(skin, joints=[joint(i) for i in joints])
+    if "skeleton" in skin:
+        result["skeleton"] = joint(skin["skeleton"])
+    return result
+
+
 def join(doc, binary, source, data, pictures):
     """Append one unique part, rebasing every cross-array reference."""
     require(len(source["scenes"]) == 1, "select one scene before using a model in recipes")
     require(
-        not any(source.get(k) for k in ("skins", "cameras", "extensions")),
-        "recipes use meshes without skins, lights or cameras",
+        not any(source.get(k) for k in ("cameras", "extensions")),
+        "recipes use meshes without lights or cameras",
     )
     require(
         len(source["buffers"]) == 1
@@ -122,6 +137,16 @@ def join(doc, binary, source, data, pictures):
             doc[k] = sorted(set(doc.get(k, [])) | set(source[k]))
     offsets = {a: len(doc[a]) for a in ARRAYS}
     remap_buffers(doc, binary, source, data, pictures)
+    if source.get("skins"):
+        nodes = {i: i + offsets["nodes"] for i in range(len(source["nodes"]))}
+        for skin in source["skins"]:
+            mapped = remap_skin(skin, nodes)
+            if "inverseBindMatrices" in skin:
+                accessor = ref(source["accessors"], skin["inverseBindMatrices"], "inverse bind matrix")
+                require(accessor["type"] == "MAT4" and accessor["componentType"] == 5126
+                        and accessor["count"] >= len(skin["joints"]), "invalid inverse bind matrices")
+                mapped["inverseBindMatrices"] += offsets["accessors"]
+            doc["skins"].append(mapped)
     for mesh in source["meshes"]:
         for prim in mesh["primitives"]:
             if "indices" in prim:
@@ -132,6 +157,9 @@ def join(doc, binary, source, data, pictures):
                 for k in attrs:
                     attrs[k] += offsets["accessors"]
     for node in source["nodes"]:
+        if "skin" in node:
+            ref(source.get("skins", []), node["skin"], "skin")
+            node["skin"] += offsets["skins"]
         if "mesh" in node:
             node["mesh"] += offsets["meshes"]
         if "children" in node:
@@ -152,9 +180,9 @@ def join(doc, binary, source, data, pictures):
         )
         for sampler in clip["samplers"]:
             for key in ("input", "output"):
-                ref = sampler.get(key) if isinstance(sampler, dict) else None
+                index = sampler.get(key) if isinstance(sampler, dict) else None
                 require(
-                    type(ref) is int and 0 <= ref < len(source["accessors"]),
+                    type(index) is int and 0 <= index < len(source["accessors"]),
                     "invalid animation accessor",
                 )
                 sampler[key] += offsets["accessors"]
@@ -205,6 +233,17 @@ def compose(recipe, load):
             original, clips = seen[key]
             copies = {}
             children = [instance(i, copies) for i in original]
+            # Joints may live in another root of the same scene. Resolve them
+            # only after the entire instance has been copied.
+            skins = {}
+            for index in copies.values():
+                node = doc["nodes"][index]
+                if "skin" in node:
+                    skin = node["skin"]
+                    if skin not in skins:
+                        skins[skin] = len(doc["skins"])
+                        doc["skins"].append(remap_skin(doc["skins"][skin], copies))
+                    node["skin"] = skins[skin]
             for clip, channels in clips:
                 # Every instance shares one timeline. Duplicate only the original tracks.
                 for channel in channels:
@@ -217,11 +256,21 @@ def compose(recipe, load):
             source = json.loads(data[20:end])
             seen[key] = join(doc, binary, source, memoryview(data)[end + 8 :], pictures)
             children, _ = seen[key]
+        # Skinning already places the surface through its transformed joints.
+        # Keep standalone skinned mesh roots beside the placed skeleton so
+        # importers cannot apply the placement to the surface a second time.
+        placed = []
+        for child in children:
+            node = doc["nodes"][child]
+            if "skin" in node and not node.get("children"):
+                roots.append(child)
+            else:
+                placed.append(child)
         roots.append(len(doc["nodes"]))
         doc["nodes"].append(
             dict(
                 name="/".join(filter(None, key)),
-                children=children,
+                children=placed,
                 **{k: v for k, v in part.items() if k in TRANSFORMS},
             )
         )

@@ -1,0 +1,31 @@
+{
+  "id": "inn-wear-laundry",
+  "name": "Pegged laundry",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "laundry",
+    "clothes-peg"
+  ],
+  "materials": [
+    "cotton",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_four.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A red shirt and two socks swing from three wooden pegs. Attach to the wooden innkeeper’s hair socket.",
+  "preview": {
+    "azimuth": 154,
+    "elevation": 17
+  },
+  "socket": "hair"
+}

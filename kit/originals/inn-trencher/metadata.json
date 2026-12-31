@@ -1,0 +1,42 @@
+{
+  "id": "inn-trencher",
+  "name": "Barley inn plate",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Tableware",
+  "tags": [
+    "plate",
+    "dish"
+  ],
+  "materials": [
+    "ceramic"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Sized for the tableware in the cooking game set.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_stoneware.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "A slip-trailed plate with a green braided rim. The well and food socket match the 0.38 m well of the cooking set at 0.022 m.",
+  "preview": {
+    "azimuth": -16,
+    "elevation": 36
+  },
+  "defaultState": "clean",
+  "states": [
+    {
+      "id": "clean",
+      "name": "Clean",
+      "description": "Clean earthenware ready for supper."
+    },
+    {
+      "id": "dirty",
+      "name": "Dirty",
+      "description": "A fork has gone through the gravy and left a few peas behind."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "inn-outfit-dragon",
+  "name": "Kitchen dragon",
+  "kind": "assembly",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "innkeeper",
+    "costume",
+    "dragon"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "Orange spines run over the hood and along a swinging green tail.",
+  "preview": {
+    "azimuth": 43,
+    "elevation": 20
+  },
+  "parts": [
+    {
+      "id": "inn-player",
+      "state": "birch"
+    },
+    {
+      "id": "inn-wear-crest",
+      "translation": [
+        0.0,
+        1.220005,
+        0.0
+      ]
+    },
+    {
+      "id": "inn-wear-belly",
+      "translation": [
+        0.0,
+        0.109254,
+        0.0
+      ]
+    },
+    {
+      "id": "inn-wear-tail",
+      "translation": [
+        0.0,
+        0.443574,
+        -0.19584
+      ]
+    }
+  ]
+}

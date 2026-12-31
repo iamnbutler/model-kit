@@ -1,0 +1,193 @@
+{
+  "id": "inn-service",
+  "name": "At the tavern pass",
+  "kind": "scene",
+  "category": "Interiors",
+  "section": "Kitchens",
+  "tags": [
+    "bar",
+    "innkeeper",
+    "counter"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "Two wooden innkeepers on the late shift, with a bell, a full tankard and a candle burning in a helmet.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 16
+  },
+  "parts": [
+    {
+      "id": "inn-counter",
+      "state": "left",
+      "translation": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-counter",
+      "state": "run"
+    },
+    {
+      "id": "inn-counter",
+      "state": "right",
+      "translation": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inn-player",
+      "state": "worktop",
+      "translation": [
+        -0.55,
+        0,
+        -0.81
+      ]
+    },
+    {
+      "id": "inn-wear-saucepan",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.927183851,
+        -0.374606609,
+        0.0,
+        0.0,
+        0.374606609,
+        0.927183851,
+        0.0,
+        -0.55,
+        1.194175115,
+        -0.969042169,
+        1.0
+      ]
+    },
+    {
+      "id": "inn-wear-apron",
+      "translation": [
+        -0.55,
+        0.109254,
+        -0.81
+      ]
+    },
+    {
+      "id": "inn-wear-scarf",
+      "translation": [
+        -0.55,
+        0.648484,
+        -0.81
+      ]
+    },
+    {
+      "id": "inn-player",
+      "state": "worktop",
+      "translation": [
+        0.46,
+        0,
+        -0.81
+      ]
+    },
+    {
+      "id": "inn-wear-kraken",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.927183851,
+        -0.374606609,
+        0.0,
+        0.0,
+        0.374606609,
+        0.927183851,
+        0.0,
+        0.46,
+        1.194175115,
+        -0.969042169,
+        1.0
+      ]
+    },
+    {
+      "id": "inn-wear-tentacles",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.927183851,
+        -0.374606609,
+        0.0,
+        0.0,
+        0.374606609,
+        0.927183851,
+        0.0,
+        0.46,
+        0.918273016,
+        -0.85757048,
+        1.0
+      ]
+    },
+    {
+      "id": "inn-helm-light",
+      "state": "lit",
+      "translation": [
+        -1.21,
+        0.9,
+        -0.09
+      ],
+      "rotation": [
+        0,
+        0.165047606,
+        0,
+        0.986285602
+      ]
+    },
+    {
+      "id": "inn-tankard",
+      "state": "full",
+      "translation": [
+        -0.03,
+        0.9,
+        0.2
+      ],
+      "rotation": [
+        0,
+        -0.233445364,
+        0,
+        0.97236992
+      ]
+    },
+    {
+      "id": "cook-service-bell",
+      "translation": [
+        1.17,
+        0.9,
+        0.15
+      ],
+      "rotation": [
+        0,
+        0.130526192,
+        0,
+        0.991444861
+      ]
+    }
+  ]
+}

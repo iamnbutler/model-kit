@@ -1,0 +1,44 @@
+{
+  "id": "inn-pantry",
+  "name": "Roll-front larder",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "cupboard",
+    "larder"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_keeping.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "Store ingredients behind a tambour door that rolls under the worktop. The two shelf heights match the cooking set. Leave the front clear at +Z. Play either clip once and hold its last pose.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 19
+  },
+  "defaultState": "open",
+  "states": [
+    {
+      "id": "open",
+      "name": "Open",
+      "description": "Two oak shelves. Pull down the slats with Close."
+    },
+    {
+      "id": "shut",
+      "name": "Shut",
+      "description": "The door is down. Play Open to roll it back up."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "inn-outfit-hearth-rug-barbarian",
+  "name": "Hearth-rug barbarian",
+  "kind": "assembly",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "innkeeper",
+    "costume",
+    "barbarian"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "Ladle horns rise over a pot lid and a shaggy fleece hangs from the shoulders.",
+  "preview": {
+    "azimuth": -22,
+    "elevation": 18
+  },
+  "parts": [
+    {
+      "id": "inn-player",
+      "state": "oak"
+    },
+    {
+      "id": "inn-wear-hearthlid",
+      "translation": [
+        0.0,
+        1.220005,
+        0.0
+      ]
+    },
+    {
+      "id": "inn-wear-ladles",
+      "translation": [
+        0.0,
+        0.922435,
+        0.0
+      ]
+    },
+    {
+      "id": "inn-wear-hearthrug",
+      "translation": [
+        0.0,
+        0.648484,
+        0.0
+      ]
+    }
+  ]
+}

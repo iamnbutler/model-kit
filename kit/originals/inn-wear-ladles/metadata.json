@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-ladles",
+  "name": "Ladle horns",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "ladle",
+    "horn"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_four.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "Two curved handles rise into shallow bowls on opposite sides of the head. Attach to the wooden innkeeper’s hair socket.",
+  "preview": {
+    "azimuth": 16,
+    "elevation": 18
+  },
+  "socket": "hair"
+}

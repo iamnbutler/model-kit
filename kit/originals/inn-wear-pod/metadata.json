@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-pod",
+  "name": "Pea pod cap",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "hat",
+    "pea-pod"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_three.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A pointed green pod opens along its upper seam to receive the peas. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 30,
+    "elevation": 38
+  },
+  "socket": "hat"
+}

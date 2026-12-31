@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-lampshade",
+  "name": "Pleated lampshade hat",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "hat",
+    "lampshade"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A pleated shade with a scalloped gold hem that swings with each step. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 16
+  },
+  "socket": "hat"
+}

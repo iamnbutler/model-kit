@@ -1,0 +1,31 @@
+{
+  "id": "inn-butter-sword",
+  "name": "Sword in the butter",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Serving",
+  "tags": [
+    "butter-dish",
+    "sword"
+  ],
+  "materials": [
+    "ceramic",
+    "steel",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Sized for the tableware in the cooking game set.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_oddments.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "The previous guest tried to spread the butter. Play Wobble once to see how that went. The dish stays put on the table.",
+  "preview": {
+    "azimuth": 29,
+    "elevation": 14
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "inn-wear-bassdrum",
+  "name": "Back-mounted bass drum",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "bass-drum",
+    "cymbal"
+  ],
+  "materials": [
+    "brass",
+    "wood"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_four.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "Crossed drumsticks rest against the drumhead. The small cymbal above it shakes with each step. Attach to the wooden innkeeper’s back socket.",
+  "preview": {
+    "azimuth": 151,
+    "elevation": 26
+  },
+  "socket": "back"
+}

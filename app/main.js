@@ -1321,6 +1321,13 @@ function details(model, switching) {
       return a
     })
   )
+  if (model.collection) {
+    const link = document.createElement('a')
+    link.textContent = model.collection.name + ' collection ZIP'
+    link.href = model.collection.url
+    link.download = ''
+    $('#references').prepend(link)
+  }
   const license = $('#license')
   license.hidden = !model.license
   if (model.license === 'CC0-1.0') {

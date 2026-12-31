@@ -1,0 +1,50 @@
+{
+  "id": "inn-chest-mimic",
+  "name": "Treasure chest mimic",
+  "kind": "model",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "mimic",
+    "treasure-chest",
+    "guest"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, facing +Z.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_mimic.py",
+  "provenance": "Original procedural geometry and painted textures by Claude for Model Kit.",
+  "description": "A crimson chest drums its lid and reaches for supper with a long pink tongue.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 20
+  },
+  "notes": "Place at the chair’s floor pivot facing the table. To start a hop, stop the walk 0.70 m to the side and 0.20 m behind the pivot, then use the chair transform. The clip includes the full hop.",
+  "defaultState": "seated",
+  "states": [
+    {
+      "id": "seated",
+      "name": "Seated",
+      "description": "A crimson chest drums its lid and reaches for supper with a long pink tongue. Play Wait, Fidget, Grumble, Served or Eat. Scrub Patience to change the mood."
+    },
+    {
+      "id": "seated-impatient",
+      "name": "Seated, impatient",
+      "description": "The lid drops and the tongue hangs over the edge of the table. The chair and guest share a floor pivot."
+    },
+    {
+      "id": "standing",
+      "name": "Standing",
+      "description": "The chest springs forward in 0.80 m bounds. Walk loops in place at 1.2 m/s. Each left and right hop takes 0.70 s."
+    }
+  ]
+}

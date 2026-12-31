@@ -299,6 +299,47 @@ function that receives every texel's position. Use `joint` for a moving part,
 To rearrange a restaurant, edit the room functions in cook_scenes.py. `put`
 places one model and `moved` carries a group.
 
+## Build the dungeon tavern
+
+[inn.py](models/inn.py) exports one folder per model with its GLBs and metadata.
+Omit the IDs to build the full set. Render previews separately.
+
+```sh
+python3 builders/models/inn.py -o _work/inn-export inn-counter inn-hearth inn-pantry
+```
+
+The stations fit a 1 m grid. Place `inn-counter` sections along X with the
+cook on −Z and guests on +Z. The other stations face the cook on +Z.
+The `top` socket matches the equivalent cooking station. For the pass the
+equivalent is `cook-counter`. Fit chairs to the table's `chair-front` and
+`chair-back` floor sockets and use the matching plate and drink sockets.
+
+[inn_finish.py](models/inn_finish.py) supplies the painted wood, stone and
+metal. [inn_keeping.py](models/inn_keeping.py) contains the moving shutter,
+pump and table settings. Run [test_inn.py](../tests/test_inn.py) with
+`python3 -m unittest discover -s tests -p test_inn.py` after adjusting a
+work surface, pivot or animation.
+
+Rebuild the [Undercooked](../kit/UNDERCOOKED.md) characters and loose clothing
+with [inn_cast.py](models/inn_cast.py). Pass model IDs after the directory to
+limit the export. This writes GLBs only. Keep the descriptive metadata and
+previews with each model. [inn_scenes.py](models/inn_scenes.py) reads sockets
+from the models in `kit/` and writes the outfit, furniture and room recipes.
+
+```sh
+python3 builders/models/inn_cast.py -o _work/inn-cast
+python3 builders/models/inn_scenes.py -o _work/inn-scenes
+```
+
+To rebuild the optional [player rig](inn_rig/rig.py), put Blender 5.3 on
+your path and choose a new output directory. The exporter reads the birch
+innkeeper and scarf from the Kit, writes the poses and paint maps, then
+reopens the Blender and FBX files to check their mesh and UV coordinates.
+
+```sh
+python3 builders/inn_rig/rig.py -o _work/inn-rig
+```
+
 ## Build towers and ships
 
 For the tower stages and wall joints, see [towerworks.py](models/towerworks.py)

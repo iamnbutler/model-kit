@@ -1,0 +1,31 @@
+{
+  "id": "inn-wear-chest",
+  "name": "Hungry backpack",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "backpack",
+    "mimic"
+  ],
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_hungry_chest.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "Four teeth frame a curled tongue. Play Snap to close the arched lid. Attach to the wooden innkeeper’s back socket.",
+  "preview": {
+    "azimuth": 159,
+    "elevation": 25
+  },
+  "socket": "back"
+}

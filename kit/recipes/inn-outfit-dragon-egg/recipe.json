@@ -1,0 +1,42 @@
+{
+  "id": "inn-outfit-dragon-egg",
+  "name": "Dragon egg",
+  "kind": "assembly",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "innkeeper",
+    "costume",
+    "hatchling"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "A spotted egg cradled in a sling. Play Look to see who is hatching.",
+  "preview": {
+    "azimuth": -158,
+    "elevation": 31
+  },
+  "parts": [
+    {
+      "id": "inn-player",
+      "state": "walnut"
+    },
+    {
+      "id": "inn-wear-hatchling",
+      "translation": [
+        0.0,
+        0.443574,
+        -0.19584
+      ]
+    }
+  ]
+}

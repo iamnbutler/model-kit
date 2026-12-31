@@ -1,0 +1,113 @@
+{
+  "id": "inn-breakfast",
+  "name": "The sword in the butter",
+  "kind": "assembly",
+  "category": "Kitchen",
+  "section": "Tableware",
+  "tags": [
+    "breakfast",
+    "toast",
+    "sword"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "Burnt toast, a tankard of ale and a sword stuck fast in the butter. Play Wobble to try your luck.",
+  "preview": {
+    "azimuth": 22,
+    "elevation": 26
+  },
+  "parts": [
+    {
+      "id": "inn-butter-sword",
+      "rotation": [
+        0,
+        -0.087155743,
+        0,
+        0.996194698
+      ]
+    },
+    {
+      "id": "inn-helm-light",
+      "state": "lit",
+      "translation": [
+        -0.593,
+        0,
+        -0.241
+      ],
+      "rotation": [
+        0,
+        0.430511097,
+        0,
+        0.902585284
+      ]
+    },
+    {
+      "id": "inn-tankard",
+      "state": "full",
+      "translation": [
+        0.332,
+        0,
+        -0.132
+      ],
+      "rotation": [
+        0,
+        -0.275637356,
+        0,
+        0.961261696
+      ]
+    },
+    {
+      "id": "inn-trencher",
+      "state": "clean",
+      "translation": [
+        -0.512,
+        0,
+        0.187
+      ],
+      "rotation": [
+        0,
+        0.104528463,
+        0,
+        0.994521895
+      ]
+    },
+    {
+      "id": "cook-bread",
+      "state": "burnt",
+      "translation": [
+        -0.512,
+        0.022,
+        0.187
+      ],
+      "rotation": [
+        0,
+        -0.095845753,
+        0,
+        0.995396198
+      ]
+    },
+    {
+      "id": "cook-cutlery",
+      "translation": [
+        0.403,
+        0,
+        0.22
+      ],
+      "rotation": [
+        0,
+        -0.156434465,
+        0,
+        0.987688341
+      ]
+    }
+  ]
+}

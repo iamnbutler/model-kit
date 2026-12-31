@@ -1,0 +1,31 @@
+{
+  "id": "inn-lintel",
+  "name": "Tavern service beam",
+  "kind": "model",
+  "category": "Architecture",
+  "section": "Columns & beams",
+  "tags": [
+    "beam",
+    "lintel"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_room.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "An overhead oak beam between posts. Lay it along X. The main beam clears 1.99 m. Hang a lamp or utensils at the underside socket.",
+  "preview": {
+    "azimuth": 19,
+    "elevation": 17
+  }
+}

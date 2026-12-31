@@ -1,0 +1,30 @@
+{
+  "id": "inn-chair",
+  "name": "Tavern chair",
+  "kind": "model",
+  "category": "Furniture",
+  "section": "Seating",
+  "tags": [
+    "dining-chair"
+  ],
+  "materials": [
+    "wood",
+    "leather",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_keeping.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "A low-backed oak chair with a riveted bottle-green pad. The seat is 0.46 m high. Set a seated guest at the chair's floor pivot, facing +Z.",
+  "preview": {
+    "azimuth": 28,
+    "elevation": 18
+  }
+}

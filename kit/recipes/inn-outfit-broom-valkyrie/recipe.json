@@ -1,0 +1,50 @@
+{
+  "id": "inn-outfit-broom-valkyrie",
+  "name": "Broom Valkyrie",
+  "kind": "assembly",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "innkeeper",
+    "costume",
+    "broom"
+  ],
+  "materials": [],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up.",
+  "credit": "Model Kit workshop. Individual models retain their credits.",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_scenes.py",
+  "provenance": "Arranged by Codex for Model Kit from its own models.",
+  "description": "A jelly mould with two winged brooms, spanning just over a metre.",
+  "preview": {
+    "azimuth": 14,
+    "elevation": 22
+  },
+  "parts": [
+    {
+      "id": "inn-player",
+      "state": "maple"
+    },
+    {
+      "id": "inn-wear-jellymould",
+      "translation": [
+        0.0,
+        1.220005,
+        0.0
+      ]
+    },
+    {
+      "id": "inn-wear-besoms",
+      "translation": [
+        0.0,
+        0.922435,
+        0.0
+      ]
+    }
+  ]
+}

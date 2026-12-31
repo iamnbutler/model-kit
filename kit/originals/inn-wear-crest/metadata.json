@@ -1,0 +1,30 @@
+{
+  "id": "inn-wear-crest",
+  "name": "Dragon hood",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Hats",
+  "tags": [
+    "hood",
+    "dragon"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_two.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A ridge of orange spines runs over the crown of the green hood. Attach to the wooden innkeeper’s hat socket.",
+  "preview": {
+    "azimuth": 42,
+    "elevation": 20
+  },
+  "socket": "hat"
+}

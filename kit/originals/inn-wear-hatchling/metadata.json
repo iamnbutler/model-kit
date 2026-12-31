@@ -1,0 +1,32 @@
+{
+  "id": "inn-wear-hatchling",
+  "name": "Hatching dragon pack",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "dragon",
+    "egg",
+    "backpack"
+  ],
+  "materials": [
+    "leather",
+    "eggshell"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_four.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "A spotted shell rests in a sling. Play Look to see the hatchling peek over the rim. Attach to the wooden innkeeper’s back socket.",
+  "preview": {
+    "azimuth": 155,
+    "elevation": 34
+  },
+  "socket": "back"
+}

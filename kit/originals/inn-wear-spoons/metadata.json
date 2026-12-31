@@ -1,0 +1,29 @@
+{
+  "id": "inn-wear-spoons",
+  "name": "Crossed wooden spoons",
+  "kind": "model",
+  "category": "Apparel",
+  "section": "Accessories",
+  "tags": [
+    "spoon"
+  ],
+  "materials": [
+    "wood"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Mount at the socket with no offset or rotation.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_outfits_two.py",
+  "provenance": "Original procedural geometry and painted textures by Codex for Model Kit.",
+  "description": "The long handles cross behind the shoulders and rattle on the move. Attach to the wooden innkeeper’s back socket.",
+  "preview": {
+    "azimuth": 149,
+    "elevation": 22
+  },
+  "socket": "back"
+}

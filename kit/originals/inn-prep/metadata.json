@@ -1,0 +1,44 @@
+{
+  "id": "inn-prep",
+  "name": "Inn chopping block",
+  "kind": "model",
+  "category": "Kitchen",
+  "section": "Counters & stations",
+  "tags": [
+    "chopping-block",
+    "workbench"
+  ],
+  "materials": [
+    "wood",
+    "iron",
+    "brass"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up. Fits a 1 m grid.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_keeping.py",
+  "provenance": "Original procedural forms and surface painting by Codex for Model Kit.",
+  "description": "Freestanding prep station with a heavy end-capped block and a tool shelf. The working spot on the board matches the cooking game's prep counter. Leave room in front at +Z.",
+  "preview": {
+    "azimuth": 26,
+    "elevation": 26
+  },
+  "defaultState": "clean",
+  "states": [
+    {
+      "id": "clean",
+      "name": "Clean",
+      "description": "Scrubbed clean, though the knife marks have gone deep."
+    },
+    {
+      "id": "floured",
+      "name": "Floured",
+      "description": "A sweep of flour from the last batch of rolls."
+    }
+  ]
+}
