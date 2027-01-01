@@ -635,8 +635,8 @@ GULPS, LEFT = (1.04, 1.46, 1.88), [V(1, 1), V(0.80, 0.64), V(0.58, 0.34), V(0, 0
 
 def trick(t):
     """It throws the front of the sheet over the plate. Dinner shows as a hump, which jumps and loses a third with each of three gulps. Then it whips the sheet away, and the plate is bare."""
-    back = lambda high, lean, **melt: {**HAPPY, "melt": melt, "move": V(0, high, 0), "turn": V(0, lean, 0)}  # noqa: E731
-    lies = {**COVER, "melt": {"Drape": 1.0, "Smile": 1.0}}
+    back = lambda high, lean, **melt: {**HAPPY, "melt": melt, "move": V(0, high, -0.020), "turn": V(0, lean, 0)}  # noqa: E731
+    lies = {**COVER, "move": V(0, 0.016, 0), "melt": {"Drape": 1.0, "Smile": 1.0}}
     p = through(
         t,
         (0, HAPPY),
@@ -691,7 +691,7 @@ def path(times, values, start=0.0, end=0.0):
 ON, OFF = 2.2, 1.8
 DOWNWARD = -0.034 * tau * 2 / STEP
 _on, _off = (0, 0.34, 0.66, 0.98, 1.30, 1.62, 1.92, ON), (0, 0.30, 0.60, 0.92, 1.28, OFF)
-ALIGHT = path(_on, (BESIDE[0], 0.55, 0.35, 0.13, 0.015, 0, 0, 0), -1.1), path(_on, (0, 0.33, 0.71, 0.78, 0.69, 0.51, 0.31, 0.26), DOWNWARD), path(_on, (BESIDE[2], -0.09, 0.012, 0.018, 0.012, -0.010, 0, 0)), path(_on, (-90, -50, -12, -1, 0, 0, 0, 0))
+ALIGHT = path(_on, (BESIDE[0], 0.55, 0.35, 0.13, 0.015, 0, 0, 0), -1.1), path(_on, (0, 0.33, 0.71, 0.78, 0.69, 0.51, 0.31, 0.26), DOWNWARD), path(_on, (BESIDE[2], -0.09, 0.012, 0.018, 0.012, -0.023, 0, 0)), path(_on, (-90, -50, -12, -1, 0, 0, 0, 0))
 LEAVE = path(_off, (0, 0.015, 0.12, 0.37, 0.60, BESIDE[0]), 0, 1.0), path(_off, (0.26, 0.42, 0.68, 0.76, 0.52, 0), 0, DOWNWARD), path(_off, (0, 0.020, 0.050, 0.040, -0.10, BESIDE[2])), path(_off, (0, 1, 6, 20, 58, 90))
 
 

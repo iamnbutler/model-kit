@@ -291,7 +291,7 @@ def feast(t):
     for i in range(6):
         at, n = BITES[i], list(BITES).index(i)
         # Dinner gets smaller with every bite, and they never touch the plate.
-        mark = PLATE + np.maximum(AIM[i] * (1 - n / 6), (-1, 0.048, -1))
+        mark = PLATE + np.maximum(AIM[i] * (1 - n / 6), (-1, 0.084, -1))
         bite = BITE[i] + FREE[:, None] * (mark - BITE[i][7])
         # Rearing back like a cobra, with its head towards the plate.
         rear = ready[i] + 0.30 * (BITE[i] - ready[i]) + FREE[:, None] * V(0, 0.030, 0)

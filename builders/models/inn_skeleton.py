@@ -290,9 +290,9 @@ def drum(t):
 def drop(t):
     """Off it comes. It topples onto the plate, bounces once and rolls onto its side, and the hand that wanted to catch it starts to drum."""
     start, rest = LOOSE["skull"], drum(0)["skull"]
-    over = perch(-4, 12, -6, lean=(34, 14), up=0.015)
+    over = perch(-4, 12, -6, lean=(34, 14), up=0.045)
     # It turns over in the air, a little past where it ends up, and rocks back.
-    mid = {**start, "at": V(-0.022, 1.075, 0.235), "rotation": swing(matrix(over["rotation"]), rest["rotation"], 0.55), "held": 1.0}
+    mid = {**start, "at": V(-0.022, 1.14, 0.235), "rotation": swing(matrix(over["rotation"]), rest["rotation"], 0.55), "held": 1.0}
     rolled = lambda up, turn: {**rest, "at": rest["at"] + V(-0.0040 * turn, up, 0), "rotation": spin(0, 0, turn) @ rest["rotation"]}  # noqa: E731
     skull = through(t, (0, start), (0.15, over, "fall"), (0.25, mid, "even"), (0.36, rolled(0, 13), "fall"), (0.45, rolled(0.052, 4), "spring"), (0.54, rolled(0, -7), "fall"), (0.64, rolled(0, 3)), (0.76, rest))
     hand = through(t, (0, HAPPY["hands"]["R"]), (0.10, HAPPY["hands"]["R"]), (0.27, {"at": V(-0.250, 1.02, 0.16), "held": 1.0}, "spring"), (0.42, {"at": V(-0.300, 1.00, 0.24), "held": 1.0}), (0.60, {"at": TAP, "held": 1.0}, "fall"), (0.76, drum(0)["hands"]["R"]))
@@ -362,7 +362,12 @@ def supper(t):
         (1.04, dish(0.000, 1.080, 0.120, -100, 0.02), "fall"),
         (3.00, dish(0.000, 1.080, 0.120, -100, 0.001)),
     )
-    hold = lambda d: d["at"] + matrix(d["rotation"]) @ (GRIP * max(d["bite"], 0.62))  # noqa: E731
+
+    def hold(d):
+        # Lift the hand above the rim until the meal clears the plate.
+        rise = 0.040 * ease(0.92, PLATE[1], d["at"][1])
+        return d["at"] + matrix(d["rotation"]) @ (GRIP * max(d["bite"], 0.62)) + V(0, rise, 0)
+
     home = HAPPY["hands"]["R"]
     if t < 0.26:
         # Up past the edge of the table first.
