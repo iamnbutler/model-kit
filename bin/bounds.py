@@ -3,7 +3,7 @@
 import math
 import struct
 
-from glb import require
+from glb import ref, require
 
 
 IDENTITY = (1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1)
@@ -70,30 +70,51 @@ def rest_bounds(file, doc):
         return (struct.unpack_from(kind, data, i * stride) for i in range(attr["count"]))
 
     def points(attr):
-        return elements(attr, "<fff") if attr["componentType"] == 5126 else None
+        return elements(attr, "<fff") if attr["type"] == "VEC3" and attr["componentType"] == 5126 else None
 
     def displaced(vertices, offsets, weight):
         for pos, delta in zip(vertices, offsets):
             yield tuple(x + weight * y for x, y in zip(pos, delta))
 
     def bent(vertices, prim, skin):
-        """Points of a skinned mesh in the scene. Each one goes along with up to four joints."""
-        found = []
-        for name in ("JOINTS_0", "WEIGHTS_0"):
-            attr = doc["accessors"][prim["attributes"][name]]
-            found.append(elements(attr, {5121: "<4B", 5123: "<4H", 5126: "<4f"}[attr["componentType"]]))
-        binds = [IDENTITY] * len(skin["joints"])
-        if "inverseBindMatrices" in skin:
-            binds = elements(doc["accessors"][skin["inverseBindMatrices"]], "<16f")
-        if None in (*found, binds):
+        """Apply the rest joint transforms to morphed vertices, as in the viewer."""
+        attrs = prim["attributes"]
+        # Leave unsupported skins unmeasured instead of dropping influences.
+        if "JOINTS_1" in attrs or "WEIGHTS_1" in attrs:
             return None
-        places = [multiply(world[joint], bind) for joint, bind in zip(skin["joints"], binds)]
+        ja = ref(doc["accessors"], attrs.get("JOINTS_0"), "joint accessor")
+        wa = ref(doc["accessors"], attrs.get("WEIGHTS_0"), "weight accessor")
+        require(ja["type"] == wa["type"] == "VEC4", "invalid joint or weight vectors")
+        types = {5121: "<4B", 5123: "<4H", 5126: "<4f"}
+        require(ja["componentType"] in (5121, 5123) and wa["componentType"] in types, "invalid skin format")
+        joints = elements(ja, types[ja["componentType"]])
+        weights = elements(wa, types[wa["componentType"]])
+        bones = skin.get("joints")
+        require(isinstance(bones, list) and bones and all(type(j) is int and j in world for j in bones),
+                "invalid joint node")
+        binds = [IDENTITY] * len(bones)
+        if "inverseBindMatrices" in skin:
+            attr = ref(doc["accessors"], skin["inverseBindMatrices"], "inverse bind accessor")
+            require(attr["type"] == "MAT4" and attr["componentType"] == 5126 and attr["count"] >= len(bones),
+                    "invalid inverse bind matrices")
+            binds = elements(attr, "<16f")
+        if joints is None or weights is None or binds is None:
+            return None
+        places = [multiply(world[joint], bind) for joint, bind in zip(bones, binds)]
 
         def moved():
-            for (x, y, z), joints, shares in zip(vertices, *found):
+            for (x, y, z), indices, shares in zip(vertices, joints, weights):
+                # Dividing by the sum also decodes normalized byte and short weights.
                 whole = sum(shares)
-                m = [sum(w * places[j][k] for j, w in zip(joints, shares) if w) / whole for k in range(16)]
-                yield tuple(x * m[k] + y * m[k + 4] + z * m[k + 8] + m[k + 12] for k in range(3))
+                require(math.isfinite(whole) and whole > 0 and min(shares) >= 0, "invalid skin weights")
+                X = Y = Z = 0.0
+                for j, w in zip(indices, shares):
+                    if w:
+                        a = ref(places, j, "joint")
+                        X += w * (x * a[0] + y * a[4] + z * a[8] + a[12])
+                        Y += w * (x * a[1] + y * a[5] + z * a[9] + a[13])
+                        Z += w * (x * a[2] + y * a[6] + z * a[10] + a[14])
+                yield X / whole, Y / whole, Z / whole
 
         return moved()
 
@@ -109,7 +130,7 @@ def rest_bounds(file, doc):
         if "mesh" not in node:
             continue
         # A skinned mesh goes where its joints are, wherever its own node may be.
-        skin = doc["skins"][node["skin"]] if "skin" in node else None
+        skin = ref(doc.get("skins", []), node["skin"], "skin") if "skin" in node else None
         mesh = doc["meshes"][node["mesh"]]
         weights = node.get("weights", mesh.get("weights", []))
         for prim in mesh["primitives"]:
@@ -119,7 +140,7 @@ def rest_bounds(file, doc):
             # For permutations of axes, accessor extrema are sufficient. For general
             # rotations, projecting those box corners would overstate the true size.
             if (
-                not skin
+                skin is None
                 and not prim.get("targets")
                 and "min" in pos
                 and "max" in pos
@@ -139,11 +160,11 @@ def rest_bounds(file, doc):
                     if offsets is None:
                         return None
                     vertices = displaced(vertices, offsets, weight)
-                if skin:
+                if skin is not None:
                     vertices = bent(vertices, prim, skin)
                     if vertices is None:
                         return None
-            a, b, c, _, d, e, f, _, g, h, i, _, tx, ty, tz, _ = IDENTITY if skin else m
+            a, b, c, _, d, e, f, _, g, h, i, _, tx, ty, tz, _ = IDENTITY if skin is not None else m
             for x, y, z in vertices:
                 X, Y, Z = (
                     x * a + y * d + z * g + tx,

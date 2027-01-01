@@ -172,10 +172,10 @@ function movingExtents(group, clips) {
   return samples
 }
 
-// A skinned surface can live beside the bones that move it. Find a single
-// travelling root only when it carries the entire object, including rigid parts.
-function rigRoot(asset, clips) {
-  if (!asset.meshes.some(([mesh]) => mesh.isSkinnedMesh)) return null
+// A character can be made of rigid pieces, skinned surfaces or both.
+// Follow the travelling root only if it carries every piece and joint.
+function rigRoot(asset, clips, category) {
+  if (category !== 'Characters' && !asset.meshes.some(([mesh]) => mesh.isSkinnedMesh)) return null
   const parts = asset.meshes.flatMap(([mesh]) => mesh.isSkinnedMesh ? mesh.skeleton.bones : [mesh])
   const paths = new Set(clips.flatMap(clip => clip.tracks.map(track => track.name)))
   for (let node = parts[0]; node && node !== asset.group; node = node.parent) {
@@ -541,7 +541,7 @@ export class PreviewQueue {
 
 // Bind clips only inside the inspector. In particular, the first key may
 // differ from the authored pose, so defer activating an action until input.
-function animationPlayer(asset, animations, request, effect, refit) {
+function animationPlayer(asset, animations, request, category, refit) {
   if (!animations.length) return null
   const root = asset.group.children[0]
   const nodes = new Set()
@@ -555,7 +555,7 @@ function animationPlayer(asset, animations, request, effect, refit) {
   if (!clips.length) return null
 
   const mixer = new T.AnimationMixer(root)
-  const pivot = rigRoot(asset, clips)
+  const pivot = rigRoot(asset, clips, category)
   const poses = new Map()
   function bounds(clip) {
     if (!poses.has(clip)) poses.set(clip, posedExtents(asset.group, mixer, clip))
@@ -571,7 +571,7 @@ function animationPlayer(asset, animations, request, effect, refit) {
   }
   // A single particle can travel hundreds of times its own length.
   // Track the particle at a readable scale, keeping its true motion in metres.
-  if (effect && asset.meshes.length === 1 && asset.radius > 20) {
+  if (category === 'Effects' && asset.meshes.length === 1 && asset.radius > 20) {
     const mesh = asset.meshes[0][0]
     asset.tracking = { mesh, start: mesh.getWorldPosition(new T.Vector3()), delta: new T.Vector3() }
   }
@@ -702,7 +702,7 @@ export function inspect(model, file, viewport, ruler, signal, previous, surface)
     width = 0,
     height = 0,
     fitDistance = 0
-  let player = animationPlayer(asset, file.animations, request, model.category === 'Effects', fit)
+  let player = animationPlayer(asset, file.animations, request, model.category, fit)
   // A fixed contact shadow stays at the impact point when the particle rises.
   if (asset.tracking) floor.shadow.visible = false
   let onScreen = true
@@ -868,7 +868,7 @@ export function inspect(model, file, viewport, ruler, signal, previous, surface)
     release(plane)
     if (file.sample) release(asset.group, false)
     asset = choice
-    player = animationPlayer(asset, file.animations, request, model.category === 'Effects', fit)
+    player = animationPlayer(asset, file.animations, request, model.category, fit)
     scene.add(asset.group)
     floor = contact(scene, asset)
     const grid = makeGrid(asset)

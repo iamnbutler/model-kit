@@ -18,6 +18,8 @@ ROOT = Path(__file__).resolve().parents[1]
 KIT = ROOT / "kit"
 SHELVES = {"model": "models", "assembly": "assemblies", "scene": "scenes"}
 DIRECTORIES = ("originals", "sourced", "recipes")
+# Bump when the same GLB can yield different measurements, as with skinned bounds.
+MEASUREMENT_VERSION = 2
 # Reserve common material, style and technical terms for their dedicated fields.
 NON_SUBJECTS = frozenset("""
     wood timber wooden brass iron metal steel bronze copper glass gold silver zinc enamel
@@ -261,7 +263,7 @@ def load(validate=False, *, measurements=None):
 
     def stats(path):
         info = regular(path).stat()
-        stamp = [info.st_mtime_ns, info.st_ctime_ns, info.st_size]
+        stamp = [MEASUREMENT_VERSION, info.st_mtime_ns, info.st_ctime_ns, info.st_size]
         key = path.relative_to(KIT).as_posix()
         old = saved.get(key)
         values = measurements.get(key) if measurements else None
