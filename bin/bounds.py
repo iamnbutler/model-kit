@@ -46,10 +46,10 @@ def multiply(a, b):
 
 
 def rest_bounds(file, doc):
-    """Exact static AABB for ordinary float positions, including rotated parts and each instance.
-    Apply default morph weights. Leave bounds unset for compressed or skinned inputs.
+    """Exact static AABB for ordinary float positions, including rotated parts, each instance and skins at rest.
+    Apply default morph weights. Leave bounds unset for compressed inputs.
     """
-    if doc.get("skins") or any(
+    if any(
         x in doc.get("extensionsUsed", [])
         for x in ("EXT_mesh_gpu_instancing", "KHR_draco_mesh_compression", "EXT_meshopt_compression")
     ):
@@ -57,30 +57,59 @@ def rest_bounds(file, doc):
     file.seek(12)
     start = 28 + struct.unpack("<I", file.read(4))[0]
 
-    def points(attr):
-        if "sparse" in attr or attr["componentType"] != 5126 or "bufferView" not in attr:
+    def elements(attr, kind):
+        if "sparse" in attr or "bufferView" not in attr:
             return None
         view = doc["bufferViews"][attr["bufferView"]]
         if "uri" in doc["buffers"][view["buffer"]]:
             return None
-        stride = view.get("byteStride", 12)
+        size = struct.calcsize(kind)
+        stride = view.get("byteStride", size)
         file.seek(start + view.get("byteOffset", 0) + attr.get("byteOffset", 0))
-        data = file.read(stride * (attr["count"] - 1) + 12)
-        return (struct.unpack_from("<fff", data, i * stride) for i in range(attr["count"]))
+        data = file.read(stride * (attr["count"] - 1) + size)
+        return (struct.unpack_from(kind, data, i * stride) for i in range(attr["count"]))
+
+    def points(attr):
+        return elements(attr, "<fff") if attr["componentType"] == 5126 else None
 
     def displaced(vertices, offsets, weight):
         for pos, delta in zip(vertices, offsets):
             yield tuple(x + weight * y for x, y in zip(pos, delta))
 
+    def bent(vertices, prim, skin):
+        """Points of a skinned mesh in the scene. Each one goes along with up to four joints."""
+        found = []
+        for name in ("JOINTS_0", "WEIGHTS_0"):
+            attr = doc["accessors"][prim["attributes"][name]]
+            found.append(elements(attr, {5121: "<4B", 5123: "<4H", 5126: "<4f"}[attr["componentType"]]))
+        binds = [IDENTITY] * len(skin["joints"])
+        if "inverseBindMatrices" in skin:
+            binds = elements(doc["accessors"][skin["inverseBindMatrices"]], "<16f")
+        if None in (*found, binds):
+            return None
+        places = [multiply(world[joint], bind) for joint, bind in zip(skin["joints"], binds)]
+
+        def moved():
+            for (x, y, z), joints, shares in zip(vertices, *found):
+                whole = sum(shares)
+                m = [sum(w * places[j][k] for j, w in zip(joints, shares) if w) / whole for k in range(16)]
+                yield tuple(x * m[k] + y * m[k + 4] + z * m[k + 8] + m[k + 12] for k in range(3))
+
+        return moved()
+
     lo, hi = [math.inf] * 3, [-math.inf] * 3
+    world = {}
     stack = [(index, IDENTITY) for index in doc["scenes"][doc.get("scene", 0)]["nodes"]]
     while stack:
         idx, parent = stack.pop()
+        world[idx] = multiply(parent, transform(doc["nodes"][idx]))
+        stack.extend((child, world[idx]) for child in doc["nodes"][idx].get("children", []))
+    for idx, m in world.items():
         node = doc["nodes"][idx]
-        m = multiply(parent, transform(node))
-        stack.extend((child, m) for child in node.get("children", []))
         if "mesh" not in node:
             continue
+        # A skinned mesh goes where its joints are, wherever its own node may be.
+        skin = doc["skins"][node["skin"]] if "skin" in node else None
         mesh = doc["meshes"][node["mesh"]]
         weights = node.get("weights", mesh.get("weights", []))
         for prim in mesh["primitives"]:
@@ -90,7 +119,8 @@ def rest_bounds(file, doc):
             # For permutations of axes, accessor extrema are sufficient. For general
             # rotations, projecting those box corners would overstate the true size.
             if (
-                not prim.get("targets")
+                not skin
+                and not prim.get("targets")
                 and "min" in pos
                 and "max" in pos
                 and all(sum(abs(v) > 1e-12 for v in m[i:12:4]) <= 1 for i in range(3))
@@ -109,7 +139,11 @@ def rest_bounds(file, doc):
                     if offsets is None:
                         return None
                     vertices = displaced(vertices, offsets, weight)
-            a, b, c, _, d, e, f, _, g, h, i, _, tx, ty, tz, _ = m
+                if skin:
+                    vertices = bent(vertices, prim, skin)
+                    if vertices is None:
+                        return None
+            a, b, c, _, d, e, f, _, g, h, i, _, tx, ty, tz, _ = IDENTITY if skin else m
             for x, y, z in vertices:
                 X, Y, Z = (
                     x * a + y * d + z * g + tx,
