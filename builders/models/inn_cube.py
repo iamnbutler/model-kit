@@ -238,6 +238,19 @@ def stretch(p):
     return np.column_stack((x * thin, y + 0.045 * up * ahead - 0.030 * up * (1 - ahead), z + 0.27 * ahead * up**2 - 0.015 * (1 - ahead) * (1 - up)))
 
 
+def curl(p):
+    """How far a point lies to the front, and into the hollow below the lip that leans over a plate."""
+    ahead, up = ease(-HALF[2], HALF[2], p[:, 2] - MID[2]), np.clip((p[:, 1] - SEAT) / (2 * HALF[1]), 0, 1)
+    return ahead, up, np.sin(pi * up) ** 1.5
+
+
+def reach(p):
+    """Stretch from a chair over a table. The front stays behind its edge, and only the top reaches over the plate."""
+    q, (ahead, up, hollow) = stretch(p), curl(p)
+    q[:, 2] += ahead * (0.27 * (up**6 - up**2) - 0.022 * hollow) + 0.015 * (1 - ahead) * (1 - up)
+    return q
+
+
 SKIN = [face(axis, sign) for axis in range(3) for sign in (1, -1)]
 # The walls and the ceiling show inside. The heart hides the floor.
 WALLS = (0, 1, 2, 4, 5)
@@ -266,7 +279,9 @@ def lining(shape):
         turn, down = place(p)
         q = under(turn, down, (0.028 + 0.050 * np.maximum(ease(0.29, 0.16, down), ease(0.38, 0.50, down)) + 0.030 * ease(0.1, 0.6, np.cos(turn)))[:, None])
     else:
-        q = q - smooth_normals(p, q, f) * THICK
+        # They have few points, and would cut across the hollow in front.
+        ahead, _, hollow = curl(p)
+        q = q - smooth_normals(p, q, f) * (THICK + 0.016 * ahead * hollow * (shape is reach))[:, None]
     return [q[at[k] : at[k + 1]].reshape(SKIN[k].shape)[np.ix_(few(len(SKIN[k])), few(SKIN[k].shape[1]))] for k in WALLS]
 
 
@@ -497,12 +512,18 @@ def slump(t):
     return {**p, "size": p["size"] * squash(-0.11 * shaken), "sway": V(0, 3.5 * shaken, -3.5 * shaken)}
 
 
+def squeeze(k):
+    """Shorter and wider, but hardly any deeper, since the jelly shows whatever goes into it and the chair's back is close behind."""
+    x, y, z = squash(k)
+    return V(x, y, 1 + 0.2 * (z - 1))
+
+
 def jump(t, rest, high=0.10, lean=0.0):
     """A crouch, a leap, and a landing that goes on wobbling."""
-    hit = ring(t, 0.50, 3.2, 5.0)
-    k = lambda u, size, y=0.0, way="soft": (u, {**rest, "size": squash(size), "move": rest["move"] + V(0, y, 0), "melt": {"Smile": 1.0}}, way)  # noqa: E731
+    hit = ring(t, 0.50, 3.2, 5.0) * ease(1.10, 0.85, t)
+    k = lambda u, size, y=0.0, way="soft": (u, {**rest, "size": squeeze(size), "move": rest["move"] + V(0, y, 0), "melt": {"Smile": 1.0}}, way)  # noqa: E731
     p = through(t, (0, rest), k(0.13, -0.14), k(0.31, 0.13, high, "spring"), k(0.50, -0.02, 0, "fall"), k(0.86, 0), (1.10, rest))
-    return {**p, "size": p["size"] * squash(-0.15 * hit), "sway": V(0, 2.5 * hit, lean * (ring(t, 0.22, 1.7, 2.6) if t < 1.05 else 0) * ease(1.1, 0.8, t))}
+    return {**p, "size": p["size"] * squeeze(-0.15 * hit), "sway": V(0, 2.5 * hit, lean * (ring(t, 0.22, 1.7, 2.6) if t < 1.05 else 0) * ease(1.1, 0.8, t))}
 
 
 # The middle of a dish on its plate, and where it floats, both from the middle of the cube.
@@ -511,20 +532,20 @@ SERVED, AFLOAT = V(0, 0.768, 0.51) - MID, V(0, 0.100, 0)
 
 def eat(t):
     """Lean over the plate, take the dinner in, spring back a touch bigger, and dissolve it."""
-    big = V(1, 1, 1) * 1.06
-    ready = {**HAPPY, "sway": V(0, -3, 0), "size": squash(-0.07), "dinner": SERVED}
-    over = {**HAPPY, "melt": {"Stretch": 1.0}, "sway": V(0, 21, 0), "size": squash(0.02), "dinner": SERVED}
-    back = {**HAPPY, "melt": {"Smile": 1.0}, "sway": V(0, -5, 0), "size": big, "dinner": AFLOAT}
+    ready = {**HAPPY, "sway": V(0, -2.5, 0), "size": squeeze(-0.07), "dinner": SERVED}
+    over = {**HAPPY, "melt": {"Stretch": 1.0}, "sway": V(0, 21, 0), "size": squeeze(0.02), "dinner": SERVED}
+    back = {**HAPPY, "melt": {"Smile": 1.0}, "sway": V(0, -3, 0), "size": V(1.06, 1.06, 1.01), "dinner": AFLOAT}
     full = {**back, "sway": V(0, 0, 0)}
-    p = through(t, (0, {**HAPPY, "dinner": SERVED}), (0.26, ready), (0.46, over, "fall"), (0.62, {**over, "sway": V(0, 23, 0)}), (0.90, back), (1.10, full), (2.30, full), (2.80, HAPPY))
+    p = through(t, (0, {**HAPPY, "dinner": SERVED}), (0.26, ready), (0.46, over, "fall"), (0.62, {**over, "sway": V(0, 23, 0), "dinner": SERVED + V(0, 0.045, 0)}), (0.90, back), (1.10, full), (2.30, full), (2.80, HAPPY))
     gulps = 1.22, 1.60, 1.98
     hit = 1.3 * ring(t, 0.90, 3.0, 5.5) + sum(ring(t, at, 3.0, 8.0) for at in gulps)
     # Dinner bobs and turns slowly, and every gulp leaves less of it.
     left = float(through(t, (0, 1.0), (0.62, 1.0), (0.90, 0.95), (1.20, 0.95), (1.34, 0.70), (1.58, 0.70), (1.72, 0.42), (1.96, 0.42), (2.12, 0.001), (2.80, 0.001)))
     inside = ease(0.80, 1.05, t) * ease(2.3, 2.1, t)
-    # The jelly in front of it is clearest at first, and closes over as the dinner goes.
-    seen = float(through(t, (0, 0.0), (0.46, 0.0), (0.72, 1.0), (1.22, 1.0), (2.12, 0.0), (2.80, 0.0)))
-    return {**p, "melt": {**p["melt"], "Clear": seen}, "size": p["size"] * squash(-0.055 * hit), "sway": p["sway"] + V(0, 1.5 * hit, 0), "dinner": p["dinner"] + V(0, 0.022 * inside * sin(5.2 * (t - 0.9)), 0), "spin": 210 * ease(0.70, 2.20, t), "bite": left}
+    # The jelly in front of it is clearest at first, and closes over as the dinner goes. The veil stops above the plate
+    # until the top is clear of the table.
+    seen = float(through(t, (0, 0.0), (0.40, 0.0), (0.54, 0.40), (0.62, 0.42), (0.82, 1.0), (1.22, 1.0), (2.12, 0.0), (2.80, 0.0)))
+    return {**p, "melt": {**p["melt"], "Clear": seen}, "size": p["size"] * squeeze(-0.055 * hit), "sway": p["sway"] + V(0, 1.5 * hit, 0), "dinner": p["dinner"] + V(0, 0.022 * inside * sin(5.2 * (t - 0.9)), 0), "spin": 210 * ease(0.70, 2.20, t), "bite": left}
 
 
 # One loop of the walk takes this long and covers this far.
@@ -586,6 +607,8 @@ def melting(shape):
 
 
 def cube(state="seated"):
+    # Only the seated one has a table in front of it.
+    ahead = reach if state == "seated" else stretch
     m = Jelly((768, 512), ao=0, rough={"glass": 0.38, "glass-alpha": 1.0, "matt": 0.9})
     m.steady = False
     up = lambda k: np.column_stack((1 - k, k))  # noqa: E731
@@ -616,8 +639,8 @@ def cube(state="seated"):
     ride = lambda then, was=open_: carried([(open_[s], open_[s] + then[s] - was[s]) for s in (-1, 1)])  # noqa: E731
     half, lids = look(drowsy, "Give"), look(heavy, "Sag")
     m.melts = {
-        "Skin": {"Give": melting(give), "Sag": melting(sag), "Stretch": melting(stretch), "Clear": parted},
-        "Core": {"Give": risen, "Sag": swell, "Stretch": stretch},
+        "Skin": {"Give": melting(give), "Sag": melting(sag), "Stretch": melting(ahead), "Clear": parted},
+        "Core": {"Give": risen, "Sag": swell, "Stretch": ahead},
         "Eyes": {"Give": ride(half), "Sag": ride(lids), "Stretch": ride(look(full, "Stretch")), "Smile": ride({s: on_top(s, eye(glad), 1.15) for s in (-1, 1)}), "Blink": ride(look(lidded)), "Blink Give": ride(look(lidded, "Give"), half), "Blink Sag": ride(look(lidded, "Sag"), lids)},
     }
     m.moods = {"happy": posed(HAPPY), "cross": posed(CROSS), "standing": posed(STAND)}
