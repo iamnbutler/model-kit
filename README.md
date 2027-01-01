@@ -20,7 +20,7 @@ Assemblies and scenes both use editable recipes. Part count alone is a poor guid
 
 ## Undercooked
 
-Visit the [dungeon tavern](https://model-kit.nate.rip/#inn-tavern), [try on the outfits](https://model-kit.nate.rip/?scope=assemblies&q=Undercooked&tag=costume) or [download the collection](https://model-kit.nate.rip/downloads/undercooked.zip). The [set guide](kit/UNDERCOOKED.md) covers the wardrobe, player rig, guest animations and modular furniture.
+Visit the [dungeon tavern](https://model-kit.nate.rip/#inn-tavern) at [last orders](https://model-kit.nate.rip/#inn-tavern/last-orders) to see all five guests together. [Browse their animations](https://model-kit.nate.rip/?scope=models&q=Undercooked&tag=guest), [try on the outfits](https://model-kit.nate.rip/?scope=assemblies&q=Undercooked&tag=costume) or [download the collection](https://model-kit.nate.rip/downloads/undercooked.zip). The [set guide](kit/UNDERCOOKED.md) covers the wardrobe, player rig, guest animations and modular furniture.
 
 ## Run locally
 

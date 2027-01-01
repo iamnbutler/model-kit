@@ -97,6 +97,23 @@ class UndercookedTests(unittest.TestCase):
             for other in plates[:i]:
                 self.assertGreater(math.dist(plate["translation"], other["translation"]), 0.54 * 0.742)
 
+    def test_last_orders_faces_all_five_guests_toward_their_plates(self):
+        parts = catalog.lookup(self.rows, "inn-tavern", "last-orders")["parts"]
+        seats = [transform(p) for p in parts if p["id"] == "inn-chair"]
+        plates = [p["translation"] for p in parts if p["id"] == "cook-plate"]
+        guests = [p for p in parts if "guest" in self.rows[p["id"]]["tags"]]
+        self.assertEqual(len(guests), 5)
+        self.assertEqual(len({p["id"] for p in guests}), 5)
+        for guest in guests:
+            with self.subTest(guest=guest["id"]):
+                self.assertEqual(guest["state"], "seated")
+                pivot = transform(guest)
+                self.assertIn(pivot, seats)
+                seats.remove(pivot)
+                # A guest faces +Z, 0.8 m from the table centre. The plate is 0.29 m on the same side.
+                target = multiply(pivot, transform({"translation": [0, 0.75, 0.8 - 0.29]}))[12:15]
+                self.assertLess(min(math.dist(target, p) for p in plates), 1e-6)
+
     def test_guest_states_include_both_chair_approaches(self):
         seated = {"Wait", "Fidget", "Drop", "Grumble", "Served", "Eat", "Patience"}
         for guest in ("inn-chest-mimic", "inn-jelly-cube", "inn-ghost", "inn-skeleton", "inn-gorgon"):
@@ -172,14 +189,24 @@ class UndercookedTests(unittest.TestCase):
             with zipfile.ZipFile(f) as archive:
                 names = set(archive.namelist())
                 self.assertEqual(len(names), len(archive.namelist()))
-                self.assertIn(b"(wardrobe.webp)", archive.read("README.md"))
-                self.assertEqual(archive.read("wardrobe.webp")[8:12], b"WEBP")
+                for sheet in ("wardrobe.webp", "guests.webp"):
+                    self.assertIn(f"({sheet})".encode(), archive.read("README.md"))
+                    self.assertEqual(archive.read(sheet)[8:12], b"WEBP")
                 index = json.loads(archive.read("manifest.json"))
                 expected = {k for k in self.rows if k.startswith("inn-")}
                 for key in sorted(expected):
                     for v in catalog.views(self.rows[key]):
                         expected.update(p["id"] for p in v.get("parts", []))
                 self.assertEqual(set(index), expected)
+                guests = {key for key in expected if "guest" in self.rows[key]["tags"] and key.startswith("inn-")}
+                self.assertEqual(guests, {"inn-chest-mimic", "inn-jelly-cube", "inn-ghost", "inn-skeleton", "inn-gorgon"})
+                for guest in guests:
+                    self.assertEqual(index[guest]["defaultState"], "seated")
+                    states = index[guest]["states"]
+                    self.assertEqual(set(states), {"standing", "seated", "seated-impatient"})
+                    for state in ("seated", "seated-impatient"):
+                        self.assertGreater(states[state]["clipSeconds"]["Drop"], 0)
+                        self.assertTrue({"food", "bubble"} <= states[state]["sockets"].keys())
                 hat = index["inn-player"]["states"]["carry"]["sockets"]["hat"]
                 self.assertEqual(hat["parent"], "Head")
                 self.assertEqual(hat["rest"], list(frames(self.read("inn-player", "carry"))["hat"]))
@@ -194,7 +221,7 @@ class UndercookedTests(unittest.TestCase):
                         self.assertIn(state["preview"], names)
                         self.assertIn(state["glb"], names)
                 self.assertEqual({n[4:] for n in names if n.startswith("rig/")}, set(undercooked.RIG))
-                for state in ("supper", "empty"):
+                for state in ("supper", "empty", "last-orders"):
                     glb = archive.read(index["inn-tavern"]["states"][state]["glb"])
                     self.assertEqual(
                         glb, downloads.payload(self.rows, catalog.lookup(self.rows, "inn-tavern", state))

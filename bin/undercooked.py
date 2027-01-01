@@ -69,6 +69,7 @@ def bundle(rows, output):
 
         copy("README.md", catalog.KIT / "UNDERCOOKED.md")
         copy("wardrobe.webp", catalog.KIT / "wardrobe.webp")
+        copy("guests.webp", catalog.KIT / "guests.webp")
         for name in RIG:
             copy("rig/" + name, catalog.KIT / "originals" / "inn-player" / "rig" / name)
         for path in downloads.kit_files(selection):

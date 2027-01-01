@@ -4,7 +4,7 @@ Start with [the tavern](https://model-kit.nate.rip/#inn-tavern) or [download the
 
 ## In the ZIP
 
-- Open `assembled/inn-tavern.glb` for supper or `assembled/inn-tavern-empty.glb` for the room before the guests arrive.
+- Open `assembled/inn-tavern-last-orders.glb` to see [all five guests together](https://model-kit.nate.rip/#inn-tavern/last-orders). The original supper scene is `assembled/inn-tavern.glb`. Start with `assembled/inn-tavern-empty.glb` for the room before opening.
 - Each entry in `manifest.json` lists the paths to its GLBs, previews and editable metadata. The archive includes the cooking props needed by the recipes.
 - `kit/originals/` holds individual models. `kit/recipes/` gives the placement of each part by ID. Keep the original pivots. Translations are in metres, Y is up and the figures face +Z.
 - `rig/` contains the optional Blender and FBX versions of the player, a rigged scarf, paint maps and pose data. Credits are in `CREDITS.txt` and the license text is in `kit/LICENSE-CC0.txt`.
@@ -27,13 +27,23 @@ Open `rig/SK_Player.blend` for the six one-frame actions. The FBXs carry bind po
 
 ## Seat a party
 
+Browse [all five tavern guests](https://model-kit.nate.rip/?scope=models&q=Undercooked&tag=guest). Each opens seated. Choose **Seated, impatient** to start in a bad mood or **Standing** to walk in. The [chair](https://model-kit.nate.rip/#inn-chair) is a separate model.
+
+![The mimic, jelly cube, ghost, skeleton and gorgon walking, waiting, losing patience and eating](guests.webp)
+
 Choose [the table for four](https://model-kit.nate.rip/#inn-table-for-four) for four independently removable seats. Chair pivots are 0.80 m from the middle of a 1 m square top. Four 40 cm plates fit when scaled to 0.742 and centred on the four axes at 0.29 m. The two-place table sockets keep their full-size plates and drinks.
 
-Put each guest at the chair's floor pivot facing the table. The standing state carries Walk, Idle and the left and right hops. Walk loops in place at 1.2 m/s. Approach from 0.70 m to either side of a chair and 0.20 m behind it. At the start of a hop use the chair transform, since the clip contains the entire movement.
+Put each guest at the chair's floor pivot facing the table. The standing state carries Walk, Idle and the left and right hops. Walk loops in place at 1.2 m/s. Approach from 0.70 m to either side of a chair and 0.20 m behind it. At the start of a hop use the chair transform, since the clip contains the entire movement. Read each guest's hop length from `clipSeconds`. The ghost floats up in 2.2 seconds and down in 1.8.
 
-Use the seated state at the table. Blend from Wait to Fidget over the first 80% of a guest's patience. At 80% play Drop once, then loop Grumble until dinner arrives. Play Served when it does, followed by Eat. Patience runs through the same moods in one clip that you can scrub from 0 to 1.
+While a guest waits, blend from Wait to Fidget. At the end of a Fidget loop, play Drop once, then loop Grumble. To set the mood directly, scrub Patience from 0 to 1. Preserve its original keys when importing. The final change takes just 6 ms.
 
-During Eat, hang the dish on the `food` socket. It starts on the plate and shrinks to nothing with the guest's bites. The mimic's is the tip of its tongue instead, so hand the dish over at 0.45 seconds and remove it at 1 second, when the lid is shut. The `bubble` socket marks the place for an order above the guest's head.
+### Serve a meal
+
+1. Blend into Served. The impatient skeleton rests its skull on the table, so begin the blend at least 0.15 seconds before setting down its plate.
+2. Leave the food on the plate throughout Served. When Eat starts, attach just the morsel to the guest's `food` socket. Attaching it earlier puts the meal inside the jelly cube too soon. Keep the plate on the table.
+3. For the mimic, wait until 0.45 seconds into Eat to attach the morsel to the tongue. Remove it at 1 second, when the lid shuts. For the other guests the socket scales the morsel down as they eat.
+
+The `bubble` socket marks the place for an order above each head. The gorgon also has `snout 1` through `snout 6` at the ends of her snakes. Preserve the ghost's two-sided sheet and its ripple weights from −1 to 1.
 
 ## Rearrange the room
 

@@ -152,10 +152,11 @@ def breakfast():
     ]
 
 
-def seats(x, z, settings):
+def seats(x, z, settings, *, turn=0):
     """The tabletop stays one metre square. Use the 40 cm dishes for four covers."""
-    parts = [place("inn-table", x, 0, z)]
-    for yaw, meal, guest in settings:
+    parts = [place("inn-table", x, 0, z, yaw=turn)]
+    for side, meal, guest in settings:
+        yaw = side + turn
         dx, dz = math.sin(math.radians(yaw)), math.cos(math.radians(yaw))
         chair = (x - 0.8 * dx, 0, z - 0.8 * dz)
         parts.append(place("inn-chair", *chair, yaw=yaw))
@@ -173,7 +174,7 @@ def seats(x, z, settings):
                 place("cook-soup", px, 0.87243, pz, state="tomato", scale=0.92008),
             ])
         elif meal == "steak":
-            parts.append(place("cook-steak", px, 0.766324, pz, state="medium", scale=0.742, yaw=-20))
+            parts.append(place("cook-steak", px, 0.766324, pz, state="medium", scale=0.742, yaw=turn - 20))
     return parts
 
 
@@ -196,7 +197,8 @@ def service():
     ]
 
 
-def hall(open_for_business):
+def hall(shift):
+    open_for_business = shift != "empty"
     parts = [
         place("inn-floor", x, 0, z, state="flags" if z < 0 else "boards")
         for x in range(-4, 5) for z in range(-3, 4)
@@ -235,8 +237,13 @@ def hall(open_for_business):
             place("cook-fire", 1, 0.943, -2.94, yaw=-58, state="small"),
             place("inn-butter-sword", -3, 0.90, -0.70, yaw=24),
         ])
-        parts.extend(seats(-2, 2, [(0, "steak", "chest-mimic"), (180, "dirty", None)]))
-        parts.extend(seats(2, 2, [(0, "soup", "jelly-cube"), (180, "clean", None)]))
+        if shift == "last-orders":
+            parts.extend(seats(-2.68, 2.04, [(0, "clean", "skeleton"), (90, "clean", "jelly-cube")], turn=-19))
+            parts.extend(seats(0, 2.24, [(0, "clean", "ghost"), (180, "dirty", None)]))
+            parts.extend(seats(2.82, 2.24, [(0, "clean", "gorgon"), (90, "steak", "chest-mimic")], turn=-22))
+        else:
+            parts.extend(seats(-2, 2, [(0, "steak", "chest-mimic"), (180, "dirty", None)]))
+            parts.extend(seats(2, 2, [(0, "soup", "jelly-cube"), (180, "clean", None)]))
     else:
         parts.extend(counter())
         for x in (-2, 2):
@@ -258,11 +265,14 @@ def inn():
                  service(), scene=True)
     supper = "A mimic and a jelly cube wait for dinner. Neither cook has noticed the pan on fire behind the pass."
     tavern = recipe("tavern", "Undercooked tavern", "Interiors", "Kitchens", "tavern kitchen restaurant",
-                    (23, 36), supper, hall(True), scene=True)
+                    (23, 36), supper, hall("supper"), scene=True)
     tavern.update(defaultState="supper", states=[
         dict(id="supper", name="Supper rush", description=supper),
         dict(id="empty", name="Before opening", description="An empty dining room with a clear pass and cold stoves. "
-             "The boards and flagstones follow a nine-by-seven grid.", parts=hall(False)),
+             "The boards and flagstones follow a nine-by-seven grid.", parts=hall("empty")),
+        dict(id="last-orders", name="Last orders", description="All five guests are here. The mimic got the last steak. "
+             "Across the table, the gorgon has six hungry snakes to feed.", preview=dict(azimuth=23, elevation=30),
+             parts=hall("last-orders")),
     ])
     yield tavern
 
