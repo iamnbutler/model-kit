@@ -3,7 +3,7 @@
 from io import BytesIO
 
 from handpaint import V, X, Y, cos, ease, lay, noise, np, pi, sin, tau
-from inn_acts import HOP, LAND, bump, hop, ring, squash, through, write
+from inn_acts import HOP, LAND, bump, hop, patience, ring, squash, through, write
 from inn_eyes import drowsy, eye, full, glad, heavy, lidded
 from inn_motion import shut, thud
 from inn_shapes import SEAT, Patron, carried, coat, smooth_normals
@@ -490,6 +490,13 @@ def simmer(p, t):
     return {**p, "melt": {"Sag": min(1.0, 1 - 0.27 * up + 0.05 * hit)}, "look": V(0, 0.005 * up + 0.004 * sigh, 0), "size": squash(0.03 * up - 0.085 * hit + 0.085 * sigh), "sway": V(0, 3.0 * hit - 3 * sigh, 2.5 * up - 2.5 * hit), "shut": 0.75 * bump(t, 1.85, 0.95)}
 
 
+def slump(t):
+    """It pulls itself up once more. Then its corners go all at once, and the heap wobbles."""
+    shaken = ring(t, 0.32, 2.6, 6.0) * ease(0.74, 0.56, t)
+    p = through(t, (0, SLACK), (0.12, {**HAPPY, "melt": {"Give": 0.72}, "size": squash(0.07)}), (0.32, {**HAPPY, "melt": {"Sag": 1.0}, "size": squash(-0.03)}, "fall"), (0.74, CROSS))
+    return {**p, "size": p["size"] * squash(-0.11 * shaken), "sway": V(0, 3.5 * shaken, -3.5 * shaken)}
+
+
 def jump(t, rest, high=0.10, lean=0.0):
     """A crouch, a leap, and a landing that goes on wobbling."""
     hit = ring(t, 0.50, 3.2, 5.0)
@@ -547,9 +554,9 @@ LOOP = 3.2
 SEATED = {
     "Wait": (LOOP, lambda t: wobble(HAPPY, t, LOOP)),
     "Fidget": (LOOP, lambda t: rally(SLACK, t)),
+    "Drop": (0.74, slump),
     "Grumble": (LOOP, lambda t: simmer(CROSS, t)),
-    # The same way down without the movement, for the game to scrub.
-    "Patience": (1.0, lambda t: through(t, (0, HAPPY), (0.5, SLACK, "even"), (1, CROSS, "even"))),
+    "Patience": patience(HAPPY, SLACK, CROSS),
     "Served": (1.1, lambda t: jump(t, HAPPY)),
     "Eat": (2.8, eat),
 }
@@ -614,7 +621,7 @@ def cube(state="seated"):
         "Eyes": {"Give": ride(half), "Sag": ride(lids), "Stretch": ride(look(full, "Stretch")), "Smile": ride({s: on_top(s, eye(glad), 1.15) for s in (-1, 1)}), "Blink": ride(look(lidded)), "Blink Give": ride(look(lidded, "Give"), half), "Blink Sag": ride(look(lidded, "Sag"), lids)},
     }
     m.moods = {"happy": posed(HAPPY), "cross": posed(CROSS), "standing": posed(STAND)}
-    write(m, {name: (long, lambda t, pose=pose: posed(pose(t))) for name, (long, pose) in STATES[state][1].items()})
+    write(m, {name: (long, lambda t, pose=pose: posed(pose(t)), *keyed) for name, (long, pose, *keyed) in STATES[state][1].items()})
     return m
 
 

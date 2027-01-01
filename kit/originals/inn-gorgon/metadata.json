@@ -1,0 +1,49 @@
+{
+  "id": "inn-gorgon",
+  "name": "Gorgon in sunglasses",
+  "kind": "model",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "gorgon",
+    "monster",
+    "guest"
+  ],
+  "materials": [
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, facing +Z.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_gorgon.py",
+  "provenance": "Original procedural geometry and painted textures by Claude for Model Kit.",
+  "description": "A gorgon in a white dress and very large sunglasses. Her six snakes look around and eat for her.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 39
+  },
+  "notes": "Place at the chair’s floor pivot facing the table. To start a hop, stop the walk 0.70 m to the side and 0.20 m behind the pivot, then use the chair transform. The clip includes the full hop.",
+  "defaultState": "seated",
+  "states": [
+    {
+      "id": "seated",
+      "name": "Seated",
+      "description": "A gorgon in a white dress and very large sunglasses. Her six snakes look around and eat for her. Play Wait, Fidget, Drop, Grumble, Served or Eat. Scrub Patience to change the mood."
+    },
+    {
+      "id": "seated-impatient",
+      "name": "Seated, impatient",
+      "description": "Her snakes hang down like wet hair and her glasses slide down her nose. The chair and guest share a floor pivot."
+    },
+    {
+      "id": "standing",
+      "name": "Standing",
+      "description": "The gorgon glides 2.40 m per walking cycle while her snakes look around. Walk loops in place at 1.2 m/s. Each left and right hop takes 0.70 s."
+    }
+  ]
+}

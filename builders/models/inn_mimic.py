@@ -1,7 +1,19 @@
 """A treasure chest that has sat down for dinner. The lid is its face, and the tongue does everything hands would do."""
 
 from handpaint import V, Y, cos, ease, noise, np, pi, ramp, sin, spin, tau
-from inn_acts import HOP, LAND, LIFT, bump, hop, mix, ring, squash, through, write
+from inn_acts import (
+    HOP,
+    LAND,
+    LIFT,
+    bump,
+    hop,
+    mix,
+    patience,
+    ring,
+    squash,
+    through,
+    write,
+)
 from inn_motion import thud
 from inn_shapes import SEAT, Patron, chain, closed, coat, course, dome, follow, skin
 
@@ -163,7 +175,7 @@ PLAIN = dict(size=V(1, 1, 1), move=V(0, 0, 0), turn=V(0, 0, 0), lid=0.0, lean=0.
 HAPPY = {**PLAIN, "lid": 40.0}
 # It slumps over the edge of the plate, and its foot comes off the seat behind. The lid is clamped, with the teeth outside.
 CROSS = {**PLAIN, "turn": V(3, 16, 7), "move": V(0, 0.129, -0.03), "lid": 5.0, "lean": -2.6, "tongue": {"loll": 1.0}}
-# Half way there: the lid droops and the front end grows heavy.
+# On the way there: the lid droops and the front end grows heavy.
 RESTLESS = {**mix(HAPPY, CROSS, 0.30), "lid": 24.0, "tongue": {"out": 0.4, "loll": 0.6}}
 FLOOR = V(0, -SEAT, 0)
 PROUD = {**PLAIN, "move": FLOOR, "lid": 34.0, "tongue": {"hang": 1.0}}
@@ -224,6 +236,14 @@ def huff(p, t, start, long=0.46, hard=1.0):
     """The lid lifts and slams. The whole chest hops with it, because that is all a seat with its back to us shows."""
     k, hit = thud(t, start, long), ring(t, start + long)
     return {**p, "lid": p["lid"] + 21 * hard * k + max(0.0, 4 * hard * hit), "move": p["move"] + V(0, 0.040 * hard * k, 0), "turn": p["turn"] - V(0, 3 * hard * k, 0), "size": squash(hard * (0.045 * k - 0.062 * hit))}
+
+
+def clap(t):
+    """The lid claps shut and bounces once, and the whole chest slumps over its plate."""
+    shaken = ring(t, 0.30, 3.0, 8.0) * ease(0.72, 0.55, t)
+    gasp = {**mix(HAPPY, CROSS, 0.14), "lid": 44.0, "tongue": {"out": 0.35, "loll": 0.40, "whip": 0.25}}
+    p = through(t, (0, RESTLESS), (0.13, gasp, "spring"), (0.30, {**CROSS, "lid": 2.0}, "fall"), (0.41, {**CROSS, "lid": 16.0}, "spring"), (0.53, {**CROSS, "lid": 3.5}, "fall"), (0.72, CROSS))
+    return {**p, "size": squash(-0.075 * shaken), "turn": p["turn"] + V(0, 3.0 * shaken, 0)}
 
 
 def jump(t, rest, high=0.090):
@@ -312,9 +332,9 @@ def seated(p):
     return {
         "Wait": (LOOP, lambda t: p(breathe(HAPPY, t, LOOP))),
         "Fidget": (LOOP, lambda t: p(huff(drum(RESTLESS, t, 0.42, 0.66, 0.90, 1.14), t, 1.90, 0.60, 0.5))),
+        "Drop": (0.72, lambda t: p(clap(t))),
         "Grumble": (LOOP, lambda t: p(huff(slap(CROSS, t, 0.50, 0.98), t, 2.00))),
-        # The same way down without the movement, for the game to scrub.
-        "Patience": (1.0, lambda t: p(through(t, (0, HAPPY), (0.5, RESTLESS, "even"), (1, CROSS, "even")))),
+        "Patience": patience(HAPPY, RESTLESS, CROSS, p),
         "Served": (1.1, lambda t: p(jump(t, HAPPY))),
         "Eat": (2.8, lambda t: p(eat(t))),
     }

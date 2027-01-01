@@ -29,7 +29,11 @@ Open `rig/SK_Player.blend` for the six one-frame actions. The FBXs carry bind po
 
 Choose [the table for four](https://model-kit.nate.rip/#inn-table-for-four) for four independently removable seats. Chair pivots are 0.80 m from the middle of a 1 m square top. Four 40 cm plates fit when scaled to 0.742 and centred on the four axes at 0.29 m. The two-place table sockets keep their full-size plates and drinks.
 
-Put each guest at the chair's floor pivot facing the table. The standing state carries Walk, Idle and the left and right hops. Walk loops in place at 1.2 m/s. Approach from 0.70 m to either side of a chair and 0.20 m behind it. At the start of a hop use the chair transform, since the clip contains the entire movement. Use the seated state for Wait, Fidget, Grumble, Served and Eat. Scrub Patience from 0 to 1 to let the guest's mood change.
+Put each guest at the chair's floor pivot facing the table. The standing state carries Walk, Idle and the left and right hops. Walk loops in place at 1.2 m/s. Approach from 0.70 m to either side of a chair and 0.20 m behind it. At the start of a hop use the chair transform, since the clip contains the entire movement.
+
+Use the seated state at the table. Blend from Wait to Fidget over the first 80% of a guest's patience. At 80% play Drop once, then loop Grumble until dinner arrives. Play Served when it does, followed by Eat. Patience runs through the same moods in one clip that you can scrub from 0 to 1.
+
+During Eat, hang the dish on the `food` socket. It starts on the plate and shrinks to nothing with the guest's bites. The mimic's is the tip of its tongue instead, so hand the dish over at 0.45 seconds and remove it at 1 second, when the lid is shut. The `bubble` socket marks the place for an order above the guest's head.
 
 ## Rearrange the room
 

@@ -1,0 +1,50 @@
+{
+  "id": "inn-skeleton",
+  "name": "Skeleton in a bow tie",
+  "kind": "model",
+  "category": "Characters",
+  "section": "Staff & guests",
+  "tags": [
+    "skeleton",
+    "monster",
+    "guest"
+  ],
+  "materials": [
+    "bone",
+    "fabric"
+  ],
+  "styles": [
+    "stylized"
+  ],
+  "origin": "original",
+  "scale": "Metres, Y up, facing +Z.",
+  "credit": "Model Kit workshop",
+  "license": "CC0-1.0",
+  "createdFor": "Undercooked · Dungeon tavern set",
+  "source": "builders/models/inn_skeleton.py",
+  "provenance": "Original procedural geometry and painted textures by Claude for Model Kit.",
+  "description": "A small skeleton with a large skull and a wide red bow tie. Its head comes off when supper is late.",
+  "preview": {
+    "azimuth": 12,
+    "elevation": 30
+  },
+  "notes": "Place at the chair’s floor pivot facing the table. To start a hop, stop the walk 0.70 m to the side and 0.20 m behind the pivot, then use the chair transform. The clip includes the full hop.",
+  "defaultState": "seated",
+  "states": [
+    {
+      "id": "seated",
+      "name": "Seated",
+      "description": "A small skeleton with a large skull and a wide red bow tie. Its head comes off when supper is late. Play Wait, Fidget, Drop, Grumble, Served or Eat. Scrub Patience to change the mood."
+    },
+    {
+      "id": "seated-impatient",
+      "name": "Seated, impatient",
+      "description": "The skull lies where the plate goes and one hand drums beside it. The chair and guest share a floor pivot."
+    },
+    {
+      "id": "standing",
+      "name": "Standing",
+      "description": "The skeleton covers 0.96 m per walking cycle. Walk loops in place at 1.2 m/s. Each left and right hop takes 0.70 s."
+    }
+  ]
+}

@@ -3,7 +3,8 @@
 A pose maps a joint to its "translation" in metres from rest, its "rotation" as (yaw, pitch,
 roll) in degrees or a matrix, and its "scale". "melt" says how far each shape has set in. A
 clip starts and ends on one of the guest's moods, so the game can move from any clip to any
-other, and `Patience` runs from the first mood to the last for the game to scrub.
+other. As patience runs out the game blends from `Wait` to `Fidget`, plays `Drop` once and stays
+in `Grumble`. `Patience` is the same way down without any movement, for the game to scrub.
 """
 
 from inn_motion import matrix, swing, thin
@@ -77,19 +78,33 @@ def hop(t, side, up, high=0.24):
     return {"move": at, "turn": V(turn, 0, 0), "crouch": ease(0, LIFT * 0.8, t) * ease(LIFT + 0.06, LIFT, t), "air": air, "hit": ring(t, LAND, 2.6, 8.0) * ease(HOP, HOP - 0.12, t)}
 
 
+# How much of its wait a guest has behind it when it drops, and when it has dropped. The game waits 90 seconds, so that is half a second.
+WANE, GONE = 0.80, 0.806
+
+
+def patience(happy, middle, cross, pose=lambda p: p):
+    """The clip `Patience`: slowly down to the middle stage, then a quick drop to the last one."""
+    keys = (0, happy), (WANE, middle, "even"), (GONE, cross, "even"), (1, cross)
+    return 1.0, lambda t: pose(through(t, *keys)), np.unique(np.r_[np.arange(RATE + 1) / RATE, np.linspace(WANE, GONE, 5)])
+
+
 def write(m, acts):
-    """Put clips on a guest. acts is {name: (length, pose at a moment)}. Every clip keys all that any of them moves, so none leaves a part behind for the next."""
-    rows = {name: [pose(long * i / n) for i in range(n + 1)] for name, (long, pose) in acts.items() for n in [max(2, round(long * RATE))]}
+    """Put clips on a guest. acts is {name: (length, pose at a moment)}, and may add the moments to key. Every clip keys all that any of them moves, so none leaves a part behind for the next."""
+    rows, at = {}, {}
+    for name, (long, pose, *keyed) in acts.items():
+        n = max(2, round(long * RATE))
+        rows[name] = [pose(t) for t in keyed[0]] if keyed else [pose(long * i / n) for i in range(n + 1)]
+        at[name] = keyed[0] if keyed else np.linspace(0, long, n + 1)
     joints = [name for name, *_ in m.joints]
     moving = sorted({(joints.index(j), path) for r in rows.values() for pose in r for j, p in pose.items() if j != "melt" for path in p})
     shapes = list(dict.fromkeys(s for r in rows.values() for pose in r for s in pose.get("melt", ())))
     m.clips, m.fades = [], {}
     for name, poses in rows.items():
-        times, tracks = np.linspace(0, acts[name][0], len(poses)), {}
+        times, tracks = at[name], {}
         for i, path in moving:
             tracks.setdefault(joints[i], {})[path] = thin(times, [p.get(joints[i], {}).get(path, STILL[path]) for p in poses], path)
         m.clip(name, tracks)
         m.fades[name] = {s: [(float(t), float(p.get("melt", {}).get(s, 0.0))) for t, p in zip(times, poses)] for s in shapes}
 
 
-__all__ = ["BESIDE", "HOP", "V", "bump", "cos", "ease", "hop", "mix", "np", "pi", "ring", "sin", "squash", "tau", "through", "write"]
+__all__ = ["BESIDE", "HOP", "V", "bump", "cos", "ease", "hop", "mix", "np", "patience", "pi", "ring", "sin", "squash", "tau", "through", "write"]

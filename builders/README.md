@@ -323,7 +323,8 @@ work surface, pivot or animation.
 Rebuild the [Undercooked](../kit/UNDERCOOKED.md) characters and loose clothing
 with [inn_cast.py](models/inn_cast.py). Pass model IDs after the directory to
 limit the export. This writes GLBs only. Keep the descriptive metadata and
-previews with each model. [inn_scenes.py](models/inn_scenes.py) reads sockets
+previews with each model. Run [test_guests.py](../tests/test_guests.py) after
+changing a guest's clips. [inn_scenes.py](models/inn_scenes.py) reads sockets
 from the models in `kit/` and writes the outfit, furniture and room recipes.
 
 ```sh

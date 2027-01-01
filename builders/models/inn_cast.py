@@ -9,11 +9,14 @@ if __name__ == "__main__":
     sys.path.insert(0, str(HERE.parent / "shared"))
 
 import inn_cube
+import inn_ghost
+import inn_gorgon
 import inn_mimic
 import inn_outfits
 import inn_outfits_two
 import inn_outfits_three
 import inn_outfits_four
+import inn_skeleton
 from inn_player import LOOKS, POSES, player
 from inn_wear import apron, pan, scarf
 from revolving import join, split
@@ -21,6 +24,9 @@ from revolving import join, split
 GUESTS = {
     "inn-chest-mimic": (inn_mimic.mimic, inn_mimic.STATES),
     "inn-jelly-cube": (inn_cube.cube, inn_cube.STATES),
+    "inn-ghost": (inn_ghost.ghost, inn_ghost.STATES),
+    "inn-skeleton": (inn_skeleton.skeleton, inn_skeleton.STATES),
+    "inn-gorgon": (inn_gorgon.gorgon, inn_gorgon.STATES),
 }
 OUTFITS = {
     "tavern-cook": (pan, apron, scarf),

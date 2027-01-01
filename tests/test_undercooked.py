@@ -98,9 +98,11 @@ class UndercookedTests(unittest.TestCase):
                 self.assertGreater(math.dist(plate["translation"], other["translation"]), 0.54 * 0.742)
 
     def test_guest_states_include_both_chair_approaches(self):
-        for guest in ("inn-chest-mimic", "inn-jelly-cube"):
+        seated = {"Wait", "Fidget", "Drop", "Grumble", "Served", "Eat", "Patience"}
+        for guest in ("inn-chest-mimic", "inn-jelly-cube", "inn-ghost", "inn-skeleton", "inn-gorgon"):
             for state, wanted in (
-                ("seated", {"Wait", "Fidget", "Grumble", "Served", "Eat", "Patience"}),
+                ("seated", seated),
+                ("seated-impatient", seated),
                 (
                     "standing",
                     {"Walk", "Idle", "Hop up left", "Hop up right", "Hop down left", "Hop down right"},
@@ -109,7 +111,8 @@ class UndercookedTests(unittest.TestCase):
                 with self.subTest(guest=guest, state=state):
                     doc = self.read(guest, state)
                     self.assertLessEqual(wanted, {a["name"] for a in doc["animations"]})
-                    self.assertTrue(doc["skins"])
+                    # The skeleton needs no skin, since each of its bones moves whole.
+                    self.assertEqual(bool(doc.get("skins")), guest != "inn-skeleton")
 
     def test_repeated_skinned_guests_have_independent_skeletons(self):
         row = {
