@@ -35,13 +35,13 @@ Choose [the table for four](https://model-kit.nate.rip/#inn-table-for-four) for 
 
 Put each guest at the chair's floor pivot facing the table. The standing state carries Walk, Idle and the left and right hops. Walk loops in place at 1.2 m/s. Approach from 0.70 m to either side of a chair and 0.20 m behind it. At the start of a hop use the chair transform, since the clip contains the entire movement. Read each guest's hop length from `clipSeconds`. The ghost floats up in 2.2 seconds and down in 1.8.
 
-While a guest waits, blend from Wait to Fidget. At the end of a Fidget loop, play Drop once, then loop Grumble. To set the mood directly, scrub Patience from 0 to 1. Preserve its original keys when importing. The final change takes just 6 ms.
+Blend from Wait to Fidget over the first 80% of the wait. Finish the current Fidget loop, play Drop once, then loop Grumble. To set the mood directly, scrub Patience from 0 to 1. Preserve its original keys when importing. The final change takes just 6 ms.
 
 ### Serve a meal
 
 1. Blend into Served. The impatient skeleton rests its skull on the table, so begin the blend at least 0.15 seconds before setting down its plate.
-2. Leave the food on the plate throughout Served. When Eat starts, attach just the morsel to the guest's `food` socket. Attaching it earlier puts the meal inside the jelly cube too soon. Keep the plate on the table.
-3. For the mimic, wait until 0.45 seconds into Eat to attach the morsel to the tongue. Remove it at 1 second, when the lid shuts. For the other guests the socket scales the morsel down as they eat.
+2. Leave the food on the plate throughout Served. When Eat starts, attach the morsel to the guest's `food` socket and leave the plate on the table. The socket shrinks the food as the guest eats. Attaching it earlier puts the meal inside the jelly cube too soon.
+3. The mimic picks up food with its tongue. At 0.45 seconds into Eat, parent the morsel to `food` while preserving its world transform. Ease its local position and rotation to the socket by 0.52 seconds. Remove the morsel at 1 second, when the lid shuts.
 
 The `bubble` socket marks the place for an order above each head. The gorgon also has `snout 1` through `snout 6` at the ends of her snakes. Preserve the ghost's two-sided sheet and its ripple weights from −1 to 1.
 
